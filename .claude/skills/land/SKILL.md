@@ -76,17 +76,19 @@ Se houver múltiplas unidades lógicas distintas no diff, propor **um commit por
 ./scripts/land-to-main.sh
 ```
 
-Comportamento esperado:
+Comportamento esperado (a ordem dos dois últimos passos importa — o script traz um "não reordenar" no comentário):
 - Verifica que a worktree atual está limpa e ahead de `main`.
 - Localiza a worktree onde `main` está checked out.
 - Faz `rebase` da branch atual sobre `main` com `rerere.enabled=true`.
 - Fast-forward de `main` para o novo HEAD na worktree de `main`.
-- Apaga a branch local (default; `--keep-branch` para evitar).
-- `git push origin main` ao final — obrigatório, falha o land se push falhar. Mantém `origin/main` em sincronia para que `claude -w` (que ramifica de `origin/HEAD`) abra worktrees frescas.
+- `git push origin main` — obrigatório, falha o land se o push falhar. Mantém `origin/main` em sincronia para que `claude -w` (que ramifica de `origin/HEAD`) abra worktrees frescas.
+- Apaga a branch local com `git branch -d` (default; `--keep-branch` para evitar). Vem **depois** do push porque o `-d` avalia a branch contra o upstream dela, não contra HEAD — com o push por último, toda branch criada de `origin/main` ficava órfã.
 
 O aviso "Bypassed rule violations" no push é esperado (bypass intencional da conta do Gabriel) — não reportar.
 
 Se sair com código 0 → seguir para Passo 5.
+
+Se um land anterior morreu no push, **rodar o script de novo retoma no push** (imprime "retomando no push") em vez de dizer "nada a fazer" — `main` já tem os commits e só origin ficou atrás. Não montar push manual: rodar `./scripts/land-to-main.sh` de novo depois de resolver a causa.
 
 Se sair com código 2 → conflito de rebase, ir para Passo 4. O script já abortou o rebase para deixar o estado limpo; vamos refazer manualmente.
 
@@ -155,6 +157,6 @@ Se o Passo 0 não criou temp, pular este passo inteiro.
 ## Regras
 
 - **Nunca** `--no-verify`, `--force`, `reset --hard` ou amend de commit já existente. Se um hook falhar, fixar a causa-raiz e fazer **novo** commit.
-- **Nunca** apagar a branch com `git branch -D` (force). O script usa `git branch -d` (verificação de merge) — respeitar.
+- **Nunca** apagar a branch com `git branch -D` (force). O script usa `git branch -d` (verificação de merge) — respeitar. Se o `-d` recusar uma branch que já está em `main` (acontece quando o upstream dela é `origin/<branch>`, empurrada para um PR, e o rebase deixou esse ref obsoleto), o caminho é `git branch --unset-upstream <branch> && git branch -d <branch>` — o próprio aviso do script imprime isso.
 - **Nunca** invocar `/land` em modo recursivo (skill chamando skill). Se o usuário quiser combinar com `/ingest` ou `/stats`, esses rodam **antes** do `/land`.
 - Se o usuário pediu `/land` mas a worktree está em estado inesperado (HEAD detached, mid-rebase de outra sessão, working tree de outra branch suja), parar e reportar — não tentar consertar. **Branch atual em `main` ou `main` órfã** são casos esperados e tratados pelo Passo 0 — não confundir com estado inesperado.

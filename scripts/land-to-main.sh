@@ -12,6 +12,9 @@
 # dela quando existe um, então o push precisa vir primeiro. Ver comentário no
 # bloco de push.
 #
+# Uma tentativa anterior que morreu no push é retomada: se `main` já contém os
+# commits da branch e origin está atrás, o script pula 2-3 e vai direto ao 4-5.
+#
 # Em conflito que não pode ser resolvido automaticamente, aborta o rebase e
 # sai com mensagem de erro listando os arquivos pendentes.
 #
@@ -81,15 +84,31 @@ fi
 AHEAD="$(git rev-list --count "$MAIN_BRANCH..HEAD")"
 BEHIND="$(git rev-list --count "HEAD..$MAIN_BRANCH")"
 
+# Retomada de push falho. O fast-forward de main acontece ANTES do push, então
+# uma tentativa que morreu no push deixa o estado AHEAD=0 + origin atrás. Sem
+# este caminho, rodar o script de novo caía no "nada a fazer" e o push nunca era
+# refeito — o /land veria exit 0 e reportaria sucesso com origin dessincronizado.
+RESUME=0
 if [[ "$AHEAD" -eq 0 ]]; then
-  echo "$CURRENT_BRANCH não tem commits novos sobre $MAIN_BRANCH; nada a fazer."
-  exit 0
+  MAIN_SHA="$(git rev-parse --verify "refs/heads/$MAIN_BRANCH")"
+  ORIGIN_SHA="$(git rev-parse --verify --quiet "refs/remotes/origin/$MAIN_BRANCH" || true)"
+  # Só retoma quando main tem commit que origin não tem — é aí que faltou o
+  # push. Se origin está em dia ou à frente (main local velho), sai como antes:
+  # um land vazio não deve virar push recusado.
+  if [[ -n "$ORIGIN_SHA" ]] && git merge-base --is-ancestor "$MAIN_SHA" "$ORIGIN_SHA"; then
+    echo "$CURRENT_BRANCH não tem commits novos sobre $MAIN_BRANCH; nada a fazer."
+    exit 0
+  fi
+  RESUME=1
+  echo "→ $CURRENT_BRANCH já está em $MAIN_BRANCH, mas origin/$MAIN_BRANCH não tem esses commits — retomando no push."
 fi
 
 echo "→ $CURRENT_BRANCH: $AHEAD commit(s) ahead, $BEHIND behind de $MAIN_BRANCH"
 echo "→ main worktree: $MAIN_WORKTREE"
 
-if [[ $USE_MERGE -eq 1 ]]; then
+if [[ $RESUME -eq 1 ]]; then
+  : # nada a integrar — main já tem os commits; segue direto para o push.
+elif [[ $USE_MERGE -eq 1 ]]; then
   # Estratégia merge: faz tudo dentro da worktree do main.
   echo "→ merge --no-ff de $CURRENT_BRANCH em $MAIN_BRANCH"
   if ! run git -C "$MAIN_WORKTREE" -c rerere.enabled=true \
@@ -139,7 +158,7 @@ fi
 # origin/main; com o push depois do delete, o teste roda contra um
 # origin/main ainda velho e o -d recusa ("not yet merged to
 # refs/remotes/origin/main, even though it is merged to HEAD"), deixando
-# branch órfã a cada ship. Empurrando primeiro, o -d seguro basta e nunca
+# branch órfã a cada land. Empurrando primeiro, o -d seguro basta e nunca
 # é preciso apelar para -D.
 #
 # Efeito colateral desejado: se o push falhar, o `die` sai antes do delete e
@@ -149,8 +168,10 @@ if [[ $DRY_RUN -eq 0 ]]; then
     || die "remote 'origin' não configurado; o /land exige push para manter origin/$MAIN_BRANCH em sincronia."
   echo "→ push de $MAIN_BRANCH para origin"
   if ! git -C "$MAIN_WORKTREE" push origin "$MAIN_BRANCH"; then
-    die "push de $MAIN_BRANCH falhou. main local está em $(git -C "$MAIN_WORKTREE" rev-parse --short HEAD), origin desatualizado. Resolva (ex.: 'git -C $MAIN_WORKTREE pull --rebase origin $MAIN_BRANCH') e rode 'git -C $MAIN_WORKTREE push origin $MAIN_BRANCH'."
+    die "push de $MAIN_BRANCH falhou. main local está em $(git -C "$MAIN_WORKTREE" rev-parse --short HEAD), origin desatualizado. Resolva (ex.: 'git -C $MAIN_WORKTREE pull --rebase origin $MAIN_BRANCH') e rode este script de novo — ele retoma no push."
   fi
+else
+  printf '[dry-run] git -C %s push origin %s\n' "$MAIN_WORKTREE" "$MAIN_BRANCH"
 fi
 
 # Cleanup: apaga a branch local (se não for a única referência aos commits).
@@ -160,8 +181,17 @@ if [[ $KEEP_BRANCH -eq 0 && $DRY_RUN -eq 0 && $USE_MERGE -eq 0 ]]; then
   # acima), é seguro.
   echo "→ apagando branch $CURRENT_BRANCH (mergeada)"
   git checkout --detach >/dev/null 2>&1 || true
+  # Resíduo conhecido: se o upstream da branch é origin/<branch> (ela foi
+  # empurrada para um PR — o `abre_pr` do loop-diario.sh faz isso com `-u`), o
+  # rebase deixa esse ref obsoleto e o -d recusa mesmo com a branch mergeada em
+  # main. Tirar o upstream faz o -d cair no teste contra HEAD e passar, sem
+  # precisar de -D (que o /land proíbe).
   git branch -d "$CURRENT_BRANCH" || {
-    echo "aviso: não consegui apagar $CURRENT_BRANCH; verifique com 'git branch --no-merged $MAIN_BRANCH' antes de decidir forçar." >&2
+    {
+      echo "aviso: não consegui apagar $CURRENT_BRANCH."
+      echo "  1. confirme que está mergeada: 'git branch --no-merged $MAIN_BRANCH' NÃO deve listá-la;"
+      echo "  2. se não listar, a recusa é por upstream obsoleto — 'git branch --unset-upstream $CURRENT_BRANCH && git branch -d $CURRENT_BRANCH' resolve sem force."
+    } >&2
   }
 fi
 
