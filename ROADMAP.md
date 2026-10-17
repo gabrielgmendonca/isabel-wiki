@@ -9,6 +9,7 @@
 
 ## Prioridades
 
+0. **★ Bug: o executor do `/palestra` não entrega o schema aos agentes** (§5) — um agente que sai do schema zera o estágio em silêncio. Camada 0: embutir o schema no prompt e validar o JSON antes de avançar.
 1. **★ Repensar o fechamento do §11** (§5) — a tentativa de julho (`/preparo`) foi abandonada por pouco prática; o §11 segue com 117 itens abertos que só o Gabriel fecha. É o gargalo do projeto.
 2. **Promover os gates de aspas** (§12) — o backlog foi a zero em 2026-10-10; sem gate, aspa escrita de memória volta a entrar. Barato: é só severidade + hook.
 3. **Check de intervalo de questões que atravessa capítulo do LE** (§5) — camada 0; fecha a classe do `q. 873-919`.
@@ -101,6 +102,7 @@ Frente contínua, sem itens fixos: entra o que o `/lint` ou a `/critica` apontar
 
 ### Itens
 
+- [ ] **★ `/palestra`: schema fora do prompt zera estágios em silêncio** (prioritário) — o `run_workflow.mjs` grava o schema em `<estado>/prompts/<label>.schema.json`, separado do `.md`, e a lista de PENDENTES não aponta esse arquivo. No run `lei-de-destruicao-2026-10-17-1826`, o crítico de casos não viu o schema e inventou campos (`motivo`/`cuidados` no lugar de `fonte`/`nota`). A reconciliação por eco casou 0 vereditos, e o log registrou "casos: 0/7 aprovados" (o crítico tinha aprovado 4). O dossiê só saiu certo porque a síntese leu o JSON cru. Conserto (camada 0): (a) anexar o schema ao fim do prompt `.md` gravado; (b) validar `results/<label>.json` contra o schema ao retomar e **recusar avançar** se não bater, listando o pendente de novo; (c) teste com `--stub` + um resultado fora do schema. Mesma classe da lição "eco do agente é cola frágil" (casar por chave normalizada + fallback).
 - [ ] **Check de intervalo de questões que atravessa capítulo do LE** — `q. 873-919` é citado como locus da Lei de Justiça, Amor e Caridade (cap. XI = q. 873–892), mas engole o cap. XII (q. 893–919, Da perfeição moral). Já está em `convencoes-tags.md` e em ~27 linhas de 13 arquivos. **Cuidado:** os usos de q. 893–919 para conteúdo do cap. XII estão **corretos**. Três partes: (1) corrigir a rule para `q. 873-892 (cap. XI)`, com nota de que o cap. XII recebe a tag por extensão temática; (2) corrigir as ocorrências que apresentam 873-919 como locus do cap. XI; (3) check **data-driven** derivado do `.index.md` do LE (nada hardcoded). Diagnóstico: `reports/post-mortem/2026-07-12-sessao-logoterapia.md`.
 - [~] **Taxa de diferimento da `/critica`** — era 92% (110 de 120 páginas viravam rascunho + item no §11). Conserto aplicado em 2026-07-14: o eixo 4 saiu da crítica e virou lint, e o prompt deixou de ter "na dúvida, difira". **Falta medir:** rodar um lote pequeno e comparar. Classificar os itens "sem eixo" do §11 (formato antigo `cit/edit/tag`) é pré-requisito para a comparação valer.
 - [ ] **Tirar do prompt da `/critica` o resíduo determinístico do eixo 3** — Fontes, frontmatter, formato de citação, nomes canônicos e terminologia já são lint. Auditar o que o agente ainda deriva disso e cortar do prompt; sobra para a LLM só tom e enquadramento.
