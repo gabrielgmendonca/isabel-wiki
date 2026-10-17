@@ -1,0 +1,1613 @@
+{
+ "meta": {
+  "seedPath": "wiki/conceitos/leis-morais/lei-de-destruicao.md",
+  "foco": "Destruição é Lei da Natureza, portanto Lei de Deus; o que chamamos destruição é transformação (q. 728). A destruição material é necessária ao progresso, mas o excesso, o abuso e a crueldade violam a Lei de Deus. Público INICIANTE, grupo pequeno: prever 2-3 interações breves com a plateia. Slides só como guia pessoal do palestrante (não projetados), SEM figuras. Caso central: flagelo destruidor explicado pela Espiritualidade em obra de Chico Xavier (candidato: Irmão X, Cartas e Crônicas, cap. 6, incêndio do circo de Niterói 1961 <-> Lião 177; secundário: Ação e Reação cap. 18). Tratar sem fatalismo nem culpabilização das vítimas (q. 738a, 741; Druso recusa o medo). EVITAR polêmicas sobre guerras (q. 742-745 no máximo uma menção breve e serena, ou omitir). NÃO tratar do duelo (q. 757-759). Pena de morte opcional/breve.",
+  "tema": "tema/moral",
+  "data": "2026-10-18",
+  "casa": "C. E. Seareiros da Luz",
+  "publico": "iniciantes",
+  "modo": "rapido",
+  "verifyDepth": 1,
+  "imagens": "off",
+  "agentes": 12,
+  "modelo_barato": "sonnet fora de núcleo/arcos/júri/síntese"
+ },
+ "detalhe": {
+  "nucleo": {
+   "lente": "Núcleo Jesus → Pentateuco. Obra-base: LE, 3ª parte, cap. VI (q. 728–765), com Gênese cap. III itens 20–24 e cap. XVIII itens 33–34 como desenvolvimento de Kardec. Para o foco, o recorte central é q. 728–741 (destruição como transformação, limite da necessidade, flagelos) + q. 752/754/756 (crueldade como violação e senso moral latente). Cross-refs: LE q. 853/859 (fatalidade só do instante da morte — contra o fatalismo), ESE cap. V itens 4, 6 e 9 (causas atuais/anteriores; nem toda prova é expiação — contra a culpabilização das vítimas), ESE cap. XXV item 2 (progresso pelo trabalho/ciência, eco do comentário à q. 741), LE q. 886 (caridade, motor da resposta aos flagelos). Guerras (q. 742) só como menção de passagem; duelo (q. 757–759) omitido; pena de morte (q. 760–761) opcional.",
+   "ancora_jesus": "Âncora principal: Lc 13:1-5 (ACF) — sobre os galileus mortos por Pilatos e os dezoito “sobre os quais caiu a torre de Siloé”, Jesus pergunta: “cuidais que foram mais culpados do que todos quantos homens habitam em Jerusalém? Não, vos digo; antes, se não vos arrependerdes, todos de igual modo perecereis.” É o próprio Cristo diante de uma tragédia coletiva: recusa culpar as vítimas e converte o fato em convite à reforma íntima de quem fica — exatamente o equilíbrio do foco (q. 738a/b: o general cuida dos soldados, não dos uniformes; ESE cap. V, item 9: “nem sempre a prova é uma expiação”; q. 741: o homem previne o que pode). Âncora da tese “destruição é transformação”: Jo 12:24 — “se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto” (lido à luz da q. 728 e de Gênese III, 21: o que morre é o envoltório). Âncora consoladora contra o medo: Mt 10:28-31 — “não temais os que matam o corpo e não podem matar a alma […] nenhum deles [passarinho] cairá em terra sem a vontade de vosso Pai […] Não temais, pois” (Gênese XVIII, 33: os flagelos “apenas destroem corpos, não atingem o Espírito”; Druso recusando espalhar temor). Sugestão de arco: abrir com Jo 12:24, usar Lc 13:1-5 como chave do caso Niterói/Lião, fechar com Mt 10:31.",
+   "achados": [
+    {
+     "fonte": "Lc 13:1-5",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Jesus diante de tragédias coletivas (massacre e queda da torre) nega a culpa especial das vítimas e chama todos ao arrependimento — trava contra culpabilização no caso central.",
+     "trecho": "“E aqueles dezoito, sobre os quais caiu a torre de Siloé e os matou, cuidais que foram mais culpados do que todos quantos homens habitam em Jerusalém? Não, vos digo; antes, se não vos arrependerdes, todos de igual modo perecereis.” (Lc 13:4-5, ACF)",
+     "citavel": true
+    },
+    {
+     "fonte": "Jo 12:24",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Imagem evangélica da destruição-transformação: o grão que morre dá fruto (q. 728).",
+     "trecho": "“se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto.” (Jo 12:24, ACF)",
+     "citavel": true
+    },
+    {
+     "fonte": "Mt 10:28-31",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Fecho consolador: a destruição atinge o corpo, não a alma; Providência até no passarinho; “Não temais”.",
+     "trecho": "“E não temais os que matam o corpo e não podem matar a alma […] nenhum deles cairá em terra sem a vontade de vosso Pai. […] Não temais, pois; mais valeis vós do que muitos passarinhos.” (Mt 10:28-31, ACF). Mt 10:28 é transcrito no ESE, cap. XXIV (linha 5432 do raw).",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 728",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Tese central: destruição é lei da natureza e não passa de transformação.",
+     "trecho": "“Preciso é que tudo se destrua para renascer e se regenerar; porque, o que chamais destruição não passa de uma transformação, que tem por fim a renovação e melhoria dos seres vivos.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 728a",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Instinto de destruição é providencial; só o envoltório é destruído; o princípio inteligente é indestrutível.",
+     "trecho": "“As criaturas são instrumentos de que Deus se serve para chegar aos fins que objetiva. […] Sempre, porém, é apenas esse envoltório que é destruído; e ele é simples acessório, não a parte essencial do ser vivo. A parte essencial é o princípio inteligente, que não se pode destruir e se elabora nas metamorfoses diversas por que passa.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 729–731",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Destruição e conservação andam juntas: a vida é preservada para não ser interrompida antes do tempo — afasta o desapreço pela vida.",
+     "trecho": "q. 729: “A fim de que a destruição não se dê antes do tempo. Toda destruição antecipada obsta ao desenvolvimento do princípio inteligente.” q. 730: “o homem deve procurar prolongar a vida para cumprir a sua tarefa.” q. 731: “É o remédio ao lado do mal.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 732–733",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Lei de transição: a necessidade de destruir diminui com o progresso moral — esperança.",
+     "trecho": "q. 733: “Essa necessidade se enfraquece no homem, à medida que o Espírito sobrepuja a matéria. Assim é que, como podeis observar, o horror à destruição cresce com o desenvolvimento intelectual e moral.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 734–735",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "O limite é a necessidade; o excesso viola a Lei de Deus — segundo pilar do foco.",
+     "trecho": "q. 734: “Tal direito se acha regulado pela necessidade, que ele tem, de prover ao seu sustento e à sua segurança. O abuso jamais constituiu direito.” q. 735: “Toda destruição que excede os limites da necessidade é uma violação da lei de Deus. […] o homem, dotado de livre arbítrio, destrói sem necessidade. Terá que prestar contas do abuso da liberdade que lhe foi concedida”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 737–738",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Finalidade dos flagelos: acelerar o progresso; Deus usa outros meios todos os dias, que o homem desaproveita.",
+     "trecho": "q. 737: “Para fazê-la progredir mais depressa. […] para que se realize em alguns anos o que teria exigido muitos séculos.” q. 738: “Sim, e os emprega todos os dias, pois que deu a cada um os meios de progredir pelo conhecimento do bem e do mal. O homem, porém, não se aproveita desses meios.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 738a–738b (com comentário)",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Resposta à objeção “morrem bons e maus”: imagem do general e dos uniformes; compensação às vítimas — base para não culpabilizar.",
+     "trecho": "738a: “o espetáculo é semelhante ao de um exército cujos soldados, durante a guerra, ficassem com seus uniformes estragados, rotos, ou perdidos. O general se preocupa mais com seus soldados do que com os uniformes deles.” 738b: “Em outra vida, essas vítimas acharão ampla compensação aos seus sofrimentos, se souberem suportá-los sem murmurar.” Comentário: “A única diferença, em caso de flagelo, é que maior número parte ao mesmo tempo.” / “esses tão terríveis flagelos não nos pareceriam mais do que passageiras tempestades no destino do mundo.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 739–740",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Flagelos como provas morais: ocasião de abnegação e amor ao próximo — ponte para a aplicação prática/interação com a plateia.",
+     "trecho": "q. 740: “Os flagelos são provas que dão ao homem ocasião de exercitar a sua inteligência, de demonstrar sua paciência e resignação ante a vontade de Deus, e que lhe oferecem ensejo de manifestar seus sentimentos de abnegação, de desinteresse e de amor ao próximo, se não estiver dominado pelo egoísmo.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 741 (com comentário)",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Antifatalismo: muitos flagelos vêm da imprevidência e podem ser prevenidos; ciência + caridade. Relevante para Niterói (incêndio de lona — prevenção).",
+     "trecho": "“Muitos flagelos resultam da imprevidência do homem. À medida que adquire conhecimentos e experiência, ele os vai podendo conjurar, isto é, prevenir, se lhes souber pesquisar as causas. […] Esses mesmos males, entretanto, ele muitas vezes os agrava pela sua negligência.” Comentário: “Que não fará, portanto, o homem pelo seu bem-estar material, quando […] aos cuidados da sua conservação pessoal souber aliar o sentimento de verdadeira caridade para com os seus semelhantes?”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 752",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Crueldade: a destruição no que tem de pior, jamais necessária — terceiro pilar do foco; liga-se à multidão de Lião “ávida de crueldade”.",
+     "trecho": "“É o instinto de destruição no que tem de pior, porquanto, se, algumas vezes, a destruição constitui uma necessidade, com a crueldade jamais se dá o mesmo. Ela resulta sempre de uma natureza má.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 754 e 756",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Esperança para os cruéis: senso moral latente; renascem com mais experiência — explica o reencontro de Lião em Niterói sem condenação eterna.",
+     "trecho": "q. 754: “o senso moral existe, como princípio, em todos os homens. É esse senso moral que dos seres cruéis fará mais tarde seres bons e humanos. Ele, pois, existe no selvagem, mas como o princípio do perfume no gérmen da flor que ainda não desabrochou.” q. 756: “desaparecerão para renascer sob outros envoltórios. Como então terão mais experiência, compreenderão melhor o bem e o mal.”",
+     "citavel": true
+    },
+    {
+     "fonte": "Gênese, cap. III, itens 20–24",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Kardec responde por que um Deus bom fez seres que se destroem: a vida verdadeira está no Espírito; troca de veste; luta que passa de sangrenta a intelectual.",
+     "trecho": "item 21: “A verdadeira vida, tanto do animal como do homem, não está no invólucro corporal, do mesmo que não está no vestuário. […] É precisamente como se um homem mudasse cem vezes no ano as suas vestes. Não deixaria por isso de ser homem.” item 23: “que foi o que o mais forte ou o mais destro tirou ao mais fraco? A veste de carne, nada mais”. item 24: “O homem ganha horror ao sangue. […] a luta, de sangrenta e brutal que era, se torna puramente intelectual. O homem luta contra as dificuldades, não mais contra os seus semelhantes.”",
+     "citavel": true
+    },
+    {
+     "fonte": "Gênese, cap. XVIII, itens 33–34",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Flagelos só destroem corpos e aceleram o progresso coletivo; imagem das folhas de outono — boa imagem para slide-guia sem figura.",
+     "trecho": "item 33: “Os flagelos destruidores apenas destroem corpos, não atingem o Espírito; ativam o movimento de vaivém entre o mundo corporal e o mundo espiritual […] às grandes crises sociais se seguiu uma era de progresso.” item 34: “São as folhas que caem no outono e às quais sucedem outras folhas cheias de vida”.",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 853 / 853a / 859",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Antifatalismo: só o instante da morte é fatal; nem tudo está escrito — impede ler o caso Niterói como destino cego.",
+     "trecho": "q. 853: “Fatal, no verdadeiro sentido da palavra, só o instante da morte o é.” q. 859a: “Não creias, entretanto, que tudo o que sucede esteja escrito, como costumam dizer. […] Só as grandes dores, os fatos importantes e capazes de influir no moral, Deus os prevê, porque são úteis à tua depuração e à tua instrução.”",
+     "citavel": true
+    },
+    {
+     "fonte": "ESE, cap. V, itens 4, 6 e 9",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Causas atuais (imprevidência) e anteriores das aflições; e a trava decisiva: nem toda prova é expiação — evita culpar as vítimas de Niterói.",
+     "trecho": "item 4: “Quantos são vítimas de sua imprevidência, de seu orgulho e de sua ambição!” item 6: “os acidentes que nenhuma previsão poderia impedir; […] os flagelos naturais”. item 9: “Não há crer, no entanto, que todo sofrimento suportado neste mundo denote a existência de uma determinada falta. Muitas vezes são simples provas buscadas pelo Espírito para concluir a sua depuração e ativar o seu progresso. Assim, a expiação serve sempre de prova, mas nem sempre a prova é uma expiação.”",
+     "citavel": true
+    },
+    {
+     "fonte": "ESE, cap. XXV, item 2",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "“Ajuda-te, que o céu te ajudará”: o progresso pela ciência e pelo trabalho — fundamenta a prevenção dos flagelos (q. 741).",
+     "trecho": "“Ajuda-te a ti mesmo, que o céu te ajudará. É o princípio da lei do trabalho e, por conseguinte, da lei do progresso”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 886",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Caridade como Jesus a entendia — a resposta prática do espírita diante da tragédia (socorro, indulgência, sem julgamento).",
+     "trecho": "“Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 742",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Única menção serena possível às guerras, se houver: causa moral, diminui com o progresso.",
+     "trecho": "“Predominância da natureza animal sobre a natureza espiritual e transbordamento das paixões. […] À medida que o homem progride, menos frequente se torna a guerra, porque ele lhe evita as causas.”",
+     "citavel": true
+    },
+    {
+     "fonte": "LE, q. 760–761",
+     "nivel": "jesus-pentateuco",
+     "relevancia_foco": "Pena de morte (opcional/breve): abolição futura; porta do arrependimento.",
+     "trecho": "q. 760: “Incontestavelmente desaparecerá e a sua supressão assinalará um progresso da humanidade.” q. 761: “Há outros meios de ele se preservar do perigo, que não matando. Ademais, é preciso abrir, e não fechar, ao criminoso a porta do arrependimento.”",
+     "citavel": true
+    },
+    {
+     "fonte": "Irmão X / Chico Xavier, Cartas e Crônicas, cap. 6",
+     "nivel": "consagrado",
+     "relevancia_foco": "Caso central: crueldade coletiva em Lião (177) e reencontro expiatório no circo de Niterói (17/12/1961) — ilustra q. 752 → q. 756 → q. 737/738.",
+     "trecho": "Lião, 177: mil mulheres e crianças cristãs queimadas na arena; “mais de mil pessoas, ávidas de crueldade, vasculharam residências humildes”. “Quase dezoito séculos passaram sobre o tenebroso acontecimento… Entretanto, a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis, que, em diversas posições de idade física, se reuniram de novo para dolorosa expiação, a 17 de dezembro de 1961, na cidade brasileira de Niterói, em comovedora tragédia num circo.” (raw/mediuns/chico-xavier/irmao-x/cartas-e-cronicas.md, cap. 6, vers. 19–20; Autor espiritual: Irmão X conforme frontmatter)",
+     "citavel": true
+    }
+   ],
+   "citacoes_pentateuco": [
+    {
+     "sigla": "LE",
+     "ref": "q. 728",
+     "afirmacao": "Destruição é lei da natureza; o que chamamos destruição é transformação para renovação e melhoria dos seres."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 728a",
+     "afirmacao": "Só o envoltório é destruído; o princípio inteligente é indestrutível; duplo fim da destruição recíproca."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 729",
+     "afirmacao": "A natureza cerca os seres de meios de conservação para que a destruição não se dê antes do tempo."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 730",
+     "afirmacao": "O homem deve prolongar a vida para cumprir sua tarefa; o instinto de conservação o sustenta nas provas."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 731",
+     "afirmacao": "Os agentes de destruição ao lado dos de conservação são o remédio ao lado do mal."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 732",
+     "afirmacao": "A necessidade de destruição é proporcional à materialidade dos mundos e cessa nos depurados."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 733",
+     "afirmacao": "O horror à destruição cresce com o desenvolvimento intelectual e moral: lei de transição."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 734",
+     "afirmacao": "O direito de destruir é regulado pela necessidade; o abuso jamais constituiu direito."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 735",
+     "afirmacao": "Toda destruição que excede os limites da necessidade é violação da lei de Deus; o homem prestará contas do abuso."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 737",
+     "afirmacao": "Os flagelos fazem a humanidade progredir mais depressa."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 738",
+     "afirmacao": "Deus emprega todos os dias outros meios de progresso, que o homem desaproveita."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 738a",
+     "afirmacao": "Nos flagelos, o general cuida dos soldados (Espíritos), não dos uniformes (corpos) — resposta à morte conjunta de bons e maus."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 738b",
+     "afirmacao": "As vítimas acham compensação em outra vida; no flagelo apenas maior número parte ao mesmo tempo."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 739",
+     "afirmacao": "Flagelos têm utilidade física, às vezes só sentida pelas gerações vindouras."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 740",
+     "afirmacao": "Flagelos são provas morais que dão ensejo à abnegação, ao desinteresse e ao amor ao próximo."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 741",
+     "afirmacao": "Muitos flagelos resultam da imprevidência humana e podem ser prevenidos; ciência aliada à caridade."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 742",
+     "afirmacao": "(Menção breve) A guerra nasce da predominância da natureza animal e diminui com o progresso."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 752",
+     "afirmacao": "A crueldade é o instinto de destruição no que tem de pior e jamais é necessidade."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 754",
+     "afirmacao": "O senso moral existe em todos, latente nos cruéis, e deles fará seres bons."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 756",
+     "afirmacao": "Os malfazejos renascem sob outros envoltórios com mais experiência — reencarnação, não extermínio."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 760",
+     "afirmacao": "(Opcional) A pena de morte desaparecerá e sua supressão marcará progresso."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 761",
+     "afirmacao": "(Opcional) Há outros meios de proteção; é preciso abrir ao criminoso a porta do arrependimento."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 853",
+     "afirmacao": "Fatal, no sentido verdadeiro, só o instante da morte."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 859",
+     "afirmacao": "Nem tudo o que sucede está escrito; só as grandes dores úteis à depuração Deus prevê."
+    },
+    {
+     "sigla": "LE",
+     "ref": "q. 886",
+     "afirmacao": "Caridade segundo Jesus: benevolência, indulgência, perdão — postura diante das vítimas e dos responsáveis."
+    },
+    {
+     "sigla": "Gênese",
+     "ref": "cap. III, item 20",
+     "afirmacao": "A destruição recíproca parece contrária à bondade de Deus só para quem restringe a visão à matéria e à vida presente."
+    },
+    {
+     "sigla": "Gênese",
+     "ref": "cap. III, item 21",
+     "afirmacao": "A verdadeira vida está no princípio inteligente, não no invólucro; trocar de corpo é como trocar de vestes."
+    },
+    {
+     "sigla": "Gênese",
+     "ref": "cap. III, item 22",
+     "afirmacao": "Utilidade física: é o corpo que se nutre do corpo, sem que o Espírito se aniquile."
+    },
+    {
+     "sigla": "Gênese",
+     "ref": "cap. III, item 23",
+     "afirmacao": "Utilidade moral: a luta desenvolve o Espírito; o mais forte só tira ao mais fraco a veste de carne."
+    },
+    {
+     "sigla": "Gênese",
+     "ref": "cap. III, item 24",
+     "afirmacao": "Com o senso moral, a necessidade de destruir diminui; o homem ganha horror ao sangue e a luta se torna intelectual."
+    },
+    {
+     "sigla": "Gênese",
+     "ref": "cap. XVIII, item 33",
+     "afirmacao": "Os flagelos apenas destroem corpos, não atingem o Espírito; às grandes crises segue-se uma era de progresso."
+    },
+    {
+     "sigla": "Gênese",
+     "ref": "cap. XVIII, item 34",
+     "afirmacao": "As causas de destruição são como folhas que caem no outono para renascerem mais vivazes."
+    },
+    {
+     "sigla": "ESE",
+     "ref": "cap. V, item 4",
+     "afirmacao": "Muitas aflições têm causa na vida presente: imprevidência, orgulho, ambição."
+    },
+    {
+     "sigla": "ESE",
+     "ref": "cap. V, item 6",
+     "afirmacao": "Há males, como acidentes imprevisíveis e flagelos naturais, cuja causa não está na vida atual."
+    },
+    {
+     "sigla": "ESE",
+     "ref": "cap. V, item 9",
+     "afirmacao": "Nem todo sofrimento denota falta: a expiação serve sempre de prova, mas nem sempre a prova é expiação — não culpabilizar as vítimas."
+    },
+    {
+     "sigla": "ESE",
+     "ref": "cap. XXV, item 2",
+     "afirmacao": "“Ajuda-te, que o céu te ajudará”: lei do trabalho e do progresso, base da prevenção dos flagelos."
+    }
+   ],
+   "notas": "Verificação: todos os loci de citacoes_pentateuco foram conferidos com scripts/cite.py nesta sessão (2 lotes; todos resolvidos sem erro). Passagens evangélicas conferidas no raw/biblia-acf (Lc 13:1-5, Jo 12:24, Mt 10:28-31). Separação foco/periferia: núcleo do foco = q. 728–741 + 752/754/756 + Gênese III 20–24 e XVIII 33–34; travas antifatalismo/anticulpabilização = Lc 13:1-5, q. 738a/b, 741, 853/859, ESE V item 9; periferia = q. 742 (menção serena, se tanto), q. 760–761 (opcional). Excluídos por instrução do foco: q. 743–751 (guerra/assassínio — omitidos), q. 757–759 (duelo), ESE cap. XII e XXIII. ALERTA para o painel: o texto do Irmão X diz que “a justiça da Lei […] reaproximou todos os responsáveis” para “dolorosa expiação” — lido sem cuidado, culpabiliza as vítimas de Niterói (muitas crianças). Sugestão: apresentar como leitura de um autor espiritual (nível 3) sobre aquele caso específico, NÃO como regra para toda tragédia; emoldurar com Lc 13:4-5 (Jesus nega culpa maior das vítimas de Siloé), ESE V item 9 (nem toda prova é expiação), q. 741 (a prevenção era possível — incêndio de lona; a imprevidência humana também é causa) e q. 754/756 (os cruéis de Lião voltaram para progredir, não para serem punidos eternamente). O caso conecta crueldade (q. 752) → reencarnação (q. 756) → flagelo como acelerador do progresso (q. 737) → misericórdia (q. 738b, compensação). Secundário Ação e Reação cap. 18 (Druso): reforça “a morte é diferente para cada um” e a recusa de espalhar temor — já na semente/pré-busca, não re-buscado. Interações com a plateia sugeridas: (1) após Jo 12:24 — “o que morre quando uma folha cai? O que continua?”; (2) após q. 734–735 — “onde termina a necessidade e começa o abuso no nosso dia a dia?”; (3) após o caso — “diante de uma tragédia, qual a primeira atitude do espírita: julgar ou socorrer?” (q. 740, 886). Não consultado: C&I (nenhum locus de flagelo coletivo levantado nesta lente) e OPE/RE — ficam para outras varreduras."
+  },
+  "lentes": [
+   {
+    "lente": "Núcleo Jesus → Pentateuco. Obra-base: LE, 3ª parte, cap. VI (q. 728–765), com Gênese cap. III itens 20–24 e cap. XVIII itens 33–34 como desenvolvimento de Kardec. Para o foco, o recorte central é q. 728–741 (destruição como transformação, limite da necessidade, flagelos) + q. 752/754/756 (crueldade como violação e senso moral latente). Cross-refs: LE q. 853/859 (fatalidade só do instante da morte — contra o fatalismo), ESE cap. V itens 4, 6 e 9 (causas atuais/anteriores; nem toda prova é expiação — contra a culpabilização das vítimas), ESE cap. XXV item 2 (progresso pelo trabalho/ciência, eco do comentário à q. 741), LE q. 886 (caridade, motor da resposta aos flagelos). Guerras (q. 742) só como menção de passagem; duelo (q. 757–759) omitido; pena de morte (q. 760–761) opcional.",
+    "ancora_jesus": "Âncora principal: Lc 13:1-5 (ACF) — sobre os galileus mortos por Pilatos e os dezoito “sobre os quais caiu a torre de Siloé”, Jesus pergunta: “cuidais que foram mais culpados do que todos quantos homens habitam em Jerusalém? Não, vos digo; antes, se não vos arrependerdes, todos de igual modo perecereis.” É o próprio Cristo diante de uma tragédia coletiva: recusa culpar as vítimas e converte o fato em convite à reforma íntima de quem fica — exatamente o equilíbrio do foco (q. 738a/b: o general cuida dos soldados, não dos uniformes; ESE cap. V, item 9: “nem sempre a prova é uma expiação”; q. 741: o homem previne o que pode). Âncora da tese “destruição é transformação”: Jo 12:24 — “se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto” (lido à luz da q. 728 e de Gênese III, 21: o que morre é o envoltório). Âncora consoladora contra o medo: Mt 10:28-31 — “não temais os que matam o corpo e não podem matar a alma […] nenhum deles [passarinho] cairá em terra sem a vontade de vosso Pai […] Não temais, pois” (Gênese XVIII, 33: os flagelos “apenas destroem corpos, não atingem o Espírito”; Druso recusando espalhar temor). Sugestão de arco: abrir com Jo 12:24, usar Lc 13:1-5 como chave do caso Niterói/Lião, fechar com Mt 10:31.",
+    "achados": [
+     {
+      "fonte": "Lc 13:1-5",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Jesus diante de tragédias coletivas (massacre e queda da torre) nega a culpa especial das vítimas e chama todos ao arrependimento — trava contra culpabilização no caso central.",
+      "trecho": "“E aqueles dezoito, sobre os quais caiu a torre de Siloé e os matou, cuidais que foram mais culpados do que todos quantos homens habitam em Jerusalém? Não, vos digo; antes, se não vos arrependerdes, todos de igual modo perecereis.” (Lc 13:4-5, ACF)",
+      "citavel": true
+     },
+     {
+      "fonte": "Jo 12:24",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Imagem evangélica da destruição-transformação: o grão que morre dá fruto (q. 728).",
+      "trecho": "“se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto.” (Jo 12:24, ACF)",
+      "citavel": true
+     },
+     {
+      "fonte": "Mt 10:28-31",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Fecho consolador: a destruição atinge o corpo, não a alma; Providência até no passarinho; “Não temais”.",
+      "trecho": "“E não temais os que matam o corpo e não podem matar a alma […] nenhum deles cairá em terra sem a vontade de vosso Pai. […] Não temais, pois; mais valeis vós do que muitos passarinhos.” (Mt 10:28-31, ACF). Mt 10:28 é transcrito no ESE, cap. XXIV (linha 5432 do raw).",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 728",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Tese central: destruição é lei da natureza e não passa de transformação.",
+      "trecho": "“Preciso é que tudo se destrua para renascer e se regenerar; porque, o que chamais destruição não passa de uma transformação, que tem por fim a renovação e melhoria dos seres vivos.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 728a",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Instinto de destruição é providencial; só o envoltório é destruído; o princípio inteligente é indestrutível.",
+      "trecho": "“As criaturas são instrumentos de que Deus se serve para chegar aos fins que objetiva. […] Sempre, porém, é apenas esse envoltório que é destruído; e ele é simples acessório, não a parte essencial do ser vivo. A parte essencial é o princípio inteligente, que não se pode destruir e se elabora nas metamorfoses diversas por que passa.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 729–731",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Destruição e conservação andam juntas: a vida é preservada para não ser interrompida antes do tempo — afasta o desapreço pela vida.",
+      "trecho": "q. 729: “A fim de que a destruição não se dê antes do tempo. Toda destruição antecipada obsta ao desenvolvimento do princípio inteligente.” q. 730: “o homem deve procurar prolongar a vida para cumprir a sua tarefa.” q. 731: “É o remédio ao lado do mal.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 732–733",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Lei de transição: a necessidade de destruir diminui com o progresso moral — esperança.",
+      "trecho": "q. 733: “Essa necessidade se enfraquece no homem, à medida que o Espírito sobrepuja a matéria. Assim é que, como podeis observar, o horror à destruição cresce com o desenvolvimento intelectual e moral.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 734–735",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "O limite é a necessidade; o excesso viola a Lei de Deus — segundo pilar do foco.",
+      "trecho": "q. 734: “Tal direito se acha regulado pela necessidade, que ele tem, de prover ao seu sustento e à sua segurança. O abuso jamais constituiu direito.” q. 735: “Toda destruição que excede os limites da necessidade é uma violação da lei de Deus. […] o homem, dotado de livre arbítrio, destrói sem necessidade. Terá que prestar contas do abuso da liberdade que lhe foi concedida”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 737–738",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Finalidade dos flagelos: acelerar o progresso; Deus usa outros meios todos os dias, que o homem desaproveita.",
+      "trecho": "q. 737: “Para fazê-la progredir mais depressa. […] para que se realize em alguns anos o que teria exigido muitos séculos.” q. 738: “Sim, e os emprega todos os dias, pois que deu a cada um os meios de progredir pelo conhecimento do bem e do mal. O homem, porém, não se aproveita desses meios.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 738a–738b (com comentário)",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Resposta à objeção “morrem bons e maus”: imagem do general e dos uniformes; compensação às vítimas — base para não culpabilizar.",
+      "trecho": "738a: “o espetáculo é semelhante ao de um exército cujos soldados, durante a guerra, ficassem com seus uniformes estragados, rotos, ou perdidos. O general se preocupa mais com seus soldados do que com os uniformes deles.” 738b: “Em outra vida, essas vítimas acharão ampla compensação aos seus sofrimentos, se souberem suportá-los sem murmurar.” Comentário: “A única diferença, em caso de flagelo, é que maior número parte ao mesmo tempo.” / “esses tão terríveis flagelos não nos pareceriam mais do que passageiras tempestades no destino do mundo.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 739–740",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Flagelos como provas morais: ocasião de abnegação e amor ao próximo — ponte para a aplicação prática/interação com a plateia.",
+      "trecho": "q. 740: “Os flagelos são provas que dão ao homem ocasião de exercitar a sua inteligência, de demonstrar sua paciência e resignação ante a vontade de Deus, e que lhe oferecem ensejo de manifestar seus sentimentos de abnegação, de desinteresse e de amor ao próximo, se não estiver dominado pelo egoísmo.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 741 (com comentário)",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Antifatalismo: muitos flagelos vêm da imprevidência e podem ser prevenidos; ciência + caridade. Relevante para Niterói (incêndio de lona — prevenção).",
+      "trecho": "“Muitos flagelos resultam da imprevidência do homem. À medida que adquire conhecimentos e experiência, ele os vai podendo conjurar, isto é, prevenir, se lhes souber pesquisar as causas. […] Esses mesmos males, entretanto, ele muitas vezes os agrava pela sua negligência.” Comentário: “Que não fará, portanto, o homem pelo seu bem-estar material, quando […] aos cuidados da sua conservação pessoal souber aliar o sentimento de verdadeira caridade para com os seus semelhantes?”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 752",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Crueldade: a destruição no que tem de pior, jamais necessária — terceiro pilar do foco; liga-se à multidão de Lião “ávida de crueldade”.",
+      "trecho": "“É o instinto de destruição no que tem de pior, porquanto, se, algumas vezes, a destruição constitui uma necessidade, com a crueldade jamais se dá o mesmo. Ela resulta sempre de uma natureza má.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 754 e 756",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Esperança para os cruéis: senso moral latente; renascem com mais experiência — explica o reencontro de Lião em Niterói sem condenação eterna.",
+      "trecho": "q. 754: “o senso moral existe, como princípio, em todos os homens. É esse senso moral que dos seres cruéis fará mais tarde seres bons e humanos. Ele, pois, existe no selvagem, mas como o princípio do perfume no gérmen da flor que ainda não desabrochou.” q. 756: “desaparecerão para renascer sob outros envoltórios. Como então terão mais experiência, compreenderão melhor o bem e o mal.”",
+      "citavel": true
+     },
+     {
+      "fonte": "Gênese, cap. III, itens 20–24",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Kardec responde por que um Deus bom fez seres que se destroem: a vida verdadeira está no Espírito; troca de veste; luta que passa de sangrenta a intelectual.",
+      "trecho": "item 21: “A verdadeira vida, tanto do animal como do homem, não está no invólucro corporal, do mesmo que não está no vestuário. […] É precisamente como se um homem mudasse cem vezes no ano as suas vestes. Não deixaria por isso de ser homem.” item 23: “que foi o que o mais forte ou o mais destro tirou ao mais fraco? A veste de carne, nada mais”. item 24: “O homem ganha horror ao sangue. […] a luta, de sangrenta e brutal que era, se torna puramente intelectual. O homem luta contra as dificuldades, não mais contra os seus semelhantes.”",
+      "citavel": true
+     },
+     {
+      "fonte": "Gênese, cap. XVIII, itens 33–34",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Flagelos só destroem corpos e aceleram o progresso coletivo; imagem das folhas de outono — boa imagem para slide-guia sem figura.",
+      "trecho": "item 33: “Os flagelos destruidores apenas destroem corpos, não atingem o Espírito; ativam o movimento de vaivém entre o mundo corporal e o mundo espiritual […] às grandes crises sociais se seguiu uma era de progresso.” item 34: “São as folhas que caem no outono e às quais sucedem outras folhas cheias de vida”.",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 853 / 853a / 859",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Antifatalismo: só o instante da morte é fatal; nem tudo está escrito — impede ler o caso Niterói como destino cego.",
+      "trecho": "q. 853: “Fatal, no verdadeiro sentido da palavra, só o instante da morte o é.” q. 859a: “Não creias, entretanto, que tudo o que sucede esteja escrito, como costumam dizer. […] Só as grandes dores, os fatos importantes e capazes de influir no moral, Deus os prevê, porque são úteis à tua depuração e à tua instrução.”",
+      "citavel": true
+     },
+     {
+      "fonte": "ESE, cap. V, itens 4, 6 e 9",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Causas atuais (imprevidência) e anteriores das aflições; e a trava decisiva: nem toda prova é expiação — evita culpar as vítimas de Niterói.",
+      "trecho": "item 4: “Quantos são vítimas de sua imprevidência, de seu orgulho e de sua ambição!” item 6: “os acidentes que nenhuma previsão poderia impedir; […] os flagelos naturais”. item 9: “Não há crer, no entanto, que todo sofrimento suportado neste mundo denote a existência de uma determinada falta. Muitas vezes são simples provas buscadas pelo Espírito para concluir a sua depuração e ativar o seu progresso. Assim, a expiação serve sempre de prova, mas nem sempre a prova é uma expiação.”",
+      "citavel": true
+     },
+     {
+      "fonte": "ESE, cap. XXV, item 2",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "“Ajuda-te, que o céu te ajudará”: o progresso pela ciência e pelo trabalho — fundamenta a prevenção dos flagelos (q. 741).",
+      "trecho": "“Ajuda-te a ti mesmo, que o céu te ajudará. É o princípio da lei do trabalho e, por conseguinte, da lei do progresso”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 886",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Caridade como Jesus a entendia — a resposta prática do espírita diante da tragédia (socorro, indulgência, sem julgamento).",
+      "trecho": "“Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 742",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Única menção serena possível às guerras, se houver: causa moral, diminui com o progresso.",
+      "trecho": "“Predominância da natureza animal sobre a natureza espiritual e transbordamento das paixões. […] À medida que o homem progride, menos frequente se torna a guerra, porque ele lhe evita as causas.”",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 760–761",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Pena de morte (opcional/breve): abolição futura; porta do arrependimento.",
+      "trecho": "q. 760: “Incontestavelmente desaparecerá e a sua supressão assinalará um progresso da humanidade.” q. 761: “Há outros meios de ele se preservar do perigo, que não matando. Ademais, é preciso abrir, e não fechar, ao criminoso a porta do arrependimento.”",
+      "citavel": true
+     },
+     {
+      "fonte": "Irmão X / Chico Xavier, Cartas e Crônicas, cap. 6",
+      "nivel": "consagrado",
+      "relevancia_foco": "Caso central: crueldade coletiva em Lião (177) e reencontro expiatório no circo de Niterói (17/12/1961) — ilustra q. 752 → q. 756 → q. 737/738.",
+      "trecho": "Lião, 177: mil mulheres e crianças cristãs queimadas na arena; “mais de mil pessoas, ávidas de crueldade, vasculharam residências humildes”. “Quase dezoito séculos passaram sobre o tenebroso acontecimento… Entretanto, a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis, que, em diversas posições de idade física, se reuniram de novo para dolorosa expiação, a 17 de dezembro de 1961, na cidade brasileira de Niterói, em comovedora tragédia num circo.” (raw/mediuns/chico-xavier/irmao-x/cartas-e-cronicas.md, cap. 6, vers. 19–20; Autor espiritual: Irmão X conforme frontmatter)",
+      "citavel": true
+     }
+    ],
+    "citacoes_pentateuco": [
+     {
+      "sigla": "LE",
+      "ref": "q. 728",
+      "afirmacao": "Destruição é lei da natureza; o que chamamos destruição é transformação para renovação e melhoria dos seres."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 728a",
+      "afirmacao": "Só o envoltório é destruído; o princípio inteligente é indestrutível; duplo fim da destruição recíproca."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 729",
+      "afirmacao": "A natureza cerca os seres de meios de conservação para que a destruição não se dê antes do tempo."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 730",
+      "afirmacao": "O homem deve prolongar a vida para cumprir sua tarefa; o instinto de conservação o sustenta nas provas."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 731",
+      "afirmacao": "Os agentes de destruição ao lado dos de conservação são o remédio ao lado do mal."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 732",
+      "afirmacao": "A necessidade de destruição é proporcional à materialidade dos mundos e cessa nos depurados."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 733",
+      "afirmacao": "O horror à destruição cresce com o desenvolvimento intelectual e moral: lei de transição."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 734",
+      "afirmacao": "O direito de destruir é regulado pela necessidade; o abuso jamais constituiu direito."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 735",
+      "afirmacao": "Toda destruição que excede os limites da necessidade é violação da lei de Deus; o homem prestará contas do abuso."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 737",
+      "afirmacao": "Os flagelos fazem a humanidade progredir mais depressa."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 738",
+      "afirmacao": "Deus emprega todos os dias outros meios de progresso, que o homem desaproveita."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 738a",
+      "afirmacao": "Nos flagelos, o general cuida dos soldados (Espíritos), não dos uniformes (corpos) — resposta à morte conjunta de bons e maus."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 738b",
+      "afirmacao": "As vítimas acham compensação em outra vida; no flagelo apenas maior número parte ao mesmo tempo."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 739",
+      "afirmacao": "Flagelos têm utilidade física, às vezes só sentida pelas gerações vindouras."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 740",
+      "afirmacao": "Flagelos são provas morais que dão ensejo à abnegação, ao desinteresse e ao amor ao próximo."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 741",
+      "afirmacao": "Muitos flagelos resultam da imprevidência humana e podem ser prevenidos; ciência aliada à caridade."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 742",
+      "afirmacao": "(Menção breve) A guerra nasce da predominância da natureza animal e diminui com o progresso."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 752",
+      "afirmacao": "A crueldade é o instinto de destruição no que tem de pior e jamais é necessidade."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 754",
+      "afirmacao": "O senso moral existe em todos, latente nos cruéis, e deles fará seres bons."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 756",
+      "afirmacao": "Os malfazejos renascem sob outros envoltórios com mais experiência — reencarnação, não extermínio."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 760",
+      "afirmacao": "(Opcional) A pena de morte desaparecerá e sua supressão marcará progresso."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 761",
+      "afirmacao": "(Opcional) Há outros meios de proteção; é preciso abrir ao criminoso a porta do arrependimento."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 853",
+      "afirmacao": "Fatal, no sentido verdadeiro, só o instante da morte."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 859",
+      "afirmacao": "Nem tudo o que sucede está escrito; só as grandes dores úteis à depuração Deus prevê."
+     },
+     {
+      "sigla": "LE",
+      "ref": "q. 886",
+      "afirmacao": "Caridade segundo Jesus: benevolência, indulgência, perdão — postura diante das vítimas e dos responsáveis."
+     },
+     {
+      "sigla": "Gênese",
+      "ref": "cap. III, item 20",
+      "afirmacao": "A destruição recíproca parece contrária à bondade de Deus só para quem restringe a visão à matéria e à vida presente."
+     },
+     {
+      "sigla": "Gênese",
+      "ref": "cap. III, item 21",
+      "afirmacao": "A verdadeira vida está no princípio inteligente, não no invólucro; trocar de corpo é como trocar de vestes."
+     },
+     {
+      "sigla": "Gênese",
+      "ref": "cap. III, item 22",
+      "afirmacao": "Utilidade física: é o corpo que se nutre do corpo, sem que o Espírito se aniquile."
+     },
+     {
+      "sigla": "Gênese",
+      "ref": "cap. III, item 23",
+      "afirmacao": "Utilidade moral: a luta desenvolve o Espírito; o mais forte só tira ao mais fraco a veste de carne."
+     },
+     {
+      "sigla": "Gênese",
+      "ref": "cap. III, item 24",
+      "afirmacao": "Com o senso moral, a necessidade de destruir diminui; o homem ganha horror ao sangue e a luta se torna intelectual."
+     },
+     {
+      "sigla": "Gênese",
+      "ref": "cap. XVIII, item 33",
+      "afirmacao": "Os flagelos apenas destroem corpos, não atingem o Espírito; às grandes crises segue-se uma era de progresso."
+     },
+     {
+      "sigla": "Gênese",
+      "ref": "cap. XVIII, item 34",
+      "afirmacao": "As causas de destruição são como folhas que caem no outono para renascerem mais vivazes."
+     },
+     {
+      "sigla": "ESE",
+      "ref": "cap. V, item 4",
+      "afirmacao": "Muitas aflições têm causa na vida presente: imprevidência, orgulho, ambição."
+     },
+     {
+      "sigla": "ESE",
+      "ref": "cap. V, item 6",
+      "afirmacao": "Há males, como acidentes imprevisíveis e flagelos naturais, cuja causa não está na vida atual."
+     },
+     {
+      "sigla": "ESE",
+      "ref": "cap. V, item 9",
+      "afirmacao": "Nem todo sofrimento denota falta: a expiação serve sempre de prova, mas nem sempre a prova é expiação — não culpabilizar as vítimas."
+     },
+     {
+      "sigla": "ESE",
+      "ref": "cap. XXV, item 2",
+      "afirmacao": "“Ajuda-te, que o céu te ajudará”: lei do trabalho e do progresso, base da prevenção dos flagelos."
+     }
+    ],
+    "notas": "Verificação: todos os loci de citacoes_pentateuco foram conferidos com scripts/cite.py nesta sessão (2 lotes; todos resolvidos sem erro). Passagens evangélicas conferidas no raw/biblia-acf (Lc 13:1-5, Jo 12:24, Mt 10:28-31). Separação foco/periferia: núcleo do foco = q. 728–741 + 752/754/756 + Gênese III 20–24 e XVIII 33–34; travas antifatalismo/anticulpabilização = Lc 13:1-5, q. 738a/b, 741, 853/859, ESE V item 9; periferia = q. 742 (menção serena, se tanto), q. 760–761 (opcional). Excluídos por instrução do foco: q. 743–751 (guerra/assassínio — omitidos), q. 757–759 (duelo), ESE cap. XII e XXIII. ALERTA para o painel: o texto do Irmão X diz que “a justiça da Lei […] reaproximou todos os responsáveis” para “dolorosa expiação” — lido sem cuidado, culpabiliza as vítimas de Niterói (muitas crianças). Sugestão: apresentar como leitura de um autor espiritual (nível 3) sobre aquele caso específico, NÃO como regra para toda tragédia; emoldurar com Lc 13:4-5 (Jesus nega culpa maior das vítimas de Siloé), ESE V item 9 (nem toda prova é expiação), q. 741 (a prevenção era possível — incêndio de lona; a imprevidência humana também é causa) e q. 754/756 (os cruéis de Lião voltaram para progredir, não para serem punidos eternamente). O caso conecta crueldade (q. 752) → reencarnação (q. 756) → flagelo como acelerador do progresso (q. 737) → misericórdia (q. 738b, compensação). Secundário Ação e Reação cap. 18 (Druso): reforça “a morte é diferente para cada um” e a recusa de espalhar temor — já na semente/pré-busca, não re-buscado. Interações com a plateia sugeridas: (1) após Jo 12:24 — “o que morre quando uma folha cai? O que continua?”; (2) após q. 734–735 — “onde termina a necessidade e começa o abuso no nosso dia a dia?”; (3) após o caso — “diante de uma tragédia, qual a primeira atitude do espírita: julgar ou socorrer?” (q. 740, 886). Não consultado: C&I (nenhum locus de flagelo coletivo levantado nesta lente) e OPE/RE — ficam para outras varreduras."
+   },
+   {
+    "lente": "Vozes consagradas (nível 3) sobre a lei de destruição: flagelos coletivos explicados pela Espiritualidade, sem fatalismo nem culpabilização das vítimas. Todos os achados são de nível 3 (ou 4, quando indicado) e, portanto, subordinados ao Pentateuco (q. 728, 738a, 741).",
+    "achados": [
+     {
+      "fonte": "Irmão X / Chico Xavier, Cartas e Crônicas, cap. 6 (raw/mediuns/chico-xavier/irmao-x/cartas-e-cronicas.md; Autor espiritual: Irmão X)",
+      "nivel": "consagrado",
+      "relevancia_foco": "Caso central confirmado: liga a crueldade coletiva (instinto de destruição no pior, q. 752) ao flagelo (incêndio do circo de Niterói) pela justiça da Lei via reencarnação, sem culpar as vítimas de hoje por um juízo humano.",
+      "trecho": "Cena de Lião, 177: sob Marco Aurélio, mais de vinte mil cristãos já mortos; o patrício Álcio Plancus propõe, para festejar o visitante Lúcio Galo, reunir 'aproximadamente mil crianças e mulheres cristãs' na arena molhada de resinas, cercada de farpas embebidas em óleo, e incendiá-la; a multidão aplaude ('Muito bem!'), e 'mais de mil pessoas, ávidas de crueldade' vasculham casas humildes; no dia seguinte mulheres e criancinhas morrem 'queimadas nas chamas [...] ou despedaçadas pelos cavalos'. Fecho (item 20): 'Quase dezoito séculos passaram sobre o tenebroso acontecimento… Entretanto, a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis, que, em diversas posições de idade física, se reuniram de novo para dolorosa expiação, a 17 de dezembro de 1961, na cidade brasileira de Niterói, em comovedora tragédia num circo.' Trecho verificado no raw (itens 1-20); sem Pentateuco para cite.py. Atenção: é narrativa de crônica (nome dos personagens, diálogos e cenário são literários); o que é doutrinário é só o item 20 (reencarnação reaproxima responsáveis). A crônica não nomeia quem, em 1961, era quem; não dá base para apontar vítimas individuais como 'antigos algozes'.",
+      "citavel": true
+     },
+     {
+      "fonte": "Emmanuel / Chico Xavier, Chico Xavier pede licença, cap. 19 'Tragédia no circo' (raw/mediuns/chico-xavier/diversos/chico-xavier-pede-licenca.md, ll. 392-412; campo do frontmatter: Autor espiritual 'Autores diversos'; a resposta é atribuída a Emmanuel pelo comentário que a acompanha, mas conferir antes de citar o nome do autor espiritual)",
+      "nivel": "consagrado",
+      "relevancia_foco": "ACHADO NOVO e muito forte: resposta direta à pergunta 'Sendo Deus a Bondade Infinita, por que permite a morte aflitiva de tantas pessoas enclausuradas e indefesas, como nos casos dos grandes incêndios?' (a tragédia do circo), casando perfeitamente com o caso de Irmão X e tratando a dor das vítimas com compaixão, sem culpa.",
+      "trecho": "Paráfrase com literais: Deus é 'Perfeito Amor aliado à Justiça Perfeita'; o homem, crescendo em amor, traz a 'Justiça imanente' e vira 'o mais severo julgador de si próprio'. Ao voltar ao plano espiritual, 'operamos o levantamento dos nossos débitos passados e rogamos os meios precisos a fim de resgatá-los'; 'renascemos no Planeta em grupos compromissados para a redenção múltipla'. Exemplos: invasores que 'esmagávamos coletividades na volúpia do saque'; 'corsários que ateávamos fogo a embarcações e cidades [...] solicitamos o retorno à Terra para a desencarnação coletiva em dolorosos incêndios, inexplicáveis sem a reencarnação'. 'Criamos a culpa e nós mesmos engenhamos os processos destinados a extinguir-lhe as consequências.' A Sabedoria Divina se vale do resgate 'a fim de induzir-nos a estudos e progressos sempre mais amplos [...] da nossa própria segurança' (aprendizado e prevenção, cf. q. 741). Fecho que serve de fala-guia: 'Lamentemos sem desespero quantos se fizeram vítimas de desastres que nos confrangem a alma. A dor de todos eles é a nossa dor.' E: 'nunca estamos sem a presença de Misericórdia Divina junto às ocorrências da Divina Justiça, o sofrimento é invariavelmente reduzido ao mínimo para cada um de nós, tudo se renova para o bem de todos'. O comentarista lê as vítimas como 'heroínas do amor no sacrifício reparador' que se punem pela consciência, distintas do suicida (Judas).",
+      "citavel": true
+     },
+     {
+      "fonte": "Chico Xavier, Pinga-Fogo II (raw/mediuns/chico-xavier/emmanuel/pinga-fogo-2.md, l. 439, ~1:56:00)",
+      "nivel": "consagrado",
+      "relevancia_foco": "Fala curta e oral de Chico, ótima para o público iniciante: as mortes coletivas dentro da justiça e da misericórdia, com verbo no plural ('nós'), sem apontar vítimas.",
+      "trecho": "'São as provações coletivas que coletivamente adquirimos, do ponto de vista de débitos cármicos. Às vezes empreendemos determinados movimentos destrutivos em desfavor da comunidade ou do indivíduo. [...] no tempo devido, os princípios cármicos amadurecem, e nós resgatamos as nossas dívidas, reunindo-nos uns com os outros, quando estamos acompliciados nas mesmas culpas. Porque a lei de Deus é a lei de Deus, é formada de justiça e de misericórdia.' Texto literal conferido no raw (transcrição de entrevista; nível 3, oralidade).",
+      "citavel": true
+     },
+     {
+      "fonte": "André Luiz / Chico Xavier, Ação e Reação, cap. 18 (já na semente; raw/mediuns/chico-xavier/andre-luiz/acao-e-reacao.md)",
+      "nivel": "consagrado",
+      "relevancia_foco": "Contrapeso secundário ao caso do circo: a morte é diferente para cada um (o desastre é igual, a travessia não) e Druso recusa espalhar medo, o que protege contra fatalismo e culpabilização.",
+      "trecho": "Paráfrase da semente, não reconferida no raw nesta varredura: 'se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um'; 'A dor coletiva é o remédio que nos corrige as falhas mútuas'; não é justo atormentar os encarnados com temor e flagelação quando, 'através do bem, sentido e praticado, podemos cada hora arredar de nossos horizontes as nuvens de sofrimentos prováveis'.",
+      "citavel": true
+     },
+     {
+      "fonte": "Manoel Philomeno de Miranda / Divaldo Franco, Transição Planetária, apresentação (raw/mediuns/divaldo-franco/manoel-philomeno-de-miranda/transicao-planetaria.md, ll. 118-122)",
+      "nivel": "consagrado",
+      "relevancia_foco": "Divaldo/Philomeno resumem a q. 728 e dão a finalidade pedagógica das calamidades; ponte direta com 'destruição é transformação'.",
+      "trecho": "Retoma o cap. 'Lei de destruição' de O Livro dos Espíritos: Kardec 'constata que é necessário que tudo se destrua, a fim de poder renovar-se'; e conclui: 'as grandes calamidades de uma ou de outra procedência têm por finalidade convidar a criatura humana à reflexão em torno da transitoriedade da jornada carnal em relação à sua imortalidade.' Texto lido no raw; o autor desse trecho introdutório não foi checado (Philomeno ou prefácio); confirmar antes de atribuir. Nível 3/4 conforme autoria.",
+      "citavel": false
+     },
+     {
+      "fonte": "Chico Xavier, Diálogo dos Vivos (raw/mediuns/chico-xavier/diversos/dialogo-dos-vivos.md, l. 327; autoria do trecho não confirmada)",
+      "nivel": "secundario",
+      "relevancia_foco": "Valor educativo dos flagelos: abalam o egoísmo e nos tiram de nós mesmos (ecoa q. 740, 'abnegação, desinteresse, amor ao próximo'); possível fala de abertura.",
+      "trecho": "Snippet do qmd (trecho de ll. 326-327 não lido na íntegra): 'Mas as guerras, os flagelos, os cataclismos esmagam o nosso egoísmo e nos obrigam a sair de nós mesmos...'. Quem fala no trecho (Chico, convidado ou Espírito) não foi verificado; usar só como paráfrase e depois de confirmar o locutor.",
+      "citavel": false
+     },
+     {
+      "fonte": "Léon Denis, Socialismo e Espiritismo (raw/autores/leon-denis/socialismo-e-espiritismo.md, l. 679)",
+      "nivel": "consagrado",
+      "relevancia_foco": "Tese de Denis: as paixões e injustiças acumulam fluidos que depois 'estouram' em flagelos; liga causa moral e calamidade, mas em tom mais severo e coletivo-fluídico; usar com cautela perante o foco de não culpabilizar.",
+      "trecho": "Snippet qmd: 'Todos os fluidos impuros causados por nossas paixões, engendrados pelas obras do mal, pelas injustiças cometidas, se acumulam em silêncio sobre nós, e, depois, um dia, quando a medida estiver cheia, a tempestade estoura sob a forma de flagelos, de calamidades...' (leitura parcial; contexto do capítulo não verificado).",
+      "citavel": false
+     },
+     {
+      "fonte": "Yvonne Pereira, À Luz do Consolador (raw/autores/yvonne-pereira/a-luz-do-consolador.md, l. 754)",
+      "nivel": "consagrado",
+      "relevancia_foco": "Antídoto ao fatalismo: a reencarnação visa progresso, e ninguém renasce 'destinado' a matar ou a ser vítima por desgraça; reforça a ressalva do palestrante sobre o caso de Niterói.",
+      "trecho": "Paráfrase de snippet: 'Não é verdade, portanto, que alguém renasça com a destinação de assassinar o seu próximo ou a si mesmo. A lei da reencarnação foi estabelecida [...] tendo por alvo o progresso, a evolução da criatura e não a sua desgraça.' (contexto é suicídio/homicídio individual; aplicação a flagelos é por extensão, e deve ser dita assim). Ecoa C&I, 2ª parte, cap. VI (Verger) já na semente.",
+      "citavel": false
+     },
+     {
+      "fonte": "Joanna de Ângelis / Divaldo Franco, Amor, Imbatível Amor (raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-amor-imbativel-amor/..., l. 525-526)",
+      "nivel": "consagrado",
+      "relevancia_foco": "Marginal: Joanna nota que, com o progresso, guerras e calamidades sociais se tornaram mais cruéis, enquanto cresce o poder de destruição; só o amor responde. Útil só se o palestrante quiser fechar com a exortação ao amor; não é essencial.",
+      "trecho": "Snippet truncado: 'o processo de evolução da humanidade tornou-se factível, mas também as guerras irromperam cada vez mais cruéis, as calamidades sociais mais desastrosas, o crime organizado mais virulento...' (não lido na íntegra).",
+      "citavel": false
+     },
+     {
+      "fonte": "wiki/conceitos/leis-morais/lei-de-destruicao (seção Flagelos destruidores + Chico Xavier + André Luiz)",
+      "nivel": "wiki",
+      "relevancia_foco": "A semente já registra Pinga-Fogo II e Ação e Reação cap. 18; faltava na wiki o par Irmão X (cap. 6) e Chico Xavier pede licença (cap. 19), que seriam novos.",
+      "trecho": "Registro interno: Chico Xavier lê as mortes coletivas como 'provações coletivas que coletivamente adquirimos' (Pinga-Fogo II, 1:56:00); Druso: 'a morte é diferente para cada um'.",
+      "citavel": false
+     }
+    ],
+    "notas": "Orçamento usado: ~5 rounds. Forte: o caso central (Irmão X, Cartas e Crônicas, cap. 6) está confirmado no raw (itens 1-20; o ano é 177 e o incêndio do circo de Niterói é 17/12/1961) e ganhou um par complementar muito bom que a pré-busca não tinha: 'Chico Xavier pede licença', cap. 19 'Tragédia no circo' (resposta à pergunta sobre os grandes incêndios, com a fórmula 'Lamentemos sem desespero quantos se fizeram vítimas', 'a dor de todos eles é a nossa dor', 'o sofrimento é invariavelmente reduzido ao mínimo'). Usar esse fecho de Emmanuel como moldura anti-culpabilização. Cuidados: (1) no raw o frontmatter de 'Chico Xavier pede licença' diz 'Autor espiritual: Autores diversos'; a resposta aparece atribuída a Emmanuel no comentário do cap. 19, mas o nome do autor espiritual deve ser reconferido no raw antes da citação final; (2) Irmão X: o conto narra cena literária, e o item 20 só afirma reaproximação dos responsáveis, sem identificar vítimas individuais; apresentar como ilustração de causa e efeito moral coletivo, nunca como diagnóstico de quem sofre; (3) o cap. 19 e o Pinga-Fogo generalizam a leitura expiatória, enquanto Kardec dá mais pesos: provas (q. 740), imprevidência humana e prevenção possível (q. 741) e o progresso acelerado (q. 737). Isso não contradiz o Pentateuco, mas é ênfase que Kardec não faz; registrar como TENSÃO LEVE de ênfase (nível 3 acrescenta expiação coletiva específica que o LE não afirma para cada flagelo). Na palestra, dizer: 'a Espiritualidade ensina que muitas vezes é assim, mas Kardec lembra que nem todo flagelo é expiação individual, e que cabe a nós prevenir e socorrer' (LE, q. 741; q. 738a). Léon Denis (fluidos que 'estouram' em flagelos) é severo e não deve ser o ponto de apoio com iniciantes. Não encontrei na varredura rápida material de Bezerra de Menezes ou Cairbar Schutel sobre o tema, nem de Emmanuel em Caminho, Verdade e Vida ou Pensamento e Vida (não buscados em profundidade; fica como lacuna); Joanna de Ângelis só marginal. Nenhum autor contradiz o Pentateuco de forma frontal. Recomendação de interações: (a) perguntar à plateia 'o que sentimos diante de uma tragédia coletiva: por quê?' antes do caso; (b) após Lião 177/Niterói, perguntar 'o que isso nos pede hoje: culpar ou socorrer?', fechando com 'Lamentemos sem desespero'. Todas as paráfrases acima marcadas citavel:false ainda precisam de conferência no raw antes de aspas literais."
+   },
+   {
+    "lente": "tensões e objeções",
+    "achados": [
+     {
+      "fonte": "LE, q. 728 e 728a",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Objeção: se Deus é bom, como a destruição pode ser lei dele? Destruir não é o contrário de criar?",
+      "trecho": "\"Preciso é que tudo se destrua para renascer e se regenerar; porque, o que chamais destruição não passa de uma transformação, que tem por fim a renovação e melhoria dos seres vivos.\" E (728a): \"Sempre, porém, é apenas esse envoltório que é destruído; e ele é simples acessório, não a parte essencial do ser vivo. A parte essencial é o princípio inteligente, que não se pode destruir e se elabora nas metamorfoses diversas por que passa.\" Chave de leitura: a lei é de transformação do envoltório, nunca do ser.",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 735 (com q. 734 e 723)",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Objeção: se destruir é lei, onde está o limite? Comer carne, matar um mosquito, caçar já seriam pecado, ou tudo vale porque é natural?",
+      "trecho": "\"Toda destruição que excede os limites da necessidade é uma violação da lei de Deus. Os animais só destroem para satisfação de suas necessidades; enquanto que o homem, dotado de livre arbítrio, destrói sem necessidade. Terá que prestar contas do abuso da liberdade que lhe foi concedida.\" Chave: a lei autoriza a necessidade, não o prazer de destruir; a q. 723 afasta o escrúpulo exagerado (a carne alimenta a carne, conforme as exigências do organismo).",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 738a (com q. 738, 738b)",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Objeção central do caso: nos flagelos morrem crianças e inocentes; isso é justo? Deus 'mata' para ensinar? Resposta que consola sem minimizar a dor.",
+      "trecho": "Pergunta literal: \"Mas nesses flagelos tanto sucumbe o homem de bem como o perverso. Será justo isso?\" Resposta: \"Os corpos são meros disfarces com que eles aparecem no mundo\"; os Espíritos \"formam o mundo real\"; e na imagem do exército, o general se preocupa mais com os soldados do que com os uniformes. Em 738b: \"Se considerásseis a vida qual ela é [...] menos importância daríeis a isso. Em outra vida, essas vítimas acharão ampla compensação aos seus sofrimentos, se souberem suportá-los sem murmurar.\" Chave: o texto relativiza o envoltório, não a dor nem o dever de socorro (q. 740).",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 741 (e q. 740)",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Objeção: se o flagelo tem sentido e já estava 'escrito', para que prevenir ou socorrer? Entender a função espiritual não vira fatalismo?",
+      "trecho": "\"Muitos flagelos resultam da imprevidência do homem. À medida que adquire conhecimentos e experiência, ele os vai podendo conjurar, isto é, prevenir, se lhes souber pesquisar as causas.\" Em 740, os flagelos dão ensejo de \"manifestar seus sentimentos de abnegação, de desinteresse e de amor ao próximo, se não estiver dominado pelo egoísmo\". Chave: a explicação da causa nunca dispensa a prevenção nem a caridade; o comentário de Kardec lista ciência, engenharia, agricultura e higiene.",
+      "citavel": true
+     },
+     {
+      "fonte": "ESE, cap. V, itens 6 e 9",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Objeção que a plateia faz ao caso Lião/Niterói: então toda vítima de tragédia estava pagando uma dívida? Isso culpa as vítimas.",
+      "trecho": "ESE, cap. V, item 9: \"Não há crer, no entanto, que todo sofrimento suportado neste mundo denote a existência de uma determinada falta. Muitas vezes são simples provas buscadas pelo Espírito para concluir a sua depuração e ativar o seu progresso. Assim, a expiação serve sempre de prova, mas nem sempre a prova é uma expiação.\" Chave: o caso de Irmão X é um exemplo, não uma regra para todo flagelo; Jesus pede cuidado semelhante ao tratar do cego de nascença (Jo 9:3, não verificado no raw nesta varredura).",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 737 e 733",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Objeção: Deus 'fere' a humanidade com flagelos para ela progredir? Um Deus que castiga assim é o Deus de amor de Jesus?",
+      "trecho": "q. 737: \"Para fazê-la progredir mais depressa [...] Somente do vosso ponto de vista pessoal os apreciais; daí vem que os qualificais de flagelos, por efeito do prejuízo que vos causam.\" q. 738: Deus emprega outros meios \"todos os dias\"; \"O homem, porém, não se aproveita desses meios.\" q. 733: \"o horror à destruição cresce com o desenvolvimento intelectual e moral\". Chave: o flagelo é consequência de um homem que não aproveita os meios brandos, e a lei é de transição (a necessidade de destruir diminui com o progresso moral). Ponto delicado: o verbo 'ferir' da pergunta é de Kardec; a resposta fala de ensino e de velocidade, não de vingança.",
+      "citavel": true
+     },
+     {
+      "fonte": "LE, q. 752 e 746",
+      "nivel": "jesus-pentateuco",
+      "relevancia_foco": "Objeção: como distinguir destruição necessária de crueldade, e por que matar é 'grande crime' se a morte do corpo é só transformação? Parece contradição.",
+      "trecho": "q. 752: a crueldade \"é o instinto de destruição no que tem de pior, porquanto, se, algumas vezes, a destruição constitui uma necessidade, com a crueldade jamais se dá o mesmo. Ela resulta sempre de uma natureza má.\" q. 746: o assassínio é \"Grande crime, pois que aquele que tira a vida ao seu semelhante corta o fio de uma existência de expiação ou de missão. Aí é que está o mal.\" Chave: o mal não está na morte do envoltório (q. 728) mas na interrupção da tarefa do Espírito e na intenção que move o ato; a necessidade é a régua.",
+      "citavel": true
+     },
+     {
+      "fonte": "Irmão X / Chico Xavier, Cartas e Crônicas, cap. 6",
+      "nivel": "consagrado",
+      "relevancia_foco": "Objeção ao caso central: a obra afirma que 'todos os responsáveis' foram reaproximados em Niterói; isso prova que cada vítima de incêndio foi carrasco antes? E a crueldade de Lião volta contra os próprios cruéis como castigo?",
+      "trecho": "\"Quase dezoito séculos passaram sobre o tenebroso acontecimento… Entretanto, a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis, que, em diversas posições de idade física, se reuniram de novo para dolorosa expiação, a 17 de dezembro de 1961, na cidade brasileira de Niterói, em comovedora tragédia num circo.\" Antes (par. 19): mais de mil pessoas, \"ávidas de crueldade\", vasculharam as casas. Chave: o texto fala dos responsáveis de Lião (quem participou), não afirma que todas as vítimas de Niterói eram culpadas; a conduta de quem socorre e de quem chora não está no relato. Nível 3, sem numeração de questão; exige ressalva de que é caso narrado, não regra geral.",
+      "citavel": true
+     },
+     {
+      "fonte": "André Luiz / Chico Xavier, Ação e Reação, cap. 18",
+      "nivel": "consagrado",
+      "relevancia_foco": "Objeção prática da plateia: se eu soubesse que o acidente era 'resgate', eu devia ter medo ou resignar-me? A espiritualidade usa o medo para educar?",
+      "trecho": "Druso: \"se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um\"; \"A dor coletiva é o remédio que nos corrige as falhas mútuas.\" E recusa atormentar os encarnados \"com pensamentos de temor e flagelação, quando através do bem, sentido e praticado, podemos cada hora arredar de nossos horizontes as nuvens de sofrimentos prováveis\" (conforme a página-semente; conferir no raw antes de citar literalmente). Chave: o ensino de Druso concorda com a q. 741: o sentido do flagelo não gera medo, e o bem praticado atenua o futuro.",
+      "citavel": false
+     },
+     {
+      "fonte": "wiki/divergencias (varredura de lista)",
+      "nivel": "wiki",
+      "relevancia_foco": "Pergunta de checagem: há divergência registrada específica sobre a lei de destruição? Nenhuma página de wiki/divergencias trata dela; a única divergência registrada está na própria página-semente (q. 744 e q. 742 sobre guerra 'necessária'; Nosso Lar e o serviço defensivo).",
+      "trecho": "Lista de wiki/divergencias não traz página sobre destruição, flagelos ou guerra; a divergência relevante já consta na seção 'Divergências' de wiki/conceitos/leis-morais/lei-de-destruicao.",
+      "citavel": false
+     }
+    ],
+    "notas": "Forte: o Pentateuco responde às objeções centrais com poucas questões (q. 728/728a, 735, 738a-b, 740, 741, 746, 752), todas conferidas com cite.py (textos literais). O caso Irmão X (Lião 177 a Niterói 1961) foi relido no raw (cap. 6, par. 19-20) e é narrativo: o texto fala em 'todos os responsáveis' reaproximados, o que é sensível à leitura de que as vítimas de Niterói teriam sido os algozes; no palco, apresentar como relato de um caso, não como chave para qualquer incêndio, e juntar a q. 741 e ESE cap. V, item 9 (nem toda dor é expiação). Falta: não verifiquei o texto literal de Ação e Reação cap. 18 (usei a página-semente, nível secundário de confiança); não localizei no raw da Pentateuco a passagem de Lc 13:1-5 (torre de Siloé), que seria o apoio direto de Jesus contra a culpabilização das vítimas, nem Jo 9:3 — vale conferir no Evangelho canônico se o palestrante quiser abrir com Jesus. Divergência registrada: nenhuma específica em wiki/divergencias; só a da semente.\n\nPERGUNTAS PROVÁVEIS DA PLATEIA (iniciantes):\n1. Se destruir é lei de Deus, então matar não é pecado, porque é natural?\n2. Se a morte é só transformação, por que sofremos tanto e por que matar é 'grande crime'?\n3. Por que Deus permite que morram crianças e inocentes em incêndios e acidentes?\n4. As vítimas do circo de Niterói estavam pagando uma dívida? Então toda tragédia é castigo?\n5. Se o flagelo já tem sentido e vem para o nosso progresso, para que prevenir ou socorrer?\n6. Comer carne ou matar um mosquito viola a lei de Deus? Onde fica o limite entre necessidade e abuso?\n7. Isso não é fatalismo? Eu não tenho livre-arbítrio diante de uma tragédia dessas?\n8. Posso dizer a quem perdeu alguém num acidente que 'era resgate'? (cuidado pastoral: nunca, o consolo vem de q. 738b e do socorro, não de atribuir culpa).\n\nTensões e sugestões de enquadramento: (a) transformar a objeção 3 e 4 em interação breve com a plateia ('quando ouvimos de uma tragédia, qual a primeira frase que nos vem à boca?'); (b) usar a q. 741 como contrapeso a qualquer leitura fatalista; (c) evitar generalizar o relato de Lião; (d) guerra: no máximo uma frase serena remetendo à q. 742-745 ou omitir; duelo (q. 757-759) fora; pena de morte (q. 760-765) só se sobrar tempo."
+   }
+  ],
+  "termos": {
+   "termos": [
+    {
+     "termo": "destruição",
+     "precisa_definir": true,
+     "justificativa": "Termo central do foco. Para o iniciante a palavra evoca só perda e morte; a palestra depende de separar o sentido comum do sentido doutrinário (transformação, renovação), sem negar a dor.",
+     "definicao_doutrinaria": "Lei da natureza: \"Preciso é que tudo se destrua para renascer e se regenerar; porque, o que chamais destruição não passa de uma transformação, que tem por fim a renovação e melhoria dos seres vivos.\" Só o envoltório é destruído; o Espírito não. Duplo fim: equilíbrio da reprodução e aproveitamento dos despojos do envoltório.",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 728 e 728a; wiki/conceitos/leis-morais/lei-de-destruicao; wiki/questoes/destruicao-como-transformacao",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 728"
+     }
+    },
+    {
+     "termo": "transformação",
+     "precisa_definir": true,
+     "justificativa": "É a chave que reinterpreta \"destruição\". Iniciantes tendem a ouvir \"transformação\" como eufemismo; convém fixar que o que muda é o envoltório (corpo) e que o ser continua, com a imagem das vestes trocadas (Gênese III).",
+     "definicao_doutrinaria": "O que se chama destruição \"não passa de uma transformação, que tem por fim a renovação e melhoria dos seres vivos\"; apenas o envoltório é destruído, \"simples acessório, não a parte essencial do ser vivo\". A verdadeira vida não está no invólucro corporal, como não está no vestuário.",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 728 e 728a; Gênese, cap. III, item 21 (nota: citação da Gênese a conferir com cite.py na etapa de verificação, conforme a semente)",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 728"
+     }
+    },
+    {
+     "termo": "princípio inteligente",
+     "precisa_definir": true,
+     "justificativa": "Expressão técnica que aparece na própria q. 728a (\"a parte essencial é o princípio inteligente\"). Sem glosa o iniciante não sabe do que se trata. Basta uma definição curta e ligada ao Espírito; a gênese do princípio inteligente em si é tema à parte e deve ser evitada.",
+     "definicao_doutrinaria": "A parte essencial do ser vivo, \"que não se pode destruir e se elabora nas metamorfoses diversas por que passa\" (q. 728a). Na q. 23, o Espírito é definido como \"o princípio inteligente do universo\". Na q. 729: a destruição antecipada \"obsta ao desenvolvimento do princípio inteligente\".",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 728a; LE, q. 729; LE, q. 23",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 728a"
+     }
+    },
+    {
+     "termo": "necessidade",
+     "precisa_definir": true,
+     "justificativa": "É a régua da lei (limite do que é legítimo destruir). Em linguagem comum, \"necessidade\" é elástica; o palestrante precisa fixar o sentido doutrinário (sustento e segurança) para o contraste com abuso funcionar. Boa interação com a plateia: pedir exemplos do que é e do que não é necessário.",
+     "definicao_doutrinaria": "O direito do homem de destruir \"se acha regulado pela necessidade, que ele tem, de prover ao seu sustento e à sua segurança\". Toda destruição que excede os limites da necessidade é violação da lei de Deus. Alerta (q. 762, a conferir): o homem julga necessária uma coisa sempre que não descobre nada melhor.",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 734; LE, q. 735; LE, q. 762",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 734"
+     }
+    },
+    {
+     "termo": "abuso",
+     "precisa_definir": true,
+     "justificativa": "Par de \"necessidade\". O termo é conhecido, mas o sentido doutrinário (uso da liberdade além da necessidade, que gera prestação de contas) merece uma frase de ancoragem; a q. 734 já o define por contraste.",
+     "definicao_doutrinaria": "\"O abuso jamais constituiu direito.\" Destruir sem necessidade é abuso da liberdade concedida ao homem: \"Terá que prestar contas do abuso da liberdade que lhe foi concedida, pois isso significa que cede aos maus instintos.\"",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 734; LE, q. 735",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 735"
+     }
+    },
+    {
+     "termo": "crueldade",
+     "precisa_definir": true,
+     "justificativa": "Termo-pivô do caso central (a multidão de Lião, ano 177, \"ávida de crueldade\"). O iniciante pode tomá-la por simples maldade; a doutrina a situa como destruição sem necessidade nenhuma e a trata como falta de desenvolvimento do senso moral, não como condenação definitiva (q. 754), o que sustenta a esperança do caso sem culpabilizar ninguém.",
+     "definicao_doutrinaria": "\"É o instinto de destruição no que tem de pior, porquanto, se, algumas vezes, a destruição constitui uma necessidade, com a crueldade jamais se dá o mesmo. Ela resulta sempre de uma natureza má.\" Origem: falta de desenvolvimento do senso moral, que existe em todos \"como o princípio do perfume no gérmen da flor que ainda não desabrochou\" (q. 754).",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 752; LE, q. 754; wiki/conceitos/dores-da-alma",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 752"
+     }
+    },
+    {
+     "termo": "flagelos",
+     "precisa_definir": true,
+     "justificativa": "Palavra pouco usada hoje e carregada (\"castigo de Deus\"). É o termo do caso central e do ponto mais sensível da palestra: é preciso explicitar que doutrinariamente não é castigo divino nem fatalidade (q. 740, 741) e que a leitura do flagelo como \"provação coletiva\" não autoriza culpar vítimas. Sugestão de glosa para a plateia: calamidade coletiva (incêndio, enchente, epidemia, desastre).",
+     "definicao_doutrinaria": "Calamidades destruidoras que fazem a humanidade \"progredir mais depressa\" (q. 737). São também provas morais, ocasião de \"abnegação, de desinteresse e de amor ao próximo\" (q. 740). Não são fatalismo: \"Muitos flagelos resultam da imprevidência do homem\" e ele os vai podendo prevenir (q. 741). Sobre o bom e o mau que sucumbem juntos, a imagem do general e dos uniformes: o que se perde são os corpos, \"meros disfarces\" (q. 738a). Atenção: o texto de Kardec na q. 738a é de leitura delicada; usar sem sugerir que a vítima mereceu o que sofreu.",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 737; LE, q. 738a; LE, q. 740; LE, q. 741; Gênese, cap. XVIII, item 33",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 737"
+     }
+    },
+    {
+     "termo": "livre-arbítrio",
+     "precisa_definir": true,
+     "justificativa": "A q. 735 faz do livre-arbítrio a razão pela qual o homem, diferente do animal, pode destruir sem necessidade; é o que torna o abuso responsabilidade dele. Para iniciantes convém uma definição de uma linha, com a imagem de que sem ele o homem seria máquina.",
+     "definicao_doutrinaria": "\"Pois que tem a liberdade de pensar, tem igualmente a de obrar. Sem o livre-arbítrio, o homem seria máquina.\" Na síntese da q. 872: o homem não é fatalmente levado ao mal, os atos não foram previamente determinados e os crimes não resultam de sentença do destino. Isto ajuda a afastar a leitura fatalista dos flagelos.",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 843; LE, q. 872; LE, q. 735; wiki/conceitos/livre-arbitrio",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 843"
+     }
+    },
+    {
+     "termo": "envoltório",
+     "precisa_definir": true,
+     "justificativa": "Palavra que sustenta a q. 728a (\"apenas esse envoltório é destruído\") e que o iniciante pode não reconhecer como sinônimo de corpo físico. Uma glosa de meio segundo resolve (envoltório = corpo; vestuário do Espírito).",
+     "definicao_doutrinaria": "O corpo material, \"simples acessório, não a parte essencial do ser vivo\" (q. 728a). Na Gênese: \"A verdadeira vida [...] não está no invólucro corporal, do mesmo que não está no vestuário.\" (Gênese, cap. III, item 21; conferir literal antes de citar).",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 728a; Gênese, cap. III, item 21",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 728a"
+     }
+    },
+    {
+     "termo": "reencarnação / resgate coletivo",
+     "precisa_definir": true,
+     "justificativa": "O caso central (Lião 177 e Niterói 1961) só se sustenta se o público tiver a noção de reencarnação como justiça da Lei que reaproxima os mesmos Espíritos. Em grupo de iniciantes, a noção deve ser dada em uma frase, sem pressupor o conceito de resgate; o termo \"resgate\" precisa ser apresentado com cuidado para não soar como castigo (Druso: \"a dor coletiva é o remédio que nos corrige as falhas mútuas\"). Esta definição deve vir de página própria da wiki (reencarnação, lei de causa e efeito); aqui não houve consulta ao qmd por limite de exploração.",
+     "definicao_doutrinaria": "",
+     "definicao_cultural": "",
+     "fonte": "Sem locus verificado nesta rodada; ver wiki/conceitos (reencarnação) e Ação e Reação, cap. 18 (André Luiz / Chico Xavier)"
+    },
+    {
+     "termo": "senso moral",
+     "precisa_definir": false,
+     "justificativa": "Aparece só como apoio da q. 754; pode ser explicado na hora, em meia frase (a consciência do bem e do mal que existe em todos, ainda em semente nos mais atrasados). Não vale um slide próprio.",
+     "definicao_doutrinaria": "\"O senso moral existe, como princípio, em todos os homens\"; na crueldade há falta de desenvolvimento dele, não carência (LE, q. 754).",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 754",
+     "citacao": {
+      "sigla": "LE",
+      "ref": "q. 754"
+     }
+    },
+    {
+     "termo": "pena de morte",
+     "precisa_definir": false,
+     "justificativa": "Termo corrente, sem necessidade de definição. A questão é opcional e breve no foco; se entrar, basta citar a q. 760-761 (há outros meios; abrir a porta do arrependimento).",
+     "definicao_doutrinaria": "",
+     "definicao_cultural": "",
+     "fonte": "LE, q. 760 a 765"
+    },
+    {
+     "termo": "Espiritualidade",
+     "precisa_definir": false,
+     "justificativa": "Usado como \"o plano espiritual\" no foco; iniciantes de casa espírita geralmente entendem. Uma menção basta (os Espíritos que se comunicam por médiuns como Chico Xavier).",
+     "definicao_doutrinaria": "",
+     "definicao_cultural": "",
+     "fonte": ""
+    }
+   ],
+   "notas": "Orçamento curto: citações do LE verificadas com cite.py (q. 23, 728, 728a, 729, 733, 734, 735, 737, 738a, 740, 741, 752, 754, 843, 872). Gênese cap. III item 21 e LE q. 762 aparecem na semente mas não foram reconferidos com cite.py nesta rodada; a etapa de verificação em lote deve fazê-lo. data/dicionario.json (38 termos) foi lido: nenhum dos termos desta lista consta nele (há só termos históricos como denário, publicano, fariseu, sicário, etc.), então todas as definicoes_culturais ficaram vazias. Termos culturais que poderiam entrar no dicionário a partir do caso central: \"arena\"/\"anfiteatro\" (Lião, ano 177, perseguição aos cristãos sob Marco Aurélio), \"circo\". Não foi feita busca no qmd; reencarnação/resgate ficaram sem definição doutrinária verificada e precisam de um locus (por exemplo LE q. 166 e ss., ou a página da wiki) numa etapa seguinte."
+  },
+  "casos": {
+   "candidatos": [
+    {
+     "titulo": "Lião, 177, e o circo de Niterói, 1961 (Irmão X)",
+     "fonte": "Irmão X / Chico Xavier, Cartas e Crônicas, cap. 6 (raw/mediuns/chico-xavier/irmao-x/cartas-e-cronicas.md, §§ 1-20)",
+     "nivel": "consagrado",
+     "resumo": "Em Lião, no ano 177, um conselho de notáveis, entre vinhos e aplausos, planeja queimar na arena cerca de mil mulheres e crianças cristãs; 'mais de mil pessoas, ávidas de crueldade' cumprem o plano. 'Quase dezoito séculos' depois, 'a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis' na tragédia do circo de Niterói, em 17/12/1961 (§ 20).",
+     "ilustra": "Caso central do foco: liga a crueldade (LE, q. 752, destruição além da necessidade, q. 735) ao flagelo coletivo (q. 737-738) e à reencarnação como resposta (q. 756). Mostra que o que parece acaso coletivo tem sentido na Lei, e que o excesso de destruição volta como aprendizado, não como vingança de Deus.",
+     "como_contar": "Gancho: pergunta à plateia (interação 1): 'Quem se lembra do incêndio do circo de Niterói? Por que uma tragédia dessas atinge tanta gente inocente, crianças?'. Contar Lião em ritmo seco e curto (a assembleia rindo, a mão levantada 'quem esteja disposto a cooperar'), sem detalhar os suplícios; o ponto é a banalização da crueldade em grupo. PAUSAR antes do § 20. A virada é a frase final: quase dezoito séculos, a Lei 'reaproximou todos os responsáveis'. Fechar no tom de Druso e da q. 741: o texto fala dos agentes de então, NÃO autoriza dizer que cada vítima de hoje 'estava pagando'; quem sofreu merece socorro e respeito; a leitura é consolo e responsabilidade (não crueldade em grupo). Atenção de fidelidade: a crônica é do nível 3 (consagrado), apresenta-se como crônica/apólogo histórico-espiritual e não é verificável; dizê-lo ('segundo o Irmão X'). Sobre o 'a Lei não castiga, reaproxima para reparar': LE q. 738a (vida é pouco; corpos são disfarces).",
+     "ja_usado": ""
+    },
+    {
+     "titulo": "Druso e o avião na serra: 'a morte é diferente para cada um' (Ação e Reação)",
+     "fonte": "André Luiz / Chico Xavier, Ação e Reação, cap. 18 (raw/mediuns/chico-xavier/andre-luiz/acao-e-reacao.md, ~l. 1718-1749)",
+     "nivel": "consagrado",
+     "resumo": "André Luiz acompanha o socorro às vítimas de um avião que bateu numa serra. Só alguns Espíritos são desligados de imediato; os demais permanecem presos aos despojos. Druso explica: 'se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um'; fecha com 'A dor coletiva é o remédio que nos corrige as falhas mútuas' e recusa 'atormentar' os encarnados com 'pensamentos de temor e flagelação'.",
+     "ilustra": "Secundário do foco: o flagelo é transformação (q. 728) e o Espírito atravessa-o conforme o que é; 'o gênero de vida que alimentamos' define a morte. A recusa do medo de Druso é o antídoto contra fatalismo e culpabilização (q. 741: o homem pode prevenir e atenuar).",
+     "como_contar": "Entrar DEPOIS do caso de Niterói como 'o contrapeso': 'e agora, o que fazer com isso, ter medo?'. Contar o avião rápido (catorze mortos, seis retirados de imediato), pausar na frase 'a morte é diferente para cada um' e perguntar à plateia (interação 2): 'o que isso nos diz sobre como vivemos hoje?'. A virada é Druso recusando o medo: o bem sentido e praticado arreda 'as nuvens de sofrimentos prováveis'. Não citar a parte do 'século XV' se o tempo for curto. Conferir a contagem '14 mortos / 6' no texto antes de falar números (aqui recuperada pela wiki, não reconferida linha a linha).",
+     "ja_usado": ""
+    },
+    {
+     "titulo": "Os galileus e a torre de Siloé (Lc 13:1-5)",
+     "fonte": "Lc 13:1-5 (verificar texto; não consta no Pentateuco)",
+     "nivel": "jesus-pentateuco",
+     "resumo": "Contam a Jesus de galileus massacrados por Pilatos e, Ele mesmo lembra, de dezoito pessoas esmagadas pela queda da torre de Siloé. Pergunta se eram mais culpados que os demais e responde: 'Não, vos digo'; e acrescenta 'se não vos arrependerdes, todos de igual modo perecereis'.",
+     "ilustra": "Âncora evangélica primordial para o foco: nega a leitura simplista 'vítima = culpado' (sem culpabilização das vítimas, q. 738a, 741) e converte o flagelo em chamado ao arrependimento e à vigilância de todos. Hierarquia: Jesus vem antes de Kardec.",
+     "como_contar": "Abrir a seção moral com a pergunta que o povo fazia a Jesus (interação 3: 'e se alguém lhe dissesse que as vítimas da torre eram piores que os outros?'). Contar breve; pausar na resposta de Jesus 'Não'. A virada: o foco sai do 'quem errou?' e vai para 'o que eu faço com a minha vida?'. Fechar ligando a q. 740 (ocasião de abnegação e amor ao próximo). ATENÇÃO: o locus não foi conferido por cite.py (o texto não é do Pentateuco); conferir a redação antes de citar literalmente.",
+     "ja_usado": ""
+    },
+    {
+     "titulo": "O grão de trigo que morre (Jo 12:24)",
+     "fonte": "Jo 12:24 (ver wiki/conceitos/parabola-do-grao-de-trigo e wiki/questoes/destruicao-como-transformacao)",
+     "nivel": "jesus-pentateuco",
+     "resumo": "Jesus diz que, se o grão de trigo não cair na terra e morrer, fica só; mas, se morrer, produz muito fruto.",
+     "ilustra": "Imagem simples da q. 728: 'o que chamais destruição não passa de uma transformação' para renovação e melhoria. Boa para abrir com público iniciante, sem filosofia. Reforçada por Gênese, cap. III, itens 21-23 (a veste de carne, 'nada mais').",
+     "como_contar": "Gancho com objeto: levar um grão (feijão ou trigo) e perguntar à plateia 'isto está vivo? O que precisa acontecer com ele?'. Pausar na ideia de que o grão 'desaparece' para dar lugar ao broto. A virada: 'destruição aqui é o começo da vida'. Em seguida, passar a q. 728 e depois ao limite (excesso, abuso). Evitar estender para a morte de pessoas queridas sem cuidado com a plateia. Não é comentada diretamente por Kardec no ESE (segundo a wiki), por isso é leitura à luz dos princípios da codificação.",
+     "ja_usado": ""
+    },
+    {
+     "titulo": "Joio e trigo: a ceifa e a separação (Mt 13:24-30)",
+     "fonte": "Mt 13:24-30; ESE, cap. XVIII (ver wiki/conceitos/parabola-do-joio-e-do-trigo)",
+     "nivel": "jesus-pentateuco",
+     "resumo": "O semeador planta boa semente; o inimigo semeia joio. Os servos querem arrancá-lo, mas o senhor manda esperar a ceifa, para não arrancar o trigo junto.",
+     "ilustra": "Ensina que a destruição precipitada (arrancar o joio) fere o bom, e que a separação cabe à Lei e ao tempo, não à pressa humana. Casa com 'toda destruição antecipada obsta ao desenvolvimento do princípio inteligente' (q. 729) e com os cruéis que 'desaparecem para renascer sob outros envoltórios' (q. 756).",
+     "como_contar": "Útil como ponte entre necessidade e abuso: pausar no 'deixai crescer juntos'. Virada: quem decide o que destruir não somos nós por impulso. Cuidado: a parábola costuma ser lida na chave do juízo final; manter a leitura de Kardec (transição, ESE cap. XVIII) e não carregar de ameaça. Conferir o texto de ESE antes de citar com aspas.",
+     "ja_usado": ""
+    },
+    {
+     "titulo": "Os passarinhos e a Providência (Lc 12:6)",
+     "fonte": "Lc 12:6 (ver wiki/questoes/destruicao-alem-da-necessidade)",
+     "nivel": "jesus-pentateuco",
+     "resumo": "Jesus lembra que cinco pardais se vendem por dois asses, e nenhum deles é esquecido diante de Deus.",
+     "ilustra": "Lado do limite: destruir sem necessidade ofende a Lei, pois nem o menor ser é esquecido. Acompanha a q. 734-735 ('o abuso jamais constituiu direito'; 'toda destruição que excede os limites da necessidade é uma violação da lei de Deus').",
+     "como_contar": "Curto, serve de tempero ao trecho sobre animais e crueldade. Pergunta rápida à plateia: 'quanto valia um pardal para quem o vendia, e para Deus?'. A virada é a mesma da q. 736 pelo lado oposto: sem superstição nem excesso de escrúpulo. Não alongar; evitar polêmica sobre alimentação com carne (q. 723) e caça.",
+     "ja_usado": ""
+    },
+    {
+     "titulo": "Verger e Lemaire: o que a execução não resolve (C&I)",
+     "fonte": "C&I, 2ª parte, cap. VI (Criminosos arrependidos: Verger, Lemaire)",
+     "nivel": "kardec-complementar",
+     "resumo": "Dois executados na guilhotina comunicam-se: Verger, três dias depois, 'Lamento o que fiz, mas meu Espírito está mais livre' (o arcebispo, evocado, o perdoou); Lemaire, ao se ver livre do corpo, sente 'um remorso, uma grande dor moral' e diz que as vítimas o veem com 'Compaixão'.",
+     "ilustra": "Opcional/breve para pena de morte: a morte do corpo não resolve o crime, o arrependimento continua possível (LE, q. 761), e a justiça de Deus se cumpre pela consciência. Lemaire já foi contado no deck 'indulgencia'.",
+     "como_contar": "Só se o tempo permitir e a plateia perguntar. Gancho: 'E quem comete o pior? O que acontece depois?'. Pausar em 'Compaixão'. A virada: as vítimas dão o exemplo do perdão. Manter breve e sem polêmica política; evitar entrar em debate sobre penas. Os trechos citados vêm do digest da semente (wiki), não conferidos em C&I nesta passagem; conferir com cite.py antes de aspas.",
+     "ja_usado": "slides/indulgencia (Lemaire)"
+    }
+   ],
+   "vereditos": [
+    {
+     "titulo": "Lião, 177, e o circo de Niterói, 1961 (Irmão X)",
+     "apto": true,
+     "risco_misatribuicao": "baixo",
+     "efetividade": "alta",
+     "ja_usado": "",
+     "motivo": "Toca o foco de frente: crueldade em grupo (LE q. 752) que viola a necessidade (q. 734-735) e retorna como resgate coletivo pela reencarnação (q. 756, 738a). Texto conferido em raw/mediuns/chico-xavier/irmao-x/cartas-e-cronicas.md, cap. 6: § 1 'época recuada de 177' em Lião; §§ 17-18 plano de reunir 'aproximadamente mil crianças e mulheres cristãs', 'Levante a mão direita quem esteja disposto a cooperar'; § 19 'mais de mil pessoas, ávidas de crueldade'; § 20 'Quase dezoito séculos passaram... a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis, que, em diversas posições de idade física, se reuniram de novo para dolorosa expiação, a 17 de dezembro de 1961, na cidade brasileira de Niterói, em comovedora tragédia num circo.' Atribuição: Irmão X / Chico Xavier (conferir o campo 'Autor espiritual' do frontmatter antes de falar). Nível 3, crônica de valor ilustrativo, não verificável historicamente.",
+     "cuidados": [
+      "O § 20 diz que reuniram-se 'os responsáveis' (os agentes de Lião). NÃO diz que todas as vítimas de Niterói eram os mesmos; muitas eram crianças. Dizer 'o texto fala dos agentes de então' e nunca 'aquelas crianças estavam pagando'. A culpabilização das vítimas é o maior risco da palestra: ancorar em LE q. 738a/b (vida do corpo é pouca coisa; compensação em outra vida) e q. 741 (muito flagelo vem de imprevidência; o homem pode prevenir), mais Druso.",
+      "Contar Lião em ritmo seco; não detalhar os suplícios do § 8 nem a morte pelo fogo e pelos cavalos (§ 19): público iniciante, possíveis crianças e pessoas com luto. O ponto é a banalização da crueldade em grupo (a mão levantada, os aplausos), não o horror.",
+      "Não citar números de mortos de Niterói de memória (o texto-fonte não os traz); dizer apenas a data e 'tragédia num circo'.",
+      "Identificar como 'segundo o Irmão X, em crônica de Chico Xavier'; é nível 3 e não substitui o Pentateuco. Sustentar a ideia doutrinária com LE q. 752, 756 e 738a.",
+      "Interação 1 sugerida: perguntar se alguém conhece/lembra a tragédia, com delicadeza (pode haver pessoa tocada); oferecer a alternativa de pergunta geral ('por que a dor atinge inocentes?') caso o silêncio pese."
+     ]
+    },
+    {
+     "titulo": "Druso e o avião na serra: 'a morte é diferente para cada um' (Ação e Reação)",
+     "apto": true,
+     "risco_misatribuicao": "baixo",
+     "efetividade": "alta",
+     "ja_usado": "",
+     "motivo": "Contrapeso ideal ao caso de Niterói: transforma o flagelo em transformação (q. 728) vivida conforme o estado do Espírito, e Druso recusa o medo, o que fecha a porta ao fatalismo (q. 741). Citações conferidas em raw/mediuns/chico-xavier/andre-luiz/acao-e-reacao.md (cap. 18): l. 1704 'seis das catorze entidades desencarnadas'; l. 1716 'vítimas eram catorze'; l. 1718 'se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um'; l. 1735 'Não seria justo atormentá-las com pensamentos de temor e flagelação, quando através do bem, sentido e praticado, podemos cada hora arredar de nossos horizontes as nuvens de sofrimentos prováveis'; l. 1749 'A dor coletiva é o remédio que nos corrige as falhas mútuas'. Atribuição: André Luiz / Chico Xavier (cap. 18); os números 14 e 6 estão confirmados.",
+     "cuidados": [
+      "A fala 'o gênero de vida que alimentamos...' e o trecho do século XV vêm de Druso; manter o nome do instrutor correto (Druso) e não atribuí-lo a Emmanuel.",
+      "A linha 1749 trata de 'lutas expiatórias' e 'cumplicidade pretérita': evitar ler isso como regra para todo acidente; usar só a frase 'a dor coletiva...' dentro do contexto do resgate escolhido, sem generalizar. Preferir a frase do medo (l. 1735) como fecho.",
+      "Interação 2 sugerida: 'o que a frase a morte é diferente para cada um nos diz sobre como vivemos hoje?'.",
+      "Se o tempo for curto, omitir o século XV e a aeronáutica."
+     ]
+    },
+    {
+     "titulo": "Os galileus e a torre de Siloé (Lc 13:1-5)",
+     "apto": true,
+     "risco_misatribuicao": "baixo",
+     "efetividade": "alta",
+     "ja_usado": "",
+     "motivo": "Âncora primordial (Jesus) e antídoto direto da culpabilização das vítimas, no ponto exato do foco. Texto conferido em raw/biblia-acf/lucas/13.md: v. 2 'Cuidais vós que esses galileus foram mais pecadores do que todos os galileus, por terem padecido tais coisas?'; v. 3 'Não, vos digo; antes, se não vos arrependerdes, todos de igual modo perecereis.'; v. 4 'aqueles dezoito, sobre os quais caiu a torre de Siloé e os matou, cuidais que foram mais culpados do que todos quantos homens habitam em Jerusalém?'; v. 5 repete o 'Não'. Citação de Lucas (não do Pentateuco), logo cite.py não se aplica; o texto está na ACF do raw.",
+     "cuidados": [
+      "O 'todos de igual modo perecereis' (v. 3,5) pode soar como ameaça. Explicar como chamado à vigilância e à renovação íntima, no sentido da q. 741 e da q. 740, não como castigo iminente.",
+      "Usar a redação ACF do raw ao citar literalmente, e dizer a versão (ACF); a wiki do Pentateuco usa outra tradução para outros textos, então não misturar.",
+      "Excelente para a interação 3 (a pergunta que o povo fazia). Posicionar ANTES de Niterói, para que a plateia já ouça o 'Não' de Jesus quando chegar ao § 20 do Irmão X."
+     ]
+    },
+    {
+     "titulo": "O grão de trigo que morre (Jo 12:24)",
+     "apto": true,
+     "risco_misatribuicao": "baixo",
+     "efetividade": "alta",
+     "ja_usado": "",
+     "motivo": "Imagem concreta e sem filosofia para a q. 728 com público iniciante; permite interação com objeto. Texto conferido em raw/biblia-acf/joao/12.md v. 24: 'se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto.' Reforçar com Gênese, cap. III, itens 21-23 (verificado: item 23 traz 'É necessária a luta para o desenvolvimento do Espírito...'; usar cite.py literal para a 'veste' do item 21 se for aspear).",
+     "cuidados": [
+      "Kardec não comenta Jo 12:24 diretamente a respeito da lei de destruição; apresentar como ilustração à luz da q. 728, não como interpretação oficial.",
+      "A imagem fala de morte do grão, não de morte de pessoas; evitar aplicar a falecimentos recentes na plateia e não deixar a metáfora suavizar a violação da lei pelo excesso (a q. 735 deve vir logo em seguida).",
+      "Levar um grão real é recurso simples e adequado ao grupo pequeno (sem figuras nos slides)."
+     ]
+    },
+    {
+     "titulo": "Joio e trigo: a ceifa e a separação (Mt 13:24-30)",
+     "apto": false,
+     "risco_misatribuicao": "médio",
+     "efetividade": "baixa",
+     "ja_usado": "",
+     "motivo": "Toca o foco só de forma oblíqua (separação no tempo da ceifa), a ligação com q. 729 e 756 é forçada e a parábola costuma ser lida na chave do juízo final, o que importa ameaça e teologia do castigo para uma palestra de iniciantes. Redundante com Lc 13 (Jesus sobre vigilância) e com o grão de trigo (imagem agrícola). Texto de Mt 13 e o trecho de ESE cap. XVIII não foram conferidos aqui; sem ganho que justifique a verificação.",
+     "cuidados": []
+    },
+    {
+     "titulo": "Os passarinhos e a Providência (Lc 12:6)",
+     "apto": false,
+     "risco_misatribuicao": "baixo",
+     "efetividade": "baixa",
+     "ja_usado": "",
+     "motivo": "Texto conferido (raw/biblia-acf/lucas/12.md v. 6: 'Não se vendem cinco passarinhos por dois ceitis? E nenhum deles está esquecido diante de Deus.'), mas serve ao trecho sobre animais/caça, que o foco manda tratar sem polêmica de alimentação e caça. Adicionaria um tópico lateral sem tocar o caso central do flagelo; seria um tempero de 20 segundos que não precisa de 'caso'. Se o palestrante quiser, usar apenas como uma frase de apoio à q. 735, não como caso.",
+     "cuidados": []
+    },
+    {
+     "titulo": "Verger e Lemaire: o que a execução não resolve (C&I)",
+     "apto": false,
+     "risco_misatribuicao": "médio",
+     "efetividade": "média",
+     "ja_usado": "slides/indulgencia (Lemaire)",
+     "motivo": "Pena de morte é tema opcional/breve no foco; o caso é denso (guilhotina, dois criminosos), leva a debate político que o palestrante quer evitar, e puxa a palestra para longe do flagelo e do limite necessidade/excesso. A localização existe (C&I, 2ª parte, cap. VI, 'Criminosos arrependidos', raw/kardec/pentateuco/ceu-e-inferno.md l. 3043-3211, relatos nominais sem numeração de item), mas as aspas do digest (Verger 'Lamento o que fiz...'; Lemaire 'Compaixão') não foram conferidas literalmente nesta passagem. Reserva: se perguntarem da pena de morte, usar só LE q. 760-761 e, no máximo, a frase de Lemaire sobre as vítimas, conferida com cite.py na hora.",
+     "cuidados": []
+    }
+   ],
+   "aprovados": []
+  },
+  "verificacoes": [
+   {
+    "sigla": "LE",
+    "ref": "q. 728",
+    "afirmacao": "Destruição é lei da natureza; o que chamamos destruição é transformação para renovação e melhoria dos seres.",
+    "status": "confirmed",
+    "texto_literal": "Preciso é que tudo se destrua para renascer e se regenerar; porque, o que chamais destruição não passa de uma transformação, que tem por fim a renovação e melhoria dos seres vivos.",
+    "locus_corrigido": "",
+    "nota": "Locus existe (Parte 3, cap. VI) e o texto sustenta literalmente a afirmação."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 728a",
+    "afirmacao": "Só o envoltório é destruído; o princípio inteligente é indestrutível; duplo fim da destruição recíproca.",
+    "status": "confirmed",
+    "texto_literal": "Sempre, porém, é apenas esse envoltório que é destruído; (...) A parte essencial é o princípio inteligente, que não se pode destruir (...) duplo fim: manutenção do equilíbrio na reprodução (...) e utilização dos despojos do envoltório exterior.",
+    "locus_corrigido": "",
+    "nota": "Item a) da q. 728; envoltório destruído, princípio inteligente indestrutível e duplo fim, tudo literal."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 729",
+    "afirmacao": "A natureza cerca os seres de meios de conservação para que a destruição não se dê antes do tempo.",
+    "status": "confirmed",
+    "texto_literal": "A fim de que a destruição não se dê antes do tempo. Toda destruição antecipada obsta ao desenvolvimento do princípio inteligente.",
+    "locus_corrigido": "",
+    "nota": "Resposta à pergunta sobre os meios de preservação e conservação; sentido preservado."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 730",
+    "afirmacao": "O homem deve prolongar a vida para cumprir sua tarefa; o instinto de conservação o sustenta nas provas.",
+    "status": "confirmed",
+    "texto_literal": "o homem deve procurar prolongar a vida para cumprir a sua tarefa. Tal o motivo por que Deus lhe deu o instinto de conservação, instinto que o sustenta nas provas.",
+    "locus_corrigido": "",
+    "nota": "Literal."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 731",
+    "afirmacao": "Os agentes de destruição ao lado dos de conservação são o remédio ao lado do mal.",
+    "status": "confirmed",
+    "texto_literal": "É o remédio ao lado do mal. Já dissemos: para manter o equilíbrio e servir de contrapeso.",
+    "locus_corrigido": "",
+    "nota": "Literal."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 732",
+    "afirmacao": "A necessidade de destruição é proporcional à materialidade dos mundos e cessa nos depurados.",
+    "status": "confirmed",
+    "texto_literal": "Guarda proporções com o estado mais ou menos material dos mundos. Cessa, quando o físico e o moral se acham mais depurados.",
+    "locus_corrigido": "",
+    "nota": "Literal."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 733",
+    "afirmacao": "O horror à destruição cresce com o desenvolvimento intelectual e moral: lei de transição.",
+    "status": "confirmed",
+    "texto_literal": "Essa necessidade se enfraquece no homem, à medida que o Espírito sobrepuja a matéria. Assim é que (...) o horror à destruição cresce com o desenvolvimento intelectual e moral.",
+    "locus_corrigido": "",
+    "nota": "O horror crescente é literal; a expressão 'lei de transição' é interpretação do apresentador (o texto fala em enfraquecimento gradual da necessidade), compatível com o sentido."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 734",
+    "afirmacao": "O direito de destruir é regulado pela necessidade; o abuso jamais constituiu direito.",
+    "status": "confirmed",
+    "texto_literal": "Tal direito se acha regulado pela necessidade, que ele tem, de prover ao seu sustento e à sua segurança. O abuso jamais constituiu direito.",
+    "locus_corrigido": "",
+    "nota": "Literal."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 735",
+    "afirmacao": "Toda destruição que excede os limites da necessidade é violação da lei de Deus; o homem prestará contas do abuso.",
+    "status": "confirmed",
+    "texto_literal": "Toda destruição que excede os limites da necessidade é uma violação da lei de Deus. (...) Terá que prestar contas do abuso da liberdade que lhe foi concedida.",
+    "locus_corrigido": "",
+    "nota": "Literal."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 737",
+    "afirmacao": "Os flagelos fazem a humanidade progredir mais depressa.",
+    "status": "confirmed",
+    "texto_literal": "Para fazê-la progredir mais depressa. (...) Essas subversões, porém, são frequentemente necessárias para que mais pronto se dê o advento de uma melhor ordem de coisas.",
+    "locus_corrigido": "",
+    "nota": "Literal: resposta à pergunta sobre os flagelos destruidores."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 738",
+    "afirmacao": "Deus emprega todos os dias outros meios de progresso, que o homem desaproveita.",
+    "status": "confirmed",
+    "texto_literal": "“Sim, e os emprega todos os dias, pois que deu a cada um os meios de progredir pelo conhecimento do bem e do mal. O homem, porém, não se aproveita desses meios.”",
+    "locus_corrigido": "",
+    "nota": "Locus existe (Parte 3ª, cap. VI); texto sustenta literalmente a afirmação."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 738a",
+    "afirmacao": "Nos flagelos, o general cuida dos soldados (Espíritos), não dos uniformes (corpos) — resposta à morte conjunta de bons e maus.",
+    "status": "confirmed",
+    "texto_literal": "Os corpos são meros disfarces... exército cujos soldados... ficassem com seus uniformes estragados... O general se preocupa mais com seus soldados do que com os uniformes deles.",
+    "locus_corrigido": "",
+    "nota": "Subitem a) resolvido pelo cite.py; responde à pergunta sobre bons e maus sucumbirem juntos; analogia soldados/uniformes literal."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 738b",
+    "afirmacao": "As vítimas acham compensação em outra vida; no flagelo apenas maior número parte ao mesmo tempo.",
+    "status": "confirmed",
+    "texto_literal": "Em outra vida, essas vítimas acharão ampla compensação aos seus sofrimentos... A única diferença, em caso de flagelo, é que maior número parte ao mesmo tempo.",
+    "locus_corrigido": "",
+    "nota": "Subitem b) e o comentário seguinte sustentam ambas as partes da afirmação (compensação condicionada a suportar sem murmurar)."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 739",
+    "afirmacao": "Flagelos têm utilidade física, às vezes só sentida pelas gerações vindouras.",
+    "status": "confirmed",
+    "texto_literal": "“Têm; mudam, por vezes, as condições de uma região. Mas em muitos casos o bem que deles resulta só as gerações vindouras o experimentam.”",
+    "locus_corrigido": "",
+    "nota": "Bate literalmente."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 740",
+    "afirmacao": "Flagelos são provas morais que dão ensejo à abnegação, ao desinteresse e ao amor ao próximo.",
+    "status": "confirmed",
+    "texto_literal": "“Os flagelos são provas que dão ao homem ocasião de exercitar a sua inteligência... ensejo de manifestar seus sentimentos de abnegação, de desinteresse e de amor ao próximo, se não estiver dominado pelo egoísmo.”",
+    "locus_corrigido": "",
+    "nota": "Bate; ressalva 'se não estiver dominado pelo egoísmo' é condição, não contradiz."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 741",
+    "afirmacao": "Muitos flagelos resultam da imprevidência humana e podem ser prevenidos; ciência aliada à caridade.",
+    "status": "confirmed",
+    "texto_literal": "“Muitos flagelos resultam da imprevidência do homem... prevenir, se lhes souber pesquisar as causas.” ... aos cuidados da sua conservação pessoal souber aliar o sentimento de verdadeira caridade",
+    "locus_corrigido": "",
+    "nota": "Sustentado; ciência+caridade vem do comentário de Kardec após a resposta. Ressalva: existem males gerais nos decretos da Providência."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 742",
+    "afirmacao": "(Menção breve) A guerra nasce da predominância da natureza animal e diminui com o progresso.",
+    "status": "confirmed",
+    "texto_literal": "“Predominância da natureza animal sobre a natureza espiritual e transbordamento das paixões... À medida que o homem progride, menos frequente se torna a guerra”",
+    "locus_corrigido": "",
+    "nota": "Bate."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 752",
+    "afirmacao": "A crueldade é o instinto de destruição no que tem de pior e jamais é necessidade.",
+    "status": "confirmed",
+    "texto_literal": "“É o instinto de destruição no que tem de pior, porquanto, se, algumas vezes, a destruição constitui uma necessidade, com a crueldade jamais se dá o mesmo.”",
+    "locus_corrigido": "",
+    "nota": "Bate literalmente."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 754",
+    "afirmacao": "O senso moral existe em todos, latente nos cruéis, e deles fará seres bons.",
+    "status": "confirmed",
+    "texto_literal": "“o senso moral existe, como princípio, em todos os homens. É esse senso moral que dos seres cruéis fará mais tarde seres bons e humanos.”",
+    "locus_corrigido": "",
+    "nota": "Bate; 'latente' vem do comentário seguinte ('rudimentar ou latente') e da imagem do perfume no gérmen — paráfrase legítima."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 756",
+    "afirmacao": "Os malfazejos renascem sob outros envoltórios com mais experiência — reencarnação, não extermínio.",
+    "status": "confirmed",
+    "texto_literal": "“desaparecerão para renascer sob outros envoltórios. Como então terão mais experiência, compreenderão melhor o bem e o mal.”",
+    "locus_corrigido": "",
+    "nota": "Bate; 'desaparecerão gradualmente' (não extermínio) e reencarnação explícitos."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 760",
+    "afirmacao": "(Opcional) A pena de morte desaparecerá e sua supressão marcará progresso.",
+    "status": "confirmed",
+    "texto_literal": "\"Incontestavelmente desaparecerá e a sua supressão assinalará um progresso da humanidade.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe (Parte 3, cap. VI); texto sustenta literalmente a afirmação."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 761",
+    "afirmacao": "(Opcional) Há outros meios de proteção; é preciso abrir ao criminoso a porta do arrependimento.",
+    "status": "confirmed",
+    "texto_literal": "\"Há outros meios de ele se preservar do perigo, que não matando. Ademais, é preciso abrir, e não fechar, ao criminoso a porta do arrependimento.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe; paráfrase fiel."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 853",
+    "afirmacao": "Fatal, no sentido verdadeiro, só o instante da morte.",
+    "status": "confirmed",
+    "texto_literal": "\"Fatal, no verdadeiro sentido da palavra, só o instante da morte o é.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe (Parte 3, cap. X); paráfrase exata."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 859",
+    "afirmacao": "Nem tudo o que sucede está escrito; só as grandes dores úteis à depuração Deus prevê.",
+    "status": "confirmed",
+    "texto_literal": "\"Não creias, entretanto, que tudo o que sucede esteja escrito... Só as grandes dores, os fatos importantes e capazes de influir no moral, Deus os prevê, porque são úteis à tua depuração e à tua instrução.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe; o texto sustenta ambas as partes da afirmação."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 886",
+    "afirmacao": "Caridade segundo Jesus: benevolência, indulgência, perdão — postura diante das vítimas e dos responsáveis.",
+    "status": "confirmed",
+    "texto_literal": "\"Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas.\" Comentário: a caridade, segundo Jesus, abrange todas as relações com os semelhantes.",
+    "locus_corrigido": "",
+    "nota": "Locus existe (Parte 3, cap. XI); benevolência, indulgência e perdão literais. A aplicação a vítimas e responsáveis é extensão do palestrante, compatível com o comentário (caridade em todas as relações, sem humilhar os desafortunados)."
+   },
+   {
+    "sigla": "Gênese",
+    "ref": "cap. III, item 20",
+    "afirmacao": "A destruição recíproca parece contrária à bondade de Deus só para quem restringe a visão à matéria e à vida presente.",
+    "status": "confirmed",
+    "texto_literal": "\"Para quem apenas vê a matéria e restringe à vida presente a sua visão, há de isso, com efeito, parecer uma imperfeição na obra divina.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe; texto sustenta a afirmação."
+   },
+   {
+    "sigla": "Gênese",
+    "ref": "cap. III, item 21",
+    "afirmacao": "A verdadeira vida está no princípio inteligente, não no invólucro; trocar de corpo é como trocar de vestes.",
+    "status": "confirmed",
+    "texto_literal": "\"A verdadeira vida... não está no invólucro corporal, do mesmo que não está no vestuário. Está no princípio inteligente que preexiste e sobrevive ao corpo.\" ... \"como se um homem mudasse cem vezes no ano as suas vestes.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe; a metáfora da veste é literal."
+   },
+   {
+    "sigla": "Gênese",
+    "ref": "cap. III, item 22",
+    "afirmacao": "Utilidade física: é o corpo que se nutre do corpo, sem que o Espírito se aniquile.",
+    "status": "confirmed",
+    "texto_literal": "\"é o corpo que se nutre do corpo, sem que o Espírito se aniquile ou altere.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe; o item chama essa utilidade de \"puramente física\"."
+   },
+   {
+    "sigla": "Gênese",
+    "ref": "cap. III, item 23",
+    "afirmacao": "Utilidade moral: a luta desenvolve o Espírito; o mais forte só tira ao mais fraco a veste de carne.",
+    "status": "confirmed",
+    "texto_literal": "\"É necessária a luta para o desenvolvimento do Espírito... que foi o que o mais forte ou o mais destro tirou ao mais fraco? A veste de carne, nada mais.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe; texto literal sustenta a afirmação."
+   },
+   {
+    "sigla": "Gênese",
+    "ref": "cap. III, item 24",
+    "afirmacao": "Com o senso moral, a necessidade de destruir diminui; o homem ganha horror ao sangue e a luta se torna intelectual.",
+    "status": "confirmed",
+    "texto_literal": "\"à medida que o senso moral prepondera, desenvolve-se a sensibilidade, diminui a necessidade de destruir... O homem ganha horror ao sangue... a luta, de sangrenta e brutal que era, se torna puramente intelectual.\"",
+    "locus_corrigido": "",
+    "nota": "Locus existe; os três elementos da afirmação estão literais."
+   },
+   {
+    "sigla": "Gênese",
+    "ref": "cap. XVIII, item 33",
+    "afirmacao": "Os flagelos apenas destroem corpos, não atingem o Espírito; às grandes crises segue-se uma era de progresso.",
+    "status": "confirmed",
+    "texto_literal": "Os flagelos destruidores apenas destroem corpos, não atingem o Espírito; ativam o movimento de vaivém entre o mundo corporal e o mundo espiritual... em todas as épocas da História, às grandes crises sociais se seguiu uma era de progresso.",
+    "locus_corrigido": "",
+    "nota": "Locus resolvido; texto sustenta literalmente as duas partes da afirmação."
+   },
+   {
+    "sigla": "Gênese",
+    "ref": "cap. XVIII, item 34",
+    "afirmacao": "As causas de destruição são como folhas que caem no outono para renascerem mais vivazes.",
+    "status": "confirmed",
+    "texto_literal": "A multiplicidade das causas de destruição constitui sinal característico dos tempos... São as folhas que caem no outono e às quais sucedem outras folhas cheias de vida... para renascerem mais vivazes sob o mesmo sopro de vida",
+    "locus_corrigido": "",
+    "nota": "Locus resolvido; a imagem das folhas do outono e do renascer mais vivaz está no texto."
+   },
+   {
+    "sigla": "ESE",
+    "ref": "cap. V, item 4",
+    "afirmacao": "Muitas aflições têm causa na vida presente: imprevidência, orgulho, ambição.",
+    "status": "confirmed",
+    "texto_literal": "Umas [vicissitudes] têm sua causa na vida presente... Quantos são vítimas de sua imprevidência, de seu orgulho e de sua ambição!",
+    "locus_corrigido": "",
+    "nota": "Sustenta literalmente imprevidência, orgulho e ambição como causas atuais das aflições."
+   },
+   {
+    "sigla": "ESE",
+    "ref": "cap. V, item 6",
+    "afirmacao": "Há males, como acidentes imprevisíveis e flagelos naturais, cuja causa não está na vida atual.",
+    "status": "confirmed",
+    "texto_literal": "outros há também aos quais... ele é completamente estranho... os acidentes que nenhuma previsão poderia impedir... os flagelos naturais... se esta [causa] não se encontra na vida atual, há de ser anterior a essa vida",
+    "locus_corrigido": "",
+    "nota": "Acidentes e flagelos naturais citados expressamente; causa deduzida de existência anterior. Ressalva: Kardec diz 'parecem' atingi-lo por fatalidade, e o argumento é a pluralidade de existências, não que todo mal seja expiação (ver item 9)."
+   },
+   {
+    "sigla": "ESE",
+    "ref": "cap. V, item 9",
+    "afirmacao": "Nem todo sofrimento denota falta: a expiação serve sempre de prova, mas nem sempre a prova é expiação — não culpabilizar as vítimas.",
+    "status": "confirmed",
+    "texto_literal": "Não há crer, no entanto, que todo sofrimento suportado neste mundo denote a existência de uma determinada falta... a expiação serve sempre de prova, mas nem sempre a prova é uma expiação.",
+    "locus_corrigido": "",
+    "nota": "Texto sustenta a distinção prova/expiação e que nem todo sofrimento denota falta. 'Não culpabilizar as vítimas' é inferência pastoral legítima, não frase literal de Kardec; apresentar como aplicação, não como citação."
+   },
+   {
+    "sigla": "ESE",
+    "ref": "cap. XXV, item 2",
+    "afirmacao": "“Ajuda-te, que o céu te ajudará”: lei do trabalho e do progresso, base da prevenção dos flagelos.",
+    "status": "confirmed",
+    "texto_literal": "Buscai e achareis é análoga a esta outra: Ajuda-te a ti mesmo, que o céu te ajudará. É o princípio da lei do trabalho e, por conseguinte, da lei do progresso",
+    "locus_corrigido": "",
+    "nota": "Máxima e lei do trabalho/progresso confirmadas. 'Base da prevenção dos flagelos' NÃO está no item (Kardec trata do progresso pelo trabalho e da reencarnação); é extrapolação do palestrante, aceitável só se marcada como aplicação."
+   },
+   {
+    "sigla": "LE",
+    "ref": "q. 843",
+    "afirmacao": "definição de livre-arbítrio",
+    "status": "confirmed",
+    "texto_literal": "843. Tem o homem o livre-arbítrio de seus atos? 'Pois que tem a liberdade de pensar, tem igualmente a de obrar. Sem o livre-arbítrio, o homem seria máquina.'",
+    "locus_corrigido": "",
+    "nota": "Locus existe (Parte 3ª, cap. X). Não é definição formal, mas afirma o livre-arbítrio como liberdade de pensar e obrar; suficiente como definição de trabalho."
+   },
+   {
+    "sigla": "ESE",
+    "ref": "cap. V, itens 6",
+    "afirmacao": "Objeção que a plateia faz ao caso Lião/Niterói: então toda vítima de tragédia estava pagando uma dívida? Isso culpa as vítimas.",
+    "status": "uncertain",
+    "texto_literal": "o homem, pois, nem sempre é punido, ou punido completamente, na sua existência atual... aquele que sofre está expiando o seu passado. [item 9:] Não há crer... que todo sofrimento suportado neste mundo denote a existência de uma determinada falta.",
+    "locus_corrigido": "cap. V, item 6 (origem da objeção) e cap. V, item 9 (resposta)",
+    "nota": "Ref malformada ('itens 6'): cite.py devolveu o capítulo inteiro, não o item. O item 6 dá origem à objeção (aquele que sofre está expiando o passado), mas a resposta à objeção está no item 9, não no 6. Corrigir a ref para 'item 6' e citar o item 9 como resposta."
+   }
+  ],
+  "arcos": [
+   {
+    "angulo": "Problematização — a tese a contestar é a leitura corrente de que destruição é o contrário de Deus: obra do mal, do acaso ou do castigo (\"se Deus é bom, não haveria destruição\"; \"quem morre numa tragédia estava pagando\"). O arco desmonta a tese pelo contraste em três passos: (1) a destruição é lei de Deus porque é transformação (q. 728); (2) o que viola a lei não é destruir, é exceder a necessidade — abuso e crueldade (q. 734-735, 752); (3) o flagelo não é castigo cego nem sentença sobre as vítimas, e sim ocasião de progresso, solidariedade e prevenção (Lc 13:1-5; q. 738a, 740, 741). Guerras omitidas (no máximo meia frase serena da q. 742 na parte 4, se o tempo pedir); duelo fora; pena de morte só como nota opcional na parte 5.",
+    "titulo": "Lei de destruição: o que se destrói, o que se transforma",
+    "abertura": "Kardec abre o capítulo com uma pergunta que soa estranha a quem chega: \"É lei da natureza a destruição?\" (LE, q. 728). [Interação 1, de mão levantada: \"Quem aqui diria que sim? Quem diria que destruição é coisa do mal, que Deus não quer?\"] — Critério C (pergunta literal de Kardec). A resposta dos Espíritos vira de cabeça para baixo a leitura comum: \"o que chamais destruição não passa de uma transformação\".",
+    "partes": [
+     {
+      "titulo": "Parte 1 — Destruir ou transformar?",
+      "pergunta_ponte": "Se tudo precisa se destruir para renascer, o que, afinal, morre — e o que fica?",
+      "criterio": "B",
+      "citacoes": [
+       "LE, q. 728",
+       "LE, q. 728a",
+       "Jo 12:24",
+       "Gênese, cap. III, item 20",
+       "Gênese, cap. III, item 21",
+       "LE, q. 729",
+       "LE, q. 730",
+       "LE, q. 731"
+      ],
+      "glosa": "Destrói-se só o envoltório; o princípio inteligente se elabora nas metamorfoses, como o grão de trigo que morre para dar fruto e o homem que troca de vestes sem deixar de ser homem. Mas a mesma lei cerca o ser de meios de conservação: destruir antes do tempo atrapalha o Espírito — por isso a vida é sagrada (definir aqui: destruição, transformação, princípio inteligente, envoltório)."
+     },
+     {
+      "titulo": "Parte 2 — A régua da necessidade",
+      "pergunta_ponte": "Se destruir é lei de Deus, então o homem que mata por diversão também está cumprindo a lei?",
+      "criterio": "B",
+      "citacoes": [
+       "LE, q. 732",
+       "LE, q. 733",
+       "LE, q. 734",
+       "LE, q. 735",
+       "Gênese, cap. III, item 22",
+       "Gênese, cap. III, item 23"
+      ],
+      "glosa": "A necessidade de destruir é proporcional à materialidade e diminui à medida que o Espírito sobrepuja a matéria. O limite é a necessidade de sustento e segurança: \"o abuso jamais constituiu direito\", e o homem, dotado de livre-arbítrio, prestará contas do excesso (definir: necessidade, abuso, livre-arbítrio). [Interação 2, breve: \"Que exemplo do dia a dia vocês dariam de destruição que passa da necessidade?\"]"
+     },
+     {
+      "titulo": "Parte 3 — Crueldade: a destruição no que tem de pior",
+      "pergunta_ponte": "E quando a destruição não tem necessidade nenhuma — quando é feita por prazer, entre aplausos?",
+      "criterio": "B",
+      "citacoes": [
+       "LE, q. 752",
+       "LE, q. 754",
+       "LE, q. 756",
+       "Mt 5:21-22"
+      ],
+      "glosa": "A crueldade nunca é necessidade e revela natureza ainda atrasada, mas o senso moral existe latente em todos, \"como o princípio do perfume no gérmen da flor\". A resposta de Deus ao cruel não é o extermínio: é a reencarnação, que o traz de volta com mais experiência. Jesus leva o mandamento à raiz interior (a ira contra o irmão). Prepara o caso de Lião."
+     },
+     {
+      "titulo": "Parte 4 — Flagelos: castigo ou ocasião?",
+      "pergunta_ponte": "Diante dos galileus mortos e dos dezoito sobre quem caiu a torre de Siloé, Jesus pergunta: \"cuidais que foram mais culpados do que todos quantos homens habitam em Jerusalém?\"",
+      "criterio": "C",
+      "citacoes": [
+       "Lc 13:1-5",
+       "LE, q. 737",
+       "LE, q. 738",
+       "LE, q. 738a",
+       "LE, q. 738b",
+       "ESE, cap. V, item 9",
+       "LE, q. 740",
+       "LE, q. 741",
+       "ESE, cap. XXV, item 2",
+       "Emmanuel / Chico Xavier, Chico Xavier pede licença, cap. 19, itens 9-10",
+       "Gênese, cap. XVIII, item 33"
+      ],
+      "glosa": "Jesus recusa culpar as vítimas e converte a tragédia em convite à reforma de quem fica. Os flagelos aceleram o progresso; no flagelo o general cuida dos soldados, não dos uniformes, e nem toda prova é expiação. Sem fatalismo: muitos flagelos vêm da imprevidência e o homem pode preveni-los quando alia a ciência à caridade; de toda calamidade ele sai \"com mais experiência e mais luz\" (Emmanuel, eco da q. 741). Definir: flagelos. (Guerra: omitir, ou no máximo meia frase da q. 742.)"
+     },
+     {
+      "titulo": "Parte 5 — Uma lei de transição",
+      "pergunta_ponte": "Se o cruel volta \"como o mau grão se separa do bom\" (q. 756), para onde caminha a própria lei de destruição?",
+      "criterio": "B",
+      "citacoes": [
+       "Gênese, cap. III, item 24",
+       "Gênese, cap. XVIII, item 34",
+       "LE, q. 760 (opcional)",
+       "LE, q. 761 (opcional)"
+      ],
+      "glosa": "Com o senso moral, o homem ganha horror ao sangue e a luta passa a ser contra as dificuldades, não contra os semelhantes; as destruições são folhas de outono que caem para renascer. Se houver tempo, uma nota serena: a pena de morte desaparecerá, porque é preciso abrir ao criminoso \"a porta do arrependimento\"."
+     }
+    ],
+    "para_meditar": "\"Lião, 177 — Niterói, 1961\": Irmão X / Chico Xavier, Cartas e Crônicas, cap. 6 (§§ 1, 17-20: a multidão que levanta a mão para queimar mil mulheres e crianças cristãs; quase dezoito séculos depois, \"a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis\" no incêndio do circo de Niterói, 17/12/1961). Contar Lião em ritmo seco, sem os suplícios; deixar claro que o texto fala dos responsáveis de Lião, nunca que toda vítima de Niterói era culpada (muitas eram crianças) — emoldurar com Lc 13:1-5, LE q. 738a, 740 e 741. Contraponto: Druso, André Luiz / Chico Xavier, Ação e Reação, cap. 18 (\"se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um\"; recusa atormentar os encarnados \"com pensamentos de temor e flagelação\"). [Interação 3, com delicadeza: \"Alguém se lembra dessa tragédia ou já ouviu falar dela?\" — se o silêncio pesar, trocar por \"por que a dor alcança também quem parece inocente?\"]",
+    "sintese": [
+     "É lei da natureza a destruição? Sim — e por isso é lei de Deus: o que chamamos destruição é transformação; morre o envoltório, o Espírito permanece (q. 728; Gênese III, 21; Jo 12:24).",
+     "A lei não autoriza tudo: a régua é a necessidade, e \"o abuso jamais constituiu direito\"; destruir além dela viola a lei de Deus (q. 734-735).",
+     "A crueldade é a destruição no seu pior, mas nem o cruel está perdido: o senso moral germina nele, e a reencarnação o reeduca (q. 752, 754, 756 — Lião e Niterói).",
+     "Diante da tragédia coletiva, nem castigo cego nem acusação às vítimas: Jesus pergunta se eram \"mais culpados\" e responde que não; o flagelo é ocasião de amor ao próximo e de prevenção (Lc 13:1-5; q. 738a, 740, 741).",
+     "É uma lei de transição: quanto mais o Espírito cresce, mais horror ao sangue — e a luta passa a ser contra as dificuldades, não contra os semelhantes (q. 733; Gênese III, 24)."
+    ],
+    "encerramento": "\"Não temais os que matam o corpo e não podem matar a alma […] nenhum deles cairá em terra sem a vontade de vosso Pai […] Não temais, pois\" (Mt 10:28-31) — lido com Gênese, cap. XVIII, item 33: os flagelos \"apenas destroem corpos, não atingem o Espírito\". Convite à reforma íntima: vigiar a destruição que começa em nós (Mt 5:21-22) e fazer de cada dor coletiva ocasião de socorro."
+   }
+  ],
+  "juri": {
+   "vencedor": 0,
+   "scores": [],
+   "enxertos": ""
+  },
+  "iconografia": []
+ }
+}

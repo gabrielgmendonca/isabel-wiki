@@ -1,7 +1,7 @@
 ---
 title: "Lei de destruição"
 tipo: conceito
-fontes: [LE, ESE, C&I, Gênese, RE, NT, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, Chico Xavier, Yvonne Pereira]
+fontes: [LE, ESE, C&I, Gênese, RE, NT, Irmão X/Chico Xavier, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, Chico Xavier, Yvonne Pereira]
 tags: [destruicao, guerra, pena-de-morte, crueldade, flagelos, duelo, assassínio, legítima-defesa, lei-moral, obra/le, lei/destruicao, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/moral, tema/sociedade, obra/ese, obra/genese, obra/ci, obra/re]
 atualizado_em: 2026-10-17
 status: ativo
@@ -66,6 +66,8 @@ Os flagelos são também provas morais: dão ao homem ocasião "de exercitar a s
 Isso não leva ao fatalismo. "Muitos flagelos resultam da imprevidência do homem", e ele os vai podendo prevenir "se lhes souber pesquisar as causas" (LE, q. 741). Kardec lista a ciência, a engenharia, a agricultura e a higiene como meios de atenuar desastres, e pergunta o que o homem não fará "quando aos cuidados da sua conservação pessoal souber aliar o sentimento de verdadeira caridade para com os seus semelhantes" (LE, q. 741, comentário).
 
 Na *Gênese*, o princípio volta no capítulo sobre os tempos de transição: "Os flagelos destruidores apenas destroem corpos, não atingem o Espírito; ativam o movimento de vaivém entre o mundo corporal e o mundo espiritual" (Gênese, cap. XVIII, item 33). Ver [[wiki/conceitos/transicao-planetaria]].
+
+Nada disso autoriza julgar as vítimas. Jesus, lembrando os dezoito "sobre os quais caiu a torre de Siloé", pergunta: "cuidais que foram mais culpados do que todos quantos homens habitam em Jerusalém? Não, vos digo" (Lc 13:4-5). E Kardec adverte que "nem sempre a prova é uma expiação" (ESE, cap. V, item 9). Estudo completo em [[wiki/questoes/flagelos-e-as-vitimas]].
 
 ### Guerras
 
@@ -154,6 +156,12 @@ Ainda em *O Consolador*, Emmanuel reúne num só movimento a pena de morte (q. 7
 
 Chico Xavier lê as mortes coletivas como "provações coletivas que coletivamente adquirimos", resgate de dívidas de quando estamos "acompliciados nas mesmas culpas" (Chico Xavier, *Pinga-Fogo II*, 1:56:00). A leitura completa a q. 738a, que trata da justiça dos flagelos em que morrem juntos o bom e o mau. Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
 
+### Irmão X e Emmanuel: o circo de Niterói (1961)
+
+Em *Cartas e Crônicas*, Irmão X narra a perseguição aos cristãos em Lião, no ano 177: a multidão aprova queimar na arena cerca de mil mulheres e crianças, e "mais de mil pessoas, ávidas de crueldade, vasculharam residências humildes" (Irmão X / Chico Xavier, *Cartas e Crônicas*, cap. 6, item 19). Quase dezoito séculos depois, "a justiça da Lei, através da reencarnação, reaproximou todos os responsáveis" no incêndio de um circo em Niterói, em 17 de dezembro de 1961 (cap. 6, item 20). O relato une as duas pontas do capítulo: a crueldade (q. 752) e o cruel que renasce "sob outros envoltórios" (q. 756). O texto fala dos *responsáveis* de Lião, e não de cada vítima de Niterói.
+
+Em *Chico Xavier pede licença*, Emmanuel responde por que Deus permite as mortes nos grandes incêndios. Fala sempre em "nós", sem apontar ninguém: "renascemos no Planeta em grupos compromissados para a redenção múltipla" (Emmanuel / Chico Xavier, *Chico Xavier pede licença*, cap. 19, item 3). Ecoa a q. 741: de toda calamidade "o Homem se retira com mais experiência e mais luz no cérebro e no coração, para defender-se e valorizar a vida" (item 10). E pede: "Lamentemos sem desespero quantos se fizeram vítimas de desastres que nos confrangem a alma. A dor de todos eles é a nossa dor." (item 11). O comentário que segue o item 12 é de Herculano Pires, não de Emmanuel. Ver [[wiki/questoes/flagelos-e-as-vitimas]].
+
 ### André Luiz: "a morte é diferente para cada um" (*Ação e Reação*)
 
 No cap. 18 de *Ação e Reação*, André Luiz acompanha o socorro às vítimas de um avião que bateu numa serra. Dos catorze mortos, só seis são retirados de imediato. O instrutor Druso explica: "se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um". Os outros ficam presos aos corpos por horas ou dias, porque "o gênero de vida que alimentamos no estágio físico dita as verdadeiras condições de nossa morte" (André Luiz / Chico Xavier, *Ação e Reação*, cap. 18). É a q. 738a vista de perto: o acidente é coletivo, mas cada Espírito o atravessa conforme o que é.
@@ -193,7 +201,7 @@ Não há divergência registrada entre as fontes de nível 2 a 4 e o capítulo d
 
 ## Páginas relacionadas
 
-- **Questões deste capítulo**: [[wiki/questoes/destruicao-como-transformacao]] (q. 728) · [[wiki/questoes/destruicao-alem-da-necessidade]] (q. 735)
+- **Questões deste capítulo**: [[wiki/questoes/destruicao-como-transformacao]] (q. 728) · [[wiki/questoes/destruicao-alem-da-necessidade]] (q. 735) · [[wiki/questoes/flagelos-e-as-vitimas]] (q. 738a)
 - **Texto do capítulo**: [[wiki/pentateuco/livro-dos-espiritos/parte-3-cap-vi]] · casos de executados: [[wiki/pentateuco/ceu-e-inferno/parte-2-cap-vi]]
 - **Leis vizinhas**: [[wiki/conceitos/leis-morais/index]] · [[wiki/conceitos/lei-natural]] · [[wiki/conceitos/leis-morais/lei-de-conservacao]] · [[wiki/conceitos/leis-morais/lei-de-sociedade]] · [[wiki/conceitos/leis-morais/lei-do-progresso]] · [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]]
 - **Temas ligados**: [[wiki/conceitos/morte]] · [[wiki/conceitos/suicidio]] · [[wiki/aprofundamentos/aborto]] · [[wiki/conceitos/transicao-planetaria]] · [[wiki/conceitos/codigo-penal-da-vida-futura]] · [[wiki/conceitos/livre-arbitrio]] · [[wiki/conceitos/principio-inteligente]] · [[wiki/questoes/alma-dos-animais]]
@@ -215,4 +223,7 @@ Não há divergência registrada entre as fontes de nível 2 a 4 e o capítulo d
 - XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944, caps. 24, 42, 43. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
 - XAVIER, Francisco Cândido (André Luiz). *Ação e Reação*. Rio de Janeiro: FEB, 1957, cap. 18. Edição: [[raw/mediuns/chico-xavier/andre-luiz/acao-e-reacao]].
 - XAVIER, Francisco Cândido. *Pinga-Fogo II* (TV Tupi, dez/1971). Ver [[wiki/obras/pinga-fogo]].
+- XAVIER, Francisco Cândido (Irmão X). *Cartas e Crônicas*. FEB, cap. 6. Edição: [[raw/mediuns/chico-xavier/irmao-x/cartas-e-cronicas]].
+- XAVIER, Francisco Cândido; PIRES, J. Herculano. *Chico Xavier pede licença*. Cap. 19, "Tragédia no circo" (Emmanuel, itens 1-12). Edição: [[raw/mediuns/chico-xavier/diversos/chico-xavier-pede-licenca]].
+- *Novo Testamento*: Lc 13:1-5. Kardec, Allan. *O Evangelho segundo o Espiritismo*, cap. V, item 9.
 - PEREIRA, Yvonne A. *As Três Revelações*. 1ª parte, "Não mateis". FEB. Edição: [[raw/autores/yvonne-pereira/as-tres-revelacoes]].
