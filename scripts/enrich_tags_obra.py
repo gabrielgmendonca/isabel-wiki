@@ -19,9 +19,15 @@ FONTES_TO_OBRA = {
 
 TAGS_RE = re.compile(r"^(tags:\s*\[)(.*?)(\]\s*)$")
 FONTES_RE = re.compile(r"^fontes:\s*\[(.*?)\]\s*$")
+TIPO_RE = re.compile(r"^tipo:\s*(.+?)\s*$")
+
+# Páginas geradas por script (publish_pentateuco.py, publish_biblia_nt.py) saem
+# com `tags: []` de propósito e são regeneradas; enriquecê-las suja ~116 arquivos
+# a cada /ingest e polui as páginas de tag obra/*. Mesmos tipos que o lint isenta.
+TIPOS_GERADOS = {"capitulo-pentateuco", "obra-pentateuco", "capitulo-biblico", "livro-biblico"}
 
 
-def extract_fontes(lines: list[str]) -> list[str]:
+def _frontmatter_field(lines: list[str], regex: re.Pattern) -> re.Match | None:
     in_fm = False
     for line in lines:
         if line.strip() == "---":
@@ -30,15 +36,24 @@ def extract_fontes(lines: list[str]) -> list[str]:
             in_fm = True
             continue
         if in_fm:
-            m = FONTES_RE.match(line)
+            m = regex.match(line)
             if m:
-                return [f.strip() for f in m.group(1).split(",") if f.strip()]
-    return []
+                return m
+    return None
+
+
+def extract_fontes(lines: list[str]) -> list[str]:
+    m = _frontmatter_field(lines, FONTES_RE)
+    return [f.strip() for f in m.group(1).split(",") if f.strip()] if m else []
 
 
 def process_file(path: Path) -> bool:
     text = path.read_text(encoding="utf-8")
     lines = text.split("\n")
+
+    tipo = _frontmatter_field(lines, TIPO_RE)
+    if tipo and tipo.group(1) in TIPOS_GERADOS:
+        return False
 
     fontes = extract_fontes(lines)
     new_tags = []
