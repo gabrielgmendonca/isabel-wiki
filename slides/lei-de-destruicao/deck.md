@@ -3,41 +3,56 @@ marp: true
 theme: isabel
 paginate: true
 header: 'Lei de Destruição'
-footer: 'Gabriel Mendonça · 18/10/2026 · C. E. Seareiros da Luz'
+footer: 'Gabriel Mendonça · 05/11/2026 · G. E. Fabiano'
 ---
 
 <!-- slides: origem=wiki/conceitos/leis-morais/lei-de-destruicao.md -->
-<!-- deck-guia pessoal: não projetado; sem imagens; público iniciante; 60 min -->
+<!-- deck projetado para a plateia; orientações de fala vão em notas do apresentador; 60 min -->
 
 # Lei de Destruição
 
 **O Livro dos Espíritos · q. 728–761**
 
-Gabriel Mendonça · 18/10/2026 · C. E. Seareiros da Luz
+Gabriel Mendonça · 05/11/2026 · G. E. Fabiano
 
 ---
 
-<!-- _class: pergunta -->
+![bg right:50% contain](assets/heroi-exciting-comics.jpg)
 
-## É lei da natureza a destruição?
+<!-- _footer: 'Max Plaisted, capa de Exciting Comics nº 1 (1940) · domínio público' -->
 
-*Pergunta de Kardec que abre o capítulo — O Livro dos Espíritos, q. 728*
+## Deus contra os vilões?
+
+<!--
+História pessoal: uns 5 anos, Evangelização, a Tia Gil apresenta as leis que Deus criou.
+Ao ouvir "Lei de Destruição", a imaginação voa para os desenhos da época: Homem-Aranha, He-Man, Cavaleiros do Zodíaco, X-Men. Sempre o bem contra o mal.
+Imaginei Deus destruindo os vilões. Hoje sei que não é bem assim :)
+-->
 
 ---
 
 <!-- _class: section -->
 
-## Pausa para conversa
+## Lei de Destruição
 
-### De mão levantada
+### A destruição é lei de Deus
+
+<!-- Mensagem principal da noite. Dizer devagar; volta no fim. -->
 
 ---
 
-## Conversa 1 — mão levantada
+![bg right:50%](assets/furacao-florence.jpg)
 
-- Quem diria que **sim**?
-- Quem diria que destruição é **coisa do mal**, que Deus não quer?
-- Ouvir 1-2 respostas · não corrigir ainda
+<!-- _footer: 'Furacão Florence visto da Estação Espacial Internacional (2018) · NASA/ESA, Alexander Gerst · domínio público' -->
+
+## Furacões, terremotos… e a morte
+
+**Também fazem parte da Criação de Deus**
+
+<!--
+Por que prestar atenção: o que chamamos de "ruim" (furacão, tempestade, terremoto, a própria morte) não escapou de Deus. Faz parte da obra dEle.
+Se entendermos isso, muda o modo como olhamos a dor, as tragédias e o nosso próprio fim.
+-->
 
 ---
 
@@ -49,9 +64,11 @@ Gabriel Mendonça · 18/10/2026 · C. E. Seareiros da Luz
 
 ---
 
-## O Livro dos Espíritos, q. 728
+<!-- _class: pergunta -->
 
-É lei da natureza a destruição?
+## É lei da natureza a destruição?
+
+*Pergunta de Kardec que abre o capítulo — O Livro dos Espíritos, q. 728*
 
 ---
 
@@ -61,7 +78,20 @@ Gabriel Mendonça · 18/10/2026 · C. E. Seareiros da Luz
 
 **O Livro dos Espíritos, q. 728**
 
-- destruir = transformar · renascer · regenerar
+<!-- destruir = transformar · renascer · regenerar -->
+
+---
+
+![bg right:50%](assets/borboleta-casulo.jpg)
+
+<!-- _footer: 'Tulumnes, borboleta saindo do casulo (2013) · CC BY-SA 4.0, via Wikimedia Commons' -->
+
+## A lagarta não acaba: vira borboleta
+
+<!--
+Metáfora da q. 728: a lagarta "desaparece", mas nada se perdeu. Na foto, a borboleta acaba de sair do casulo vazio.
+Do ponto de vista da lagarta, o casulo parece um fim. É transformação.
+-->
 
 ---
 
@@ -77,7 +107,7 @@ O instinto de destruição teria, desse modo, sido dado aos seres vivos por des�
 
 **O Livro dos Espíritos, q. 728a**
 
-- envoltório = acessório · princípio inteligente = essencial
+<!-- envoltório = corpo, acessório · princípio inteligente = o Espírito, essencial. "Metamorfoses": volta a lagarta. -->
 
 ---
 
@@ -86,16 +116,6 @@ O instinto de destruição teria, desse modo, sido dado aos seres vivos por des�
 > "Que importa, pois, que o Espírito mude mais ou menos frequentemente de envoltório?! Não deixa por isso de ser Espírito. É precisamente como se um homem mudasse cem vezes no ano as suas vestes. Não deixaria por isso de ser homem."
 
 **A Gênese, cap. III, item 21**
-
----
-
-<!-- _class: quote -->
-
-> "Na verdade, na verdade vos digo que, se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto."
-
-**Jesus — João, 12:24**
-
-- a semente "morre" · a vida continua
 
 ---
 
@@ -115,20 +135,6 @@ O instinto de destruição teria, desse modo, sido dado aos seres vivos por des�
 
 ---
 
-## O Livro dos Espíritos, q. 733
-
-Entre os homens da Terra existirá sempre a necessidade da destruição?
-
----
-
-<!-- _class: quote -->
-
-> "Essa necessidade se enfraquece no homem, à medida que o Espírito sobrepuja a matéria. Assim é que, como podeis observar, o horror à destruição cresce com o desenvolvimento intelectual e moral."
-
-**O Livro dos Espíritos, q. 733**
-
----
-
 ## O Livro dos Espíritos, q. 734
 
 Em seu estado atual, tem o homem direito ilimitado de destruição sobre os animais?
@@ -141,63 +147,65 @@ Em seu estado atual, tem o homem direito ilimitado de destruição sobre os anim
 
 **O Livro dos Espíritos, q. 734**
 
-- régua: sustento · segurança
+<!--
+A régua: sustento e segurança.
+O próximo slide (desmatamento) é a ponte para o meio ambiente.
+Referências só faladas:
+- q. 735: caça por prazer = "predominância da bestialidade"; o homem, livre, presta contas do abuso.
+- q. 733: a necessidade de destruir se enfraquece à medida que o Espírito sobrepuja a matéria.
+- q. 736: nem o extremo oposto; "mais temor supersticioso do que verdadeira bondade".
+- q. 715: o sábio conhece o limite por intuição; muitos, por experiência.
+Exemplos úteis: alimentar-se, defender-se de um animal perigoso, combater uma praga ou um mosquito da dengue.
+Exemplos inúteis: maltratar animais, desperdiçar comida, desmatar ou poluir por lucro, matar por diversão.
+-->
 
 ---
 
-## O Livro dos Espíritos, q. 735
+![bg right:50%](assets/desmatamento-rondonia.jpg)
 
-Que se deve pensar da destruição, quando ultrapassa os limites que as necessidades e a segurança traçam? Da caça, por exemplo, quando não objetiva senão o prazer de destruir sem utilidade?
+<!-- _footer: 'Bruno Kelly/Amazônia Real, sobrevoo em Rondônia (2020) · CC BY 2.0, via Wikimedia Commons' -->
+
+## Desmatar por lucro: necessidade ou abuso?
+
+*"Ingrato, o homem a despreza! Ela, no entanto, é excelente mãe." — O Livro dos Espíritos, q. 705*
+
+<!--
+Cuidado com o meio ambiente: a régua da q. 734 vale também para a floresta, os rios, o solo.
+q. 705: "A Terra produziria sempre o necessário, se com o necessário soubesse o homem contentar-se." O supérfluo é que esgota.
+"imprevidente não é a natureza, é o homem, que não sabe regrar o seu viver" (q. 705): ponte para os flagelos que o homem agrava (q. 741).
+Na foto: floresta de um lado, pasto do outro, num só sobrevoo.
+-->
 
 ---
 
 <!-- _class: quote -->
 
-> "Predominância da bestialidade sobre a natureza espiritual. Toda destruição que excede os limites da necessidade é uma violação da lei de Deus. Os animais só destroem para satisfação de suas necessidades; enquanto que o homem, dotado de livre arbítrio, destrói sem necessidade. Terá que prestar contas do abuso da liberdade (...)."
+> "Dada a vossa constituição física, a carne alimenta a carne; do contrário, debilita-se o homem. (...) O homem deve, pois, alimentar-se de acordo com as exigências de seu organismo."
 
-**O Livro dos Espíritos, q. 735**
+**O Livro dos Espíritos, q. 723**
 
-- animal: só necessidade · homem: escolhe → responde
-
----
-
-## O Livro dos Espíritos, q. 715
-
-Como pode o homem conhecer o limite do necessário?
+<!--
+Comer carne não é a caça "sem utilidade" da q. 735.
+O critério que fica é o princípio: as "exigências de seu organismo". A constatação de 1857 (sem carne, "debilita-se o homem") refletia a alimentação da época; hoje a nutrição mostra que dieta sem carne, bem planejada e com B12, é saudável (ver wiki/questoes/destruicao-alem-da-necessidade).
+-->
 
 ---
 
 <!-- _class: quote -->
 
-> "Aquele que é sábio o conhece por intuição. Muitos só chegam a conhecê-lo por experiência e à sua própria custa."
+> "A ingestão das vísceras dos animais é um erro de enormes consequências (...) sendo justo trabalharmos, dedicadamente, pelo advento dos tempos novos em que os homens terrestres poderão dispensar da alimentação os despojos sangrentos de seus irmãos inferiores."
 
-**O Livro dos Espíritos, q. 715**
+**Emmanuel / Chico Xavier, *O Consolador***
 
-- intuição ou experiência · a régua aperta com o progresso (q. 733)
-
----
-
-<!-- _class: section -->
-
-## Pausa para conversa
-
-### Exemplos do dia a dia
-
----
-
-## Conversa 2 — breve
-
-- Que destruição do dia a dia **passa da necessidade**?
-- Pistas, se o grupo travar: desperdício · maltrato de animais · natureza destruída por lucro
-- Não é proibir tudo: q. 736 · "temor supersticioso"
-
----
-
-<!-- _class: section -->
-
-## Parte 3
-
-### O senso moral dorme até no cruel
+<!--
+O raw não preserva o número da questão em O Consolador: citar sem número.
+Emmanuel pede paciência com a "máquina econômica": nada "de um dia para o outro".
+Outras referências, só faladas:
+- Chico Xavier, Pinga-Fogo II (1:30:35-1:33:07): transição gradual; "A maioria de nós ainda necessita da carne".
+- André Luiz / Chico Xavier, Missionários da Luz, cap. 4 e 11: Alexandre fala das "indústrias da morte", mas recusa condenar: "não nos compete, porém, lavrar as condenações".
+- q. 724: a abstinência só tem mérito "se praticar essa privação em benefício dos outros".
+Tom: convite, sem condenação de quem come carne.
+-->
 
 ---
 
@@ -205,7 +213,15 @@ Como pode o homem conhecer o limite do necessário?
 
 ## Se às vezes destruir é necessário, por que a crueldade nunca é?
 
-*"Toda destruição que excede os limites da necessidade é uma violação da lei de Deus" — O Livro dos Espíritos, q. 735*
+*"O abuso jamais constituiu direito" — O Livro dos Espíritos, q. 734*
+
+---
+
+<!-- _class: section -->
+
+## Parte 3
+
+### O cruel não é destruído: renasce
 
 ---
 
@@ -223,20 +239,6 @@ Poder-se-á ligar o sentimento de crueldade ao instinto de destruição?
 
 ---
 
-## O Livro dos Espíritos, q. 754
-
-A crueldade não derivará da carência de senso moral?
-
----
-
-<!-- _class: quote -->
-
-> "Dize da falta de desenvolvimento do senso moral; não digas da carência, porquanto o senso moral existe, como princípio, em todos os homens. É esse senso moral que dos seres cruéis fará mais tarde seres bons e humanos. Ele, pois, existe no selvagem, mas como o princípio do perfume no gérmen da flor que ainda não desabrochou."
-
-**O Livro dos Espíritos, q. 754**
-
----
-
 ## O Livro dos Espíritos, q. 756
 
 A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
@@ -249,7 +251,17 @@ A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
 
 **O Livro dos Espíritos, q. 756**
 
-- resposta de Deus ao cruel: reencarnação, não extermínio
+<!-- A resposta de Deus ao cruel é reencarnação, não extermínio. Volta à história da Tia Gil: Deus não "destrói os vilões"; educa-os. -->
+
+---
+
+![bg right:50%](assets/millet-joeirador.jpg)
+
+<!-- _footer: 'Jean-François Millet, O Joeirador (c. 1847-48) · National Gallery, Londres · domínio público' -->
+
+## O mau grão se separa do bom
+
+<!-- Joeirar = sacudir o grão na peneira para o vento levar a palha. A palha sai da colheita, mas o Espírito não se perde: renasce "com mais experiência" (q. 756). -->
 
 ---
 
@@ -261,21 +273,17 @@ A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
 
 ---
 
-<!-- _class: pergunta -->
+![bg right:50%](assets/tissot-cego-siloe.jpg)
 
-## Rabi, quem pecou, este ou seus pais, para que nascesse cego?
+<!-- _footer: 'James Tissot, O cego de nascença se lava na piscina de Siloé (1886-94) · Brooklyn Museum · domínio público' -->
 
-*Pergunta dos discípulos diante do cego de nascença — João, 9:2*
+## O cego de nascença
 
----
+> "Rabi, quem pecou, este ou seus pais, para que nascesse cego? Jesus respondeu: Nem ele pecou nem seus pais; mas foi assim para que se manifestem nele as obras de Deus."
 
-<!-- _class: quote -->
+**João, 9:2-3**
 
-> "Jesus respondeu: Nem ele pecou nem seus pais; mas foi assim para que se manifestem nele as obras de Deus."
-
-**Jesus — João, 9:3** (transcrito em A Gênese, cap. XV, item 24)
-
-- não procura culpado · olha para o bem a fazer
+<!-- Os discípulos procuram um culpado; Jesus olha para o bem a fazer. Texto transcrito em A Gênese, cap. XV, item 24. -->
 
 ---
 
@@ -291,6 +299,8 @@ Com que fim fere Deus a humanidade por meio de flagelos destruidores?
 
 **O Livro dos Espíritos, q. 737**
 
+<!-- Flagelo = calamidade coletiva: enchente, incêndio, epidemia, terremoto. Não é castigo cego. -->
+
 ---
 
 ## O Livro dos Espíritos, q. 738a
@@ -305,7 +315,7 @@ Mas nesses flagelos tanto sucumbe o homem de bem como o perverso. Será justo is
 
 **O Livro dos Espíritos, q. 738a**
 
-- Deus cuida dos soldados, não dos uniformes
+<!-- Deus cuida dos soldados, não dos uniformes. A imagem relativiza o corpo, não a dor nem o dever de socorrer. -->
 
 ---
 
@@ -329,7 +339,7 @@ Quando na erraticidade, antes de começar nova existência corporal, tem o Espí
 
 **O Livro dos Espíritos, q. 258**
 
-- a prova foi escolhida · não imposta como castigo (q. 258a)
+<!-- A prova foi escolhida, não imposta como castigo (q. 258a). -->
 
 ---
 
@@ -345,7 +355,7 @@ Não serão os flagelos, igualmente, provas morais para o homem, provas que os p
 
 **O Livro dos Espíritos, q. 740**
 
-- a resposta é nossa: abnegação ou egoísmo
+<!-- A resposta é nossa: abnegação ou egoísmo. -->
 
 ---
 
@@ -361,7 +371,23 @@ Dado é ao homem conjurar os flagelos que o afligem?
 
 **O Livro dos Espíritos, q. 741**
 
-- sem fatalismo · prevenir ou agravar: escolha nossa
+<!-- Sem fatalismo: prevenir ou agravar é escolha nossa. -->
+
+---
+
+![bg right:50%](assets/barreira-tamisa.jpg)
+
+<!-- _footer: 'Barreira do Tâmisa fechada, Londres (2017) · Loco Steve · CC BY-SA 2.0, via Wikimedia Commons' -->
+
+## Conjurar é prevenir
+
+*"isto é, prevenir, se lhes souber pesquisar as causas" — O Livro dos Espíritos, q. 741*
+
+<!--
+Barreira do Tâmisa: comportas que se fecham contra as marés de tempestade e protegem Londres de enchentes desde 1982.
+É a q. 741 em concreto e aço: o homem pesquisa as causas e previne.
+Exemplos próximos: alertas da Defesa Civil por celular, contenção de encostas, saída de áreas de risco, brigadas de incêndio, simulados de evacuação.
+-->
 
 ---
 
@@ -369,9 +395,12 @@ Dado é ao homem conjurar os flagelos que o afligem?
 
 > "(...) se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um (...)"
 
-**André Luiz / Chico Xavier — *Ação e Reação*, cap. 18** (fala de Druso)
+**André Luiz / Chico Xavier, *Ação e Reação*, cap. 18**
 
-- mesmo flagelo · provas diferentes (q. 738a · ESE V 9)
+<!--
+Fala de Druso sobre o avião que caiu na serra. Mesmo flagelo, provas diferentes (q. 738a; ESE V 9).
+Druso recusa o medo: "Não seria justo atormentá-las com pensamentos de temor e flagelação, quando através do bem, sentido e praticado, podemos cada hora arredar de nossos horizontes as nuvens de sofrimentos prováveis." (= q. 741)
+-->
 
 ---
 
@@ -383,31 +412,21 @@ Dado é ao homem conjurar os flagelos que o afligem?
 
 ---
 
+![bg right:50%](assets/gerome-martires.jpg)
+
+<!-- _footer: 'Jean-Léon Gérôme, A última prece dos mártires cristãos (1863-83) · Walters Art Museum · domínio público' -->
+
 ## Lião, ano 177 → Niterói, 1961
 
-**Irmão X / Chico Xavier — *Cartas e Crônicas*, cap. 6**
+**Irmão X / Chico Xavier, *Cartas e Crônicas*, cap. 6**
 
-- Lião: arena · cristãos queimados · **multidão aplaude**
-- Contar seco, sem suplícios · o peso está no aplauso
-- Item 20: "reaproximou todos **os responsáveis**" → circo de Niterói, 17/12/1961
-- ⚠ fala dos responsáveis de Lião · **nunca** "toda vítima pagava"
-
----
-
-<!-- _class: section -->
-
-## Pausa para conversa
-
-### Com delicadeza
-
----
-
-## Conversa 3 — com delicadeza
-
-- Alguém se lembra dessa tragédia, ou já ouviu falar dela?
-- Se o silêncio pesar: por que a dor alcança também quem parece inocente?
-- Voltar ao cego de nascença · "Nem ele pecou"
-- ⚠ pode haver quem perdeu alguém em tragédia
+<!--
+Lião: arena, cristãos queimados, a multidão aplaude. Contar seco, sem detalhar suplícios: o peso está no aplauso.
+Item 20: a justiça da Lei "reaproximou todos os responsáveis" no incêndio do circo de Niterói, 17/12/1961.
+ATENÇÃO: o texto fala dos responsáveis de Lião. Nunca dizer que "toda vítima pagava". Pode haver na plateia quem perdeu alguém em tragédia.
+Ligar de volta ao cego de nascença: "Nem ele pecou".
+Manchete da época: não há capa de 1961 com licença livre. Para usar uma, baixar da Hemeroteca Digital da Biblioteca Nacional (Correio da Manhã ou Última Hora, 18/12/1961), salvar como assets/manchete-niteroi-1961.jpg e trocar a imagem deste slide.
+-->
 
 ---
 
@@ -417,18 +436,10 @@ Dado é ao homem conjurar os flagelos que o afligem?
 
 **Emmanuel / Chico Xavier, *Chico Xavier pede licença*, cap. 19, item 11**
 
-- itens 9-10: do flagelo saímos com "mais experiência e mais luz" (eco da q. 741)
-- ⚠ só itens 1-12 são de Emmanuel · prosa seguinte é do comentador
-
----
-
-## O avião na serra — Druso
-
-**André Luiz / Chico Xavier — *Ação e Reação*, cap. 18**
-
-- "se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um"
-- "Não seria justo atormentá-las com pensamentos de temor e flagelação, quando através do bem, sentido e praticado, podemos cada hora arredar de nossos horizontes as nuvens de sofrimentos prováveis."
-- recusa o medo · = q. 741
+<!--
+Itens 9-10: de toda calamidade o homem se retira "com mais experiência e mais luz" (eco da q. 741).
+Só os itens 1-12 são de Emmanuel; a prosa seguinte é do comentador encarnado, não usar.
+-->
 
 ---
 
@@ -458,19 +469,21 @@ Dado é ao homem conjurar os flagelos que o afligem?
 
 <!-- _class: quote -->
 
+![bg right:45%](assets/millais-folhas-de-outono.jpg)
+
+<!-- _footer: 'John Everett Millais, Folhas de outono (1856) · Manchester Art Gallery · domínio público' -->
+
 > "São as folhas que caem no outono e às quais sucedem outras folhas cheias de vida, porquanto a humanidade tem suas estações, como os indivíduos têm suas várias idades."
 
 **A Gênese, cap. XVIII, item 34**
 
 ---
 
-## Opcional — se houver tempo
-
-**O Livro dos Espíritos, q. 761** — eliminar o criminoso perigoso?
+## O Livro dos Espíritos, q. 761
 
 > "Há outros meios de ele se preservar do perigo, que não matando. Ademais, é preciso abrir, e não fechar, ao criminoso a porta do arrependimento."
 
-- uma nota serena · sem debate
+<!-- Opcional, se houver tempo. Pergunta: eliminar o criminoso perigoso? Uma nota serena, sem debate. Mesmo espírito da q. 756. -->
 
 ---
 
@@ -478,24 +491,31 @@ Dado é ao homem conjurar os flagelos que o afligem?
 
 ## Síntese
 
-### É lei da natureza a destruição?
+### A destruição é lei de Deus
 
 ---
 
 ## Síntese
 
-1. **Sim** — destruir é transformar · morre a veste, fica o Espírito
-2. **A régua é a necessidade** — "o abuso jamais constituiu direito" · o sábio a conhece por intuição
-3. **A crueldade tem cura** — o senso moral germina em todos
-4. **Tragédia não é sentença** — a prova foi escolhida · a resposta é nossa
-5. **Lei de transição** — o homem ganha horror ao sangue
+1. **Destruir é transformar**: morre a veste, fica o Espírito
+2. **A régua é a necessidade**: "o abuso jamais constituiu direito"
+3. **O cruel não é destruído**: renasce para aprender
+4. **Tragédia não é sentença**: a resposta é nossa
+5. **O progresso nos dá horror ao sangue**
 
 ---
 
 <!-- _class: quote -->
 
+![bg right:40%](assets/hiroshige-pardais.jpg)
+
+<!-- _footer: 'Utagawa Hiroshige, Bambu e pardais (séc. XIX) · Metropolitan Museum of Art · domínio público' -->
+
 > "E não temais os que matam o corpo e não podem matar a alma (...). Não se vendem dois passarinhos por um ceitil? e nenhum deles cairá em terra sem a vontade de vosso Pai. (...) Não temais, pois; mais valeis vós do que muitos passarinhos."
 
 **Jesus — Mateus, 10:28-31**
 
-- "Os flagelos destruidores apenas destroem corpos, não atingem o Espírito" (A Gênese, cap. XVIII, item 33)
+<!--
+"Os flagelos destruidores apenas destroem corpos, não atingem o Espírito" (A Gênese, cap. XVIII, item 33).
+Fecho: retomar a lagarta e a Tia Gil. Deus não destrói os vilões; transforma tudo, a começar por nós. A destruição é lei de Deus.
+-->
