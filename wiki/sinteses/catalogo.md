@@ -244,6 +244,7 @@ Cada pasta-raiz tem `index.md` com propósito, padrão de uso e ponteiros para o
 - [[wiki/conceitos/volitacao]] — André Luiz: locomoção espiritual por concentração mental; aplicação da velocidade do pensamento de LE q. 90–92.
 
 ### Princípio vital e fluidos
+- [[wiki/conceitos/materia]] — elemento material do universo: laço e instrumento do espírito, uno na origem (LE, q. 22, 29–34; Gênese, caps. VI e XIV).
 - [[wiki/conceitos/principio-inteligente]] — elemento espiritual do universo; faculdade de pensar, distinta da matéria; individualizado, constitui o Espírito (LE, q. 23, q. 71–73, q. 597–613; Gênese, cap. XI).
 - [[wiki/conceitos/principio-vital]] — fluido vital, elo entre espírito e matéria (LE, q. 60–75; Gênese, cap. X).
 - [[wiki/conceitos/fluido-cosmico-universal]] — substância primitiva única, matéria-mãe do universo (LE, q. 27–29; Gênese, cap. VI).
@@ -632,6 +633,7 @@ Páginas individuais (ordem da tabela do índice temático):
 Estudos sistemáticos de temas ou blocos doutrinários (subseções do LE, capítulos do ESE, conjuntos de itens).
 
 - [[wiki/aprofundamentos/anjos-guardiaes-e-espiritos-protetores]] — Anjos guardiães e Espíritos protetores: 6 eixos do bloco LE 2ª parte, cap. IX (q. 489–521) — quem é o protetor, missão voluntária→obrigatória, afastamento e retorno ("é o homem quem tapa os ouvidos"), ação oculta e delegação, as quatro categorias (protetor/familiar/simpático/mau gênio), coletividades (famílias, povos, artes); com ESE cap. XXVIII item 11 e Gênese cap. III item 14.
+- [[wiki/aprofundamentos/elementos-gerais-do-universo]] — Elementos gerais do Universo: a trindade universal Deus–espírito–matéria em 7 eixos (LE, 1ª parte, caps. II–III, q. 17–49; Gênese, caps. VI, XI e XIV), com o fluido universal como intermediário, a tensão aparente universo eterno × criado, e, no aprofundamento, Léon Denis, André Luiz (*Evolução em Dois Mundos*, *Mecanismos da Mediunidade*: plasma divino, matéria mental, cocriação) e Emmanuel (*O Consolador*, *A Caminho da Luz*: éter, "Santíssima Trindade", Jesus como agente da criação da Terra).
 - [[wiki/aprofundamentos/expiacao-e-arrependimento]] — Expiação e arrependimento: arrependimento, reparação ativa, futuro sempre aberto (LE, q. 990–1002).
 - [[wiki/aprofundamentos/fora-da-caridade-nao-ha-salvacao]] — "Fora da caridade não há salvação": a divisa de Kardec percorrida pelos itens 1–10 do ESE cap. XV, ancorada na Lei de Justiça, Amor e Caridade (LE, q. 873–919) e prolongada em *Viagem Espírita em 1862*.
 - [[wiki/aprofundamentos/reencarnacao]] — Pluralidade das existências: 7 eixos doutrinários de LE Parte 2, caps. IV–V (q. 166–222).
