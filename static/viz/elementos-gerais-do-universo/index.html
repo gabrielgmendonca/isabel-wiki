@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elementos gerais do Universo — visualização</title>
+<meta name="description" content="Oito cenas interativas sobre Deus, espírito, matéria e fluido universal (O Livro dos Espíritos, q. 17–36).">
+<!--
+  Visualização de wiki/aprofundamentos/elementos-gerais-do-universo.md.
+  Regras de fidelidade (gramática visual) em docs/visualizacao-elementos-gerais.md, seção 5.
+  Toda aspa abaixo foi copiada da página do aprofundamento; não digitar citação nova aqui.
+-->
+<style>
+  :root {
+    --bg: #0b0f1a;
+    --stage: #070a12;
+    --line: #232a3b;
+    --text: #e7e9ef;
+    --muted: #9aa3b6;
+    --warm: #f2c078;   /* matéria e fluido */
+    --cold: #bfe0ff;   /* espírito */
+    --ok: #9ad6a8;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); }
+  body { font-size: 16px; line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  .app { max-width: 1120px; margin: 0 auto; padding: 14px 16px 18px; }
+
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+  .eyebrow { margin: 0; white-space: nowrap; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .dots { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .dots button { width: 26px; height: 26px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+  .dots button::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--line); transition: background .2s, transform .2s; }
+  .dots button[aria-current="step"]::before { background: var(--text); transform: scale(1.35); }
+  .dots button.seen::before { background: var(--muted); }
+  .dots button[aria-current="step"].seen::before { background: var(--text); }
+
+  .layout { display: grid; gap: 16px; }
+  @media (min-width: 840px) {
+    .layout { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+  }
+
+  /* Deus: fora do quadro, só palavra, tipografia que nenhum outro termo usa. */
+  .deus { height: 46px; text-align: center; opacity: 0; transition: opacity 1.2s; }
+  .deus.on { opacity: 1; }
+  .deus b { display: block; font-family: var(--serif); font-weight: 400; font-size: 22px; letter-spacing: .42em; text-indent: .42em; text-transform: uppercase; line-height: 1.2; }
+  .deus span { display: block; font-size: 11px; letter-spacing: .08em; color: var(--muted); }
+
+  .stage { position: relative; aspect-ratio: 4 / 3; background: var(--stage); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; touch-action: manipulation; }
+  .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .hint { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-size: 13px; color: var(--muted); pointer-events: none; opacity: 0; transition: opacity .5s; }
+  .hint.on { opacity: 1; }
+
+  @media (min-width: 520px) and (max-width: 839px) { .stage { aspect-ratio: 16 / 10; } }
+  .controls:empty { display: none; }
+  .controls { padding-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .slider { flex: 1 1 100%; }
+  .slider input { width: 100%; accent-color: var(--warm); height: 28px; margin: 0; }
+  .slider .ends { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+
+  button.act, .quiz button, nav button {
+    font: inherit; color: var(--text); background: transparent; border: 1px solid #3a4359;
+    border-radius: 6px; padding: 9px 14px; min-height: 44px; cursor: pointer; text-align: left;
+    transition: background .15s, border-color .15s;
+  }
+  button.act:hover, .quiz button:hover, nav button:hover { background: #151b2a; border-color: #56617c; }
+  button:focus-visible, input:focus-visible { outline: 2px solid var(--cold); outline-offset: 2px; }
+  button[disabled] { opacity: .35; cursor: default; }
+  .quiz button[disabled] { opacity: .55; }
+  .quiz button.right[disabled] { opacity: 1; }
+  button.act[aria-pressed="true"] { border-color: var(--cold); background: #131c2c; }
+
+  .panel .kicker { margin: 0 0 2px; font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+  .panel h1 { margin: 0 0 10px; font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.2; text-wrap: balance; }
+  .panel p { margin: 0 0 12px; max-width: 62ch; }
+  .panel blockquote { margin: 0 0 12px; padding: 2px 0 2px 14px; border-left: 2px solid #3a4359; font-family: var(--serif); font-size: 17px; line-height: 1.5; max-width: 60ch; }
+  .panel cite { font-style: normal; font-family: var(--sans); font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .panel .w { color: var(--warm); }
+  .panel .c { color: var(--cold); }
+
+  .quiz { margin: 0 0 14px; }
+  .quiz .q { font-family: var(--serif); font-size: 18px; margin-bottom: 10px; }
+  .quiz .opts { display: grid; gap: 8px; }
+  .quiz button { width: 100%; }
+  .quiz button.right { border-color: var(--ok); }
+  .quiz button.picked::after { content: " — sua resposta"; color: var(--muted); font-size: 13px; }
+  .quiz button.right::before { content: "✓ "; color: var(--ok); }
+
+  .caveat { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); max-width: 62ch; }
+  .caveat b { font-weight: 600; color: var(--text); }
+
+  dl.sum { margin: 0 0 12px; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 15px; }
+  dl.sum dt { font-weight: 600; }
+  dl.sum dd { margin: 0; color: var(--muted); }
+  .panel a { color: var(--cold); }
+
+  nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+  nav .count { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  nav button.next { border-color: var(--text); }
+</style>
+</head>
+<body>
+<main class="app">
+  <header>
+    <p class="eyebrow">Elementos gerais do Universo</p>
+    <ol class="dots" id="dots" aria-label="Cenas"></ol>
+  </header>
+
+  <div class="layout">
+    <section aria-label="Quadro">
+      <div class="deus" id="deus" aria-hidden="true"><b>Deus</b><span>acima de tudo · fora do quadro</span></div>
+      <div class="stage" id="stage">
+        <canvas id="cv" role="img" aria-label="Animação: partículas de tom quente representam o fluido universal e a matéria; luzes frias representam o espírito. O texto ao lado descreve cada cena."></canvas>
+        <div class="hint" id="hint"></div>
+      </div>
+      <div class="controls" id="controls"></div>
+    </section>
+
+    <section class="panel" id="panel" aria-live="polite"></section>
+  </div>
+
+  <nav>
+    <button id="prev" type="button">← Anterior</button>
+    <span class="count" id="count"></span>
+    <button id="next" class="next" type="button">Próxima →</button>
+  </nav>
+</main>
+
+<script>
+(() => {
+  'use strict';
+
+  // ───────────────────────── Cenas ─────────────────────────
+  // v(answered) devolve os alvos visuais da cena. Em cenas com pergunta, o
+  // quadro só revela a resposta depois que o estudante escolhe.
+  const SCENES = [
+    {
+      ref: 'LE, q. 17–18',
+      title: 'O limite: o véu',
+      html: `
+        <p>Antes de qualquer figura, um limite. O estudo dos elementos gerais começa por uma pergunta sobre o alcance do próprio saber humano.</p>
+        <blockquote>“É dado ao homem conhecer o princípio das coisas?”<br>“Não, Deus não permite que ao homem tudo seja revelado neste mundo.” <cite>(LE, q. 17)</cite></blockquote>
+        <p>O véu “se levanta a seus olhos, à medida que ele se depura” <cite>(LE, q. 18)</cite>. Nas próximas cenas o quadro se aclara, mas uma faixa permanece velada até o fim.</p>`,
+      caveat: 'O véu é desenhado como névoa. O que ele representa é um limite do conhecimento, não uma região do espaço.',
+      v: () => ({ veil: .6, coarse: .85, fine: 0, cond: 0, sp: 0, sp0: 0 }),
+    },
+    {
+      ref: 'LE, q. 27',
+      title: 'Deus, acima de tudo',
+      quiz: {
+        q: 'O LE fala em “trindade universal”: Deus, espírito e matéria. São três elementos de mesma ordem?',
+        opts: ['Sim: três elementos, lado a lado', 'Não: dois elementos, e Deus acima deles'],
+        ok: 1,
+      },
+      html: `
+        <p>Os Espíritos respondem:</p>
+        <blockquote>“Sim, e acima de tudo Deus, o criador, o pai de todas as coisas. Deus, espírito e matéria constituem o princípio de tudo o que existe, a trindade universal.” <cite>(LE, q. 27)</cite></blockquote>
+        <p>Os elementos gerais são dois. Deus é a “causa primária de todas as coisas” <cite>(LE, q. 1)</cite>: por isso aparece fora do quadro, como palavra, e nunca como um objeto dentro dele. O quadro inteiro é a criação.</p>
+        <p>O clarão que percorre o quadro por igual lembra que a criação se faz “pela sua Vontade” <cite>(LE, q. 38)</cite>.</p>`,
+      caveat: '“Acima” indica ordem de ser, não lugar. Deus não ocupa um ponto do espaço, e a criação não é uma parte dele.',
+      v: a => ({ veil: a ? 0 : .3, coarse: .7, fine: 0, cond: 0, sp: .9, sp0: .9, deus: a ? 1 : 0, lS: a ? 1 : 0, lM: a ? 1 : 0 }),
+    },
+    {
+      ref: 'LE, q. 23, 25 e 28',
+      title: 'Dois elementos distintos',
+      quiz: {
+        q: 'A inteligência é uma propriedade da matéria?',
+        opts: ['Sim: a matéria organizada produz inteligência', 'Não: é um princípio distinto da matéria'],
+        ok: 1,
+      },
+      html: `
+        <blockquote>“Que é o espírito?”<br>“O princípio inteligente do universo.” <cite>(LE, q. 23)</cite></blockquote>
+        <blockquote>“São distintos uma do outro; mas, a união do espírito e da matéria é necessária para que esta possa expressar inteligência.” <cite>(LE, q. 25)</cite></blockquote>
+        <p>Kardec fundamenta a distinção na observação: “vemos matéria destituída de inteligência e vemos um princípio inteligente que independe da matéria” <cite>(LE, q. 28, comentário)</cite>.</p>
+        <p>No quadro, as <span class="w">partículas de tom quente</span> derivam sem direção própria; as <span class="c">luzes frias</span> movem-se por si. São signos de espécies diferentes, e uma luz nunca nasce das partículas.</p>`,
+      caveat: 'Neste capítulo do LE, “espírito” é o princípio inteligente, sem considerar ainda as individualidades (LE, q. 25a). As luzes separadas antecipam a cena 6.',
+      v: a => ({ veil: 0, coarse: .8, fine: 0, cond: 0, sp: 1, sp0: 1, deus: 1, lS: 1, lM: 1 }),
+    },
+    {
+      ref: 'LE, q. 27 e 36 · Gênese, cap. VI, item 10',
+      title: 'O fluido universal: não há vácuo',
+      quiz: {
+        q: 'Entre os corpos e os mundos existe o vácuo absoluto?',
+        opts: ['Sim: o espaço entre eles é vazio', 'Não: nada é vazio'],
+        ok: 1,
+      },
+      html: `
+        <blockquote>“O que te parece vazio está ocupado por matéria que te escapa aos sentidos e aos instrumentos.” <cite>(LE, q. 36)</cite></blockquote>
+        <blockquote>“Há um fluido etéreo que enche o espaço e penetra os corpos.” <cite>(Gênese, cap. VI, item 10)</cite></blockquote>
+        <p>O fluido universal “desempenha o papel de intermediário entre o espírito e a matéria propriamente dita, por demais grosseira para que o espírito possa exercer ação sobre ela” <cite>(LE, q. 27)</cite>. Classifica-se do lado da matéria, mas com propriedades especiais: por isso tem aqui a mesma cor dela.</p>`,
+      caveat: 'O fluido é desenhado como poeira luminosa em correnteza. Kardec não lhe atribui essa aparência; a imagem só mostra que ele preenche tudo.',
+      v: a => ({ veil: 0, coarse: .8, fine: a ? 1 : 0, cond: 0, sp: .7, sp0: .7, deus: 1, lF: a ? 1 : 0, lM: a ? 0 : 1 }),
+    },
+    {
+      ref: 'LE, q. 30 e 39 · Gênese, cap. XIV, item 2',
+      title: 'Uma só substância',
+      html: `
+        <p>A matéria é formada</p>
+        <blockquote>“de um só elemento primitivo. Os corpos que considerais simples não são verdadeiros elementos, são transformações da matéria primitiva.” <cite>(LE, q. 30)</cite></blockquote>
+        <p>O fluido assume dois estados: “o de eterização ou imponderabilidade” e “o de materialização ou de ponderabilidade” <cite>(Gênese, cap. XIV, item 2)</cite>.</p>
+        <p><strong>Mova o cursor.</strong> As partículas que se condensam são as mesmas que enchiam o espaço: nenhuma é trocada por outra. É assim que os mundos se formam, “pela condensação da matéria disseminada no espaço” <cite>(LE, q. 39)</cite>.</p>`,
+      caveat: 'A escala não tem degraus nem medida: Kardec descreve dois estados e a passagem entre eles, sem números. E o espaço nunca se esvazia.',
+      v: () => ({ veil: 0, coarse: 1, fine: 1, cond: slider * .95, sp: .3, sp0: .3, deus: 1, lF: 1, lM: slider > .55 ? 1 : 0 }),
+      controls: 'slider',
+    },
+    {
+      ref: 'LE, q. 22a, 25 e 79 · Gênese, cap. XI, itens 6 e 10',
+      title: 'Espíritos e corpos: laço e instrumento',
+      html: `
+        <p>Os Espíritos são “a individualização do princípio inteligente, como os corpos são a individualização do princípio material” <cite>(LE, q. 79)</cite>.</p>
+        <blockquote>“A matéria é o laço que prende o espírito; é o instrumento que o serve e sobre o qual, ao mesmo tempo, exerce sua ação.” <cite>(LE, q. 22a)</cite></blockquote>
+        <p><strong>Una Espírito e corpo.</strong> Só então o corpo se move com direção: a união é necessária para que a matéria possa “expressar inteligência” <cite>(LE, q. 25)</cite>. O Espírito veio habitá-la “como o lenhador habita a floresta” <cite>(Gênese, cap. XI, item 10)</cite>.</p>
+        <p><strong>Desagregue um corpo.</strong> As partículas voltam ao fluido e o Espírito permanece: o princípio espiritual não sofre as vicissitudes da matéria <cite>(Gênese, cap. XI, item 6)</cite>.</p>`,
+      caveat: 'O corpo aqui é um aglomerado genérico de matéria, não um organismo. A figura omite o perispírito, que é uma modificação do fluido universal.',
+      v: () => ({ veil: 0, coarse: 1, fine: 1, cond: .88, sp: 1, sp0: 1, deus: 1, united: united ? 1 : 0, broken: broken ? 1 : 0 }),
+      controls: 'bodies',
+    },
+    {
+      ref: 'Gênese, cap. XIV, itens 14–15',
+      title: 'O pensamento age sobre o fluido',
+      html: `
+        <blockquote>“Sendo os fluidos o veículo do pensamento, este atua sobre os fluidos como o som sobre o ar.” <cite>(Gênese, cap. XIV, item 15)</cite></blockquote>
+        <p>Para os Espíritos, “o pensamento e a vontade são o que é a mão para o homem” <cite>(Gênese, cap. XIV, item 14)</cite>.</p>
+        <p><strong>Toque no quadro.</strong> O Espírito emite um pensamento, e a onda atravessa o fluido: cada partícula oscila e volta ao lugar. O meio transmite; quem pensa é o Espírito.</p>`,
+      caveat: 'A comparação é de Kardec, e continua sendo uma comparação: o pensamento não é som, e os círculos estão exagerados para que se vejam.',
+      v: () => ({ veil: 0, coarse: 1, fine: 1, cond: .12, sp: .25, sp0: 1, deus: 1, lS: 1 }),
+      hint: 'Toque ou clique no quadro',
+      waves: true,
+    },
+    {
+      ref: 'LE, q. 27',
+      title: 'Síntese',
+      html: `
+        <dl class="sum">
+          <dt>Deus</dt><dd>Acima de tudo; criador, causa primária. Não é um dos elementos.</dd>
+          <dt class="c">Espírito</dt><dd>Princípio inteligente do universo; individualizado, forma os Espíritos.</dd>
+          <dt class="w">Matéria</dt><dd>Laço e instrumento do espírito; una na origem, variada nas combinações.</dd>
+          <dt class="w">Fluido universal</dt><dd>Matéria cósmica primitiva; intermediário entre o espírito e a matéria grosseira.</dd>
+        </dl>
+        <p>Deus cria eternamente, pela vontade, dois elementos distintos. O espírito progride trabalhando sobre a matéria, e a matéria, una na origem, serve-lhe de laço e de instrumento por meio do fluido universal.</p>
+        <p>A faixa velada continua no alto do quadro: “A origem e a conexão dessas duas coisas nos são desconhecidas” <cite>(LE, q. 28, comentário)</cite>.</p>
+        <p><a href="../../../wiki/aprofundamentos/elementos-gerais-do-universo" target="_top">Ler o estudo completo</a></p>`,
+      caveat: 'Esta é uma figura para apoiar o estudo, não uma descrição do Universo. O texto de Kardec é a referência.',
+      v: () => ({ veil: 0, coarse: 1, fine: 1, cond: .8, sp: 1, sp0: 1, deus: 1, united: 1, lS: 1, lM: 1, lF: 1 }),
+    },
+  ];
+
+  // ───────────────────────── Estado ─────────────────────────
+  let scene = 0;
+  const answered = SCENES.map(() => -1);
+  const seen = SCENES.map(() => false);
+  let slider = 0, united = false, broken = false;
+
+  const KEYS = ['veil', 'coarse', 'fine', 'cond', 'sp', 'sp0', 'deus', 'united', 'broken', 'lS', 'lM', 'lF'];
+  const cur = {}, tgt = {};
+  KEYS.forEach(k => { cur[k] = 0; tgt[k] = 0; });
+
+  const $ = id => document.getElementById(id);
+  const cv = $('cv'), ctx = cv.getContext('2d');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SPEED = reduced ? .3 : 1;
+
+  function retarget() {
+    const s = SCENES[scene];
+    const hasQuiz = !!s.quiz;
+    const v = s.v(!hasQuiz || answered[scene] >= 0);
+    KEYS.forEach(k => { tgt[k] = v[k] || 0; });
+    $('deus').classList.toggle('on', tgt.deus > .5);
+  }
+
+  // ───────────────────────── Painel ─────────────────────────
+  function renderPanel() {
+    const s = SCENES[scene];
+    const done = !s.quiz || answered[scene] >= 0;
+    let h = `<p class="kicker">Cena ${scene + 1} · ${s.ref}</p><h1>${s.title}</h1>`;
+    if (s.quiz) {
+      h += `<div class="quiz"><div class="q">${s.quiz.q}</div><div class="opts">`;
+      s.quiz.opts.forEach((o, i) => {
+        const cls = [done && i === s.quiz.ok ? 'right' : '', done && i === answered[scene] ? 'picked' : ''].join(' ');
+        h += `<button type="button" data-opt="${i}" class="${cls}" ${done ? 'disabled' : ''}>${o}</button>`;
+      });
+      h += `</div></div>`;
+    }
+    if (done) h += s.html + `<p class="caveat"><b>Onde a imagem falha.</b> ${s.caveat}</p>`;
+    else h += `<p class="caveat">Responda antes de ver. A resposta do LE aparece em seguida.</p>`;
+    $('panel').innerHTML = h;
+  }
+
+  $('panel').addEventListener('click', e => {
+    const b = e.target.closest('button[data-opt]');
+    if (!b || answered[scene] >= 0) return;
+    answered[scene] = +b.dataset.opt;
+    renderPanel(); retarget();
+  });
+
+  function renderControls() {
+    const s = SCENES[scene], c = $('controls');
+    if (s.controls === 'slider') {
+      c.innerHTML = `<label class="slider"><input id="sl" type="range" min="0" max="1" step="0.005" value="${slider}" aria-label="Grau de condensação do fluido">
+        <span class="ends"><span>etéreo · imponderável</span><span>material · ponderável</span></span></label>`;
+      $('sl').addEventListener('input', e => { slider = +e.target.value; retarget(); });
+    } else if (s.controls === 'bodies') {
+      c.innerHTML = `<button class="act" id="bU" type="button" aria-pressed="${united}">${united ? 'Desligar Espírito e corpo' : 'Unir Espírito e corpo'}</button>
+        <button class="act" id="bB" type="button" aria-pressed="${broken}">${broken ? 'Recompor o corpo' : 'Desagregar um corpo'}</button>`;
+      $('bU').addEventListener('click', () => { united = !united; renderControls(); retarget(); });
+      $('bB').addEventListener('click', () => { broken = !broken; renderControls(); retarget(); });
+    } else c.innerHTML = '';
+    const hint = $('hint');
+    hint.textContent = s.hint || '';
+    hint.classList.toggle('on', !!s.hint);
+  }
+
+  function renderDots() {
+    $('dots').innerHTML = SCENES.map((s, i) =>
+      `<li><button type="button" data-go="${i}" class="${seen[i] ? 'seen' : ''}" ${i === scene ? 'aria-current="step"' : ''} aria-label="Cena ${i + 1}: ${s.title}"></button></li>`).join('');
+  }
+  $('dots').addEventListener('click', e => { const b = e.target.closest('button[data-go]'); if (b) go(+b.dataset.go); });
+
+  function go(i) {
+    scene = Math.max(0, Math.min(SCENES.length - 1, i));
+    seen[scene] = true;
+    waves.length = 0; lastAuto = now;
+    renderDots(); renderPanel(); renderControls(); retarget();
+    $('prev').disabled = scene === 0;
+    $('next').disabled = scene === SCENES.length - 1;
+    $('count').textContent = `${scene + 1} / ${SCENES.length}`;
+    try { history.replaceState(null, '', `#cena-${scene + 1}`); } catch (e) { /* sem histórico (ex.: sandbox) */ }
+  }
+  $('prev').addEventListener('click', () => go(scene - 1));
+  $('next').addEventListener('click', () => go(scene + 1));
+  addEventListener('keydown', e => {
+    if (e.target.matches('input')) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') go(scene + 1);
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(scene - 1);
+  });
+
+  // ───────────────────────── Quadro ─────────────────────────
+  let W = 0, H = 0, now = 0, lastAuto = 0;
+  const P = [];          // partículas: a mesma população é fluido e matéria
+  const waves = [];      // ondas de pensamento
+  // Três centros de condensação (mundos / corpos), em fração do quadro.
+  const C = [
+    { bx: .25, by: .64, r: 1.0, x: 0, y: 0, alive: 1, u: 0 },
+    { bx: .55, by: .42, r: 1.25, x: 0, y: 0, alive: 1, u: 0 },
+    { bx: .80, by: .68, r: .85, x: 0, y: 0, alive: 1, u: 0 },
+  ];
+  // Três Espíritos. Nunca são criados nem destruídos pelo que acontece às partículas.
+  const S = C.map((_, i) => ({ x: 0, y: 0, a: 1.3 + i * 2.1, b: .4 + i * 1.7, s: .8 + i * .22 }));
+
+  function seed() {
+    const n = Math.round(Math.max(800, Math.min(2600, (W * H) / 150)));
+    P.length = 0;
+    for (let i = 0; i < n; i++) {
+      const home = Math.random() < .45 ? (Math.random() * 3) | 0 : -1;
+      P.push({
+        x: Math.random() * W, y: Math.random() * H,
+        home,
+        coarse: home >= 0 && Math.random() < .42,  // já perceptível antes da cena do fluido
+        thr: Math.random() * .78,                    // entra na condensação em pontos diferentes do cursor
+        rad: Math.pow(Math.random(), .7),
+        th: Math.random() * 6.283,
+        om: (.25 + Math.random() * .35) * (Math.random() < .9 ? 1 : -1),
+        tw: Math.random() * 6.283,
+      });
+    }
+  }
+
+  function resize() {
+    const r = cv.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    const dpr = Math.min(2, devicePixelRatio || 1);
+    const ow = W, oh = H;
+    W = r.width; H = r.height;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (!P.length) seed();
+    else if (ow && oh) for (const p of P) { p.x *= W / ow; p.y *= H / oh; }
+  }
+  new ResizeObserver(resize).observe(cv);
+
+  const clamp01 = v => v < 0 ? 0 : v > 1 ? 1 : v;
+
+  function step(dt) {
+    const k = 1 - Math.exp(-dt * 3);
+    KEYS.forEach(key => { cur[key] += (tgt[key] - cur[key]) * k; });
+
+    const t = now * SPEED, m = Math.min(W, H);
+
+    // Centros: parados quando sem Espírito; com direção própria quando unidos.
+    C.forEach((c, i) => {
+      const aliveT = i === 0 ? 1 - tgt.broken : 1;
+      c.alive += (aliveT - c.alive) * k;
+      c.u += (tgt.united * aliveT - c.u) * (1 - Math.exp(-dt * 1.6));
+      const A = .07 * W * c.u;
+      c.x = c.bx * W + A * Math.sin(t * .31 + i * 2.1);
+      c.y = c.by * H + A * .7 * Math.sin(t * .23 + i * 1.3 + 1);
+    });
+
+    // Espíritos: trajetória própria; unidos, ficam no centro do seu corpo.
+    S.forEach((s, i) => {
+      const fx = W * (.5 + .36 * Math.sin(t * .11 * s.s + s.a));
+      const fy = H * (.5 + .27 * Math.sin(t * .15 * s.s + s.b));
+      const u = C[i].u;
+      s.x = fx + (C[i].x - fx) * u;
+      s.y = fy + (C[i].y - fy) * u;
+    });
+
+    // Partículas: correnteza do fluido ↔ órbita em torno do centro de condensação.
+    const kx = 6.2832 / W, ky = 6.2832 / H, sp = 14 * SPEED;
+    for (const p of P) {
+      // Correnteza sem divergência e periódica no quadro (derivada de uma função de
+      // corrente): a densidade se conserva, e o fluido nunca abandona região alguma (LE, q. 36).
+      const ax = p.x * kx * 2 + t * .05, ay = p.y * ky * 2 - t * .04, d = Math.cos(p.x * kx + p.y * ky + t * .02) * .45;
+      let vx = (-Math.sin(ax) * Math.sin(ay) + d) * sp, vy = (-Math.cos(ax) * Math.cos(ay) * (H / W) - d * (H / W)) * sp;
+      let pc = 0;
+      if (p.home >= 0) {
+        const c = C[p.home];
+        pc = clamp01((cur.cond * c.alive - p.thr) / .2);
+        if (pc > 0) {
+          const R = (.004 + .1 * p.rad) * m * c.r;
+          const a = p.th + t * p.om;
+          let sx = (c.x + Math.cos(a) * R - p.x) * 1.8, sy = (c.y + Math.sin(a) * R * .82 - p.y) * 1.8;
+          const mag = Math.hypot(sx, sy), max = 260;
+          if (mag > max) { sx *= max / mag; sy *= max / mag; }
+          vx += (sx - vx) * pc; vy += (sy - vy) * pc;
+        }
+      }
+      p.pc = pc;
+      p.x += vx * dt; p.y += vy * dt;
+      if (pc < .5) {
+        if (p.x < 0) p.x += W; else if (p.x > W) p.x -= W;
+        if (p.y < 0) p.y += H; else if (p.y > H) p.y -= H;
+      }
+    }
+
+    // Ondas de pensamento: partem do Espírito, nunca do fluido.
+    if (SCENES[scene].waves && !reduced && now - lastAuto > 4.2) emit();
+    for (let i = waves.length - 1; i >= 0; i--) if (now - waves[i].t0 > 5) waves.splice(i, 1);
+  }
+
+  function emit() {
+    lastAuto = now;
+    if (waves.length > 4) waves.shift();
+    waves.push({ x: S[0].x, y: S[0].y, t0: now });
+  }
+  $('stage').addEventListener('pointerdown', () => { if (SCENES[scene].waves) { emit(); $('hint').classList.remove('on'); } });
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    const m = Math.min(W, H), t = now;
+
+    // Fluido e matéria: mesma cor, mesmas partículas.
+    ctx.fillStyle = '#f2c078';
+    const WV = 150 * (m / 480), WW = 34;
+    for (const p of P) {
+      const base = p.coarse ? cur.coarse * .62 : cur.fine * (.36 + .14 * Math.sin(p.tw + t * .7));
+      let a = base + (.92 - base) * p.pc * Math.max(cur.coarse, cur.fine);
+      let x = p.x, y = p.y;
+      for (const w of waves) {
+        const dx = p.x - w.x, dy = p.y - w.y, d = Math.hypot(dx, dy) || 1;
+        const age = t - w.t0, q = (d - WV * age) / WW;
+        if (q > -1 && q < 1) {
+          const env = Math.cos(q * 1.5708) ** 2 * Math.max(0, 1 - age / 5);
+          const off = Math.sin(q * 3.1416) * 7 * env;
+          x += dx / d * off; y += dy / d * off;
+          a = Math.min(1, a + .55 * env);
+        }
+      }
+      if (a < .015) continue;
+      const sz = (p.coarse ? 1.7 : 1.3) + 1.0 * p.pc;
+      ctx.globalAlpha = a;
+      ctx.fillRect(x - sz / 2, y - sz / 2, sz, sz);
+    }
+    ctx.globalAlpha = 1;
+
+    // Frentes de onda (bem tênues).
+    ctx.lineWidth = 1;
+    for (const w of waves) {
+      const age = t - w.t0;
+      ctx.strokeStyle = `rgba(191,224,255,${.16 * Math.max(0, 1 - age / 5)})`;
+      ctx.beginPath(); ctx.arc(w.x, w.y, WV * age, 0, 6.2832); ctx.stroke();
+    }
+
+    // Espíritos: luz fria, signo de outra espécie.
+    S.forEach((s, i) => {
+      const a = i === 0 ? cur.sp0 : cur.sp;
+      if (a < .02) return;
+      const r = m * .055;
+      const g = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, r);
+      g.addColorStop(0, `rgba(215,236,255,${.5 * a})`);
+      g.addColorStop(.35, `rgba(170,210,255,${.16 * a})`);
+      g.addColorStop(1, 'rgba(170,210,255,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(s.x, s.y, r, 0, 6.2832); ctx.fill();
+      ctx.fillStyle = `rgba(255,255,255,${a})`;
+      ctx.beginPath(); ctx.arc(s.x, s.y, 2.6, 0, 6.2832); ctx.fill();
+    });
+
+    // Rótulos.
+    ctx.font = `${Math.max(12, Math.round(m * .03))}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    label('espírito', S[0].x, S[0].y - m * .075, '191,224,255', cur.lS);
+    const c1 = C[1];
+    label('matéria', c1.x, c1.y + (.03 + .12 * cur.cond) * m * c1.r + m * .05, '242,192,120', cur.lM);
+    label('fluido universal', W * .5, H * .92, '242,192,120', cur.lF * .85);
+
+    // Criação pela vontade: clarão uniforme em todo o quadro. Nada irradia de um ponto.
+    if (cur.deus > .05 && !reduced) {
+      const ph = (t % 8) / 1.8;
+      if (ph < 1) { ctx.fillStyle = `rgba(255,246,230,${.07 * Math.sin(ph * 3.1416) * cur.deus})`; ctx.fillRect(0, 0, W, H); }
+    }
+
+    // O véu. A faixa junto à moldura nunca se levanta por inteiro.
+    if (cur.veil > .01) { ctx.fillStyle = `rgba(7,10,18,${cur.veil})`; ctx.fillRect(0, 0, W, H); }
+    const band = ctx.createLinearGradient(0, 0, 0, H * .2);
+    band.addColorStop(0, 'rgba(7,10,18,.96)'); band.addColorStop(.45, 'rgba(7,10,18,.8)'); band.addColorStop(1, 'rgba(7,10,18,0)');
+    ctx.fillStyle = band; ctx.fillRect(0, 0, W, H * .2);
+    ctx.font = `${Math.max(10, Math.round(m * .023))}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.fillStyle = 'rgba(154,163,182,.75)';
+    ctx.fillText('a origem permanece velada', W / 2, H * .045);
+  }
+
+  function label(txt, x, y, rgb, a) {
+    if (a < .02) return;
+    const w = ctx.measureText(txt).width / 2 + 6;
+    x = Math.max(w, Math.min(W - w, x)); y = Math.max(H * .2, Math.min(H - 12, y));
+    ctx.fillStyle = `rgba(7,10,18,${.55 * a})`;
+    ctx.fillRect(x - w, y - 10, w * 2, 20);
+    ctx.fillStyle = `rgba(${rgb},${a})`;
+    ctx.fillText(txt, x, y);
+  }
+
+  // ───────────────────────── Laço de animação ─────────────────────────
+  let raf = 0, last = 0, visible = true;
+  function frame(ts) {
+    raf = 0;
+    const dt = Math.min(.05, (ts - last) / 1000 || 0);
+    last = ts; now += dt;
+    if (W && H) { step(dt); draw(); }
+    schedule();
+  }
+  function schedule() { if (!raf && visible && !document.hidden) { raf = requestAnimationFrame(frame); } }
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; last = performance.now(); schedule(); }).observe(cv);
+  document.addEventListener('visibilitychange', () => { last = performance.now(); schedule(); });
+
+  resize();
+  go((parseInt((location.hash.match(/cena-(\d+)/) || [])[1], 10) || 1) - 1);  // #cena-5 abre direto na cena 5
+  schedule();
+})();
+</script>
+</body>
+</html>

@@ -130,6 +130,17 @@ Consequências práticas para estudo e palestra:
 - **Contra o panteísmo.** Deus está "acima de tudo" (LE, q. 27), distinto do espírito e da matéria. A criação procede dele, mas não é ele.
 - **A favor da humildade.** O princípio das coisas está "nos segredos de Deus" (LE, q. 49). Diante desse limite (LE, q. 17), a atitude certa é estudar e se depurar (LE, q. 18), sem construir sistemas além do que foi revelado (Gênese, cap. VI, item 19).
 
+### Visualização interativa
+
+> [!warning] Em rascunho
+> A visualização abaixo ainda está em revisão: não foi testada com estudantes, em celular nem em projetor. O texto desta página não depende dela.
+
+Oito cenas percorrem os eixos 1 a 5 deste estudo: o véu, Deus acima de tudo, os dois elementos, o fluido universal, a unidade da matéria, a união de Espírito e corpo e a ação do pensamento sobre o fluido. Três delas pedem uma resposta antes de mostrar a do LE. A figura é apoio didático: cada cena declara onde a imagem falha, e o texto desta página continua sendo a referência.
+
+<p><a href="static/viz/elementos-gerais-do-universo/" target="_blank" rel="noopener" data-router-ignore>Abrir a visualização em tela cheia</a> (melhor para projetar em palestra).</p>
+
+<iframe src="static/viz/elementos-gerais-do-universo/" title="Visualização interativa: elementos gerais do Universo" loading="lazy" style="width: 100%; height: 1050px; border: 0; border-radius: 6px;"></iframe>
+
 ---
 
 ## Aprofundamento

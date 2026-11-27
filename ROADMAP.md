@@ -131,6 +131,7 @@ Frente contínua, sem itens fixos: entra o que o `/lint` ou a `/critica` apontar
 
 - [ ] **Colocação de imagem no deck (`/slides`)** — o sourcing já existe (estágio Iconografia do `/palestra` + `convencoes-imagens.md`); falta automatizar a colocação: ler `iconografia` do `dados.json` do dossiê, o humano escolhe o candidato por momento-chave, o script baixa para `slides/<slug>/assets/`, otimiza (`sips -Z 1800`; Wikimedia exige User-Agent), emite o `![bg right:43%]` e grava `creditos.json`. Padrões validados: layout dividido (nunca full-bleed atrás de texto), slides `.pergunta` sem imagem.
 - [~] **Mapas conceituais (Mermaid)** — renderização validada, convenção em `convencoes-mermaid.md`. Falta: `check_mermaid_labels` (drift de nomenclatura em rótulo) e, se valer, derivação a partir do grafo do `/stats`.
+- [ ] **Visualizações interativas — elementos gerais do Universo em rascunho** — primeira visualização (`static/viz/elementos-gerais-do-universo/`, embutida em `wiki/aprofundamentos/elementos-gerais-do-universo`; design em `docs/visualizacao-elementos-gerais.md`). Para promover: testar em celular e projetor, revisar as regras de fidelidade (§5 do doc) e as 8 cenas; então tirar o `[!warning] Em rascunho` da página e o status do doc.
 - [ ] **Export temático** — PDF/EPUB de um conjunto de páginas sobre um tema.
 - [ ] **Flashcards** — pares pergunta/resposta a partir de `questoes/` (compatível com Anki).
 
