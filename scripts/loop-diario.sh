@@ -136,7 +136,7 @@ prepara_worktree() {
   # encontrado" enquanto o /dreno não tivesse sido levado a main.
   if [ ! -f "$WT/.claude/skills/dreno/scripts/dreno.py" ]; then
     log "ERRO: o /dreno não existe em $BASE."
-    log "      Leve-o a main primeiro (/ship). Para testar antes: LOOP_BASE=<ref>"
+    log "      Leve-o a main primeiro (/land). Para testar antes: LOOP_BASE=<ref>"
     exit 1
   fi
 }

@@ -37,7 +37,7 @@ Plano transitório para zerar o legado de slugs/hierarquia em `raw/`. **Concluí
 4. `git status` para revisar renames.
 5. **Diretórios bagunçados em mediuns** (caso Divaldo): rodar `--apply --scope` uma segunda vez. A primeira passada move os diretórios; a segunda canonicaliza arquivos dentro.
 6. Re-rodar lint: `uv run python .claude/skills/lint/scripts/lint_wiki.py --check raw_layout` — confirmar que warnings caíram para zero no escopo.
-7. Commitar (`/ship` ou commit manual).
+7. Commitar (`/land` ou commit manual).
 
 ## Casos que exigem atenção humana
 

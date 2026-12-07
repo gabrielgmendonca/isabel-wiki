@@ -85,4 +85,4 @@ Uma linha: quantas promovidas (Passo 1 + Passo 4), quantas ficaram, backlog rest
 - **Só fecha, nunca abre.** Se o dreno acha um problema doutrinário, ele **não** difere nem cria stub — isso é trabalho do `/critica`. Ele apenas deixa a página como rascunho e segue.
 - **Bucket B é intocável.** Item aberto no §11 = decisão humana pendente. Promover ali seria publicar como `ativo` uma página com divergência doutrinária conhecida e não resolvida.
 - **Conservador na dúvida.** Sinal ambíguo → não promove. O custo de deixar um rascunho a mais é zero; o de promover uma página errada é doutrinário.
-- **Commit fica com o usuário** (`/ship`), como no `/autocritica`.
+- **Commit fica com o usuário** (`/land`), como no `/autocritica`.

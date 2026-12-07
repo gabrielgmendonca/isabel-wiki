@@ -382,7 +382,7 @@ Revisar a cada trimestre.
 - Lint em CI; métricas (`stats_wiki.py`); lint evolutivo; testes do `link_citations.py`; backup e portabilidade (`docs/migracao.md`).
 - `check_citation_resolves` como `error`/CI gate (2026-06-05).
 - Aliases canônicos + `check_canonical_names`; mundos habitados + `check_mundos_habitados_naming` (2026-05).
-- Skill `/ship`; hooks PostToolUse de lint e de mirror para o Quartz; rule `convencoes-merge.md`.
+- Skill `/ship` (hoje `/land`); hooks PostToolUse de lint e de mirror para o Quartz; rule `convencoes-merge.md`.
 - `/critica` (2026-05-31) e `/autocritica`; vocabulários em `data/terminologia.json`.
 - `cite.py`: marcador em negrito do ESE, sombreamento de item (tabela decimal, ordinal, versículo, ordinal interno), "Conclusão, item N" e ordinal ASCII da Gênese (2026-06 → 2026-10-09).
 - Eixo 4 da crítica virou lint: `check_unlinked_concept_mention` (TF-IDF; nunca dentro de citação literal) (2026-07-14).

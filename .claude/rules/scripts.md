@@ -14,4 +14,4 @@ paths:
   - `.pdf` → `./scripts/convert_pdf_to_md.sh <arquivo.pdf>` (`marker`; `USE_LLM=1` para layout sujo, exige `GEMINI_API_KEY` no `.env`). **Não** usar markitdown para PDF.
   - `.epub` → `uv run python scripts/convert_epub_to_md.py <arquivo-ou-dir>`; depois `scripts/normalize_raw_layout.py` para o layout de `raw/`.
   - YouTube → `/yt` ou `/yt-bulk`, nunca conversor genérico.
-- **Lint em automação** (hooks, loops, `/ship`): o script `.claude/skills/lint/scripts/lint_wiki.py`, nunca a skill `/lint` (que usa LLM).
+- **Lint em automação** (hooks, loops, `/land`): o script `.claude/skills/lint/scripts/lint_wiki.py`, nunca a skill `/lint` (que usa LLM).

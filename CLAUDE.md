@@ -39,7 +39,7 @@ Toda afirmação doutrinária tem citação. Toda página termina com `## Fontes
 
 ## 4. Workflows
 
-Skills (autocontidas em `.claude/skills/`; o roster é verificado pelo lint — não remover): `/ingest`, `/lint`, `/critica`, `/autocritica`, `/dreno`, `/palestra`, `/slides`, `/stats`, `/glossario`, `/ship`, `/yt`, `/yt-bulk`.
+Skills (autocontidas em `.claude/skills/`; o roster é verificado pelo lint — não remover): `/ingest`, `/lint`, `/critica`, `/autocritica`, `/dreno`, `/palestra`, `/slides`, `/stats`, `/glossario`, `/land`, `/yt`, `/yt-bulk`.
 
 **Princípio das 3 camadas** (ROADMAP §5): camada 0 = código (`lint_wiki.py` no CI, grátis) · camada 1 = LLM (`/critica`, cara) · camada 2 = humano (fila do ROADMAP §11, o recurso mais escasso). Cada achado deve ser produzido e resolvido pela camada mais barata capaz. **Ao propor automação: se é decidível por código, é lint, não prompt.**
 

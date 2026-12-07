@@ -1,11 +1,11 @@
 ---
-name: ship
-description: Empacota o ciclo commit→land na wiki IsAbel — revisa diff, propõe mensagem de commit, invoca scripts/land-to-main.sh, trata conflitos por protocolo (rerere para merge=union, união cronológica em personalidades) e roda o lint determinístico ao final. Use com /ship, "leve para main", "ship".
+name: land
+description: Empacota o ciclo commit→land na wiki IsAbel — revisa diff, propõe mensagem de commit, invoca scripts/land-to-main.sh, trata conflitos por protocolo (rerere para merge=union, união cronológica em personalidades) e roda o lint determinístico ao final. Use com /land, "leve para main", "land". (Renomeada de /ship para não colidir com o /ship nativo do Claude Code.)
 ---
 
-# /ship
+# /land
 
-Gatilhos: `/ship` · "leve para main" · "ship esta branch"
+Gatilhos: `/land` · "leve para main" · "land esta branch"
 
 Empacota a sequência stage → commit → land → lint que hoje é manual. **Não** invoca a skill `/lint` (que puxa LLM); roda o script determinístico no final, conforme política do projeto.
 
@@ -27,10 +27,10 @@ git status --porcelain
 Casos a tratar (em ordem):
 
 1. **Branch atual é `main` e a working tree está limpa e não há nada a integrar** → `git status` vazio + `git rev-list --count origin/main..main` = 0. Reportar "nada a fazer" e parar.
-2. **Branch atual é `main` com mudanças (staged/unstaged) ou commits locais não-pushados** → criar branch transitória `ship-pending-<HHMMSS>` (`git checkout -b ship-pending-$(date +%H%M%S)`). Mudanças e commits viajam junto. Avisar o usuário em uma linha qual nome foi usado. A branch é descartável: o land script a deleta no final.
+2. **Branch atual é `main` com mudanças (staged/unstaged) ou commits locais não-pushados** → criar branch transitória `land-pending-<HHMMSS>` (`git checkout -b land-pending-$(date +%H%M%S)`). Mudanças e commits viajam junto. Avisar o usuário em uma linha qual nome foi usado. A branch é descartável: o land script a deleta no final.
 3. **`main` não está checked out em nenhuma worktree** (consequência natural de [2], ou estado herdado) → criar worktree temporária:
    ```bash
-   TEMP_MAIN="/tmp/isabel-main-ship-$(date +%H%M%S)"
+   TEMP_MAIN="/tmp/isabel-main-land-$(date +%H%M%S)"
    git worktree add "$TEMP_MAIN" main
    ```
    Marcar mentalmente que precisa cleanup no Passo 7. Não usar `.claude/worktrees/` para a temp — esse diretório é território de worktrees ativas do harness.
@@ -80,7 +80,7 @@ Comportamento esperado:
 - Faz `rebase` da branch atual sobre `main` com `rerere.enabled=true`.
 - Fast-forward de `main` para o novo HEAD na worktree de `main`.
 - Apaga a branch local (default; `--keep-branch` para evitar).
-- `git push origin main` ao final — obrigatório, falha o ship se push falhar. Mantém `origin/main` em sincronia para que `claude -w` (que ramifica de `origin/HEAD`) abra worktrees frescas.
+- `git push origin main` ao final — obrigatório, falha o land se push falhar. Mantém `origin/main` em sincronia para que `claude -w` (que ramifica de `origin/HEAD`) abra worktrees frescas.
 
 O aviso "Bypassed rule violations" no push é esperado (bypass intencional da conta do Gabriel) — não reportar.
 
@@ -125,7 +125,7 @@ Após o land, reindexar para que buscas posteriores enxerguem o que acabou de en
 qmd update && qmd embed
 ```
 
-`qmd update` é instantâneo (~1s); `qmd embed` escala com o volume novo (segundos para um ship típico de 3-5 páginas; até ~1min se houve `/ingest` grande no ciclo). Rodar síncrono — sem isso, a próxima checagem de duplicata via qmd (no `/ingest` seguinte) pode mentir.
+`qmd update` é instantâneo (~1s); `qmd embed` escala com o volume novo (segundos para um land típico de 3-5 páginas; até ~1min se houve `/ingest` grande no ciclo). Rodar síncrono — sem isso, a próxima checagem de duplicata via qmd (no `/ingest` seguinte) pode mentir.
 
 Se algum dos dois sair com código não-zero, reportar a saída literal e parar — não tentar consertar nem mascarar. O conteúdo já está em `main`, o index só ficou stale.
 
@@ -154,5 +154,5 @@ Se o Passo 0 não criou temp, pular este passo inteiro.
 
 - **Nunca** `--no-verify`, `--force`, `reset --hard` ou amend de commit já existente. Se um hook falhar, fixar a causa-raiz e fazer **novo** commit.
 - **Nunca** apagar a branch com `git branch -D` (force). O script usa `git branch -d` (verificação de merge) — respeitar.
-- **Nunca** invocar `/ship` em modo recursivo (skill chamando skill). Se o usuário quiser combinar com `/ingest` ou `/stats`, esses rodam **antes** do `/ship`.
-- Se o usuário pediu `/ship` mas a worktree está em estado inesperado (HEAD detached, mid-rebase de outra sessão, working tree de outra branch suja), parar e reportar — não tentar consertar. **Branch atual em `main` ou `main` órfã** são casos esperados e tratados pelo Passo 0 — não confundir com estado inesperado.
+- **Nunca** invocar `/land` em modo recursivo (skill chamando skill). Se o usuário quiser combinar com `/ingest` ou `/stats`, esses rodam **antes** do `/land`.
+- Se o usuário pediu `/land` mas a worktree está em estado inesperado (HEAD detached, mid-rebase de outra sessão, working tree de outra branch suja), parar e reportar — não tentar consertar. **Branch atual em `main` ou `main` órfã** são casos esperados e tratados pelo Passo 0 — não confundir com estado inesperado.

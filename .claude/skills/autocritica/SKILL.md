@@ -68,7 +68,7 @@ uv run python .claude/skills/critica/scripts/critica_report.py --from /tmp/autoc
 ```
 (`pages_due` sai do manifest do `plan`; páginas cujo subagente não gravou saída entram como puladas e continuam devidas.)
 
-`reports/` é versionado mas fora do build público; o relatório entra no repo no `/ship` seguinte.
+`reports/` é versionado mas fora do build público; o relatório entra no repo no `/land` seguinte.
 
 ### 4c. Registrar o estado (impede re-processar o mesmo no próximo lote)
 ```bash
@@ -114,7 +114,7 @@ Para um lote único agora, sem recorrência: `/autocritica` (ou `/autocritica <N
 
 ## Commit (default: NÃO commitar)
 
-As mudanças do lote ficam no working tree. O `critica-state.json` já garante idempotência sem commit (Passo 4c), e cada lote deixa trilha de auditoria em `reports/critica/` + `log.md`. O usuário revisa o diff acumulado e roda `/ship` quando quiser levar a `main` — honra a política do projeto ("commitar/pushar só quando pedido") e evita commit direto em `main` na worktree. **Não** chamar `/ship` automaticamente daqui.
+As mudanças do lote ficam no working tree. O `critica-state.json` já garante idempotência sem commit (Passo 4c), e cada lote deixa trilha de auditoria em `reports/critica/` + `log.md`. O usuário revisa o diff acumulado e roda `/land` quando quiser levar a `main` — honra a política do projeto ("commitar/pushar só quando pedido") e evita commit direto em `main` na worktree. **Não** chamar `/land` automaticamente daqui.
 
 ## Regras
 

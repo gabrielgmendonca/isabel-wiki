@@ -35,7 +35,7 @@ divergência é registrada, nunca apagada.
 
 Mantida via Claude Code com skills versionadas que padronizam o trabalho:
 `/ingest` (ingerir uma fonte), `/lint` (integridade e consistência), `/slides`
-(deck de palestra), `/stats` (métricas da wiki), `/glossario` e `/ship`
+(deck de palestra), `/stats` (métricas da wiki), `/glossario` e `/land`
 (commit → main). Busca semântica local sobre as fontes via
 [qmd](https://github.com/tobi/qmd); o lint roda no CI a cada push.
 
