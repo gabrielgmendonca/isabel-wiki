@@ -245,7 +245,7 @@ Tom: convite, sem condenação de quem come carne.
 
 ## Parte 3
 
-### O cruel não é destruído: renasce
+### Deus não destrói os vilões
 
 ---
 
@@ -293,7 +293,7 @@ A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
 
 ## Parte 4
 
-### Quem sofre nem sempre está pagando
+### Nem toda tragédia é castigo
 
 ---
 
@@ -500,7 +500,7 @@ Só os itens 1-12 são de Emmanuel; a prosa seguinte é do comentador encarnado,
 1. **Destruir é transformar**: morre a veste, fica o Espírito
 2. **A régua é a necessidade**: "o abuso jamais constituiu direito"
 3. **O cruel não é destruído**: renasce para aprender
-4. **Tragédia não é sentença**: a resposta é nossa
+4. **Nem toda tragédia é castigo**: a resposta é nossa
 5. **O progresso nos dá horror ao sangue**
 
 ---
