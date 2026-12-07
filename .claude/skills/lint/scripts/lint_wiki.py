@@ -2020,6 +2020,8 @@ def check_frontmatter(pages: list[Path]) -> dict:
 
 
 SLIDES_DIR = Path("slides")
+# Versões já apresentadas, congeladas como foram projetadas: não se corrigem.
+SLIDES_ARQUIVO = "_arquivo"
 
 # Geometria do slide Marp com o tema isabel (slides/themes/isabel.css).
 # Os números abaixo saem do CSS que o Marp gera, não de estimativa:
@@ -2233,6 +2235,8 @@ def check_slide_overflow(pages: list[Path]) -> dict:
         return {"severity": "info", "count": 0, "items": []}
 
     for deck in sorted(SLIDES_DIR.rglob("*.md")):
+        if SLIDES_ARQUIVO in deck.parts:
+            continue
         text = deck.read_text(encoding="utf-8")
         if "marp: true" not in text:
             continue
@@ -2321,7 +2325,7 @@ def check_slide_titulos(pages: list[Path]) -> dict:
 
     for deck in sorted(SLIDES_DIR.rglob("*.md")):
         # slides/themes/preview.md é arquivo de calibragem do tema, não palestra.
-        if "themes" in deck.parts:
+        if "themes" in deck.parts or SLIDES_ARQUIVO in deck.parts:
             continue
         text = deck.read_text(encoding="utf-8")
         if "marp: true" not in text:

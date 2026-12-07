@@ -3,17 +3,23 @@ marp: true
 theme: isabel
 paginate: true
 header: 'Lei de Destruição'
-footer: 'Gabriel Mendonça · 05/11/2026 · G. E. Fabiano'
+footer: 'Gabriel Mendonça · 08/12/2026 · GEFFA'
 ---
 
 <!-- slides: origem=wiki/conceitos/leis-morais/lei-de-destruicao.md -->
 <!-- deck projetado para a plateia; orientações de fala vão em notas do apresentador; 60 min -->
+<!--
+Apresentações:
+- 18/10/2026 · C. E. Seareiros da Luz: slides/_arquivo/lei-de-destruicao-2026-10-18/
+- 05/11/2026 · G. E. Fabiano: slides/_arquivo/lei-de-destruicao-2026-11-05/
+- 08/12/2026 · GEFFA: esta versão
+-->
 
 # Lei de Destruição
 
 **O Livro dos Espíritos · q. 728–761**
 
-Gabriel Mendonça · 05/11/2026 · G. E. Fabiano
+Gabriel Mendonça · 08/12/2026 · GEFFA
 
 ---
 

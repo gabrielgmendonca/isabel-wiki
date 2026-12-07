@@ -14,6 +14,23 @@ slides/
     deck.md                   # Marp markdown (versionado)
     assets/                   # imagens + creditos.json (versionados)
     build/                    # PPTX + PDF (gitignored)
+  _arquivo/
+    <tema>-<AAAA-MM-DD>/      # versão já apresentada, congelada
+```
+
+## Palestra repetida
+
+`slides/<tema>/` é sempre a versão viva, a da próxima apresentação. Antes de
+adaptá-la para uma nova data, a versão já projetada vai para
+`slides/_arquivo/<tema>-<data>/` (deck + assets, como estavam no dia) e não se
+edita mais: o lint ignora `_arquivo/`. O deck vivo lista as apresentações num
+comentário logo após o front matter.
+
+Recuperar a versão de um commit (ex.: a de 05/11 de `lei-de-destruicao`):
+
+```bash
+git archive <commit> slides/<tema> | tar -x -C /tmp/arq
+cp -R /tmp/arq/slides/<tema>/ slides/_arquivo/<tema>-<data>/
 ```
 
 ## Workflow
