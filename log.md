@@ -8,6 +8,10 @@ Duas páginas novas para cobrir um buraco: a tríade "Deus, espírito e matéria
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-07] estudo | *Fonte Viva*, cap. 124 ("Não te canses") na Lei de destruição
+
+As quatro imagens de Emmanuel (a pedra sob o buril, a lagarta, o ferro na bigorna, a semente na cova) entram como desdobramento da q. 728 (destruição como transformação) em `lei-de-destruicao`, com ponte para Jo 12:24 e a ressalva de que a imagem vale para a dor própria, não para julgar vítimas de flagelos. A página `fonte-viva` ganhou o tema e o link para o conceito. No deck `slides/lei-de-destruicao`, novo slide-citação (a lagarta) logo após a foto da borboleta, com pedra, ferro e semente nas notas do apresentador. Título do capítulo informado pelo usuário: o raw não preserva os títulos dos capítulos.
+
 ## [2026-10-16] estudo | Personagens de "Há Dois Mil Anos" — elenco secundário
 
 Três páginas novas, a partir de uma contagem de nomes próprios no texto integral: **Sêmele** (22 menções), a serva cúmplice do rapto de Márcus, envenenada por André (LE q. 639); **Sálvio Lentulus** (21), o pretor tio de Públio e marido de Fúlvia, cuja marca é a passividade (LE q. 642); **Cláudia Prócula** (10), mulher de Pilatos, com o sonho de Mt 27:19 transposto ao romance (LE q. 402). Linhas novas na tabela de personagens da obra e na tabela do chamado da síntese `chamado-do-cristo-em-ha-dois-mil-anos` (Sêmele como contraponto de Ana; Cláudia ao lado de Pilatos). A obra passou a linkar Simão Pedro ("Simão Barjona", da barca e da casa em Cafarnaum), distinto do Simão chefe da resistência de Jerusalém. Corrigido: Sêmele não é "judia" no romance (página de Márcus). Comênio e Fábio Túlio ficam como figuras menores sem página.

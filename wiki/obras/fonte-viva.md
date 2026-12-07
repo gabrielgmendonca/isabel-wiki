@@ -6,7 +6,7 @@ direitos:
   detentor: FEB
   url_aquisicao: https://www.febeditora.com.br/fonte-viva--brochura-
   ano_dp_estimado: 2073
-atualizado_em: 2026-05-05
+atualizado_em: 2026-12-07
 status: ativo
 ---
 
@@ -125,6 +125,7 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 - **Aprendiz ausente do dever** — cap. 100 *Ausentes* (Jo 20.24): Tomé como tipo do aluno matriculado sem assiduidade. *"Quem desejar a bênção divina, trabalhe pela merecer."*
 - **União fraternal sem imposição** — cap. 49 *União fraternal* (Ef 4.3): *"Une-te aos outros, sem exigir que os outros se unam a ti. (…) Não admitas que os outros estejam enxergando a vida através de teus olhos. A evolução é escada infinita."* Articula-se com a recusa de Kardec de qualquer pretensão hegemônica entre escolas religiosas.
 - **Embainha tua espada** — cap. 114 *Embainha tua espada* (Jo 18.11): a guerra exterior gera "destruidora tempestade de sentimentos" no íntimo. Recusa pacifista compatível com o ESE (cap. XII).
+- **Não te canses: a dor que prepara** — cap. 124 *Não te canses* (Gl 6.9): a pedra sob o buril, a lagarta, o ferro na bigorna e a semente na "cova escura" protestam contra a dor e depois bendizem o que os transformou; a lagarta acaba por enaltecer "o feio corpo com que a Natureza lhe preparara o voo feliz". Conclusão pastoral: *"A perseverança é a base da vitória."* As imagens ilustram a destruição como transformação de [[wiki/conceitos/leis-morais/lei-de-destruicao|LE q. 728]].
 - **Glorificação no fruto** — cap. 45 *Somente assim* (Jo 15.8): *"Somente é possível glorificar o Pai quando nos abrimos aos seus decretos de amor universal, produzindo para o bem eterno."*
 - **"Vinde a mim" — dificuldade de ir** — cap. 5 *Consegues ir?* (Mt 11.28): *"se é fácil ouvir e repetir o 'vinde a mim' do Senhor, quão difícil é 'ir para Ele'!"*
 - **Lavoura da palavra** — cap. 43 *Linguagem* (Tt 2.8): *"Linguagem, a nosso entender, se constitui de três elementos essenciais — expressão, maneira e voz."* Regulação do dizer como exercício moral.
@@ -139,6 +140,7 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 - [[wiki/conceitos/livre-arbitrio]] — autolibertação (cap. 47); enxertia divina e liberdade da "árvore consciente" (cap. 78)
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — fluxo e refluxo das forças mentais (cap. 108); fermento que leveda a massa (caps. 76, 108)
 - [[wiki/conceitos/fe-raciocinada]] — indagação oportuna (cap. 14); fé inoperante (cap. 39); critério da fé pela ação (cap. 26)
+- [[wiki/conceitos/leis-morais/lei-de-destruicao]] — a dor como transformação: pedra, lagarta, ferro e semente (cap. 124)
 - [[wiki/conceitos/leis-morais/lei-do-trabalho]] — corações cevados (cap. 80); cooperação universal com o Mestre (cap. 146); obreiros atentos (cap. 8)
 
 ## Personalidades citadas

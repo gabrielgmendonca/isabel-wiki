@@ -95,6 +95,24 @@ Do ponto de vista da lagarta, o casulo parece um fim. É transformação.
 
 ---
 
+<!-- _class: quote -->
+
+> "A lagarta arrastava-se com extrema dificuldade (...); contudo, um dia, a massa viscosa em que se amargurava converteu-se nas asas de graciosa e ágil borboleta e, então, enalteceu o feio corpo com que a Natureza lhe preparara o voo feliz."
+
+**Emmanuel / Chico Xavier, *Fonte Viva*, cap. 124**
+
+<!--
+Cap. 124, "Não te canses" (epígrafe: Gl 6:9). Emmanuel enfileira quatro imagens; contar as outras três de viva voz:
+- a pedra: clama contra o buril, depois "louvou o cinzel que a dilacerara";
+- o ferro: sofre na bigorna, depois sorri "para o fogo que o purificara";
+- a semente: chora na "cova escura", depois vira árvore, "abençoando a terra que a isolara no seu seio".
+Em todas, o que parecia destruição era o preparo de algo maior (q. 728: "renovação e melhoria").
+A semente volta no último slide (Jo 12:24, o grão de trigo): não citar o versículo aqui, guardar para o fecho.
+Cuidado: a imagem vale para a nossa própria dor. Não usar diante de tragédias alheias (Parte 4).
+-->
+
+---
+
 ## O Livro dos Espíritos, q. 728a
 
 O instinto de destruição teria, desse modo, sido dado aos seres vivos por desígnios providenciais?
@@ -273,17 +291,17 @@ A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
 
 ---
 
-![bg right:50%](assets/tissot-cego-siloe.jpg)
+<!-- _class: quote -->
 
-<!-- _footer: 'James Tissot, O cego de nascença se lava na piscina de Siloé (1886-94) · Brooklyn Museum · domínio público' -->
+> "Não há crer (...) que todo sofrimento suportado neste mundo denote a existência de uma determinada falta. Muitas vezes são simples provas buscadas pelo Espírito para concluir a sua depuração e ativar o seu progresso. Assim, a expiação serve sempre de prova, mas nem sempre a prova é uma expiação."
 
-## O cego de nascença
+**O Evangelho segundo o Espiritismo, cap. V, item 9**
 
-> "Rabi, quem pecou, este ou seus pais, para que nascesse cego? Jesus respondeu: Nem ele pecou nem seus pais; mas foi assim para que se manifestem nele as obras de Deus."
-
-**João, 9:2-3**
-
-<!-- Os discípulos procuram um culpado; Jesus olha para o bem a fazer. Texto transcrito em A Gênese, cap. XV, item 24. -->
+<!--
+Só falado:
+- A prova muitas vezes foi escolhida: "Ele próprio escolhe o gênero de provas por que há de passar, e nisso consiste o seu livre-arbítrio." (O Livro dos Espíritos, q. 258)
+- Se houver tempo, o cego de nascença (Jo 9:2-3): os discípulos perguntam quem pecou; Jesus responde "Nem ele pecou nem seus pais". Eles procuram um culpado; Jesus olha para o bem a fazer.
+-->
 
 ---
 
@@ -316,30 +334,6 @@ Mas nesses flagelos tanto sucumbe o homem de bem como o perverso. Será justo is
 **O Livro dos Espíritos, q. 738a**
 
 <!-- Deus cuida dos soldados, não dos uniformes. A imagem relativiza o corpo, não a dor nem o dever de socorrer. -->
-
----
-
-<!-- _class: quote -->
-
-> "Não há crer, no entanto, que todo sofrimento suportado neste mundo denote a existência de uma determinada falta. Muitas vezes são simples provas buscadas pelo Espírito para concluir a sua depuração e ativar o seu progresso. Assim, a expiação serve sempre de prova, mas nem sempre a prova é uma expiação."
-
-**O Evangelho segundo o Espiritismo, cap. V, item 9**
-
----
-
-## O Livro dos Espíritos, q. 258
-
-Quando na erraticidade, antes de começar nova existência corporal, tem o Espírito consciência e previsão do que lhe sucederá no curso da vida terrena?
-
----
-
-<!-- _class: quote -->
-
-> "Ele próprio escolhe o gênero de provas por que há de passar, e nisso consiste o seu livre-arbítrio."
-
-**O Livro dos Espíritos, q. 258**
-
-<!-- A prova foi escolhida, não imposta como castigo (q. 258a). -->
 
 ---
 
@@ -424,7 +418,7 @@ Druso recusa o medo: "Não seria justo atormentá-las com pensamentos de temor e
 Lião: arena, cristãos queimados, a multidão aplaude. Contar seco, sem detalhar suplícios: o peso está no aplauso.
 Item 20: a justiça da Lei "reaproximou todos os responsáveis" no incêndio do circo de Niterói, 17/12/1961.
 ATENÇÃO: o texto fala dos responsáveis de Lião. Nunca dizer que "toda vítima pagava". Pode haver na plateia quem perdeu alguém em tragédia.
-Ligar de volta ao cego de nascença: "Nem ele pecou".
+Ligar de volta ao ESE V, 9: "nem sempre a prova é uma expiação".
 Manchete da época: não há capa de 1961 com licença livre. Para usar uma, baixar da Hemeroteca Digital da Biblioteca Nacional (Correio da Manhã ou Última Hora, 18/12/1961), salvar como assets/manchete-niteroi-1961.jpg e trocar a imagem deste slide.
 -->
 
@@ -507,15 +501,16 @@ Só os itens 1-12 são de Emmanuel; a prosa seguinte é do comentador encarnado,
 
 <!-- _class: quote -->
 
-![bg right:40%](assets/hiroshige-pardais.jpg)
+![bg right:40%](assets/espigas-trigo.jpg)
 
-<!-- _footer: 'Utagawa Hiroshige, Bambu e pardais (séc. XIX) · Metropolitan Museum of Art · domínio público' -->
+<!-- _footer: 'Jazzmaster1997, espigas de trigo maduras (2026) · CC BY 4.0, via Wikimedia Commons' -->
 
-> "E não temais os que matam o corpo e não podem matar a alma (...). Não se vendem dois passarinhos por um ceitil? e nenhum deles cairá em terra sem a vontade de vosso Pai. (...) Não temais, pois; mais valeis vós do que muitos passarinhos."
+> "Na verdade, na verdade vos digo que, se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto."
 
-**Jesus — Mateus, 10:28-31**
+**Jesus — João, 12:24**
 
 <!--
+A semente da Fonte Viva (cap. 124) chorou na "cova escura" e virou árvore. A lagarta virou borboleta. O grão que morre dá fruto.
 "Os flagelos destruidores apenas destroem corpos, não atingem o Espírito" (A Gênese, cap. XVIII, item 33).
-Fecho: retomar a lagarta e a Tia Gil. Deus não destrói os vilões; transforma tudo, a começar por nós. A destruição é lei de Deus.
+Fecho: retomar a Tia Gil. Deus não destrói os vilões; transforma tudo, a começar por nós. A destruição é lei de Deus.
 -->

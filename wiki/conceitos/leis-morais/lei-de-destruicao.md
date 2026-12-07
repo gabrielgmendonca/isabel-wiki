@@ -3,7 +3,7 @@ title: "Lei de destruição"
 tipo: conceito
 fontes: [LE, ESE, C&I, Gênese, RE, NT, Irmão X/Chico Xavier, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, Chico Xavier, Yvonne Pereira]
 tags: [destruicao, guerra, pena-de-morte, crueldade, flagelos, duelo, assassínio, legítima-defesa, lei-moral, obra/le, lei/destruicao, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/moral, tema/sociedade, obra/ese, obra/genese, obra/ci, obra/re]
-atualizado_em: 2026-10-17
+atualizado_em: 2026-12-07
 status: ativo
 ---
 
@@ -148,6 +148,12 @@ Numa comunicação publicada na *Revista*, o Espírito Bonnamy (pai) repete a pr
 
 Em *O Consolador*, Emmanuel responde se a luz espiritual alargará a noção de pátria: ela dará aos homens "um conceito novo de pátria, de maneira a proscrever-se o movimento destruidor pelos canhões e balas homicidas", até a "era nova da grande família humana, em que as raças serão substituídas pelas almas e em que a pátria será honrada, não com a morte, mas com a vida bem aplicada e bem vivida" (Emmanuel / Chico Xavier, *O Consolador*). Na mesma obra, ele chama a guerra, a pobreza e a ignorância de "enfermidades do organismo social", que cessarão "com a iluminação espiritual de todos em Jesus Cristo" (Emmanuel / Chico Xavier, *O Consolador*). É o desenvolvimento da q. 743: a guerra acaba quando os povos forem irmãos. Ver [[wiki/obras/o-consolador]].
 
+### Emmanuel: a pedra, a lagarta, o ferro e a semente (*Fonte Viva*)
+
+No cap. 124 de *Fonte Viva*, "Não te canses", comentando Gl 6:9 ("a seu tempo ceifaremos, se não desfalecermos"), Emmanuel enfileira quatro imagens de algo que parece se destruir e na verdade está sendo preparado. A pedra clama contra o buril e depois "louvou o cinzel que a dilacerara". O ferro sofre na bigorna e depois sorri "para o fogo que o purificara e engrandecera". A semente chora na "cova escura" e, já árvore, acaba "abençoando a terra que a isolara no seu seio". E a lagarta: "a massa viscosa em que se amargurava converteu-se nas asas de graciosa e ágil borboleta e, então, enalteceu o feio corpo com que a Natureza lhe preparara o voo feliz" (Emmanuel / Chico Xavier, *Fonte Viva*, cap. 124).
+
+O capítulo é sobre perseverar no bem, não sobre a lei de destruição. Mas as imagens dão forma concreta à q. 728: o que se chama destruição "não passa de uma transformação, que tem por fim a renovação e melhoria dos seres vivos". A semente lembra Jesus: "se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto" (Jo 12:24). O texto fala da dor que cada um atravessa na própria caminhada. Não é régua para medir a dor alheia nem as vítimas de um flagelo (ver [[wiki/questoes/flagelos-e-as-vitimas]]). Ver [[wiki/obras/fonte-viva]].
+
 ### Emmanuel: "todos os matadores"
 
 Ainda em *O Consolador*, Emmanuel reúne num só movimento a pena de morte (q. 760), a caça (q. 735) e a guerra (q. 742): "À medida que evoluirdes no sentimento evangélico, compreendereis que todos os matadores se encontram em oposição ao texto sagrado." Ele começa pelo carrasco e pelo caçador, trecho estudado em [[wiki/questoes/destruicao-alem-da-necessidade]], e termina na guerra: "O armamentista, ou o político ambicioso, que montam com frieza o maquinário da guerra incompreensível, não são mais impiedosos que o leão selvagem?" (Emmanuel / Chico Xavier, *O Consolador*). É a q. 752 em outra imagem. O instinto de destruição no seu pior não está no animal, que destrói por necessidade, mas no homem que destrói por cálculo.
@@ -206,7 +212,7 @@ Não há divergência registrada entre as fontes de nível 2 a 4 e o capítulo d
 - **Leis vizinhas**: [[wiki/conceitos/leis-morais/index]] · [[wiki/conceitos/lei-natural]] · [[wiki/conceitos/leis-morais/lei-de-conservacao]] · [[wiki/conceitos/leis-morais/lei-de-sociedade]] · [[wiki/conceitos/leis-morais/lei-do-progresso]] · [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]]
 - **Temas ligados**: [[wiki/conceitos/morte]] · [[wiki/conceitos/suicidio]] · [[wiki/aprofundamentos/aborto]] · [[wiki/conceitos/transicao-planetaria]] · [[wiki/conceitos/codigo-penal-da-vida-futura]] · [[wiki/conceitos/livre-arbitrio]] · [[wiki/conceitos/principio-inteligente]] · [[wiki/questoes/alma-dos-animais]]
 - **Personalidades**: [[wiki/personalidades/yvonne-pereira]]
-- **Obras**: [[wiki/obras/livro-dos-espiritos]] · [[wiki/obras/ceu-e-inferno]] · [[wiki/obras/revista-espirita-1863]] · [[wiki/obras/revista-espirita-1866]] · [[wiki/obras/o-consolador]] · [[wiki/obras/acao-e-reacao]] — resgates coletivos (cap. 18) · [[wiki/obras/nosso-lar]] — guerra mundial vista do plano espiritual (caps. 24, 42, 43) · [[wiki/obras/pinga-fogo]]
+- **Obras**: [[wiki/obras/livro-dos-espiritos]] · [[wiki/obras/ceu-e-inferno]] · [[wiki/obras/revista-espirita-1863]] · [[wiki/obras/revista-espirita-1866]] · [[wiki/obras/o-consolador]] · [[wiki/obras/fonte-viva]] — a pedra, a lagarta, o ferro e a semente (cap. 124) · [[wiki/obras/acao-e-reacao]] — resgates coletivos (cap. 18) · [[wiki/obras/nosso-lar]] — guerra mundial vista do plano espiritual (caps. 24, 42, 43) · [[wiki/obras/pinga-fogo]]
 
 ## Fontes
 
@@ -220,6 +226,8 @@ Não há divergência registrada entre as fontes de nível 2 a 4 e o capítulo d
 - Kardec, Allan (org.). *Revista Espírita*, mar/1866, "A lei humana" (Espírito Bonnamy pai, médium Sr. Desliens). Edição: [[raw/kardec/revista-espirita/1866/03-marco]].
 - *Novo Testamento*: Mt 5:9, 5:21-22, 24:6, 26:52; Lc 12:49-53.
 - XAVIER, Francisco Cândido (Emmanuel). *O Consolador*. Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]].
+- XAVIER, Francisco Cândido (Emmanuel). *Fonte Viva*. Rio de Janeiro: FEB, 1956, cap. 124. Edição: [[raw/mediuns/chico-xavier/emmanuel/fonte-viva]].
+- *Novo Testamento*: Jo 12:24; Gl 6:9.
 - XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944, caps. 24, 42, 43. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
 - XAVIER, Francisco Cândido (André Luiz). *Ação e Reação*. Rio de Janeiro: FEB, 1957, cap. 18. Edição: [[raw/mediuns/chico-xavier/andre-luiz/acao-e-reacao]].
 - XAVIER, Francisco Cândido. *Pinga-Fogo II* (TV Tupi, dez/1971). Ver [[wiki/obras/pinga-fogo]].
