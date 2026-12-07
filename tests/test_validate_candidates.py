@@ -160,12 +160,13 @@ class TestTitulosDoCorpus(unittest.TestCase):
 
 
 class TestTesteDeOrigem(unittest.TestCase):
-    """O único teste obrigatório da rule: não copiar o heading da wiki."""
+    """Parte não repete heading `##` da wiki; capa igual ao H1 é permitida."""
 
-    def test_igual_ao_h1_da_wiki_reprovado(self):
-        falhas, _ = check_titulo("Dor: Rigidez", "afirmacao",
-                                 norm("Dor: Rigidez"), set(), False)
-        self.assertIn("titulo_herdado", regras(falhas))
+    def test_capa_igual_ao_h1_da_wiki_permitida(self):
+        # O H1 de página de conceito é o nome do capítulo da Codificação.
+        falhas, _ = check_titulo("Lei de Destruição", "verbatim",
+                                 norm("Lei de destruição"), set(), False)
+        self.assertEqual(falhas, [])
 
     def test_igual_a_heading_da_wiki_reprovado(self):
         hs = {norm("Análise por eixos")}

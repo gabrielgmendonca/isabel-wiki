@@ -106,7 +106,7 @@ uv run python .claude/skills/slides/scripts/scaffold_deck.py <caminho-wiki> \
   [--out slides/<slug>/deck.md]
 ```
 
-`--titulo` é o título escolhido no Passo 4. **Sempre passar**: sem ele o deck herda o H1 da página wiki e o lint acusa `titulo_herdado`. O slug do diretório continua vindo da página wiki (curto e estável), não do título.
+`--titulo` é o título escolhido no Passo 4. **Sempre passar**: sem ele o deck herda o H1 da página wiki (o que é aceitável quando o H1 é o nome do capítulo da Codificação, mas a escolha deve ser explícita). O slug do diretório continua vindo da página wiki (curto e estável), não do título.
 
 Os flags `--duracao`, `--audiencia`, `--interacao` vêm das respostas do Passo 2. Duração e audiência são metadados que o modelo usa para calibrar densidade no Passo 6; `interacao` é estrutural e altera o scaffold.
 
@@ -127,7 +127,7 @@ TODOs a preencher ficam marcados como `*<!-- skill: ... -->*` em itálico.
 
 Substituir todos os `<!-- skill: ... -->` com o conteúdo aprovado no Passo 4 e calibrar densidade pelos metadados do Passo 2:
 
-- **Títulos das partes** — **obrigatório**, não opcional: cada `<!-- skill: OBRIGATÓRIO ... -->` de section header traz o heading da wiki como matéria-prima, não como título. Reescrever como afirmação contestável ou cena (≤8 palavras), conforme `convencoes-titulos-slides.md`. Manter o heading da wiki é achado de lint (`secao_herdada`)
+- **Títulos das partes** — **obrigatório**, não opcional: cada `<!-- skill: OBRIGATÓRIO ... -->` de section header traz o heading da wiki como matéria-prima, não como título. Nome de subtítulo da Codificação é bem-vindo; heading estrutural da wiki, não. Senão, escrever como afirmação contestável ou cena (≤8 palavras), conforme `convencoes-titulos-slides.md`. Manter um heading `##` da wiki é achado de lint (`secao_herdada`)
 - **Pergunta de abertura** — opção escolhida no AskUserQuestion do Passo 4
 - **Perguntas e respostas literais do LE** (com elipses quando longas) — quantidade calibrada por `duracao` (30min ≈ 3-5 pares; 60min ≈ 8-12; 90min ≈ 12-15)
 - **Glosa / explicação** — calibrada por `audiencia`: iniciantes pedem mais paráfrase em linguagem corrente, regulares aceitam citação seca, evangelizadores recebem ganchos para a prática de evangelização

@@ -6,10 +6,10 @@ paths:
 
 # Títulos de palestra e de parte
 
-Título de wiki é verbete de índice; título de palestra é anunciado a uma plateia. **Regra obrigatória: título do deck e títulos de parte nunca iguais aos headings da página wiki de origem** — escrever, não herdar. "Parte 1" sem nome não é título.
+Título de palestra é anunciado a uma plateia. **Nome de capítulo ou subtítulo da Codificação é bem-vindo**, na capa e nas partes ("Lei de Destruição", "Flagelos destruidores"): situa a plateia no texto de Kardec. O que não serve é heading *estrutural* da wiki ("Ensino de Kardec", "Desdobramentos", "Análise por eixos") nem rótulo de verbete ("Dor: Rigidez"). "Parte 1" sem nome não é título.
 
 **Padrões, em ordem de preferência**:
-1. **Palavra de Jesus ou Kardec, verbatim** — "Bem-aventurados os misericordiosos"; "Ajuda-te a ti mesmo, que o céu te ajudará".
+1. **Palavra de Jesus ou Kardec, verbatim**, incluindo o nome do capítulo ou subtítulo da Codificação — "Bem-aventurados os misericordiosos"; "Ajuda-te a ti mesmo, que o céu te ajudará"; "Lei de Destruição".
 2. **Cena + tese** — "'Atire a primeira pedra': a indulgência não é fraqueza, é justiça".
 3. **Afirmação contestável** (default para partes) — "Ninguém é irrecuperável"; "O futuro jamais se fecha".
 
@@ -17,4 +17,4 @@ Título de wiki é verbete de índice; título de palestra é anunciado a uma pl
 
 **Comprimento**: capa ≤ ~12 palavras; parte ≤ ~8.
 
-Validação: `validate_candidates.py --tipo titulo|secao` antes de propor; `<!-- skill: renomear título da parte -->` é obrigatório; o CI (`slide_titulos`) barra parte sem nome.
+Validação: `validate_candidates.py --tipo titulo|secao` antes de propor; `<!-- skill: renomear título da parte -->` é obrigatório; o CI (`slide_titulos`) barra parte sem nome e avisa quando a parte repete um heading `##` da página wiki (em geral estrutural; subtítulo da Codificação em `###` passa). Capa igual ao H1 da wiki é permitida.

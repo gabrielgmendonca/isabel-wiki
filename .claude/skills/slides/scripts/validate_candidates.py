@@ -143,10 +143,8 @@ def check_titulo(texto: str, padrao: str, h1: str, hs: set[str],
     if not n:
         return [{"regra": "vazio", "detalhe": "candidato vazio"}], []
 
-    if h1 and n == h1:
-        falhas.append({"regra": "titulo_herdado",
-                       "detalhe": "idêntico ao H1 da página wiki (verbete de "
-                                  "índice, não título de palestra)"})
+    # Capa igual ao H1 da wiki é permitida: o H1 costuma ser o nome do capítulo
+    # da Codificação, e citá-lo é desejável (convencoes-titulos-slides.md).
     if n in hs:
         falhas.append({"regra": "secao_herdada",
                        "detalhe": "idêntico a um heading `##` da página wiki"})

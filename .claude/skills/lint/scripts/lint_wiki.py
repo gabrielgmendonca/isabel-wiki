@@ -2311,8 +2311,9 @@ def check_slide_titulos(pages: list[Path]) -> dict:
 
     - `## Parte 3` sem nome                            → error
     - pergunta com > 22 palavras                       → error
-    - título do deck idêntico ao H1 da wiki            → warning
     - título de parte idêntico ao `##` da wiki         → warning
+      (headings `##` costumam ser estruturais da wiki; a capa igual ao H1
+      é permitida, pois o H1 costuma ser o nome do capítulo da Codificação)
     - pergunta com > 15 palavras, ou com duas frases   → warning
     - título de parte com > 8 palavras                 → warning
 
@@ -2332,7 +2333,7 @@ def check_slide_titulos(pages: list[Path]) -> dict:
             continue
 
         # Página wiki de origem: carimbo do scaffold; senão, o slug do diretório.
-        wiki_h1, wiki_headings = "", set()
+        wiki_headings: set[str] = set()
         m = _ORIGEM_RE.search(text)
         origem = Path(m.group(1)) if m else None
         if origem is None:
@@ -2340,8 +2341,6 @@ def check_slide_titulos(pages: list[Path]) -> dict:
             origem = cand[0] if len(cand) == 1 else None
         if origem is not None and origem.exists():
             wbody = _strip_frontmatter(origem.read_text(encoding="utf-8"))
-            mh = re.search(r"^#\s+(.+)$", wbody, re.MULTILINE)
-            wiki_h1 = _norm_titulo(mh.group(1)) if mh else ""
             wiki_headings = {
                 _norm_titulo(h) for h in re.findall(r"^##\s+(.+)$", wbody, re.MULTILINE)
             }
@@ -2357,16 +2356,12 @@ def check_slide_titulos(pages: list[Path]) -> dict:
             headings = _slide_headings(slide)
             if not headings:
                 continue
-            heading, nivel = headings[0]
+            heading, _ = headings[0]
             base = {"path": str(deck), "slide": number}
 
-            # Capa: H1 do deck igual ao H1 da wiki.
-            if nivel == "#" and number == 1 and wiki_h1 and _norm_titulo(heading) == wiki_h1:
-                items.append({**base, "tipo": "titulo_herdado", "severity": "warning",
-                              "titulo": heading,
-                              "detail": (f"slide 1: título do deck é o H1 da wiki "
-                                         f"(\"{heading[:50]}\") — verbete de índice, "
-                                         f"não título de palestra")})
+            # Capa igual ao H1 da wiki é permitida: em página de conceito o H1 é
+            # o nome do capítulo da Codificação ("Lei de destruição"), e citar o
+            # capítulo é desejável (decisão do autor, dez/2026).
 
             if klass == "section":
                 # "Parte 3" + subtítulo em heading seguinte é parte nomeada — o
