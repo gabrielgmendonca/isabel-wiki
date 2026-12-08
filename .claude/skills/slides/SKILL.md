@@ -148,13 +148,13 @@ Escreve em `slides/<slug>/build/`: `deck.pptx`, `deck.pdf` e `deck-roteiro.pdf` 
 
 O **roteiro** é o plano B analógico para quando não houver modo apresentador (laptop da casa espírita, projetor só espelhando). Impressão em escala de cinza: só preto, sem fundo colorido.
 
-- **Página 1, "cola"**: as partes com ☐ e minuto-alvo, os alertas (`ATENÇÃO` / `Cuidado:`) e o que pular se atrasar (◇).
-- **Depois**: uma linha por slide e, abaixo, só as notas do apresentador. Pergunta e resposta do LE viram uma linha ("LE q. 734"); slides seguidos sem nota viram um intervalo ("42–44").
+- **No topo, "cola"**: um quadro só com as partes, ☐ e minuto-alvo. Sem quebra de página; alertas e opcionais não se repetem ali (ficam destacados no lugar; repetir alongava o papel).
+- **Logo abaixo**: uma linha por slide e, abaixo, só as notas do apresentador. Pergunta e resposta do LE viram uma linha ("LE q. 734"); slides seguidos sem nota viram um intervalo ("42–44").
 
 Não reproduz o texto dos slides: serve para consultar datas, números e referências faladas, não para ler.
 
 - **Minuto-alvo**: estimativa pela duração do deck (`N min` no comentário de metadados do scaffold, ou `--duracao`; sem nenhum dos dois, 45 min), com peso maior para slide com nota longa. Para fixar à mão, `<!-- tempo: 14 -->` no slide de seção.
-- **Ao escrever notas**: começar a linha com `ATENÇÃO` ou `Cuidado:` leva o alerta à cola; "se houver tempo", "só se alguém perguntar", "opcional" ou "se couber" marcam fala dispensável; `Imagem:` é bastidor e não sai no papel.
+- **Ao escrever notas**: começar a linha com `ATENÇÃO` ou `Cuidado:` põe o alerta em negrito; "se houver tempo", "só se alguém perguntar", "opcional" ou "se couber" marcam fala dispensável com ◇; `Imagem:` é bastidor e não sai no papel.
 - As listas que fazem essas marcações ficam no topo de `roteiro.py`.
 - Só o roteiro: `--formats roteiro`.
 - O PDF precisa de Chrome (`CHROME_PATH`); sem ele, sai só o HTML para imprimir pelo navegador.

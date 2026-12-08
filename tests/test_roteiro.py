@@ -119,14 +119,19 @@ class TestRender(unittest.TestCase):
         self.assertNotIn("background", out)
         self.assertNotRegex(out, r"color:\s*#(?!000)")
 
-    def test_opcional_ganha_losango_e_vai_para_a_cola(self):
+    def test_opcional_ganha_losango_no_lugar(self):
         deck = DECK.replace("- Pitanguy atendeu", "Se houver tempo, Pitanguy")
         out = render_html(agrupa(parse_deck(deck)), "Tema", "")
         self.assertIn('<span class="op">◇</span> Se houver tempo, Pitanguy', out)
+
+    def test_cola_so_tem_as_partes(self):
+        # Alertas e opcionais já estão destacados no roteiro; repeti-los na
+        # cola alongava o papel (decisão do palestrante, dez/2026).
+        out = render_html(agrupa(parse_deck(DECK)), "Tema", "")
         cola = out.split('<section class="pag1">')[1].split("</section>")[0]
-        self.assertIn("Se atrasar, pular", cola)
-        self.assertIn("<b>4</b> Se houver tempo, Pitanguy", cola)
-        self.assertIn("<b>4</b> ATENÇÃO", cola)
+        self.assertIn("Parte 1 — O corpo se desfaz", cola)
+        self.assertNotIn("ATENÇÃO", cola)
+        self.assertNotIn("break-after: page", out)
 
 
 LE = """---

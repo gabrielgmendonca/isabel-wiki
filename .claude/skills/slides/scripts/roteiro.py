@@ -5,11 +5,11 @@ Plano B analógico para quando não há modo apresentador. Não reproduz os
 slides: serve para consultar datas, números e referências faladas, não para
 ler. Pensado para impressão em escala de cinza.
 
-- Página 1, "cola": as partes com caixinha ☐ e minuto-alvo, os alertas
-  (ATENÇÃO / Cuidado:) e o que pode ser pulado se a palestra atrasar.
+- No topo, "cola": as partes com caixinha ☐ e minuto-alvo.
 - Depois, o roteiro: uma linha por slide, só as notas abaixo. Pergunta e
   resposta do LE viram uma linha; slides seguidos sem nota viram um intervalo.
-- Linhas opcionais ("se houver tempo"…) ganham ◇.
+- Alertas (ATENÇÃO / Cuidado:) saem em negrito; linhas opcionais
+  ("se houver tempo"…) ganham ◇.
 
 Minuto-alvo: estimado pelo peso de cada slide (1 + tamanho das notas) dentro
 da duração do deck (`N min` no comentário de metadados, ou `--duracao`).
@@ -200,10 +200,6 @@ def _opcional(linha: str) -> bool:
     return any(o in baixa for o in OPCIONAIS)
 
 
-def _alerta(linha: str) -> bool:
-    return linha.lstrip("- ").startswith(ALERTAS)
-
-
 def _hhmm(m: int | None) -> str:
     return "" if m is None else f"{m // 60}:{m % 60:02d}"
 
@@ -241,24 +237,15 @@ def _notas_html(notas: list[str]) -> str:
 
 
 def _cola(itens: list[Item]) -> str:
-    partes, alertas, opcionais = [], [], []
+    """Só o mapa das partes com ☐ e minuto. Alertas e opcionais já aparecem
+    destacados no próprio roteiro; repeti-los aqui só alongava o papel."""
+    partes = []
     if itens and not itens[0].secao:
         partes.append(f'<li><span class="box">☐</span><span class="t">{_hhmm(itens[0].minuto)}</span>Abertura</li>')
     for it in itens:
         if it.secao:
             partes.append(f'<li><span class="box">☐</span><span class="t">{_hhmm(it.minuto)}</span>{html.escape(it.titulo)}</li>')
-        for linha in _linhas(it.notas):
-            texto = linha.lstrip("- ")
-            if _alerta(linha):
-                alertas.append(f"<li><b>{it.rotulo}</b> {html.escape(texto)}</li>")
-            elif _opcional(texto):
-                opcionais.append(f"<li><b>{it.rotulo}</b> {html.escape(texto)}</li>")
-    blocos = [f'<h3>Partes</h3><ul class="partes">{"".join(partes)}</ul>']
-    if alertas:
-        blocos.append(f'<h3>Cuidados</h3><ul class="cola">{"".join(alertas)}</ul>')
-    if opcionais:
-        blocos.append(f'<h3>Se atrasar, pular ◇</h3><ul class="cola">{"".join(opcionais)}</ul>')
-    return '<section class="pag1">' + "".join(blocos) + "</section>"
+    return f'<section class="pag1"><ul class="partes">{"".join(partes)}</ul></section>'
 
 
 def render_html(itens: list[Item], titulo: str, subtitulo: str) -> str:
@@ -280,12 +267,10 @@ def render_html(itens: list[Item], titulo: str, subtitulo: str) -> str:
 body {{ font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11pt; color: #000; line-height: 1.35; }}
 h1 {{ font-size: 17pt; margin: 0; }}
 .sub {{ margin: 1mm 0 5mm; }}
-h3 {{ font-size: 12pt; text-transform: uppercase; letter-spacing: 0.03em; border-bottom: 1pt solid #000; margin: 6mm 0 2mm; }}
-.pag1 {{ break-after: page; }}
-ul.partes {{ list-style: none; padding: 0; font-size: 13pt; line-height: 1.8; }}
+.pag1 {{ border: 1pt solid #000; padding: 2mm 4mm; margin-bottom: 4mm; }}
+ul.partes {{ list-style: none; padding: 0; margin: 0; font-size: 12pt; line-height: 1.6; }}
 .box {{ font-size: 16pt; line-height: 1; margin-right: 2mm; }}
 ul.partes .t {{ display: inline-block; min-width: 13mm; font-weight: bold; }}
-ul.cola {{ padding-left: 5mm; }} ul.cola li {{ margin-bottom: 1.5mm; }}
 h2 {{ display: flex; align-items: baseline; font-size: 12pt; text-transform: uppercase; letter-spacing: 0.03em; border-top: 2pt solid #000; padding-top: 1.5mm; margin: 6mm 0 2mm; break-after: avoid; }}
 h2 .min {{ margin-left: auto; padding-left: 4mm; }}
 .n {{ flex: none; width: 15mm; font-weight: bold; }}
