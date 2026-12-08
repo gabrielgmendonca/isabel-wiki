@@ -7,7 +7,7 @@ footer: 'Gabriel Mendonça · 08/12/2026 · GEFFA'
 ---
 
 <!-- slides: origem=wiki/conceitos/leis-morais/lei-de-destruicao.md -->
-<!-- deck projetado para a plateia; orientações de fala vão em notas do apresentador; 60 min -->
+<!-- deck projetado para a plateia; orientações de fala vão em notas do apresentador; 45 min -->
 <!--
 Apresentações:
 - 18/10/2026 · C. E. Seareiros da Luz: slides/_arquivo/lei-de-destruicao-2026-10-18/
@@ -227,19 +227,7 @@ Tom: convite, sem condenação de quem come carne.
 
 ### Deus não destrói os vilões
 
----
-
-## O Livro dos Espíritos, q. 752
-
-Poder-se-á ligar o sentimento de crueldade ao instinto de destruição?
-
----
-
-<!-- _class: quote -->
-
-> "É o instinto de destruição no que tem de pior, porquanto, se, algumas vezes, a destruição constitui uma necessidade, com a crueldade jamais se dá o mesmo. Ela resulta sempre de uma natureza má."
-
-**O Livro dos Espíritos, q. 752**
+<!-- Resposta à pergunta anterior, só falada (q. 752): a crueldade "é o instinto de destruição no que tem de pior, porquanto, se, algumas vezes, a destruição constitui uma necessidade, com a crueldade jamais se dá o mesmo". E o cruel? Deus não o destrói (q. 761, q. 756). -->
 
 ---
 
@@ -314,6 +302,7 @@ A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
 <!--
 Só falado:
 - A prova muitas vezes foi escolhida: "Ele próprio escolhe o gênero de provas por que há de passar, e nisso consiste o seu livre-arbítrio." (O Livro dos Espíritos, q. 258)
+- Mesmo desastre, provas diferentes: "se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um" (André Luiz / Chico Xavier, Ação e Reação, cap. 18, fala de Druso sobre o avião que caiu na serra).
 - Se houver tempo, o cego de nascença (Jo 9:2-3): os discípulos perguntam quem pecou; Jesus responde "Nem ele pecou nem seus pais". Eles procuram um culpado; Jesus olha para o bem a fazer.
 -->
 
@@ -378,19 +367,6 @@ A epidemia é flagelo (q. 737). A vacina é a q. 741 na prática: o homem pesqui
 - Pólio: o Zé Gotinha (1986) chamou as crianças; o último caso no Brasil foi em 1989.
 Perguntar à plateia: quem aqui tomou a gotinha? Somos a geração que não conheceu a paralisia infantil.
 Outros exemplos, se couber: alerta da Defesa Civil no celular, sirenes nos morros, contenção de encostas.
--->
-
----
-
-<!-- _class: quote -->
-
-> "(...) se o desastre é o mesmo para todos os que tombaram, a morte é diferente para cada um (...)"
-
-**André Luiz / Chico Xavier, *Ação e Reação*, cap. 18**
-
-<!--
-Fala de Druso sobre o avião que caiu na serra. Mesmo flagelo, provas diferentes (q. 738a; ESE V 9).
-Druso recusa o medo: "Não seria justo atormentá-las com pensamentos de temor e flagelação, quando através do bem, sentido e praticado, podemos cada hora arredar de nossos horizontes as nuvens de sofrimentos prováveis." (= q. 741)
 -->
 
 ---
