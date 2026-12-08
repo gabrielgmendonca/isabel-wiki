@@ -405,21 +405,31 @@ Druso recusa o medo: "Não seria justo atormentá-las com pensamentos de temor e
 
 ---
 
-![bg right:60%](assets/gerome-martires.jpg)
-![bg](assets/lona-circo.jpg)
+![bg right:50%](assets/gerome-martires.jpg)
 
-<!-- _footer: 'Gérôme, A última prece dos mártires cristãos (1863-83) · domínio público | Dirk Annemans, lona de circo (2019) · CC BY-SA 4.0, via Wikimedia Commons' -->
+<!-- _footer: 'Jean-Léon Gérôme, A última prece dos mártires cristãos (1863-83) · Walters Art Museum · domínio público' -->
 
-## Lião, ano 177 → Niterói, 1961
+## Lião, ano 177
 
-**Irmão X / Chico Xavier, *Cartas e Crônicas*, cap. 6**
+*Irmão X / Chico Xavier, Cartas e Crônicas, cap. 6*
 
 <!--
 Lião: arena, cristãos queimados, a multidão aplaude. Contar seco, sem detalhar suplícios: o peso está no aplauso.
+-->
+
+---
+
+![bg right:50%](assets/circo-interior-1907.jpg)
+
+<!-- _footer: 'Interior de um grande circo (1907) · Library of Congress · domínio público' -->
+
+## Niterói, 1961
+
+<!--
 Item 20: a justiça da Lei "reaproximou todos os responsáveis" no incêndio do circo de Niterói, 17/12/1961.
 ATENÇÃO: o texto fala dos responsáveis de Lião. Nunca dizer que "toda vítima pagava". Pode haver na plateia quem perdeu alguém em tragédia.
 Ligar de volta ao ESE V, 9: "nem sempre a prova é uma expiação".
-Imagens: a arena (Gérôme) e uma lona de circo genérica, não a do Gran Circo Norte-Americano. Fotos e manchetes de 1961 ainda têm direito autoral (Lei 9.610: foto, 70 anos da publicação).
+Imagem: arquibancadas vazias sob a lona, um circo genérico de 1907, não o Gran Circo Norte-Americano. As arquibancadas ecoam as da arena. Fotos e manchetes de 1961 ainda têm direito autoral (Lei 9.610: foto, 70 anos da publicação).
 -->
 
 ---
