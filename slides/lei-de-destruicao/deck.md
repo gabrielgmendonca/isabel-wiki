@@ -426,7 +426,14 @@ Lião: arena, cristãos queimados, a multidão aplaude. Contar seco, sem detalha
 ## Niterói, 1961
 
 <!--
-Item 20: a justiça da Lei "reaproximou todos os responsáveis" no incêndio do circo de Niterói, 17/12/1961.
+O fato: domingo, 17/12/1961, matinê do Gran Circo Norte-Americano em Niterói, então capital do Estado do Rio. A lona pegou fogo durante o espetáculo e desabou sobre a plateia; na correria, muitos ficaram presos junto às saídas. É um dos maiores incêndios da história do Brasil.
+Vítimas: a contagem nunca fechou (enterros sem registro, feridos levados a outras cidades). Fala-se em mais de 500 mortos, a maioria crianças. Dizer "centenas de mortos, muitas crianças"; não cravar número.
+Causa: incêndio criminoso, por vingança de um ex-funcionário do circo, segundo a investigação da época (ver Mauro Ventura, O espetáculo mais triste da Terra, 2011). Mencionar sem nome e sem demorar.
+A resposta (q. 740): médicos, enfermeiros e voluntários se desdobraram. O jovem cirurgião Ivo Pitanguy foi um dos que atenderam os queimados. O flagelo pôs à prova a abnegação.
+A mensagem: "Tragédia no circo", de Irmão X, saiu no Reformador em março de 1962, três meses depois; hoje é o cap. 6 de Cartas e Crônicas.
+Item 20: a justiça da Lei "reaproximou todos os responsáveis", que "em diversas posições de idade física, se reuniram de novo para dolorosa expiação".
+As simetrias que o texto sugere (itens 17-19): em Lião, um espetáculo à tarde, num circo, fogo "ao sopro do vento" e "passagem estreita" só para os mais fortes; em Niterói, de novo um circo, uma tarde de espetáculo, o fogo e a saída estreita. Hermínio C. Miranda (Diálogo com as sombras) resume: "As mesmas correrias, o mesmo atropelo, a mesma passagem estreita". Basta sugerir; a plateia percebe.
+Não é vingança divina: ninguém foi "escolhido" por Deus para punir. O incendiário responde pelo crime que cometeu (Mt 18:7: "ai daquele homem por quem o escândalo vem").
 ATENÇÃO: o texto fala dos responsáveis de Lião. Nunca dizer que "toda vítima pagava". Pode haver na plateia quem perdeu alguém em tragédia.
 Ligar de volta ao ESE V, 9: "nem sempre a prova é uma expiação".
 Imagem: arquibancadas vazias sob a lona, um circo genérico de 1907, não o Gran Circo Norte-Americano. As arquibancadas ecoam as da arena. Fotos e manchetes de 1961 ainda têm direito autoral (Lei 9.610: foto, 70 anos da publicação).
