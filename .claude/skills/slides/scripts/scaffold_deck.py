@@ -149,6 +149,7 @@ def render_deck(
     data_palestra: str,
     casa: str | None,
     interacao: str = "sem",
+    duracao: int = 45,
 ) -> str:
     data_br = format_date_br(data_palestra)
     footer_extra = f" · {casa}" if casa else ""
@@ -163,7 +164,9 @@ def render_deck(
         # Origem carimbada para o lint `slide_titulos` conferir se o título do
         # deck é herdado do H1 da wiki (verbete de índice) ou escrito para a
         # plateia — ver convencoes-titulos-slides.md.
-        f"<!-- slides: origem={source_page.as_posix()} -->\n\n"
+        f"<!-- slides: origem={source_page.as_posix()} -->\n"
+        # Duração lida pelo roteiro.py para estimar o minuto-alvo de cada parte.
+        f"<!-- deck projetado para a plateia; orientações de fala vão em notas do apresentador; {duracao} min -->\n\n"
     )
 
     obra_str = obra_label(sigla_principal, range_principal)
@@ -306,7 +309,7 @@ def main() -> int:
              "(convencoes-titulos-slides.md). Passar sempre.",
     )
     ap.add_argument(
-        "--duracao", type=int, choices=[30, 45, 60, 90], default=60,
+        "--duracao", type=int, choices=[30, 45, 60, 90], default=45,
         help="Duração estimada em minutos. Metadado para calibrar densidade no Passo 6.",
     )
     ap.add_argument(
@@ -357,7 +360,7 @@ def main() -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     deck = render_deck(
         title, sigla_principal, range_principal, sections_qa,
-        page, args.data, args.casa, args.interacao,
+        page, args.data, args.casa, args.interacao, args.duracao,
     )
     out.write_text(deck, encoding="utf-8")
 

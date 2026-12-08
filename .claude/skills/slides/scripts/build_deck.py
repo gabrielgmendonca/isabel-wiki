@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Build de deck Marp em PPTX e PDF via npx @marp-team/marp-cli.
+"""Build de deck Marp em PPTX e PDF via npx @marp-team/marp-cli, mais o roteiro.
 
 Requer Node disponível no PATH. Não instala nada globalmente — usa `npx -y`.
+O formato `roteiro` (ver roteiro.py) não usa o Marp: lê as notas do deck.md.
 """
 
 import argparse
@@ -10,6 +11,8 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+
+from roteiro import build_roteiro
 
 THEME = Path("slides/themes/isabel.css")
 
@@ -24,14 +27,16 @@ def run_marp(deck: Path, out: Path, fmt: str) -> tuple[int, str]:
     ]
     if THEME.exists():
         cmd.extend(["--theme", str(THEME)])
-    proc = subprocess.run(cmd, capture_output=True, text=True)
+    # stdin fechado: sem TTY, o marp-cli espera markdown pelo stdin e trava.
+    proc = subprocess.run(cmd, capture_output=True, text=True, stdin=subprocess.DEVNULL)
     return proc.returncode, (proc.stderr or proc.stdout).strip()
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("deck", type=Path, help="Caminho para deck.md")
-    ap.add_argument("--formats", nargs="+", default=["pptx", "pdf"], choices=["pptx", "pdf", "html"])
+    ap.add_argument("--formats", nargs="+", default=["pptx", "pdf", "roteiro"],
+                    choices=["pptx", "pdf", "html", "roteiro"])
     args = ap.parse_args()
 
     if not args.deck.exists():
@@ -47,6 +52,11 @@ def main() -> int:
     results = {}
     failed = False
     for fmt in args.formats:
+        if fmt == "roteiro":
+            res = build_roteiro(args.deck, build_dir)
+            results[fmt] = res
+            failed = failed or not res["ok"]
+            continue
         out = build_dir / f"{args.deck.stem}.{fmt}"
         code, msg = run_marp(args.deck, out, fmt)
         results[fmt] = {"path": str(out), "ok": code == 0, "message": msg}

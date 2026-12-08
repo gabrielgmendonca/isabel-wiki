@@ -28,7 +28,7 @@ Duas chamadas `AskUserQuestion` (limite é 4 perguntas por chamada). Não prosse
 **Chamada 1 — Logística** (3 perguntas):
 - **Data da palestra** (YYYY-MM-DD) — obrigatória, nunca usar a data atual. Oferecer 2-3 datas-âncora (próximo sábado, próximo domingo) + "Other" para data explícita.
 - **Casa espírita** (opcional, ex: "Centro Espírita Allan Kardec") — valor cru vai direto no footer, sem prefixo. Oferecer casas recentes do histórico de `slides/` + "Sem casa" + "Other".
-- **Duração** — 30 / 45 / 60 / 90 min. Afeta quantidade de partes temáticas e profundidade de cada Q&A. Default sugerido: 60 min.
+- **Duração** — 30 / 45 / 60 / 90 min. Afeta quantidade de partes temáticas e profundidade de cada Q&A. Default: 45 min (padrão das palestras de Gabriel).
 
 **Chamada 2 — Formato** (3 perguntas):
 - **Perfil da audiência** — iniciantes / estudantes regulares / evangelizadores / misto. Muda densidade de citação, necessidade de glosa e tom didático.
@@ -129,7 +129,7 @@ Substituir todos os `<!-- skill: ... -->` com o conteúdo aprovado no Passo 4 e 
 
 - **Títulos das partes** — **obrigatório**, não opcional: cada `<!-- skill: OBRIGATÓRIO ... -->` de section header traz o heading da wiki como matéria-prima, não como título. Nome de subtítulo da Codificação é bem-vindo; heading estrutural da wiki, não. Senão, escrever como afirmação contestável ou cena (≤8 palavras), conforme `convencoes-titulos-slides.md`. Manter um heading `##` da wiki é achado de lint (`secao_herdada`)
 - **Pergunta de abertura** — opção escolhida no AskUserQuestion do Passo 4
-- **Perguntas e respostas literais do LE** (com elipses quando longas) — quantidade calibrada por `duracao` (30min ≈ 3-5 pares; 60min ≈ 8-12; 90min ≈ 12-15)
+- **Perguntas e respostas literais do LE** (com elipses quando longas) — quantidade calibrada por `duracao` (30min ≈ 3-5 pares; 45min ≈ 6-8; 60min ≈ 8-12; 90min ≈ 12-15)
 - **Glosa / explicação** — calibrada por `audiencia`: iniciantes pedem mais paráfrase em linguagem corrente, regulares aceitam citação seca, evangelizadores recebem ganchos para a prática de evangelização
 - **Slide de interação** (se inserido pelo scaffold) — preencher a pergunta retórica ou o convite à plateia
 - **Título + referência da parábola/caso/personalidade** escolhida no AskUserQuestion (sem texto integral)
@@ -138,18 +138,31 @@ Substituir todos os `<!-- skill: ... -->` com o conteúdo aprovado no Passo 4 e 
 
 **Não inserir slides em branco** (`<!-- _class: blank -->`). Transições são feitas com `<!-- _class: section -->`.
 
-### Passo 7 — Build PPTX + PDF
+### Passo 7 — Build PPTX + PDF + roteiro
 
 ```bash
 uv run python .claude/skills/slides/scripts/build_deck.py slides/<slug>/deck.md
 ```
 
-Escreve em `slides/<slug>/build/`.
+Escreve em `slides/<slug>/build/`: `deck.pptx`, `deck.pdf` e `deck-roteiro.pdf` (+ `.html`).
+
+O **roteiro** é o plano B analógico para quando não houver modo apresentador (laptop da casa espírita, projetor só espelhando). Impressão em escala de cinza: só preto, sem fundo colorido.
+
+- **Página 1, "cola"**: as partes com ☐ e minuto-alvo, os alertas (`ATENÇÃO` / `Cuidado:`) e o que pular se atrasar (◇).
+- **Depois**: uma linha por slide e, abaixo, só as notas do apresentador. Pergunta e resposta do LE viram uma linha ("LE q. 734"); slides seguidos sem nota viram um intervalo ("42–44").
+
+Não reproduz o texto dos slides: serve para consultar datas, números e referências faladas, não para ler.
+
+- **Minuto-alvo**: estimativa pela duração do deck (`N min` no comentário de metadados do scaffold, ou `--duracao`; sem nenhum dos dois, 45 min), com peso maior para slide com nota longa. Para fixar à mão, `<!-- tempo: 14 -->` no slide de seção.
+- **Ao escrever notas**: começar a linha com `ATENÇÃO` ou `Cuidado:` leva o alerta à cola; "se houver tempo", "só se alguém perguntar", "opcional" ou "se couber" marcam fala dispensável; `Imagem:` é bastidor e não sai no papel.
+- As listas que fazem essas marcações ficam no topo de `roteiro.py`.
+- Só o roteiro: `--formats roteiro`.
+- O PDF precisa de Chrome (`CHROME_PATH`); sem ele, sai só o HTML para imprimir pelo navegador.
 
 ### Passo 8 — Reportar
 
 - Caminho do `deck.md` (versionado)
-- Caminhos de `build/deck.pptx` e `build/deck.pdf` (gitignored)
+- Caminhos de `build/deck.pptx`, `build/deck.pdf` e `build/deck-roteiro.pdf` (gitignored)
 - Sugestão: abrir o PPTX no Keynote para ajustes finais
 
 ## Regras
