@@ -33,14 +33,24 @@
       "atribuicao": "Jean-Léon Gérôme, A última prece dos mártires cristãos (1863-83) · Walters Art Museum · domínio público"
     },
     {
-      "arquivo": "millais-folhas-de-outono.jpg",
+      "arquivo": "lona-circo.jpg",
+      "uso": "Para meditar (Niterói, 1961), ao lado do Gérôme; lona genérica, não o circo real",
+      "titulo": "Circus Ronaldo",
+      "autor": "Dirk Annemans",
+      "ano": "2019",
+      "licenca": "CC BY-SA 4.0",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Circus_Ronaldo_door_Dirk_Annemans.jpg",
+      "atribuicao": "Dirk Annemans, lona de circo (2019) · CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "arquivo": "folhas-outono-faia.jpg",
       "uso": "Gênese XVIII 34 (as folhas do outono), no mesmo slide da citação",
-      "titulo": "Folhas de outono (Autumn Leaves)",
-      "autor": "John Everett Millais",
-      "ano": "1856",
-      "licenca": "Domínio público",
-      "fonte_url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Autumn_Leaves.jpeg",
-      "atribuicao": "John Everett Millais, Folhas de outono (1856) · Manchester Art Gallery · domínio público"
+      "titulo": "Fagus sylvatica with autumn leaf color in Biosphärenreservat Rhön",
+      "autor": "Markusmachtphotos",
+      "ano": "2023",
+      "licenca": "CC BY-SA 4.0",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_with_autumn_leaf_color_in_Biosph%C3%A4renreservat_Rh%C3%B6n_-_Still.jpg",
+      "atribuicao": "Markusmachtphotos, faia no outono, Rhön (2023) · CC BY-SA 4.0, via Wikimedia Commons"
     },
     {
       "arquivo": "heroi-exciting-comics.jpg",
@@ -73,14 +83,14 @@
       "atribuicao": "Bruno Kelly/Amazônia Real, sobrevoo em Rondônia (2020) · CC BY 2.0, via Wikimedia Commons"
     },
     {
-      "arquivo": "barreira-tamisa.jpg",
-      "uso": "Após LE q. 741 (prevenção dos flagelos); recorte central do panorama",
-      "titulo": "Thames Barrier Closed",
-      "autor": "Loco Steve",
-      "ano": "2017",
-      "licenca": "CC BY-SA 2.0",
-      "fonte_url": "https://commons.wikimedia.org/wiki/File:Thames_Barrier_Closed_(37568458732).jpg",
-      "atribuicao": "Barreira do Tâmisa fechada, Londres (2017) · Loco Steve · CC BY-SA 2.0, via Wikimedia Commons"
+      "arquivo": "ze-gotinha.jpg",
+      "uso": "Após LE q. 741 (conjurar é prevenir: vacinação)",
+      "titulo": "Zé Gotinha, 2023 (cropped)",
+      "autor": "Vinicius Loures/Câmara dos Deputados",
+      "ano": "2023",
+      "licenca": "CC BY 3.0",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Z%C3%A9_Gotinha,_2023_(cropped).jpg",
+      "atribuicao": "Zé Gotinha (2023) · Vinicius Loures/Câmara dos Deputados · CC BY 3.0, via Wikimedia Commons"
     },
     {
       "arquivo": "espigas-trigo.jpg",

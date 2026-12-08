@@ -200,33 +200,13 @@ q. 705: "A Terra produziria sempre o necessário, se com o necessário soubesse 
 Na foto: floresta de um lado, pasto do outro, num só sobrevoo.
 -->
 
----
-
-<!-- _class: quote -->
-
-> "Dada a vossa constituição física, a carne alimenta a carne; do contrário, debilita-se o homem. (...) O homem deve, pois, alimentar-se de acordo com as exigências de seu organismo."
-
-**O Livro dos Espíritos, q. 723**
 
 <!--
-Comer carne não é a caça "sem utilidade" da q. 735.
-O critério que fica é o princípio: as "exigências de seu organismo". A constatação de 1857 (sem carne, "debilita-se o homem") refletia a alimentação da época; hoje a nutrição mostra que dieta sem carne, bem planejada e com B12, é saudável (ver wiki/questoes/destruicao-alem-da-necessidade).
--->
-
----
-
-<!-- _class: quote -->
-
-> "A ingestão das vísceras dos animais é um erro de enormes consequências (...) sendo justo trabalharmos, dedicadamente, pelo advento dos tempos novos em que os homens terrestres poderão dispensar da alimentação os despojos sangrentos de seus irmãos inferiores."
-
-**Emmanuel / Chico Xavier, *O Consolador***
-
-<!--
-O raw não preserva o número da questão em O Consolador: citar sem número.
-Emmanuel pede paciência com a "máquina econômica": nada "de um dia para o outro".
-Outras referências, só faladas:
+Alimentação: fica fora dos slides para não polemizar. Só se alguém perguntar:
+- q. 723: "Dada a vossa constituição física, a carne alimenta a carne; do contrário, debilita-se o homem. (...) O homem deve, pois, alimentar-se de acordo com as exigências de seu organismo." O critério é o princípio (as "exigências de seu organismo"); a constatação de 1857 refletia a alimentação da época, e hoje a nutrição mostra que dieta sem carne, bem planejada e com B12, é saudável (ver wiki/questoes/destruicao-alem-da-necessidade). Comer carne não é a caça "sem utilidade" da q. 735.
+- Emmanuel / Chico Xavier, O Consolador (citar sem número): "A ingestão das vísceras dos animais é um erro de enormes consequências (...)"; pede paciência com a "máquina econômica", nada "de um dia para o outro".
 - Chico Xavier, Pinga-Fogo II (1:30:35-1:33:07): transição gradual; "A maioria de nós ainda necessita da carne".
-- André Luiz / Chico Xavier, Missionários da Luz, cap. 4 e 11: Alexandre fala das "indústrias da morte", mas recusa condenar: "não nos compete, porém, lavrar as condenações".
+- André Luiz / Chico Xavier, Missionários da Luz, cap. 4 e 11: "não nos compete, porém, lavrar as condenações".
 - q. 724: a abstinência só tem mérito "se praticar essa privação em benefício dos outros".
 Tom: convite, sem condenação de quem come carne.
 -->
@@ -263,6 +243,22 @@ Poder-se-á ligar o sentimento de crueldade ao instinto de destruição?
 
 ---
 
+## O Livro dos Espíritos, q. 761
+
+A lei de conservação dá ao homem o direito de preservar sua vida. Não usará ele desse direito quando elimina da sociedade um membro perigoso?
+
+---
+
+<!-- _class: quote -->
+
+> "Há outros meios de ele se preservar do perigo, que não matando. Ademais, é preciso abrir, e não fechar, ao criminoso a porta do arrependimento."
+
+**O Livro dos Espíritos, q. 761**
+
+<!-- Uma nota serena, sem debate sobre pena de morte. A porta do arrependimento é a mesma que Deus deixa aberta ao cruel (q. 756, a seguir). -->
+
+---
+
 ## O Livro dos Espíritos, q. 756
 
 A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
@@ -283,9 +279,21 @@ A sociedade dos homens de bem se verá algum dia expurgada dos seres malfazejos?
 
 <!-- _footer: 'Jean-François Millet, O Joeirador (c. 1847-48) · National Gallery, Londres · domínio público' -->
 
-## O mau grão se separa do bom
+## "O mau grão se separa do bom"
+
+*O Livro dos Espíritos, q. 756*
 
 <!-- Joeirar = sacudir o grão na peneira para o vento levar a palha. A palha sai da colheita, mas o Espírito não se perde: renasce "com mais experiência" (q. 756). -->
+
+---
+
+<!-- _class: pergunta -->
+
+## Se o mau grão é "peneirado", quem morre na tragédia era joio?
+
+*"nem sempre a prova é uma expiação" — ESE, cap. V, item 9*
+
+<!-- Pergunta incômoda de propósito: é o que alguém na plateia pode estar pensando. A resposta é não; a Parte 4 explica. -->
 
 ---
 
@@ -323,29 +331,10 @@ Com que fim fere Deus a humanidade por meio de flagelos destruidores?
 
 **O Livro dos Espíritos, q. 737**
 
-<!-- Flagelo = calamidade coletiva: enchente, incêndio, epidemia, terremoto. Não é castigo cego. -->
-
----
-
-## O Livro dos Espíritos, q. 738a
-
-Mas nesses flagelos tanto sucumbe o homem de bem como o perverso. Será justo isso?
-
----
-
-<!-- _class: quote -->
-
-> "(...) Os corpos são meros disfarces com que eles aparecem no mundo. Por ocasião das grandes calamidades que dizimam os homens, o espetáculo é semelhante ao de um exército cujos soldados, durante a guerra, ficassem com seus uniformes estragados, rotos, ou perdidos. O general se preocupa mais com seus soldados do que com os uniformes deles."
-
-**O Livro dos Espíritos, q. 738a**
-
-<!-- Deus cuida dos soldados, não dos uniformes. A imagem relativiza o corpo, não a dor nem o dever de socorrer. -->
-
----
-
-## O Livro dos Espíritos, q. 740
-
-Não serão os flagelos, igualmente, provas morais para o homem, provas que os põem a braços com as mais aflitivas necessidades?
+<!--
+Flagelo = calamidade coletiva: enchente, incêndio, epidemia, terremoto. Não é castigo cego.
+Só falado (q. 738a): "nesses flagelos tanto sucumbe o homem de bem como o perverso. Será justo isso?" A resposta: um exército com os uniformes rotos; "O general se preocupa mais com seus soldados do que com os uniformes deles." A imagem relativiza o corpo, não a dor nem o dever de socorrer.
+-->
 
 ---
 
@@ -355,7 +344,7 @@ Não serão os flagelos, igualmente, provas morais para o homem, provas que os p
 
 **O Livro dos Espíritos, q. 740**
 
-<!-- A resposta é nossa: abnegação ou egoísmo. -->
+<!-- q. 740, só a resposta. Pergunta de Kardec, para ler: "Não serão os flagelos, igualmente, provas morais para o homem (...)?" A resposta é nossa: abnegação ou egoísmo. -->
 
 ---
 
@@ -375,18 +364,20 @@ Dado é ao homem conjurar os flagelos que o afligem?
 
 ---
 
-![bg right:50%](assets/barreira-tamisa.jpg)
+![bg right:45%](assets/ze-gotinha.jpg)
 
-<!-- _footer: 'Barreira do Tâmisa fechada, Londres (2017) · Loco Steve · CC BY-SA 2.0, via Wikimedia Commons' -->
+<!-- _footer: 'Zé Gotinha (2023) · Vinicius Loures/Câmara dos Deputados · CC BY 3.0, via Wikimedia Commons' -->
 
 ## Conjurar é prevenir
 
 *"isto é, prevenir, se lhes souber pesquisar as causas" — O Livro dos Espíritos, q. 741*
 
 <!--
-Barreira do Tâmisa: comportas que se fecham contra as marés de tempestade e protegem Londres de enchentes desde 1982.
-É a q. 741 em concreto e aço: o homem pesquisa as causas e previne.
-Exemplos próximos: alertas da Defesa Civil por celular, contenção de encostas, saída de áreas de risco, brigadas de incêndio, simulados de evacuação.
+A epidemia é flagelo (q. 737). A vacina é a q. 741 na prática: o homem pesquisou a causa e preveniu.
+- Varíola: último caso no Brasil em 1971; erradicada do mundo em 1980. Um flagelo de milênios conjurado de vez.
+- Pólio: o Zé Gotinha (1986) chamou as crianças; o último caso no Brasil foi em 1989.
+Perguntar à plateia: quem aqui tomou a gotinha? Somos a geração que não conheceu a paralisia infantil.
+Outros exemplos, se couber: alerta da Defesa Civil no celular, sirenes nos morros, contenção de encostas.
 -->
 
 ---
@@ -408,13 +399,16 @@ Druso recusa o medo: "Não seria justo atormentá-las com pensamentos de temor e
 
 ## Para meditar
 
-### Lião, 177 — Niterói, 1961
+### "A dor de todos eles é a nossa dor"
+
+<!-- Emmanuel, Chico Xavier pede licença, cap. 19, item 11 (citado por inteiro adiante). Dá o tom de compaixão antes da história difícil. -->
 
 ---
 
-![bg right:50%](assets/gerome-martires.jpg)
+![bg right:60%](assets/gerome-martires.jpg)
+![bg](assets/lona-circo.jpg)
 
-<!-- _footer: 'Jean-Léon Gérôme, A última prece dos mártires cristãos (1863-83) · Walters Art Museum · domínio público' -->
+<!-- _footer: 'Gérôme, A última prece dos mártires cristãos (1863-83) · domínio público | Dirk Annemans, lona de circo (2019) · CC BY-SA 4.0, via Wikimedia Commons' -->
 
 ## Lião, ano 177 → Niterói, 1961
 
@@ -425,7 +419,7 @@ Lião: arena, cristãos queimados, a multidão aplaude. Contar seco, sem detalha
 Item 20: a justiça da Lei "reaproximou todos os responsáveis" no incêndio do circo de Niterói, 17/12/1961.
 ATENÇÃO: o texto fala dos responsáveis de Lião. Nunca dizer que "toda vítima pagava". Pode haver na plateia quem perdeu alguém em tragédia.
 Ligar de volta ao ESE V, 9: "nem sempre a prova é uma expiação".
-Manchete da época: não há capa de 1961 com licença livre. Para usar uma, baixar da Hemeroteca Digital da Biblioteca Nacional (Correio da Manhã ou Última Hora, 18/12/1961), salvar como assets/manchete-niteroi-1961.jpg e trocar a imagem deste slide.
+Imagens: a arena (Gérôme) e uma lona de circo genérica, não a do Gran Circo Norte-Americano. Fotos e manchetes de 1961 ainda têm direito autoral (Lei 9.610: foto, 70 anos da publicação).
 -->
 
 ---
@@ -455,7 +449,7 @@ Só os itens 1-12 são de Emmanuel; a prosa seguinte é do comentador encarnado,
 
 ## Para onde caminha, então, a própria lei de destruição?
 
-*O cruel "renasce sob outros envoltórios" com mais experiência — O Livro dos Espíritos, q. 756*
+*"o horror à destruição cresce com o desenvolvimento intelectual e moral" — O Livro dos Espíritos, q. 733*
 
 ---
 
@@ -469,21 +463,13 @@ Só os itens 1-12 são de Emmanuel; a prosa seguinte é do comentador encarnado,
 
 <!-- _class: quote -->
 
-![bg right:45%](assets/millais-folhas-de-outono.jpg)
+![bg right:45%](assets/folhas-outono-faia.jpg)
 
-<!-- _footer: 'John Everett Millais, Folhas de outono (1856) · Manchester Art Gallery · domínio público' -->
+<!-- _footer: 'Markusmachtphotos, faia no outono, Rhön (2023) · CC BY-SA 4.0, via Wikimedia Commons' -->
 
 > "São as folhas que caem no outono e às quais sucedem outras folhas cheias de vida, porquanto a humanidade tem suas estações, como os indivíduos têm suas várias idades."
 
 **A Gênese, cap. XVIII, item 34**
-
----
-
-## O Livro dos Espíritos, q. 761
-
-> "Há outros meios de ele se preservar do perigo, que não matando. Ademais, é preciso abrir, e não fechar, ao criminoso a porta do arrependimento."
-
-<!-- Opcional, se houver tempo. Pergunta: eliminar o criminoso perigoso? Uma nota serena, sem debate. Mesmo espírito da q. 756. -->
 
 ---
 
@@ -497,11 +483,11 @@ Só os itens 1-12 são de Emmanuel; a prosa seguinte é do comentador encarnado,
 
 ## Síntese
 
-1. **Destruir é transformar**: morre a veste, fica o Espírito
-2. **A régua é a necessidade**: "o abuso jamais constituiu direito"
-3. **O cruel não é destruído**: renasce para aprender
-4. **Nem toda tragédia é castigo**: a resposta é nossa
-5. **O progresso nos dá horror ao sangue**
+1. **Destruir é transformar**: o corpo morre, o Espírito continua
+2. **O critério vem da necessidade**: abuso nunca é direito
+3. **Deus não destrói os vilões**: educa-os
+4. **Nem toda tragédia é castigo**: pode ser prova, não expiação
+5. **Quanto mais evoluímos, menos destruímos**
 
 ---
 
