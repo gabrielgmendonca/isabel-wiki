@@ -22,7 +22,7 @@ Reutiliza 100% da maquinaria do `/critica` — scripts, prompts dos subagentes (
 ## Passo 1 — Escopo (cap rígido, SEM gate)
 
 ```bash
-uv run python .claude/skills/critica/scripts/critica_scope.py --limit <N> --format json > /tmp/autocritica-scope.json
+mkdir -p reports/critica/estado && uv run python .claude/skills/critica/scripts/critica_scope.py --limit <N> --format json > reports/critica/estado/autocritica-scope.json
 ```
 
 Ler o JSON. **Se `due_count == 0`**: não há nada devido — reportar "backlog vazio" e **encerrar a iteração**. Em loop, este é o sinal para dormir longo (re-checar edições novas mais tarde — ver "Uso com /loop"). Não lançar subagentes.
@@ -30,7 +30,7 @@ Ler o JSON. **Se `due_count == 0`**: não há nada devido — reportar "backlog 
 Se `due_count > 0`, preparar o run (carimbo via `date +%Y-%m-%d-%H%M`):
 
 ```bash
-uv run python .claude/skills/critica/scripts/critica_merge.py plan --scope /tmp/autocritica-scope.json --run-dir /tmp/critica-run/<stamp>
+uv run python .claude/skills/critica/scripts/critica_merge.py plan --scope reports/critica/estado/autocritica-scope.json --run-dir reports/critica/estado/<stamp>
 ```
 
 Seguir. **Não pedir confirmação ao usuário** — o cap já bounda o custo. (Esta é a diferença deliberada para o `/critica` interativo.)
@@ -62,9 +62,9 @@ Executar os comandos `set-status` / `divergencia-stub` / `roadmap-append` exatam
 
 ### 4b. Montar o findings JSON e renderizar o relatório
 ```bash
-uv run python .claude/skills/critica/scripts/critica_merge.py merge --run-dir /tmp/critica-run/<stamp> \
-  --scope-flags "--limit <N> <recortes>" --out /tmp/autocritica-findings.json [--dry]
-uv run python .claude/skills/critica/scripts/critica_report.py --from /tmp/autocritica-findings.json
+uv run python .claude/skills/critica/scripts/critica_merge.py merge --run-dir reports/critica/estado/<stamp> \
+  --scope-flags "--limit <N> <recortes>" --out reports/critica/estado/autocritica-findings.json [--dry]
+uv run python .claude/skills/critica/scripts/critica_report.py --from reports/critica/estado/autocritica-findings.json
 ```
 (`pages_due` sai do manifest do `plan`; páginas cujo subagente não gravou saída entram como puladas e continuam devidas.)
 
@@ -72,7 +72,7 @@ uv run python .claude/skills/critica/scripts/critica_report.py --from /tmp/autoc
 
 ### 4c. Registrar o estado (impede re-processar o mesmo no próximo lote)
 ```bash
-uv run python .claude/skills/critica/scripts/critica_scope.py record --from /tmp/autocritica-findings.json
+uv run python .claude/skills/critica/scripts/critica_scope.py record --from reports/critica/estado/autocritica-findings.json
 ```
 (O `record` recomputa o hash do corpo ATUAL — pós auto-fix — então a página sai do backlog **mesmo sem commit**. **Pular em `--dry`**: nada foi aplicado, registrar mentiria o estado.)
 

@@ -24,9 +24,11 @@ Mostrar ao usuário quantas páginas estão devidas e pedir confirmação **ante
 Capturar o conjunto final em JSON e preparar o diretório do run (carimbo via `date +%Y-%m-%d-%H%M`):
 
 ```bash
-uv run python .claude/skills/critica/scripts/critica_scope.py --limit <N> > /tmp/critica-scope.json
-uv run python .claude/skills/critica/scripts/critica_merge.py plan --scope /tmp/critica-scope.json --run-dir /tmp/critica-run/<stamp>
+mkdir -p reports/critica/estado && uv run python .claude/skills/critica/scripts/critica_scope.py --limit <N> > reports/critica/estado/critica-scope.json
+uv run python .claude/skills/critica/scripts/critica_merge.py plan --scope reports/critica/estado/critica-scope.json --run-dir reports/critica/estado/<stamp>
 ```
+
+O estado fica em `reports/critica/estado/` (ignorado pelo git), não em `/tmp`: `/tmp` pode ser limpo entre sessões e levar junto as saídas dos subagentes de um run interrompido.
 
 O `plan` imprime uma linha por página: `path  tipo  arquivo-de-saída`. Esse arquivo é o **contrato** com o subagente — o resultado é lido do disco, nunca do eco textual do agente.
 
@@ -53,7 +55,7 @@ Cada subagente lê a página, monta o dossiê (`cite.py`, qmd, lint, `data/termi
 ## Passo 4 — Verificação adversarial: 1 cético por achado de eixo 1/2
 
 ```bash
-uv run python .claude/skills/critica/scripts/critica_merge.py verify-list --run-dir /tmp/critica-run/<stamp>
+uv run python .claude/skills/critica/scripts/critica_merge.py verify-list --run-dir reports/critica/estado/<stamp>
 ```
 
 Devolve `verify[]` (achados de eixo 1/2 ainda sem veredito, cada um com `critica`, `indice`, `lente`, `saida`) e `missing_critique[]` (páginas cujo agente não gravou saída — relançar uma vez; se falhar de novo, seguir sem ela: a página fica de fora do `record` e continua devida).
@@ -77,8 +79,8 @@ Se o `verify-list` vier vazio, pular direto ao Passo 5.
 Tudo que toca arquivo compartilhado acontece **aqui**, serial, nunca em subagente. Primeiro, montar o findings JSON (schema do `critica_report.py`):
 
 ```bash
-uv run python .claude/skills/critica/scripts/critica_merge.py merge --run-dir /tmp/critica-run/<stamp> \
-  --scope-flags "<flags usadas>" --out /tmp/critica-findings.json [--dry]
+uv run python .claude/skills/critica/scripts/critica_merge.py merge --run-dir reports/critica/estado/<stamp> \
+  --scope-flags "<flags usadas>" --out reports/critica/estado/critica-findings.json [--dry]
 ```
 
 Imprime a contagem (páginas, auto, diferidos, descartados, puladas). Os achados a rotear são os de `findings[]` com `disposition: "deferred"` — trazem `divergencia_slug`, `kardec_pos/cite`, `outra_pos/cite` e `proposta` vindos do subagente.
@@ -108,7 +110,7 @@ Itens com `disposition: "dropped"` (verificação refutou) **não** geram ação
 ### 5b. Renderizar o relatório
 
 ```bash
-uv run python .claude/skills/critica/scripts/critica_report.py --from /tmp/critica-findings.json
+uv run python .claude/skills/critica/scripts/critica_report.py --from reports/critica/estado/critica-findings.json
 ```
 
 Imprime os caminhos `reports/critica/<timestamp>/report.{md,html}`. Mostrar ao usuário o resumo e o caminho do HTML.
@@ -117,7 +119,7 @@ Imprime os caminhos `reports/critica/<timestamp>/report.{md,html}`. Mostrar ao u
 **Pular em dry-run** (nada foi aplicado; registrar mentiria o estado). Recomputa o hash do corpo ATUAL de cada página criticada (já com auto-fixes) e grava a data:
 
 ```bash
-uv run python .claude/skills/critica/scripts/critica_scope.py record --from /tmp/critica-findings.json
+uv run python .claude/skills/critica/scripts/critica_scope.py record --from reports/critica/estado/critica-findings.json
 ```
 
 (`record` aceita o mesmo JSON; usa `pages[].path/verdict/findings_count/deferred_count`.)

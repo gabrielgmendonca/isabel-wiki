@@ -7,7 +7,7 @@ description: Contrapeso do /critica — FECHA rascunhos em vez de abrir. Promove
 
 Gatilhos: `/dreno` · `/dreno <N>` · `/dreno --dry` · cron diário (`scripts/loop-diario.sh`)
 
-O `/critica` e o `/autocritica` **abrem** trabalho: toda página com achado doutrinário diferido vira `status: rascunho` + item no ROADMAP §11. Sem contrapeso, o loop só acumula — a medição de 2026-07-13 encontrou **158 rascunhos** e **133 itens abertos** no §11, com taxa de diferimento de **92%** (110 de 120 páginas criticadas geraram diferido). Rodar a crítica nas ~640 páginas restantes, nessa taxa, produziria ~590 novos rascunhos que ninguém drenaria.
+O `/critica` e o `/autocritica` **abrem** trabalho: toda página com achado doutrinário diferido vira `status: rascunho` + item no ROADMAP §11. Sem contrapeso, o loop só acumula: a crítica difere em quase todas as páginas que audita (92% na medição de jul/2026), então cada lote vira quase só rascunho novo, e ninguém os drenaria. Para o tamanho atual da fila, contar `status: rascunho` em `wiki/` e os `[ ]` do ROADMAP §11.
 
 O `/dreno` é o outro lado: **fecha**. É barato por construção — quase todo o trabalho é determinístico, e o agente só olha o resíduo ambíguo.
 

@@ -35,3 +35,5 @@ __pycache__/
 reports/loop-diario/
 # estado retomável do run de /palestra (prompts + JSON por agente); o dossiê fica
 reports/palestra/*/estado/
+# estado retomável do run de /critica e /autocritica (o relatório fica)
+reports/critica/estado/
