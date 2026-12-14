@@ -115,7 +115,7 @@ EOF
 // rounds de tool-call (2,8M tokens) e o núcleo 38 (5,1M), enquanto o arco, com 4
 // rounds, custou 0,27M — o custo é ~linear em ROUNDS, não no modelo. Triagem
 // bem-feita vale mais que varredura exaustiva.
-const ORCAMENTO = `Orçamento de exploração: até ~12 rounds de tool-call no total (buscas + leituras + Bash). Prefira \`mcp__qmd__query\` com \`limit: 5\` a varredura exaustiva, \`.index.md\` + \`mcp__qmd__get <arquivo>:<ini>-<fim>\` a \`Read\` de obra inteira, e um laço em lote a N comandos iguais. Se o orçamento acabar, entregue o que tem e registre o que faltou em \`notas\` — dossiê incompleto e honesto vale mais que run que estoura o limite da sessão.`
+const ORCAMENTO = `Orçamento de exploração: até ~12 rounds de tool-call no total (buscas + leituras + Bash). Prefira \`mcp__qmd__query\` com \`limit: 5\` a varredura exaustiva, \`.index.md\` + \`mcp__qmd__get <arquivo>:<ini>:<qtd>\` (qtd = nº de linhas, não linha final) a \`Read\` de obra inteira, e um laço em lote a N comandos iguais. Se o orçamento acabar, entregue o que tem e registre o que faltou em \`notas\` — dossiê incompleto e honesto vale mais que run que estoura o limite da sessão.`
 
 // A semente vem INLINE (a skill já a leu). Só manda `Read` quando o texto não
 // veio ou veio truncado — antes, todos os 8 agentes liam o mesmo arquivo.
