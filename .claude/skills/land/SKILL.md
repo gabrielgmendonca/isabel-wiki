@@ -1,13 +1,15 @@
 ---
 name: land
-description: Empacota o ciclo commit→land na wiki IsAbel — revisa diff, propõe mensagem de commit, invoca scripts/land-to-main.sh, trata conflitos por protocolo (rerere para merge=union, união cronológica em personalidades) e roda o lint determinístico ao final. Use com /land, "leve para main", "land". (Renomeada de /ship para não colidir com o /ship nativo do Claude Code.)
+description: Empacota o ciclo commit→land na wiki IsAbel — revisa diff, propõe mensagem de commit, invoca scripts/land-to-main.sh, trata conflitos por protocolo (rerere para merge=union, união cronológica em personalidades) e roda o lint determinístico ao final. Use com /land, "leve para main", "land".
 ---
 
 # /land
 
 Gatilhos: `/land` · "leve para main" · "land esta branch"
 
-Empacota a sequência stage → commit → land → lint que hoje é manual. **Não** invoca a skill `/lint` (que puxa LLM); roda o script determinístico no final, conforme política do projeto.
+Não confundir com o `/ship` nativo do Claude Code (que abre PR e acompanha): aqui o destino é `main` via `land-to-main.sh`.
+
+Empacota a sequência stage → commit → land → lint. **Não** invoca a skill `/lint` (que puxa LLM); roda o script determinístico no final, conforme política do projeto.
 
 ## Pré-condições
 

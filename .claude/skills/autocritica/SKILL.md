@@ -107,7 +107,7 @@ Self-paced (sem intervalo fixo — eu mesmo me reagendo a cada iteração):
 ```
 
 Pacing pelo `due_count` restante do Passo 5:
-- **Restante > 0** → reagendar curto (próximo lote logo, cache quente: ~120–270s) até drenar o backlog.
+- **Restante > 0** → reagendar curto (~120–270s) para drenar o backlog logo.
 - **Restante == 0** (ou Passo 1 já achou backlog vazio) → reagendar longo (~1800s / 30 min) só para pegar páginas recém-editadas. O usuário interrompe o loop quando quiser.
 
 Para um lote único agora, sem recorrência: `/autocritica` (ou `/autocritica <N>`) sem `/loop`.

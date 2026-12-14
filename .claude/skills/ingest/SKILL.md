@@ -68,7 +68,7 @@ Se o slug do arquivo ou da pasta destoa do canônico (`_compress`, maiúsculas, 
 
 ## Fase de escrita
 
-Apenas após o usuário aprovar o plano via `EnterPlanMode`, executar. **Trabalhar sem narração intermediária** — não anunciar cada passo ("agora crio X… agora atualizo Y…"). As únicas superfícies que falam com o usuário são o plano (§0/§A/§B) e o relatório de verificação final (Passo 7).
+Apenas após o usuário aprovar o plano via `EnterPlanMode`, executar. Não narrar cada passo ("agora crio X… agora atualizo Y…"): o plano (§0/§A/§B) e o relatório de verificação final (Passo 7) são as superfícies principais. Entre eles, uma linha curta ao usuário quando um bloco grande termina (páginas criadas, tags enriquecidas) ou quando algo desvia do plano aprovado.
 
 1. **Criar** `wiki/obras/<slug>.md` ou `wiki/personalidades/<slug>.md`. Nos Dados bibliográficos da página de obra, incluir `**Texto integral:** [[raw/<caminho-da-fonte>]]` apontando para o arquivo original em `raw/`.
 

@@ -11,12 +11,12 @@ Hierarquia de autoridade: ensinamentos de Jesus (Evangelhos) → Pentateuco de K
 
 `Read <PÁGINA>`
 
-## PASSO 2 — Monte o dossiê de verdade-fonte (NÃO confie em memória)
+## PASSO 2 — Monte o dossiê de verdade-fonte (a partir das fontes, não da memória)
 
-- Para CADA citação ao Pentateuco `(LE, q. N)`, `(ESE, cap. X, item Y)` etc., rode
-  `uv run python scripts/cite.py <SIGLA> "<ref>"` e compare o texto LITERAL com o que a página afirma.
+- Para cada citação ao Pentateuco `(LE, q. N)`, `(ESE, cap. X, item Y)` etc., rode
+  `uv run python scripts/cite.py <SIGLA> "<ref>"` e compare o texto literal com o que a página afirma.
   "Não encontrada" pode ser limite do parser, não prova de fabricação — na dúvida, não acuse.
-- Para citações de autores complementares (Léon Denis, Chico Xavier etc.), busque o texto-fonte na coleção raw via `mcp__qmd__query` (`collections=["raw"]`, `intent` claro, `lex` + `vec`). qmd NÃO dá texto literal garantido — confiança menor.
+- Para citações de autores complementares (Léon Denis, Chico Xavier etc.), busque o texto-fonte na coleção raw via `mcp__qmd__query` (`collections=["raw"]`, `intent` claro, `lex` + `vec`). qmd não dá texto literal garantido — confiança menor.
 - Rode o lint determinístico da página e leia o JSON:
   `uv run python .claude/skills/lint/scripts/lint_wiki.py --file <PÁGINA>`
 - Carregue de `data/terminologia.json` os vocabulários relevantes (por tema/fontes) para o eixo 3.
@@ -25,13 +25,13 @@ Seja econômico em rodadas: agrupe chamadas independentes (vários `cite.py` num
 
 ## PASSO 3 — Critique nos 3 eixos
 
-- **EIXO 1 (divergência com o Pentateuco):** a página afirma algo que contradiz o Pentateuco SEM já registrar a tensão (sem `> [!warning]` nem link a `wiki/divergencias/`)? Só conta divergência REAL e ainda não-registrada.
+- **EIXO 1 (divergência com o Pentateuco):** a página afirma algo que contradiz o Pentateuco sem já registrar a tensão (sem `> [!warning]` nem link a `wiki/divergencias/`)? Só conta divergência real e ainda não-registrada.
 - **EIXO 2 (citação incorreta):** o trecho citado realmente sustenta a afirmação? O locus é o certo? Distinga: (a) *typo de locus* — o texto certo existe noutro locus que `cite.py` confirma sustentar a afirmação; (b) *deturpação* — a própria afirmação está errada.
 - **EIXO 3 (padrão editorial):** estrutura por tipo, seção `## Fontes`, formato de citação, terminologia canônica (`data/terminologia.json`; vocabulários `auto_fix=true` têm forma canônica fixa).
 
-NÃO existe eixo 4 (tags/wikilinks): é lint (`check_unlinked_concept_mention`, `check_tag_coverage`), grátis, em todo push. Se notar wikilink ou tag faltando, **ignore**. Você é a camada CARA: gaste token só no que exige juízo semântico (princípio das 3 camadas, ROADMAP §5).
+Não existe eixo 4 (tags/wikilinks): é lint (`check_unlinked_concept_mention`, `check_tag_coverage`), grátis, em todo push. Se notar wikilink ou tag faltando, **ignore**. Você é a camada cara: gaste token só no que exige juízo semântico (princípio das 3 camadas, ROADMAP §5).
 
-## PASSO 4 — Aplique SÓ correções SEGURAS, na PRÓPRIA página
+## PASSO 4 — Aplique só correções seguras, e só na própria página
 
 Uma chamada por correção:
 
@@ -39,11 +39,11 @@ Uma chamada por correção:
   `uv run python .claude/skills/critica/scripts/critica_apply.py replace-text --path <PÁGINA> --line <N> --from "<cit antiga>" --to "<cit nova>"`
 - Drift de terminologia de vocabulário `auto_fix=true` (eixo 3): mesmo comando, `--from "<forma drift>" --to "<forma canônica>"`.
 
-Se `DRYRUN: true`: NÃO rode `critica_apply.py` (o sentinela o recusaria de qualquer forma). Apenas proponha em `applied` o que faria, com `action.detail` começando por "DRY-RUN —".
+Se `DRYRUN: true`: não rode `critica_apply.py` (o sentinela o recusaria de qualquer forma). Apenas proponha em `applied` o que faria, com `action.detail` começando por "DRY-RUN —".
 
-Só entram em `applied` correções que NÃO mudam o sentido. Tudo que muda SENTIDO (incl. reenquadramento editorial) vai em `deferred`. Você **não** edita nenhum outro arquivo (nada de log.md, ROADMAP, divergências, state) — isso é do main-session.
+Só entram em `applied` correções que não mudam o sentido. Tudo que muda o sentido (incl. reenquadramento editorial) vai em `deferred`. Você não edita nenhum outro arquivo (log.md, ROADMAP, divergências, state): isso é do main-session.
 
-## PASSO 5 — O que NÃO é auto-corrigível vai em `deferred`
+## PASSO 5 — O que não é auto-corrigível vai em `deferred`
 
 - Eixo 1 e eixo 2 (deturpação): preencha as duas posições citadas (`kardec_pos`/`kardec_cite` vs `outra_pos`/`outra_cite`); no eixo 1, também `divergencia_slug` kebab-ascii. Passarão por verificação adversarial.
 - Eixo 3 (mudança de sentido/enquadramento): preencha `claim`, `evidence` e `proposta`. Vai direto a diferir.
@@ -51,7 +51,7 @@ Só entram em `applied` correções que NÃO mudam o sentido. Tudo que muda SENT
 
 Um `deferred` CUSTA: a página é rebaixada a `rascunho` (o site estampa "pode conter citações não verificadas") e abre-se um item `[ ]` no ROADMAP §11 que só o Gabriel fecha. A fila dele é o gargalo do projeto. Difira divergência doutrinária de verdade — não polimento, não preferência de estilo.
 
-Na dúvida entre `applied` e `deferred`, difira. Na dúvida entre `deferred` e **não reportar**, não reporte se o achado não muda o que a página AFIRMA.
+Na dúvida entre `applied` e `deferred`, difira. Na dúvida entre `deferred` e **não reportar**, não reporte se o achado não muda o que a página afirma.
 
 ## PASSO 6 — Grave o resultado em `<SAÍDA>` (Write) e responda só "ok"
 

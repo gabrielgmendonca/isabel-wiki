@@ -35,7 +35,7 @@ Ressalvas de leitura:
 
 ## Passo 3 — Análise LLM (complementar ao script)
 
-Delegar a um subagente Explore com `model: "haiku"` — input é compacto (JSON dos achados) e output é classificação/sugestão estruturada. Preserva o contexto principal e reduz custo. Passar ao subagente o JSON dos achados relevantes e pedir um relatório resumido seguindo as subseções 3a–3d abaixo.
+Delegar a um subagente `general-purpose` com `model: "haiku"` — input é compacto (JSON dos achados) e output é classificação/sugestão estruturada. Não usar `Explore`: ele só localiza arquivos, e 3c/3d exigem ler páginas e julgá-las. Instruir o subagente a não editar nada. Preserva o contexto principal e reduz custo. Passar ao subagente o JSON dos achados relevantes e pedir um relatório resumido seguindo as subseções 3a–3d abaixo.
 
 Exceção: se a sessão atual já é Haiku, fazer no main mesmo (sem ganho em delegar). Se houver pouquíssimos achados (≤2 combinados em `citation_format` + `fontes_missing` + `missing_concept_pages` + `divergencias_aberta`), também fazer no main para evitar overhead de spin-up.
 
