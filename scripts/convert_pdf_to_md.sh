@@ -40,6 +40,19 @@ if [ $# -ge 1 ] && [ "${1#-}" = "$1" ]; then
 fi
 mkdir -p "$OUT_DIR"
 
+# PDF escaneado (sem fonte nenhuma = sem camada de texto): com --disable_ocr o
+# marker gera .md VAZIO em silêncio. Barrar e apontar o caminho de OCR.
+if head -c 40 "$PDF" | grep -q '^version https://git-lfs'; then
+  echo "Erro: $PDF é ponteiro do Git LFS, não o PDF (rode git lfs pull ou use o checkout principal)." >&2
+  exit 1
+fi
+if command -v pdffonts >/dev/null && FONTS="$(pdffonts "$PDF" 2>/dev/null)" \
+   && [ "$(printf '%s\n' "$FONTS" | tail -n +3 | grep -c .)" -eq 0 ]; then
+  echo "Erro: $PDF não tem camada de texto (PDF escaneado)." >&2
+  echo "      Use ./scripts/ocr_pdf_to_md.sh (OCR do macOS) em vez do marker." >&2
+  exit 2
+fi
+
 SRC_DIR="$(cd "$(dirname "$PDF")" && pwd)"
 REPO_ROOT="$(git -C "$SRC_DIR" rev-parse --show-toplevel 2>/dev/null || pwd)"
 
