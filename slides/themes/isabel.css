@@ -176,3 +176,63 @@ section.letra p:last-of-type {
   color: var(--isabel-muted);
   margin-top: 18px;
 }
+
+/* Letra de versos longos (ex.: "O Progresso"): mesma regra de uma tela só,
+   com fonte e respiro menores para as duas colunas não transbordarem.
+   Uso: <!-- _class: letra longa --> */
+section.letra.longa {
+  padding-top: 28px;
+  column-gap: 44px;
+}
+section.letra.longa p {
+  font-size: 23px;
+  line-height: 1.28;
+  margin: 0 0 11px 0;
+}
+section.letra.longa p:last-of-type {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Capa de obra — demarca a entrada de um livro fora da Codificação (André Luiz,
+   Emmanuel, Léon Denis...) para a plateia não confundir a citação seguinte com
+   O Livro dos Espíritos. Folha de rosto: papel claro, moldura fina, título em
+   serifa. h3 = título do livro, p = autoria (h2 opcional, como sobrelinha).
+   Uso: <!-- _class: obra --> */
+section.obra {
+  background: #f4f0e6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  outline: 2px solid var(--isabel-rule);
+  outline-offset: -64px;
+}
+section.obra h2 {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--isabel-muted);
+  margin-bottom: 8px;
+}
+section.obra h3 {
+  font-family: "Iowan Old Style", "Charter", "Georgia", serif;
+  font-size: 64px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.15;
+  color: var(--isabel-accent);
+  margin: 0 0 28px 0;
+}
+section.obra p {
+  font-size: 28px;
+  color: var(--isabel-fg);
+  margin: 4px 0;
+}
+/* Capa de obra com imagem lateral (folha de rosto): sem moldura, que cruzaria a
+   imagem. Uso: <!-- _class: obra foto --> + ![bg right:40% 88%](...) */
+section.obra.foto {
+  outline: none;
+}

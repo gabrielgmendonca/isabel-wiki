@@ -1,0 +1,76 @@
+{
+  "deck": "o-progresso",
+  "politica": "Arte em domínio público ou CC; licença conferida no Wikimedia Commons em 2026-12-14. Ver .claude/rules/convencoes-imagens.md. Sem foto do cantor nem capa do disco (direitos).",
+  "imagens": [
+    {
+      "arquivo": "baleia-saltando.jpg",
+      "uso": "Pergunta de abertura (baleias da canção)",
+      "titulo": "HIHWNMS Breaching humpback Whale",
+      "autor": "NOAA, Hawaiian Islands Humpback Whale National Marine Sanctuary",
+      "ano": "2019",
+      "licenca": "Domínio público",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_Breaching_humpback_Whale_(48783306271).jpg",
+      "atribuicao": "Baleia-jubarte saltando, Havaí · NOAA, Hawaiian Islands Humpback Whale National Marine Sanctuary · domínio público"
+    },
+    {
+      "arquivo": "desmatamento-rondonia.jpg",
+      "uso": "Parte 2 (o verde da Terra); reaproveitada de slides/lei-de-destruicao",
+      "titulo": "Desmatamento em Rondônia",
+      "autor": "Bruno Kelly/Amazônia Real",
+      "ano": "2020",
+      "licenca": "CC BY 2.0",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(62)_(50224604772).jpg",
+      "atribuicao": "Bruno Kelly/Amazônia Real, sobrevoo em Rondônia (2020) · CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "arquivo": "pelicano-oleo.jpg",
+      "uso": "Parte 2 (ouro negro)",
+      "titulo": "Oiled brown pelican before cleaning",
+      "autor": "Tom MacKenzie, U.S. Fish and Wildlife Service",
+      "ano": "2010",
+      "licenca": "Domínio público",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Oil_spill_Mobile_-_Briefings_%26_Oiled_Bird_cleaning_077_oiled_brown_pelican_before_cleaning_(5014727141).jpg",
+      "atribuicao": "Pelicano coberto de óleo à espera de limpeza (2010) · Tom MacKenzie, U.S. Fish and Wildlife Service · domínio público"
+    },
+    {
+      "arquivo": "vereshchagin-apoteose-guerra.jpg",
+      "uso": "Parte 3 (armas de guerra)",
+      "titulo": "A apoteose da guerra",
+      "autor": "Vasily Vereshchagin",
+      "ano": "1871",
+      "licenca": "Domínio público",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Vasily_Vereshchagin_-_%D0%90%D0%BF%D0%BE%D1%84%D0%B5%D0%BE%D0%B7_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B_-_Google_Art_Project.jpg",
+      "atribuicao": "Vasily Vereshchagin, A apoteose da guerra (1871) · Galeria Tretiakov · domínio público"
+    },
+    {
+      "arquivo": "jubarte-abrolhos.jpg",
+      "uso": "Parte 4 (as baleias voltaram)",
+      "titulo": "Baleia-jubarte, APA Ponta da Baleia/Abrolhos",
+      "autor": "Momaia21",
+      "ano": "s.d.",
+      "licenca": "CC BY-SA 4.0",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Baleia-jubarte-APA_Ponta_da_Baleia_Abrolhos-Momaia21(001).jpg",
+      "atribuicao": "Momaia21, baleia-jubarte na APA Ponta da Baleia/Abrolhos · CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "arquivo": "tissot-sermao-montanha.jpg",
+      "uso": "Encerramento (Mt 6:28-29, lírios do campo, no Sermão do Monte)",
+      "titulo": "O Sermão das Bem-aventuranças (La sermon des béatitudes)",
+      "autor": "James Tissot",
+      "ano": "1886-94",
+      "licenca": "Domínio público",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Sermon_of_the_Beatitudes_(La_sermon_des_b%C3%A9atitudes)_-_James_Tissot.jpg",
+      "atribuicao": "James Tissot, O Sermão das Bem-aventuranças (1886-94) · Brooklyn Museum · domínio público"
+    },
+    {
+      "arquivo": "denis-apres-la-mort-1891.jpg",
+      "uso": "Capa de obra: Depois da Morte (Léon Denis)",
+      "titulo": "Après la mort, 4ª édition, folha de rosto",
+      "autor": "Léon Denis (Librairie des sciences psychologiques)",
+      "ano": "1891",
+      "licenca": "Domínio público (autor †1927; scan University of California/Google, marcado NOT_IN_COPYRIGHT)",
+      "fonte_url": "https://archive.org/details/aprslamortrvlat00denigoog",
+      "atribuicao": "Léon Denis, Après la mort, 4ª ed. (Paris, 1891), folha de rosto · domínio público, via Internet Archive"
+    }
+  ]
+}
