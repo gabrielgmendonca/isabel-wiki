@@ -23,7 +23,7 @@ Custo ~30s; evita o ciclo completo de análise descartado quando o raw está aus
 
 **Layout e dedup em `raw/`** (sobretudo se a fonte é PDF a converter): conversões manuais vivem em **subpasta por obra** — `raw/.../<slug>/<slug>.md`, com o PDF um nível acima (`raw/.../<slug>.pdf`). Considerar a obra **já feita** se houver `.md` rastreado (`git ls-files`) com o mesmo *stem* **em qualquer lugar sob `raw/`** (não só irmão do PDF) OU página correspondente em `wiki/obras/`. Antes de qualquer lote de conversão, fazer dry-run e confirmar escopo — checar só o irmão de mesmo nome quase reconverteu 25 obras prontas.
 
-**Formatos de entrada** (a lista canônica de conversores vive em `.claude/rules/scripts.md`, injetada automaticamente; abaixo só os ganchos específicos do fluxo de ingest):
+**Formatos de entrada** (a lista canônica de conversores vive em `.claude/regras/scripts.md`, injetada automaticamente; abaixo só os ganchos específicos do fluxo de ingest):
 
 - `.pdf` / `.doc` / `.docx` → ver `scripts.md` (marker para PDF born-digital; LibreOffice + markitdown para DOC/DOCX).
 - `.epub` → se `<stem>.md` não existe ao lado, rodar `uv run python scripts/convert_epub_to_md.py raw/<caminho>`. Aceita arquivo único ou diretório. Depois ler o `.md` gerado — o EPUB fica como original arquivado.
@@ -72,7 +72,7 @@ Apenas após o usuário aprovar o plano via `EnterPlanMode`, executar. Não narr
 
 1. **Criar** `wiki/obras/<slug>.md` ou `wiki/personalidades/<slug>.md`. Nos Dados bibliográficos da página de obra, incluir `**Texto integral:** [[raw/<caminho-da-fonte>]]` apontando para o arquivo original em `raw/`.
 
-   **1.1 — direitos autorais (apenas `wiki/obras/`):** preencher o bloco `direitos:` no frontmatter com base no detentor da obra. Tabela canônica de detentores em `.claude/rules/convencoes-direitos.md`. Em dúvida (palestras, autores nível 4 sem mapeamento claro), marcar `desconhecido` e perguntar ao usuário durante a confirmação. Para obras protegidas, incluir `url_aquisicao` quando conhecido (FEB, Boa Nova, LEAL).
+   **1.1 — direitos autorais (apenas `wiki/obras/`):** preencher o bloco `direitos:` no frontmatter com base no detentor da obra. Tabela canônica de detentores em `.claude/regras/convencoes-direitos.md`. Em dúvida (palestras, autores nível 4 sem mapeamento claro), marcar `desconhecido` e perguntar ao usuário durante a confirmação. Para obras protegidas, incluir `url_aquisicao` quando conhecido (FEB, Boa Nova, LEAL).
 
    Para livros da FEB Editora, usar o helper `find_feb_url.py`:
    1. `uv run python .claude/skills/ingest/scripts/find_feb_url.py wiki/obras/<slug>.md` — imprime a URL de busca da FEB Editora a partir do título da obra.
@@ -90,9 +90,9 @@ Apenas após o usuário aprovar o plano via `EnterPlanMode`, executar. Não narr
 
 > [!note] Escopo
 > `/ingest` só produz páginas de `obras/`, `personalidades/` e `conceitos/`. Páginas de `wiki/questoes/` (Q&A direta ancorada em uma única questão ou item pontual do Pentateuco) e `wiki/aprofundamentos/` (estudo sistemático de um tema/bloco doutrinário — subseção do LE, capítulo do ESE, etc.) emergem do princípio de crescimento (CLAUDE.md §1), não da ingestão.
-3. **Checar alinhamento com Kardec**: flaggar divergências conforme regra de divergência (`.claude/rules/regra-divergencia.md`).
+3. **Checar alinhamento com Kardec**: flaggar divergências conforme regra de divergência (`.claude/regras/regra-divergencia.md`).
 4. **Atualizar `wiki/sinteses/catalogo.md`** com links e resumos das páginas novas (a home `index.md` é landing de trilhas e não lista páginas individuais).
-5. **Enriquecer tags hierárquicas**: rodar os enrich scripts para preencher os namespaces validados. Todos idempotentes — skipam páginas já completas. Taxonomia completa em `.claude/rules/convencoes-tags.md`.
+5. **Enriquecer tags hierárquicas**: rodar os enrich scripts para preencher os namespaces validados. Todos idempotentes — skipam páginas já completas. Taxonomia completa em `.claude/regras/convencoes-tags.md`.
    - `uv run python scripts/enrich_tags_obra.py` — `obra/*` a partir de `fontes:`.
    - `uv run python scripts/enrich_tags_autor.py` — `autor/*` a partir de `fontes:` e tags livres canônicas (espírito + médium para psicografias).
    - `uv run python scripts/enrich_tags_grau.py` — `grau/*` por default do tipo; revisar caso a caso e ajustar quando o conteúdo discordar.

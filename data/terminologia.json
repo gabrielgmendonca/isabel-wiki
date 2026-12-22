@@ -12,7 +12,7 @@
     "mundos-habitados": {
       "titulo": "Mundos habitados — escala de cinco categorias",
       "fonte": "ESE cap. III, item 4",
-      "rule": ".claude/rules/convencoes-mundos-habitados.md",
+      "rule": ".claude/regras/convencoes-mundos-habitados.md",
       "pagina_panoramica": "wiki/conceitos/pluralidade-dos-mundos-habitados",
       "auto_fix": true,
       "aplica_quando": "tema/encarnacao, tema/vida-futura, tema/espiritos; fontes ESE ou Gênese; prosa sobre pluralidade dos mundos, progressão planetária, posição da Terra.",

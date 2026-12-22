@@ -3,7 +3,7 @@
 
 Extrai título, fontes, blockquotes com citação e seção `## Fontes`, e emite
 um esqueleto Marp seguindo o padrão socrático Q&A (ver
-.claude/rules/convencoes-slides.md). O esqueleto é refinado depois pela skill
+.claude/regras/convencoes-slides.md). O esqueleto é refinado depois pela skill
 /slides: marcadores `<!-- skill: ... -->` sinalizam onde a skill deve
 preencher conteúdo não-determinístico (pergunta literal do LE via qmd,
 parábola, síntese, etc.).

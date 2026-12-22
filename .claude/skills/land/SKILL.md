@@ -98,7 +98,7 @@ Outros códigos → reportar erro literal e parar.
 git rebase main
 ```
 
-Para cada arquivo em conflito (`git diff --name-only --diff-filter=U`), seguir `.claude/rules/convencoes-merge.md` (injetada ao editar os arquivos em conflito): `merge=union`/`merge=ours` não deveriam conflitar — se conflitarem, `.gitattributes` regrediu, investigar antes de mexer; `wiki/personalidades/**` → união cronológica. Outras páginas: resolver preservando o sentido doutrinário; em dúvida em `wiki/conceitos/` ou `wiki/divergencias/`, perguntar.
+Para cada arquivo em conflito (`git diff --name-only --diff-filter=U`), seguir `.claude/regras/convencoes-merge.md` (injetada ao editar os arquivos em conflito): `merge=union`/`merge=ours` não deveriam conflitar — se conflitarem, `.gitattributes` regrediu, investigar antes de mexer; `wiki/personalidades/**` → união cronológica. Outras páginas: resolver preservando o sentido doutrinário; em dúvida em `wiki/conceitos/` ou `wiki/divergencias/`, perguntar.
 
 Após resolver **todos** os conflitos, rodar `uv run python .claude/skills/lint/scripts/lint_wiki.py`. Se o lint reportar `errors > 0`, corrigir antes de continuar (link quebrado introduzido pela resolução é o caso mais comum). Avisos podem ficar para depois.
 

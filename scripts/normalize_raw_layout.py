@@ -174,7 +174,7 @@ def plan_renames(scope: Path | None, exceptions: set[str]) -> list[tuple[Path, P
     def excluded(p: Path) -> bool:
         return str(p.relative_to(ROOT)) in exceptions
 
-    # Nota: a convenção .claude/rules/convencoes-palestras.md exige `<TÍTULO>.md`
+    # Nota: a convenção .claude/regras/convencoes-palestras.md exige `<TÍTULO>.md`
     # + `summary-<TÍTULO>.md` lado a lado. Não movemos summaries para subpasta;
     # o Pass 3 abaixo apenas slugifica o título preservando o prefixo `summary-`.
 

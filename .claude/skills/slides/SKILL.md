@@ -7,7 +7,7 @@ description: Gera apresentação Marp (PPTX + PDF) a partir de uma página da wi
 
 Gatilhos: `/slides <página>` · "fazer slides de X" · "deck para palestra sobre X"
 
-Convenções obrigatórias: ler `.claude/rules/convencoes-slides.md` (estrutura e densidade), `.claude/rules/convencoes-perguntas-socraticas.md` (critérios A/B/C **e** orçamento de 15 palavras) e `.claude/rules/convencoes-titulos-slides.md` (título da palestra e das partes) antes de propor outline.
+Convenções obrigatórias: ler `.claude/regras/convencoes-slides.md` (estrutura e densidade), `.claude/regras/convencoes-perguntas-socraticas.md` (critérios A/B/C **e** orçamento de 15 palavras) e `.claude/regras/convencoes-titulos-slides.md` (título da palestra e das partes) antes de propor outline.
 
 ## Premissa
 

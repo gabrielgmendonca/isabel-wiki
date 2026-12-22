@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PreToolUse hook: inject .claude/rules/*.md bodies whose frontmatter `paths:`
+"""PreToolUse hook: inject .claude/regras/*.md bodies whose frontmatter `paths:`
 globs match the target of an Edit/Write/MultiEdit, or the wiki/raw path
 referenced by a Bash search command (grep/rg/find/ag).
 
@@ -211,7 +211,7 @@ def main() -> int:
     if not rel and not shell_hazard:
         return 0
 
-    rules_dir = Path(cwd) / ".claude" / "rules"
+    rules_dir = Path(cwd) / ".claude" / "regras"
     if not rules_dir.is_dir():
         return 0
 

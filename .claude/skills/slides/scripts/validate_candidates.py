@@ -12,8 +12,8 @@ token de Opus derivando isso — e ainda por cima de forma não-reprodutível �
 desperdício. O que **não** é decidível aqui (rótulo vs. afirmação, se a pergunta
 é intercambiável entre citações) fica na auto-refutação do SKILL.md.
 
-Regras aplicadas: `.claude/rules/convencoes-titulos-slides.md` e
-`.claude/rules/convencoes-perguntas-socraticas.md`.
+Regras aplicadas: `.claude/regras/convencoes-titulos-slides.md` e
+`.claude/regras/convencoes-perguntas-socraticas.md`.
 
 ## Limites conhecidos (medidos contra o corpus)
 

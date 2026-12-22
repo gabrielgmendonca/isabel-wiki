@@ -9,7 +9,7 @@ status: aberta
 # Continuidade do princípio inteligente do animal ao homem
 
 > [!note] Em análise — decisão doutrinária reservada ao revisor humano
-> As citações abaixo foram conferidas (LE q. 613 via `cite.py`) e ambas as posições estão ancoradas. A seção **Análise** traz uma **classificação proposta**, não uma resolução fechada: o tema é complexo e a palavra final fica para revisão humana com calma. Protocolo: `.claude/rules/regra-divergencia.md`.
+> As citações abaixo foram conferidas (LE q. 613 via `cite.py`) e ambas as posições estão ancoradas. A seção **Análise** traz uma **classificação proposta**, não uma resolução fechada: o tema é complexo e a palavra final fica para revisão humana com calma. Protocolo: `.claude/regras/regra-divergencia.md`.
 
 A questão: o **[[wiki/conceitos/principio-inteligente|princípio inteligente]]** do animal ascende, elaborando-se pelos reinos inferiores, até alcançar o estado humano (sistema 1)? Ou o Espírito do homem sempre pertenceu à raça humana, sem passar pela fieira animal (sistema 2)? Autores de nível 3 sustentam o sistema 1 como leitura assentada; Kardec deixa a questão **expressamente em aberto** e inclina-se ao sistema 2.
 

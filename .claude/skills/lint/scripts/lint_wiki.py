@@ -1289,7 +1289,7 @@ def check_status_projeto(pages: list[Path]) -> dict:
 
 
 SKILLS_DIR = Path(".claude/skills")
-RULES_DIR = Path(".claude/rules")
+RULES_DIR = Path(".claude/regras")
 CLAUDE_MD_PATH = Path("CLAUDE.md")
 QUARTZ_CONFIG_PATH = Path("quartz.config.ts")
 
@@ -1349,7 +1349,7 @@ def check_raw_layout(pages: list[Path]) -> dict:
     6. Sem sufixos artefato (_compress, -min, c3a[0-9a-f]) em nomes.
 
     Nota: pares <TÍTULO>.md + summary-<TÍTULO>.md em palestras/ ficam lado
-    a lado por convenção (.claude/rules/convencoes-palestras.md).
+    a lado por convenção (.claude/regras/convencoes-palestras.md).
     """
     items: list[dict] = []
 
@@ -1487,7 +1487,7 @@ def check_raw_layout(pages: list[Path]) -> dict:
                 })
 
     # Nota: pares <TÍTULO>.md + summary-<TÍTULO>.md em palestras/ são uma
-    # convenção documentada (.claude/rules/convencoes-palestras.md). Os summaries
+    # convenção documentada (.claude/regras/convencoes-palestras.md). Os summaries
     # ficam lado a lado com a transcrição — só a slugificação se aplica
     # (já coberta pela Regra 2).
 
@@ -1495,7 +1495,7 @@ def check_raw_layout(pages: list[Path]) -> dict:
 
 
 def check_skills_consistency(pages: list[Path]) -> dict:
-    """Check — coerência interna entre CLAUDE.md, .claude/skills/ e .claude/rules/.
+    """Check — coerência interna entre CLAUDE.md, .claude/skills/ e .claude/regras/.
 
     Detecta três classes de drift entre as instruções de base e a realidade do repo:
     - referência a `wiki/<dir>/` inexistente (ex.: `wiki/parabolas/` fantasma);
@@ -1883,7 +1883,7 @@ def check_mundos_habitados_naming(pages: list[Path]) -> dict:
     ou divinos). Em prosa, a wiki acaba usando variantes drift: "mundo de
     provas" (sem expiação), "mundo regenerado" (particípio), "mundos ditosos",
     "mundo de provas e expiações" (ordem invertida). Ver
-    `.claude/rules/convencoes-mundos-habitados.md`.
+    `.claude/regras/convencoes-mundos-habitados.md`.
 
     Skip: as 6 páginas-conceito da escala (introduzem suas próprias variantes
     em "Definição"/"Ensino de Kardec"), frontmatter, blockquotes, inline code,

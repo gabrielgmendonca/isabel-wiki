@@ -1,7 +1,7 @@
 {
   "deck": "themes/preview",
   "fonte_curadoria": "Fixture gerado proceduralmente para o preview do tema — não passou por curadoria de iconografia (/palestra).",
-  "politica": "Nenhuma obra de terceiros. Ver .claude/rules/convencoes-imagens.md.",
+  "politica": "Nenhuma obra de terceiros. Ver .claude/regras/convencoes-imagens.md.",
   "imagens": [
     {
       "arquivo": "fixture-placeholder.jpg",

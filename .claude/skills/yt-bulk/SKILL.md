@@ -20,7 +20,7 @@ Casos típicos de uso: baixar lote do canal "Centro Espírita Allan Kardec — R
 
 ## Saída
 
-Para cada vídeo novo, dois arquivos em `raw/palestras/<canal-slug>/`, seguindo a convenção de `.claude/rules/convencoes-palestras.md`:
+Para cada vídeo novo, dois arquivos em `raw/palestras/<canal-slug>/`, seguindo a convenção de `.claude/regras/convencoes-palestras.md`:
 
 - `<titulo-slug>.md` — transcrição integral, com `Fonte: <URL>` no topo.
 - `summary-<titulo-slug>.md` — resumo executivo em seções.

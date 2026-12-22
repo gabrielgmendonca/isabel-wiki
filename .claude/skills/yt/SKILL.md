@@ -7,7 +7,7 @@ description: Transcreve e resume uma palestra do YouTube para markdown em `raw/p
 
 Gatilhos: `/yt <URL>` · "transcrever este vídeo" · "baixar transcrição do YouTube"
 
-Gera dois arquivos em `raw/palestras/<canal-slug>/`, seguindo a convenção documentada em `.claude/rules/convencoes-palestras.md`:
+Gera dois arquivos em `raw/palestras/<canal-slug>/`, seguindo a convenção documentada em `.claude/regras/convencoes-palestras.md`:
 
 - `<titulo-slug>.md` — transcrição integral, com `Fonte: <URL>` no topo.
 - `summary-<titulo-slug>.md` — resumo executivo.

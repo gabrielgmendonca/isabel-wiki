@@ -80,4 +80,4 @@ Como usar este catálogo no estudo:
 
 - Canal **Espiritualidade e Vida** (FEB). Disponível em: <https://www.youtube.com/@EspiritualidadeeVida-Haroldo>.
 - Transcrições integrais e summaries das 17 peças em `raw/palestras/espiritualidade-e-vida/` — wikilinks individuais na seção "Catálogo" acima. Cada peça tem dois arquivos: a transcrição (`<slug>.md`) e o resumo executivo (`summary-<slug>.md`).
-- XAVIER, Francisco Cândido. Médium das psicografias dos 17 textos. Direitos autorais cedidos à FEB; cf. tabela em `.claude/rules/convencoes-direitos.md`.
+- XAVIER, Francisco Cândido. Médium das psicografias dos 17 textos. Direitos autorais cedidos à FEB; cf. tabela em `.claude/regras/convencoes-direitos.md`.

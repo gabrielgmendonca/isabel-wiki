@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Adiciona tag grau/* ao frontmatter das páginas wiki por default heurístico.
 
-Mapeamento por `tipo:` documentado em .claude/rules/convencoes-tags.md
+Mapeamento por `tipo:` documentado em .claude/regras/convencoes-tags.md
 (seção `grau/`):
 
     questao        → grau/introdutorio

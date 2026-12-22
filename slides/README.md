@@ -86,7 +86,7 @@ de propósito declara `<!-- lint: overflow-esperado -->`.
 
 ## Convenções
 
-Ver `.claude/rules/convencoes-slides.md`.
+Ver `.claude/regras/convencoes-slides.md`.
 
 ## Fora do Quartz
 

@@ -60,7 +60,7 @@ esta checklist o reconstrói. Visão geral do projeto: [`../README.md`](../READM
    ```
 
 > As convenções de projeto que antes viviam na memória local do Claude Code
-> foram consolidadas em docs rastreados (`CLAUDE.md`, `.claude/rules/`,
+> foram consolidadas em docs rastreados (`CLAUDE.md`, `.claude/regras/`,
 > `.claude/skills/*/SKILL.md`) — **não** precisam ser migradas à mão.
 
 ## O que está / não está no git

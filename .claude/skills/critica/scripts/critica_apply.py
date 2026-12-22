@@ -257,7 +257,7 @@ status: aberta
 # {titulo}
 
 > [!warning] Rascunho gerado por /critica — requer revisão humana
-> Esta divergência foi levantada automaticamente pelo workflow de crítica profunda a partir de [[{conceito}]]. As posições abaixo precisam de conferência (citação literal via `scripts/cite.py`) e aprofundamento antes de promover a `status: concluída`. Protocolo: `.claude/rules/regra-divergencia.md`.
+> Esta divergência foi levantada automaticamente pelo workflow de crítica profunda a partir de [[{conceito}]]. As posições abaixo precisam de conferência (citação literal via `scripts/cite.py`) e aprofundamento antes de promover a `status: concluída`. Protocolo: `.claude/regras/regra-divergencia.md`.
 
 ## Posição de Kardec (Pentateuco)
 

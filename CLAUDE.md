@@ -48,4 +48,4 @@ Skills (autocontidas em `.claude/skills/`; o roster é verificado pelo lint — 
 
 ## 5. Rules e hooks
 
-Convenções detalhadas vivem em `.claude/rules/*.md`, injetadas por hook quando o arquivo tocado casa com `paths:`. Detalhe editorial novo vai para uma rule (ou para a skill que o usa), não para cá.
+Convenções detalhadas vivem em `.claude/regras/*.md`, injetadas por hook quando o arquivo tocado casa com `paths:`. Ficam **fora** de `.claude/rules/` de propósito: lá o Claude Code as carregaria nativamente a cada Read, ignorando `quando:`/`bash:`/dedup e duplicando a injeção do hook. Detalhe editorial novo vai para uma rule (ou para a skill que o usa), não para cá.
