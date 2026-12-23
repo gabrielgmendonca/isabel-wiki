@@ -54,7 +54,7 @@ O termo nomeia três coisas em níveis distintos, que importa não confundir:
 |-------|---------|-------|
 | [[wiki/conceitos/principio-vital]] | modificação da matéria que produz a vida orgânica; comum a plantas, animais e homem | LE, q. 60–75 |
 | **Princípio inteligente** | elemento espiritual do universo; faculdade de pensar; presente em animais e homem | LE, q. 23, q. 71–73 |
-| [[wiki/conceitos/espirito]] | o princípio inteligente **individualizado**, com consciência do eu e livre-arbítrio | LE, q. 23; Gênese, cap. XI, item 6 |
+| [[wiki/conceitos/espirito]] | o princípio inteligente **individualizado**, com consciência do eu e livre-arbítrio | LE, q. 76, nota, e q. 122; Gênese, cap. XI, item 6 |
 
 A planta tem só vida (princípio vital). O animal tem vida e princípio inteligente, mas sem consciência do eu nem livre-arbítrio. O homem é o princípio inteligente já individualizado em Espírito.
 

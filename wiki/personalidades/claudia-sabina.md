@@ -20,7 +20,7 @@ Após a morte de Adriano e o ostracismo social que se segue, Cláudia se recolhe
 
 Quando, dez anos depois, Hatéria confessa a maquinação à família de Helvídio, o velho censor **Fábio Cornélio** despacha à diligência punitiva o oficial de sua confiança: **Silano Pláutius** — sem saber que Silano é filho biológico de Cláudia. Já com as veias abertas, Cláudia revela ao oficial que é sua mãe e, com novas calúnias, incita-o contra o censor. Transtornado, Silano volta a Roma, **mata Fábio Cornélio** em seu gabinete e é em seguida abatido pelos guardas (2ª parte, cap. 5).
 
-No plano espiritual, Cláudia Sabina passa a habitar as **regiões mais sombrias**, atormentada pelo remorso. Cneio Lucius a visita repetidas vezes — *"as últimas visitas que lhe fiz, na região das sombras, deixaram-me envolto num véu de amargura"* — sem conseguir penetrar a "caligem dos pensamentos". Na assembleia que decide a próxima reencarnação coletiva do grupo, Cneio é o **primeiro a estender-lhe os braços**, acolhendo-a como filha em seu lar futuro — gesto que, somado à aparição luminosa de Célia, finalmente comove Cláudia ao perdão.
+No plano espiritual, Cláudia Sabina passa a habitar as **regiões mais sombrias**, atormentada pelo remorso. Cneio Lucius a visita repetidas vezes — *"as últimas visitas que lhe fiz, na região das sombras, deixaram-me envolto num véu de amargura"* — sem conseguir que ela, "na caligem de seus pensamentos", perceba as advertências consoladoras. Na assembleia que decide a próxima reencarnação coletiva do grupo, Cneio é o **primeiro a estender-lhe os braços**, acolhendo-a como filha em seu lar futuro — gesto que, somado à aparição luminosa de Célia, finalmente comove Cláudia ao perdão.
 
 ## Citações relevantes
 

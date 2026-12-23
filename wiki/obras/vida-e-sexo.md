@@ -112,7 +112,7 @@ Para a sistematização doutrinária por eixos, ver [[wiki/aprofundamentos/sexua
 ## Divergências
 
 > [!warning] Divergência com Kardec
-> Cap. 21 (Homossexualidade) e caps. 15/24 introduzem a tese de que a mudança de sexo entre encarnações pode ser (a) reparação cármica imposta a quem "abusou das faculdades genésicas" ou (b) escolha consciente de missão. Esta camada não é explícita em Kardec, que diz "isso pouco lhe importa" (LE q. 202) — mas **não é contradição**: é extensão pastoral compatível, em forte contraste com a desaconselhação estigmatizante de Léon Denis.
+> O cap. 21 (Homossexualidade) introduz a tese de que a mudança de sexo entre encarnações pode ser (a) reparação cármica imposta a quem "abusou das faculdades genésicas" ou (b) escolha consciente de missão. Esta camada não é explícita em Kardec, que diz "isso pouco lhe importa" (LE q. 202) — mas **não é contradição**: é extensão pastoral compatível, em forte contraste com a desaconselhação estigmatizante de Léon Denis.
 > Ver [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
 
 ## Fontes

@@ -44,7 +44,7 @@ A condição necessária é a **afinidade total** — sintonia de paixão domina
 ## Aplicação prática
 
 - **Discernimento moral.** Em cenas de descontrole emocional intenso (especialmente sexual), considerar a hipótese de presença de obsessor afim — não como desresponsabilização ("o demônio fez"), mas como aviso de que **paixão dominante atrai sintonia equivalente** no plano espiritual.
-- **Trabalho desobsessivo.** A possessão partilhada não cede a doutrinação do obsessor isoladamente — exige **reforma do encarnado**, porque a porta está aberta de dentro. Coerente com LM cap. XXIII, item 244 ("a mediunidade permite se veja o inimigo (...) e combatê-lo com suas próprias armas") — aqui, as armas são interiores.
+- **Trabalho desobsessivo.** A possessão partilhada não cede a doutrinação do obsessor isoladamente — exige **reforma do encarnado**, porque a porta está aberta de dentro. Coerente com LM, 2ª parte, cap. XXIII, item 252: "As imperfeições morais do obsidiado constituem, frequentemente, um obstáculo à sua libertação."
 - **Casamento e família.** *Sexo e Destino* aplica o conceito ao drama familiar: relações sexuais movidas por paixão sem afeto verdadeiro tendem a abrir o casal a esse tipo de visitação, gerando ciclos de conflito que se prolongam pela reencarnação. Cf. [[wiki/conceitos/leis-morais/lei-de-reproducao]] sobre afeto como fundamento do casamento (LE, q. 701).
 
 ## Páginas relacionadas

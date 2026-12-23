@@ -20,7 +20,7 @@ Judeu nascido em Éfeso, onde na infância viu e ouviu o apóstolo João, Nestó
 
 Submetidos ao circo durante as festas de Adriano (133 d.C.), são amarrados a postes negros e atravessados por **flechas envenenadas dos atletas númidas e mauritanos**, enquanto entoam o hino *"Consola, Jesus Amado"*. Na agonia, Nestório recobra súbita visão reencarnatória: revê-se *"na tribuna de honra, com a toga de senador, enfeitado de púrpura, coroado de rosas, aplaudia" a matança de cristãos* — o flashback é o reencontro consciente com sua encarnação anterior como Públio Lêntulus. Em seguida, vê *"um vulto de anjo ou de mulher"* aproximar-se com mãos translúcidas, beijando-lhe os cabelos antes do trespasse — leitura natural: **Lívia retornando como espírito protetor**, em continuidade da linha narrativa de [[wiki/obras/ha-dois-mil-anos]].
 
-No plano espiritual, retoma o trabalho ao lado de Policarpo nas excursões evangélicas pelos arredores umbrosos do planeta, levando a Boa-Nova a Espíritos desalentados. **É o último a imergir nos fluidos planetários** quando o grupo de Cneio Lucius é convocado à reencarnação coletiva — em prece de gratidão pela "complacência misericordiosa" do Senhor.
+No plano espiritual, retoma o trabalho ao lado de Policarpo nas excursões evangélicas pelos arredores umbrosos do planeta, levando a Boa-Nova a Espíritos desalentados. **É o último a imergir nos fluidos planetários** quando o grupo de Cneio Lucius é convocado à reencarnação coletiva — em prece de gratidão pela "misericordiosa complacência" do Senhor.
 
 ## Trajetória reencarnatória
 

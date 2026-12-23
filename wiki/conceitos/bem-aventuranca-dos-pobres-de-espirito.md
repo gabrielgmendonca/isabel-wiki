@@ -26,7 +26,7 @@ Jesus reforça o princípio em várias ocasiões: aquele "que se humilhar e se t
 
 ### Mistérios ocultos aos doutos e aos prudentes
 
-"Graças te rendo, meu Pai, Senhor do céu e da Terra, por haveres ocultado estas coisas aos doutos e aos prudentes e por as teres revelado aos simples e aos pequenos" (S. Mateus, 11:25; ESE, cap. VII, item 7). Kardec explica que "simples e pequenos" são os humildes, "os que se humilham diante de Deus e não se consideram superiores a toda a gente", ao passo que os "doutos e prudentes" são "os orgulhosos, envaidecidos do seu saber mundano" (ESE, cap. VII, item 8). O Espiritismo confirma a regra: os Espíritos preferem ensinar os "que procuram, de boa-fé e com humildade, a luz" (ESE, cap. VII, item 9).
+"Graças te rendo, meu Pai, Senhor do céu e da Terra, por haveres ocultado estas coisas aos doutos e aos prudentes e por as teres revelado aos simples e aos pequenos" (S. Mateus, 11:25; ESE, cap. VII, item 7). Kardec explica que os "simples" e "pequenos" são os humildes, "os que se humilham diante de Deus e não se consideram superiores a toda a gente", ao passo que os "doutos" e "prudentes" são "os orgulhosos, envaidecidos do seu saber mundano" (ESE, cap. VII, item 8). O Espiritismo confirma a regra: os Espíritos preferem ensinar os "que procuram, de boa-fé e com humildade, a luz" (ESE, cap. VII, item 9).
 
 ### O orgulho como fonte dos vícios
 

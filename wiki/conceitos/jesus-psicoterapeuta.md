@@ -45,11 +45,11 @@ Eixos do método em Joanna:
 
 ### André Luiz / Chico Xavier
 
-Em [[wiki/personalidades/calderaro]] (psicografia do médico desencarnado, via André Luiz), aparece a formulação:
+Em *No Mundo Maior* (cap. 8), o Assistente [[wiki/personalidades/calderaro|Calderaro]] diz a André Luiz:
 
-> "Impossível é pretender a cura dos loucos à força de processos exclusivamente objetivos. É indispensável penetrar a alma, devassar o cerne da personalidade, melhorar os efeitos socorrendo as causas; por conseguinte, não restauraremos corpos doentes sem os recursos do **Médico Divino das almas, que é Jesus**."
+> "Impossível é pretender a cura dos loucos à força de processos exclusivamente objetivos. É indispensável penetrar a alma, devassar o cerne da personalidade, melhorar os efeitos socorrendo as causas; por conseguinte, não restauraremos corpos doentes sem os recursos do **Médico Divino das almas, que é Jesus-Cristo**."
 
-A linhagem André Luiz alimenta toda a doutrina espírita brasileira do "tratamento integral" — corpo, mente, perispírito — que tem em Jesus o protótipo.
+A linhagem André Luiz alimenta toda a ideia espírita brasileira de um tratamento integral — corpo, mente, perispírito — que tem em Jesus o protótipo.
 
 ## Aplicação prática
 
@@ -84,4 +84,4 @@ A leitura de "Jesus-psicoterapeuta" tem três consequências práticas para o es
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Jesus e Atualidade*. Salvador: LEAL, 1989. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/jesus-e-atualidade/jesus-e-atualidade]].
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *[[wiki/obras/o-homem-integral|O Homem Integral]]*. Salvador: LEAL, 1ª edição, 1990. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-o-homem-integral/joanna-de-angelis-o-homem-integral]].
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *O Ser Consciente*. Salvador: LEAL, 1993.
-- André Luiz / Xavier, Francisco Cândido (psicografia). Comunicação atribuída ao Dr. Calderaro, registrada em obra da série André Luiz.
+- XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. FEB, 1947. Cap. 8 (fala do Assistente Calderaro). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].

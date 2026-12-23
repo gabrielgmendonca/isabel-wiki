@@ -32,7 +32,7 @@ Chico abre dizendo que teve "alguns entendimentos" sobre o tema com os amigos es
 
 **No Pentateuco.** Kardec não trata da homossexualidade, mas fixa o fundamento que permite entendê-la: "os sexos dependem do organismo" e o Espírito não os tem "como o entendeis" (LE, q. 200). Ver o desdobramento em [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
 
-### Fecundidade espiritual e condição "em prova ou em tarefa"
+### Fecundidade espiritual e condição em prova ou em tarefa
 
 **Pergunta** (a mesma, *Pinga-Fogo I*, 1:37:57).
 
@@ -97,7 +97,7 @@ Chico trata os irmãos "em condições inversivas do ponto de vista de sexo", qu
 
 ## Casamento, divórcio e amor livre
 
-### O desquite como "carro sem motor"
+### O desquite como carro sem motor
 
 **Pergunta** (Freitas Nobre, *Pinga-Fogo II*, 2:26:52): Os mentores espirituais de Chico, como interpretam o texto evangélico "não separe o homem o que Deus uniu", diante do debate sobre o divórcio?
 

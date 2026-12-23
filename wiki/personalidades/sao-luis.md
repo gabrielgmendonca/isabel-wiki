@@ -36,14 +36,14 @@ São Luís e Erasto são os Espíritos mais citados nominalmente no LM:
 
 ## Na Revista Espírita (1858)
 
-São Luís é o orientador habitual da [[wiki/personalidades/allan-kardec\|Sociedade Parisiense de Estudos Espíritas]] desde sua fundação (1º/04/1858) e o principal Espírito instrutor do volume fundador da [[wiki/obras/revista-espirita\|*Revista Espírita*]]. Em 1858 ditou pela [[wiki/personalidades/ermance-dufaux|Srta. Ermance Dufaux]] uma **série de quatro dissertações morais** — a primeira síntese moral organizada por Kardec, **seis anos antes** de *O Evangelho Segundo o Espiritismo* (1864):
+São Luís é o orientador habitual da [[wiki/personalidades/allan-kardec\|Sociedade Parisiense de Estudos Espíritas]] desde sua fundação (1º/04/1858) e o principal Espírito instrutor do volume fundador da [[wiki/obras/revista-espirita\|*Revista Espírita*]]. Em 1858 ditou **quatro dissertações morais**, três pela [[wiki/personalidades/ermance-dufaux|Srta. Ermance Dufaux]] e a última pelo Sr. D... — anteriores em **seis anos** a *O Evangelho Segundo o Espiritismo* (1864):
 
 - **A avareza** (RE, fev/1858 — comunicação datada de 6/1/1858)
 - **O orgulho** (RE, mai/1858)
 - **A preguiça** (RE, jun/1858)
-- **A inveja** (RE, jul/1858)
+- **A inveja** (RE, jul/1858 — médium Sr. D...)
 
-São também atribuídas a São Luís pela mesma médium: **A fatalidade e os pressentimentos** (RE, mar/1858) e **Problemas morais — Perguntas dirigidas a São Luís** (RE, mai/1858). É ainda São Luís que responde, em jun/1858, à série de perguntas técnicas de Kardec sobre o **fluido universal**, o **perispírito** e o mecanismo das manifestações físicas — material que entrará depois no LM (2ª parte, cap. IV).
+São também atribuídas a São Luís, sem que a *Revista* nomeie o médium: **A fatalidade e os pressentimentos** (RE, mar/1858) e **Problemas morais — Perguntas dirigidas a São Luís** (RE, mai/1858). É ainda São Luís que responde, em jun/1858, à série de perguntas técnicas de Kardec sobre o **fluido universal**, o **perispírito** e o mecanismo das manifestações físicas — material que entrará depois no LM (2ª parte, cap. IV).
 
 Detalhamento por volume em [[wiki/obras/revista-espirita-1858]].
 
@@ -51,8 +51,8 @@ Detalhamento por volume em [[wiki/obras/revista-espirita-1858]].
 
 São Luís permanece como orientador habitual da SPEE em 1859 e firma três intervenções de peso doutrinário no volume:
 
-- **"Os anjos da guarda"** (RE, jan/1859) — comunicação espontânea em coautoria com **Santo Agostinho**, na qual é sistematizada a doutrina dos Espíritos protetores: *"Todos nós temos um Espírito familiar que se liga a nós desde o nascimento, que nos guia, aconselha e protege."*
-- **16 perguntas sobre [[wiki/conceitos/ageneres|agêneres]]** (RE, fev/1859) — São Luís firma o regime do conceito recém-cunhado pela SPEE: agêneres não procriam ("Deus não o permitiria"); não têm necessidade real de alimento; podem pertencer à categoria dos Espíritos superiores ou inferiores; *"são fatos raros, de que há exemplos na Bíblia"*; o **Conde de Saint-Germain** *não* era agênere, mas *"hábil mistificador"*.
+- **"Os anjos da guarda"** (RE, jan/1859) — comunicação espontânea em coautoria com **Santo Agostinho**, obtida pelo Sr. L., sobre a doutrina dos anjos da guarda: *"Pensar que tendes sempre junto a vós seres que vos são superiores; que aí estão sempre para vos aconselhar, para vos sustentar, para vos ajudar a escalar a áspera montanha do bem [...] não é uma ideia consoladora?"*
+- **16 perguntas sobre [[wiki/conceitos/ageneres|agêneres]]** (RE, fev/1859) — São Luís firma o regime do conceito recém-cunhado pela SPEE: agêneres não procriam ("Deus não o permitiria"); não têm necessidade real de alimento; podem pertencer à categoria dos Espíritos superiores ou inferiores, mas agem *"muitas vezes para o mal"*; *"são fatos raros, de que há exemplos na Bíblia"*; o **Conde de Saint-Germain** *não* era agênere, mas *"hábil mistificador"*.
 - **"Processos para afastar os maus Espíritos"** (RE, set/1859) — comunicação espontânea recebida pelo Sr. R...: *"Por maior que seja a legítima confiança que vos inspiram os Espíritos que presidem os vossos trabalhos, é recomendação nunca por demais repetida que deveis ter sempre presente em vossa mente, quando vos entregardes aos vossos estudos: pesai e refleti. Submetei ao controle da mais severa razão todas as comunicações que receberdes."* Material que será praticamente reproduzido em LM, 2ª parte, cap. XXIV, item 266.
 
 Detalhamento por volume em [[wiki/obras/revista-espirita-1859]].
@@ -61,7 +61,7 @@ Detalhamento por volume em [[wiki/obras/revista-espirita-1859]].
 
 - [[wiki/obras/livro-dos-espiritos]] — revelador nomeado nos Prolegômenos e interlocutor em diversas questões.
 - [[wiki/obras/livro-dos-mediuns]] — instrutor principal; citado nos caps. IV, XXIV, XXXI.
-- [[wiki/obras/revista-espirita-1858]] — orientador da Sociedade Parisiense de Estudos Espíritas; quatro dissertações morais via Ermance Dufaux.
+- [[wiki/obras/revista-espirita-1858]] — orientador da Sociedade Parisiense de Estudos Espíritas; quatro dissertações morais, três delas via Ermance Dufaux.
 - [[wiki/obras/revista-espirita-1859]] — "Os anjos da guarda" (jan), 16 perguntas sobre agêneres (fev), "Processos para afastar os maus Espíritos" (set).
 
 ## Páginas relacionadas
@@ -73,4 +73,4 @@ Detalhamento por volume em [[wiki/obras/revista-espirita-1859]].
 
 - Kardec, Allan. *O Livro dos Espíritos*. Prolegômenos; q. 1004–1009; q. 1019. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, cap. IV (item 74), cap. XXIV (item 266), cap. XXXI. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *Revista Espírita*, fev, mar, mai, jun e jul/1858 (dissertações morais e respostas técnicas). Edição local: [[raw/kardec/revista-espirita/1858/01-janeiro|raw/kardec/revista-espirita/1858/]].
+- Kardec, Allan. *Revista Espírita*, fev, mar, mai, jun e jul/1858 (dissertações morais e respostas técnicas). Edição local: [[raw/kardec/revista-espirita/1858/07-julho|raw/kardec/revista-espirita/1858/]].

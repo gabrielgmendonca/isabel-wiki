@@ -75,7 +75,7 @@ Centro doutrinário na wiki: [[wiki/conceitos/perfeicao-moral]] + [[wiki/conceit
 
 ### 3. A prática moral em segredo (Mt 6:1–18)
 
-Triplo díptico de **religiosidade interior**: esmola, prece e jejum praticados sem testemunhas humanas. No centro do bloco, o **Pai-Nosso** como oração-modelo. Princípio único: "vosso Pai, que vê o que se passa em secreto, vos dará a recompensa" (Mt 6:4,6,18) — quem busca o reconhecimento humano já recebeu a sua recompensa.
+Triplo díptico de **religiosidade interior**: esmola, prece e jejum praticados sem testemunhas humanas. No centro do bloco, o **Pai-Nosso** como oração-modelo. Princípio único: "teu Pai, que vê em secreto, ele mesmo te recompensará publicamente" (Mt 6:4,6,18) — quem busca o reconhecimento humano já recebeu a sua recompensa.
 
 Centro doutrinário na wiki: leitura espírita do Pai-Nosso em [[wiki/obras/evangelho-segundo-o-espiritismo]] cap. XXVIII (sete itens); [[wiki/conceitos/humildade]].
 

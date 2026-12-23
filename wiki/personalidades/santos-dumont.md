@@ -28,7 +28,7 @@ Em palestra curta (~5 minutos) disponível em [[raw/palestras/mansao-do-caminho/
 A narrativa articula quatro momentos:
 
 1. **Contribuição à humanidade.** Em Paris, Santos Dumont concebeu aparelhos mais leves que o ar e evoluiu até dar a volta na Torre Eiffel. Esse trabalho é apresentado como **crédito moral** pela aproximação dos povos — princípio que Divaldo resume assim: a aproximação produz fraternidade; a distância, desconfiança (a transcrição automática traz *"a aproximação produz na fraternidade, a distância da desconfiança"*).
-2. **A queda.** Quando a Primeira Guerra Mundial transformou o avião em instrumento de bombardeio (a partir de 1914), Santos Dumont entrou em desespero. *"Cometeu um grave erro [o suicídio], mas fez uma coisa extraordinária em favor da humanidade."*
+2. **A queda.** Quando a Primeira Guerra Mundial transformou o avião em instrumento de bombardeio (a partir de 1914), Santos Dumont entrou em desespero. *"Ele suicida-se, comete um grave erro, mas fez uma coisa extraordinária em favor da humanidade."*
 3. **Reencarnação reparadora.** Segundo Divaldo, Santos Dumont reencarna ainda criança; aos dois anos, uma empregada escorrega na escada com ele no colo e a criança se torna **tetraplégica**. Divaldo aponta a **correspondência simbólica** entre o enforcamento (que paralisa do pescoço para baixo) e a paralisia subsequente. Desencarnação por volta dos 15–16 anos.
 4. **Encarnação atual.** Segundo Divaldo, Santos Dumont estaria hoje **trabalhando na NASA**, em pesquisas sobre vida em outros planetas — continuidade do compromisso multi-encarnatório de aproximar povos.
 

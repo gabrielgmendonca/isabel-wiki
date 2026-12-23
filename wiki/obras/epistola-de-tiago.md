@@ -98,7 +98,7 @@ A leitura espírita harmoniza esta passagem com Rm 4 (justificação pela fé): 
 1. **Freio na boca dos cavalos** (3:3) — peça pequena governa todo o corpo do animal.
 2. **Leme dos navios** (3:4) — peça pequena dirige toda a embarcação.
 3. **Pequeno fogo que incendeia grande bosque** (3:5–6) — destruição desproporcional ao gesto inicial.
-4. **Animais selvagens domados, mas a língua não** (3:7–8) — toda a natureza animal já foi domada pela natureza humana, mas a língua "ninguém pode domar".
+4. **Animais selvagens domados, mas a língua não** (3:7–8) — toda a natureza animal já foi domada pela natureza humana, mas a língua "nenhum homem pode domar".
 
 A culminação é o paradoxo da homogeneidade interior: "**De uma mesma boca procede bênção e maldição**" (3:10), e "**porventura deita alguma fonte de um mesmo manancial água doce e água amargosa?**" (3:11). É a tese de Jesus em Mt 12:34–35 ("a boca fala do que está cheio o coração") e em Mt 7:16–20 ("pelos seus frutos os conhecereis"). Convergência total com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. X, item 16 ("A indulgência não vê os defeitos de outrem, ou, se os vê, evita falar deles, divulgá-los"), e cap. IX, item 4: "toda palavra ofensiva exprime um sentimento contrário à lei do amor e da caridade". Quem bendiz a Deus e ofende o próximo contradiz a própria prece.
 

@@ -15,7 +15,7 @@ Nos dois programas, Chico Xavier trata a morte como passagem: a vida prossegue e
 
 ## Morte, desprendimento e paz
 
-### A morte suave e "a responsabilidade do tamanho do conhecimento"
+### A morte suave e a responsabilidade do tamanho do conhecimento
 
 **Pergunta** (Ruth de Assis, professora de Direito, via TV Triângulo, *Pinga-Fogo II*, 1:57:56): como devemos agir para ter uma morte suave e tranquila?
 

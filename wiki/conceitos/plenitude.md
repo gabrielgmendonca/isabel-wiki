@@ -35,7 +35,7 @@ A síntese paulina, repetida ao final do cap. VIII, condensa o estado: *"já nã
 
 ## [[wiki/obras/plenitude|Plenitude]] e impermanência
 
-A obra distingue plenitude de **invulnerabilidade**. Quem alcança plenitude não escapa às doenças, perdas e provas — atravessa-as sem que afetem o equilíbrio íntimo. As enfermidades físicas, quando subsistem por necessidade evolutiva, deixam de ser causa de sofrimento moral porque o ser em plenitude *as integra* na economia da própria evolução. É a posição do "herói do sofrimento" que cap. V descreve: cuja resignação dinâmica embeleza a vida moral.
+A obra distingue plenitude de **invulnerabilidade**. Quem alcança plenitude não escapa às doenças, perdas e provas — atravessa-as sem que afetem o equilíbrio íntimo. As enfermidades físicas, quando subsistem por necessidade evolutiva, deixam de ser causa de sofrimento moral porque o ser em plenitude *as integra* na economia da própria evolução. É a posição dos "heróis do sofrimento" que o cap. V descreve, cuja resignação dinâmica embeleza a vida moral.
 
 > "O homem renasce para ser livre, a fim de poder crescer e alcançar o seu fanal maior, que é a realização plena." (Plenitude, cap. V)
 

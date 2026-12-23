@@ -88,7 +88,7 @@ Todos os relatos confirmam o princípio do LE: o suicídio não liberta, aprisio
 
 ### O "suicida inconsciente" em *Nosso Lar* (André Luiz / Chico Xavier, 1944)
 
-A primeira ilustração extensa de LE q. 952 na literatura mediúnica é o próprio narrador de *Nosso Lar*. Médico carioca recém-desencarnado, é classificado pelos benfeitores da colônia como **suicida inconsciente** — terminologia da casa para o suicídio moral de Kardec. [[wiki/personalidades/henrique-de-luna|Henrique de Luna]], médico-chefe do parque hospitalar, ausculta-lhe o perispírito e reconstitui, a partir das marcas, a história moral do paciente: oclusão intestinal por sífilis, fígado e rins destruídos pelo descuido moral, anos de excessos. Veredicto:
+A primeira ilustração extensa de LE q. 952 na literatura mediúnica é o próprio narrador de *Nosso Lar*. Médico desencarnado, recolhido à colônia depois de "mais de oito anos consecutivos" nas esferas inferiores, é classificado pelos benfeitores da colônia como **suicida inconsciente** — terminologia da casa para o suicídio moral de Kardec. [[wiki/personalidades/henrique-de-luna|Henrique de Luna]], médico-chefe do parque hospitalar, ausculta-lhe o perispírito e reconstitui, a partir das marcas, a história moral do paciente: oclusão intestinal por sífilis, fígado e rins destruídos pelo descuido moral, anos de excessos. Veredicto:
 
 > "O organismo espiritual apresenta em si mesmo a história completa das ações praticadas no mundo." (Nosso Lar, cap. 4)
 
@@ -112,7 +112,7 @@ Três anos depois de *Nosso Lar*, André Luiz, na voz de Calderaro, estende a ca
 
 A formulação articula três pontos:
 
-1. **A grande maioria dos casos de loucura teria causa moral.** "Quase podemos afirmar que noventa em cem dos casos de loucura, excetuados aqueles que se originam da incursão microbiana sobre a matéria cinzenta, começam nas consequências das faltas graves que praticamos, com a impaciência ou com a tristeza, isto é, por intermédio de atitudes mentais que imprimem deploráveis deflexões ao caminho daqueles que as acolhem e alimentam." A "loucura química" (sífilis cerebral, infecções, lesão) é minoria; a maioria é fuga moral da prova retificadora.
+1. **A grande maioria dos casos de loucura teria causa moral.** "Quase podemos afirmar que noventa em cem dos casos de loucura, excetuados aqueles que se originam da incursão microbiana sobre a matéria cinzenta, começam nas consequências das faltas graves que praticamos, com a impaciência ou com a tristeza, isto é, por intermédio de atitudes mentais que imprimem deploráveis deflexões ao caminho daqueles que as acolhem e alimentam." A loucura de causa orgânica (sífilis cerebral, infecções, lesão) é minoria; a maioria é fuga moral da prova retificadora.
 2. **Cumulação inter-existencial.** "Esta por vezes perdura, não só numa existência, mas em várias delas, até que o interessado se disponha, com fidelidade, a valer-se das bênçãos divinas." A alienação herdada do berço é, em geral, sequela de descida mental cultivada em encarnações anteriores — coerente com a casuística de C&I, 2ª parte, cap. V (suicidas que reencarnam imperfeitos).
 3. **Mapa anatômico — descida na "casa mental".** Cf. [[wiki/conceitos/casa-mental]]: o suicídio dissimulado pela loucura é queda do terceiro andar (superconsciente, lobos frontais) para o primeiro (subconsciente, gânglios basais), abandonando o esforço da vida atual. O quadro estende a doutrina de LE q. 952 ("falta de coragem e bestialidade, acrescidas do esquecimento de Deus") ao território da psiquiatria.
 

@@ -135,7 +135,7 @@ Ver [[wiki/obras/primeira-epistola-de-joao]] para tratamento exegético completo
 
 ### O mensageiro do amor sobre o servidor da ciência (cap. 9)
 
-Diante de uma humanidade em crise, o Pai envia sucessivos "mensageiros da ciência" — um professor, um médico, um guerreiro, um artista —, mas cada um isola-se em vanguarda própria e despreza a multidão. Frustrado, o Excelso Pai envia "um mensageiro de amor aos homens", que "transformou-se no servo diligente de todos":
+Diante de uma humanidade em crise, o Pai envia sucessivos mensageiros — um professor, um médico, um guerreiro, um artista —, mas cada um isola-se em vanguarda própria e despreza a multidão. Frustrado, o Excelso Pai envia "um mensageiro de amor aos homens", que "transformou-se no servo diligente de todos":
 
 > "Cultura e santificação representam forças inseparáveis da glória espiritual. A sabedoria e o amor são as duas asas dos anjos que alcançaram o Trono Divino, mas, em toda parte, quem ama segue à frente daquele que simplesmente sabe." (*Jesus no Lar*, cap. 9)
 

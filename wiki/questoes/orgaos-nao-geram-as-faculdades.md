@@ -54,7 +54,7 @@ A q. 370 responde a um debate vivo em 1857. A frenologia de Franz Joseph Gall, p
 
 1. **Limitação orgânica não é limitação espiritual.** Doença, deficiência, declínio do corpo cerceiam a manifestação, não o Espírito — o músico continua bom, ainda que o instrumento falhe.
 2. **O caráter não é destino anatómico.** Nenhuma conformação cerebral condena ou consagra ninguém: a faculdade é do Espírito, e o exercício é livre. Negar isso é negar a responsabilidade.
-3. **O corpo se educa pelo exercício da faculdade.** Como o músculo pelo movimento, o órgão "recebe o cunho" do uso — fundamento espírita para a disciplina, o estudo e a reforma íntima como trabalho que molda o próprio instrumento.
+3. **O corpo se educa pelo exercício da faculdade.** Como o músculo pelo movimento, o órgão se desenvolve pelo uso — fundamento espírita para a disciplina, o estudo e a reforma íntima como trabalho que molda o próprio instrumento.
 
 ## Conceitos relacionados
 

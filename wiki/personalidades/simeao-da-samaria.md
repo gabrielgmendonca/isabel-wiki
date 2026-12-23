@@ -20,7 +20,7 @@ Simeão encarna, no romance, o **tipo do mártir cristão por não-violência**.
 
 A ele coube reunir, em manuscritos artesanais, as máximas e lições do Mestre antes da redação dos evangelhos canônicos — o romance situa Simeão entre os "apóstolos anônimos" da primeira geração cristã, sem sinagoga, evangelizando as "criaturas sofredoras de todos os matizes" do vale samaritano. No instante do testemunho, prevê a chegada do lictor em visão e esconde Lívia, Ana e Flávia em refúgio escavado nas rochas, entregando-se em silêncio.
 
-Após o martírio na cruz, recebe Lívia no Plano espiritual quando ela mesma desencarna no Circo Máximo de Roma, vinte e poucos anos depois, e a guia pelo "caminho radioso" entre Terra e Céu até a recepção por Jesus.
+Após o martírio na cruz, recebe Lívia no Plano espiritual quando ela mesma desencarna no Circo Máximo de Roma, vinte e poucos anos depois, e a guia pelo "radioso caminho" entre Terra e Céu até a recepção por Jesus.
 
 ## Citações relevantes
 

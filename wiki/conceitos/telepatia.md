@@ -24,13 +24,13 @@ Kardec dedica em [[wiki/obras/obras-postumas|*Obras Póstumas*]] o ensaio **"Fot
 
 ### Caráter natural, não maravilhoso
 
-Como toda manifestação fluídica, a telepatia dispensa o maravilhoso: conhecida a natureza dos Espíritos, as manifestações *"nada mais apresentam de espantosas e entram no cômputo dos fatos naturais"* (LM, 2ª parte, cap. I, item 52). Não derroga lei alguma e não exige "sobrenatural" (ver [[wiki/conceitos/maravilhoso-e-sobrenatural]]). É a chave fluídica de fenômenos correlatos: a [[wiki/conceitos/aparicoes|aparição]] do moribundo no momento da morte, o pressentimento de uma desgraça distante, a "chamada misteriosa" ouvida interiormente.
+Como toda manifestação fluídica, a telepatia dispensa o maravilhoso: conhecida a natureza dos Espíritos, as manifestações *"nada mais apresentam de espantosas e entram no cômputo dos fatos naturais"* (LM, 2ª parte, cap. I, item 52). Não derroga lei alguma e não exige "sobrenatural" (ver [[wiki/conceitos/maravilhoso-e-sobrenatural]]). É a chave fluídica de fenômenos correlatos: a [[wiki/conceitos/aparicoes|aparição]] do moribundo no momento da morte, o pressentimento de uma desgraça distante, o chamado ouvido interiormente.
 
 ## Desdobramentos
 
 ### Em Flammarion: o mecanismo unificador
 
-Flammarion fez da telepatia a chave explicativa de toda a [[wiki/obras/a-morte-e-o-seu-misterio|*A Morte e o Seu Mistério*]]: *"a telepatia é tão certa quanto a existência de Napoleão, do oxigênio e de Sírio"*, e — passo decisivo — *"essa transmissão telepática existe igualmente entre as almas dos defuntos e a dos vivos"*. A aparição (de vivo, de moribundo, de morto) é, no seu modelo, ação de espírito sobre espírito que se converte em imagem no cérebro receptor *"vibrando de forma sintônica"*. Já em *O Fim do Mundo* projetara a telepatia como **"oitavo sentido psíquico"** universal da humanidade futura. A imagem recorrente — ondas etéreas, sintonia de cérebros — é a transposição, em vocabulário da física das ondas hertzianas, da doutrina de Kardec das ondulações fluídicas (Gênese, cap. XIV).
+Flammarion fez da telepatia a chave explicativa de toda a [[wiki/obras/a-morte-e-o-seu-misterio|*A Morte e o Seu Mistério*]]: *"a telepatia é tão certa quanto a existência de Napoleão, do oxigênio e de Sírio"*, e — passo decisivo — *"essa transmissão telepática existe igualmente entre as almas dos defuntos e a dos vivos"*. A aparição (de vivo, de moribundo, de morto) é, no seu modelo, ação de espírito sobre espírito que se converte em imagem no cérebro receptor *"vibrando de forma sintônica"*. Já em *O Fim do Mundo* projetara a telepatia como o **oitavo sentido, "o *sentido psíquico*"**, universal da humanidade futura. A imagem recorrente — ondas etéreas, sintonia de cérebros — é a transposição, em vocabulário da física das ondas hertzianas, da doutrina de Kardec das ondulações fluídicas (Gênese, cap. XIV).
 
 ### Posição na escada de hipóteses
 

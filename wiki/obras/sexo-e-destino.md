@@ -72,7 +72,7 @@ A obra contém **duas partes de 14 capítulos cada**, narradas em primeira pesso
 - **Casamento e afeto verdadeiro.** Eco direto de [[wiki/conceitos/leis-morais/lei-de-reproducao|LE q. 695, 701]]: o casamento sem afeto é ligação humana, não divina, e abre porta a obsessão e ciclos cármicos prolongados.
 - **Reabilitação por amor encarnado.** Cada vida é uma chance de reescrever os laços do grupo familiar.
 - **Lares espirituais como contraponto ao caos terreno.** O "Almas Irmãs" — colônia socorrista — é cenário recorrente; mostra o plano espiritual organizado por leis de afinidade, trabalho e estudo, em contraste com o desgoverno passional dos encarnados.
-- **Vampirizadores e obsessores como agentes da queda.** A obra distingue claramente vampirização (extração de vitalidade) e obsessão (domínio mental), em continuidade com [[wiki/conceitos/vampirismo-espiritual]] e [[wiki/conceitos/obsessao]].
+- **Vampirizadores e obsessores como agentes da queda.** O "vampirizador" Moreira partilha as sensações de Cláudio e também lhe comanda os impulsos: na narrativa, absorção e domínio mental aparecem juntos. Ver [[wiki/conceitos/vampirismo-espiritual]] e [[wiki/conceitos/obsessao]].
 
 ## Sexualidade e dignidade humana
 

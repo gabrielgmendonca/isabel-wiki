@@ -100,7 +100,7 @@ Integração na família (27), a família em plenitude (28), a família hodierna
 - [[wiki/conceitos/reencarnacao]] — reunião familiar programada antes do renascimento (cap. 1).
 - [[wiki/conceitos/expiacao]] — provas e expiações no lar (cap. 20).
 - [[wiki/conceitos/perispirito]] — substrato dos arquivos reencarnatórios manifestos na constelação.
-- [[wiki/conceitos/livre-arbitrio]] — escolha de provas e responsabilidade individual dos filhos (cap. 30).
+- [[wiki/conceitos/livre-arbitrio]] — os pais não devem transferir para si a responsabilidade pelo fracasso dos filhos (cap. 30).
 - [[wiki/conceitos/energia-sexual]] — base orgânica do cap. 15.
 
 ## Personalidades citadas

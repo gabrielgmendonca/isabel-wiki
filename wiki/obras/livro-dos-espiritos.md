@@ -132,7 +132,7 @@ Penas e gozos no presente e no porvir; suicídio, expiação, arrependimento; pa
 - Penas e gozos futuros são morais, não materiais: "mil vezes mais vivos do que os que experimentais na Terra, porque o Espírito, uma vez liberto, é mais impressionável" (LE, q. 965).
 - Eternidade das penas rejeitada: "Deus não criou seres tendo por destino permanecerem votados perpetuamente ao mal" (LE, q. 1006).
 - Ressurreição da carne como alegoria da reencarnação (LE, q. 1010).
-- Paraíso, inferno e purgatório: "simples alegorias" — "trazemos em nós mesmos o nosso inferno e o nosso paraíso" (LE, q. 1017).
+- Paraíso, inferno e purgatório: "simples alegorias" (LE, q. 1012, a) — "trazemos em nós mesmos o nosso inferno e o nosso paraíso" (LE, q. 1017, comentário).
 - Questão final — o reinado do bem na Terra virá "quando, entre os Espíritos que a vêm habitar, os bons predominarem" (LE, q. 1019).
 
 ### Conclusão (itens I–IX)

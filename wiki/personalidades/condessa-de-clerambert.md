@@ -27,7 +27,7 @@ A Sra. de Clérambert exerceu durante duas décadas uma forma híbrida de mediun
 **Características do método:**
 
 - **Diagnóstico à distância** por correspondência, sem ver o doente. Caso paradigmático: paciente envia carta descrevendo abscessos com desenho — esquece o desenho; a Condessa responde dizendo ter encontrado um desenho idêntico em sua própria gaveta, e remete-o ao paciente.
-- **Não usava magnetismo nem imposição das mãos**, mas **medicamentos vegetais** preparados em geral por ela própria, **variando para a mesma doença** conforme o indivíduo (sem receita única).
+- **Não usava magnetismo nem imposição das mãos**, mas **medicamentos** preparados em geral por ela própria, com apoio no que sabia de matéria médica e das propriedades das plantas, **variando para a mesma doença** conforme o indivíduo (sem receita única).
 - **Faculdade subordinada ao desinteresse absoluto** — exigência explícita do guia espiritual, *"sob pena de perder instantaneamente uma faculdade que constituía a minha felicidade"* (comunicação pós-morte). Não pedia nada; recebia dos ricos curados doações que destinava aos pobres.
 - **Ignorância do Espiritismo em vida**, embora tivesse manifestações materiais espontâneas (transportes, deslocamento de objetos).
 - **Curou epilépticos e doentes graves** desenganados pela medicina convencional.
@@ -51,7 +51,7 @@ O caso da Condessa serve a Kardec como ponte para fixar a **distinção doutrin�
 | **Desinteresse moral** | Absoluto | Absoluto |
 | **Subsistência** | Trabalho ordinário separado | Profissão médica |
 
-A Sra. de Clérambert é **modelo histórico do tipo médium-médica**: combinava conhecimento adquirido (estudos de Medicina e Botânica, motivados por aptidão inata) com clarividência mediúnica e desinteresse absoluto. Em vez de exercer profissão remunerada (sua condição econômica permitia abstenção), praticou caridade pura, mas não por uma incompatibilidade de princípio entre ciência médica e mediunidade — apenas por escolha pessoal.
+A Sra. de Clérambert é **modelo histórico do tipo médium-médica**: combinava conhecimento adquirido (estudos de Medicina e Botânica, motivados por aptidão inata) com clarividência mediúnica e desinteresse absoluto. Em vez de exercer profissão remunerada (sua condição econômica permitia abstenção), praticou caridade pura, conforme o desinteresse que o seu guia lhe prescrevera como condição da faculdade. No artigo seguinte Kardec explica que, para o médico de profissão que se torna médium, viver da Medicina nada tem de repreensível.
 
 ## Citações relevantes
 

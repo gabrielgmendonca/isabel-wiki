@@ -22,7 +22,7 @@ Espírito **perturbado e ainda preso à condição régia** evocado em diálogo 
 A função doutrinária é dupla:
 
 1. **Caso clássico de fixação egoica pós-morte** — o Espírito do soberano ainda se aborrece de não ser mais Frederico; reconhece o sofrimento mas não consegue romper a cristalização orgulhosa.
-2. **Contraste pedagógico com Voltaire** — duas almas formadas no mesmo ambiente cético-iluminista terminam em situações morais distintas após a desencarnação. A diferença não está nas ideias professadas em vida, mas na disposição moral. Voltaire reconhece-se "errante mas arrependido"; Frederico se diz preso à "marca da majestade".
+2. **Contraste pedagógico com Voltaire** — duas almas formadas no mesmo ambiente cético-iluminista terminam em situações morais distintas após a desencarnação. A diferença não está nas ideias professadas em vida, mas na disposição moral. Voltaire reconhece-se "errante mas arrependido"; Frederico se diz preso à marca que a sua "condição de majestade" lhe deixou no coração.
 
 ## Citações relevantes
 
@@ -69,4 +69,4 @@ Não há obras psicografadas atribuídas. As referências do Espírito são toda
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, ago/1859, "Palestras familiares de além-túmulo — Voltaire e Frederico". Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
+- KARDEC, Allan. *Revista Espírita*, ago/1859, "Palestras familiares de além-túmulo — Voltaire e Frederico". Edição local: [[raw/kardec/revista-espirita/1859/08-agosto|raw/kardec/revista-espirita/1859/]].

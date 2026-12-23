@@ -59,7 +59,7 @@ A **frente anti-materialista** (jul–ago/1862) — quatro artigos articulados (
 
 ### 1. "Anjos decaídos" — matriz da raça adâmica e da Gênese cap. XI
 
-O artigo de abertura de 1862 desenvolve, em cinco páginas densas, a tese que se tornará o cap. XI de *A Gênese* (1868). Pontos doutrinários decisivos:
+O artigo de abertura de 1862 desenvolve a tese que se tornará o cap. XI de *A Gênese* (1868). Pontos doutrinários decisivos:
 
 **a) Os anjos decaídos não são seres criados perfeitos que caíram.** *"Se os anjos fossem seres criados perfeitos, sendo a revolta contra Deus um sinal de inferioridade, aqueles que se revoltaram não poderiam ser anjos."* O termo "anjo", no contexto da queda, deve ser tomado em acepção geral — Espíritos. A categoria dos "anjos decaídos" reúne os Espíritos imperfeitos punidos por sua revolta, isto é, pelos materialistas, ateus, hipócritas, ímpios.
 
@@ -181,7 +181,7 @@ Em 1862 a SPEE conquista sua **forma definitiva**:
 
 - **[[wiki/personalidades/sao-luis]]** — orientador habitual; comunicação sobre hereditariedade moral (jul/1862); Espírito presidente da SPEE.
 - **[[wiki/personalidades/erasto]]** — Resposta à mensagem de ano novo dos espíritas lioneses (fev/1862); comunicação sobre semelhanças familiares (jul/1862).
-- **Espírito de Verdade** — voz coletiva.
+- **Espírito de Verdade**.
 - **[[wiki/personalidades/sr-sanson]]** — agora como Espírito desencarnado (a partir de 21/04/1862); três palestras pós-morte.
 - **Lamennais** — continuação das "Meditações filosóficas e religiosas" (médium Sr. A. Didier).
 - **Léon de Muriane** (Espírito desconhecido até do médium), **Georges** — comunicantes recorrentes em ditados.
@@ -203,7 +203,7 @@ Em 1862 a SPEE conquista sua **forma definitiva**:
 - [[wiki/personalidades/sr-sanson]] — membro SPEE morto em 21/04/1862; três palestras pós-morte; modelo de discurso fúnebre.
 - [[wiki/personalidades/apolonio-de-tiana]] — primeiro estudo biográfico (out/1862).
 - [[wiki/personalidades/jean-reynaud]] — carta ao *Journal des Débats* (ago/1862); *Céu e Terra* (1854) reafirmado como precursor.
-- [[wiki/personalidades/sr-jobard]] — comunicações pós-morte continuadas em jan/1862; subscrição para monumento (mar/1862).
+- [[wiki/personalidades/sr-jobard]] — comunicações pós-morte e subscrição para monumento (mar/1862).
 - [[wiki/personalidades/erasto]] — comunicações em fev e jul.
 - **Sr. Leymarie** — médium escrevente das palestras com Sanson (mai–jun/1862); estreia substantiva na *Revista*; futuro discípulo central.
 - **Sr. Dombre** (de Marmande) — poeta e propagandista; nomeado membro honorário (out/1862); polêmica com a *Abeille Agénaise*.

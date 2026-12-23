@@ -15,7 +15,7 @@ status: ativo
 
 Quinta e última obra do Pentateuco de Kardec, publicada em Paris em janeiro de 1868. Aplica os princípios da Doutrina Espírita ao estudo de três pontos até então "diversamente interpretados e comentados": a Gênese, os milagres e as predições — em suas relações com as leis naturais e espirituais.
 
-Acompanhamento editorial na *Revue Spirite* — diferente do silêncio editorial estrito sobre o ESE em 1864 e o C&I em 1865, em 1868 a *Revista* publica peças explicitamente articuladas ao livro: ⭐⭐ comunicação de **São Luís** sobre *A Gênese* (médium Desliens, 18/12/1867) em [[wiki/obras/revista-espirita-1868|RE fev/1868]] — *"Esta obra chega no momento certo, no sentido que a Doutrina está hoje bem estabelecida do ponto de vista moral e religioso. […] O Espiritismo atualmente entra numa nova fase. Ao atributo de consolador, alia o de instrutor e diretor do Espírito"*; ⭐⭐ "**A geração espontânea e a Gênese**" ([[wiki/obras/revista-espirita-1868|RE jul/1868]]) — por que o cap. X trata a teoria só como "hipótese provável"; "**Ensaio teórico das curas instantâneas**" (RE mar/1868) — articulação com cap. XIV sobre fluidos; "**Comentários sobre os Messias do Espiritismo**" (RE mar/1868) — articulação com caps. XV–XVII sobre milagres e predições; "**O fim do mundo em 1911**" (RE abr/1868) — articulação com cap. XVIII sobre os tempos chegados, com refutação de profecia apocalíptica datada e tese central do **fim regenerativo, não cataclísmico**.
+Acompanhamento editorial na *Revue Spirite* — o ESE (abr/1864) e o C&I (set/1865) tinham sido anunciados sem comentário de Kardec; em 1868 a *Revista* publica peças explicitamente articuladas ao livro: ⭐⭐ comunicação de **São Luís** sobre *A Gênese* (médium Desliens, 18/12/1867) em [[wiki/obras/revista-espirita-1868|RE fev/1868]] — *"Esta obra chega no momento certo, no sentido que a Doutrina está hoje bem estabelecida do ponto de vista moral e religioso. […] O Espiritismo atualmente entra numa nova fase. Ao atributo de consolador, alia o de instrutor e diretor do Espírito"*; ⭐⭐ "**A geração espontânea e a Gênese**" ([[wiki/obras/revista-espirita-1868|RE jul/1868]]) — por que o cap. X trata a teoria só como "hipótese provável"; "**Ensaio teórico das curas instantâneas**" (RE mar/1868) — articulação com cap. XIV sobre fluidos; "**Comentários sobre os Messias do Espiritismo**" (RE mar/1868) — articulação com caps. XV–XVII sobre milagres e predições; "**O fim do mundo em 1911**" (RE abr/1868) — articulação com cap. XVIII sobre os tempos chegados, com refutação de profecia apocalíptica datada e tese central do **fim regenerativo, não cataclísmico**.
 
 > "A doutrina espírita há resultado do ensino coletivo e concordante dos Espíritos. A ciência é chamada a constituir a Gênese de acordo com as leis da natureza. Deus prova a sua grandeza e o seu poder pela imutabilidade das suas leis e não pela ab-rogação delas." — epígrafes da obra.
 
@@ -116,7 +116,7 @@ A maior parte dos capítulos doutrinários de *A Gênese* (1868) foi **preparada
 | **Cap. II** — Deus | ⭐⭐⭐ **"Deus está em toda parte"** + **"A vista de Deus"** ([[wiki/obras/revista-espirita-1866|RE mai/1866]]) |
 | **Cap. III** — O bem e o mal | ⭐⭐ **"Destruição recíproca dos seres vivos"** ([[wiki/obras/revista-espirita-1865|RE abr/1865]]) |
 | **Cap. XI** — Gênese espiritual / anjos decaídos | "Ensaio de interpretação da doutrina dos anjos decaídos" ([[wiki/obras/revista-espirita-1862|RE jan/1862]]) |
-| **Cap. XIV** — Os fluidos | ⭐⭐⭐ **"Introdução ao estudo dos fluidos espirituais"** ([[wiki/obras/revista-espirita-1866|RE mar/1866]]) — texto-matriz em 10 seções |
+| **Cap. XIV** — Os fluidos | ⭐⭐⭐ **"Introdução ao estudo dos fluidos espirituais"** ([[wiki/obras/revista-espirita-1866|RE mar/1866]]) — tratado em 10 seções sobre o mesmo tema, com pouco texto em comum |
 | **Cap. XVIII** — Os tempos são chegados | ⭐⭐⭐ **"Os tempos são chegados"** + **"Instruções dos Espíritos sobre a regeneração da humanidade"** ([[wiki/obras/revista-espirita-1866|RE out/1866]]) — texto-matriz, reaproveitado em parte; "Imigração de Espíritos superiores para a Terra" (Mesmer, [[wiki/obras/revista-espirita-1865|RE mai/1865]]) como preparação |
 
 A continuidade comprova o **método espírita** descrito por Kardec em *A Gênese* cap. I, item 54: a doutrina é construída por sedimentação progressiva de instruções dos Espíritos coletadas e analisadas ao longo de uma década, depois sistematizadas em obra metódica.
@@ -128,7 +128,7 @@ A continuidade comprova o **método espírita** descrito por Kardec em *A Gênes
 
 ## Dossiê preparatório na Revista Espírita de 1867
 
-Como ocorrera com [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] em 1865, **a *Revue Spirite* de 1867 funciona como dossiê preparatório direto de *A Gênese***. Quatro artigos do volume são trechos antecipados ou matrizes literais do livro:
+Como ocorrera com [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] em 1865, **a *Revue Spirite* de 1867 funciona como dossiê preparatório direto de *A Gênese***. O primeiro artigo é trecho antecipado do livro; os outros três tratam dos mesmos temas, em texto diferente:
 
 | Artigo na *Revista* | Capítulo de *Gênese* |
 |---------------------|----------------------|

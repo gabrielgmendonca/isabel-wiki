@@ -30,9 +30,13 @@ A função doutrinária é tripla:
 
 1. **Modelo de mediunidade desinteressada.** A família Godu *"dá esmolas de remédios receitados e, muitas vezes, tudo quanto necessário para curativos, tanto aos ricos quanto aos pobres que a procuram"*. Caso oposto ao da [[wiki/conceitos/mercantilizacao-da-mediunidade|mercantilização]] denunciada em RE mar/1859.
 
-2. **Modelo de controle clínico independente.** O Dr. Morhéry — médico diplomado, antes cético, depois espírita — fichou os casos com método: 152 observações, das quais panarícios, oftalmias graves, paralisias antigas, escrofulose, dartrose, cataratas, cânceres terminais. Confessa que *"não sou homem que deixe ao esquecimento certos meios empregados, que hoje desprezamos"*. Foram constatadas curas notáveis (3 febres intermitentes rebeldes, 3 panarícios e 2 inflamações subaponevróticas em poucos dias, surdez de 18 anos curada em 3 dias).
+2. **Modelo de controle clínico independente.** O Dr. Morhéry — médico diplomado e membro correspondente da SPEE, que diz ter sido desde a tese inaugural "disposto a admitir o Espiritismo" — fichou os casos com método: 152 observações, das quais panarícios, oftalmias graves, paralisias antigas, escrofulose, dartrose, cataratas, cânceres terminais. Confessa que *"não sou homem que deixe ao esquecimento certos meios empregados, que hoje desprezamos"*. Foram constatadas curas notáveis (3 febres intermitentes rebeldes, 3 panarícios e 2 inflamações subaponevróticas em poucos dias, e a melhora de um surdo há 18 anos, que voltou a ouvir após três dias, cura "ainda não radical, mas muito avançada").
 
 3. **Caso de instrução mediúnica espontânea.** Sem instrução escolar formal além do elementar, Désirée Godu foi instruída pelo Espírito orientador em anatomia, propriedades das plantas e eletricidade através de visões de "livros, gravuras ou desenhos" — método que precede sua atuação curadora. *"Ela não é sonâmbula. Ninguém a adormece. É desperta, e bem desperta, que ela penetra os doentes com seu olhar."*
+
+## Reserva de Kardec em 1862
+
+Em jan/1862 ("Carta ao Sr. Dr. Morhéry"), Kardec trata de fenômenos novos atribuídos a Désirée Godu, a "produção de diamantes e de grãos preciosos". Recusa-se a publicá-los "senão quando tiver a sua confirmação de maneira irrefutável", decisão que o Comitê da Sociedade apoiou por unanimidade.
 
 ## Citações relevantes
 
@@ -66,4 +70,4 @@ Relato clínico de Morhéry:
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, fev/1860 ("Médiuns especiais"), mar/1860 ("Um médium curador"), abr/1860 ("Cartas do Dr. Morhéry sobre a Srta. Désirée Godu"). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- KARDEC, Allan. *Revista Espírita*, fev/1860 ("Médiuns especiais"), mar/1860 ("Um médium curador"), abr/1860 ("Cartas do Dr. Morhéry sobre a Srta. Désirée Godu"); jan/1862 ("Carta ao Sr. Dr. Morhéry"). Edição local: [[raw/kardec/revista-espirita/1860/04-abril|raw/kardec/revista-espirita/1860/]].

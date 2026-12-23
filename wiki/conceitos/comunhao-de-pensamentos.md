@@ -65,7 +65,7 @@ Material que articula a [[wiki/conceitos/prece]] — a prece coletiva é mais ef
 ## Aplicação prática
 
 - **Sessões espíritas**: o tom e a homogeneidade do pensamento dos participantes são pré-requisitos de eficácia mediúnica e doutrinária. Reuniões muito numerosas costumam ser menos favoráveis pela dificuldade de manter homogeneidade fluídica — *"quanto mais numerosas são as reuniões, mais aí se misturam elementos heterogêneos que paralisam a ação dos bons elementos, e que são como grãos de areia numa engrenagem"* (RE dez/1868).
-- **Sessões fúnebres coletivas e Sessão anual comemorativa dos mortos** (1º/11): instituídas pela SPEE em 02/11/1864 ([[wiki/obras/revista-espirita-1864|RE nov/1864]]) e formalizadas como modelo permanente; a comunhão de pensamentos é a categoria que justifica a prática.
+- **Sessões fúnebres coletivas e Sessão anual comemorativa dos mortos** (1º/11): realizadas pela SPEE em 02/11/1864 ([[wiki/obras/revista-espirita-1864|RE dez/1864]]) e em 1º/11/1868 (RE dez/1868); a comunhão de pensamentos é a categoria que justifica a prática.
 - **Prece coletiva pelos sofredores**: princípio fundante da [[wiki/conceitos/prece]] espírita — *"se o pensamento coletivo adquire força pelo número, um conjunto de pensamentos idênticos, tendo o bem por objetivo, terá mais força para neutralizar a ação dos maus Espíritos"* (RE dez/1868).
 - **Reuniões de família e estudo**: a comunhão de pensamentos não exige forma cerimonial — basta a unidade de intenção benevolente.
 

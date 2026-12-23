@@ -22,10 +22,10 @@ A obra não é psicografia stricto sensu, e a própria médium o esclarece: "est
 ## Dados bibliográficos
 
 - **Autor espiritual:** [[wiki/personalidades/camilo-castelo-branco|Camilo Castelo Branco]] (na obra: *Camilo Cândido Botelho*)
-- **Médium:** [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] (1906–1984)
+- **Médium:** [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] (1900 ou 1906–1984)
 - **Revisão doutrinária:** Espírito [[wiki/personalidades/leon-denis|Léon Denis]] (compilação e "feição doutrinária"; prefácio da 2ª edição assinado por ele, Belo Horizonte, 1957)
 - **Introdução da médium:** Rio de Janeiro, 18 de maio de 1954
-- **1ª edição:** Rio de Janeiro: FEB (Federação Espírita Brasileira), 1955 (o exemplar digitalizado traz © 1954)
+- **1ª edição:** Rio de Janeiro: FEB (Federação Espírita Brasileira), 1955 (o exemplar digitalizado traz © 1954; a autobiografia da médium diz "em princípios de 1956")
 - **Gênero:** romance mediúnico / relato doutrinário sobre o suicídio
 - **Texto integral:** [[raw/autores/yvonne-pereira/memorias-de-um-suicida]] (em `raw/`, excluído do build público — obra protegida)
 

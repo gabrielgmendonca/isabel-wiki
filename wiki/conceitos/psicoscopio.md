@@ -38,9 +38,7 @@ No primeiro uso (cap. 2), André Luiz observa o pequeno grupo em prece e descrev
 
 Em modalidade alternativa (cap. 5), permite ver o **circuito eletromagnético** da comunicação espiritual: plexo solar como apoio energético, jato fluídico subindo pelos nervos até o córtex, exteriorização pela boca em forma de palavras.
 
-Em casos de obsessão, revela:
-- Massa fluídica escura envolvendo o córtex do obsidiado (cap. 9)
-- Coloração das emanações fluídicas — bondade vs. ódio, fé vs. desespero (cap. 3)
+O uso do aparelho concentra-se no início do livro. No cap. 3, Áulus explica o que uma ficha psicoscópica de Celina registraria: "emanações fluídicas de bondade e compreensão, fé e bom ânimo". No cap. 4, dispensa o aparelho para examinar os irmãos sofredores, porque a condição deles já transparece no corpo perispiritual.
 
 ## Não é metáfora
 
@@ -58,7 +56,7 @@ Para o leitor encarnado, o psicoscópio funciona como advertência: **somos lido
 
 > "ficha psicoscópica, sobretudo, determina a natureza de nossos pensamentos e, através de semelhante auscultação, é fácil ajuizar dos nossos méritos ou das nossas necessidades." (André Luiz / Chico Xavier, *Nos Domínios da Mediunidade*, cap. 3)
 
-A pedagogia do livro inteiro está aí: a tipologia das mediunidades é inferida das fichas psicoscópicas observadas pelos discípulos.
+Nos capítulos seguintes, os casos são examinados sem o psicoscópio, pela observação direta e pelas explicações de Áulus.
 
 ## Páginas relacionadas
 

@@ -92,7 +92,7 @@ Argumento central: matéria, força e inteligência são três aspectos de uma s
 
 Toda a criação é solidária — cada alma é "centelha emanada do foco eterno". A prece não é recitação monótona, mas comunhão real da alma com Deus e os Espíritos: tem poder dinâmico e magnético, atrai os protetores e afasta influências trevosas. Denis argumenta que sem a ideia de Deus e a elevação moral, o Espiritismo experimental se torna estéril ou perigoso — "a porta aberta a todas as armadilhas do invisível" (cap. VII).
 
-Destaque para o cap. IV ("As Harmonias do Espaço"): Denis usa a lei de Bode e os estudos de Azbel (*Harmonia dos Mundos*) para sustentar que as distâncias planetárias obedecem a relações harmônicas — o sistema solar como uma "harpa cósmica". A "música das esferas" de Pitágoras, intuída pelos grandes compositores (Bach, Beethoven, Mozart), seria realidade vibratória. Ver [[wiki/conceitos/harmonia-das-esferas]].
+Destaque para o cap. IV ("As Harmonias do Espaço"): Denis usa a lei de Bode e os estudos de Azbel (*Harmonia dos Mundos*) para sustentar que as distâncias planetárias obedecem a relações harmônicas — o sistema solar como "uma imensa harpa cujos planetas representam as cordas". A "música das esferas" de Pitágoras, intuída pelos grandes compositores (Bach, Beethoven, Mozart), seria realidade vibratória. Ver [[wiki/conceitos/harmonia-das-esferas]].
 
 ### Segunda Parte — O Livro da Natureza (caps. X–XIV)
 

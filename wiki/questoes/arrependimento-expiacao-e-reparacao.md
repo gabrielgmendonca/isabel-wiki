@@ -26,7 +26,7 @@ Kardec sublinha que a reparação é **a verdadeira lei de reabilitação moral,
 
 > "A necessidade da reparação é um princípio de rigorosa justiça que se pode considerar como a verdadeira lei de reabilitação moral dos Espíritos. É uma doutrina que nenhuma religião proclamou ainda." (C&I, 1ª parte, cap. VII, item 17, nota)
 
-Refuta-se assim a ideia de que o arrependimento sozinho — algumas palavras e algumas fórmulas — bastaria para absolver o culpado. A analogia é humana: ninguém se satisfaria com um devedor que, tendo arruinado outrem por abuso de confiança, se limitasse a "lamentar infinitamente" sem restituir o que tomou. A justiça de Deus não pode ser inferior à dos homens (C&I, 1ª parte, cap. VII, item 17, nota).
+Refuta-se assim a ideia de que o arrependimento sozinho — algumas palavras e algumas fórmulas — bastaria para absolver o culpado. A analogia é humana: ninguém se satisfaria com um devedor que, tendo arruinado outrem por abuso de confiança, se limitasse a lamentar sem restituir o que tomou. A justiça de Deus não pode ser inferior à dos homens (C&I, 1ª parte, cap. VII, item 17, nota).
 
 ## Análise
 

@@ -13,7 +13,7 @@ status: ativo
 - **Nome:** Emanuel Swedenborg (1688–1772), nascido Emanuel Swedberg, enobrecido pela rainha Ulrica em 1719
 - **Origem:** Estocolmo, Suécia. Filho de Jesper Swedberg, bispo de Skara
 - **Carreira:** cientista e funcionário público — destacou-se em Mecânica, Física e Metalurgia. Assessor da Escola de Metalurgia de Estocolmo (nomeação de Carlos XII, 1716). Participou da Dieta sueca em 1761
-- **Ruptura mística:** em 1743, aos 55 anos, teve em Londres a primeira "revelação" — uma visão de Cristo que, segundo seu relato, o consagrou a explicar "aos homens o sentido interior e espiritual da Sagrada Escritura". Pediu demissão e dedicou o restante da vida (29 anos) ao apostolado da **Nova Jerusalém**
+- **Ruptura mística:** em 1743, aos 55 anos, teve em Londres a primeira "revelação" (a pergunta inicial da evocação, no mesmo número da *Revista*, diz 1745) — a visão de um ser que se dizia "Deus, o Senhor, Criador e Redentor" e o escolhia para explicar "aos homens o sentido interior e espiritual da Sagrada Escritura". Pediu demissão e dedicou o restante da vida (29 anos) ao apostolado da **Nova Jerusalém**
 - **Obras principais:** *Arcana Coelestia* (8 volumes), *De Caelo et Inferno* (1758), *Vera Christiana Religio* (1771)
 - **Repercussão:** após a morte, surgiram igrejas swedenborgianas (a *New Church*) e a doutrina influenciou martinistas, teósofos e parte do romantismo alemão e francês
 
@@ -36,14 +36,14 @@ A função doutrinária é tripla:
 
 Swedenborg sustentava que **o mundo espiritual e o mundo natural são unidos por correspondências**: a Terra corresponde ao homem; alimentos sólidos a "bens", líquidos a "verdades"; o ouro corresponde ao bem celeste; a prata, à verdade espiritual; o bronze, ao bem natural; árvores e arbustos a tipos de conhecimento; etc.
 
-Kardec considera o sistema arbitrário e desnecessário, e o próprio Swedenborg evocado o repudia em palavra:
+Kardec observa que é difícil apreender o que Swedenborg entende por correspondência, e o próprio Swedenborg, evocado, a repudia:
 
 > *"— O fundamento da vossa doutrina repousa sobre as correspondências. Ainda acreditais nessas relações que descobríeis entre cada coisa do mundo material e cada coisa do mundo moral?  
 > — Não. É uma ficção."* (RE, nov/1859)
 
 ### 2. Penas eternas e três céus / três infernos
 
-Doutrina central da Igreja da Nova Jerusalém: o destino post-mortem é fixo e **definitivo**, distribuído em três céus (sob ordens diferentes de anjos) ou três infernos (sob ordens diferentes de demônios). *"Os santos se dirigem de boa vontade para um dos três céus e os pecadores para um dos três infernos, de onde jamais sairão."*
+Doutrina central da Igreja da Nova Jerusalém: o destino post-mortem é fixo e **definitivo**, distribuído em três céus  ou três infernos . *"Os santos se dirigem de boa vontade para um dos três céus e os pecadores para um dos três infernos, de onde jamais sairão."*
 
 Kardec julga: *"Esta doutrina desesperadora anula a misericórdia de Deus, porque lhe recusa o poder de perdoar os pecadores surpreendidos por morte violenta ou acidental."* O próprio Swedenborg evocado se retrata:
 
@@ -51,7 +51,7 @@ Kardec julga: *"Esta doutrina desesperadora anula a misericórdia de Deus, porqu
 
 ### 3. Falsa identificação do Espírito comunicante como Deus
 
-Em 1743, em Londres, Swedenborg viu durante o jantar uma figura que disse: *"Eu sou Deus, o Senhor, Criador e Redentor. Escolhi-te para explicar aos homens o sentido interior e espiritual da Sagrada Escritura."* Swedenborg aceitou. Kardec adverte: *"A qualidade que a si mesmo se atribuiu o Espírito que a ele se manifestou bastaria para o pôr em guarda, sobretudo considerando a trivialidade de sua apresentação."*
+Em 1743, em Londres, quando jantava, Swedenborg viu a figura de um homem que lhe disse: *"Não comas tanto!"* Na noite seguinte, a mesma figura voltou e declarou: *"Eu sou Deus, o Senhor, Criador e Redentor. Escolhi-te para explicar aos homens o sentido interior e espiritual da Sagrada Escritura."* Swedenborg aceitou. Kardec adverte: *"A qualidade que a si mesmo se atribuiu o Espírito que a ele se manifestou bastaria para o pôr em guarda, sobretudo considerando a trivialidade de sua apresentação."*
 
 O próprio Swedenborg evocado confirma o erro:
 
@@ -60,7 +60,7 @@ O próprio Swedenborg evocado confirma o erro:
 > — Por que tomou ele o nome de Deus?  
 > — Para ser melhor obedecido."* (RE, nov/1859)
 
-A lição metodológica é decisiva para a codificação: **Espíritos que se anunciam com nomes muito elevados (Deus, Cristo, Maria) devem ser submetidos ao controle severo da razão, não acolhidos pela autoridade do nome**. O LM (1861) desenvolve o mesmo cuidado: qualquer ofensa à lógica denuncia o Espírito, "seja qual for o nome com que se ostente" (LM, 2ª parte, cap. XXIV, item 267, 5º).
+A lição metodológica é decisiva para a codificação: **Espíritos que se anunciam com nomes muito elevados devem ser submetidos ao controle severo da razão, não acolhidos pela autoridade do nome**. O LM (1861) desenvolve o mesmo cuidado: qualquer ofensa à lógica denuncia o Espírito, "seja qual for o nome com que se ostente" (LM, 2ª parte, cap. XXIV, item 267, 5º).
 
 ## Reconhecimento de Kardec
 
@@ -101,6 +101,6 @@ Não há obras de Swedenborg psicografadas após sua morte registradas na *Revis
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, nov/1859, "Swedenborg" e "Comunicação de Swedenborg prometida na sessão de 16 de setembro". Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
+- KARDEC, Allan. *Revista Espírita*, nov/1859, "Swedenborg" e "Comunicação de Swedenborg prometida na sessão de 16 de setembro". Edição local: [[raw/kardec/revista-espirita/1859/11-novembro|raw/kardec/revista-espirita/1859/]].
 - SWEDENBORG, Emanuel. *De Caelo et Inferno* (1758) — referência da doutrina dos três céus / três infernos criticada por Kardec.
 - PEREIRA, Yvonne do Amaral ([[wiki/personalidades/yvonne-pereira|Frederico Francisco]]). *À Luz do Consolador*. Rio de Janeiro: FEB, 1997 (*Emmanuel Swedenborg*). Ver [[wiki/obras/a-luz-do-consolador]].

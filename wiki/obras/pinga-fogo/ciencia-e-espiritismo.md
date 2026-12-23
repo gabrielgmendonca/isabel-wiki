@@ -28,7 +28,7 @@ Chico diz que Emmanuel e André Luiz consideram essas pesquisas muito importante
 
 **Nas obras de Chico Xavier.** Emmanuel apresenta a reencarnação como a chave do sentido das desigualdades: "A desigualdade social é o mais elevado testemunho da verdade da reencarnação, mediante a qual cada Espírito tem sua posição definida de regeneração e resgate." (Emmanuel / Chico Xavier, [[wiki/obras/o-consolador|*O Consolador*]], sem numeração no raw).
 
-**No Pentateuco.** Kardec liga a reencarnação à expiação e à prova: cada um é punido naquilo por onde pecou e o Espírito escolhe as provas que o adiantam (LE, q. 399). O fato, para Kardec, nunca está separado da lei moral. O "princípio kármico" de Chico é sinônimo da lei de causa e efeito: a mesma retribuição segundo as obras. Ver [[wiki/conceitos/reencarnacao]].
+**No Pentateuco.** Kardec liga a reencarnação à expiação e à prova: cada um é punido naquilo por onde pecou e o Espírito escolhe as provas que o adiantam (LE, q. 399). O fato, para Kardec, nunca está separado da lei moral. Os "princípios kármicos" de que Chico fala são sinônimo da lei de causa e efeito: a mesma retribuição segundo as obras. Ver [[wiki/conceitos/reencarnacao]].
 
 ### O encarnante "anestesiado" e a psicanálise
 
@@ -142,7 +142,7 @@ Chico diz ter estudado o tema com Emmanuel, André Luiz e outros benfeitores. At
 
 ![Pinga-Fogo I, 1:26:02](https://www.youtube.com/watch?v=v5waIS1qedA&t=5162s)
 
-Chico responde "por Emmanuel", que está presente: compara as viagens à Lua com Colombo, cuja empresa parecia despesa inútil, e imagina na Lua "cidades de vidro" com bases científicas, que poderão levar a contato com outras comunidades da galáxia. Conclui que o período bélico deve cessar porque "fazemos parte de uma família universal, que não somos o único mundo criado por Deus", e cita Jesus: "Há muitas moradas na casa de meu Pai" (1:28:55). A condição repetida é a paz.
+Chico responde transmitindo o que diz Emmanuel, "que está presente": compara as viagens à Lua com Colombo, cuja empresa parecia despesa inútil, e imagina na Lua "cidades de vidro" para cientistas, que poderão levar a contato com outras comunidades da galáxia. Conclui que o período bélico deve cessar porque "fazemos parte de uma família universal, que não somos o único mundo criado por Deus", e cita Jesus: "Há muitas moradas na casa de meu Pai" (1:28:55). A condição repetida é a paz.
 
 **Nas obras de Chico Xavier.** Emmanuel: "a Terra é um apartamento muito singelo dentro do edifício universal" (Emmanuel / Chico Xavier, *O Consolador*, sem numeração no raw).
 

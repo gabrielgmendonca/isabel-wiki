@@ -14,7 +14,7 @@ Pertencente à classe média, de riqueza modesta e boa educação, destinado à 
 
 ## Situação no mundo espiritual
 
-Revelou que na existência anterior já ficara cego aos trinta anos, devido a excessos que arruinaram sua saúde. Em vez de reconhecer sua responsabilidade, blasfemou contra Deus, tornou-se insuportável e acabou por suicidar-se (C&I, 2ª parte, cap. VIII, "Joseph Maitre"). Após a morte, permaneceu como Espírito cego — "debatendo-se no vazio" — até que, esgotado, implorou compaixão divina. A luz se fez gradualmente conforme orava. Aceitou então nova encarnação com prova ainda mais rude (cegueira e surdez), prometendo não falhar novamente. Desta vez, suportou tudo com resignação e fé.
+Revelou que na existência anterior já ficara cego aos trinta anos, devido a excessos que arruinaram sua saúde. Em vez de reconhecer sua responsabilidade, blasfemou contra Deus, tornou-se insuportável e acabou por suicidar-se (C&I, 2ª parte, cap. VIII, "Joseph Maitre"). Após a morte, permaneceu como Espírito cego — "eu me debatia no vazio" — até que, esgotado, implorou compaixão divina. A luz se fez gradualmente conforme orava. Aceitou então nova encarnação com prova ainda mais rude (cegueira e surdez), prometendo não falhar novamente. Desta vez, suportou tudo com resignação e fé.
 
 ## Lições principais
 

@@ -76,6 +76,6 @@ Não há. Conceito original da própria codificação (laboratório da *Revista*
 
 - KARDEC, Allan. *O Livro dos Médiuns*, 2ª parte, cap. VII, item 125. Edição: [[raw/kardec/pentateuco/livro-dos-mediuns]].
 - KARDEC, Allan. *A Gênese*, cap. XIV, item 36; cap. XV, itens 64–67. Edição: [[raw/kardec/pentateuco/genese]].
-- KARDEC, Allan. *Revista Espírita*, fev/1859, "Os agêneres". Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
+- KARDEC, Allan. *Revista Espírita*, fev/1859, "Os agêneres". Edição local: [[raw/kardec/revista-espirita/1859/02-fevereiro|raw/kardec/revista-espirita/1859/]].
 - KARDEC, Allan. *Revista Espírita*, jan/1859, "O duende de Bayonne" (caso empírico precursor da formulação).
 - KARDEC, Allan. *Revista Espírita*, fev/1859, "Meu amigo Hermann" (refutação da hipótese de dupla animação carnal — fronteira do conceito).

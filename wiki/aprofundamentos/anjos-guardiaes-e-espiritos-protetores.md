@@ -68,7 +68,7 @@ A imagem da paternidade percorre todo o bloco (reaparece em q. 502, 503 e no ESE
 > "O Espírito protetor liga-se ao indivíduo desde o seu nascimento?"
 > "Desde o nascimento até a morte, e muitas vezes o acompanha na vida espírita, depois da morte, e mesmo através de muitas existências corpóreas, que mais não são do que fases curtíssimas da vida do Espírito." (LE, q. 492.)
 
-O vínculo transcende a existência atual: uma vida é apenas uma "fase curtíssima" na relação. É o mesmo horizonte multiencarnatório que sustenta os laços de família em LE q. 204–205.
+O vínculo transcende a existência atual: uma vida é apenas uma das "fases curtíssimas da vida do Espírito" (LE, q. 492). É o mesmo horizonte multiencarnatório que sustenta os laços de família em LE q. 204–205.
 
 ---
 

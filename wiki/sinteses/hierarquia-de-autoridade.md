@@ -247,7 +247,7 @@ Um autor ou Espírito comunicante entra neste nível quando:
 - **André Luiz** — autor espiritual da série aberta por *Nosso Lar* (1944), pela mediunidade de Chico Xavier (algumas obras com Waldo Vieira). Ver [[wiki/personalidades/andre-luiz]].
 - **Joanna de Ângelis** — autora espiritual da série psicológica recebida por Divaldo Franco. Ver [[wiki/personalidades/joanna-de-angelis]].
 - **Bezerra de Menezes** (1831–1900) — médico e dirigente da FEB; depois da desencarnação, comunicante por vários médiuns. Ver [[wiki/personalidades/bezerra-de-menezes]].
-- **Yvonne Pereira** (1906–1984) — médium de [[wiki/obras/memorias-de-um-suicida|*Memórias de um Suicida*]]. Ver [[wiki/personalidades/yvonne-pereira]].
+- **Yvonne Pereira** (1900 ou 1906–1984) — médium de [[wiki/obras/memorias-de-um-suicida|*Memórias de um Suicida*]]. Ver [[wiki/personalidades/yvonne-pereira]].
 - **Martins Peralva** — didata do estudo em grupo (*Estudando a Mediunidade*, *Estudando o Evangelho*) e sistematizador da obra de Emmanuel. Ver [[wiki/personalidades/martins-peralva]].
 - **Gabriel Delanne**, **Cairbar Schutel** e **Eurípedes Barsanulfo** — e outros alinhados à codificação.
 

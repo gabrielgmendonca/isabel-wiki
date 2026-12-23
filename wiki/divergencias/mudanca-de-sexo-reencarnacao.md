@@ -148,7 +148,7 @@ A nota não restringe a dignidade dos homossexuais — nem sugere que a liberta�
 
 ### Análise — extensão pastoral, não nova divergência
 
-A passagem **não contradiz** Kardec; ao contrário, opera no quadro de LE q. 200–202 (sexo é atributo do organismo, não do Espírito) e o aplica pastoralmente. Mais importante: **inverte explicitamente a leitura estigmatizante de Léon Denis**, sem citá-lo nominalmente. Onde Denis fala em "viragos", "extraviados", "nada têm de estético nem de sedutor", André Luiz fala em Espíritos que "reencarnam em condições inversivas", "mesma dignidade humana", "cessar perseguição".
+A passagem **não contradiz** Kardec; ao contrário, opera no quadro de LE q. 200–202 (sexo é atributo do organismo, não do Espírito) e o aplica pastoralmente. Mais importante: **inverte explicitamente a leitura estigmatizante de Léon Denis**, sem citá-lo nominalmente. Onde Denis fala em "viragos", "extraviados", "nada têm de estético nem de sedutor", André Luiz fala em Espíritos que "reencarnam em condições inversivas", tratados "no mesmo nível de dignidade humana", e denuncia "a perseguição e a crueldade" que sofrem.
 
 A relação com a extensão posterior de Emmanuel (*Vida e Sexo*, 1970) é de **continuidade doutrinária**: Emmanuel desenvolve o quadro com vocabulário de bissexualidade adquirida ao longo de milênios, André Luiz já o havia formulado em chave reencarnatória ("lides expiatórias" ou "tarefas específicas"). Os dois textos operam o mesmo movimento: dignificação na herança de Kardec, sem cair no estigma deniseano.
 
@@ -166,7 +166,7 @@ Onde Denis classifica como "anormais", "viragos" e "extraviados" os homens e mul
 
 > "A coletividade humana aprenderá, gradativamente, a compreender que os conceitos de normalidade e de anormalidade deixam a desejar quando se trate simplesmente de sinais morfológicos, para se erguerem como agentes mais elevados de definição da dignidade humana." — e, antes, "O mundo vê, na atualidade, em todos os países, extensas comunidades de irmãos em experiência dessa espécie, somando milhões de homens e mulheres, solicitando atenção e respeito, em pé de igualdade ao respeito e à atenção devidos às criaturas heterossexuais." (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21)
 
-Note-se a inversão completa do vocabulário: Denis fala em "viragos", "efeminados extraviados", "nada têm de estético nem de sedutor"; Emmanuel fala em "irmãos em experiência", "atenção e respeito em pé de igualdade", "dignidade humana". A explicação doutrinária parte da **bissexualidade adquirida** ao longo de milênios em sexos alternados — coerente com LE q. 200–202.
+Note-se a inversão completa do vocabulário: Denis fala em "viragos", "homens efeminados", "extraviados", "nada têm de estético nem de sedutor"; Emmanuel fala em "irmãos em experiência", "atenção e respeito em pé de igualdade", "dignidade humana". A explicação doutrinária parte da **bissexualidade adquirida** ao longo de milênios em sexos alternados — coerente com LE q. 200–202.
 
 ### Camada nova: escolha cármica do sexo
 

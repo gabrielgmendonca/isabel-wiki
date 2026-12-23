@@ -10,9 +10,9 @@ status: rascunho
 
 ## Pergunta motivadora
 
-Como a Doutrina Espírita interpreta um caso de **obsessão coletiva** observado por médicos oficiais e classificado pela patologia médica como "epidemia demoníaca"? E que **remédio** pode ser eficaz quando o sujeito é uma comunidade inteira, e não um indivíduo isolado?
+Como a Doutrina Espírita interpreta um caso de **obsessão coletiva** observado por médicos oficiais e classificado pela medicina como "hístero-demonomania"? E que **remédio** pode ser eficaz quando o sujeito é uma comunidade inteira, e não um indivíduo isolado?
 
-A pergunta ganha urgência prática em 1862. Em **Morzine**, comuna da Alta Saboia (região de Thonon), a partir de 1857 e durante mais de uma década, dezenas de meninas e mulheres adultas apresentaram crises convulsivas, comportamentos compulsivos, fala em línguas desconhecidas, repulsa a objetos sagrados — quadro classificado pelos médicos do governo francês como *"epidemia demoníaca"* ou *"demonomania"*. O caso foi acompanhado pelo Dr. Caille (encarregado pelo Ministério) e pelo Sr. Constant (inspetor das casas de alienados); duas senhoras de Morzine estavam em tratamento no hospital local.
+A pergunta ganha urgência prática em 1862. Em **Morzine**, comuna da Alta Saboia (região de Thonon), a partir de 1857 e durante mais de uma década, dezenas de meninas e mulheres adultas apresentaram crises convulsivas, comportamentos compulsivos, fala em línguas desconhecidas, repulsa a objetos sagrados — quadro classificado pelo Sr. Constant, inspetor das casas de alienados, como *"hístero-demonomania"* (RE, abr/1863) e chamado *"epidemia demoníaca"* na *Revista* (abr/1862; ago/1864). O caso foi acompanhado pelo Dr. Caille (encarregado pelo Ministério) e pelo Sr. Constant (inspetor das casas de alienados); duas senhoras de Morzine estavam em tratamento no hospital de Annecy (RE, abr/1862).
 
 Kardec **visita Morzine in loco** durante a terceira viagem doutrinária (set–out/1862) e escreve, no fascículo de dezembro, o artigo programático "**Estudo sobre os possessos de Morzine — Causas da obsessão e meios de combate**", que se torna **o texto-síntese da doutrina espírita sobre obsessão coletiva**.
 

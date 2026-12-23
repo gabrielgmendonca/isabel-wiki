@@ -88,7 +88,7 @@ Hammed trabalha **21 "dores da alma"**, cada uma ancorada em uma ou duas questõ
 
 [[wiki/obras/autodescobrimento]] (Joanna de Ângelis / Divaldo, LEAL, 1995) enquadra um subconjunto contíguo dessas dores sob o título **"Conteúdos perturbadores"** (cap. 10): raiva, ressentimento, lamentação, perda pela morte, amargura. Onde Hammed cataloga 21 dores em chave moral-psicológica, Joanna trata cinco delas em chave terapêutica — com prescrições específicas para cada uma:
 
-- **Raiva** como reação normal a ser canalizada, não reprimida (Rolfismo, descarga em trabalho físico, "elucidação até diluir" diante de espelho); o "perdão das ofensas" de Jesus reinterpretado como esquecimento — "diluição na água lustral do amor", não repressão.
+- **Raiva** como reação normal a ser canalizada, não reprimida (Rolfismo, descarga em trabalho físico, projetar a imagem do ofensor num espelho, "elucidando a raiva até diluí-la"); o "perdão das ofensas" de Jesus reinterpretado como esquecimento — "diluição na água lustral do amor", não repressão.
 - **Ressentimento** como raiva não extravasada que se converte em "verdugo" interior, somatizando tumores e distonias — superável pelo autoamor, segurança pessoal e reciclagem do subconsciente.
 - **Lamentação** como hábito alienante apoiado na "preguiça física e mental" — combatido pelo "vício do otimismo".
 - **Perda pela morte** como dor justa que se torna patologia quando vira desespero ou autopunição; recursos: lágrimas, recordações, repartição dos haveres, oração.

@@ -60,7 +60,7 @@ A Série se divide em quatro momentos:
 | 1 | [[wiki/obras/jesus-e-atualidade\|Jesus e Atualidade]] | 1989 | Manifesto: Jesus-psicoterapeuta antecipa Maslow/Assagioli/Grof/Klein |
 | 2 | [[wiki/obras/o-homem-integral\|O Homem Integral]] | 1990 | Modelo Organizador Biológico (cap. 38); Jesus como biótipo do Homem Integral |
 | 3 | [[wiki/obras/plenitude\|Plenitude]] | 1991 | Sofrimento como "doença da alma"; diálogo Buda–Jesus–Kardec |
-| 4 | [[wiki/obras/momentos-de-saude-e-consciencia\|Momentos de Saúde e Consciência]] | 1992 | Saúde como conquista interior; consciência como "força não-intelectual" |
+| 4 | [[wiki/obras/momentos-de-saude-e-consciencia\|Momentos de Saúde e Consciência]] | 1992 | Saúde como conquista interior; consciência que "não é de natureza intelectual" |
 | 5 | [[wiki/obras/o-ser-consciente\|O Ser Consciente]] | 1993 | Quarta Força: ego × self, mecanismos de fuga, gigantes da alma |
 | 6 | [[wiki/obras/autodescobrimento\|Autodescobrimento]] | 1995 | Manual prático: inconsciente sagrado, sicários da alma, três olhos de Boaventura |
 | 7 | [[wiki/obras/desperte-e-seja-feliz\|Desperte e Seja Feliz]] | 1996 | Registro homilético; tríade autorrealização (amor-perdão-serviço); tipologia da dor |
@@ -98,13 +98,13 @@ O vol. 16 (*Psicologia da Gratidão*) cunha a formulação cristológica mais di
 
 A ponte interdisciplinar é a contribuição estrutural da Série. Sua arquitetura, declarada com clareza no prefácio do vol. 15, opera por **equivalência funcional** — não identidade ontológica:
 
-> Self ≈ "princípio inteligente" de Kardec (LE q. 540, citada em nota da autora espiritual no vol. 15 cap. 10).
+> Self ≈ "princípio inteligente" de Kardec (LE q. 23; vol. 15, caps. 1 e 10).
 
 A correspondência operacional, em forma sinótica:
 
 | Vocabulário Kardec / Doutrina Espírita | Vocabulário Jung / Quarta Força | Equivalência funcional (não identidade) |
 |----------------------------------------|--------------------------------|----------------------------------------|
-| Princípio inteligente (LE q. 79; a autora cita a q. 540) | Self (Jung) | Centro organizador permanente do ser |
+| Princípio inteligente (LE q. 23 e 79) | Self (Jung) | Centro organizador permanente do ser |
 | Espírito encarnado em prova | Ego (Jung) | Instância que opera no plano consciente |
 | Perispírito (LE q. 93, q. 135) | Inconsciente individual (registros) | Substrato dos arquivos psíquicos da personalidade |
 | Heranças reencarnatórias e paixões inferiores | Sombra individual e coletiva (Jung) | Conteúdos rejeitados ou ainda não integrados |
@@ -137,7 +137,7 @@ Casos catalogados ao longo da Série:
 
 - **Transtorno obsessivo-compulsivo (TOC)** — [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]] e Lady Macbeth como exemplos de culpa; nos pacientes em geral, também a cobrança espiritual das antigas vítimas (vol. 12 cap. 6).
 - **Fobias** — claustrofobia relida como reminiscência de morte aparente; agorafobia como medo de multidões pretéritas (vol. 8 cap. 7; vol. 13 cap. 17). Ver [[wiki/conceitos/medo]].
-- **Complexos de Édipo e Eletra** — relidos como vínculos pretéritos a desligar: mãe-filho que foram marido-esposa "naufragados desastradamente" em encarnação anterior (vol. 8 cap. 2; convergente com "vinculação"/"desvinculação" de Emmanuel em [[wiki/obras/vida-e-sexo]] caps. 14-15).
+- **Complexos de Édipo e Eletra** — relidos como vínculos pretéritos a desligar: mãe-filho que foram marido e mulher e "naufragaram desastradamente" em encarnação anterior (vol. 8 cap. 2; convergente com "vinculação"/"desvinculação" de Emmanuel em [[wiki/obras/vida-e-sexo]] caps. 14-15).
 - **Dependências químicas** — drogadição, tabagismo, alcoolismo lidos como vampirização energética por desencarnados que perderam o substrato fisiológico do vício (vol. 13 caps. 12-14); dipsomania como "fruto de reencarnações compulsórias" (vol. 10 cap. 3).
 - **Esquizofrenia, sociopatias, somatoformes, terrorismo** — sintomas de [[wiki/conceitos/vazio-existencial|vazio existencial]] e/ou interferência obsessiva (vol. 12 caps. 6-8).
 - **Síndrome de pânico** — distúrbio em que Joanna defende explicitamente o uso conjugado de psicofármacos e transformação moral (vol. 6 cap. 9), antecipando em registro clínico o que outros volumes farão para depressão e ansiedade.
@@ -159,7 +159,7 @@ Catálogo das contribuições que **não estão** em Kardec nem disponíveis na 
 
 - **Inversão pedagógica do mandamento de Jesus** — Si → próximo → Deus (vols. 9 cap. 63, 12 e 13 cap. 19), declarada explicitamente como recurso metodológico ("para fins metodológicos, invertemos a ordem"), sem reescritura da ordem canônica de ESE caps. XI–XII. Joanna situa essa inversão como acomodação prática à dificuldade de conceber o Absoluto, não como reordenação doutrinária.
 
-- **Self assexuado integrando anima/animus** na individuação (vol. 14 cap. 4 — capítulo dedicado à questão de gênero, com datas-marco históricas do feminismo: tecelãs de Nova Iorque 8/mar/1857, Clara Zelkin 1910, Marcha Mundial 2000). Reconhecimento explícito do homossexualismo como não-patológico (vol. 14 cap. 8, referência à OMS), com explicação reencarnatória via prevalência alternada anima/animus *"sem nenhum caráter de natureza cármica, punitiva"*.
+- **Self assexuado integrando anima/animus** na individuação (vol. 14 cap. 4 — capítulo dedicado à questão de gênero, com datas-marco históricas do feminismo: tecelãs de Nova Iorque 8/mar/1857 — episódio que os historiadores não confirmam —, Clara Zetkin 1910, Marcha Mundial 2000). Reconhecimento explícito do homossexualismo como não-patológico (vol. 14 cap. 8, referência à OMS), com explicação reencarnatória via prevalência alternada anima/animus *"sem nenhum caráter de natureza cármica, punitiva"*.
 
 - **Inteligência tripartida QI/QE/QS** — tratamento explícito da Inteligência Espiritual, com ancoragem neurofisiológica em "ponto-luz" detectado por pósitrons nos lobos temporais (vol. 12 cap. 2), depois de retomar, na esteira de Goleman (1995), a inteligência emocional (vol. 8 cap. 11.1).
 

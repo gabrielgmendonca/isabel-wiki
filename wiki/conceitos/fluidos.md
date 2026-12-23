@@ -63,7 +63,7 @@ O remédio está na qualidade do pensamento: "como as suas qualidades guardam re
 
 ### Preparação direta na *Revista Espírita* — 1866
 
-O cap. XIV de [[wiki/obras/genese|Gênese]] (1868) tem como **texto-matriz** o tratado "Introdução ao estudo dos fluidos espirituais", publicado em [[wiki/obras/revista-espirita-1866|RE mar/1866]]. Esse artigo de 10 seções romanas é o estudo cosmológico fundacional da metafísica espírita. Pontos centrais que entram em Gênese:
+O cap. XIV de [[wiki/obras/genese|Gênese]] (1868) retoma, com texto quase todo novo, o tema do tratado "Introdução ao estudo dos fluidos espirituais", publicado em [[wiki/obras/revista-espirita-1866|RE mar/1866]]. Esse artigo de 10 seções romanas é o estudo cosmológico fundacional da metafísica espírita. Pontos centrais que entram em Gênese:
 
 - **Unidade da matéria** (II) — química como prova da combinatória de elementos simples; impotência humana de reconstituir o vivo.
 - **Tese do fluido cósmico universal** (III) — todos os corpos reputados simples são modificações de um único princípio: *"os corpos reputados simples não passam de modificações, de transformações de um elemento único, princípio universal designado sob os nomes de éter, fluido cósmico ou fluido universal"*; calórico, luz, eletricidade, magnetismo são variantes desse fluido único.
@@ -95,7 +95,7 @@ A teoria dos fluidos fundamenta a compreensão espírita de: passe magnético, o
 - [[wiki/obras/livro-dos-mediuns]] — 2ª parte, cap. IV (itens 74–99)
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XXVII, item 9; cap. XXVIII, itens 80, 83
 - [[wiki/obras/genese]] — cap. XIV
-- [[wiki/obras/revista-espirita-1866]] — "Introdução ao estudo dos fluidos espirituais" (RE mar/1866), texto-matriz de Gênese cap. XIV
+- [[wiki/obras/revista-espirita-1866]] — "Introdução ao estudo dos fluidos espirituais" (RE mar/1866), antecipa o tema de Gênese cap. XIV
 
 ## Fontes
 

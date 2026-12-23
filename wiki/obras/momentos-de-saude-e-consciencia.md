@@ -49,7 +49,7 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 
 **Eixo I — Decisão e liberdade (caps. 1-3)**
 - **1. Decisão de ser feliz.** Felicidade como escolha; galeria moral (Buda, Maomé, Gandhi, Jesus) como casos de fidelidade à própria meta.
-- **2. Liberdade de escolha.** A vida apresenta-se como série de opções; a queixa e a "chantagem afetiva" são preferências infelices, não destino.
+- **2. Liberdade de escolha.** A vida apresenta-se como série de opções; a queixa e a chantagem dos afetos são preferências infelices, não destino.
 - **3. Fenômenos renovadores.** A vida é incessante mecanismo de transformações; a Lei de Renovação propele a modificação dos dias porvindouros mediante a conduta presente.
 
 **Eixo II — Saúde integral e seus eixos (caps. 4-7)**
@@ -130,7 +130,7 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 ## Conceitos tratados
 
 - [[wiki/conceitos/autoconhecimento]] — programa terapêutico de [[wiki/obras/livro-dos-espiritos|LE]] q. 919 ("Conhece-te a ti mesmo"), eixo da Parte 2.
-- [[wiki/conceitos/psicologia-transpessoal]] — Quarta Força mencionada explicitamente no prefácio da Parte 1, junto com Transacional, Criativa e Psicossomática.
+- [[wiki/conceitos/psicologia-transpessoal]] — citada no prefácio da Parte 1 ao lado das psicologias Transacional e Criativa.
 - [[wiki/conceitos/jesus-psicoterapeuta]] — eixo doutrinário do prefácio da Parte 1 (Jesus como "psicoterapeuta incomum" que propôs o auto-exame).
 - [[wiki/conceitos/caridade]] — "terapia para a paz" e "modelo de aplicação correta para o amor".
 - [[wiki/conceitos/prece]] — recurso clínico e comunhão habitual (Parte 1 cap. 13).

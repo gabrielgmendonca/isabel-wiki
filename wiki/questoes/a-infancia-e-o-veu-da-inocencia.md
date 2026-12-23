@@ -65,7 +65,7 @@ Um corolário importante vem da q. 382: o Espírito encarnado **não sofre** com
 Para o estudante e para a palestra, a q. 385 oferece três deslocamentos de leitura:
 
 1. **A inocência da criança não é prova de pureza, mas de misericórdia.** Não há ingenuidade doutrinária sobre a "bondade natural" do recém-nascido — há reconhecimento de um véu providencial. Isso protege contra dois erros: idealizar a criança e desresponsabilizar a educação.
-2. **O afeto que sentimos pelas crianças tem causa espiritual, não apenas biológica.** "Donde nasce o meigo afeto [...] mesmo [n]os estranhos?" A resposta o ancora no desígnio divino de garantir o cuidado que a fraqueza exige.
+2. **O afeto que sentimos pelas crianças tem causa espiritual, não apenas biológica.** "Donde nasce o meigo afeto, a terna benevolência que mesmo os estranhos sentem por uma criança?" A resposta o ancora no desígnio divino de garantir o cuidado que a fraqueza exige.
 3. **Educar é missão de prestação de contas.** A janela da infância é curta — "quinze ou vinte anos" — e é nela que "se lhes pode reformar os caracteres". Negligenciá-la é desperdiçar o tempo providencial da maleabilidade.
 
 ## Conceitos relacionados

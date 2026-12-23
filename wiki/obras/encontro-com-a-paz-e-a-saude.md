@@ -42,7 +42,7 @@ Diagnóstico contemporâneo da **sociedade enferma**: violência, crise de valor
 
 ### 2 — Crises e turbulências
 
-*Crises existenciais · Crises sociais · Crises gerais.* Etimologia operacional: *kri/kir* (sânscrito = "depurar, purificar", origem de *crisol*) + *krísis* (grego = "mudança"). Reformulação positiva da **crise como descontinuidade depuradora** ("crisol psicológico"). Diagnóstico das massas e das massas hipnotizadas por líderes inescrupulosos; análise da Revolução Francesa (1789) e da Revolução Bolchevista (1917) como crises sociais que prefiguram as crises gerais contemporâneas. Predominância do ego sobre o [[wiki/conceitos/individuacao|Self]] como matriz comum. **Âncoras**: LE q. 744 (objetivo da guerra) + Mt 10:34.
+*Crises existenciais · Crises sociais · Crises gerais.* Etimologia operacional: *kri/kir* (sânscrito = "desembaraçar ou purificar", origem de *crisol*) + *krísis* (grego = "mudança"). Reformulação positiva da **crise como descontinuidade depuradora** ("crisol psicológico"). Diagnóstico das massas e das massas hipnotizadas por líderes inescrupulosos; análise da Revolução Francesa (1789) e da Revolução Bolchevista (1917) como crises sociais que prefiguram as crises gerais contemporâneas. Predominância do ego sobre o [[wiki/conceitos/individuacao|Self]] como matriz comum. **Âncoras**: LE q. 744 (objetivo da guerra) + Mt 10:34.
 
 ### 3 — Autodesamor
 
@@ -62,6 +62,9 @@ Diagnóstico contemporâneo da **sociedade enferma**: violência, crise de valor
 - **8 de março de 1910** — Clara Zelkin, na II Conferência Internacional das Mulheres na Dinamarca, elegeu o Dia Internacional da Mulher.
 - **1932** — data que a obra dá para as mulheres que, na América do Norte, "candidataram-se a votar e a serem votadas" (nos Estados Unidos, o voto feminino em âmbito nacional é de 1920).
 - **2000** — Marcha Mundial das Mulheres mobilizando 161 países.
+
+> [!note] As duas datas de 8 de março, segundo os historiadores
+> O episódio de 1857 é o que a obra narra, mas as historiadoras Liliane Kandel e Françoise Picq não encontraram registro dele na imprensa americana da época; a história circula desde 1955. E a conferência de Copenhague (agosto de 1910) aprovou a proposta de Clara Zetkin (a edição grafa "Zelkin") de um dia das mulheres sem fixar a data: a primeira comemoração foi em 19 de março de 1911 ([CNRS News](https://news.cnrs.fr/articles/womens-day-the-true-story-of-march-8th)).
 
 Galeria de exemplares femininos: Cornélia, "mãe dos Gracos"; Esparta; *Casa de bonecas* de Ibsen como retrato literário do conflito machista. **Tese psicológica**: o **Self é assexuado** na sua estrutura profunda, avançando na escalada humana em busca da [[wiki/conceitos/individuacao|individuação]] *"assimilando os méritos transcendentes do animus e da anima, de modo a superar os impositivos biológicos da anatomia fisiológica"*. Quando a oscilação entre polaridades é abrupta entre encarnações sucessivas, a anatomia pode ser inversa à psicologia — base da explicação para conflitos de identidade sexual no cap. 8. **Âncoras**: LE q. 817 ("são iguais perante Deus o homem e a mulher e têm os mesmos direitos?" — *"Não outorgou Deus a ambos a inteligência do bem e do mal e a faculdade de progredir?"*) + Jo 8:7.
 
@@ -122,7 +125,7 @@ Acréscimo da autora: *"E acrescentaríamos os fenômenos paranormais consciente
 - [[wiki/conceitos/psicologia-transpessoal]] — adoção sistemática dos estágios de Wilber.
 - [[wiki/conceitos/medo]] — motor inconsciente articulado com a culpa ancestral.
 - [[wiki/conceitos/obsessao]] — releitura clínica da tripartição de Kardec.
-- [[wiki/conceitos/egoismo]] — fonte da infelicidade (LE q. 784, q. 917).
+- [[wiki/conceitos/egoismo]] — fonte da infelicidade (LE, q. 917, comentário de Kardec).
 - [[wiki/conceitos/amorterapia]] — antídoto recorrente declarado.
 - [[wiki/conceitos/mediunidade]] — lúcida, complemento ao nível transpessoal de Wilber.
 - [[wiki/conceitos/vampirismo-espiritual]] — convergência com o cap. 3 (autopiedade atrai espíritos zombeteiros).
@@ -155,4 +158,4 @@ Nenhuma divergência estrutural com Kardec identificada. Dois pontos de aprofund
 - Kardec, Allan. *O Livro dos Espíritos*, Conclusão, item III.
 - Wilber, Ken. *The Atman Project* / *A Brief History of Everything* (estágios da consciência) — referenciado pela autora espiritual.
 - Rhine, Joseph Banks. *Nuevo Mundo de la Mente*. Editorial Paidos, Buenos Aires, 1958 — citado em nota da autora espiritual.
-- Vianna de Carvalho (espírito) / Waldo Vieira (médium). *Médiuns e Mediunidades — Consciência mediúnica*. 1ª edição, Arte e Cultura, 1991 — citado em nota da autora espiritual.
+- Vianna de Carvalho (espírito) / Divaldo Franco (médium). *Médiuns e Mediunidades — Consciência mediúnica*. 1ª edição, Arte e Cultura, 1991 — citado em nota da autora espiritual.

@@ -73,7 +73,7 @@ Catálogo da quarta e quinta partes. Destaques:
 
 ### Eixo 4 — Tormentos modernos, despersonalização, doenças da alma (cap. 26–58)
 
-Da sexta à décima-segunda partes. Joanna percorre **objetivos conflitivos** (sucesso/fracasso, **astúcia × inteligência** no cap. 28 — eco direto da fábula de Sísifo do Vol. 8, cap. 3), **individualismo** (cap. 30), **massificação** (cap. 32) e perda do senso de humor (cap. 33). O cap. 34 — **Comportamentos autodestrutivos** — ancora a leitura obsessivo-reencarnacionista de anorexia, bulimia, alcoolismo, drogas e desvario sexual: as "interferências obsessivas compartilhadas" descrevem antigas vítimas que "hipnoticamente, a princípio, e depois, subjugadoramente, apossam-se-lhe do controle mental e corporal".
+Da sexta à décima-segunda partes. Joanna percorre **objetivos conflitivos** (sucesso/fracasso, **astúcia × inteligência** no cap. 28 — eco direto da fábula de Sísifo do Vol. 8, cap. 3), **individualismo** (cap. 30), **massificação** (cap. 32) e perda do senso de humor (cap. 33). O cap. 34 — **Comportamentos autodestrutivos** — trata da fuga pelos alcoólicos, pelo tabaco, pelo sexo e pelas drogas, com raiz na culpa e no estresse da vida moderna. A leitura obsessivo-reencarnacionista de anorexia e bulimia vem no cap. 58 (**Impulsos doentios perversos**): as "interferências obsessivas compartilhadas" descrevem antigas vítimas que "hipnoticamente, a princípio, e depois, subjugadoramente, apossam-se-lhe do controle mental e corporal".
 
 A décima parte (cap. 45–49 — **Doenças da alma**) trata mau humor, suspeitas infundadas, **síndrome de pânico** (cap. 48) e sede de vingança como entidades psicológicas autônomas, cada uma com etiologia, dinâmica e proposta terapêutica. A décima-segunda parte (cap. 55–58) aborda os **transtornos contemporâneos**: perda do Si, ausência de alegria, impulsos doentios perversos. O fio condutor é a constatação:
 
@@ -119,7 +119,7 @@ A inversão é explicitamente pedagógica, não doutrinária — Joanna a aprese
 - [[wiki/conceitos/depressao]] — nostalgia tratada como vetor depressivo (cap. 19).
 - [[wiki/conceitos/dores-da-alma]] — alvo clínico da amorterapia.
 - [[wiki/conceitos/dor]] — função pedagógica do sofrimento (cap. 24).
-- [[wiki/conceitos/obsessao]] — interferências obsessivas compartilhadas em comportamentos autodestrutivos (cap. 34).
+- [[wiki/conceitos/obsessao]] — interferências obsessivas compartilhadas nos impulsos doentios perversos (cap. 58).
 - [[wiki/conceitos/caridade]] — sinônimo prático do amor cristão (ESE cap. XV).
 - [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — base canônica da amorterapia (LE q. 873–892).
 

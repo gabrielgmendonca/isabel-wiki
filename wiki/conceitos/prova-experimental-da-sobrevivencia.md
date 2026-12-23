@@ -14,7 +14,7 @@ Esforço de demonstrar a **sobrevivência da alma à morte do corpo** pelo méto
 
 ## Ensino de Kardec
 
-Kardec não fala em "metapsíquica" (termo de [[wiki/personalidades/charles-richet|Richet]], 1922), mas funda o Espiritismo como **ciência de observação** cujas conclusões — existência da alma, sua individualidade, sua sobrevivência — derivam dos fatos, não de revelação imposta.
+Kardec não fala em "metapsíquica" (termo de [[wiki/personalidades/charles-richet|Richet]], 1905), mas funda o Espiritismo como **ciência de observação** cujas conclusões — existência da alma, sua individualidade, sua sobrevivência — derivam dos fatos, não de revelação imposta.
 
 ### O método do controle universal
 

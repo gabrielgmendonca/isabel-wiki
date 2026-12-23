@@ -32,7 +32,7 @@ Desnoyers chega à SPEE convicto de que está sonhando, **mais de um mês após 
 **Auxílio do Espírito [[wiki/personalidades/sr-jobard|Jobard]]:**
 > *"O amigo Jobard encarregou-se de me edificar a respeito, e isto com provas fundamentadas."*
 
-A presença de Jobard — **Espírito-introdutor pós-morte** — articula esta comunicação à frente já trabalhada em RE 1864, 1865 e 1868 (Jobard como comunicante regular da SPEE, chefe espiritual de Bordeaux).
+A presença de Jobard — **Espírito-introdutor pós-morte** — articula esta comunicação à frente já trabalhada em RE 1864, 1865 e 1868 (Jobard como comunicante da SPEE).
 
 **Reconhecimento da realidade espírita:**
 > *"Tenho perfeito discernimento; vejo o que fui; percorro com Jobard distâncias imensas, portanto, eu vivo, eu concebo, eu combino, eu possuo a minha vontade e meu livre-arbítrio, assim, nem tudo morre. Não éramos, pois, uma agregação inteligente de moléculas, e todas as salmodias sobre a inteligência da matéria não passavam de frases vazias e sem consistência."*
@@ -52,7 +52,7 @@ Espontaneamente, Desnoyers retorna para falar **sobre a morte de Lamartine** (28
 ## Lições principais
 
 1. **A perturbação prolongada é compatível com inteligência preservada.** Desnoyers conserva memória, raciocínio, livre-arbítrio e identidade — mas **demora mais de um mês** para reconhecer que morreu. A confusão pós-morte é função do **estado moral antes da desencarnação** (incredulidade, materialismo de profissão), não defeito cognitivo.
-2. **A presença dos Espíritos-introdutores é decisiva.** O auxílio de [[wiki/personalidades/sr-jobard|Jobard]] (espírita convicto, comunicante regular da SPEE desde 1864) é o que **provoca o despertar**. Confirma a doutrina das **"missões" no espaço** dos Espíritos adiantados sobre os recém-desencarnados (LE q. 160 e 569).
+2. **A presença dos Espíritos-introdutores é decisiva.** O auxílio de [[wiki/personalidades/sr-jobard|Jobard]] (espírita convicto, comunicante da SPEE desde nov/1861) é o que **provoca o despertar**. Confirma a doutrina das **"missões" no espaço** dos Espíritos adiantados sobre os recém-desencarnados (LE q. 160 e 569).
 3. **A negação materialista cai sob a evidência da continuidade da consciência.** *"Não éramos, pois, uma agregação inteligente de moléculas"* — Desnoyers reproduz a mesma demolição experimental do materialismo que Kardec articula em "A carne é fraca" (RE mar/1869).
 4. **Caso paradigmático de comunicação pós-morte como medicina pedagógica** — Desnoyers retorna espontaneamente porque o reencontro com a SPEE é parte da sua reabilitação. Caso próximo dos que Kardec reuniu em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] (penas espirituais, categoria dos Espíritos sofredores).
 
@@ -84,5 +84,5 @@ A peça de RE abr/1869 saiu no fascículo que Kardec deixou pronto ao morrer (31
 
 - KARDEC, Allan. "O despertar do Sr. Louis". *Revista Espírita*, abril de 1869 (Sociedade de Paris, 12 de fevereiro de 1869, médium Leymarie).
 - KARDEC, Allan. "O despertar do Sr. Louis" (continuação, sobre Lamartine). *Revista Espírita*, abril de 1869 (Sociedade de Paris, 5 de março de 1869, médium Leymarie).
-- DESNOYERS, Louis. *Les Aventures de Jean-Paul Choppart*. Paris: Aubert, 1834.
+- DESNOYERS, Louis. *Les Aventures de Jean-Paul Choppart*. Paris, 1834.
 - Edição local integral: [[raw/kardec/revista-espirita/1869/04-abril|raw/kardec/revista-espirita/1869/04-abril]].

@@ -33,7 +33,7 @@ A obra abre com o testemunho íntimo "Ao leitor — Na intimidade de Emmanuel" �
 | 1ª | 2 | Um escravo | Roma, ano 31–32 |
 | 1ª | 3 | Em casa de [[wiki/personalidades/poncio-pilatos|Pilatos]] | Jerusalém, ano 32 — assédio de Pilatos; pacto de Fúlvia e Sulpício |
 | 1ª | 4 | Na Galileia | Cafarnaum, doença de Flávia |
-| 1ª | 5 | O Messias de Nazaret | Cafarnaum, ano 33 — encontro de Públio com Jesus |
+| 1ª | 5 | O Messias de Nazaret | Cafarnaum, entre o ano 32 e a Páscoa de 33 — encontro de Públio com Jesus |
 | 1ª | 6 | O rapto | Galileia, sequestro de Márcus |
 | 1ª | 7 | As pregações do Tiberíade | Galileia, sermão à beira-mar |
 | 1ª | 8 | No grande dia do Calvário | Jerusalém, ano 33 |
@@ -72,7 +72,7 @@ Caluniada por [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] e pelo lic
 
 ### O Plano espiritual após a desencarnação (2ª parte, cap. 6)
 
-Lívia desperta nos braços de Simeão, contempla o "caminho radioso" entre a Terra e o Céu, é recebida por Jesus em paisagem de "muitas moradas" e pede para retornar como espírito protetor de Públio. Página doutrinária central da obra sobre a continuidade da vida após a morte e a ação dos espíritos protetores sobre os encarnados.
+Lívia desperta nos braços de Simeão, contempla o "radioso caminho" entre a Terra e o Céu, é recebida por Jesus em paisagem de "muitas moradas" e pede para retornar como espírito protetor de Públio. Página doutrinária central da obra sobre a continuidade da vida após a morte e a ação dos espíritos protetores sobre os encarnados.
 
 ### Simeão da Samaria (1ª parte, cap. 10)
 
@@ -84,9 +84,9 @@ Retratado como tirano libidinoso, ordena (via Sulpício) o sequestro de Lívia. 
 
 ## Temas centrais
 
-- **Reencarnação como confissão pessoal** — Emmanuel narra em primeira pessoa o ciclo Públio Sura (Cônsul ao tempo de Cícero) → Públio Lêntulus (séc. I d.C.) → Espírito comunicante; o tribunal espiritual fixa a expiação do orgulho político.
+- **Reencarnação como confissão pessoal** — Emmanuel se identifica com o protagonista e narra, em terceira pessoa, o ciclo Públio Sura (Cônsul ao tempo de Cícero) → Públio Lêntulus (séc. I d.C.) → Espírito comunicante; o tribunal espiritual fixa a expiação do orgulho político.
 - **Livre-arbítrio na hora da Graça** — o "minuto glorioso" como núcleo da soteriologia emanueliana: a Graça é oferecida, mas a escolha permanece com a criatura. Estudo comparado das respostas de Públio e de Lívia em [[wiki/sinteses/chamado-do-cristo-em-ha-dois-mil-anos]].
-- **Vida no Plano espiritual após a desencarnação** — descrição do "caminho radioso" entre Terra e Céu, das esferas próximas, da recepção pelos espíritos protetores e do encontro com Jesus.
+- **Vida no Plano espiritual após a desencarnação** — descrição do "radioso caminho" entre Terra e Céu, das esferas próximas, da recepção pelos espíritos protetores e do encontro com Jesus.
 - **Perdão até a morte / não-violência** — Simeão como tipo do mártir cristão, recusando a legítima defesa.
 - **Cristianismo primitivo** — catacumbas romanas, igrejas de Antioquia e da Samaria, martírio de cristãos no circo sob Nero (58 d.C., na cronologia do romance), apostolado feminino (Lívia, Ana).
 - **Família e expiação de [[wiki/conceitos/calunia|calúnia]]** — 25 anos de silêncio conjugal como prova-expiação para Lívia.
@@ -140,7 +140,7 @@ Figuras menores sem página própria: os servos **Comênio**, homem de confianç
 ## Divergências
 
 > [!warning] Divergência com Kardec — almas-gêmeas
-> Em "Alvoradas do Reino do Senhor" (cap. 6), Emmanuel faz uma entidade angélica afirmar que *"o amor é o laço de luz eterna que une todos os mundos e todos os seres da imensidade"*; Lívia chama Públio de *"alma gêmea da minha, que a sabedoria de Deus, em seus profundos e doces mistérios, destinou ao meu modo de ser, desde a aurora dos tempos"*. Kardec recusa a noção de "união particular e fatal" em LE q. 298 e rejeita "metade" como expressão inexata em q. 299. A mesma expressão aparece antes, na advertência do feiticeiro [[wiki/personalidades/araxes|Araxes]] a Aurélia, que chama Flávia de "alma gêmea" de Plínio (2ª parte, cap. III). Mesma divergência já documentada para Léon Denis e para a q. 378 de *O Consolador*. Ver [[wiki/divergencias/almas-irmas-criadas-aos-pares]].
+> Em "Alvoradas do Reino do Senhor" (cap. 6), Emmanuel faz uma entidade angélica afirmar que *"o amor é o laço de luz eterna que une todos os mundos e todos os seres da imensidade"*; Lívia chama Públio de *"alma gêmea da minha, que a sabedoria de Deus, em seus profundos e doces mistérios, destinou ao meu modo de ser, desde a aurora dos tempos"*. Kardec recusa a noção de "união particular e fatal" em LE q. 298 e rejeita "metade" como expressão inexata em q. 299. A mesma expressão aparece antes, na advertência do feiticeiro [[wiki/personalidades/araxes|Araxes]] a Aurélia, que chama Flávia de "alma gêmea" de Plínio (2ª parte, cap. III). Mesma divergência já documentada para Léon Denis e para a q. 323 de *O Consolador*. Ver [[wiki/divergencias/almas-irmas-criadas-aos-pares]].
 
 Não-divergências (registradas, mas sem callout):
 

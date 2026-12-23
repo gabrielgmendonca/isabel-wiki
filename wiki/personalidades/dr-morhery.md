@@ -18,7 +18,7 @@ status: ativo
 
 ## Papel
 
-Médico que **controlou clinicamente** a mediunidade de cura de [[wiki/personalidades/desiree-godu|Désirée Godu]] em sua casa em Plessis-Bloudet, entre **25/02 e ~20/03/1860**, fichando em método científico **152 casos de doenças diversas** — panarícios, oftalmias graves, paralisias antigas, escrofulose, dartrose, cataratas, cânceres terminais.
+Médico que **controlou clinicamente** a mediunidade de cura de [[wiki/personalidades/desiree-godu|Désirée Godu]] em sua casa em Plessis-Bloudet, a partir de **25/02/1860**, fichando **152 casos de doenças diversas** até 20/03 — panarícios, oftalmias graves, paralisias antigas, escrofulose, dartrose, cataratas, cânceres terminais.
 
 O caso é registrado em duas cartas suas publicadas em [[wiki/obras/revista-espirita-1860]] (abr/1860, "Cartas do Dr. Morhéry sobre a Srta. Désirée Godu"), com novas cartas em mai e jun/1860 e menções nos boletins do fim do ano.
 
@@ -29,6 +29,10 @@ A função doutrinária é tripla:
 2. **Modelo da deferência humilde do médico ao fenômeno mediúnico.** *"Não sou homem que deixe ao esquecimento certos meios empregados, que hoje desprezamos. [...] Voltarei ao assunto e vos porei ao corrente desta curiosa experiência. Ligo a isto a maior importância. Se ela triunfar, será uma brilhante manifestação contra a qual será impossível lutar, porque nada detém os que sofrem e querem curar-se. Estou decidido a tudo enfrentar com esse objetivo, inclusive o ridículo que tanto se teme na França."* Modelo do médico que coloca o serviço aos doentes acima do amor-próprio profissional.
 
 3. **Defesa do princípio aberto da Ciência.** *"A Faculdade constata os fatos, agrupa-os e classifica-os, para formar a preciosa base do ensino, mas não os produz exclusivamente."* — e, antes, *"Não foi a Faculdade que descobriu a vacina, mas simples pastores; não foi a Faculdade que descobriu a casca do Peru, mas os índios daquele país."* — argumento programático da humildade epistêmica que Kardec elogia.
+
+## Reserva de Kardec em 1862
+
+Em jan/1862 ("Carta ao Sr. Dr. Morhéry"), Kardec trata de fenômenos novos atribuídos a Désirée Godu, a "produção de diamantes e de grãos preciosos". Recusa-se a publicá-los "senão quando tiver a sua confirmação de maneira irrefutável", decisão que o Comitê da Sociedade apoiou por unanimidade.
 
 ## Citações relevantes
 
@@ -63,4 +67,4 @@ Sua tese inaugural de medicina (mencionada nas cartas mas não citada em detalhe
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, abr/1860 ("Cartas do Dr. Morhéry sobre a Srta. Désirée Godu") e demais notícias em out e nov/1860. Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- KARDEC, Allan. *Revista Espírita*, abr/1860 ("Cartas do Dr. Morhéry sobre a Srta. Désirée Godu") e demais notícias em out e nov/1860; jan/1862 ("Carta ao Sr. Dr. Morhéry"). Edição local: [[raw/kardec/revista-espirita/1860/04-abril|raw/kardec/revista-espirita/1860/]].

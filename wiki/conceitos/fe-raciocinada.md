@@ -73,7 +73,7 @@ Daí dois critérios práticos que ela repõe a partir de Kardec:
 
 É a mesma fé raciocinada de ESE cap. XIX, aplicada à higiene do movimento espírita: crer porque se compreende, e medir toda produção mediúnica pela Codificação.
 
-### Fé sem obras como "matar a coragem" — Neio Lúcio em *Jesus no Lar*
+### O devoto sem obras como "matador da coragem e da esperança" — Neio Lúcio em *Jesus no Lar*
 
 No cap. 11 de [[wiki/obras/jesus-no-lar|*Jesus no Lar*]] (Neio Lúcio / Chico Xavier, 1950), um "venerado devoto" retira-se a uma gruta isolada "a pretexto de servir a Deus" e, fascinado pela "alheia consideração", passa a desencorajar todo consulente que lhe traz projeto de serviço, casamento ou administração pública — *"venha orar e esquecer a cobiça"*, *"venha orar e consumir o pecado"*, *"venha orar, subtraindo-se à tentação"*. Morre julgando-se arrebatado ao Céu; é conduzido a "terrível purgatório de assassinos" e ouve:
 

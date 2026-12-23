@@ -174,7 +174,7 @@ A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia e 
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XV ("Fora da caridade não há salvação"), itens 4–10; cap. XXVII ("Pedi e obtereis"), item 14.
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo".
-- BROWN, Raymond E. *The Epistles of John*. Anchor Bible 30. New Haven: Yale University Press, 1982. (sobre a linguagem cultual de 1 João)
+- BROWN, Raymond E. *The Epistles of John*. Anchor Bible 30. New York: Doubleday, 1982. (sobre a linguagem cultual de 1 João)
 - SMALLEY, Stephen S. *1, 2, 3 John*. Word Biblical Commentary 51. Waco: Word Books, 1984. (idem)
 - ANSELMO DE CANTUÁRIA. *Cur Deus Homo* (1098). Tradução portuguesa em diversas edições. Documento histórico da formulação clássica da satisfação.
 - CALVINO, João. *Institutio Christianae Religionis* (1559). Livro II, cap. 16. Documento da formulação penal-substitutiva reformada.

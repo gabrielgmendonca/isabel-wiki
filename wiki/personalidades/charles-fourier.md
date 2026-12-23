@@ -27,7 +27,7 @@ Fourier é o **segundo elo** da linhagem precursora traçada por Kardec, entre [
 
 Linhagem traçada: **Swedenborg** (séc. XVIII) → **doutrina dos teósofos** (início do séc. XIX) → **Charles Fourier** (progresso da alma pela reencarnação) → **Jean Reynaud** ("mesmo princípio, sondando o infinito com a ciência às mãos") → **manifestações americanas** (1848) → **filosofia espírita** (1857).
 
-A contribuição doutrinária específica de Fourier é a tese da **alma progressiva pela reencarnação** — defendida por ele antes do Espiritismo:
+A contribuição doutrinária específica de Fourier é a tese da **alma progressiva pela reencarnação**, que Kardec chama *"uma das pedras angulares de sua teoria"* (RE dez/1862). Meses antes, sem citar Fourier, Kardec já lembrava que o princípio era anterior ao Espiritismo:
 
 > *"O princípio [da reencarnação] foi claramente exposto em várias outras obras anteriores [...] entre outras em *Céu e Terra* de Jean Reynaud e no encantador livrinho do Sr. Louis Jourdan, intitulado *Preces de Ludovico,* publicado em 1849, sem contar que esse princípio era professado pelos Druidas, aos quais, certamente, nós não ensinamos. [...] Assim, nós ACEITAMOS esse dogma e não o INVENTAMOS, o que é muito diferente."* (Kardec, RE fev/1862, "A reencarnação na América")
 
@@ -51,7 +51,7 @@ A resposta é peça **doutrinariamente seminal** — autocrítica madura de Four
 **Conselho metodológico (epigrama autobiográfico):**
 > *"Se quiserdes uma demonstração séria de uma lei universal, buscai a sua aplicação individual. Quereis a verdade? Buscai-a em vós mesmo, e na observação dos fatos de vossa própria vida. Todos os elementos de prova aí estão. Que aquele que quer saber se examine, e encontrará."*
 
-Esta peça de Fourier é o **fechamento explícito** da linhagem precursora pelos próprios precursores — confirmação pós-morte da tese de Kardec em 1862 e 1863.
+Nesta peça o próprio Fourier se inclui entre os que tiveram "o pressentimento da verdade", em acordo com o que Kardec escrevera dele em 1862 e 1863.
 
 ## Lições principais
 

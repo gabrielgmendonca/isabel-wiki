@@ -63,7 +63,7 @@ São médiuns desdobrantes em sentido próprio: missionários espirituais que co
 
 > "Dormindo o corpo denso, continua vigilante a onda mental de cada um. [...] Sintoniza-se com as oscilações de companheiros desencarnados ou não, com as quais se harmonize, **trazendo para a vigília no carro de matéria densa, em forma de inspiração**, os resultados do intercâmbio que levou a efeito." (*Mecanismos*, cap. 21)
 
-Inspirações ao acordar — soluções de problemas técnicos, motivos artísticos, intuições éticas — são frequentemente "remanescentes do desdobramento": o Espírito já tratou da questão fora do corpo, e o cérebro físico recolhe o resíduo na forma de ideia súbita. Princípio operativo: **dormir sobre a questão** é técnica espírita legítima; preceder o sono com prece dirigida ao tema convoca companhias afins.
+Inspirações ao acordar — soluções de problemas técnicos, motivos artísticos, intuições éticas — são frequentemente restos do desdobramento: o Espírito já tratou da questão fora do corpo, e o cérebro físico recolhe o resíduo na forma de ideia súbita. Princípio operativo: **dormir sobre a questão** é técnica espírita legítima; preceder o sono com prece dirigida ao tema convoca companhias afins.
 
 ## Desdobramento e mediunidade
 

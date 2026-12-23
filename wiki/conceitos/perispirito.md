@@ -50,9 +50,9 @@ O cap. XIV de *A Gênese* apresenta o desenvolvimento mais completo sobre o peri
 - **Irradiação fluídica**: o perispírito não se circunscreve ao corpo — "irradia ao seu derredor e o envolve como que de uma atmosfera fluídica" (Gênese, cap. XIV, item 18). Por essa expansão, o encarnado se relaciona com Espíritos livres e com outros encarnados.
 - **Couraça moral**: "O perispírito, portanto, é uma couraça a que se deve dar a melhor têmpera possível. Ora, como as suas qualidades guardam relação com as da alma, importa se trabalhe por melhorá-la" (Gênese, cap. XIV, item 21).
 
-## Texto-matriz na *Revista Espírita* (RE mar/1866)
+## Preparação na *Revista Espírita* (RE mar/1866)
 
-O cap. XIV de [[wiki/obras/genese|*A Gênese*]] tem como base direta o tratado "Introdução ao estudo dos fluidos espirituais" publicado em [[wiki/obras/revista-espirita-1866|RE mar/1866]] (10 seções romanas). Pontos centrais especificamente sobre o perispírito:
+O cap. XIV de [[wiki/obras/genese|*A Gênese*]] retoma o tema do tratado "Introdução ao estudo dos fluidos espirituais" publicado em [[wiki/obras/revista-espirita-1866|RE mar/1866]] (10 seções romanas). Pontos centrais especificamente sobre o perispírito:
 
 - **Mecanismo de formação fluídica** (seção VII): *o "perispírito é, igualmente, uma condensação do fluido cósmico em redor do foco de inteligência, ou alma. Mas aqui a transformação molecular opera-se diferentemente, porque o fluido conserva sua imponderabilidade e suas qualidades etéreas."*
 - **Identidade material com o corpo, em estado diferente**: *"O corpo perispiritual e o corpo humano têm, pois, sua fonte no mesmo fluido; um e outro são matéria, embora sob dois estados diferentes."*
@@ -141,7 +141,7 @@ Kardec aprofunda a teoria do perispírito como princípio das manifestações (O
 - Serve de "intermediário ao Espírito e ao corpo" — "o corpo recebe a impressão; o perispírito a transmite e o Espírito [...] a recebe" (OPE, §I, item 10).
 - "Não se acha encerrado nos limites do corpo, como numa caixa" — é expansível, forma atmosfera individual, e o pensamento/vontade podem dilatá-lo a distâncias infinitas (OPE, §I, item 11).
 
-Na seção sobre fotografia e telegrafia do pensamento, Kardec desenvolve que cada indivíduo possui um **fluido próprio** que o envolve como atmosfera. Essas atmosferas fluídicas "se entrecruzam e misturam, sem jamais se confundirem" — base das simpatias e antipatias. O pensamento "cria **imagens fluídicas**" no perispírito, como fotografias, permitindo que videntes e Espíritos leiam pensamentos alheios (OPE, "Fotografia e telegrafia do pensamento").
+Na seção sobre fotografia e telegrafia do pensamento, Kardec desenvolve que cada indivíduo possui um **fluido próprio** que o envolve como atmosfera. Essas atmosferas fluídicas "se entrecruzam e misturam, sem jamais se confundirem" — base das simpatias e antipatias. "Criando **imagens fluídicas**, o pensamento se reflete no envoltório perispirítico como num espelho", permitindo que videntes e Espíritos leiam pensamentos alheios (OPE, "Fotografia e telegrafia do pensamento").
 
 ## Arquivo da alma e "operação perispiritual" — Yvonne Pereira (*[[wiki/obras/recordacoes-da-mediunidade|Recordações da Mediunidade]]*)
 

@@ -125,7 +125,7 @@ Os 20 capítulos podem ser agrupados em seis eixos:
 - Reafirma a reencarnação alinhada com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. IV (releitura de Kardec de Jo 3,3 — "Ninguém pode ver o reino de Deus se não nascer de novo").
 - Atribui os tormentos à lei de causa-e-efeito, em harmonia com [[wiki/obras/livro-dos-espiritos|LE]] q. 964.
 - Lê Mt 19,16-22 (jovem rico) em harmonia com ESE cap. XVI (Não se pode servir a Deus e a Mamon).
-- Apresenta Jesus como pacificador, não como pacifista ingênuo (caps. 5, 7, 13) — bate com Kardec.
+- Apresenta Jesus como "paciente e pacífico", mas que "se insurgia contra a injustiça" (cap. 4); a revolução que propõe é interior, "de dentro para fora" (cap. 13).
 - Atribui a tristeza obsessiva a contato hipnótico com Espíritos malévolos por sintonia (cap. 9), em consonância com [[wiki/obras/livro-dos-mediuns|LM]], 2ª parte, cap. XXIII (obsessão).
 
 A obra opera inteiramente no nível 3 da hierarquia da wiki sem tensionar o nível 1.

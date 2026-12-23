@@ -30,7 +30,7 @@ Na leitura espírita, Lucas complementa Mateus em três frentes: (1) oferece a n
 
 **Cap. 1 — Anunciações a Zacarias e a Maria; Magnificat; Benedictus.** Prólogo dirigido a Teófilo (Lc 1:1–4). Anunciação do nascimento de João Batista; o anjo declara que ele irá adiante do Senhor "no espírito e virtude de Elias" (Lc 1:17) — ver [[wiki/conceitos/reencarnacao]]. Anunciação a Maria (Lc 1:26–38). Magnificat (Lc 1:46–55) — cântico de inversão: derrubou "dos tronos os poderosos e elevou os humildes". Benedictus de Zacarias (Lc 1:68–79). Ver [[wiki/biblia/lucas/1]].
 
-**Cap. 2 — Nascimento, pastores, Simeão, Ana, Jesus aos doze anos.** Nascimento em Belém e anúncio aos pastores (Lc 2:1–20). Apresentação no templo: cântico de Simeão ("Nunc Dimittis", Lc 2:29–32) e profecia de Ana. Jesus aos doze anos no templo (Lc 2:41–52): "Não sabíeis que me convém tratar dos negócios de meu Pai?" (Lc 2:49) — primeira afirmação consciente da missão. Ver [[wiki/biblia/lucas/2]].
+**Cap. 2 — Nascimento, pastores, Simeão, Ana, Jesus aos doze anos.** Nascimento em Belém e anúncio aos pastores (Lc 2:1–20). Apresentação no templo: cântico de Simeão ("Nunc Dimittis", Lc 2:29–32) e profecia de Ana. Jesus aos doze anos no templo (Lc 2:41–52): "Não sabeis que me convém tratar dos negócios de meu Pai?" (Lc 2:49) — primeira afirmação consciente da missão. Ver [[wiki/biblia/lucas/2]].
 
 ### Preparação para o ministério (caps. 3–4)
 
@@ -65,7 +65,7 @@ Bloco narrativo próprio de Lucas com parábolas exclusivas.
 **Cap. 11 — Pai Nosso; perseverança na prece; sinal de Jonas; "ais".** Versão lucana do Pai Nosso (Lc 11:2–4) — ESE cap. XXVIII. "Pedi e dar-se-vos-á" (Lc 11:9; cf. ESE cap. XXV). "Ais" aos fariseus e doutores da lei (Lc 11:37–54). Ver [[wiki/biblia/lucas/11]].
 - **Conceitos:** [[wiki/conceitos/prece]]
 
-**Cap. 12 — Rico insensato; confiança na Providência; vigilância.** Advertência contra a hipocrisia (Lc 12:1–12). **Parábola do Rico Insensato** (Lc 12:13–21) — ESE cap. XVI. Confiança na Providência: "considerai os corvos... os lírios" (Lc 12:22–31). "Onde estiver o vosso tesouro, aí estará o vosso coração" (Lc 12:34). Vigilância dos servos fiéis (Lc 12:35–48) — "àquele a quem muito foi dado, muito lhe será" exigido. Ver [[wiki/biblia/lucas/12]].
+**Cap. 12 — Rico insensato; confiança na Providência; vigilância.** Advertência contra a hipocrisia (Lc 12:1–12). **Parábola do Rico Insensato** (Lc 12:13–21) — ESE cap. XVI. Confiança na Providência: "considerai os corvos... os lírios" (Lc 12:22–31). "Onde estiver o vosso tesouro, ali estará também o vosso coração" (Lc 12:34). Vigilância dos servos fiéis (Lc 12:35–48) — "àquele a quem muito foi dado, muito lhe será" exigido. Ver [[wiki/biblia/lucas/12]].
 - **Conceitos:** [[wiki/conceitos/parabola-do-rico-insensato]], [[wiki/conceitos/desapego-dos-bens-terrenos]], [[wiki/conceitos/confianca-em-deus]]
 
 **Cap. 13 — Arrependimento; figueira estéril; cura no sábado; porta estreita.** "Se não vos arrependerdes, todos de igual modo perecereis" (Lc 13:3, 5). Parábola da figueira estéril (Lc 13:6–9) — misericórdia que adia o corte enquanto há esperança. Grão de mostarda e fermento (Lc 13:18–21). Porta estreita (Lc 13:22–30). Lamento sobre Jerusalém (Lc 13:34–35). Ver [[wiki/biblia/lucas/13]].
@@ -84,7 +84,7 @@ Bloco narrativo próprio de Lucas com parábolas exclusivas.
 
 - **Conceitos:** [[wiki/conceitos/parabola-do-mordomo-infiel]], [[wiki/conceitos/parabola-do-mau-rico]], [[wiki/conceitos/desapego-dos-bens-terrenos]]
 
-**Cap. 17 — Escândalos; perdão; fé como grão de mostarda; dez leprosos; vinda do Reino.** Correção e perdão ilimitado (Lc 17:1–4). "Somos servos inúteis; fizemos o que devíamos fazer" (Lc 17:10) — humildade no serviço. Cura dos dez leprosos, dos quais só o samaritano volta agradecer (Lc 17:11–19). "O reino de Deus está entre vós" (Lc 17:21). Ver [[wiki/biblia/lucas/17]].
+**Cap. 17 — Escândalos; perdão; fé como grão de mostarda; dez leprosos; vinda do Reino.** Correção e perdão ilimitado (Lc 17:1–4). "Somos servos inúteis, porque fizemos somente o que devíamos fazer" (Lc 17:10) — humildade no serviço. Cura dos dez leprosos, dos quais só o samaritano volta agradecer (Lc 17:11–19). "O reino de Deus está entre vós" (Lc 17:21). Ver [[wiki/biblia/lucas/17]].
 
 **Cap. 18 — Juiz iníquo; fariseu e publicano; crianças; jovem rico; cego de Jericó.** **Parábola do juiz iníquo** (Lc 18:1–8) — perseverança na prece, ESE cap. XXVII. **Parábola do fariseu e do publicano** (Lc 18:9–14) — humildade vs. orgulho espiritual, ESE cap. XXVII, itens 3–4. Bênção das crianças (Lc 18:15–17). Jovem rico (Lc 18:18–30) — ESE cap. XVI. Cura do cego de Jericó. Ver [[wiki/biblia/lucas/18]].
 - **Conceitos:** [[wiki/conceitos/parabola-do-juiz-iniquo]], [[wiki/conceitos/parabola-do-fariseu-e-do-publicano]], [[wiki/conceitos/humildade]]

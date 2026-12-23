@@ -42,9 +42,9 @@ Os principados, potestades, "hostes espirituais da maldade" são, à luz de Kard
 
 Ver [[wiki/conceitos/escala-espirita]] e [[wiki/conceitos/demonios]].
 
-### 3. Combate moral pelas próprias armas
+### 3. Combate moral
 
-> "A mediunidade permite se veja o inimigo face a face, se assim nos podemos exprimir, e combatê-lo com suas próprias armas." (LM 2ª parte cap. XXIII, item 244)
+> "O mais poderoso meio de combater a influência dos maus Espíritos é aproximar-se o mais possível da natureza dos bons." (LM, 2ª parte, cap. XXIII, item 254, 2ª pergunta)
 
 O "combate" de Kardec não é exorcismo ritual — é **elevação moral do obsidiado e doutrinação fraterna do obsessor**. Os "dardos inflamados do maligno" (Ef 6:16) são, em chave espírita, as **sugestões fluídicas dos Espíritos inferiores** que se aproveitam de pontos de menor vigilância (raiva sustentada, orgulho ferido, sensualidade desregrada) para perturbar o encarnado. O escudo da fé é a sintonia moral elevada que **dispersa essas sugestões antes que penetrem**.
 
@@ -103,6 +103,6 @@ A imagem em si não diverge — ela traduz em vocabulário militar a disciplina 
 
 - *Bíblia Sagrada* (ACF). Epístola aos Efésios, 6:10–18. Ver [[wiki/obras/epistola-aos-efesios]] e [[wiki/biblia/efesios/6]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 100–113 (escala espírita), 622–625 (fé), 873–892 (Lei de Justiça, Amor e Caridade), 909, 911 (vontade firme contra más inclinações).
-- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIII (obsessão; combate moral pelas próprias armas — item 252).
+- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIII (obsessão; combate moral — itens 249, 252 e 254).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Caps. IX, X, XV, XVII (sede perfeitos), XIX (fé viva), XXVII–XXVIII (prece).
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IX–X (demônios = Espíritos imperfeitos).

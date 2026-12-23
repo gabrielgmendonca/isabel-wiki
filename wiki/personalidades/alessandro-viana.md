@@ -34,7 +34,7 @@ Conferência sobre [[wiki/conceitos/transicao-planetaria|transição planetária
 3. **Religiões desfiguradas pela ausência do amor** (guetos de salvação exclusiva; teologia da prosperidade);
 4. **Filosofias esdrúxulas** disseminadas nas redes ("Você merece ser feliz. Seja feliz a qualquer custo", desvalorização da família).
 
-Articula essas forças com a categoria **normose** (obsessão coletiva por imitação massificada) de Manuel Filomeno de Miranda (*No Rumo do Mundo de Regeneração*). Recupera *Os Mensageiros* (cap. 18, fala de Ismália) para a leitura do presente — "somos ainda aquela Jerusalém escravizada ao erro" —, com convocação a cada espírita para se reconhecer em qual personagem do drama do Calvário (César, [[wiki/personalidades/poncio-pilatos|Pilatos]], fariseus, Anás e Caifás) ainda permanece. Encerramento com a pergunta-exercício: *para onde caminho eu?*
+Articula essas forças com a categoria **normose** (obsessão coletiva por imitação massificada) de Manuel Filomeno de Miranda (*No Rumo do Mundo de Regeneração*). Recupera *Os Mensageiros* (cap. 18, fala de Ismália) para a leitura do presente — "somos ainda aquela Jerusalém escravizada ao erro" —, com convocação a cada espírita para se reconhecer em qual personagem do drama do Calvário (César, [[wiki/personalidades/poncio-pilatos|Pilatos]], fariseus, Anás e Caifás) ainda permanece. Encerramento com a pergunta-exercício: *"Para onde eu caminho?"*
 
 Aporte sistematizado em [[wiki/conceitos/transicao-planetaria]], seção "Diagnóstico contemporâneo dos obstáculos à transição (Alessandro Viana)". Transcrição: [[raw/palestras/mansao-do-caminho/alessandro-viana-para-onde-caminha-a-humanidade]].
 
@@ -48,7 +48,7 @@ Conferência da 28ª Conferência Estadual Espírita do Paraná (Curitiba, Teatr
 - **A "grande psicoterapia do Cristo"** — em vez de medicalização anestésica, integração das vias evangélicas: "melhor viver, melhor agir e melhor morrer" (Denis) + vida em abundância (João 10:10).
 - **Diagnóstico contemporâneo de Joanna em *Vidas Vazias*** — falta-nos maturidade moral para lidar com a tecnologia sem que ela roube o tempo da reencarnação.
 
-> [!note] Crítica de Viana à "diluição doutrinária"
+> [!note] Crítica de Viana à diluição doutrinária
 > Viana argumenta que há uma tendência preocupante no movimento espírita contemporâneo de substituir Kardec por excesso de autoajuda e psicologia desconectada da codificação: *"daqui 10, 20, 30 anos não teremos mais Kardec no Espiritismo"*. Ele atribui essa tendência à ação sistemática de organizações espirituais inferiores e ao reflexo involuntário de espíritas bem-intencionados que privilegiam temas genéricos. **Esta é posição editorial de Viana, não veredicto da wiki** — registrada aqui como diagnóstico de campo, não como tese doutrinária consolidada. O contraponto pastoral é que as casas espíritas têm pauta diversificada legítima (acolhimento, evangelização infantojuvenil, ESDE, atendimento fraterno) e que a centralidade de Kardec se afere pela qualidade do estudo, não pelo número de citações em palestra.
 
 Transcrição: [[raw/palestras/mansao-do-caminho/alessandro-viana-as-questoes-complexas-do-espirito-e-a-contribuicao-do-espiritismo]].

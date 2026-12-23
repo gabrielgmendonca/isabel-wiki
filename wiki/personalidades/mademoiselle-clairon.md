@@ -29,7 +29,7 @@ A "perseguição" durou **dois anos e meio** — exatamente o tempo das relaçõ
 
 ## Função doutrinária
 
-Para Kardec, o caso é "anedota singularíssima" cuja análise se torna possível apenas com o vocabulário espírita. Quatro aplicações do método:
+A expressão "anedota singularíssima" é da nota sem assinatura que precede o relato na edição usada por Kardec; o autor dela supõe ilusão. Kardec responde que, "para nós, que conhecemos o que se pode passar nas manifestações espíritas, a aventura nada contém de surpreendente", e a aceita como *provável* (RE, fev/1858). Quatro pontos da análise:
 
 1. **Crítica à hipótese da ilusão.** "Que o tivesse sido uma vez, nada tem de extraordinário, mas que o tivesse sido durante dois anos e meio já se nos afigura mais difícil. Mais difícil ainda é supor que tal ilusão tenha sido partilhada por tantas pessoas, testemunhas auriculares e oculares dos fatos, inclusive pela própria polícia." (RE, fev/1858)
 2. **Identificação do agente espiritual** pela coincidência entre as últimas palavras do Sr. de S… e a duração exata do fenômeno.
@@ -40,7 +40,7 @@ Para Kardec, o caso é "anedota singularíssima" cuja análise se torna possíve
 
 Auto-relato registrado nas *Memórias* e transcrito por Kardec:
 
-> "ouviam o mesmo grito, sempre à mesma hora, partindo sempre de sob as minhas janelas e como se viesse vagamente do ar... Toda Paris [...] sabia da história." (RE, fev/1858)
+> "Todos da minha família, os amigos, os vizinhos, a própria polícia ouviam o mesmo grito, sempre à mesma hora, partindo sempre de sob as minhas janelas e como se viesse vagamente do ar..." (RE, fev/1858)
 
 Comentário final de Kardec:
 

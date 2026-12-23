@@ -119,7 +119,7 @@ A FEB (fundada em 1884) absorveu parcialmente o programa institucional anexo —
 
 ## Aplicação prática
 
-- **Estudo de palestra**: a Constituição Transitória é leitura obrigatória para quem trate de "organização espírita", "unificação", "centros e federações".
+- **Estudo de palestra**: a Constituição Transitória é leitura obrigatória para quem trate de organização espírita, unificação, centros e federações.
 - **Debates doutrinários sobre messianismo**: o cap. IV serve de vacina contra qualquer pretensão de auto-proclamação como continuador, sucessor ou messias de Kardec.
 - **Política institucional**: o princípio da abertura progressiva (cap. III) é diretriz para receber descobertas científicas (psicologia, neurociência, física quântica) sem medo de comprometer a doutrina.
 - **Diálogo intercultural**: o princípio *"se eu tiver razão, os outros acabarão pensando como eu"* é matriz da disposição não-proselitista do Espiritismo.
@@ -128,7 +128,7 @@ A FEB (fundada em 1884) absorveu parcialmente o programa institucional anexo —
 
 - [[wiki/conceitos/comunhao-de-pensamentos]] — base fluídica das reuniões espíritas que a Constituição institucionaliza.
 - [[wiki/obras/obras-postumas]] — versão final da Constituição.
-- [[wiki/obras/revista-espirita-1861]] — artigo "Organização do Espiritismo" (dez/1861), matriz da Constituição.
+- [[wiki/obras/revista-espirita-1861]] — artigo "Organização do Espiritismo" (dez/1861), antecedente da Constituição.
 - [[wiki/obras/revista-espirita-1868]] — volume da publicação da Constituição Transitória.
 - [[wiki/personalidades/allan-kardec]] — autor; morte 4 meses após a publicação.
 - [[wiki/conceitos/geracao-nova]] — horizonte de longo prazo que a Constituição prepara.

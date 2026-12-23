@@ -97,7 +97,7 @@ Passagens-chave: **1:3** (combater pela fé — entendida como fidelidade moral,
 
 - *Bíblia Sagrada* (Almeida Corrigida Fiel). Epístola de Judas (capítulo único, 25 versículos). Edição: [[wiki/biblia/judas/1]].
 - *Bíblia Sagrada* (ACF). Segunda Epístola de Pedro, cap. 2 (paralelo literário); Evangelho segundo Mateus 13:55; Marcos 6:3 (irmãos de Jesus).
-- *1 Enoque* 1:9; 6–10 (texto judaico apocalíptico do II–I a.C.; citado explicitamente em Jd 14–15). *Assunção de Moisés* (apócrifo; fonte de Jd 9).
+- *1 Enoque* 1:9; 6–10 (texto judaico apocalíptico do III–II a.C.; citado explicitamente em Jd 14–15). *Assunção de Moisés* (apócrifo; fonte de Jd 9).
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 115, 128–131 (igualdade de origem dos Espíritos; inexistência do diabo); q. 909 (esforço próprio); q. 913–917 (orgulho e egoísmo); q. 1009, 116 (penas proporcionais; progresso indefinido).
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte cap. IX ("Os demônios"); 1ª parte caps. VI–VII (penas temporárias e medicinais).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. X (indulgência com as faltas alheias); cap. XI (amar o próximo); cap. XXVII–XXVIII (a prece).

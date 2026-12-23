@@ -91,7 +91,7 @@ Além dos seis eixos acima, a obra trabalha de modo recorrente:
 
 - **Vigilância no testemunho** — caps. 86 ("Jesus e os amigos"), 87 ("Por que dormis?"), 88 ("Velar com Jesus"), 89 ("O fracasso [...] de Pedro"). O sono dos discípulos no Horto é tomado como figura permanente da invigilância cristã.
 - **Cristo como única porta** — caps. 142 ("Um só Senhor") e 178 ("A porta divina"), em torno de João 10.9. Recusa do duplo serviço e da fragmentação da fidelidade.
-- **Educação no lar** — cap. 12 (sobre João 8.38). Os pais como primeiros mentores; recusa da delegação à "sociologia improvisada".
+- **Educação no lar** — cap. 12 (sobre João 8.38). Os pais como primeiros mentores; recusa da delegação a sociólogos improvisados.
 - **Responsabilidade pessoal** — cap. 14 ("Em ti mesmo", sobre Romanos 14.22). A confiança em si próprio diante de Deus como exigência cotidiana, não como autossuficiência.
 - **Recepção da incompreensão alheia** — caps. 2 ("Segue-me tu"), 86, 177 ("Opiniões convencionais"). Tese: o discípulo é compelido a tolerar a dissonância da multidão sem perder o serviço próprio.
 - **Novo mandamento e solidariedade na comunidade cristã** — cap. 179 (sobre João 13.34). A diferença entre *"ama o próximo como a ti mesmo"* (regra áurea geral) e *"que vos ameis uns aos outros como eu vos amei"* (regime interno da comunidade) é tratada como distinção doutrinária — não redundância.

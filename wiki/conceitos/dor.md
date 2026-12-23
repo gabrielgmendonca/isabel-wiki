@@ -42,7 +42,7 @@ Em *O Problema do Ser e do Destino* (caps. 26–27), Denis dedica duas longas an
 
 > "Tudo o que vive, cá embaixo, sofre: a Natureza, o animal, o homem." (Léon Denis, *O Problema do Ser*, cap. 26)
 
-Denis argumenta que a dor e o prazer são as duas formas extremas da sensação — inseparáveis, ambos necessários à educação do ser. O sofrimento é "condição do progresso" e "preço da virtude": sem a sombra, não se aprecia a luz; sem a privação, não se saboreia o bem adquirido.
+Denis argumenta que a dor e o prazer são as duas formas extremas da sensação — inseparáveis, ambos necessários à educação do ser. O sofrimento é "condição do progresso" e, como Denis já dissera no cap. 18, "preço da virtude": sem a sombra, não se aprecia a luz; sem a privação, não se saboreia o bem adquirido.
 
 A dor produz o gênio — "De Homero a Dante, a Camões, a Tasso, a Milton, e, além deles, todos os grandes homens têm sofrido" — e forja heróis e mártires: "A história do mundo não é outra coisa senão a sagração do espírito pela dor."
 
@@ -82,7 +82,7 @@ Em [[wiki/obras/desperte-e-seja-feliz]] cap. 21 ("Dor-reparação"), Joanna de �
 - **Dor-conquista** — dor pela qual o espírito **adquire** virtude antes não possuída (paciência, resignação ativa, fé raciocinada). Não há a *priori* dívida pretérita; é trabalho construtivo positivo.
 - **Dor-resgate** — dor que **paga** débito reencarnatório, na linha clássica da [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|Lei de Causa e Efeito]]. Joanna nuança: "A tua é resgate, sim, que o teu amor não conseguiu evitar" — a dor-resgate é a dor que o amor anterior não soube prevenir.
 
-A tipologia é **convergente, porém não idêntica**, à de André Luiz em *Ação e Reação*: a dor-elevação corresponde à dor-evolução de Druso, e a dor-resgate corresponde à dor-expiação. A categoria **dor-conquista** (positiva, sem dívida prévia) é cunhagem joanniana sem equivalente direto em André Luiz, mais próxima do que Léon Denis trata como "preço da virtude" (cap. 26 de *O Problema do Ser e do Destino*).
+A tipologia é **convergente, porém não idêntica**, à de André Luiz em *Ação e Reação*: a dor-elevação corresponde à dor-evolução de Druso, e a dor-resgate corresponde à dor-expiação. A categoria **dor-conquista** (positiva, sem dívida prévia) é cunhagem joanniana sem equivalente direto em André Luiz, mais próxima do que Léon Denis trata como "preço da virtude" (cap. 18 de *O Problema do Ser e do Destino*).
 
 A diretriz pastoral é a mesma das duas tipologias anteriores: **diante da própria dor, não saltar ao juízo apressado de "estou pagando"**. Pode ser elevação, pode ser conquista, pode ser resgate — e a leitura amorosa vence as três muito antes da hipótese punitiva.
 
@@ -111,7 +111,7 @@ A formulação é convergente com ESE cap. V e com Léon Denis ("A dor [...] é 
 ## Aplicação prática
 
 - Compreender a dor como transitória e educativa alivia a revolta e abre caminho para a resignação ativa.
-- A dor alheia convida à caridade e à compaixão: "considerai as dores tão ignoradas dos pequenos, dos deserdados" (Denis, cap. 27).
+- A dor alheia convida à caridade e à compaixão: "considerai as dores tão ignoradas dos pequenos, dos deserdados" (Denis, cap. 26).
 - A vontade pode "domar, vencer a dor, ou, pelo menos, utilizá-la em nosso proveito" (Denis, cap. 26).
 
 Ver [[wiki/conceitos/potencias-da-alma]].

@@ -52,7 +52,7 @@ O Reino de Deus se edifica pela **bondade sincera do coração** e "começa em n
 
 ### 4. "Seja feita a tua vontade" — discernir e cumprir, com alegria
 
-Fazer a vontade de Deus é **obedecer-lhe às leis e submeter-se sem queixa**. O sofrimento é "chama invisível" que aperfeiçoa a alma, como o fogo que apura o vaso do oleiro. O apóstolo **João**, que cumpre a tarefa pedida pelo pai Zebedeu mas volta de "semblante contrafeito", recebe de Jesus a lição de que falta ainda "um dever a cumprir — o dever de permaneceres alegre por haveres correspondido à confiança do Céu". Corresponde ao comentário de Kardec sobre a submissão filial à vontade divina (ESE, cap. XXVIII, item 3-III).
+Fazer a vontade de Deus é **obedecer-lhe às leis e submeter-se sem queixa**. O sofrimento e a luta são "chamas invisíveis" que aperfeiçoam a alma, como o fogo que apura o vaso do oleiro. O apóstolo **João**, que cumpre a tarefa pedida pelo pai Zebedeu mas volta de "semblante contrafeito", recebe de Jesus a lição de que falta ainda "um dever a cumprir — o dever de permaneceres alegre por haveres correspondido à confiança do Céu". Corresponde ao comentário de Kardec sobre a submissão filial à vontade divina (ESE, cap. XXVIII, item 3-III).
 
 ### 5. "O pão nosso de cada dia" — pão material e pão espiritual; o trabalho
 

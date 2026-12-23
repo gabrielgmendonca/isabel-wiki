@@ -16,8 +16,8 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293894&avancada=true&tf
 ## Identificação
 
 - **Nome completo:** Zilda Gama
-- **Nascimento:** 1878, São José das Três Ilhas, região de Juiz de Fora, Minas Gerais, Brasil
-- **Desencarnação:** 1969, Brasil
+- **Nascimento:** 11 de março de 1878, São José das Três Ilhas, região de Juiz de Fora, Minas Gerais, Brasil
+- **Desencarnação:** 10 de janeiro de 1969, Rio de Janeiro, Brasil
 - **Função:** Professora e médium psicógrafa; uma das primeiras romancistas mediúnicas do Brasil
 - **Nível na hierarquia da wiki:** 3 — Consagrada (médium psicógrafa)
 
@@ -48,3 +48,4 @@ A preencher em futura ingestão.
 ## Fontes
 
 - FEB Editora. Catálogo "Zilda Gama". Disponível em: <https://www.febeditora.com.br/listaprodutos.asp?fil=293894&avancada=true&tfil=Zilda+Gama>. Acesso em: 2026-05-15.
+- *O Consolador*. "Zilda Gama" (datas de nascimento e desencarnação). Disponível em: <https://www.oconsolador.com.br/linkfixo/biografias/zildagama.html>. Localizado por busca em 2026-12-23.

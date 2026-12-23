@@ -54,7 +54,7 @@ A formulação canônica do programa terminológico é defendida em **"Do empreg
 
 > *"Para ser por todos compreendido, é preciso falar como todo o mundo. Ora, é evidente que se tivéssemos qualificado os fenômenos espíritas de miraculosos, o público ter-se-ia enganado quanto ao seu verdadeiro caráter. [...] Considerando-se que a generalidade a isto liga a ideia de uma derrogação das leis naturais, e que os fenômenos espíritas não passam de aplicação dessas mesmas leis, é bem mais simples, e sobretudo mais lógico, dizer claramente: Não, o Espiritismo não faz milagres. Dessa maneira, não há engano nem falsa interpretação."* (RE mai/1867)
 
-A peça de 1867 é **matriz literal de [[wiki/obras/genese|*Gênese*]] cap. XIII** ("Caracteres dos milagres"). Ela amplia a recusa terminológica para **quatro vocábulos correlatos**:
+O tema da peça de 1867 volta, em outro texto, em [[wiki/obras/genese|*Gênese*]] cap. XIII ("Caracteres dos milagres"). Ela amplia a recusa terminológica para **quatro vocábulos correlatos**:
 
 | Vocábulo | Razão da recusa |
 |---|---|
@@ -103,7 +103,7 @@ Em [[wiki/obras/revista-espirita-1866|RE dez/1866]], Kardec enfrenta **três hip
 2. **Hipótese da alucinação subjetiva** — descartada pelos próprios exames oficiais (Dr. Pinel concluiu apenas pela *"possibilidade"* de alucinação, sem encontrar sintomas; observação prolongada em Charenton não detectou patologia). Mais decisivamente: a hipótese da alucinação não explica as **revelações verificáveis** (conhecimento prévio de eventos que vão acontecer, identificação de pessoas que Martin não conhece, transcrição de conversa em inglês que Martin não falava).
 3. **Hipótese dos efeitos ópticos** — refutação cirúrgica de Kardec: como aparelhos ópticos complicados poderiam ter sido dispostos *"num campo isolado de qualquer habitação"*, em pleno sol, num porão escuro, na escada de um hotel, no interior de um celeiro, dentro de uma igreja durante o ofício, e segui-lo até Charenton? *"Estas espécies de imagens artificiais são vistas por todos os espectadores. Como é que dentro da igreja e ao sair da igreja somente Martin viu o indivíduo?"*
 
-O diagnóstico positivo: **mediunidade vidente, auditiva e escrevente** (caso natural sob leis dos fluidos), com prova de identidade externa e múltipla. Caso paralelo estruturalmente a [[wiki/personalidades/maria-dagreda|Maria d'Agreda]] (RE nov/1860) e ao Padre Dégenettes (RE ago/1865), compondo a série de fenômenos católicos relidos pelo Espiritismo como mediunidade autêntica — e demolindo a tese do *"demônio único agente"* defendida por bispos contemporâneos.
+O diagnóstico positivo: **mediunidade vidente, auditiva e escrevente** (caso natural sob leis dos fluidos), com prova de identidade externa e múltipla. Caso paralelo estruturalmente a [[wiki/personalidades/maria-dagreda|Maria d'Agreda]] (RE nov/1860) e ao Padre Dégenettes (RE ago/1865), compondo a série de fenômenos católicos relidos pelo Espiritismo como mediunidade autêntica — e demolindo a tese do demônio como único agente defendida por bispos contemporâneos.
 
 ### Recusa de profecias apocalípticas datadas — "O fim do mundo em 1911" ([[wiki/obras/revista-espirita-1868|RE abr/1868]])
 
@@ -138,7 +138,7 @@ Nenhuma. O conceito é fixado por Kardec na *Revista* de 1860 e entra intacto em
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, set/1860, "O maravilhoso e o sobrenatural" (artigo programático). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- KARDEC, Allan. *Revista Espírita*, set/1860, "O maravilhoso e o sobrenatural" (artigo programático). Edição local: [[raw/kardec/revista-espirita/1860/09-setembro|raw/kardec/revista-espirita/1860/]].
 - KARDEC, Allan. *Revista Espírita*, out/1859, "Os milagres"; nov/1859, "Observações a propósito do vocábulo milagre" (formulações antecedentes).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. XIII (Os fluidos), cap. XIV (Os fluidos no organismo), cap. XV (Os milagres do Evangelho).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 1ª parte, cap. I.

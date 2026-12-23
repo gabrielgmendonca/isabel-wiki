@@ -26,10 +26,10 @@ Ficou cego nos últimos anos de vida, mas continuou a trabalhar e a escrever com
 
 ## Principais obras
 
-- *Depois da Morte* (1890)
+- *Depois da Morte* (1889 ou 1890, conforme a fonte)
 - *Cristianismo e Espiritismo* (1898)
-- *No Invisível* (1904)
-- *O Problema do Ser e do Destino* (1908/1922)
+- *No Invisível* (1903)
+- *O Problema do Ser e do Destino* (1905 ou 1908, conforme a fonte; ed. revista de 1922)
 - *O Gênio Céltico e o Mundo Invisível* (1927)
 - *Joana d'Arc Médium* (1910)
 - *O Porquê da Vida*

@@ -41,7 +41,7 @@ Jean Reynaud é tratado por Kardec como **antecedente filosófico explícito da 
 
 A **carta ao *Journal des Débats*** (RE ago/1862) é resposta ao Sr. Franck, que o tomara por partidário do panteísmo e da metempsicose. Reynaud repele as duas acusações e apresenta a vida atual como termo de uma série de existências análogas. Kardec a comenta como prova de que não foi o primeiro a proclamar a pluralidade das existências.
 
-Posteriormente (após sua morte em 28/06/1863), Reynaud dá comunicações espontâneas em três contextos diferentes — Sociedade Espírita de Paris, reunião familiar em Paris, e Bordeaux — por intermédio de **três médiuns diferentes e desconhecidos entre si**, configurando caso de **identidade cruzada por concordância** (ver [[wiki/conceitos/identidade-dos-espiritos]]). As comunicações entram em [[wiki/obras/ceu-e-inferno|C&I]], 2ª parte, cap. II ("Espíritos felizes").
+Posteriormente (após sua morte em 28/06/1863), Reynaud dá comunicações espontâneas em três contextos diferentes — Sociedade Espírita de Paris, reunião familiar em Paris, e Bordeaux — por intermédio de **três médiuns diferentes e desconhecidos entre si**, do que Kardec, sem "provas materiais da identidade", tira apenas uma **"presunção de identidade"** pela analogia dos pensamentos e da linguagem (ver [[wiki/conceitos/identidade-dos-espiritos]]). As comunicações entram em [[wiki/obras/ceu-e-inferno|C&I]], 2ª parte, cap. II ("Espíritos felizes").
 
 ## Situação no mundo espiritual (após 28/06/1863)
 

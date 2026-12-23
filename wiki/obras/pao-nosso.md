@@ -102,7 +102,7 @@ E a bem-aventurança não é conforto fácil: *"O Mestre categoriza sacrifícios
 
 ### 7. Programa moral sintético no capítulo de fechamento
 
-Cap. 180 *Crê e segue* (João 17.18 — *"Assim como tu me enviaste ao mundo, também eu os enviei ao mundo"*) encerra a obra com uma comissão direta ao "discípulo espiritista-cristão" e desemboca numa enumeração programática:
+Cap. 180 *Crê e segue* (João 17.18 — *"Assim como tu me enviaste ao mundo, também eu os enviei ao mundo"*) encerra a obra com uma comissão direta ao discípulo e desemboca numa enumeração programática:
 
 > "Não te contentarás em distribuir moedas e benefícios imediatos. Darás sempre algo de ti mesmo ao que necessita. Não somente perdoarás. Compreenderás o ofensor, auxiliando-o a reerguer-se. Não criticarás. Encontrarás recursos inesperados de ser útil. Não deblaterarás. Valer-te-ás do tempo para materializar os bons pensamentos que te dirigem. Não disputarás inutilmente. Encontrarás o caminho do serviço aos semelhantes em qualquer parte. Não viverás simplesmente no combate palavroso contra o mal. Reterás o bem, semeando-o com todos. Não condenarás. Descobrirás a luz do amor para fazê-la brilhar em teu coração, até o sacrifício. Ora e vigia. Ama e espera. Serve e renuncia." (cap. 180)
 

@@ -144,7 +144,7 @@ Cinco eixos:
 
 1. **Subordinação ao Cristo como porta.** Alexandre lembra que "o próprio Jesus nos afirma: 'eu sou a porta… se alguém entrar por mim será salvo e entrará, sairá e achará pastagens'" (cf. Jo 10:9) e conclui: "Sem o Cristo, a mediunidade é simples 'meio de comunicação' e nada mais, mera possibilidade de informação, como tantas outras, da qual poderão assenhorear-se também os interessados em perturbações" (cap. 9). A formulação retoma 1 Co 13 e ESE cap. XV: o fenômeno sem caridade é vazio.
 2. **Universalidade.** "O valor mediúnico não é dom de privilegiados, é qualidade comum a todos os homens, requisitando a boa vontade sincera no terreno da elevação" (cap. 9) — eco direto de LM, 2ª parte, cap. XIV, item 159.
-3. **Recusa do fenomenismo.** "Não provoqueis o desenvolvimento prematuro de vossas faculdades psíquicas! Ver sem compreender ou ouvir sem discernir pode ocasionar desastres vultosos ao coração" (cap. 9). Coerente com a passagem do "período da curiosidade" ao "período da filosofia" em *Viagem Espírita em 1862*.
+3. **Recusa do fenomenismo.** "Não provoqueis o desenvolvimento prematuro de vossas faculdades psíquicas! Ver sem compreender ou ouvir sem discernir pode ocasionar desastres vultosos ao coração" (cap. 9). Coerente com a passagem do "período da curiosidade" ao segundo período, "o da filosofia", em *Viagem Espírita em 1862*.
 4. **Princípio de afinidade.** "Sem os valores da preparação, encontrareis irremediavelmente a companhia dos que fogem aos processos educativos do Senhor" (cap. 9). Aplicação direta da [[wiki/conceitos/escala-espirita|escala espírita]] como lei magnética: cada um atrai o seu nível.
 5. **Mediunidade ≠ santificação.** "Não julgueis que a morte da forma santifique o ser que a habitou! [...] Desencarnação não expressa santificação" (cap. 9). Releitura de LM 2ª parte cap. XIX, item 223 (o Espírito do médium é intérprete) e cap. XXIV (identidade dos Espíritos).
 
@@ -208,7 +208,7 @@ A obra é um tratado sistemático de tipologia mediúnica: psicofonia consciente
 
 ## Na *Viagem Espírita em 1862*
 
-Kardec registra a multiplicação dos médiuns e o declínio dos de efeitos físicos em favor dos de comunicações inteligentes (moralistas) — confirmando a passagem do "período da curiosidade" ao "período da filosofia". Enfatiza o **desinteresse** como qualidade essencial:
+Kardec registra a multiplicação dos médiuns e o declínio dos de efeitos físicos em favor dos de comunicações inteligentes (moralistas) — confirmando a passagem do "período da curiosidade" ao segundo período, "o da filosofia". Enfatiza o **desinteresse** como qualidade essencial:
 
 > "Os médiuns interesseiros e profissionais são desconhecidos nos lugares que visitamos [...]. Aquele que [...] fizesse profissão de sua faculdade não inspiraria a menor confiança; muito ao contrário, seria repelido por todos os grupos." (Kardec, *Viagem Espírita em 1862*, Impressões gerais)
 

@@ -17,9 +17,9 @@ status: ativo
 
 ## Papel (no Espiritismo)
 
-Adversário materialista de quem [[wiki/personalidades/allan-kardec]] extrai a polêmica anti-materialista mais sustentada de **1864**. Renan publica *La Vie de Jésus* em **junho de 1863** — primeiro volume da projetada *Histoire des origines du christianisme* (oito volumes, 1863–1883). O livro é sucesso editorial fulminante (60.000 exemplares no primeiro semestre, traduzido em 11 línguas em dois anos) e escândalo eclesiástico imediato — Renan apresenta Jesus como **homem extraordinário, sem natureza divina**, fundador moral mas não miraculoso.
+Adversário de quem [[wiki/personalidades/allan-kardec]] extrai a polêmica anti-materialista mais sustentada de **1864**. Renan publica *La Vie de Jésus* em **junho de 1863** — primeiro volume da projetada *Histoire des origines du christianisme* (oito volumes, 1863–1883). O livro é sucesso editorial fulminante (60.000 exemplares no primeiro semestre, traduzido em 11 línguas em dois anos) e escândalo eclesiástico imediato — Renan apresenta Jesus como **homem extraordinário, sem natureza divina**, fundador moral mas não miraculoso.
 
-Para Kardec, o problema central de Renan **não é o anti-dogmatismo** (Kardec também recusa a divindade ontológica de Jesus, mantendo a ordem moral de [[wiki/personalidades/jesus|Jesus]] como Espírito superior puro encarnado — ver [[wiki/conceitos/tres-revelacoes]]) — **é o materialismo confessado** que torna impossível qualquer leitura adequada da obra espiritual de Jesus. Kardec dedica **dois artigos extensos** na *Revista Espírita* à refutação:
+Para Kardec, o problema central de Renan **não é o anti-dogmatismo** (Kardec também recusa a divindade ontológica de Jesus, mantendo a ordem moral de [[wiki/personalidades/jesus|Jesus]] como Espírito superior puro encarnado — ver [[wiki/conceitos/tres-revelacoes]]) — **é a negação do mundo invisível**, que torna impossível qualquer leitura adequada da obra espiritual de Jesus. Kardec dedica **dois artigos extensos** na *Revista Espírita* à refutação:
 
 - **"A vida de Jesus, de Renan"** — RE mai/1864, primeiro artigo (ver [[wiki/obras/revista-espirita-1864]]).
 - **"A vida de Jesus, pelo Sr. Renan (2º artigo)"** — RE jun/1864.
@@ -36,7 +36,7 @@ Kardec lê isso como **profissão de fé espiritualista implícita** — *"verda
 
 > *"A menos que se suponha que o Sr. Renan tenha representado uma comédia indigna, é impossível que tais palavras brotem da pena de um homem que crê no nada. [...] Tomando as formas dessa dedicação como expressão conscienciosa do pensamento do autor, aí se encontra mais que um vago pensamento espiritualista. [...] É o quadro da alma individual, com a lembrança de suas afeições e ocupações terrenas, voltando aos lugares que habitou, junto às pessoas amadas. O Sr. Renan não falaria assim a um mito, a um ser abismado no nada. Para ele, a alma de sua irmã está ao seu lado. [...] Sem disso se dar conta, ele faz, como tantos outros, uma verdadeira evocação."* (Kardec, RE mai/1864)
 
-A dedicatória contradiz, na prática, a tese metodológica do livro — observação que Kardec mobiliza para mostrar que o materialismo de Renan **não é coerente consigo mesmo**.
+A dedicatória contradiz, na prática, a tese metodológica do livro — observação que Kardec mobiliza para mostrar que Renan **não é coerente consigo mesmo**. No artigo de junho, conclui que a dedicatória *"exprime mais o seu desejo do que a sua crença"*.
 
 ## Demolição da tese central
 
@@ -50,7 +50,7 @@ Resposta de Kardec:
 
 ## Tese metodológica de Kardec contra Renan
 
-A crítica fundamental é **epistemológica**: o materialismo confessado de Renan o torna incompetente para julgar uma obra espiritual.
+A crítica fundamental é **epistemológica**: Renan não crê num mundo espiritual e por isso julga mal uma obra espiritual. Kardec reconhece que ele *"nega o ateísmo e o materialismo"*, por admitir um princípio inteligente universal, mas vê na obra inteira *"a negação desse mundo invisível"* (RE jun/1864).
 
 > *"A obra do Cristo era toda espiritual. Ora, desde que o Sr. Renan não crê na espiritualização do ser, nem num mundo espiritual, naturalmente deveria tomar o avesso de suas palavras e julgá-lo do ponto de vista exclusivamente material. Julgando uma obra espiritual, um materialista ou um panteísta é como um surdo julgando uma peça de música."* (Kardec, RE jun/1864)
 
@@ -58,7 +58,7 @@ As passagens em que Renan mostra Jesus cercado de "garotos alegres" e "filhas do
 
 ## Posição doutrinária de Kardec
 
-A polêmica é **dupla**: contra o materialismo de Renan e contra a defesa católica do dogma. Kardec não adere ao Pe. Gratry (refutador católico de Renan citado favoravelmente em RE jun/1864) — sua crítica é de **terceiro lado**: a leitura espírita reconhece em Jesus o Espírito superior puro encarnado, fundador moral autêntico, autor de uma obra *espiritual* (não material), cuja leitura adequada exige a chave do mundo invisível e da vida futura. Renan vê só a casca material; o católico vê só o dogma; o espírita lê o sentido moral profundo.
+A polêmica é **dupla**: contra a leitura materializante de Renan e contra a defesa católica do dogma. Kardec não adere ao Pe. Gratry (refutador católico de Renan citado favoravelmente em RE jun/1864) — sua crítica é de **terceiro lado**: a leitura espírita reconhece em Jesus o Espírito superior puro encarnado, fundador moral autêntico, autor de uma obra *espiritual* (não material), cuja leitura adequada exige a chave do mundo invisível e da vida futura. Renan vê só a casca material; o católico vê só o dogma; o espírita lê o sentido moral profundo.
 
 > *"O Espiritismo, a seu turno, vem dar a sua teoria. Ele se apoia na psicologia experimental; ele estuda a alma, não só durante a vida, mas após a morte; ele a observa em estado de isolamento; ele a vê agir em liberdade, ao passo que a filosofia ordinária só a vê em união com o corpo, submetida aos entraves da matéria, razão pela qual muitas vezes confunde causa e efeito."* (Kardec, RE mai/1864)
 
@@ -67,7 +67,7 @@ A polêmica é **dupla**: contra o materialismo de Renan e contra a defesa cató
 - [[wiki/personalidades/jesus]] — figura central da polêmica.
 - [[wiki/personalidades/allan-kardec]] — autor das duas refutações.
 - [[wiki/obras/revista-espirita-1864]] — volume onde se desenvolve a polêmica (mai + jun/1864).
-- [[wiki/conceitos/materialismo]] — posição de Renan.
+- [[wiki/conceitos/materialismo]] — Kardec nota que Renan o nega, mas julga a obra do Cristo *"do ponto de vista exclusivamente material"*.
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — publicado simultaneamente (abr/1864), constitui a contraposição doutrinária positiva.
 - [[wiki/conceitos/maravilhoso-e-sobrenatural]] — recusa da divindade taumatúrgica como argumento, em comum com Renan; mas Kardec a substitui pela leitura fluídica das curas e aparições, não pela negação materialista.
 
@@ -75,5 +75,5 @@ A polêmica é **dupla**: contra o materialismo de Renan e contra a defesa cató
 
 - KARDEC, Allan. "A vida de Jesus, de Renan". *Revista Espírita*, maio de 1864.
 - KARDEC, Allan. "A vida de Jesus, pelo Sr. Renan (2º artigo)". *Revista Espírita*, junho de 1864.
-- RENAN, Ernest. *La Vie de Jésus*. Paris: Calmann-Lévy, 1863. (Primeiro volume de *Histoire des origines du christianisme*.)
+- RENAN, Ernest. *Vie de Jésus*. Paris: Michel Lévy frères, 1863. (Primeiro volume de *Histoire des origines du christianisme*.)
 - Edição local da *Revista*: [[raw/kardec/revista-espirita/1864/01-janeiro|raw/kardec/revista-espirita/1864/]].

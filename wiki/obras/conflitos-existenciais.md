@@ -120,7 +120,7 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 
 ## Aportes específicos frente à série
 
-1. **Forma de manual clínico-doutrinário uniforme** (psicogênese / transtornos / terapia) — única na bibliografia Joanna. Os volumes anteriores são tratados ou homilias; este volume é catálogo. A forma é a tese: a psicopatologia organizada por taxonomia clínica recebe enfoque doutrinário sistemático.
+1. **Forma de manual clínico-doutrinário uniforme** (psicogênese / transtornos / terapia), repetida capítulo a capítulo. A forma é a tese: a psicopatologia organizada por taxonomia clínica recebe enfoque doutrinário sistemático.
 
 2. **Cristalização da tese medo×amor** (cap. 4) — a fórmula *"a escolha é de cada um: o medo ou o amor, já que os dois não convivem no mesmo espaço emocional"* sintetiza, em uma sentença, a tese amor-terapêutica que se desenvolveu em [[wiki/obras/amor-imbativel-amor]] (1998) e que aqui se cristaliza como antídoto único e operacional. Ver [[wiki/conceitos/medo]].
 

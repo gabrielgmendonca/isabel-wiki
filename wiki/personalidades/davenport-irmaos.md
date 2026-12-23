@@ -24,13 +24,13 @@ Os irmãos Davenport ocupam **lugar editorial significativo** em três volumes c
 
 **Janeiro de 1866 — eco residual.** No artigo "A jovem cataléptica da Suábia" (RE jan/1866), Kardec comenta uma notícia de jornal que falava das *"charlatanices dos Irmãos Davenport"* — sinal de que o caso ainda repercutia.
 
-**Julho–setembro de 1866 — Bruxelas.** Irmãos Davenport passam pela Bélgica. **Sem incidentes** comparáveis aos de Paris. Sessões no *Círculo Artístico e Literário* de Bruxelas atraem público culto (incluindo o ministro Rogier dos Negócios Estrangeiros). O cronista **Sr. Bertram** (pseudônimo de **Eugène Landois**) publica análise extensa no *Office de Publicité* (8 e 22/07/1866), recebida favoravelmente. Kardec transcreve quase integralmente no número de **RE set/1866** ("Os irmãos Davenport em Bruxelas" + "Crônica de Bruxelas").
+**Julho–setembro de 1866 — Bruxelas.** Irmãos Davenport passam pela Bélgica. **Sem incidentes** comparáveis aos de Paris. Sessões no *Círculo Artístico e Literário* de Bruxelas atraem público culto (incluindo o ministro Rogier dos Negócios Estrangeiros). O cronista **Sr. Bertram** (pseudônimo de **Eugène Landois**) publica análise extensa no *Office de Publicité* (8 e 22/07/1866), em tom cético mas moderado: declara-se entediado com os exercícios e trata os irmãos como prestidigitadores. Kardec transcreve trechos no número de **RE set/1866** ("Os irmãos Davenport em Bruxelas" + "Crônica de Bruxelas").
 
 ### Princípios metodológicos absolutos fixados por Kardec
 
 A partir do caso Davenport, Kardec cristaliza três princípios absolutos que estruturam definitivamente a doutrina espírita sobre mediunidade pública:
 
-**1. Princípio absoluto sobre a impossibilidade de garantia.** *"como princípio ABSOLUTO que um médium jamais está seguro de receber um efeito determinado qualquer, porque isso não depende dele. [...] Para prometer a produção de um fenômeno com hora marcada, é preciso ter à disposição meios materiais que não vêm dos Espíritos."* (RE out/1865). É o critério que o caso Davenport fere frontalmente — sessões a hora marcada, em troca de bilhete pago.
+**1. Princípio absoluto sobre a impossibilidade de garantia.** *"como princípio ABSOLUTO que um médium jamais está seguro de receber um efeito determinado qualquer, porque isso não depende dele. [...] Para prometer a produção de um fenômeno com hora marcada, é preciso ter à disposição meios materiais que não vêm dos Espíritos."* (RE out/1865). As sessões dos Davenport eram a hora marcada e com bilhete pago; se dispunham de tais meios materiais, Kardec responde: *"Ignoramo-lo"*.
 
 **2. O médium sério não compete com prestidigitadores.** *"Os Espíritos não são fazedores de peripécias e jamais um médium sério entrará em luta com alguém e, ainda menos, com um prestidigitador."* (RE out/1865).
 
@@ -48,7 +48,7 @@ A crise opera **como filtro doutrinário**: separa espíritas sinceros dos "adep
 
 ## Avaliação espírita dos irmãos Davenport
 
-Kardec **não condena** os Davenport pessoalmente, e tampouco confirma que sejam médiuns autênticos ou prestidigitadores. Adota posição **agnóstica metodológica**:
+Kardec **não condena** os Davenport pessoalmente, e diz que *"tudo tende, pois, a provar que esses jovens eram realmente médiuns de efeitos físicos"*, sem afirmar nem excluir que tenham ampliado as faculdades por artifício, pois não tem *"qualquer prova"* (RE, out/1865). Quanto ao efeito sobre a causa, raciocina pelas duas hipóteses:
 
 *"Se são charlatães, devemos ser gratos a todos os que ajudam a desmascará-los [...]. Se são médiuns verdadeiros, as condições em que se apresentam, sendo de natureza a produzir uma impressão desfavorável, não podem servir utilmente à causa."* (RE, out/1865)
 

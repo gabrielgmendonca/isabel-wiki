@@ -15,7 +15,7 @@ Nos dois programas, Chico Xavier fala de si com simplicidade e humor: o trabalho
 
 ## Humildade e renúncia
 
-### "Não tenho qualidades para sentar-me no lugar que ocupo"
+### "Não tenho qualidades para sentar-me no lugar que momentaneamente ocupo"
 
 **Pergunta** (Almir Guimarães, *Pinga-Fogo I*, 0:01:27): como o apresentador, depois de resumir a vida de Chico, convida-o a falar aos telespectadores?
 
@@ -39,7 +39,7 @@ Chico abre o programa pelo avesso do que a apresentação lhe atribuiu: diz que 
 
 ![Pinga-Fogo II, 0:17:05](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1025s)
 
-A resposta é de uma frase e fecha a conversa de protocolo com Leporace: "de mineiro para mineiro" (0:17:08). Mais adiante no mesmo programa, Leporace desiste de pedir um autógrafo "por humildade" de Chico, e este responde só com agradecimento (2:53:28). A recusa de títulos acompanha a recusa de ser tratado como figura à parte.
+A resposta é de uma frase e fecha a conversa de protocolo com Leporace: "de mineiro para mineiro" (0:17:08). Mais adiante no mesmo programa, Leporace desiste de pedir um autógrafo para não ferir "a sua humildade" (2:53:28). A recusa de títulos acompanha a recusa de ser tratado como figura à parte.
 
 **Nas obras de Chico Xavier.** Em *Entrevistas*, Chico se descreve como o "animal desconhecido que sempre fui", que Emmanuel vai transformando "numa criatura mais ou menos humana" (Emmanuel / Chico Xavier, *Entrevistas*). O tom autodepreciativo é recorrente e deve ser lido como forma de gratidão a Emmanuel, não como descrição de si.
 
@@ -58,7 +58,7 @@ Chico atribui a Emmanuel a informação de que, em existências anteriores, abus
 
 **Nas obras de Chico Xavier.** No prefácio de *Entrevistas*, Chico responde ao projeto de um livro seu: "Não existe Chico Xavier, ele mesmo. Se é que eu tenha que existir, será Chico Xavier/Emmanuel" (Emmanuel / Chico Xavier, *Entrevistas*, Introdução). É a mesma renúncia, dita em outro registro.
 
-**No Pentateuco.** O "abuso da inteligência" tem paralelo direto em ESE, cap. VII, item 13:
+**No Pentateuco.** O abuso da inteligência tem paralelo direto em ESE, cap. VII, item 13:
 
 > "O homem abusa da inteligência como de todas as suas outras faculdades e, no entanto, não lhe faltam ensinamentos que o advirtam de que uma poderosa mão pode retirar o que lhe concedeu." (ESE, cap. VII, item 13)
 
@@ -233,9 +233,9 @@ O mediador pergunta, em tom de brincadeira, se os vinte anos de jejum de título
 ## Síntese
 
 1. **A autoimagem é de instrumento.** Em todas as falas Chico se coloca como servidor: "não tenho qualidades", "apenas Chico", "os livros são deles". É coerente com a humildade de ESE, cap. VII.
-2. **A renúncia é escolha, não incapacidade.** Chico reconhece que poderia escrever obra própria; renuncia por respeito ao trabalho dos bons Espíritos. A razão que dá, o "abuso da inteligência" em vidas passadas, é testemunho pessoal que o Pentateuco não confirma nem refuta.
+2. **A renúncia é escolha, não incapacidade.** Chico reconhece que poderia escrever obra própria; renuncia por respeito ao trabalho dos bons Espíritos. A razão que dá, "abusamos muito da inteligência" em outras vidas, é testemunho pessoal que o Pentateuco não confirma nem refuta.
 3. **A gratuidade tem custo.** O episódio do pai mostra a recusa de dinheiro sob pressão real, na linha de ESE, cap. XXVI, item 1.
-4. **Fé não é ausência de medo.** O avião e a dor de Blecaute mostram um médium que teme, grita e pede amparo; a fé aparece como testemunho apesar do medo (LE, q. 941; ESE, cap. V, item 18).
+4. **Fé não é ausência de medo.** O avião e a dor de Blecaute mostram um médium que teme, grita e pede amparo; a fé aparece como testemunho apesar do medo (ESE, cap. V, item 18). O ideal dado pelos Espíritos vai além: "Ao justo, nenhum temor inspira a morte" (LE, q. 941).
 5. **O humor é parte do caráter.** Loteria, Pelé e Corinthians mostram leveza sem leviandade; o Pentateuco não trata do tema, e a página não força citações.
 6. **Ressalvas.** São falas de improviso, sem revisão. O livro *Entrevistas* confirma o essencial da infância e da mãe, mas não traz os episódios do avião, dos empregos e da loteria.
 

@@ -20,7 +20,7 @@ Em [[wiki/obras/cronicas-de-alem-tumulo]] cap. 19 ("Carta a Maria Lacerda de Mou
 
 A carta articula três pontos:
 
-1. **Diagnóstico geopolítico de 1934-35**: enumera Mussolini, Hitler ("Alemanha hitlerista expulsa Einstein"), Internacional Armamentista, "Intelligence Service" inglês, Japão sobre a China, guerra civil espanhola, Rússia comunista, repúblicas sul-americanas — ascensão dos totalitarismos e descrédito das pacificações de Genebra.
+1. **Diagnóstico geopolítico de 1936**: enumera Mussolini, Hitler ("Alemanha hitlerista expulsa Einstein"), Internacional Armamentista, "Intelligence Service" inglês, Japão sobre a China, guerra civil espanhola, Rússia comunista, repúblicas sul-americanas — ascensão dos totalitarismos e descrédito das pacificações de Genebra.
 2. **Impotência dos pensadores encarnados**: *"Os pensadores, Maria Lacerda, são impotentes para salvar o mundo da desgraça em que ele próprio submergiu."* A confusão deve "processar-se" para que "se destrua o edifício milenar dos hábitos e dos preconceitos".
 3. **Conclamação à colaboração espiritual**: convite a integrar-se à "vanguarda dos tempos" que articula a Doutrina dos Espíritos com a crítica da civilização — *"de você, Maria Lacerda, que vive espiritualmente na vanguarda dos tempos, nós esperamos um grande coeficiente de forças em favor do nosso triunfo na alma das massas."*
 

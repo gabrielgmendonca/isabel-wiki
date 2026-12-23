@@ -39,7 +39,7 @@ A *Revista* é fundada **menos de um ano depois** da 1ª edição de *O Livro do
 | **[[raw/kardec/revista-espirita/1858/04-abril|Abril]]** | "Período psicológico" (carta do Sr. Georges); "O Espiritismo entre os druidas" (tríades bárdicas; os três círculos: *ceugant* / *abred* / *gwynfyd*); "Deus e o universo"; "Os três círculos"; "O círculo de Abred"; "Evocação de Espíritos na Abissínia"; "O Sr. Home — III". |
 | **[[raw/kardec/revista-espirita/1858/05-maio|Maio]]** | "Teoria das manifestações físicas — I" (introdução do papel do fluido universal e do perispírito); "O Espírito batedor de Bergzabern — I" (caso de manifestações físicas em casa alemã); "O orgulho" (dissertação moral por São Luís via Ermance Dufaux); "As metades eternas" (refutação da pré-destinação amorosa); "Morte de Luís XI"; "**Sociedade Parisiense de Estudos Espíritas — fundada em Paris a 1º de abril de 1858**" (anúncio). |
 | **[[raw/kardec/revista-espirita/1858/06-junho|Junho]]** | "Teoria das manifestações físicas — II" (com 30+ perguntas a São Luís sobre o fluido universal, o perispírito e o poder de Home); "O Espírito batedor de Bergzabern — II"; "A preguiça" (dissertação moral por São Luís via Ermance Dufaux); "Confissões de Luís XI" (continuação); "Henri Martin — sua opinião sobre as comunicações" extracorpóreas. |
-| **[[raw/kardec/revista-espirita/1858/07-julho|Julho]]** | "A inveja" (dissertação moral por São Luís via Ermance Dufaux); "Uma nova descoberta fotográfica" e "Considerações sobre a fotografia espontânea" (sobre fotografia espírita); "O Espírito batedor de Bergzabern — III"; "Espíritos impostores — O falso padre Ambrósio"; "Uma lição de caligrafia por um Espírito". |
+| **[[raw/kardec/revista-espirita/1858/07-julho|Julho]]** | "A inveja" (dissertação moral por São Luís, médium Sr. D...); "Uma nova descoberta fotográfica" e "Considerações sobre a fotografia espontânea" (sobre fotografia espírita); "O Espírito batedor de Bergzabern — III"; "Espíritos impostores — O falso padre Ambrósio"; "Uma lição de caligrafia por um Espírito". |
 | **[[raw/kardec/revista-espirita/1858/08-agosto|Agosto]]** | "Contradições na linguagem dos Espíritos"; "A caridade pelo Espírito de S. Vicente de Paulo"; "O Espírito batedor de Dibbelsdorf"; "A propósito dos desenhos de Júpiter"; "Habitações em Júpiter". |
 | **[[raw/kardec/revista-espirita/1858/09-setembro|Setembro]]** | "Propagação do Espiritismo"; "Platão e a doutrina da escolha das provas" — transcrição do Mito de Er (*República*, livro X) como antecipação grega do livre-arbítrio na escolha das provas reencarnatórias; "Um aviso de além-túmulo"; "Os gritos na noite de São Bartolomeu"; "Os talismãs — medalha cabalística"; "Suicídio por amor" (problema moral). |
 | **[[raw/kardec/revista-espirita/1858/10-outubro|Outubro]]** | "**Obsedados e subjugados**" — definição dos três graus de constrangimento espiritual (obsessão, subjugação, fascinação) com o caso longo do Sr. F… subjugado pelo Espírito François Dillois; "Emprego oficial do magnetismo animal"; "O magnetismo e o sonambulismo ensinados pela igreja"; "Assassinato de cinco crianças por outra de doze anos" (problema moral); "Questões de Espiritismo legal". |
@@ -75,16 +75,16 @@ Quatro artigos organizam o argumento reencarnatório do volume:
 - **"A pluralidade dos mundos" e "Júpiter e alguns outros mundos" (mar/ago)** — desdobramento do princípio de que a Terra não é o único habitáculo dos Espíritos. Ver [[wiki/conceitos/pluralidade-dos-mundos-habitados]].
 - **"O Espiritismo entre os druidas" (abr)** — apresenta os três círculos da existência segundo as tríades bárdicas (*ceugant*, círculo do vazio, exclusivo de Deus; *abred*, círculo das migrações por onde a alma progride; *gwynfyd*, círculo da felicidade) como antecipação druídica da doutrina espírita. "Sem estas três coisas nada pode existir, exceto Deus" (tríade XIV).
 - **"Platão e a doutrina da escolha das provas" (set)** — transcrição do Mito de Er (*República*, livro X), com Sócrates expondo a Glauco a alegoria do Fuso da Necessidade: as almas escolhem a próxima existência segundo seu discernimento, e o resultado depende da experiência adquirida. Confirmação grega antiga do livre-arbítrio na escolha das provas.
-- **"Pluralidade das existências" (nov)** — argumento filosófico longo independente da intervenção dos Espíritos: as objeções triviais ("é desagradável recomeçar"), as questões insolúveis sem reencarnação (aptidões inatas desiguais, ideias inatas, vícios precoces, civilizações em graus diferentes), e a refutação da metempsicose pitagórica. Ver [[wiki/conceitos/pluralidade-das-existencias]] e [[wiki/conceitos/reencarnacao]].
+- **"Pluralidade das existências" (nov)** — argumento filosófico longo independente da intervenção dos Espíritos: as objeções triviais (há quem não queira "recomeçar numa outra" existência), as questões insolúveis sem reencarnação (aptidões inatas desiguais, ideias inatas, vícios precoces, civilizações em graus diferentes), e a refutação da metempsicose pitagórica. Ver [[wiki/conceitos/pluralidade-das-existencias]] e [[wiki/conceitos/reencarnacao]].
 
-### 5. Moral aplicada — dissertações por São Luís via Ermance Dufaux
+### 5. Moral aplicada — dissertações por São Luís
 
-Quatro dissertações morais ditadas por [[wiki/personalidades/sao-luis]] à Srta. Ermance Dufaux, em série mensal:
+Quatro dissertações morais ditadas por [[wiki/personalidades/sao-luis]], as três primeiras à Srta. Ermance Dufaux:
 
 - **"A avareza"** (RE, fev/1858 — ditada em 6/1/1858)
 - **"O orgulho"** (RE, mai/1858)
 - **"A preguiça"** (RE, jun/1858)
-- **"A inveja"** (RE, jul/1858)
+- **"A inveja"** (RE, jul/1858 — médium Sr. D..., que começava a desenvolver a mediunidade)
 
 Em agosto soma-se **"A caridade pelo Espírito de S. Vicente de Paulo"**, fechando o ciclo das paixões. Esse é o primeiro material moral sistemático organizado por Kardec, **seis anos antes** de *O Evangelho Segundo o Espiritismo* (1864). Ver [[wiki/conceitos/avareza]], [[wiki/conceitos/orgulho]], [[wiki/conceitos/egoismo]], [[wiki/conceitos/caridade]].
 
@@ -104,7 +104,7 @@ A nota institucional mais relevante do volume aparece em maio: o anúncio da fun
 
 ## Comunicantes recorrentes
 
-- **[[wiki/personalidades/sao-luis]]** — orientador habitual da Sociedade. Quatro dissertações morais por intermédio de Ermance Dufaux; "Teoria das manifestações físicas" (mai/jun); "A fatalidade e os pressentimentos" (mar).
+- **[[wiki/personalidades/sao-luis]]** — orientador habitual da Sociedade. Quatro dissertações morais, três por intermédio de Ermance Dufaux e uma pelo Sr. D...; "Teoria das manifestações físicas" (mai/jun); "A fatalidade e os pressentimentos" (mar).
 - **[[wiki/personalidades/joana-darc]]** — Espírito autora da biografia ditada à Ermance Dufaux (jan).
 - **[[wiki/personalidades/luis-xi]]** — Espírito autor das *Confissões* via Ermance Dufaux (mar/mai/jun).
 - **Mademoiselle Clairon** — caso de aparição registrado nas *Memórias* da atriz, reanalisado por Kardec (fev). Ver [[wiki/personalidades/mademoiselle-clairon]].

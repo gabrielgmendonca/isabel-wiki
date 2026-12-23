@@ -10,7 +10,7 @@ status: rascunho
 
 ## Definição
 
-Conjunto de faculdades superiores inerentes ao Espírito — vontade, consciência, livre-arbítrio, pensamento — que constituem os instrumentos de sua evolução. Léon Denis dedica a terceira parte inteira de *O Problema do Ser e do Destino* (caps. 20–24) ao estudo dessas faculdades, argumentando que a fonte da felicidade futura está no desenvolvimento dessas potências interiores, não nas circunstâncias externas.
+Conjunto de faculdades superiores inerentes ao Espírito — vontade, consciência, livre-arbítrio, pensamento — que constituem os instrumentos de sua evolução. Léon Denis dedica a terceira parte de *O Problema do Ser e do Destino* (caps. 20–27; as faculdades desta página estão nos caps. 20–24) ao estudo dessas faculdades, argumentando que a fonte da felicidade futura está no desenvolvimento dessas potências interiores, não nas circunstâncias externas.
 
 > "O reino dos céus está dentro de vós" (Jesus, citado por Denis, cap. 20).
 
@@ -67,4 +67,4 @@ Denis organiza sistematicamente o que Kardec ensina de forma distribuída ao lon
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*, q. 459, 621, 635, 843–872. Trad. Guillon Ribeiro. FEB.
-- Denis, Léon. *O Problema do Ser e do Destino*, Parte 3 — "As Potências da Alma" (caps. 20–24). Trad. Homero Dias de Carvalho. CELD, 2011.
+- Denis, Léon. *O Problema do Ser e do Destino*, Parte 3 — "As Potências da Alma" (caps. 20–27; aqui, 20–24). Trad. Homero Dias de Carvalho. CELD, 2011.

@@ -26,7 +26,7 @@ Personagem de [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1944). A
 
 Órfão criado pelos tios, ama a prima **Madalena** e vê com ciúme o casamento dela com Cirilo Davenport. Durante a varíola de Paris, em 1663, aceita o plano de **Susana Davenport**: registrar uma morta com o nome de Madalena, para que Cirilo se julgue viúvo, e fazer Madalena crer que o marido morreu num naufrágio. Leva a prima e a filha recém-nascida para a Espanha, deixa-se seduzir por **Federigo Izaza** para o tráfico negreiro e assedia Madalena, que o repele. Condenado pelo Santo Ofício à prisão e ao confisco dos bens, aparece morto em Madrid, junto à Porta de Toledo (1ª parte, cap. 5); no plano espiritual, sabe-se que se **suicidou com veneno** (1ª parte, cap. 6).
 
-### Período de umbral (1ª parte, cap. 6)
+### Dois anos no plano espiritual (1ª parte, cap. 6)
 
 Dois anos no plano espiritual em "noite infinda", percebendo nitidamente as faltas pretéritas: *"As últimas impressões da morte trágica subsistiam e até se requintavam, esmagando-o, qual catadupa de indefiníveis angústias."* Tem fome e sede, enxerga vagarosamente a destra atrofiada e o pé ressequido — manifestações do perispírito reorganizado pela falta. Após oração intensa pedindo a presença materna, D. Margarida desce em halo de luz e expõe a doutrina:
 
@@ -40,7 +40,7 @@ D. Margarida intercede diretamente com Jesus pelo retorno do filho ao corpo carn
 
 ### Robbie (caps. I-7 → II-1 → II-2)
 
-Renasce na chácara dos Estigarríbias em Ávila como **filho de Dolores e João de Deus**, servos da fazenda. Nasce com **uma das mãos deformada, de apenas dois dedos, pé direito torto e defeito visual** — correspondência exata do diálogo no umbral. Os Estigarríbias, donos da fazenda, exigem a eliminação de "crias anormais"; os pais biológicos suplicam a Madalena que adote o filhinho para salvá-lo. Madalena aceita: *"Será meu filho!"* Alcíone, pequenina, escolhe o nome **Robbie** inspirada em história irlandesa que a mãe lhe lera — *"Robbie era um menino que a cegonha esqueceu numa rua, quando todos dormiam; mas, depois, foi achado por uma senhora de bons sentimentos, que o criou para as coisas de Deus."*
+Renasce na chácara dos Estigarríbias em Ávila como **filho de Dolores e João de Deus**, servos da fazenda. Nasce com **uma das mãos deformada, de apenas dois dedos, pé direito torto e defeito visual** — correspondência exata do diálogo no plano espiritual. Os Estigarríbias, donos da fazenda, exigem a eliminação de "crias anormais"; os pais biológicos suplicam a Madalena que adote o filhinho para salvá-lo. Madalena aceita: *"Será meu filho!"* Alcíone, pequenina, escolhe o nome **Robbie** inspirada em história irlandesa que a mãe lhe lera — *"Robbie era um menino que a cegonha esqueceu numa rua, quando todos dormiam; mas, depois, foi achado por uma senhora de bons sentimentos, que o criou para as coisas de Deus."*
 
 Cresce na chácara aprendendo música no violino com Damiano (que profetiza: *"quando crescer, dar-lhe-emos um violino de Cremona"*), em ambiente espiritualmente protegido por Alcíone e Madalena (que doutrinariamente é sua antiga vítima). Em Ávila, aos sete anos (2ª parte, cap. 1), demonstra rebeldia inicial — provocado por colegas que o chamam de moleque escravo, contesta a Deus a desigualdade entre sua mão escura e a de Alcíone — e é doutrinado pela serenidade infantil dela: *"Tu tens esquecido nossos conselhos de cada dia. Não viste ontem, na igreja, aquele menino cego?"*
 

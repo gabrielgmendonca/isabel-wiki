@@ -19,7 +19,9 @@ Membro titular da Sociedade Parisiense de Estudos Espíritas. Residente em **Sul
 Evocado em sessão da SPEE com o corpo dormindo em Sully, o Espírito do Dr. Vignal responde a perguntas sobre seu próprio estado:
 
 > *"— Como constatais vossa individualidade, aqui presente?  
-> — Como os outros [referindo-se aos casos anteriores de Espíritos desencarnados]."*
+> — Como os outros."*
+
+Kardec explica a alusão: em casos semelhantes já fora dito que o Espírito constata sua individualidade "por meio do perispírito, que representa o seu corpo" (RE, mar/1860).
 
 Sobre o perispírito como base da individuação:
 

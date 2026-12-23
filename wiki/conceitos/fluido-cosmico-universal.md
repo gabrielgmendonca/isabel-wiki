@@ -47,7 +47,7 @@ E é a matéria-prima do **perispírito**: "O perispírito [...] é um dos mais 
 
 ### Preparação direta na *Revista Espírita* — 1866
 
-O cap. XIV de [[wiki/obras/genese|Gênese]] tem como **texto-matriz** o artigo "Introdução ao estudo dos fluidos espirituais" publicado em [[wiki/obras/revista-espirita-1866|RE mar/1866]]. Pontos centrais sobre o fluido cósmico universal:
+O cap. XIV de [[wiki/obras/genese|Gênese]] retoma o tema do artigo "Introdução ao estudo dos fluidos espirituais" publicado em [[wiki/obras/revista-espirita-1866|RE mar/1866]]. Pontos centrais sobre o fluido cósmico universal:
 
 - **Tese da unidade material** — *"os corpos reputados simples não passam de modificações, de transformações de um elemento único, princípio universal designado sob os nomes de éter, fluido cósmico ou fluido universal"* (RE mar/1866, seção III). O calórico, a luz, a eletricidade, o magnetismo são variantes desse fluido único.
 - **Substrato comum dos corpos ponderáveis e imponderáveis** — *"esse fluido que, segundo toda probabilidade, é imponderável, seria ao mesmo tempo o princípio dos fluidos imponderáveis e dos corpos ponderáveis"* (RE mar/1866, seção III).

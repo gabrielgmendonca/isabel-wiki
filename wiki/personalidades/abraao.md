@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Patriarca-fundador do povo de Israel, primeiro dos três grandes patriarcas (Abraão, Isaque, Jacó) da narrativa de Gn 12–25. Originário de **Ur dos Caldeus** (Gn 11:31), migra para Harã e dali para Canaã por chamado divino: "Sai-te da tua terra, e da tua parentela, e da casa de teu pai, para a terra que eu te mostrarei" (Gn 12:1). Datado convencionalmente em torno de **2000–1800 a.C.**, embora a historicidade do personagem como figura biográfica única seja debatida pela crítica moderna; do ponto de vista doutrinário, o que importa é o **arquétipo moral** que a tradição cristaliza nele.
+Patriarca-fundador do povo de Israel, primeiro dos três grandes patriarcas (Abraão, Isaque, Jacó) da narrativa de Gn 12–25. Originário de **Ur dos Caldeus** (Gn 11:31), migra para Harã e dali para Canaã por chamado divino: "Sai-te da tua terra, da tua parentela e da casa de teu pai, para a terra que eu te mostrarei" (Gn 12:1). Datado convencionalmente em torno de **2000–1800 a.C.**, embora a historicidade do personagem como figura biográfica única seja debatida pela crítica moderna; do ponto de vista doutrinário, o que importa é o **arquétipo moral** que a tradição cristaliza nele.
 
 Originalmente chamado **Abrão** ("pai elevado"), recebe o nome **Abraão** ("pai de muitas nações") em Gn 17:5, no contexto da aliança com Deus. Casado com Sara (originalmente Sarai), pai de Ismael (com Hagar) e Isaque (com Sara). É chamado **"amigo de Deus"** em Is 41:8, 2 Cr 20:7 e Tg 2:23 — designação retomada como definição moral pela tradição apostólica.
 

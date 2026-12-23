@@ -80,7 +80,7 @@ Caps. 42 *Por um pouco* (Hb 11.25 sobre Moisés) e 10 *Certamente* (Ap 22.20) co
 
 > "'Por um pouco', o administrador dirige os interesses do povo. 'Por um pouco', o servidor obedece na subalternidade. (…) Tudo favorece ou aflige a criatura terrestre, simplesmente por um pouco de tempo. Muita gente, contudo, vale-se dessa pequenina fração de horas para complicar-se por muitos anos." (cap. 42)
 
-A encarnação é "pequenina fração de horas" diante da eternidade do Espírito — leitura plenamente compatível com a doutrina de Kardec da reencarnação como ciclo de provas curtas (LE q. 166-222). O contraponto pastoral é o cap. 10: *"vale-te, pois, do tempo e não te faças tardio na preparação."*
+A encarnação é "pequenina fração de horas" (cap. 42) diante da eternidade do Espírito — leitura plenamente compatível com a doutrina de Kardec da reencarnação como ciclo de provas curtas (LE q. 166-222). O contraponto pastoral é o cap. 10: *"vale-te, pois, do tempo e não te faças tardio na preparação."*
 
 ### 5. Tipologia do "morto vivo"
 

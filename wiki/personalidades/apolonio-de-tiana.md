@@ -45,7 +45,7 @@ A aparição pós-morte de Apolônio a um jovem cético é tratada como **manife
 
 Kardec é cuidadoso em **não estabelecer paralelo** entre Apolônio e o Cristo. A passagem-chave:
 
-> *"Não é agradável a Deus que estabeleçamos um paralelo entre ele [o Cristo] e o Cristo. O que prova a incontestável superioridade deste é a divindade de sua missão, é a revolução produzida no mundo inteiro pela doutrina que ele, obscuro, e seus apóstolos, tão obscuros quanto ele, pregaram, enquanto que a de Apolônio morreu com ele."* (RE, out/1862)
+> *"Não é agradável a Deus que estabeleçamos um paralelo entre ele [Apolônio] e o Cristo. O que prova a incontestável superioridade deste é a divindade de sua missão, é a revolução produzida no mundo inteiro pela doutrina que ele, obscuro, e seus apóstolos, tão obscuros quanto ele, pregaram, enquanto que a de Apolônio morreu com ele."* (RE, out/1862)
 
 A superioridade do Cristo está na **revolução moral universal** que sua doutrina produziu, não nos prodígios. Apolônio teve discípulos imediatos e viu sua reputação espalhar-se em vida; sua doutrina, porém, *"morreu com ele"*. A doutrina do Cristo, ao contrário, atravessou dezoito séculos.
 

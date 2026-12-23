@@ -49,7 +49,7 @@ Kardec o elogia por isso: abjurar um erro é prova de bom-senso. As **conversas 
 A [[wiki/obras/revista-espirita-1862|*Revista Espírita* de 1862]] continua a tratativa do caso:
 
 - **Março de 1862** — "Palestras de além-túmulo — Sr. Jobard", origem do texto de C&I, 2ª parte, cap. II.
-- **Março de 1862** — "Subscrição para um monumento ao Sr. Jobard" — testemunho do reconhecimento institucional na SPEE e na rede correspondente belga.
+- **Março de 1862** — "Subscrição para um monumento ao Sr. Jobard" — Kardec adiou o anúncio, ponderando se *"não seria melhor dar pão aos vivos do que pedras aos mortos"*; o Espírito de Jobard respondeu: *"dai o vosso dinheiro aos infelizes"* e, só se sobrasse, erguessem a estátua. A Sociedade aceitou receber os donativos.
 
 ## Continuação em 1864
 
@@ -72,5 +72,5 @@ A [[wiki/obras/revista-espirita-1864|*Revista Espírita* de 1864]] traz duas apa
 ## Fontes
 
 - Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sr. Jobard". Trad. Maria Leonor Loureiro. IPEAK.
-- Kardec, Allan. *Revista Espírita*, abr/1860, "Formação da Terra — Teoria da incrustação planetária"; out/1860, "Sobre o valor das comunicações espíritas (pelo Sr. Jobard)". Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- Kardec, Allan. *Revista Espírita*, abr/1860, "Formação da Terra — Teoria da incrustação planetária"; out/1860, "Sobre o valor das comunicações espíritas (pelo Sr. Jobard)". Edição local: [[raw/kardec/revista-espirita/1860/10-outubro|raw/kardec/revista-espirita/1860/]].
 - KARDEC, Allan. *Revista Espírita*, dezembro de 1861, "Necrologia — Morte do Sr. Jobard". Edição local: [[raw/kardec/revista-espirita/1861/01-janeiro|raw/kardec/revista-espirita/1861/]].

@@ -117,7 +117,7 @@ Princípios operativos:
 1. **Reforma íntima** do vampirizado — vibrações elevadas dispersam o circuito.
 2. **Trabalho no bem** — a "ação do bem genuíno" produz "fatores de transformação sobre aqueles que nos observam".
 3. **Prece e passe magnético** — fortalecem a defensiva do centro coronário (cf. parte II, cap. 15 de *Evolução em Dois Mundos* e [[wiki/conceitos/prece]]).
-4. **Doutrinação fraterna** — não combate, mas redireciona o vampirizador, seguindo o princípio de Kardec de "combatê-lo com suas próprias armas" (LM, 2ª parte, cap. XXIII, item 244), que são morais.
+4. **Doutrinação fraterna** — não combate, mas redireciona o vampirizador, seguindo o conselho de Kardec de tratar o obsessor "com severidade, mas com benevolência e vencê-lo pelos bons processos, orando por ele" (LM, 2ª parte, cap. XXIII, item 249).
 5. **Não esperar reencarnações futuras** — "pelo devotamento ao próximo e pela humildade realmente praticada e sentida, é possível [...] atraindo simpatias valiosas, com intervenções providenciais, em nosso favor" (parte I, cap. 15).
 
 ## Distinção: vampirismo vs. obsessão

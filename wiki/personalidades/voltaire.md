@@ -13,7 +13,7 @@ status: ativo
 - **Nome civil:** François-Marie Arouet (1694–1778), conhecido pelo pseudônimo **Voltaire**
 - **Origem:** Paris, França. Filho de notário; educado pelos jesuítas no Collège Louis-le-Grand
 - **Vida e obra:** maior nome do iluminismo francês. Combateu publicamente a intolerância religiosa, a censura, a tortura judicial e a Igreja institucional ("*Écrasez l'infâme!*"). Cunhou o "deísmo voltairiano" — Deus relojoeiro distante, hostilidade ao dogma. Obras canônicas: *Cândido* (1759), *Tratado sobre a Tolerância* (1763), *Dicionário Filosófico* (1764), tragédias e poemas (incluindo o controvertido *La Pucelle d'Orléans*, sátira contra Joana d'Arc)
-- **Relação com Frederico II da Prússia:** convidado pelo monarca, viveu em Sanssouci de 1750 a 1753; ruptura amarga, tema retomado nas evocações de 1859
+- **Relação com Frederico II da Prússia:** convidado pelo monarca, viveu em Sanssouci de 1750 a 1753; ruptura amarga
 
 ## Papel
 
@@ -24,9 +24,9 @@ Espírito **arrependido e revisor de sua própria obra** evocado em duas comunic
 
 A função doutrinária é tripla:
 
-1. **Modelo paradigmático de arrependimento e revisão de obra após desencarne** — Voltaire reconhece que sua negação radical de Deus e da imortalidade era movida por orgulho intelectual (*"Eu era orgulhoso; negava a divindade por orgulho, com o que sofri e do que me arrependo"*) e que sua influência efetiva foi **nefasta** mais do que libertadora.
+1. **Modelo paradigmático de arrependimento e revisão de obra após desencarne** — Voltaire reconhece que sua negação radical de Deus e da imortalidade era movida por orgulho intelectual (*"Eu era orgulhoso; negava a divindade por orgulho, com o que sofri e do que me arrependo"*) e que suas opiniões tiveram, "em alguns casos", influência **nefasta**, embora sustente que "sob outros aspectos, tiveram seu lado bom".
 2. **Identificação por dupla atestação** — duas comunicações independentes (Paris × EUA), em línguas diferentes, com o mesmo lastro de pensamento. Kardec usa o caso para ensinar que **identidade dos Espíritos não exige idêntico estilo literário**, mas sim continuidade do pensamento de fundo: *"Se foi o mesmo Espírito que falou nas duas comunicações, por que é tão explícito e poético em uma delas, quanto lacônico e vulgar na outra? É preciso não ter estudado os fenômenos espíritas para não o compreender."*
-3. **Crítica retrospectiva do iluminismo materialista** — Voltaire reconhece que sua oposição radical à religião institucional, embora visasse "tolas opiniões", abriu caminho para a negação geral de Deus pelos espíritos "demasiado fracos e pequenos" para chegarem aonde ele chegava — sementes do materialismo que Kardec combaterá em "Resposta ao Sr. Oscar Comettant" no mesmo volume.
+3. **Crítica retrospectiva do iluminismo materialista** — no diálogo de set/1859, é **Wolsey** quem aponta que a negação dos dogmas, em Voltaire, se traduziu em negação de Deus nos espíritos "demasiado fracos e pequenos" para chegarem aos mesmos resultados. Voltaire admite que a oposição às "tolas opiniões" o levou a negar também o bem que a religião cristã poderia fazer. É o materialismo que Kardec combaterá em "Resposta ao Sr. Oscar Comettant" no mesmo volume.
 
 ## Citações relevantes
 
@@ -57,7 +57,7 @@ Sobre o lado positivo de sua obra:
 
 ## Diálogo com Frederico (RE, ago/1859)
 
-Texto curto entre os dois antigos amigos arrependidos:
+Texto curto entre os dois antigos amigos — Voltaire arrependido, Frederico "quase no arrependimento":
 
 > *Voltaire ─ Meu caro monarca, vedes que reconheço os meus erros e que estou longe de falar como nas minhas obras. [...]  
 > Frederico ─ É verdade, meu caro Arouet, mas não finjamos mais. Seria inútil, pois caíram todos os véus.  
@@ -79,6 +79,6 @@ Não há obras de Voltaire **psicografadas** registradas na *Revista Espírita*.
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, ago/1859, "Palestras familiares de além-túmulo — Voltaire e Frederico". Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
+- KARDEC, Allan. *Revista Espírita*, ago/1859, "Palestras familiares de além-túmulo — Voltaire e Frederico". Edição local: [[raw/kardec/revista-espirita/1859/08-agosto|raw/kardec/revista-espirita/1859/]].
 - KARDEC, Allan. *Revista Espírita*, set/1859, "Confissão de Voltaire" (extraída de Edmonds, *Spiritualism*, EUA).
 - EDMONDS, John W. *Spiritualism*. New York, 1853–1855. (Fonte primária da "Confissão" — diálogo Voltaire × Wolsey.)

@@ -34,7 +34,7 @@ Os Espíritos responsáveis são, em regra, **atrasados, levianos ou turbulentos
 
 - **Reconhecimento jurídico** — contratos de locação rescindidos por sentença e o fenômeno reconhecido em foro, atestando objetividade social.
 - **Objetivos × subjetivos** (cap. X) — uns são materiais e exteriores (mármore que se fende, móvel arrastado); outros são percebidos pelo espírito (ruído sem causa material correspondente), telepáticos, *"tão reais quanto os primeiros"* — distinção operacionalmente útil ao dirigente que avalia um relato.
-- **O médium como foco** — o *"dinamógeno"* (Flammarion), o *sujet* como **núcleo** que cristaliza o fenômeno (Barrett): converge com o "médium auxiliar inconsciente" de LM. Adolescentes e pessoas em crise nervosa aparecem com frequência como foco — ver [[wiki/conceitos/animismo]].
+- **O médium como foco** — o *"dinamógeno"* (Flammarion), o *sujet* como **núcleo** que cristaliza o fenômeno (Barrett): converge com os médiuns involuntários de que trata LM (2ª parte, cap. XIV, item 161). Adolescentes e pessoas em crise nervosa aparecem com frequência como foco — ver [[wiki/conceitos/animismo]].
 
 > [!note] Não confundir com a glosa teosófica do tradutor
 > A tradução brasileira de *As Casas Mal-Assombradas* anota (nota 43) que os *poltergeist* seriam "elementais (cascões)... mônadas espirituais" — leitura **teosófica/ocultista do tradutor**, fora do escopo doutrinário (CLAUDE.md §2) e estranha a Flammarion e a Kardec. A explicação espírita não recorre a "elementais": são Espíritos atrasados ou turbulentos.

@@ -51,7 +51,7 @@ Em [[wiki/obras/o-ser-consciente]] (1993), [[wiki/personalidades/joanna-de-angel
 
 A síntese de Joanna: *"O auto-conhecimento se torna uma necessidade prioritária na programática existencial da criatura. Quem o posterga, não se realiza satisfatoriamente, porque permanece perdido em um espaço escuro, ignorado dentro de si mesmo."*
 
-Em [[wiki/obras/autodescobrimento]] (1995, Vol. 6 da Série Psicológica), Joanna aplica o programa em registro mais prático, identificando os **sicários da alma** (cap. 8) — passado, incerteza do futuro, desconhecimento de si mesmo — como a tríade dos algozes que obstruem o autodescobrimento. Antídotos: autoperdão como "luarização da culpa" (não justificativa); visualização para encontro mental com o prejudicado; vivência intensa de cada momento conforme Mt 6:34 ("Não vos inquieteis, pois, pelo dia de amanhã"). A síntese aplicada: *"Cada um é o construtor da sua realidade, afirmando-se e desembaraçando-se das amarras prejudiciais a que se deixou atar."*
+Em [[wiki/obras/autodescobrimento]] (1995, Vol. 6 da Série Psicológica), Joanna aplica o programa em registro mais prático, identificando os **sicários da alma** (cap. 8) — passado, incerteza do futuro, desconhecimento de si mesmo — como a tríade dos algozes que obstruem o autodescobrimento. Antídotos: autoperdão "para luarizar a culpa" (não justificativa); visualização para encontro mental com o prejudicado; vivência intensa de cada momento conforme Mt 6:34 ("Não vos inquieteis, pois, pelo dia de amanhã"). A síntese aplicada: *"Cada um é o construtor da sua realidade, afirmando-se e desembaraçando-se das amarras prejudiciais a que se deixou atar."*
 
 ### Relação com self e individuação
 

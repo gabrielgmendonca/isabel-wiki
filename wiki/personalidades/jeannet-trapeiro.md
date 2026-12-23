@@ -11,14 +11,14 @@ status: ativo
 ## Identificação
 
 - **Nome:** **Jeannet** (revelado na própria evocação)
-- **Origem:** Paris, bairro do Quartier Latin
+- **Origem:** Paris (dizia catar molambos "pelo bairro", sem nomeá-lo)
 - **Profissão em vida:** **trapeiro** (catador de molambos pelo bairro)
 - **Caráter:** beberrão, *"gostava muito do licor vermelho do bom Noé"*; espírito alegre, brincalhão, *"não tinha nenhum propósito hostil"* mas se *"divertia"* às custas dos vivos
 - **Datação:** morreu há cerca de **50 anos** em relação a 1860, ou seja, por volta de **1810** — situando-o como contemporâneo do Primeiro Império francês
 
 ## Papel
 
-Espírito **perturbador** identificado como autor das **manifestações físicas espontâneas** ocorridas em casa do **Sr. Lesage** (ecônomo do Palácio da Justiça) na **Rua des Noyers, Paris**, em meados de 1860. Caso de notoriedade pública, relatado pelos jornais *Le Droit* (26/06/1860), *Opinion Nationale* e *La Patrie*.
+Espírito **perturbador** identificado como autor das **manifestações físicas espontâneas** ocorridas em casa do **Sr. Lesage** (ecônomo do Palácio da Justiça) na **Rua des Noyers, Paris**, em meados de 1860. Caso de notoriedade pública, relatado pelos jornais *Le Droit* (26/06/1860) e *La Patrie* (27/06/1860).
 
 Os fenômenos consistiram em projéteis (carvões, pedaços de tições meio carbonizados, pedaços de carvão de Paris) lançados do exterior para dentro da casa, atingindo a criada e os agentes de polícia postos em vigia. As vidraças foram quebradas. Tornaram a permanência insustentável; o Sr. Lesage rescindiu o contrato de aluguel e mudou-se. Caso-paradigma do que a tradição popular chama "casa assombrada" e a ciência espírita classifica como **manifestação física espontânea com médium auxiliar inconsciente**.
 
@@ -26,7 +26,7 @@ A SPEE evocou-o em **29/06/1860**. A evocação é publicada em [[wiki/obras/rev
 
 A função doutrinária é tripla:
 
-1. **Caso-modelo da fenomenologia das manifestações físicas espontâneas.** Espírito perturbador + médium auxiliar inconsciente + transporte/criação de matéria pelo perispírito. Material direto para [[wiki/obras/livro-dos-mediuns]] cap. V.
+1. **Caso-modelo da fenomenologia das manifestações físicas espontâneas.** Espírito perturbador + médium auxiliar inconsciente + transporte de objetos recolhidos nas vizinhanças ("Nada criei, nada compus"). Material direto para [[wiki/obras/livro-dos-mediuns]] cap. V.
 
 2. **Identificação do médium auxiliar como pessoa da casa.** Na evocação, Jeannet revela que sua "instrumento" foi *"uma criada [...], coitada! Ela era a mais apavorada"*. Princípio doutrinário fixado: as manifestações físicas espontâneas requerem médium fisicamente presente, mesmo inconsciente — a "natureza elétrica" da pessoa, *"adicionada à minha [do Espírito], menos material"*, permite o transporte de matéria.
 

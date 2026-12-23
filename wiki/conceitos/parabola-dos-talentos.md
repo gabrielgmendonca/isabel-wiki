@@ -28,7 +28,7 @@ Kardec transcreve a parábola (ESE, cap. XVI, item 6) sem comentá-la verso a ve
 
 - A parábola ensina a **utilidade providencial da riqueza**: quando bem empregada, a riqueza é instrumento de progresso coletivo. Quando entesourada por egoísmo ou dissipada em vaidades, torna-se fonte de responsabilidade agravada.
 
-- Cada um recebe "segundo a sua capacidade" — o que reforça o princípio da justiça divina. Deus não exige de ninguém além do que lhe deu. Mas exige que se faça render o que foi confiado (LE, q. 928–929).
+- Cada um recebe "segundo a sua capacidade" — o que reforça o princípio da justiça divina. Deus não exige de ninguém além do que lhe deu. Mas exige que se faça render o que foi confiado. No LE, os Espíritos dizem que cada um "poderá sempre tornar-se útil na medida de suas faculdades, desde que não as aplique às avessas" (LE, q. 928, a).
 
 ## Aplicação prática
 

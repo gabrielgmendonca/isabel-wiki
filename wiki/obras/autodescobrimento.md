@@ -74,7 +74,7 @@ Busca da unidade, realidade e ilusão, força criadora. Recurso ao yin-yang chin
 
 ### Cap. 6 — Equilíbrio e saúde
 
-Programa de saúde, transtornos comportamentais, terapia da esperança, plenitude. Cita 1Cor 15:33 atribuindo a Paulo: *"Não vos enganeis. As más companhias corrompem os bons costumes."* Estrutura um decálogo prático: pensar bem, evitar tabaco/álcool/drogas, moderar alimentação, oração, meditação em silêncio, banir crítica ácida, preservar paz. Sobre **transtornos comportamentais**, defende explicitamente o uso de psicofármacos junto à transformação moral — sem opor uma à outra. Em *terapia da esperança*, narra a parábola dos manequins e do mestre que retorna apenas pelo único discípulo fiel.
+Programa de saúde, transtornos comportamentais, terapia da esperança, plenitude. Cita 1Cor 15:33 atribuindo a Paulo: *"Não vos enganeis. As más companhias corrompem os bons costumes."* Estrutura um decálogo prático: pensar bem, evitar tabaco/álcool/drogas, moderar alimentação, oração, meditação em silêncio, banir crítica ácida, preservar paz. Sobre **transtornos comportamentais**, reconhece causas orgânicas, psicossociais e espirituais, e recomenda os "contributos da Ciência e do Espiritismo" ao lado da renovação interior. A administração de "substâncias químicas" por terapia psiquiátrica é recomendada em outro ponto do livro, a propósito do distúrbio de pânico. Em *terapia da esperança*, narra a história do mestre que só continuaria com mais alunos: o único discípulo que restou leva manequins à aula, e o sábio o escolhe como continuador.
 
 ### Cap. 7 — O ser subconsciente
 
@@ -82,7 +82,7 @@ Computação cerebral, reciclagem do subconsciente, subconsciente e sonhos. Cér
 
 ### Cap. 8 — Sicários da alma
 
-**O passado, a incerteza do futuro, o desconhecimento de si mesmo** como tríade dos algozes interiores. Joanna prescreve **autoperdão** (não como justificativa, mas como "luarização da culpa") e técnica de **visualização** para encontro mental com o prejudicado. Cita literalmente Mateus 6:34: *"Não vos inquieteis, pois, pelo dia de amanhã; porque o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu mal."* Narra a parábola do mestre que planta cedros após o incêndio: "Aqueles que foram queimados nunca nos informaram quem os houvera plantado, embora oferecessem sombra e vida sempre."
+**O passado, a incerteza do futuro, o desconhecimento de si mesmo** como tríade dos algozes interiores. Joanna prescreve **autoperdão** (não como justificativa, mas "para luarizar a culpa") e técnica de **visualização** para encontro mental com o prejudicado. Cita literalmente Mateus 6:34: *"Não vos inquieteis, pois, pelo dia de amanhã; porque o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu mal."* Narra a parábola do mestre que planta cedros após o incêndio: "Aqueles que foram queimados nunca nos informaram quem os houvera plantado, embora oferecessem sombra e vida sempre."
 
 ### Cap. 9 — Viciações mentais
 
@@ -90,7 +90,7 @@ Insatisfação, indiferença, **pânico**, **medo da morte** como hábitos psíq
 
 ### Cap. 10 — Conteúdos perturbadores
 
-**Raiva, ressentimento, lamentação, perda pela morte, amargura.** A raiva é tratada como reação normal a ser canalizada (não reprimida): "Ninguém deve envergonhar-se ou conflitar-se por ser vítima da raiva". Evita-se: dissimulação, autocompaixão, desejo de revide. Recursos terapêuticos: Rolfismo, descarga em trabalho físico, "elucidação até diluir" diante de espelho, meditação, prece de compaixão. **Releitura do perdão**: "Quando Jesus propôs o *perdão das ofensas*, Ele se referiu ao *esquecimento* delas, isto é, à sua diluição na água lustral do amor" — não repressão.
+**Raiva, ressentimento, lamentação, perda pela morte, amargura.** A raiva é tratada como reação normal a ser canalizada (não reprimida): "Ninguém deve envergonhar-se ou conflitar-se por ser vítima da raiva". Evita-se: dissimulação, autocompaixão, desejo de revide. Recursos terapêuticos: Rolfismo, descarga em trabalho físico, projetar a imagem do ofensor num espelho, "elucidando a raiva até diluí-la", meditação, prece de compaixão. **Releitura do perdão**: "Quando Jesus propôs o *perdão das ofensas*, Ele se referiu ao *esquecimento* delas, isto é, à sua diluição na água lustral do amor" — não repressão.
 
 Sobre **perda pela morte**: "o próprio verbo perder, nessa conceituação, encontra-se totalmente deslocado. Pessoas não podem deixar de prosseguir, *perdendo-se* (...). Ninguém pertence a outrem, e somente se perde o que *não se tem*". A dor é justa; o desespero, não.
 

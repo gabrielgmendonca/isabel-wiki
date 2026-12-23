@@ -24,7 +24,7 @@ Nos mundos de expiação e provas, predominam o sofrimento físico, as paixões 
 
 ### A Terra como mundo de expiação
 
-A Terra está nesta categoria, embora caminhe para tornar-se um mundo regenerador: A Terra é atualmente um desses mundos, e por isso o homem aí se acha sujeito a tantas vicissitudes (ESE, cap. III, item 14). Os sofrimentos terrenos não são castigos arbitrários, mas consequências naturais do estado moral de seus habitantes.
+A Terra está nesta categoria, embora caminhe para tornar-se um mundo regenerador: "A Terra pertence à categoria dos mundos de expiação e provas, razão por que aí vive o homem a braços com tantas misérias" (ESE, cap. III, item 4). Os sofrimentos terrenos não são castigos arbitrários, mas consequências naturais do estado moral de seus habitantes.
 
 ### Habitantes: degredados e primitivos
 

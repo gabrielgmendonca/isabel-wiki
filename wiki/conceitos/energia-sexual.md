@@ -108,7 +108,7 @@ Antecipação em 23 anos do tratamento que Emmanuel dará em [[wiki/obras/vida-e
 
 > "Jesus não partilhou o matrimônio normal na Terra, e, no entanto, a família de seu coração cresce com os dias; suas forças não geraram formas passageiras nos Círculos carnais, e, contudo, suas energias fecundantes renovaram a civilização, transformando-lhe o curso, prosseguindo, até hoje, no aprimoramento do mundo." (cap. 11)
 
-A passagem dialoga com a "fecundação psíquica" de *Missionários da Luz*: a energia sexual sublimada em obra do Espírito é tão fecunda quanto a procriação biológica, e Jesus é o caso paradigmático.
+A passagem dialoga com as "fecundações psíquicas" de *Missionários da Luz*: a energia sexual sublimada em obra do Espírito é tão fecunda quanto a procriação biológica, e Jesus é o caso paradigmático.
 
 ### Tribunal individual da consciência como sede da cura
 
@@ -145,7 +145,7 @@ Joanna oferece a sistematização contemporânea — psicológica e neurobiológ
 ## Aplicação prática
 
 - **Educar, não condenar.** A energia sexual em si é dom — o juízo moral incide sobre o **uso**, não sobre a presença. Discursos pastorais que tratam o impulso como pecado em si afastam-se de Kardec (LE q. 686, q. 701) e contrariam frontalmente Emmanuel (Vida e Sexo, cap. 1).
-- **Governar pela responsabilidade, não pela repressão.** A regra operativa é "como, com quem e para que se utilizam de semelhantes recursos" (Emmanuel, *Vida e Sexo*, cap. 1). A repressão sem entendimento gera as psiconeuroses descritas por André Luiz; a permissividade sem responsabilidade gera os "saques afetivos" da Lei de Causa e Efeito.
+- **Governar pela responsabilidade, não pela repressão.** A regra operativa é "como, com quem e para que se utilizam de semelhantes recursos" (Emmanuel, *Vida e Sexo*, cap. 1). A repressão sem entendimento gera as psiconeuroses descritas por André Luiz; a permissividade sem responsabilidade gera débitos afetivos perante a Lei de Causa e Efeito.
 - **Sublimação ≠ negação.** Celibato e abstinência, quando voluntários, são canalização da energia para o serviço — "essa energia simplesmente se canaliza para outros objetivos — os de natureza espiritual" (Emmanuel, *Vida e Sexo*, cap. 23). Quando impostos por inibição irreversível, são prova ou expiação. Em nenhum dos dois casos há "anestesia do sentimento" (idem).
 - **Discernimento pastoral em casa espírita.** A wiki é estudo, não veredicto. Cada caso individual demanda compaixão e ausência de censura — Emmanuel arremata: abstende-vos de censura e condenação. Compadeçamo-nos uns dos outros (*Vida e Sexo*, cap. 26).
 

@@ -26,7 +26,7 @@ Espírito **autor consciente** evocado em sessão de 28 de janeiro de 1859 da So
 A função doutrinária é tripla:
 
 1. **Continuidade da memória através de séculos** — Plínio responde com naturalidade às perguntas após "1.743 anos": *"Por que, então, nós Espíritos não nos poderíamos recordar? Tendes lembrança de muitos atos de vossa infância. Que é para o Espírito uma existência passada senão a infância das existências pelas quais devemos passar antes de chegarmos ao fim das provas?"* (RE, mar/1859).
-2. **Confirmação retrospectiva de fatos espíritas pré-cristãos** — *"Eu os sustento porque são verdadeiros. Diariamente tendes fatos semelhantes a que não prestais atenção."*
+2. **Confirmação retrospectiva de fatos espíritas da Antiguidade** — *"Eu os sustento porque são verdadeiros. Diariamente tendes fatos semelhantes a que não prestais atenção."*
 3. **Diagnóstico moral do século XIX** — Plínio fala como Espírito superior e julga o tempo de Kardec.
 
 ## Citações relevantes

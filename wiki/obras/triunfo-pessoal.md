@@ -68,7 +68,7 @@ Diagnóstico do colapso emocional contemporâneo: avanço da Ciência sem evolu�
 
 ### 7 — Distúrbios coletivos
 
-*Terrorismo · Síndrome do estresse pós-traumático · Vingança.* Ponto sociopolítico do livro. O **terrorismo** é analisado como combinação de "predominância da natureza animal" + "desvio para as estruturas esquizofrênicas" + fanatismo religioso — *"Em razão da estrutura psicológica mórbida, possui graves desvios da libido, invariavelmente atormentado nas suas manifestações"*. A **síndrome do estresse pós-traumático** é tratada como herança encarnatória disparada por evento atual. A **vingança** é descrita como "sentimento dos primários", o cap. abre com a tripartição de Kardec (Espírito-perispírito-matéria) declarada explicitamente.
+*Terrorismo · Síndrome do estresse pós-traumático · Vingança.* Ponto sociopolítico do livro. O **terrorismo** é analisado como combinação de "predominância da natureza animal" + "desvio para as estruturas esquizofrênicas" + fanatismo religioso — *"Em razão da estrutura psicológica mórbida, possui graves desvios da libido, invariavelmente atormentado nas suas manifestações"*. A **síndrome do estresse pós-traumático** é tratada como herança encarnatória disparada por evento atual. A **vingança** é descrita como "transtorno neurótico soez"; o cap. abre com a tripartição de Kardec (Espírito-perispírito-matéria) declarada explicitamente.
 
 ### 8 — Perturbações graves
 
@@ -76,11 +76,11 @@ Diagnóstico do colapso emocional contemporâneo: avanço da Ciência sem evolu�
 
 ### 9 — O significado existencial
 
-*Ambições desmedidas · Aflições da posse e da não posse · Encontro com o Self.* Crítica ao hedonismo materialista — a busca do ter para poder e do poder para o prazer. As **aflições da posse** (medo de perder, ambição de ampliar) e da **não-posse** (inveja, ressentimento) são tratadas como dois polos de um mesmo apego. O **encontro com o Self** é apresentado como ponto de virada existencial: *"Pode-se viver de alguma forma sem a afeição de outrem, [...] no entanto, quando degenera o intercâmbio entre o Self e o ego o indivíduo perde o direcionamento das suas aspirações"*.
+*Ambições desmedidas · Aflições da posse e da não posse · Encontro com o Self.* Crítica ao hedonismo materialista — a busca do ter para poder e do poder para o prazer. As **aflições da posse** (medo de perder, ambição de ampliar) e da **não-posse** (inveja, ressentimento) são tratadas como dois polos de um mesmo apego. O **encontro com o Self** é apresentado como ponto de virada existencial: *"Pode-se viver de alguma forma sem a afeição de outrem, [...] no entanto, quando degenera o intercâmbio entre o Self e o ego o indivíduo perde o direcionamento das suas aspirações"*. O capítulo fecha com Mateus 5:25-26 ("Concilia-te depressa com o teu adversário... de maneira nenhuma sairás dali enquanto não pagares o último ceitil"), relida como reconciliação com **as paixões internas**: *"Inevitavelmente percebe-se que o adversário é interno, são as paixões dissolventes que aturdem o ser."*
 
 ### 10 — Reintegração na religiosidade
 
-*Necessidade da fé religiosa · Apoio terapêutico pela religiosidade · Religião e saúde.* Capítulo distingue **fé castradora** (dogmática, geradora de culpa) de **fé libertadora** (racional, "experiência pessoal com a transcendência"). Diagnóstico crítico do enfraquecimento clerical — "santuários cada vez mais extravagantes, que anestesiam as necessidades profundas da emoção com falsos milagres de ocasião, deixando os crentes mais aturdidos e desesperados, quando despertam posteriormente". O **Espiritismo** é apresentado como síntese terapêutica — mantém os dogmas essenciais (Deus, ser imortal, reencarnação) sob investigação científica. A passagem-âncora é Mateus 5:25-26 ("Concilia-te depressa com o teu adversário... de maneira nenhuma sairás dali enquanto não pagares o último ceitil"), relida como reconciliação com **as paixões internas**: *"Inevitavelmente percebe-se que o adversário é interno, são as paixões dissolventes que aturdem o ser."*
+*Necessidade da fé religiosa · Apoio terapêutico pela religiosidade · Religião e saúde.* Capítulo distingue **fé castradora** (dogmática, geradora de culpa) de **fé libertadora** (racional, "experiência pessoal com a transcendência"). Diagnóstico crítico do enfraquecimento clerical — "santuários cada vez mais extravagantes, que anestesiam as necessidades profundas da emoção com falsos milagres de ocasião, deixando os crentes mais aturdidos e desesperados, quando despertam posteriormente". O **Espiritismo** é apresentado como síntese terapêutica — mantém os dogmas essenciais (Deus, ser imortal, reencarnação) sob investigação científica.
 
 ### 11 — A individuação
 
@@ -100,7 +100,7 @@ O conceito de **[[wiki/conceitos/numinoso|numinoso]]** (Rudolf Otto, *A ideia do
 
 5. **Numinoso como ponto culminante explícito** — primeira página do corpus Joanna em que o conceito de Rudolf Otto / Jung é apresentado como objetivo terapêutico declarado, equivalente operacional do Reino dos Céus. Continuidade com a **individuação** trabalhada em volumes anteriores, mas agora apresentada como caminho-meio cujo fim é o numinoso.
 
-6. **Mateus 5:25-26 como matriz hermenêutica para reconciliação com as paixões internas** — a passagem do "adversário no caminho" recebe leitura terapêutica unificadora dos transtornos catalogados nos caps. 6-8.
+6. **Mateus 5:25-26 como matriz hermenêutica para reconciliação com as paixões internas** — a passagem do "adversário no caminho" recebe leitura terapêutica no fecho do cap. 9: o adversário é interno, "são as paixões dissolventes que aturdem o ser".
 
 ## Conceitos tratados
 
@@ -117,7 +117,7 @@ O conceito de **[[wiki/conceitos/numinoso|numinoso]]** (Rudolf Otto, *A ideia do
 - [[wiki/personalidades/joanna-de-angelis]] — Espírito autora
 - [[wiki/personalidades/divaldo-franco]] — médium psicógrafo
 - [[wiki/personalidades/allan-kardec]] — codificador, ancoragem explícita no cap. 5 e cap. 7
-- [[wiki/personalidades/jesus]] — apresentado como "Terapeuta por excelência" (Jo 14:16, Mt 5:25-26 no cap. 10)
+- [[wiki/personalidades/jesus]] — apresentado como "Terapeuta por excelência" (Jo 14:16, Mt 5:25-26 no cap. 9)
 - [[wiki/personalidades/carl-gustav-jung]] — interlocutor central; tipologia psicológica, arquétipos, individuação, numinoso
 - [[wiki/personalidades/poncio-pilatos]] — caso clínico de TOC no cap. 6 (lavagem compulsiva das mãos, por culpa)
 
@@ -145,6 +145,6 @@ Nenhuma divergência estrutural com Kardec identificada. O vocabulário junguian
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Triunfo Pessoal*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 2002 (1ª ed.). 7. ed., 2013, 188 p. Série Psicológica vol. 12. ISBN 978-85-61879-93-8. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/dpf-ja-13-triunfo-pessoal/dpf-ja-13-triunfo-pessoal]].
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 919 (Conhece-te a ti mesmo); q. 459-465 (influência dos Espíritos).
 - Kardec, Allan. *O Evangelho segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. (Tripartição Espírito-perispírito-matéria; Mt 5:25-26 como matriz da reconciliação com as paixões internas.)
-- Bíblia. Mateus 5:25-26 (cap. 10 da obra); João 14:16 (Consolador, prefácio).
+- Bíblia. Mateus 5:25-26 (cap. 9 da obra); João 14:16 (Consolador, prefácio).
 - Otto, Rudolf. *A ideia do Sagrado*. Trad. ed. brasileira. (Conceito de numinoso, cap. 11.)
 - Jung, Carl Gustav. *Memórias, Sonhos, Reflexões* e *O Eu e o Inconsciente*. (Tipologia psicológica, individuação, Self, numinoso — interlocução em todos os capítulos.)

@@ -38,7 +38,7 @@ Kardec conecta a bem-aventurança ao mandamento do capítulo XII do ESE: "Amai o
 
 "Senhor, tu nos disseste pela boca de Jesus, o teu Messias: 'Bem-aventurados os que sofrem perseguição por amor da justiça; perdoai aos vossos inimigos; orai pelos que vos persigam.' E ele próprio nos deu o exemplo, orando pelos seus algozes" (ESE, cap. XXVIII, item 52). A prece — não a indignação — é a resposta espírita à injúria.
 
-### "Mortificações do corpo, fortificação da alma"
+### Mortificações do corpo, fortificação da alma
 
 No comentário à Oração Dominical, Kardec retoma a bem-aventurança ao pedir o perdão das ofensas: "Constituem parte das nossas provas terrenas as perseguições que os maus nos infligem. Devemos, então, recebê-las sem nos queixarmos, como todas as outras provas (...). Bendigamos, portanto, a mão que nos fere e humilha, uma vez que as mortificações do corpo nos fortificam a alma e que seremos exalçados por efeito da nossa humildade" (ESE, cap. XXVIII, item 3, referindo cap. XII).
 

@@ -45,7 +45,7 @@ Chico atribui a Emmanuel a boa estrutura das frases que possa ter e diz que ele 
 
 **No Pentateuco.** Kardec trata a relação entre o médium e o seu Espírito protetor como assistência moral: o protetor "se faz ouvir" sempre e só se afasta quando os conselhos são inúteis (LE, q. 495). O ensino do médium-aprendiz que um orientador corrige não consta como tese própria; é leitura compatível com o conceito de protetor, não afirmação de Kardec.
 
-### Os romances romanos: a mente serena e a "visão de cinema"
+### Os romances romanos: a mente serena e a visão como de cinema
 
 **Pergunta** (Herculano Pires, *Pinga-Fogo I*, 0:28:05): que livros e bibliotecas Chico consultou para escrever *Há Dois Mil Anos*, *50 Anos Depois*, *Ave, Cristo* e *Paulo e Estêvão*?
 
@@ -58,7 +58,7 @@ Chico conta que Emmanuel só aceitou escrever os romances se ele oferecesse "um 
 
 **Nas obras de Chico Xavier.** O prefácio de *Há Dois Mil Anos* confere a cronologia: o livro "foi levado a efeito de 24 de outubro de 1938 a 9 de fevereiro de 1939, segundo as possibilidades de tempo do seu médium" (Emmanuel / Chico Xavier, [[wiki/obras/ha-dois-mil-anos|*Há Dois Mil Anos*]], "Ao leitor", item 2), de acordo com o que Chico narra.
 
-**No Pentateuco.** Kardec descreve médiuns cujo cérebro "desempenha sempre um papel ativo" e o intérprete que serve de elo (LM, 2ª parte, cap. XIX, item 223, 6ª: "O Espírito do médium é o intérprete, porque está ligado ao corpo que serve para falar"). A "visão de cinema" com inconsciência do texto corresponde a um estado de intensa passividade do médium; Kardec reconhece que os "médiuns poéticos" e "literários" têm estilos diferentes (LM, 2ª parte, cap. XVI, item 193), sem distinguir se veem ou não a cena.
+**No Pentateuco.** Kardec descreve médiuns cujo cérebro "desempenha sempre um papel ativo" e o intérprete que serve de elo (LM, 2ª parte, cap. XIX, item 223, 6ª: "O Espírito do médium é o intérprete, porque está ligado ao corpo que serve para falar"). A visão como de cinema com inconsciência do texto corresponde a um estado de intensa passividade do médium; Kardec reconhece que os "médiuns poéticos" e "literários" têm estilos diferentes (LM, 2ª parte, cap. XVI, item 193), sem distinguir se veem ou não a cena.
 
 ### Os livros técnicos de André Luiz e a poesia no alho
 

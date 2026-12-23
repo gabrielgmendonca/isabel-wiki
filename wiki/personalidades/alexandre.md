@@ -38,7 +38,7 @@ Episódio mais técnico de toda a série André Luiz até 1945. Alexandre dirige
 
 ### Materialização e doutrinação
 
-No cap. 10, conduz André à sessão supervisionada por Calimério; explica o serviço de **ozonização** preliminar e os limites morais para esses trabalhos: as sessões "aparecem raramente; a homogeneidade aqui deve ser muito mais intensa". No cap. 17, organiza a doutrinação do sacerdote orgulhoso Marinho via Necésio (ex-padre intérprete) e o reencontro com a mãe, instruindo o doutrinador encarnado "diretamente, por intuição".
+No cap. 10, conduz André à sessão supervisionada por Calimério; explica o serviço de **ozonização** preliminar e os limites morais para esses trabalhos: as sessões "aparecem raramente; a homogeneidade aqui deve ser muito mais intensa". No cap. 17, organiza a doutrinação do sacerdote orgulhoso Marinho via Necésio (ex-padre intérprete) e o reencontro com a mãe, influenciando o doutrinador encarnado, que age "francamente por intuição".
 
 ### Despedida e advertência contra a idolatria (cap. 20)
 

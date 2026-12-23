@@ -98,7 +98,7 @@ Descreve a progressão dos fenômenos espíritas: pancadas → escrita automáti
 
 ### Renovação (cap. XI)
 
-O Espiritismo oferece base moral superior aos dogmas: não mais pecado original nem redenção vicária, mas "os espíritos são filhos de suas obras". A morte perde o caráter terrificante e torna-se "renascimento". Denis cita exemplos concretos da influência moralizadora do Espiritismo: mineiros espíritas de Charleroi (Bélgica), forçados de Tarragona (Espanha). Conclui que o Espiritismo prepara a "religião do futuro" — fusão dos espíritos e dos corações, não instituição fechada.
+O Espiritismo oferece base moral superior aos dogmas: não mais pecado original nem redenção vicária, mas os espíritos como filhos de suas próprias obras. A morte perde o caráter terrificante e torna-se "renascimento". Denis cita exemplos concretos da influência moralizadora do Espiritismo: mineiros espíritas de Charleroi (Bélgica), forçados de Tarragona (Espanha). Conclui que o Espiritismo prepara a "religião do futuro" — fusão dos espíritos e dos corações, não instituição fechada.
 
 ## Temas centrais
 

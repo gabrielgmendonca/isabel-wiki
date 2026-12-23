@@ -46,7 +46,7 @@ A obra organiza-se em **Introdução · Vocabulário espírita** (≈200 verbete
 | VIII | Das relações com os Espíritos | Das reuniões; do local; das evocações; Espíritos que podem ser evocados; linguagem a manter; perguntas a dirigir; médiuns remunerados. |
 | IX | Assuntos de estudo | O mundo espírita como objeto de observação tão variado quanto a humanidade. |
 | X | Conselhos aos novatos | **Recomendação programática:** começar pela teoria (LE + esta *Instrução* + RE), depois pela prática. |
-| XI | Influência do Espiritismo | Defesa pública contra a acusação de loucura e contra o argumento de "perigo religioso". |
+| XI | Influência do Espiritismo | Defesa pública contra a acusação de loucura e contra o argumento de que tudo seria obra do diabo. |
 
 ## Resumo por eixos
 
@@ -95,7 +95,7 @@ Em 1858 Kardec já fixa o que será a teoria das reuniões em LM cap. XXIX:
 - **Comunhão de pensamento** atrai Espíritos correspondentes; reuniões frívolas atraem Espíritos frívolos.
 - **Regularidade** (dias e horas fixos) — *os Espíritos "por isso mesmo se dispõem e é raro que faltem"*. Alguns "levam a pontualidade ao extremo".
 - **Pequenas reuniões íntimas** são preferíveis às grandes — mais homogeneidade.
-- **Não há lugares ou horas fatídicas** — recusa explícita das "horas cabalísticas" e do aparato místico.
+- **Não há lugares ou horas fatídicas** — "Não há hora cabalística para evocações" (cap. VIII), e as "cerimônias mágicas e cabalísticas não passam de vão aparato" (Vocabulário).
 - **Médiuns remunerados** já são repelidos: *"nada se prestaria mais à charlatanice e às peloticas do que semelhante ofício. [...] Como poderíamos supor que um Espírito, por menos elevado que fosse, estivesse continuamente às ordens de um vendedor de consultas?"* — posição que LM cap. XXVIII consolidará. Ver [[wiki/conceitos/mercantilizacao-da-mediunidade]] e [[wiki/conceitos/grupo-mediunico]].
 
 A **fórmula de evocação** é fixada em 1858 em forma simples: *"Peço a Deus Todo-poderoso que permita ao Espírito de... (designar o Espírito com bastante precisão) vir comunicar-se conosco"* (Cap. VIII). Ver [[wiki/conceitos/evocacao]].

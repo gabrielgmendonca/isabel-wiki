@@ -12,7 +12,7 @@ status: ativo
 
 **Desprendimento em vida** é o afastamento parcial do Espírito em relação ao corpo durante a encarnação — o vínculo perispiritual permanece, mas o Espírito age fora dos limites materiais com graus variáveis de lucidez. Cobre o conjunto de fenômenos que Kardec agrupa em [[wiki/conceitos/emancipacao-da-alma|emancipação da alma]]: sono, sonho, sonambulismo natural e magnético, dupla vista, êxtase, letargia, catalepsia e — em sua expressão mais densa — [[wiki/conceitos/bicorporeidade|bicorporeidade]] (aparição do duplo a distância).
 
-Não é morte: a *"corda fluídica"* permanece (Gênese, cap. XIV). É a alma operando "fora do organismo" sem romper o laço perispirítico que a mantém solidária ao corpo carnal.
+Não é morte: o *"laço fluídico"* que prende o Espírito ao corpo permanece (Gênese, cap. XIV, item 23). É a alma operando "fora do organismo" sem romper o laço perispirítico que a mantém solidária ao corpo carnal.
 
 ## Ensino de Kardec
 
@@ -52,9 +52,9 @@ A consequência doutrinária mais forte do desprendimento é a continuidade onto
 
 O sono e o sonambulismo demonstram em ato que o Espírito não fica encarcerado pelo corpo — apenas ligado. O que muda na morte é o caráter **definitivo** da separação, não a natureza do Espírito.
 
-### 2. Vínculo perispirítico (corda fluídica)
+### 2. Vínculo perispirítico (laço fluídico)
 
-Em todo desprendimento em vida, o perispírito permanece como **canal vivo** entre o Espírito afastado e o corpo. Seu rompimento equivale à morte. A *"corda fluídica"* é o que distingue o sonâmbulo do morto, o êxtase da agonia.
+Em todo desprendimento em vida, o perispírito permanece como **canal vivo** entre o Espírito afastado e o corpo. Seu rompimento equivale à morte. O *"laço fluídico"* é o que distingue o sonâmbulo do morto, o êxtase da agonia.
 
 ### 3. Memória parcial e véu
 

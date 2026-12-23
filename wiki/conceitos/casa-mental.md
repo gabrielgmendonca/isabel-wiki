@@ -97,7 +97,7 @@ A doutrina dos reflexos condicionados perispirituais (cap. 8) e a tipologia sexu
 - [[wiki/conceitos/centros-vitais]] — desenvolvimento posterior em *Evolução em Dois Mundos* (1959)
 - [[wiki/conceitos/obsessao]] — fixação no 1º andar como base perispiritual
 - [[wiki/conceitos/energia-sexual]] — tipologia tripartite mapeada sobre os três andares
-- [[wiki/conceitos/suicidio]] — alienação mental como "suicídio dissimulado" pela descida ao 1º andar
+- [[wiki/conceitos/suicidio]] — alienação mental como "gênero de suicídio habilmente dissimulado", pela descida ao 1º andar
 - [[wiki/conceitos/livre-arbitrio]] — a residência da mente nos andares é decisão moral, não predeterminação
 
 ## Fontes

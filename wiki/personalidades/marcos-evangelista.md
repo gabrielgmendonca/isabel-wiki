@@ -48,7 +48,7 @@ Em paralelo, Marcos torna-se discípulo próximo de **Pedro**, em Roma, onde col
 - "**A vossa co-eleita em babilônia vos saúda, e meu filho Marcos**" (1Pe 5:13).
 - "**Marcos, e traze-o contigo, porque me é muito útil para o ministério**" (2 Tm 4:11).
 - "**Marcos, tendo-se tornado intérprete de Pedro, escreveu com exatidão, ainda que não em ordem, tudo aquilo de que se lembrava do que havia sido dito ou feito pelo Senhor**" (Papias, *apud* Eusébio, *Hist. Ecl.* III.39.15).
-- "**E João [Marcos], apartando-se deles, voltou para Jerusalém**" (At 13:13).
+- "**Mas João [Marcos], apartando-se deles, voltou para Jerusalém**" (At 13:13).
 - "tal contenda houve entre eles, que se apartaram um do outro" (At 15:39).
 
 ## Páginas relacionadas

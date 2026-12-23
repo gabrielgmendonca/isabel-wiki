@@ -50,7 +50,7 @@ O palestrante destaca que o Sermão Profético (também chamado **Sermão do Mon
 
 ### "Juízo Final" como alegoria — não cataclismo
 
-A leitura espírita do "Juízo Final" das religiões tradicionais é direta: alegoria do processo de regeneração da humanidade. Não há juízo literal, não há destruição súbita do planeta por cataclismo. Os apocalipses bíblicos são revelações feitas a profetas que, na perspectiva espírita, **eram médiuns**. Essas revelações podem ter "sentido limitado ou geral, figurado, extensivo ou místico" — exigem hermenêutica, não leitura ingênua.
+A leitura espírita do "Juízo Final" das religiões tradicionais é direta: alegoria do processo de regeneração da humanidade. Não há juízo literal, não há destruição súbita do planeta por cataclismo. Os apocalipses bíblicos são revelações feitas a profetas que, na perspectiva espírita, **eram médiuns**. Essas revelações podem ter sentido limitado ou geral, figurado, extensivo ou místico — exigem hermenêutica, não leitura ingênua.
 
 A diferença mais nítida entre a expectativa espírita e a leitura literal das escrituras está condensada na fórmula citada na palestra:
 
@@ -62,7 +62,7 @@ Kardec aborda o tema em profundidade nos capítulos 17 e 18 de [[wiki/obras/gene
 
 A pandemia é citada como ilustração contemporânea desse padrão: dominou o mundo sem aniquilar subitamente uma geração — exatamente o tipo de transformação gradual descrita por Kardec.
 
-### "Estamos no final desse longo período"
+### Estamos no momento final de um longo período
 
 A afirmação central da palestra é que **estamos, neste momento, no final do longo período** que o Espiritismo identifica com o que as religiões tradicionais chamam de "Juízo Final". Esse período é marcado pelas turbulências atuais — guerras, catástrofes, epidemias, instabilidades, descrenças — mas seu desfecho **não é destruição, é regeneração**.
 

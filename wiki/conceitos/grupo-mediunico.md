@@ -42,7 +42,7 @@ A política organizacional de Kardec privilegia **pequenos grupos multiplicávei
 
 > *"Paris é o cérebro, Lyon será o coração."*
 
-O artigo programático "Organização do Espiritismo" (RE dez/1861, 25 itens, matriz da Constituição do Espiritismo de 1868) consolida o princípio.
+O artigo programático "Organização do Espiritismo" (RE dez/1861, 25 itens, antecedente da Constituição do Espiritismo de 1868) consolida o princípio.
 
 ## Convergência paulina
 

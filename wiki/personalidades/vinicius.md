@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Vinícius é o pseudônimo do espírita brasileiro **Pedro de Camargo** (1878–1966), pastor presbiteriano convertido ao Espiritismo. Escritor prolífico e estudioso do Evangelho, é autor de diversas obras de comentário evangélico à luz da Doutrina Espírita. Utilizou o pseudônimo "Vinícius" em suas obras de temática espírita.
+Vinícius é o pseudônimo do espírita brasileiro **Pedro de Camargo** (1878–1966). Escritor prolífico e estudioso do Evangelho, é autor de diversas obras de comentário evangélico à luz da Doutrina Espírita. Utilizou o pseudônimo "Vinícius" em suas obras de temática espírita.
 
 ## Papel
 

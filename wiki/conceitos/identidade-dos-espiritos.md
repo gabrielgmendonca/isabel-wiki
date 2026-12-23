@@ -65,7 +65,7 @@ A [[wiki/obras/revista-espirita-1862|*Revista Espírita* de 1862]] traz dois cas
 
 **"Identidade dos Espíritos nas comunicações particulares"** (RE jul/1866, "Questões e problemas") — artigo metodológico sobre os Espíritos que nos são caros e "se recusam a dar provas incontestáveis de sua identidade". A identidade só se constata com certeza nos que partiram há pouco, "cujo caráter e hábitos se refletem em suas palavras"; nos outros, resta julgar a linguagem.
 
-**Caso [[wiki/personalidades/thomas-martin|Thomas Martin]] de Gallardon** (RE dez/1866) — caso paradigmático com **prova de identidade externa e múltipla**: previsão antecipada de eventos verificados (encontros, viagens), conhecimento de língua estrangeira (inglês) ignorada pelo médium, reconhecimento das advertências pelo próprio rei Luís XVIII em 02/04/1816. Demonstra que a identidade do Espírito é demonstrável por **convergência de provas externas independentes** — não apenas pelo conteúdo subjetivo da mensagem.
+**Caso [[wiki/personalidades/thomas-martin|Thomas Martin]] de Gallardon** (RE dez/1866) — caso em que a **manifestação** tem provas externas, mas a **identidade** fica em aberto. Provas da manifestação: previsão antecipada de eventos verificados (encontros, viagens), referência a uma conversa em inglês, língua que o médium não entendia, reconhecimento das advertências pelo próprio rei Luís XVIII em 02/04/1816. Kardec, porém, escreve: "Era realmente o anjo Rafael? É mesmo permitido duvidar e haveria muito a dizer contra tal opinião. Mas, em nossa opinião, esta é uma questão muito secundária. O fato capital é o da manifestação".
 
 ## Aplicação prática
 

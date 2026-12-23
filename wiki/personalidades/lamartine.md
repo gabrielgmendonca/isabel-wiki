@@ -26,7 +26,7 @@ Lamartine não é um precursor doutrinário no sentido de [[wiki/personalidades/
 
 > *"Compreendi o pensamento de Swedenborg e da escola dos teósofos, de Fourier, de Jean Reynaud, de Henri Martin, de Victor Hugo, e o Espiritismo, que me era familiar, embora em contradição com os meus preconceitos e o meu nascimento, preparava-me para o desligamento, para a partida."* (RE abr/1869, médium Leymarie, 14/03/1869)
 
-Esta é a **última grande peça da linhagem precursora** publicada em vida de Kardec, encerrando o ciclo que começa com [[wiki/personalidades/swedenborg|Swedenborg]] (séc. XVIII) → doutrina dos teósofos → [[wiki/personalidades/charles-fourier|Charles Fourier]] (m. 1837) → [[wiki/personalidades/jean-reynaud|Jean Reynaud]] (m. 1863) → Henri Martin → [[wiki/personalidades/victor-hugo|Victor Hugo]] → Lamartine → **manifestações americanas (1848) → filosofia espírita (1857)**. A continuidade da linhagem foi traçada por Kardec em RE ago/1863 ("Jean Reynaud e os precursores do Espiritismo") e RE dez/1862 ("Charles Fourier, Louis Jourdain e a reencarnação").
+A comunicação saiu no fascículo de abril de 1869, preparado por Kardec antes de morrer. Lida ao lado do artigo de ago/1863, ela permite a esta wiki alongar a linhagem que começa com [[wiki/personalidades/swedenborg|Swedenborg]] (séc. XVIII) → doutrina dos teósofos → [[wiki/personalidades/charles-fourier|Charles Fourier]] (m. 1837) → [[wiki/personalidades/jean-reynaud|Jean Reynaud]] (m. 1863) → Henri Martin → [[wiki/personalidades/victor-hugo|Victor Hugo]] → Lamartine → **manifestações americanas (1848) → filosofia espírita (1857)**. A linhagem traçada por Kardec vai de Swedenborg a Jean Reynaud e às manifestações americanas, sem Henri Martin, Hugo nem Lamartine: RE ago/1863 ("Jean Reynaud e os precursores do Espiritismo") e RE dez/1862 ("Charles Fourier, Louis Jourdain e a reencarnação").
 
 ## Comunicações pós-morte
 
@@ -52,9 +52,9 @@ A peça também faz **apelo conjugal póstumo** à esposa Marianne-Élisa Birch 
 
 ## Lições principais
 
-1. **A intuição espírita pode anteceder a adesão pública.** Lamartine *"falava pouco"* sobre o Espiritismo nos últimos anos, mas viajava em pensamento *"sem cessar pelas planícies etéreas"* — caso de **espírita por intuição** que se reconhece como tal apenas no desligamento (categoria distinta da "espírita por intuição" sociológica de RE jan/1869).
+1. **A intuição espírita pode anteceder a adesão pública.** Lamartine diz que, no último ano, *"falava pouco"*, mas viajava em pensamento *"sem cessar pelas planícies etéreas"* — caso de **espírita por intuição** que se reconhece como tal apenas no desligamento (categoria distinta da "espírita por intuição" sociológica de RE jan/1869).
 2. **A transição sem dor para almas desligadas.** Sua morte serviu de exemplo doutrinário: lentidão da decadência ("o desencorajamento tomava o belo velho") + transfiguração no momento final + reconhecimento imediato no além-túmulo.
-3. **Fechamento da linhagem precursora.** Lamartine é a **última grande peça nominal** da linhagem Swedenborg → Fourier → Reynaud → Hugo, fechando-a em vida de Kardec.
+3. **Reconhecimento dos precursores.** Lamartine diz ter compreendido "o pensamento de Swedenborg e da escola dos teósofos, de Fourier, de Jean Reynaud, de Henri Martin, de Victor Hugo".
 4. **Recusa do ostracismo como prova.** *"Vi o meu calvário, e enquanto Lamartine o subia penosamente, os filhos desta França tão amada lhe cuspiam no rosto, sem respeito aos seus cabelos brancos, o ultraje, o desafio, a injúria. Prova solene, senhores, na qual a alma se retempera e se retifica"*.
 
 ## Obras associadas
@@ -75,7 +75,7 @@ Sem obra doutrinária explícita; sua contribuição ao Espiritismo é **pós-mo
 ## Páginas relacionadas
 
 - [[wiki/obras/revista-espirita-1869]] — comunicações pós-morte (abr/1869).
-- [[wiki/personalidades/charles-fourier]] — companheiro na linhagem precursora; comunicação na mesma sessão (mar/1869).
+- [[wiki/personalidades/charles-fourier]] — companheiro na linhagem precursora; comunicação publicada no mesmo número (09/03/1869, Grupo Desliens).
 - [[wiki/personalidades/jean-reynaud]] — companheiro na linhagem precursora.
 - [[wiki/personalidades/swedenborg]] — primeiro elo da linhagem dos precursores.
 - [[wiki/personalidades/victor-hugo]] — citado por Lamartine na linhagem.

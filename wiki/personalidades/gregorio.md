@@ -49,7 +49,7 @@ A figura de Gregório carrega três lições estruturais:
 - [[wiki/personalidades/matilde]] — mãe espiritual; agente da redenção
 - [[wiki/personalidades/gubio]] — Instrutor cuja paciência sustenta o desfecho
 - [[wiki/personalidades/andre-luiz]] — testemunha
-- [[wiki/conceitos/inferno]] — colônia de Gregório como "esfera obscura" alinhada a C&I cap. IV
+- [[wiki/conceitos/inferno]] — colônia de Gregório entre as "Esferas obscuras", alinhada a C&I cap. IV
 - [[wiki/conceitos/orgulho]] — etiologia da queda
 - [[wiki/conceitos/penas-eternas]] — refutação confirmada pela redenção possível
 

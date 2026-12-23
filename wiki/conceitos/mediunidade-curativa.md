@@ -18,7 +18,7 @@ Faculdade pela qual o médium serve de **canal de fluidos restauradores** — pr
 
 ### Médiuns curadores (LM cap. XIV)
 
-Kardec inclui na tipologia mediúnica os **médiuns curadores**, distintos do magnetizador comum: esses médiuns agem por efluxo de um fluido que comunicam ao paciente, por intermédio dos Espíritos bons, dos quais são auxiliares (LM, 2ª parte, cap. XIV, item 175). Pré-requisitos morais: o desinteresse e o desejo sincero de obviar aos sofrimentos, sem nenhum pensamento de vaidade ou de lucro pessoal.
+Kardec inclui na tipologia mediúnica os **médiuns curadores**, distintos do magnetizador comum: neles a faculdade é espontânea, e a intervenção de "uma potência oculta" se manifesta sobretudo no recurso à prece (LM, 2ª parte, cap. XIV, item 175). O magnetizador age com o próprio fluido; o médium curador serve de *condutor* ao fluido dos bons Espíritos, que só concorrem com a fé sincera, a humildade e a pureza de intenção (RE, jan/1864, "Médiuns curadores").
 
 ### O fluido magnético dos curadores (Gênese cap. XIV, item 33)
 
@@ -97,7 +97,7 @@ Combinando Kardec, André Luiz e a tradição espírita brasileira:
 
 1. **Vontade ativa.** Receber o passe **querendo** o reequilíbrio é metade da operação.
 2. **Cooperação com a medicina convencional.** Espiritismo não é alternativa à medicina — é complemento. O ESE dá a regra (cap. XXVIII, item 77): usar todos os recursos legítimos.
-3. **Reforma íntima como cura de fundo.** Doenças orgânicas têm causas físicas, hereditárias e provacionais; doenças anímicas frequentemente exigem **mudança de pensamento** (cf. cap. 22 — "não há órgãos em harmonia sem pensamentos equilibrados").
+3. **Reforma íntima como cura de fundo.** Doenças orgânicas têm causas físicas, hereditárias e provacionais; doenças anímicas frequentemente exigem **mudança de pensamento** (cf. *Nos Domínios da Mediunidade*, cap. 10 — "não há órgãos em harmonia sem pensamentos equilibrados").
 4. **Não absolutizar resultados imediatos.** O passe age no merecimento de um e outro e em prazos que não controlamos.
 
 ### Casos limite

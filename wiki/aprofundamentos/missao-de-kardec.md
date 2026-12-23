@@ -159,7 +159,7 @@ A consequência prática é direta: estudar Kardec é estudar a obra que ele coo
 - [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]] — nova geração e expulsão dos espíritos endurecidos
 - [[wiki/personalidades/allan-kardec]] — biografia, método e papel de codificador
 - [[wiki/personalidades/espiritos-reveladores]] — coletivo de Espíritos cujas comunicações Kardec coordenou
-- [[wiki/personalidades/jesus]] — Espírito de Verdade que preside às comunicações superiores e prometeu o Consolador
+- [[wiki/personalidades/jesus]] — prometeu o Consolador (Jo 14:16-17, 26), que Kardec identifica com o Espiritismo (ESE, cap. VI, item 4)
 - [[wiki/obras/obras-postumas]] — fonte primária do *Livro das Previsões* e da *Constituição do Espiritismo*
 - [[wiki/obras/livro-dos-espiritos]] — primeira realização da missão; método nos Prolegômenos
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. VI, o Espírito de Verdade; cap. I, a Terceira Revelação

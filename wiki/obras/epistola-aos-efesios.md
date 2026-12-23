@@ -216,7 +216,7 @@ A carta encerra com a apresentação de **Tíquico** (6:21–22) — "irmão ama
 | Ef 6:9 — "para com ele não há acepção de pessoas" | At 10:34; Rm 2:11; LE q. 803 |
 | Ef 6:10–17 — armadura de Deus | LE q. 100–113 (escala espírita); LM 2ª parte cap. XXIII (combate moral contra obsessão); ver [[wiki/conceitos/armadura-de-deus]] |
 | Ef 6:12 — principados, potestades, "príncipes das trevas [...] hostes espirituais da maldade" | **Mudança de ênfase**: vocabulário angelológico relido como Espíritos imperfeitos hierarquizados (LE q. 100–113; C&I 1ª parte caps. IX–X) |
-| Ef 6:18 — "orando em todo o tempo [...] vigiando nisto com toda a perseverança" | **ESE cap. XXVII–XXVIII** (prece); LM 2ª parte cap. XXIII, item 244 (combate moral) |
+| Ef 6:18 — "orando em todo o tempo [...] vigiando nisto com toda a perseverança" | **ESE cap. XXVII–XXVIII** (prece); LM, 2ª parte, cap. XXIII, item 249 (prece contra a obsessão) |
 
 ## Conceitos tratados
 

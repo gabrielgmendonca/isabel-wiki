@@ -18,8 +18,8 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293830&avancada=true&tf
 ## Identificação
 
 - **Nome completo:** Hermínio Corrêa de Miranda
-- **Nascimento:** 1920, Brasil
-- **Desencarnação:** 2013, Brasil
+- **Nascimento:** 5 de janeiro de 1920, Volta Redonda, Rio de Janeiro, Brasil
+- **Desencarnação:** 8 de julho de 2013, Rio de Janeiro, Brasil
 - **Função:** Pesquisador e escritor espírita; estudioso da obsessão, da reencarnação e do cristianismo primitivo
 - **Nível na hierarquia da wiki:** 3 — Consagrado (pesquisa doutrinária)
 
@@ -48,3 +48,4 @@ A preencher em futura ingestão (recomendado começar por *Diálogo com as Sombr
 ## Fontes
 
 - FEB Editora. Catálogo "Hermínio Corrêa de Miranda". Disponível em: <https://www.febeditora.com.br/listaprodutos.asp?fil=293830&avancada=true&tfil=Hermínio+Corrêa+de+Miranda>. Acesso em: 2026-05-15.
+- FEB. "Efeméride: Desencarnação de Hermínio C. Miranda" (data de desencarnação). Disponível em: <https://www.febnet.org.br/blog/geral/noticias/ultimas-noticias-noticias/efemeride-desencarnacao-de-herminio-c-miranda/>. Localizado por busca em 2026-12-23.

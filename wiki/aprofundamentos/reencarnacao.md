@@ -395,7 +395,7 @@ ESE cap. IV item 18 — "tornam-se mais fortalecidos e apertados" — sustenta o
 
 ### 6. Confissão reencarnatória de Emmanuel — Públio Lêntulus
 
-[[wiki/obras/ha-dois-mil-anos]] (1940) é, ela mesma, um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita — não em registro teórico, mas em primeira pessoa. Emmanuel narra sua trajetória pelo ciclo Públio Lêntulus Sura → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] → Espírito comunicante. O sonho-revelação no capítulo "Dois amigos" (citado integralmente em [[wiki/conceitos/reencarnacao]]) articula em chave narrativa o que LE q. 167 e q. 199 descrevem em chave doutrinária: "Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as provações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques a tua consciência denegrida". Eixos 1, 3 e 5.
+[[wiki/obras/ha-dois-mil-anos]] (1940) é, ela mesma, um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita — não em registro teórico, mas como história do próprio autor espiritual, contada em terceira pessoa. Emmanuel narra sua trajetória pelo ciclo Públio Lêntulus Sura → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] → Espírito comunicante. O sonho-revelação no capítulo "Dois amigos" (citado integralmente em [[wiki/conceitos/reencarnacao]]) articula em chave narrativa o que LE q. 167 e q. 199 descrevem em chave doutrinária: "Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as provações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques a tua consciência denegrida". Eixos 1, 3 e 5.
 
 ---
 

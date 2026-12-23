@@ -43,7 +43,7 @@ Três ensaios autônomos separados na fonte por "FIM":
 | # | Ensaio | Linhas | Estrutura | Núcleo |
 |---|--------|--------|-----------|--------|
 | 1 | *Como Acabará o Mundo* | 27–483 | 6 seções (I–VI) | Morte da Terra — acidente externo (I–III) ou velhice natural (IV–VI) |
-| 2 | *Uma viagem prodigiosa* | 485–801 | 7 seções (I–VII) | Sonho em Veneza — viagem astral pela Lua, Marte, Júpiter, Saturno, sistemas estelares |
+| 2 | *Uma viagem prodigiosa* | 485–801 | 7 seções (I–VII) | Sonho em Veneza — viagem astral pela Lua, Marte, Saturno, Netuno, sistemas estelares |
 | 3 | *O Universo interior* | 803–951 | livre (sem subdivisões) | Sonho cosmológico anterior à formação da Terra; tese da realidade do invisível |
 
 ### Ensaio 1 — *Como Acabará o Mundo* (6 seções)
@@ -57,21 +57,21 @@ Três ensaios autônomos separados na fonte por "FIM":
 | V | Mortes do planeta: nivelamento dos continentes pelas águas, perda de altitude continental |
 | VI | Perda da água: hidratação dos minerais, evaporação, comparação com Marte e a Lua já secos |
 
-A tese é categórica: a Terra **não morrerá de cataclismo súbito**; o cálculo das probabilidades favorece a **morte natural por exaustão** em ~10 milhões de anos. O ensaio é metodologicamente rigoroso — cita Laplace, Lapparent (*Traité de géologie*), inclui cálculos sobre erosão continental (12 km³/ano) e taxa de irradiação solar.
+A tese é categórica: a Terra **não morrerá de cataclismo súbito**; o cálculo das probabilidades favorece a **morte natural**. O ensaio dá prazos diferentes conforme a causa: de 17 a 40 milhões de anos para a extinção do Sol (seção V) e, para o desaparecimento da terra firme pela erosão, de dez a quatro milhões, à medida que soma os fatores (seção V). O ensaio é metodologicamente rigoroso — cita Laplace, Lapparent (*Traité de géologie*), inclui cálculos sobre erosão continental (12 km³/ano) e taxa de irradiação solar.
 
 ### Ensaio 2 — *Uma viagem prodigiosa* (7 seções)
 
 | Seção | Destino |
 |-------|---------|
 | I | A 96.000 léguas da Terra — a Lua: crateras, atmosfera rarefeita, mundo já envelhecido |
-| II | A 15 milhões de léguas — Marte: oceanos secos, canais, atmosfera diminuta |
-| III | Júpiter: gigante gasoso em formação primitiva |
-| IV | Saturno: anéis, lentidão do movimento, distância do Sol |
-| V | Sistemas estelares: viagem para além do sistema solar |
-| VI | Universos paralelos: humanidades em todos os graus da hierarquia intelectual |
-| VII | Mundo perfeito: descrição de humanidade evoluída governada pela "religião da Astronomia"; retorno a Veneza |
+| II | A 15 milhões de léguas — Marte: mar, vegetação, canais, navios elétricos; mundo mais antigo e adiantado que a Terra |
+| III | A 300 milhões de léguas — Saturno: anéis, satélites, a Terra reduzida a um átomo |
+| IV | A mil milhões de léguas — Netuno: vida sem comparação com a terrestre; negação do Deus das religiões (ver "Divergências") |
+| V | A oito mil bilhões de léguas — a estrela mais próxima, Alfa do Centauro; a atração como laço entre os mundos |
+| VI | A cem milhões de bilhões de léguas — Cruzeiro do Sul, mundos iluminados por três sóis coloridos, até os limites do nosso universo |
+| VII | No infinito — outros universos; mundo perfeito: descrição de humanidade evoluída governada pela "religião da Astronomia"; retorno a Veneza |
 
-O dispositivo é o do **sonho lúcido** ("Tive um sonho que não foi um sonho"). O narrador, sentado numa janela do palácio Speranzi em Veneza, observa a Lua deslizar pelo céu e o pensamento "voa" pelos mundos do sistema solar e do espaço sideral. A seção VII — descrição de mundo perfeito sem fronteiras, sem dinheiro, sem guerra, sem dogma religioso — é o **clímax doutrinariamente mais ambicioso** do ensaio e contém a formulação mais aguda da divergência (ver "Divergências" abaixo).
+O dispositivo é o do **sonho**: o narrador adormece por duas horas junto à janela. Sentado numa janela do palácio Speranzi em Veneza, ele observa a Lua deslizar pelo céu e o pensamento "voa" pelos mundos do sistema solar e do espaço sideral. A seção VII — descrição de mundo perfeito sem fronteiras, sem dinheiro, sem guerra, sem dogma religioso — é o **clímax doutrinariamente mais ambicioso** do ensaio e contém a "religião da Astronomia"; a negação mais aguda está na seção IV (ver "Divergências" abaixo).
 
 ### Ensaio 3 — *O Universo interior*
 
@@ -94,10 +94,12 @@ A **convergência** com Kardec é a **negação do cataclismo iminente**; a esca
 O ensaio 2 é, em sentido estrito, **uma viagem doutrinária pela escala dos mundos**. O narrador percorre:
 
 - a Lua (mundo já em fase terminal — comparação com o destino futuro da Terra do ensaio 1);
-- Marte (mais avançado que a Terra na sua "carreira");
-- Vênus (mais nova do que a Terra) — atmosfera de nuvens;
-- Júpiter (*"acumulação de vapores"* — mundo em formação primitiva);
-- sistemas estelares para além de Netuno.
+- Marte (mais antigo e mais adiantado que a Terra);
+- Saturno, visto do seu oitavo satélite;
+- Netuno;
+- sistemas estelares e outros universos, para além de Netuno.
+
+Vênus e Júpiter não são etapas da viagem. A descrição de Vênus com atmosfera de nuvens e de Júpiter como *"acumulação de vapores"* está no ensaio 1, seção VI.
 
 A formulação é coerente com (LE q. 53–58), (LE q. 172–188) e (ESE cap. III) sobre a [[wiki/conceitos/pluralidade-dos-mundos-habitados|pluralidade dos mundos habitados]], e em particular com (LE q. 173): *"Pode viver muitas vezes no mesmo globo, se não se adiantou bastante para passar a um mundo superior."* A descrição do **mundo perfeito** na seção VII (humanidade vegetariana, sem dinheiro, sem ricos nem pobres, com comunicação telepática "com a rapidez do raio", sem casamento jurídico, sem militarismo) corresponde tipologicamente ao [[wiki/conceitos/mundos-felizes|mundo feliz]] da escala canônica de (ESE cap. III, item 4) — ainda que Flammarion não use a nomenclatura.
 
@@ -123,8 +125,10 @@ A imagem da Terra que ainda não existia, contida em germe na nebulosa solar —
 
 ## Divergências
 
-> [!warning] Tríade da "religião da Astronomia" + sátira da infalibilidade + leitura astronômica do fim do mundo
-> **(a) "Religião da Astronomia"** — na seção VII do ensaio 2, Flammarion descreve o mundo perfeito: *"Domina apenas uma única religião: a religião da Astronomia. […] Na sua religião nunca falaram em Deus e nunca se atreveram a criar culto algum, porque tal puerilidade, ou tal orgulho, seria indigno do seu espírito."* Formulação **mais suave** que o aforismo 19 do testamento de Spero em [[wiki/obras/urania|*Urânia*]] (*"a Astronomia deve, pois, ser a base de toda a crença filosófica e religiosa"*), que o trecho do "apogeu" em [[wiki/obras/o-fim-do-mundo|*O Fim do Mundo*]] (Jesus equiparado a Júpiter, Maomé, Osíris, Jeová) e que a fórmula final de [[wiki/obras/estela|*Estela*]] (*"a religião do porvir será a religião da Ciência"*) — aqui não há equiparação polêmica de Jesus a outras figuras religiosas, apenas a substituição da religião institucional pelo conhecimento científico-natural. Mesma família já flaggada nas três obras irmãs; ver [[wiki/sinteses/hierarquia-de-autoridade]]. Kardec sustenta posição inversa: *"Para o homem, Jesus constitui o tipo da perfeição moral a que a Humanidade pode aspirar na Terra"* ([[wiki/obras/livro-dos-espiritos|LE]] q. 625, comentário).
+> [!warning] Negação do Deus das religiões + "religião da Astronomia" + sátira da infalibilidade + leitura astronômica do fim do mundo
+> **Negação do Deus das religiões** — na seção IV do ensaio 2 (Netuno), Flammarion escreve: *"o Deus Pai e o Deus Filho dos cristãos, são concepções humanas, personificações criadas pelo homem"*, ao lado de Buda, Osíris, Jeová e Júpiter, e conclui que o ser invocado em guerras e perseguições *"não existe nem existiu nunca"*. Ele mesmo separa essa crítica do ateísmo, que chama de pueril, e admite indagar sobre *"o Ser absoluto"*. Kardec também recusa o Deus com paixões humanas, mas afirma Deus como "a inteligência suprema, causa primeira de todas as coisas" (LE, q. 1). É a divergência mais forte do livro: a seção não deve ser citada como apoio espírita.
+>
+> **(a) "Religião da Astronomia"** — na seção VII do ensaio 2, Flammarion descreve o mundo perfeito: *"Domina apenas uma única religião: a religião da Astronomia. […] Na sua religião nunca falaram em Deus e nunca se atreveram a criar culto algum, porque tal puerilidade, ou tal orgulho, seria indigno do seu espírito."* Mesma família do aforismo 19 do testamento de Spero em [[wiki/obras/urania|*Urânia*]] (*"a Astronomia deve, pois, ser a base de toda a crença filosófica e religiosa"*), do trecho do "apogeu" em [[wiki/obras/o-fim-do-mundo|*O Fim do Mundo*]] (Jesus equiparado a Júpiter, Maomé, Osíris, Jeová) e da fórmula final de [[wiki/obras/estela|*Estela*]] (*"a religião do porvir será a religião da Ciência"*): o conhecimento científico-natural no lugar da religião institucional. Ver [[wiki/sinteses/hierarquia-de-autoridade]]. Kardec sustenta posição inversa: *"Para o homem, Jesus constitui o tipo da perfeição moral a que a Humanidade pode aspirar na Terra"* ([[wiki/obras/livro-dos-espiritos|LE]] q. 625, comentário).
 >
 > **(b) Sátira da infalibilidade** — no mesmo ensaio 2: *"A palavra infalível não existe."* + sátira da "ciência oficial" / "Sorbonne" / "Academia" que condenaria a teoria do movimento ou a doutrina da paz perpétua. Anti-clericalismo positivista francês do séc. XIX, mesma família da sátira do Concílio Vaticano I em *O Fim do Mundo*. Registro que Kardec evita: a posição de Kardec distingue a moral de Jesus das disputas dogmáticas dos cultos (ESE, Introdução, item I) sem cair em deboche anti-eclesial.
 >
@@ -136,20 +140,20 @@ A imagem da Terra que ainda não existia, contida em germe na nebulosa solar —
 - [[wiki/conceitos/transicao-planetaria]] — fundo doutrinário do ensaio 1; ver "Eixo 1" e "Divergências (c)" acima.
 - [[wiki/conceitos/fluidos]] — eixo 3; tese da realidade do invisível e da indestrutibilidade da energia.
 - [[wiki/conceitos/progresso-espiritual]] — eixo 4; lei do progresso projetada à escala cósmica no ensaio 3.
-- [[wiki/conceitos/manifestacoes-espiritas]] — referenciado tangencialmente: o dispositivo do "sonho que não foi um sonho" (Ens. 2 e 3) é mecanismo literário, não tese mediúnica.
+- [[wiki/conceitos/manifestacoes-espiritas]] — referenciado tangencialmente: o dispositivo do sonho (Ens. 2 e 3) é mecanismo literário, não tese mediúnica.
 
 ## Personalidades citadas
 
-- [[wiki/personalidades/allan-kardec]] — não citado nominalmente, mas a moldura doutrinária (pluralidade dos mundos, realidade do invisível, lei do progresso, negação do cataclismo iminente) é integralmente kardecista; ver biografia em [[wiki/personalidades/camille-flammarion]].
+- [[wiki/personalidades/allan-kardec]] — não citado nominalmente, mas a moldura doutrinária (pluralidade dos mundos, realidade do invisível, lei do progresso, negação do cataclismo iminente) aproxima-se da Codificação, exceto na negação do Deus das religiões (ver "Divergências"); biografia em [[wiki/personalidades/camille-flammarion]].
 
 Personalidades **históricas e científicas tangenciais** (não geram página): Laplace (citado pela "soma das velocidades" no choque cometário e pelo cálculo de probabilidades); Kepler (*"ha tantos cometas no universo como peixes ha no mar"*); Newton, Lapparent (geólogo, *Traité de géologie*); Renan (citado como representante do otimismo materialista *"o Sol possuem a sua alma radiante e que tudo vai o melhor possível"*); Pascal (frase clássica sobre o universo infinito, ecoada no fechamento do ensaio 3 — *"o centro está em toda a parte e á circunferência em parte alguma"*).
 
 ## Como ler
 
 - **Para palestras sobre fim do mundo / transição planetária**: o **ensaio 1** é citável como apoio, vindo da ciência da época, à recusa do apocalipse iminente (a cifra de milhões de anos é de Flammarion, não de Kardec). Citar lado a lado com (Gênese, cap. XVIII) e [[wiki/conceitos/transicao-planetaria]] — atenção à divergência (c) acima: enquadrar o ensaio como **descrição do veículo físico**, não como leitura completa do "fim do mundo" doutrinário.
-- **Para palestras sobre pluralidade dos mundos**: o **ensaio 2** funciona como tour didático pelos mundos do sistema solar na ordem da viagem (Lua envelhecida → Marte secando → Júpiter primitivo → Saturno), e daí aos sistemas estelares. A seção VII é a passagem mais citável quando o tema é a **escala dos mundos habitados** — desautorizar especificamente a fórmula "religião da Astronomia" (divergência a).
+- **Para palestras sobre pluralidade dos mundos**: o **ensaio 2** funciona como tour didático pelos mundos do sistema solar na ordem da viagem (Lua envelhecida → Marte → Saturno → Netuno), e daí aos sistemas estelares. A seção VII é a passagem mais citável quando o tema é a **escala dos mundos habitados** — desautorizar especificamente a fórmula "religião da Astronomia" (divergência a) e evitar a seção IV.
 - **Para palestras sobre realidade do invisível e fluidos**: o **ensaio 3** entrega a tese em registro contemplativo curto. Citável lado a lado com (LE q. 22, 25, 82, 85) e (Gênese, cap. XIV). Eixo doutrinário direto, sem mediação.
-- **Para apresentação ao estudante iniciante**: começar pelo **ensaio 3** (mais curto, mais doutrinariamente direto, sem divergências internas). Depois passar ao ensaio 2 (com mediação na seção VII). Reservar o ensaio 1 para leitor com base em (Gênese, cap. XVIII) — sem essa base, o registro astronômico-literal pode obscurecer o eixo moral de Kardec.
+- **Para apresentação ao estudante iniciante**: começar pelo **ensaio 3** (mais curto, mais doutrinariamente direto, sem divergências internas). Depois passar ao ensaio 2 (com mediação nas seções IV e VII). Reservar o ensaio 1 para leitor com base em (Gênese, cap. XVIII) — sem essa base, o registro astronômico-literal pode obscurecer o eixo moral de Kardec.
 - **Relação com o romance**: indicar ao leitor a continuidade textual com *[[wiki/obras/o-fim-do-mundo|O Fim do Mundo]]* (1893) — o material do ensaio 1 ressurge na Parte I do romance, com moldura narrativa adicional. Leitor que aprecia o registro de divulgação científica direta tende a achar a coletânea mais acessível que o romance.
 
 ## Páginas relacionadas

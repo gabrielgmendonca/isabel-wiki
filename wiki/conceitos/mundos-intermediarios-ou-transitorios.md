@@ -55,7 +55,7 @@ A escala canônica fixada por Kardec no ESE, cap. III, item 4, reconhece **cinco
 4. **[[wiki/conceitos/mundos-felizes]]** — onde o bem sobrepuja o mal; corpo mais etéreo, sofrimento atenuado (ESE, cap. III, itens 4, 9–12).
 5. **Mundos celestes ou divinos** — habitações de Espíritos depurados, onde exclusivamente reina o bem (ESE, cap. III, item 4). É o degrau supremo da escala dos **mundos**, correspondente, do lado dos **Espíritos**, à 1ª ordem da escala espírita ("Espíritos puros", LE q. 113).
 
-A categoria **transitória** (LE q. 234–236) acrescenta-se a essas: não é um sexto degrau na escala moral; é uma fase do **ciclo de vida do globo**, antes de tornar-se capaz de sustentar vida corpórea organizada. Espíritos errantes estacionam aí porque o lugar lhes é apropriado naquele estágio — sem habitantes "no sentido humano", sem necessidades fisiológicas (LE q. 236: *"Os que os habitam de nada precisam"*).
+A categoria **transitória** (LE q. 234–236) acrescenta-se a essas: não é um sexto degrau na escala moral; é uma fase do **ciclo de vida do globo**, antes de tornar-se capaz de sustentar vida corpórea organizada. Espíritos errantes estacionam aí porque o lugar lhes é apropriado naquele estágio — sem habitantes corpóreos, sem necessidades fisiológicas (LE q. 236: *"Os que os habitam de nada precisam"*).
 
 ### Lugar na pluralidade dos mundos
 
@@ -96,5 +96,5 @@ Não há.
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 234-236 ("Mundos transitórios", 2ª parte, cap. VI). Edição local: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 113 ("Espíritos puros", 1ª ordem da escala espírita). Edição local: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. III, item 4 ("Diferentes categorias de mundos habitados"). Edição local: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
-- KARDEC, Allan. *Revista Espírita*, mai/1859, "Mundos intermediários ou transitórios". Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
+- KARDEC, Allan. *Revista Espírita*, mai/1859, "Mundos intermediários ou transitórios". Edição local: [[raw/kardec/revista-espirita/1859/05-maio|raw/kardec/revista-espirita/1859/]].
 - KARDEC, Allan. *Revista Espírita*, abr/1859, comunicação espontânea de Mozart sobre o tema (artigo precursor).

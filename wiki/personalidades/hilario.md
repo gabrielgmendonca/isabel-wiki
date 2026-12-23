@@ -12,7 +12,7 @@ status: ativo
 
 Espírito **companheiro de aprendizado de André Luiz** em três volumes da série psicografada por Chico Xavier: *Entre a Terra e o Céu* (1954), *Nos Domínios da Mediunidade* (1955) e *Ação e Reação* (1957). Foi "igualmente médico no mundo" (*Entre a Terra e o Céu*), sem outro dado de identidade terrena. Sua função é literária e pedagógica: encarna a curiosidade do estudante, dispara as perguntas que o leitor faria e permite ao orientador (Clarêncio em *Entre a Terra e o Céu*; Áulus em *Nos Domínios*; Druso em *Ação e Reação*) explicar.
 
-André Luiz menciona as perguntas que lhe "caracterizavam o temperamento juvenil" (*Nos Domínios da Mediunidade*). Sua espontaneidade interrompe a narração com indagações repetidas — "*Por quê?*", "*Mas como compreender…?*" — típicas do leitor não iniciado.
+André Luiz menciona as perguntas que lhe "caracterizavam o temperamento juvenil" (*Nos Domínios da Mediunidade*). Sua espontaneidade interrompe a narração com indagações repetidas, como "Como compreender a atmosfera radiante em que nos banhamos?".
 
 ## Papel
 

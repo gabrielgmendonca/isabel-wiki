@@ -36,19 +36,24 @@ A formulação aparece pela primeira vez no romance [[wiki/obras/ha-dois-mil-ano
 
 E Lívia se refere a Públio como *a "alma gêmea da minha, que a sabedoria de Deus, em seus profundos e doces mistérios, destinou ao meu modo de ser, desde a aurora dos tempos"* — ecoando exatamente a doutrina das "metades eternas" que Kardec havia rejeitado em LE q. 298–299.
 
-Um ano depois, Emmanuel formula a tese de modo doutrinário em [[wiki/obras/o-consolador]] (q. 378), na seção "União":
+Um ano depois, Emmanuel formula a tese de modo doutrinário em [[wiki/obras/o-consolador]] (q. 323-328), na seção "União":
 
-> "No sagrado mistério da vida, cada coração possui no Infinito a alma gêmea da sua, como divino complemento da sua personalidade. Criadas uma para a outra, as almas gêmeas se buscam através da eternidade." (Emmanuel / Chico Xavier, *O Consolador*, q. 378 — texto original)
+> "No sagrado mistério da vida, cada coração possui no Infinito a alma gêmea da sua, como divino complemento da sua personalidade. Criadas uma para a outra, as almas gêmeas se buscam através da eternidade." (Emmanuel / Chico Xavier, *O Consolador*, q. 323)
 
 A formulação reproduz quase literalmente a "teoria das metades eternas" que Kardec rejeita.
 
 ### A ressalva da Casa de Ismael
 
-A editora original (Casa de Ismael) submeteu objeção formal a Emmanuel, citando explicitamente LE q. 298 e o comentário de Kardec sobre o caráter inexato da expressão "metades eternas". Emmanuel respondeu pedindo **modificação do texto da q. 378** (substituído por uma formulação genérica sobre os processos de cooperação dos guias com os recém-desencarnados) e mantendo apenas uma "ressalva" justificada como "humilde exposição" sobre o tema. A própria *Nota final* da obra reproduz integralmente a troca, fechando o livro com:
+A editora submeteu objeção a Emmanuel, citando LE q. 298 e o comentário de Kardec sobre as "metades eternas". A *Nota final* reproduz a troca. Emmanuel pediu duas coisas distintas:
+
+- a **modificação da q. 378**, que trata de outro assunto: por que as reuniões espíritas beneficiam também os desencarnados. Ele atribui "a pequena confusão observada" nela a perturbações da "filtragem mediúnica";
+- "a **conservação** no texto, da humilde exposição, relativa à tese das 'almas gêmeas'", aceitando que os editores publicassem "uma ressalva, em obediência à lealdade de um respeitável ponto de vista".
+
+A tese, portanto, ficou no livro (q. 323-328), e a ressalva é dos editores. Emmanuel a justifica assim:
 
 > "A tese, todavia, é mais complexa do que parece ao primeiro exame, e sugere mais vasta meditação às tendências do século, no capítulo do 'divorcismo' e do 'pansexualismo', que a ciência de confusão vem lançando nos espíritos." (Emmanuel, *O Consolador*, Nota final)
 
-A motivação declarada por Emmanuel para preservar a ressalva é pastoral (combater o relativismo afetivo da modernidade), não doutrinária — o argumento de Kardec contra a fatalidade da união não é refutado.
+A razão que Emmanuel dá para conservar a tese é pastoral (as "tendências do século"), não doutrinária: o argumento de Kardec contra a fatalidade da união não é refutado.
 
 ## Posição de Camille Flammarion (*Estela*, 1897)
 
@@ -56,20 +61,20 @@ Convergência literária, a partir de uma terceira voz (pesquisa psíquica, sem 
 
 > *"E assim também um mesmo sentimento intuitivo pareceu emergir em seus corações: o de já terem vivido, conservado certas idéias, certas preferências adquiridas em uma existência anterior, e de já se haverem conhecido. Uma afinidade misteriosa parecia uni-los por laços predestinados."* (Camille Flammarion, *Estela*, cap. XXVI)
 
-A obra encerra-se com Rafael e Estela morrendo juntos na geleira do Dachstein e reencarnando em Marte unidos *"em um par inseparável"*, com o "amor vitorioso da morte" como tema-síntese. A formulação de Flammarion difere de Denis e Emmanuel em um ponto: a predestinação é apresentada em registro **literário-poético**, sem ser sistematizada doutrinariamente como em *O Problema do Ser e do Destino* (Denis) ou em *O Consolador* q. 378 (Emmanuel). Não há ressalva ou retratação como na Casa de Ismael — Flammarion publica em romance, não em tratado, e a ficção dispensa o crivo plural característico da metodologia kardecista (ver [[wiki/obras/estela#gênero-romance-ensaio|callout sobre o gênero]]).
+A obra encerra-se com Rafael e Estela morrendo juntos na geleira do Dachstein e reencarnando em Marte unidos *"em um par inseparável"*, com o "amor vitorioso da morte" como tema-síntese. A formulação de Flammarion difere de Denis e Emmanuel em um ponto: a predestinação é apresentada em registro **literário-poético**, sem ser sistematizada doutrinariamente como em *O Problema do Ser e do Destino* (Denis) ou em *O Consolador* q. 323 (Emmanuel). Não há ressalva ou retratação como na Casa de Ismael — Flammarion publica em romance, não em tratado, e a ficção dispensa o crivo plural característico da metodologia kardecista (ver [[wiki/obras/estela#gênero-romance-ensaio|callout sobre o gênero]]).
 
 A convergência de três vozes complementares (Flammarion 1897, Denis 1908, Emmanuel/Chico 1940–1941) em torno da mesma tese contrária a LE q. 298 indica menos uma reflexão coordenada que **a força do topos literário das "almas gêmeas"** no período tardo-romântico e pós-romântico — exatamente o que Kardec enfrentou ao reduzir a teoria das metades eternas a *"uma simples figura, representativa da união de dois Espíritos simpáticos"*, expressão que *"se não deve tomar ao pé da letra"* (LE q. 303, comentário).
 
 ## Análise
 
-**Divergência real, com tratamento exemplar em Emmanuel.** Denis e Emmanuel afirmam, em formulações próximas, o que Kardec nega. Na q. 298, Kardec recusa a noção de "união particular e fatal"; ambos a abraçam (Denis sob almas-irmãs criadas aos pares, Emmanuel sob "alma gêmea da sua, como divino complemento da" personalidade, já presente em registro narrativo em *Há Dois Mil Anos…*). Na q. 299, Kardec rejeita a expressão "metade" como inexata; Denis romantiza a ideia de pares inseparáveis e Emmanuel a recupera com mesma estrutura, primeiro em romance (1940) e depois em tratado doutrinário (1941).
+**Divergência real, registrada no próprio livro de Emmanuel.** Denis e Emmanuel afirmam, em formulações próximas, o que Kardec nega. Na q. 298, Kardec recusa a noção de "união particular e fatal"; ambos a abraçam (Denis sob almas-irmãs criadas aos pares, Emmanuel sob "alma gêmea da sua, como divino complemento da" personalidade, já presente em registro narrativo em *Há Dois Mil Anos…*). Na q. 299, Kardec rejeita a expressão "metade" como inexata; Denis romantiza a ideia de pares inseparáveis e Emmanuel a recupera com mesma estrutura, primeiro em romance (1940) e depois em tratado doutrinário (1941).
 
 A posição de Kardec fundamenta-se na individualidade plena de cada Espírito e na universalidade da simpatia: a perfeição aproxima todos os Espíritos, não apenas pares eleitos. Denis, ao sistematizar a noção de pares predestinados, introduz um elemento de fatalidade que Kardec expressamente combate.
 
 O caso de *O Consolador* é doutrinariamente instrutivo por dois motivos:
 
-1. **Modelo de subordinação à codificação**: Emmanuel não defende sua tese contra Kardec — pede que o texto seja modificado quando a editora aponta a contradição. Confirma a regra explícita do próprio livro de que o Espiritismo não tem "pretensão de infalibilidade".
-2. **A ressalva subsiste**, ainda que atenuada e justificada por motivos pastorais (não doutrinários). A divergência permanece registrada — não retratada.
+1. **A divergência é pública**: os editores a registraram no próprio livro, com o texto de Kardec, e Emmanuel concordou com a ressalva. Ele mesmo adverte que os espiritistas devem esquivar-se "a qualquer pretensão de infalibilidade".
+2. **A tese não foi retirada**: Emmanuel pediu que fosse mantida. A divergência com Kardec permanece, e nesse ponto prevalece o LE.
 
 ## Conceitos relacionados
 
@@ -84,6 +89,6 @@ O caso de *O Consolador* é doutrinariamente instrutivo por dois motivos:
 
 - Kardec, Allan. *O Livro dos Espíritos*, q. 298–303 — "Relações de simpatia e de antipatia entre os Espíritos. Metades eternas." Trad. Guillon Ribeiro. FEB.
 - Denis, Léon. *O Problema do Ser e do Destino*, cap. 13 — "As Vidas Sucessivas. A Reencarnação e suas Leis". Trad. Homero Dias de Carvalho. CELD, 2011.
-- Xavier, Francisco Cândido (Emmanuel). *O Consolador*, q. 378 e Nota final. Rio de Janeiro: FEB, 1941. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]].
+- Xavier, Francisco Cândido (Emmanuel). *O Consolador*, q. 323-328, 378 e Nota final. Rio de Janeiro: FEB, 1941. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]].
 - Xavier, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…*, cap. "Alvoradas do Reino do Senhor". Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - Flammarion, Camille. *Estela* (*[[wiki/obras/estela|Stella]]*, Paris: Ernest Flammarion, 1897), cap. XXVI. Tradução brasileira. FEB. Edição: [[raw/autores/camille-flammarion/estela/estela]].

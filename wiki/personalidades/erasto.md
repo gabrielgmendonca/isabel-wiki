@@ -14,11 +14,11 @@ Espírito que se apresenta como **discípulo de São Paulo**. Comunicante identi
 
 ## Papel
 
-Erasto figura entre os Espiritos que contribuiram com instrucoes reunidas por Kardec no ESE. Suas comunicacoes aparecem em tres capitulos:
+Erasto figura entre os Espíritos que contribuíram com instruções reunidas por Kardec no ESE. Suas comunicações aparecem em três capítulos:
 
 - **Cap. I — "Não vim destruir a Lei"**, item 11: Erasto assina uma instrução sobre Santo Agostinho, a quem chama "um dos maiores vulgarizadores do Espiritismo" (ESE, cap. I, item 11).
 - **Cap. XX — "Os trabalhadores da última hora"**: assina "Missão dos espíritas" (ESE, cap. XX, item 4).
-- **Cap. XXI — "Havera falsos cristos e falsos profetas"**: Assina instrucoes sobre os falsos profetas e o criterio para distinguir os verdadeiros mensageiros espirituais (ESE, cap. XXI).
+- **Cap. XXI — "Haverá falsos cristos e falsos profetas"**: assina instruções sobre os falsos profetas e o critério para distinguir os verdadeiros mensageiros espirituais (ESE, cap. XXI, itens 9 e 10).
 
 ## No Livro dos Médiuns
 
@@ -26,6 +26,8 @@ Erasto tem papel destacado no LM como co-autor do **quadro sinótico dos médiun
 
 - "dito quadro é, a bem dizer, obra deles [dos Espíritos]. [...] São, na sua maioria, de Erasto e de Sócrates" (LM, 2ª parte, cap. XVI, item 186).
 - Assina observações sobre médiuns noturnos, alertando contra charlatães que simulam mediunidade na obscuridade (LM, 2ª parte, cap. XVI, item 189 — "Médiuns noturnos").
+- Assina a dissertação sobre os transportes e as notas às perguntas que a seguem (LM, 2ª parte, cap. V, itens 98 e 99) e, com Timóteo, a dissertação sobre o papel dos médiuns (LM, 2ª parte, cap. XIX, item 225).
+- Assina ainda a instrução do item 230, a comunicação do item 236 e uma dissertação sobre as sociedades espíritas (LM, 2ª parte, cap. XXXI).
 
 ## Epístola aos Espíritas Lioneses (RE out/1861)
 
@@ -55,13 +57,13 @@ Em paralelo, Erasto dita uma **comunicação aos Espíritas Bordeleses** que Kar
 - [[wiki/obras/livro-dos-mediuns]] — co-autor do quadro sinótico dos médiuns (cap. XVI).
 - [[wiki/obras/revista-espirita-1861]] — Epístola aos Espíritas Lioneses (out/1861) e comunicação aos Bordeleses (nov/1861).
 
-## Paginas relacionadas
+## Páginas relacionadas
 
 - [[wiki/personalidades/santo-agostinho]] — Erasto complementa comunicação de Santo Agostinho no cap. I do ESE.
 - [[wiki/personalidades/sao-luis]]
 
 ## Fontes
 
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. I, item 11; cap. XXI. Tradução de Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, cap. XVI (itens 185, 189). Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. I, item 11; cap. XX, item 4; cap. XXI, itens 9 e 10. Tradução de Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, cap. V (itens 98 e 99), cap. XVI (itens 186, 189), cap. XIX (item 225), itens 230 e 236, cap. XXXI. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *Revista Espírita*, outubro de 1861, "Epístola de Erasto aos Espíritas Lioneses"; novembro de 1861, comunicação aos Bordeleses lida na Reunião Geral de 14/10/1861. Edição local: [[raw/kardec/revista-espirita/1861/01-janeiro|raw/kardec/revista-espirita/1861/]].

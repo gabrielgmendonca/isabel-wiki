@@ -49,7 +49,7 @@ Personagens secundários sem página própria (mencionados em prosa na obra):
 
 - **Pedro** (cap. 5) — homem de meia-idade, que há vinte anos assassinou Camilo, o patrão que o criara; doença cardíaca como retificação. Esposa, filhos pequenos (Guilherme, Neneco, Celita, Marquinhos).
 - **Camilo** (cap. 5) — vítima de Pedro, transformada em verdugo persistente por vingança; redimido por Cipriana.
-- **Cândida** (cap. 6) — mulher prematuramente envelhecida, prestes a desencarnar; deixará filha pequena na Crosta.
+- **Cândida** (cap. 6) — mulher prematuramente envelhecida, prestes a desencarnar; deixará na Crosta a filha Julieta, já moça.
 - **Marcelo** (cap. 8) — jovem encarnado de família espírita; "epileptóide" cuja crise é reflexo condicionado perispiritual da convivência prévia com inimigos no Umbral, agora reencarnado para resgate.
 - **Eulália** (cap. 9) — médium em formação; auxiliada por médico desencarnado anônimo cuja comunicação é taxada de "mistificação inconsciente" pelos companheiros animistas.
 - **Antídio** (cap. 14) — pai de família alcoolizado, vampirizado por quatro entidades dipsomaníacas; recebe nevrose cardíaca induzida por Calderaro como medida salvadora.
@@ -82,7 +82,7 @@ A loucura, neste modelo, é queda do terceiro andar para o primeiro: "Espiritual
 
 ### Cipriana e o poder do amor (cap. 5)
 
-Pico narrativo do volume. Pedro, encarnado, sofre cardiopatia; vinte anos antes assassinou Camilo, hoje obsessor implacável. Calderaro reconhece os limites do conhecimento e convoca Cipriana, "missionária do bem" cuja oração faz descer suave luz do alto sobre a fronte. Os dois adversários a tomam por "Mãe Santíssima" — mas ela esclarece: "Sou simplesmente tua irmã na eternidade; todavia, também fui mãe na Terra".
+Pico narrativo do volume. Pedro, encarnado, sofre cardiopatia; vinte anos antes assassinou Camilo, hoje obsessor implacável. Calderaro reconhece os limites do conhecimento e convoca Cipriana, missionária cuja oração faz descer suave luz do alto sobre a fronte. Os dois adversários a tomam por "Mãe Santíssima" — mas ela esclarece: "Sou simplesmente tua irmã na eternidade; todavia, também fui mãe na Terra".
 
 A redenção opera em dois movimentos: (i) a Pedro, Cipriana mostra que "a Lei cobra dobrados tributos àquele que se antepõe aos seus ditames"; (ii) a Camilo, ela desmonta o mito vitimário — "as vítimas inacessíveis ao perdão e ao entendimento soem ultrapassar a dureza e a maldade dos precitos". Compartilha então sua própria biografia ("perdi meus sonhos, meu lar, meu esposo, meus filhos... a lepra acometeu minha carne...") como prova de que o sofrimento é caminho, não argumento contra Deus. Calderaro arremata:
 
@@ -102,7 +102,7 @@ Calderaro recusa o uso inquisitorial da hipótese animista — "milhares de comp
 2. **Contraste Moisés × Jesus.** Moisés "compelido pelas expressões fenomênicas... defrontar-se com figuras e vozes materializadas... sua doutrina, venerável embora, baseia-se no exclusivismo e no temor"; Jesus "mantém-se o Mestre em permanente contato com o Pai, através da própria consciência, do próprio coração... a Boa-Nova é mensagem de confiança e de amor universal". A mediunidade desejável é a de **intuição pura**.
 3. **Aplicação dos reflexos condicionados.** A mistificação inconsciente é fenômeno real — a mente do médium, sob certas evocações, pode interferir automaticamente; mas a tese animista deve ser elemento educativo, não Cérbero.
 
-Caso Eulália ilustra o ponto: oito dos onze presentes recebem corretamente a emissão mental do médico desencarnado, cada qual em livre associação (uma rememora hospital, outro Vicente de Paulo, outro paisagem de enfermaria); três permanecem impermeáveis (duas se contristam por perder cinema, uma na lembrança das ocupações domésticas).
+Caso Eulália ilustra o ponto: oito dos onze presentes recebem corretamente a emissão mental do médico desencarnado, cada qual em livre associação (um rememora a paisagem de um hospital, outro uma enfermeira bondosa, duas senhoras a missão de Vicente de Paulo); três permanecem impermeáveis (duas se contristam por perder cinema, uma na lembrança das ocupações domésticas).
 
 ### Sexo: diálogo com a psicanálise reencarnacionista (cap. 11)
 

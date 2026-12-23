@@ -11,7 +11,7 @@ status: ativo
 # Apocalipse
 
 > [!note] O livro mais convergente em vocabulário, mais divergente em doutrina
-> O Apocalipse é, no NT, simultaneamente **o mais convergente em vocabulário** com a doutrina espírita — "fui arrebatado em Espírito" (1:10; 4:2) descreve êxtase mediúnico; "os sete espíritos de Deus" (1:4; 4:5; 5:6) lê-se como hierarquia espiritual; "novo céu e nova terra" (21:1–5) se aproxima da **transição planetária** de [[wiki/obras/genese|Gênese]] cap. XVIII; "o testemunho de Jesus é o espírito de profecia" (19:10) é gêmeo do Espírito de Verdade joanino — **e o mais divergente em doutrina**: lago de fogo, segunda morte e tormento eterno (14:10–11; 20:10, 14–15; 21:8) são os textos mais usados pela teologia das penas eternas que Kardec refuta sistematicamente em [[wiki/obras/ceu-e-inferno|C&I]] 1ª parte cap. VI; o "Diabo, e Satanás" nomeado em 12:9 e 20:2 contradiz a recusa de Kardec do diabo ontológico (LE q. 131). A leitura espírita **lê o livro inteiro como alegoria moral** da transição da humanidade — não como cronograma cosmológico literal.
+> O Apocalipse é, no NT, simultaneamente **o mais convergente em vocabulário** com a doutrina espírita — "arrebatado em espírito" (4:2; cf. 1:10) descreve êxtase mediúnico; "os sete espíritos de Deus" (1:4; 4:5; 5:6) lê-se como hierarquia espiritual; "novo céu e nova terra" (21:1–5) se aproxima da **transição planetária** de [[wiki/obras/genese|Gênese]] cap. XVIII; "o testemunho de Jesus é o espírito de profecia" (19:10) é gêmeo do Espírito de Verdade joanino — **e o mais divergente em doutrina**: lago de fogo, segunda morte e tormento eterno (14:10–11; 20:10, 14–15; 21:8) são os textos mais usados pela teologia das penas eternas que Kardec refuta sistematicamente em [[wiki/obras/ceu-e-inferno|C&I]] 1ª parte cap. VI; o "Diabo, e Satanás" nomeado em 12:9 e 20:2 contradiz a recusa de Kardec do diabo ontológico (LE q. 131). A leitura espírita **lê o livro inteiro como alegoria moral** da transição da humanidade — não como cronograma cosmológico literal.
 
 ## Dados bibliográficos
 
@@ -26,7 +26,7 @@ status: ativo
 
 ## Cabeçalho
 
-O Apocalipse é o **livro mais difícil do NT** para o leitor moderno e o mais polêmico da história da exegese cristã. Lutero hesitou em incluí-lo no cânon ("não posso ver que o Espírito Santo o tenha produzido", em tradução livre, *Prefácio à edição alemã*, 1522, depois revisado em 1530); Calvino **não escreveu comentário** sobre ele; a tradição oriental (Igreja grega) demorou séculos a aceitá-lo plenamente. Esta dificuldade não é acidental — é consequência direta do **gênero apocalíptico**: linguagem cifrada em imagens animais (leão, bezerro, águia, dragão, besta, cordeiro), numerologia simbólica (3, 7, 12, 144, 666, 1000), cores codificadas (branco, vermelho, preto, amarelo), e visões em sequências paralelas que se sobrepõem (sete selos, sete trombetas, sete taças) sem cronologia linear.
+O Apocalipse é o **livro mais difícil do NT** para o leitor moderno e o mais polêmico da história da exegese cristã. Lutero, no prefácio de 1522, declarou não reconhecer nele a obra do Espírito Santo, juízo que atenuou no prefácio de 1530; Calvino **não escreveu comentário** sobre ele; a tradição oriental (Igreja grega) demorou séculos a aceitá-lo plenamente. Esta dificuldade não é acidental — é consequência direta do **gênero apocalíptico**: linguagem cifrada em imagens animais (leão, bezerro, águia, dragão, besta, cordeiro), numerologia simbólica (3, 7, 12, 144, 666, 1000), cores codificadas (branco, vermelho, preto, amarelo), e visões em sequências paralelas que se sobrepõem (sete selos, sete trombetas, sete taças) sem cronologia linear.
 
 A estrutura literária mais aceita reconhece **sete blocos paralelos**, em vez de uma narrativa linear:
 
@@ -80,7 +80,7 @@ A reação de João — *"caí a seus pés como morto"* (1:17) — lê-se como a
 
 **Cartas às sete igrejas (2:1–3:22).** Sete cartas estruturadas identicamente: (1) destinatário (*ao anjo da igreja em X*), (2) auto-identificação cristológica retomando a visão de 1:13–16, (3) "conheço as tuas obras" + diagnóstico moral, (4) repreensão ou louvor, (5) chamado ao arrependimento ou à perseverança, (6) promessa "ao que vencer", (7) refrão final ("quem tem ouvidos, ouça o que o Espírito diz às igrejas").
 
-A figura do **"anjo da igreja"** (2:1, 8, 12, 18; 3:1, 7, 14) é, na leitura espírita, **o Espírito protetor coletivo** da comunidade — análogo ao "anjo das nações" de Daniel 10. Não é figura simbólica vazia; é descrição da assistência espiritual organizada que acompanha cada coletividade humana, em proporção ao seu trabalho moral (LE q. 501, q. 489–521). Cada Espírito protetor recebe diagnóstico e exortação — instrumento de avaliação coletiva, não apenas individual.
+A figura do **"anjo da igreja"** (2:1, 8, 12, 18; 3:1, 7, 14) é, na leitura espírita, **o Espírito protetor coletivo** da comunidade — análogo ao "anjo das nações" de Daniel 10. Não é figura simbólica vazia; é descrição da assistência espiritual organizada que acompanha cada coletividade humana, em proporção ao seu trabalho moral (LE q. 519; cf. q. 489–521). Cada Espírito protetor recebe diagnóstico e exortação — instrumento de avaliação coletiva, não apenas individual.
 
 Os sete diagnósticos morais são tipologia universal, válida para qualquer comunidade religiosa em qualquer tempo:
 

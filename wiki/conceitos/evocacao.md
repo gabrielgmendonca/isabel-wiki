@@ -22,7 +22,7 @@ Kardec defende o equilíbrio: não chamar ninguém em particular "é abrir a por
 
 - **Designar com precisão** o Espírito na primeira evocação (LM, 2ª parte, cap. XXV, item 270).
 - Usar fórmulas **afetuosas ou respeitosas** — evitar secura e imperativos (LM, 2ª parte, cap. XXV, item 270).
-- Ter paciência: nem sempre o Espírito pode ou quer responder (LM, 2ª parte, cap. XXV, item 271).
+- Ter paciência: nem sempre o Espírito evocado "pode vir de pronto" (LM, 2ª parte, cap. XXV, item 271).
 
 ### Fórmula de evocação (1858)
 

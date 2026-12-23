@@ -80,7 +80,7 @@ Viu-se rodeado de Espíritos protetores que lhe sorriam. Pôde contemplar seu pr
 | 25/04/1862 (Sociedade) | Leymarie | 2ª palestra: o instante da morte e o despertar (RE jun/1862). |
 | 02/05/1862 (Sociedade) | Leymarie | 3ª palestra: a forma dos Espíritos e o mundo em que se encontra (RE jun/1862). |
 | 24/10/1862 ("Papel da sociedade de Paris") | Leymarie | Comunicação programática sobre a missão da SPEE — *"Paris é o ponto de desembarque do mundo. [...] a Sociedade central faz jorrar seu pensamento no Universo"* (RE nov/1862). |
-| **02/11/1864 (Sessão comemorativa do Dia dos Mortos)** | Leymarie | Comunicação na primeira sessão fúnebre coletiva institucional da SPEE: *"diz-se que Paris é uma cidade de barulho e esquecimento. [...] Bem alto eu protesto, porque Paris é a cidade dos pensamentos laboriosos, das ideias fecundas e dos nobres sentimentos"*; pedido de combate à ignorância — *"nosso dever, de todos nós espíritas, é diminuir o número de nossos irmãos ignorantes, a fim de que o Livro dos Espíritos não continue sendo letra morta para tantos párias"* (RE dez/1864). |
+| **02/11/1864 (Sessão comemorativa do Dia dos Mortos)** | Leymarie | Comunicação na sessão da SPEE em memória dos mortos: *"diz-se que Paris é uma cidade de barulho e esquecimento. [...] Bem alto eu protesto, porque Paris é a cidade dos pensamentos laboriosos, das ideias fecundas e dos nobres sentimentos"*; pedido de combate à ignorância — *"nosso dever, de todos nós espíritas, é diminuir o número de nossos irmãos ignorantes, a fim de que o Livro dos Espíritos não continue sendo letra morta para tantos párias"* (RE dez/1864). |
 
 ## Páginas relacionadas
 

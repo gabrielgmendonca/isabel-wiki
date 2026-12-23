@@ -88,7 +88,7 @@ Um ano depois do casamento de Antonina, Júlio (outra vez filho de Zulmira) e Le
 - **Obsessão por sintonia vibratória** — o remorso é a porta de entrada do obsessor; a paz de consciência é o "castelo fortificado".
 - **Desobsessão envolvente** — modificar o obsessor, não separar à força; doutrinação tem tempo certo.
 - **Prece × invocação** — toda emissão mental move forças; a diferença está no conteúdo moral.
-- **Suicida reencarnado** — a morte prematura pode ser expiação de auto-aniquilamento pretérito; Júlio, que se suicidara após ingerir corrosivo, morre afogado aos oito anos e, renascido, morre de crupe antes da reencarnação duradoura (caps. 28 e 40).
+- **Suicida reencarnado** — a morte prematura pode ser expiação de auto-aniquilamento pretérito; Júlio, que em outra vida sobrevivera à ingestão de corrosivo e depois se atirara às águas do Paraguai (caps. 9 e 17), morre afogado aos oito anos (cap. 3) e, renascido, morre de crupe (caps. 31–32) antes do novo nascimento (cap. 40).
 - **Hereditariedade relativa** — "somos herdeiros de nós mesmos"; o pensamento do reencarnante impregna o embrião.
 - **Maternidade como refundição fluídica** — gravidez como operação eletromagnética sobre o perispírito.
 - **Reencarnação automática vs. assistida** — massas reencarnam por sintonia magnética; missões superiores mobilizam técnicos do plano espiritual.

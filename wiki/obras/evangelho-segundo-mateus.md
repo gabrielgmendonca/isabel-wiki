@@ -48,7 +48,7 @@ Bloco central da moral cristã; núcleo doutrinário do ESE.
 **Cap. 6 — Prece, esmola, jejum; Pai Nosso.** Crítica à ostentação religiosa: quando "deres esmola, não saiba a tua mão esquerda o que faz a" direita (Mt 6:3). Pai Nosso (Mt 6:9–13) — comentado no ESE, cap. XXVIII, itens 2–3. "Não ajunteis tesouros na terra... onde estiver o vosso tesouro, aí estará também o vosso coração" (Mt 6:19–21) — ESE, cap. XXV, item 6. "Buscai primeiro o reino de Deus" (Mt 6:33). Ver [[wiki/biblia/mateus/6]].
 - **Conceitos:** [[wiki/conceitos/prece]], [[wiki/conceitos/desapego-dos-bens-terrenos]]
 
-**Cap. 7 — Julgamento, árvore pelos frutos, casa sobre a rocha.** "Não julgueis, para que não sejais julgados" (Mt 7:1) — ESE, cap. X, item 11. "Conhecê-los-eis pelos seus frutos" (Mt 7:16) — ESE, cap. XXI, item 2; critério prático de discernimento. Regra de ouro (Mt 7:12). Parábola da casa sobre a rocha (Mt 7:24–27) — ESE, cap. XVIII. Ver [[wiki/biblia/mateus/7]].
+**Cap. 7 — Julgamento, árvore pelos frutos, casa sobre a rocha.** "Não julgueis, para que não sejais julgados" (Mt 7:1) — ESE, cap. X, item 11. "Por seus frutos os conhecereis" (Mt 7:16) — ESE, cap. XXI, item 2; critério prático de discernimento. Regra de ouro (Mt 7:12). Parábola da casa sobre a rocha (Mt 7:24–27) — ESE, cap. XVIII. Ver [[wiki/biblia/mateus/7]].
 - **Conceitos:** [[wiki/conceitos/parabola-da-casa-sobre-a-rocha]]
 
 ### Curas e sinais (caps. 8–9)
@@ -67,7 +67,7 @@ Bloco central da moral cristã; núcleo doutrinário do ESE.
 **Cap. 11 — João Batista e Jesus, jugo suave.** Jesus identifica João como Elias que havia de vir (Mt 11:14) — citada por Kardec (ESE, cap. IV, item 10) como prova da aceitação implícita da reencarnação por Jesus. "Vinde a mim, todos os que estais cansados e oprimidos... aprendei de mim, que sou manso e humilde de coração" (Mt 11:28–29). Ver [[wiki/biblia/mateus/11]].
 - **Conceito:** [[wiki/conceitos/reencarnacao]]
 
-**Cap. 12 — Senhor do sábado, pecado contra o Espírito Santo.** "O sábado foi feito por causa do homem" — primado da caridade sobre a letra da Lei. "Pelas tuas palavras serás justificado" (Mt 12:37). "Qualquer que fizer a vontade de meu Pai" é irmão, irmã e mãe (Mt 12:46–50) — fraternidade universal acima dos laços carnais. Ver [[wiki/biblia/mateus/12]].
+**Cap. 12 — Senhor do sábado, pecado contra o Espírito Santo.** "O sábado foi feito por causa do homem" — primado da caridade sobre a letra da Lei. "Por tuas palavras serás justificado" (Mt 12:37). "Qualquer que fizer a vontade de meu Pai" é irmão, irmã e mãe (Mt 12:46–50) — fraternidade universal acima dos laços carnais. Ver [[wiki/biblia/mateus/12]].
 
 ### Parábolas do Reino (cap. 13)
 
@@ -78,7 +78,7 @@ Bloco central da moral cristã; núcleo doutrinário do ESE.
 
 **Cap. 14 — Morte de João Batista; multiplicação dos pães; Jesus anda sobre o mar.** A ação sobre os fluidos explica os fenômenos (Gênese, cap. XV). "Homem de pouca fé, por que duvidaste?" (Mt 14:31). Ver [[wiki/biblia/mateus/14]].
 
-**Cap. 15 — Tradição dos anciãos; cananeia; segunda multiplicação.** "Não é o que entra pela boca que contamina o homem; mas o que sai da boca" (Mt 15:11) — primado da intenção. Ver [[wiki/biblia/mateus/15]].
+**Cap. 15 — Tradição dos anciãos; cananeia; segunda multiplicação.** "O que contamina o homem não é o que entra na boca, mas o que sai da boca" (Mt 15:11) — primado da intenção. Ver [[wiki/biblia/mateus/15]].
 
 **Cap. 16 — Confissão de Pedro e primeiro anúncio da paixão.** "Tu és o Cristo, o Filho do Deus vivo" (Mt 16:16). "Tu és Pedro, e sobre esta pedra edificarei a minha igreja" (Mt 16:18). "Se alguém quiser vir após mim, renuncie-se a si mesmo, tome sobre si a sua cruz, e siga-me" (Mt 16:24) — ESE, cap. XXIV. Ver [[wiki/biblia/mateus/16]].
 - **Conceito:** [[wiki/conceitos/desapego-dos-bens-terrenos]]
@@ -92,7 +92,7 @@ Bloco central da moral cristã; núcleo doutrinário do ESE.
 
 ### A caminho de Jerusalém (caps. 19–20)
 
-**Cap. 19 — Divórcio, crianças, jovem rico.** "O que Deus ajuntou não o separe o homem" (Mt 19:6). "Deixai vir os pequeninos" (Mt 19:14). "Se queres ser perfeito, vai, vende tudo o que tens e dá-o aos pobres" (Mt 19:21) — ESE, cap. XVI. Ver [[wiki/biblia/mateus/19]].
+**Cap. 19 — Divórcio, crianças, jovem rico.** "O que Deus ajuntou não o separe o homem" (Mt 19:6). "Deixai os meninos, e não os estorveis de vir a mim" (Mt 19:14). "Se queres ser perfeito, vai, vende tudo o que tens e dá-o aos pobres" (Mt 19:21) — ESE, cap. XVI. Ver [[wiki/biblia/mateus/19]].
 
 **Cap. 20 — Trabalhadores da última hora; pedido dos filhos de Zebedeu; cura dos cegos de Jericó.** Parábola dos trabalhadores da última hora (Mt 20:1–16) — ESE, cap. XX. "Todo aquele que quiser entre vós fazer-se grande seja vosso serviçal" (Mt 20:26). Ver [[wiki/biblia/mateus/20]].
 - **Conceito:** [[wiki/conceitos/parabola-dos-trabalhadores-da-ultima-hora]]
@@ -121,7 +121,7 @@ Bloco central da moral cristã; núcleo doutrinário do ESE.
 
 ### Paixão, morte e ressurreição (caps. 26–28)
 
-**Cap. 26 — Unção em Betânia, última ceia, Getsêmani, prisão.** "Pai meu, se é possível, passa de mim este cálice; todavia, não seja como eu quero, mas como tu queres" (Mt 26:39) — aceitação consciente da missão. "Pensas tu que eu não poderia agora orar a meu Pai, e que ele não me daria mais de doze legiões de anjos?" (Mt 26:53) — a paixão é escolha, não fatalidade. Ver [[wiki/biblia/mateus/26]].
+**Cap. 26 — Unção em Betânia, última ceia, Getsêmani, prisão.** "Meu Pai, se é possível, passe de mim este cálice; todavia, não seja como eu quero, mas como tu queres" (Mt 26:39) — aceitação consciente da missão. "Pensas tu que eu não poderia agora orar a meu Pai, e que ele não me daria mais de doze legiões de anjos?" (Mt 26:53) — a paixão é escolha, não fatalidade. Ver [[wiki/biblia/mateus/26]].
 
 **Cap. 27 — Julgamento, crucificação, morte.** "Meu Deus, meu, por que me desamparaste?" (Mt 27:46) — citação do Salmo 22; leitura espírita: momento de provação extrema do Espírito encarnado, não abandono real. Véu do templo rasgado (Mt 27:51) — fim da separação ritual entre sagrado e profano. Ver [[wiki/biblia/mateus/27]].
 

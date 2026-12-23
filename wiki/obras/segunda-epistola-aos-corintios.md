@@ -15,7 +15,7 @@ status: ativo
 - **Autor:** [[wiki/personalidades/paulo-de-tarso|Paulo de Tarso]], em colaboração com Timóteo (2 Co 1:1). Escrita provavelmente da Macedônia, por volta de 55–56 d.C., após a chegada de Tito com notícias da reação dos coríntios à "carta severa" (2 Co 7:6–8).
 - **Destinatário:** "À igreja de Deus que está em Corinto, com todos os santos que estão em toda a Acaia" (2 Co 1:1) — a mesma comunidade já endereçada em [[wiki/obras/primeira-epistola-aos-corintios|1 Coríntios]].
 - **Título:** Segunda Epístola do Apóstolo Paulo aos Coríntios (Bíblia ACF — Almeida Corrigida e Fiel).
-- **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** Nível 3 — escrito apostólico (NT canônico não-evangélico). O princípio "a letra mata, o espírito vivifica" (3:6) é evocado por Kardec em ESE, cap. X, item 13; lida à luz do Pentateuco.
+- **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** Nível 3 — escrito apostólico (NT canônico não-evangélico). O princípio "a letra mata e o espírito vivifica" (3:6) é evocado por Kardec em ESE, cap. X, item 13; lida à luz do Pentateuco.
 - **Capítulos:** 13
 - **Texto integral:** [[wiki/biblia/2-corintios/1]]
 
@@ -25,7 +25,7 @@ Segunda Coríntios é a **mais autobiográfica** das cartas paulinas: defesa apa
 
 Para o estudo espírita, 2 Coríntios é precioso por oito razões:
 
-1. **"A letra mata, mas o espírito vivifica" (2 Co 3:6)** — princípio hermenêutico **evocado por Kardec** contra a leitura absoluta do "Não julgueis" (ESE, cap. X, item 13). Talvez a citação mais consequente de toda 2 Co para o Espiritismo.
+1. **"A letra mata e o espírito vivifica" (2 Co 3:6)** — princípio hermenêutico **evocado por Kardec** contra a leitura absoluta do "Não julgueis" (ESE, cap. X, item 13). Talvez a citação mais consequente de toda 2 Co para o Espiritismo.
 2. **Tabernáculo terrestre vs. casa eterna (2 Co 5:1–10)** — formulação paulina da continuidade da vida e da preferência pelo desenlace, em complemento direto a 1 Co 15:44 (corpo natural / corpo espiritual = perispírito).
 3. **Consolação como vocação ministerial (2 Co 1:3–7)** — "Pai das misericórdias e o Deus de toda a consolação; que nos consola em toda a nossa tribulação, para que também possamos consolar os que estiverem em alguma tribulação" — paralelo direto com ESE cap. V e com a [[wiki/conceitos/bem-aventuranca-dos-aflitos|bem-aventurança dos aflitos]].
 4. **"leve e momentânea tribulação produz para nós um peso eterno de glória mui excelente" (2 Co 4:17–18)** — primazia do invisível eterno sobre o visível temporal; eco direto de Rm 8:18 e fundamento paulino da utilidade do sofrimento (ESE cap. V).
@@ -52,7 +52,7 @@ A **consolação** paulina não é anestesia: é capacitação para consolar. Qu
 
 **(a) Cartas vivas (3:1–3).** "Vós sois a nossa carta, escrita em nossos corações, conhecida e lida por todos os homens. [...] carta de Cristo, ministrada por nós, e escrita, não com tinta, mas com o Espírito do Deus vivo, **não em tábuas de pedra, mas nas tábuas de carne do coração**" (3:2–3). A nova aliança se inscreve nas pessoas convertidas, não em códigos legais. André Luiz, em *Os Mensageiros* (cap. 3), retoma a imagem: o médium-missionário é carta viva "de Jesus para a Humanidade encarnada", cujo conteúdo é a própria vida moral. Ver [[wiki/conceitos/cartas-vivas-de-jesus]].
 
-**(b) "A letra mata, mas o espírito vivifica" (3:6).** Paulo formula o princípio hermenêutico que **Kardec evoca** em ESE, cap. X, item 13:
+**(b) "A letra mata e o espírito vivifica" (3:6).** Paulo formula o princípio hermenêutico que **Kardec evoca** em ESE, cap. X, item 13:
 
 > "[Deus] nos fez também capazes de ser ministros de um novo testamento, **não da letra, mas do espírito; porque a letra mata e o espírito vivifica**." (2 Co 3:6)
 
@@ -168,7 +168,7 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 
 ## Temas centrais para o estudo espírita
 
-1. **Hermenêutica espírita** — "a letra mata, o espírito vivifica" (3:6) é **evocado por Kardec** em ESE, cap. X, item 13, contra a leitura literal do "Não julgueis". Sem ele, a Doutrina cairia ou no dogmatismo letrista ou no relativismo arbitrário. É a chave para ler alegoricamente o Pentateuco bíblico, os milagres, as visões apocalípticas — preservando o sentido moral profundo.
+1. **Hermenêutica espírita** — "a letra mata e o espírito vivifica" (3:6) é **evocado por Kardec** em ESE, cap. X, item 13, contra a leitura literal do "Não julgueis". Sem ele, a Doutrina cairia ou no dogmatismo letrista ou no relativismo arbitrário. É a chave para ler alegoricamente o Pentateuco bíblico, os milagres, as visões apocalípticas — preservando o sentido moral profundo.
 2. **Continuidade da vida e perispírito** — 5:1–10 (tabernáculo terrestre / casa eterna não feita por mãos) complementa 1 Co 15:44 e fundamenta a leitura espírita da morte como libertação. "Desejamos antes deixar este corpo, para habitar com o Senhor" (5:8) é convicção paulina da preferência pelo desenlace para os já preparados.
 3. **Consolação como vocação** — 1:3–7 fundamenta o ministério da consolação espírita: ter sofrido habilita a consolar; a aflição partilhada é capital ministerial. Articulação direta com a [[wiki/conceitos/bem-aventuranca-dos-aflitos|bem-aventurança dos aflitos]] e com ESE cap. V.
 4. **Utilidade do sofrimento** — 4:17–18 ("leve e momentânea tribulação produz [...] peso eterno de glória") é o eco paulino mais conciso do que ESE cap. V desenvolve em prosa doutrinária. Ancorado pela máxima visual: o invisível eterno > o visível temporal.
@@ -191,7 +191,7 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 | 2 Co 1:8–10 — aflição "mais do que podíamos suportar" | LE q. 920–921 (a vida como prova ou expiação; felicidade relativa) |
 | 2 Co 2:11 — "ardis" de Satanás | LM, 2ª parte, caps. XXIII–XXIV (obsessão e identificação) |
 | 2 Co 3:2–3 — cartas vivas | [[wiki/conceitos/cartas-vivas-de-jesus]]; LM, 2ª parte, cap. XX (moralidade do médium) |
-| **2 Co 3:6 — "a letra mata, o espírito vivifica"** | **ESE cap. X, item 13** |
+| **2 Co 3:6 — "a letra mata e o espírito vivifica"** | **ESE cap. X, item 13** |
 | 2 Co 3:14–18 — véu sobre o coração; "de glória em glória" | ESE cap. XIX (fé raciocinada); LE q. 776–800 (Lei do Progresso) |
 | 2 Co 4:7 — tesouro em vasos de barro | LM, 2ª parte, cap. XX (influência moral do médium); humildade do instrumento |
 | 2 Co 4:8–9 — "atribulados, mas não angustiados" | ESE cap. V, itens 12, 18 (resignação ativa) |
@@ -249,7 +249,7 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 - Timóteo — co-saudador da carta (1:1); discípulo e cooperador de Paulo. Já citado em 1 Co 4:17 e 16:10.
 - Tito — cooperador-chave; sua chegada da Macedônia trouxe a Paulo a notícia consoladora da reação dos coríntios (7:6–7, 13–15); enviado para organizar a coleta (8:6, 16–17, 23; 12:18).
 - [[wiki/personalidades/silvano|Silvano]] (Silas) — companheiro de pregação em Corinto: "o Filho de Deus, Jesus Cristo, que entre vós foi pregado por nós, isto é, por mim, Silvano e Timóteo" (1:19).
-- Aretas IV — rei nabateu de Damasco no episódio da fuga pela muralha (11:32); contexto histórico que data a primeira parte da missão de Paulo (entre 37 e 40 d.C.).
+- Aretas IV — rei dos nabateus, cujo governador guardava Damasco no episódio da fuga pela muralha (11:32); contexto histórico que data a primeira parte da missão de Paulo (entre 37 e 40 d.C.).
 - "Falsos apóstolos" / "excelentes apóstolos" (11:5, 13–15; 12:11) — opositores anônimos cuja identidade é debatida (judaizantes, místicos helenísticos, líderes locais ressentidos); Paulo os caracteriza moralmente sem nomeá-los.
 
 ## Divergências registradas

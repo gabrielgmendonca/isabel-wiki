@@ -20,7 +20,7 @@ O fio que costura os dez capítulos é a **subordinação rigorosa de toda exper
 
 ## Dados bibliográficos
 
-- **Autora:** [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] (1906–1984)
+- **Autora:** [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] (1900 ou 1906–1984)
 - **Orientação espiritual:** Espírito [[wiki/personalidades/bezerra-de-menezes|Adolfo Bezerra de Menezes]] (supervisão; as lições doutrinárias intercaladas são atribuídas à sua inspiração)
 - **Concluída:** Rio de Janeiro, 29 de junho de 1966 (data da Introdução)
 - **1ª edição:** Rio de Janeiro: FEB (Federação Espírita Brasileira), 1968
@@ -52,7 +52,7 @@ A obra abre tratando catalepsia e letargia como **faculdades gêmeas** — não 
 
 Os dois capítulos centrais constituem o aporte mais denso da obra. Partindo do princípio de Kardec de que o esquecimento das vidas passadas é a regra útil `(ESE, cap. V, item 11)` — tema da página [[wiki/questoes/esquecimento-do-passado]] —, Yvonne expõe que reminiscências afloram em situações excepcionais (sono, transe, choque emocional), podendo ser **provação** (nas almas comuns, gerando angústia que beira a pseudoloucura) ou **concessão ao mérito** (nos Espíritos mais elevados). Ilustra com casos colhidos em [[wiki/personalidades/leon-denis|Léon Denis]] (Pitágoras, Lamartine, Vítor Hugo) e Gabriel Delanne, e com o próprio testemunho: a infância torturada pela lembrança de um pai de existência anterior (o Espírito Charles) e de um [[wiki/conceitos/suicidio|suicídio]] no Tejo, em Lisboa.
 
-O cap. 4 fundamenta a memória reencarnatória no [[wiki/conceitos/perispirito|perispírito]], que "arquiva em seus refolhos […] todos os acontecimentos, todos os fatos, atos, sensações" — citando *Depois da Morte* e *O Problema do Ser, do Destino e da Dor*, de Léon Denis. O relato culminante descreve um transe de dois meses (1942) em que reviveu o suicídio e foi submetida a uma "operação no perispírito" (religadura de "fibras luminosas" rompidas à altura do coração), recuperando-se após a leitura de *Paulo e Estêvão* (Emmanuel / [[wiki/personalidades/chico-xavier|Chico Xavier]]).
+O cap. 4 fundamenta a memória reencarnatória no [[wiki/conceitos/perispirito|perispírito]], que "arquiva em seus refolhos […] todos os acontecimentos, todos os fatos, atos, sensações" — citando *Depois da Morte* e *O Problema do Ser, do Destino e da Dor*, de Léon Denis. O relato culminante descreve um transe de dois meses (1942) em que reviveu o suicídio e foi submetida a uma "operação do perispírito" (religadura de "fibras luminosas" rompidas à altura do coração), recuperando-se após a leitura de *Paulo e Estêvão* (Emmanuel / [[wiki/personalidades/chico-xavier|Chico Xavier]]).
 
 ### Materializações (cap. 5)
 

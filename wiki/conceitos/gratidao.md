@@ -87,7 +87,7 @@ Articulações operacionais aportadas pela obra:
 Joanna distingue (vol. 16 cap. 10) duas temporalidades:
 
 - **Curto prazo** — automatismo gratulatório no receber e no retribuir, no oferecer antes de conseguir. Ato espontâneo de quem não vive a "síndrome de Peter Pan" da espera retributiva.
-- **Longo prazo** — gratidão "irisada de sabedoria", manifestada no profissional que se preparou longamente para servir, no idealista que dedica vida inteira à causa nobre. Coincide com o sentido existencial de Frankl.
+- **Longo prazo** — a gratidão "irisa-se de sabedoria", manifestada no profissional que se preparou longamente para servir, no idealista que dedica vida inteira à causa nobre. Coincide com o sentido existencial de Frankl.
 
 Ambas convergem para o **estado maduro do Self** que reconhece a vida como tessitura de dádivas anônimas (ar, luz solar, alimento que veio de mãos desconhecidas, paz pública mantida por outros) — gratidão à sociedade humana e cósmica.
 
@@ -97,8 +97,8 @@ Ambas convergem para o **estado maduro do Self** que reconhece a vida como tessi
 - **Recusar a comparação degradante.** Olhar a sorte alheia para se queixar é veneno da gratidão (LE q. 933). Comparar para diminuir-se é tão danoso quanto comparar para inflar-se.
 - **Agradecer pelos insucessos.** Não é masoquismo — é reconhecimento de que o crescimento espiritual passa pela aflição (ESE cap. XIV item 9). Mas só agradece o aflito que **compreende**; o que apenas resigna não chegou ainda à gratidão plena.
 - **Recusar a expectativa de retribuição.** Quem ajuda esperando reconhecimento ainda opera no registro do ego ("vício ou dependência de gratidão", vol. 16 cap. 2). A doação madura **dispensa retribuição**.
-- **Na família.** O lar é "praça reencarnatória" de Espíritos que se necessitam (vol. 16 cap. 2). Gratidão pelos familiares hostis é exercício direto da [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] — *"amai os vossos inimigos"* (Mt 5:44) começa em casa.
-- **Na adoração.** Toda prece deve incluir explicitamente o agradecimento (LE q. 659). Repetir só pedidos atrofia o canal — *eucharistia* é estrutural, não opcional.
+- **Na família.** O lar reúne pela reencarnação Espíritos que se necessitam (vol. 16 cap. 2). Gratidão pelos familiares hostis é exercício direto da [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] — *"amai os vossos inimigos"* (Mt 5:44) começa em casa.
+- **Na adoração.** Agradecer é uma das três coisas que nos podemos propor por meio da prece, ao lado de louvar e pedir (LE, q. 659). Prece feita só de pedidos deixa de fora as outras duas.
 - **No sofrimento.** A gratidão pelo bem que não veio (males que não aconteceram, perdas que não ocorreram), referida explicitamente por Joanna no cap. 1, é exercício radical de maturidade — desloca a atenção do que falta para o que existe.
 
 ## Páginas relacionadas

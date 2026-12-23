@@ -69,7 +69,7 @@ Os 20 capítulos podem ser agrupados em seis eixos:
 
 **6. Emoções perturbadoras, medo e ira** (caps. 6, 10, 11, 12, 18, 19)
 
-- **6 — Amigo ingrato**: tratamento da decepção fraterna à luz da paixão de Cristo (Pedro, Judas, fuga dos discípulos); ingratidão como "psicopatologia social".
+- **6 — Amigo ingrato**: tratamento da decepção fraterna à luz da paixão de Cristo (Pedro, Judas, fuga dos discípulos); ingratidão, impiedade e indiferença como "psicopatologias muito graves no organismo social e humano".
 - **10 — Libertação**: solidão e silêncio como terapia de auto-encontro; relativização da posse e do dinheiro.
 - **11 — Insegurança e medo**: *"a existência humana deve transcorrer dentro de um esquema atemporal, sem passado, sem futuro, num interminável presente"*; medo como inversão de Pedro, Judas, [[wiki/personalidades/poncio-pilatos|Pilatos]] diante do Cristo.
 - **12 — Janelas na alma**: amor, bondade, perdão e ternura como "lentes" pelas quais se observa o mundo.

@@ -69,7 +69,7 @@ A descrição do ciclo concupiscência → pecado → morte (1:14–15) é **psi
 
 Para o estudo espírita, Tg 1:13–15 é texto-base ao tratar com pessoas em sofrimento moral que projetam responsabilidade no exterior (*o demônio me induziu*, *Deus me prova com isto*). O preceito de Kardec é exatamente o de Tiago: **a porta do mal abre por dentro**.
 
-## Formulação paulina: "cada um dará conta de si mesmo"
+## Formulação paulina: cada um dará conta de si mesmo
 
 Paulo, em Romanos 14:12, formula em linguagem direta o princípio que articula livre-arbítrio e responsabilidade:
 
@@ -101,7 +101,7 @@ No conto *"Casca de banana"* (cap. 19 de *Contos desta e de outra vida* — [[wi
 
 O conto ilustra exatamente o que LE q. 851 e q. 258 fixam — a escolha prévia das provas é entregue à liberdade do Espírito no estado errante, e a "fatalidade" não anula a liberdade diante das circunstâncias concretas. Mais ainda, explicita o que a fórmula o plantio é livre, a colheita é obrigatória (adágio corrente) condensa: **liberdade-de-escolha e determinismo-de-consequências são inseparáveis**. A providência não compete com o livre-arbítrio — quando este se afasta da proposta livremente assumida, a Esfera Superior o entrega "à própria sorte", permitindo que as consequências naturais cumpram seu trabalho pedagógico. Convergente com a posição de Yvonne acima: ninguém é "destinado" a fracassar; quem fracassa, fê-lo por uso indevido da própria liberdade (LE, q. 843).
 
-A leitura do conto em palestra contemporânea — proferida por Jorge Godinho na web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]] (~2025) — articula ainda três distinções operacionais úteis: (a) o **período instintivo** anterior à concessão do livre-arbítrio (em que o instinto não erra) × o **período da consciência de si** (quando começa a responsabilidade); (b) as **três liberdades** do livre-arbítrio — tempo, modo e vontade (cf. LE q. 614 — *"é a única verdadeira para a felicidade do homem [...] só é infeliz quando dela se afasta"*); (c) a recusa da repetição da lição pelo Espírito que já a aprendeu, distinta da repetição indefinida da que insiste em adiar ou distorcer. Material em [[raw/palestras/mansao-do-caminho/jorge-godinho-livre-arbitrio]].
+A leitura do conto em palestra contemporânea — proferida por Jorge Godinho na web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]] (~2025) — articula ainda três distinções operacionais úteis: (a) o **período instintivo** anterior à concessão do livre-arbítrio (em que o instinto não erra) × o **período da consciência de si** (quando começa a responsabilidade); (b) as **três liberdades** do livre-arbítrio — tempo, modo e vontade (distinção do palestrante, não do LE); (c) a recusa da repetição da lição pelo Espírito que já a aprendeu, distinta da repetição indefinida da que insiste em adiar ou distorcer. Material em [[raw/palestras/mansao-do-caminho/jorge-godinho-livre-arbitrio]].
 
 ## Desenvolvimento por Léon Denis
 

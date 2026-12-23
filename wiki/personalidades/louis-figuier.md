@@ -18,7 +18,7 @@ status: ativo
 
 ## Papel
 
-**Adversário materialista** do Espiritismo, refutado por Kardec em três artigos longos da [[wiki/obras/revista-espirita-1860]] (set, set, dez/1860). Seu livro *História do Maravilhoso e do Sobrenatural* propõe-se a fazer "a última palavra da Ciência" contra o Espiritismo, reduzindo todos os fenômenos da hagiografia católica, do magnetismo animal e das mesas girantes a sugestão hipnótica e fraude.
+**Adversário materialista** do Espiritismo, refutado por Kardec em três artigos longos da [[wiki/obras/revista-espirita-1860]] (set, set, dez/1860). Seu livro *História do Maravilhoso e do Sobrenatural* conclui pela "negação do maravilhoso": explica os casos históricos (Loudun, convulsionários, varinha mágica) por intriga, paixões humanas, charlatanismo e prestidigitação, e as mesas girantes pelo hipnotismo e pela sugestão. É Kardec quem escreve que se verá na obra "a última palavra da Ciência contra esta doutrina".
 
 A função doutrinária é tripla:
 
@@ -26,7 +26,7 @@ A função doutrinária é tripla:
 
 2. **Identificação programática do ponto de partida materialista/ateísta.** Kardec faz o que considera obrigatório antes de discutir qualquer crítica ao Espiritismo: descer ao princípio. Para ele, Figuier parte da **negação da alma e de qualquer força fora da matéria** — *"Dizer que é por uma instintiva e injustificada desconfiança em suas próprias forças que o homem é levado a colocar acima de si forças invisíveis, [...] não é apenas materialismo, mas ateísmo"* (RE, set/1860). Esse ponto de partida invalida o crítico em matéria de Espiritismo: *"Quem não admite um Espírito em si não pode admiti-lo fora de si"*.
 
-3. **Refutação técnica da teoria hipnose-sugestão como causa única.** Em dez/1860 Kardec demole o quarto volume de Figuier ponto por ponto — anacronismo histórico (*"como ignora o Sr. Figuier que Tertuliano fala em termos explícitos das mesas girantes e falantes? Que os chineses conheciam esse fenômeno desde tempos imemoriais?"*); falta de observação direta; teoria do *"sono nervoso"* contraditada por fatos que Figuier *"passa em silêncio, por uma razão muito simples: é que não os conhece"*.
+3. **Refutação da teoria do hipnotismo e da sugestão para as mesas girantes.** Em dez/1860 Kardec critica o quarto volume de Figuier, sem acompanhá-lo "em todos os seus raciocínios" — anacronismo histórico (*"como ignora o Sr. Figuier que Tertuliano fala em termos explícitos das mesas girantes e falantes? Que os chineses conheciam esse fenômeno desde tempos imemoriais?"*); falta de observação direta; teoria do *"sono nervoso"* contraditada por fatos que Figuier *"passa em silêncio, por uma razão muito simples: é que não os conhece"*.
 
 O tema do maravilhoso volta em [[wiki/obras/genese]] caps. XIII–XV ("Caracteres dos milagres", "Os fluidos", "Os milagres do Evangelho").
 
@@ -72,5 +72,5 @@ Sobre o efeito propagandístico involuntário:
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, set/1860 ("O maravilhoso e o sobrenatural" + "História do maravilhoso e do sobrenatural — Por Louis Figuier") e dez/1860 ("História do maravilhoso (pelo Sr. Louis Figuier)"). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- KARDEC, Allan. *Revista Espírita*, set/1860 ("O maravilhoso e o sobrenatural" + "História do maravilhoso e do sobrenatural — Por Louis Figuier") e dez/1860 ("História do maravilhoso (pelo Sr. Louis Figuier)"). Edição local: [[raw/kardec/revista-espirita/1860/12-dezembro|raw/kardec/revista-espirita/1860/]].
 - FIGUIER, Louis. *Histoire du merveilleux dans les temps modernes*. Paris: L. Hachette, 1860. 4 volumes.

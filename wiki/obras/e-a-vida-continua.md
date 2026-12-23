@@ -68,11 +68,11 @@ status: rascunho
 
 ### O encontro (caps. 1–3)
 
-Numa praça ajardinada de estância mineira, em vésperas de cirurgias arriscadas, Evelina (26 anos) e Ernesto (homem maduro) trocam diagnósticos: ambos têm **a mesma doença rara** — pressão arterial descompensada, crises com sensação de queimadura nas extremidades e ideia de morte iminente, opressão cardíaca cíclica. Ernesto, em estudo de espiritualismo "por necessidade" diante da cirurgia próxima, apresenta a Evelina a analogia clássica do **ternário carro / cavalo / cocheiro** — corpo físico / corpo espiritual modelador / Espírito condutor. A morte é o cocheiro abandonando o carro inutilizado e seguindo a cavalo (cap. 2). Evelina, católica firme, defende as próprias crenças, mas confidencia que um único episódio lhe pesa: o suicídio do "rapaz Túlio Mancini" seis meses antes do casamento.
+Numa praça ajardinada de estância mineira, em vésperas de cirurgias arriscadas, Evelina (26 anos) e Ernesto (homem maduro) trocam diagnósticos: ambos têm **a mesma doença rara** — pressão arterial descompensada, crises com sensação de queimadura nas extremidades e ideia de morte iminente, opressão cardíaca cíclica. Ernesto, em estudo de espiritualismo "por necessidade" diante da cirurgia próxima, apresenta a Evelina a analogia clássica do **ternário carro / cavalo / cocheiro** — corpo físico / corpo espiritual modelador / Espírito condutor. A morte é o cocheiro abandonando o carro inutilizado e seguindo a cavalo (cap. 2). Evelina, católica firme, defende as próprias crenças, mas confidencia que um único episódio lhe pesa: o suicídio do rapaz Túlio Mancini seis meses antes do casamento.
 
 ### O ajuste (caps. 4–17)
 
-Os dois desencarnam — a obra deixa elíptico o momento. Acordam em colônia de socorro sob orientação de Ribas. Vão sendo apresentados a outros desencarnados (Alzira, o "Irmão Cláudio"), aprendem a topologia da estância, reconhecem-se em interdependência. Junto com o Instrutor, assumem a tutela espiritual de Túlio Mancini, jovem que padece à margem da existência espiritual cheio de ressentimento contra Evelina. Ribas, sem revelar tudo de início, prepara-os para "tarefas novas". Os capítulos 10 e 11 ("Evelina Serpa", "Ernesto Fantini") são retrospectivas analíticas dos dois protagonistas.
+Os dois desencarnam — a obra deixa elíptico o momento. Acordam em colônia de socorro sob orientação de Ribas. Vão sendo apresentados a outros desencarnados (Alzira, o "Irmão Cláudio"), aprendem a topologia da estância, reconhecem-se em interdependência. Junto com o Instrutor, assumem a tutela espiritual de Túlio Mancini, jovem que padece à margem da existência espiritual cheio de ressentimento contra Evelina. Ribas, sem revelar tudo de início, prepara-os para novas tarefas. Os capítulos 10 e 11 ("Evelina Serpa", "Ernesto Fantini") são retrospectivas analíticas dos dois protagonistas.
 
 ### O retorno à Terra (cap. 18)
 
@@ -105,7 +105,7 @@ E expõe o **esquema de 30 anos**:
 ### Serviço e desfecho (caps. 23–26)
 
 - **Cap. 23 — Ernesto em serviço**: Ernesto trabalha junto a Elisa no sanatório. Ribas adverte sobre **personalidades-legendas** — "maridos-legendas, pais-legendas, filhos-legendas, administradores-legendas" titulares de funções sem exercício real. Ernesto reconhece-se nesse retrato. Choque entre Caio e Elisa; Desidério, em obsessão, possui Elisa que tenta asfixiar o agressor. A enferma sofre trombose cerebral e desencarna.
-- **Cap. 25 — Nova diretriz**: Caio vai ao cemitério no enterro de Elisa. Evelina, ao seu lado, mediuniza-lhe o pensamento — Caio "monologando sem palavras" recebe os argumentos como se fossem autocrítica. Convencido por dentro, decide casar com Vera ali mesmo: "Vera, não chore mais… Você não está sozinha! Amanhã mesmo, cogitaremos de organizar a documentação precisa para casar-nos tão breve quanto possível!"
+- **Cap. 25 — Nova diretriz**: Caio vai ao cemitério no enterro de Elisa. Evelina, ao seu lado, mediuniza-lhe o pensamento — Caio, em monólogo mudo, recebe os argumentos como se fossem autocrítica. Convencido por dentro, decide casar com Vera ali mesmo: "Vera, não chore mais… Você não está sozinha! Amanhã mesmo, cogitaremos de organizar a documentação precisa para casar-nos tão breve quanto possível!"
 - **Cap. 26 — E a vida continua…**: O casamento se realiza. Túlio renasce filho do casal. Mariana acolhe Desidério, entrega-o ao casal Terra na fazenda e desencarna cinco dias após o parto, recebida pelos benfeitores ("misturavam-se ali, na mansão cercada de flores, o adeus e a chegada, a tristeza da morte e a alegria da vida"). Evelina e Ernesto, dispensados de qualquer compromisso afetivo pelos cônjuges anteriores, são unidos por Ribas em matrimônio espiritual:
 
 > "Senhor Jesus, abençoa os teus servos que se consagram hoje um ao outro em sublime união!… […] Ensina-lhes, oh! Mestre, que a felicidade é uma obra de construção progressiva no tempo e que o matrimônio deve ser realizado, de novo, todos os dias, na intimidade do lar." (Ribas, cap. 26)
@@ -122,7 +122,7 @@ A obra fecha pela tese central da série: a "vida que, em toda parte, continua s
 - **Visita ao Plano físico e desapego** (cap. 18) — limite da percepção dos vivos, dor da substituição, conversão moral pela renúncia.
 - **Reencarnação programada** — o esquema de Ribas (cap. 22) detalha mecânica reencarnatória prevista, em sintonia com LE q. 256–274.
 - **Patrimônio terreno e espiritual** — "todas as suas propriedades no campo físico, mediante a desencarnação, passaram ao domínio de outras vontades e ao controle de outras mãos. A vida reclama o que nos empresta" (Ribas, cap. 22).
-- **Suicídio aparente vs. homicídio** — o começo do livro opera com o "suicídio de Túlio" (com Evelina culpada); o reencontro com ele (cap. 14) corrige a leitura. Os enunciados sobre suicídio do início (Ernesto: "o suicídio e o crime são de temer em qualquer de nós, porque são atos de delírio") permanecem válidos como doutrina geral.
+- **Suicídio aparente vs. homicídio** — o começo do livro opera com o suposto suicídio de Túlio (com Evelina culpada); o reencontro com ele (cap. 14) corrige a leitura. Os enunciados sobre suicídio do início (Ernesto: "o suicídio e o crime são de temer em qualquer de nós, porque são atos de delírio") permanecem válidos como doutrina geral.
 
 ## Conceitos tratados
 

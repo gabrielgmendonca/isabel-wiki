@@ -10,7 +10,7 @@ status: rascunho
 
 ## Definição
 
-Conjunto de operações fluídicas, magnéticas e morais pelas quais um Espírito retorna à carne sob assistência da Espiritualidade — desde a reconciliação prévia com Espíritos credores, passando pela leitura de mapas cromossômicos, redução perispiritual, fecundação assistida e gestação cooperativa, até a consolidação aos sete anos de idade. O conceito sistematiza, em chave anatômica e operacional, o que Kardec fixou como princípio em LE q. 344–345 (união do perispírito com o corpo) e LE q. 256–262 (escolha das provas pela alma reencarnante).
+Conjunto de operações fluídicas, magnéticas e morais pelas quais um Espírito retorna à carne sob assistência da Espiritualidade — desde a reconciliação prévia com Espíritos credores, passando pela leitura de mapas cromossômicos, redução perispiritual, fecundação assistida e gestação cooperativa, até a consolidação aos sete anos de idade. O conceito sistematiza, em chave anatômica e operacional, o que Kardec fixou como princípio em LE q. 344–345 (união da alma com o corpo) e LE q. 256–262 (escolha das provas pela alma reencarnante).
 
 A formulação mais detalhada está em *Missionários da Luz* (1945, caps. 13–15), com complemento em *Evolução em Dois Mundos* (1959) e *Entre a Terra e o Céu* (1954). É **aprofundamento**, não divergência: amplia a fenomenologia, sem contradizer a doutrina codificada.
 
@@ -18,13 +18,13 @@ A formulação mais detalhada está em *Missionários da Luz* (1945, caps. 13–
 
 A codificação trata do tema em três planos:
 
-**LE q. 344–345 — União do perispírito com o corpo.** "A união começa na concepção, mas só é completa por ocasião do nascimento. Desde o instante da concepção, o Espírito designado para habitar certo corpo a este se liga por um laço fluídico, que cada vez mais se vai apertando até ao instante em que a criança vê a luz." (q. 344) A conexão começa na concepção e se completa progressivamente — formulação que André Luiz herdará e detalhará na consolidação "aos sete anos".
+**LE q. 344–345 — União da alma com o corpo.** "A união começa na concepção, mas só é completa por ocasião do nascimento. Desde o instante da concepção, o Espírito designado para habitar certo corpo a este se liga por um laço fluídico, que cada vez mais se vai apertando até ao instante em que a criança vê a luz." (q. 344) A conexão começa na concepção e se completa progressivamente — formulação que André Luiz herdará e detalhará na consolidação "aos sete anos".
 
 **LE q. 256–262 — Escolha das provas.** "Ele próprio escolhe o gênero de provas por que há de passar, e nisso consiste o seu livre-arbítrio." (q. 258) A reencarnação assistida em André Luiz é a face operativa dessa escolha. Tratamento sistemático das dezesseis questões da seção "Escolha de provas" (LE Cap. VI, q. 258–273) em [[wiki/aprofundamentos/escolha-de-provas]].
 
 **LE q. 132 e 353 — Encarnação dos Espíritos.** "Deus lhes impõe a encarnação com o fim de fazê-los chegar à perfeição" (q. 132). Durante a gestação a união ainda não se consumou: "a encarnação está apenas em via de operar-se" (q. 353). A redução perispiritual descrita por André Luiz é detalhamento posterior, sem formulação equivalente nessas questões.
 
-**Gênese, cap. XI, item 18 — O laço fluídico.** "Sob a influência do princípio vitomaterial do gérmen, o perispírito, que possui certas propriedades da matéria, se une, molécula a molécula, ao corpo em formação". É a base mais próxima, em Kardec, do que André Luiz desenvolverá; a "matéria mental materna" plasmando o feto é contribuição dele, não de Kardec.
+**Gênese, cap. XI, item 18 — O laço fluídico.** "Sob a influência do princípio vitomaterial do gérmen, o perispírito, que possui certas propriedades da matéria, se une, molécula a molécula, ao corpo em formação". É a base mais próxima, em Kardec, do que André Luiz desenvolverá; a mente materna plasmando o feto é contribuição dele, não de Kardec.
 
 A doutrina de Kardec **fixa o princípio**; a fenomenologia detalhada (mapas cromossômicos, redução perispiritual, fecundação assistida) é desdobramento posterior, anatomicamente específico, mas em linha estrita com a codificação.
 

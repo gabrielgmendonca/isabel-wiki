@@ -19,8 +19,8 @@ Protagonista da segunda metade de Atos (caps. 13–28). Três grandes viagens mi
 No Espiritismo, Paulo é figura **seletivamente citada** por Kardec:
 
 - **"Fora da caridade não há salvação"** tem raízes em 1 Co 13 ("ainda que eu falasse as línguas dos homens e dos anjos, e não tivesse caridade..." — ESE, cap. XV, item 6).
-- **"A letra mata, mas o espírito vivifica"** (2 Co 3:6) — princípio hermenêutico evocado por Kardec em ESE, cap. X, item 13. Ver tratamento completo em [[wiki/obras/segunda-epistola-aos-corintios]].
-- **"Há corpo animal e há corpo espiritual"** (1 Co 15:44) — formulação neotestamentária do **perispírito**, aproveitada por Kardec (Gênese, cap. I, item 39; RE, dez/1863).
+- **"A letra mata e o espírito vivifica"** (2 Co 3:6) — princípio hermenêutico evocado por Kardec em ESE, cap. X, item 13. Ver tratamento completo em [[wiki/obras/segunda-epistola-aos-corintios]].
+- **"Há corpo natural, há também corpo espiritual"** (1 Co 15:44) — formulação neotestamentária do **perispírito**, aproveitada por Kardec (Gênese, cap. I, item 39; RE, dez/1863).
 - **Caridade** (1 Co 13:4–7) — síntese comentada em ESE, cap. XV.
 
 Ao mesmo tempo, há em Paulo pontos que o Pentateuco não acompanha — a predestinação absoluta (Rm 9), a condenação dos incrédulos e algumas formulações sobre a mulher e o casamento — e que esta wiki registra como divergência.
@@ -60,10 +60,10 @@ A biografia de Paulo é um compêndio de fenômenos mediúnicos da mais alta ord
 
 - "Para mim o viver é Cristo, e o morrer é ganho" (Fp 1:21) — convicção da imortalidade.
 - "Combati o bom combate, acabei a carreira, guardei a fé" (2 Tm 4:7) — balanço de missão cumprida.
-- "Há corpo animal, e há corpo espiritual" (1 Co 15:44) — perispírito.
+- "Há corpo natural, há também corpo espiritual" (1 Co 15:44) — perispírito.
 - "Nele vivemos, e nos movemos, e existimos" (At 17:28, citando poetas gregos) — imanência divina.
 - "Para com Deus, não há acepção de pessoas" (Rm 2:11; eco de At 10:34) — universalismo moral.
-- "A caridade é paciente, é benigna [...] tudo desculpa, tudo crê, tudo espera, tudo suporta" (1 Co 13:4–7).
+- "O amor é sofredor, é benigno [...] tudo sofre, tudo crê, tudo espera, tudo suporta" (1 Co 13:4–7).
 - "Os gentios [...] mostram a obra da lei escrita em seus corações, testificando juntamente a sua consciência" (Rm 2:14–15) — formulação paulina direta da lei moral na consciência (LE q. 621).
 - "Porque não faço o bem que quero, mas o mal que não quero esse faço" (Rm 7:19) — descrição paulina da luta moral interior; paralelo de ESE cap. XVII.
 - "As aflições deste tempo presente não são para comparar com a glória que em nós há de ser revelada" (Rm 8:18) — ancoragem paulina da leitura espírita do sofrimento (ESE cap. V).
@@ -89,7 +89,7 @@ A biografia de Paulo é um compêndio de fenômenos mediúnicos da mais alta ord
 - [[wiki/obras/paulo-e-estevao]] — Emmanuel / Chico Xavier (1941). Romance histórico em duas partes de dez capítulos, em ordem cronológica, reunindo os percursos Saulo→Paulo e Jeziel→Estêvão, da perseguição a Damasco até o martírio em Roma sob Nero. Tese central: *"sem Estêvão, não teríamos Paulo de Tarso"*
 - [[wiki/obras/epistola-aos-romanos]] — carta-tratado (2:14–15 lei na consciência; 5 aflições; 7 luta moral; 8 vida no Espírito; 13 amor cumpre a lei)
 - [[wiki/obras/primeira-epistola-aos-corintios]] — caps. 13 (caridade), 15 (corpo espiritual), 12–14 (dons espirituais)
-- [[wiki/obras/segunda-epistola-aos-corintios]] — apologia do ministério; "a letra mata, o espírito vivifica" (3:6; ESE, cap. X, item 13); cartas vivas (3:2–3); tabernáculo terrestre / casa eterna (5:1–10); tesouro em vasos de barro (4:7); arrebatamento ao terceiro céu e espinho na carne (12:1–10); "Satanás se transfigura em anjo de luz" (11:14)
+- [[wiki/obras/segunda-epistola-aos-corintios]] — apologia do ministério; "a letra mata e o espírito vivifica" (3:6; ESE, cap. X, item 13); cartas vivas (3:2–3); tabernáculo terrestre / casa eterna (5:1–10); tesouro em vasos de barro (4:7); arrebatamento ao terceiro céu e espinho na carne (12:1–10); "Satanás se transfigura em anjo de luz" (11:14)
 - [[wiki/obras/epistola-aos-galatas]] — carta da liberdade (1–2 vocação direta e confronto a Pedro em Antioquia; 3 justificação pela fé, alegoria autorizada; 5 fruto do Espírito × obras da carne; 6:7 semear e ceifar)
 - [[wiki/obras/epistola-aos-colossenses]] — carta do cativeiro à comunidade fundada por [[wiki/personalidades/epafras|Epafras]] no vale do Lico (4 capítulos). Hino cristológico (1:15–20) — Cristo como "imagem do Deus invisível" e "primogênito de toda a criação"; Cristo "cabeça do corpo" (1:18; 2:19); "Cristo em vós, esperança da glória" (1:27); "ausente no corpo, mas presente" em espírito (2:5, paralelo de 1 Co 5:3); crítica ao "filosofismo" sem revelação (2:8) e ao **culto dos anjos** (2:18 — texto-âncora paulino contra mediunidade desviada para adoração de entidades); recusa do ascetismo legalista (2:16–23); imagem do homem velho/homem novo (3:9–10, paralelo de Ef 4); universalismo radical "não há grego, nem judeu, circuncisão, nem incircuncisão, bárbaro, cita, servo ou livre; mas Cristo é tudo, e em todos" (3:11); "revesti-vos de amor, que é o vínculo da perfeição" (3:14); ⭐ **trabalho como adoração** "tudo quanto fizerdes, fazei-o de todo o coração, como ao Senhor" (3:23, par com 3:17 — Lei do Trabalho + adoração em espírito + pureza da intenção). Onésimo aparece em 4:9, preparando Filemom. Callout inline para Cl 1:16 atenuado via [[wiki/obras/a-caminho-da-luz]] (Cristo-Governador planetário); divergência sobre Cl 3:18 incorporada à página renomeada [[wiki/divergencias/condicao-feminina-nas-paulinas]].
 - [[wiki/obras/epistola-aos-efesios]] — carta circular do cativeiro romano (eleição "antes da fundação do mundo" — 1:4–5; reconciliação dos gentios e queda da "parede de separação" — 2:11–22; salvação pela graça com virada para boas obras — 2:8–10; "toda a família nos céus e na terra" — 3:15; unidade do corpo e diversidade dos dons — 4:1–16; homem velho/homem novo — 4:22–24; perdão fraterno — 4:32; imitadores de Deus — 5:1–2; armadura de Deus — 6:10–17). Bloco doméstico (5:21–6:9) com duas divergências estruturais.

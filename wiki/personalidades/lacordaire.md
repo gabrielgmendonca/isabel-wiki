@@ -27,7 +27,7 @@ Lacordaire é mobilizado por Kardec em duas frentes complementares no volume de 
 
 A carta é marcante por **três razões**: (1) Lacordaire **viu o fenômeno em primeira pessoa** e o praticou; (2) ele o aceita como vulgar para *"um cristão que acredita nos Espíritos"* — ou seja, como compatível com a fé católica; (3) atribui à publicidade dos fenômenos uma **função providencial**: *talvez "Deus queira harmonizar o desenvolvimento das forças espirituais ao desenvolvimento das forças materiais, para que o homem não esqueça, em presença das maravilhas da mecânica, que há dois mundos inseridos um no outro: o mundo dos corpos e o mundo dos Espíritos"*.
 
-**(b) Comunicação pós-morte na SPEE (18 de janeiro de 1867, médium Sr. Morin em sonambulismo espontâneo).** O Espírito de Lacordaire manifesta-se na Sociedade e descreve sua continuidade no plano espiritual:
+**(b) Comunicação pós-morte na SPEE (18 de janeiro de 1867, médium Sr. Morin em sonambulismo espontâneo).** Em sono, o Sr. Morin descreve o Espírito de Lacordaire, que diz ver presente, e transmite o seu pedido:
 
 > *"Vi-o pregando com a mesma eloquência, com o mesmo sentimento de convicção íntima que quando vivo, o que não teria ousado pregar abertamente do púlpito, mas aquilo a que conduziam os seus ensinamentos. [...] Ele pede uma coisa, não por orgulho, por um interesse pessoal qualquer, mas no interesse de todos e para o bem da Doutrina: a inserção na Revista do que ele escreveu há treze anos. Se peço tal inserção, diz ele, é por dois motivos: o primeiro porque mostrareis ao mundo que, como dizeis, pode-se não ser tolo e crer nos Espíritos, e o segundo é que a publicação dessa primeira citação permitirá que se descubram em meus escritos outras passagens que serão consideradas como concordes com os princípios do Espiritismo."* (RE, fev/1867)
 
@@ -41,7 +41,7 @@ Kardec aproveita a peça para fixar o argumento sociológico: *"como ele é tido
 ## Citações relevantes
 
 - "*Lacordaire e as mesas girantes*", RE fev/1867 — carta + comunicação pós-morte.
-- *Soirées de Saint-Pétersbourg* de Joseph de Maistre (1821) — antecedente da postura de "ortodoxia aberta" também recuperada em RE abr/1867.
+- *Soirées de Saint-Pétersbourg* de Joseph de Maistre (1821) — antecedente de uma postura ortodoxa aberta, também recuperada em RE abr/1867.
 
 ## Páginas relacionadas
 

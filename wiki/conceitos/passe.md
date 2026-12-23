@@ -16,7 +16,7 @@ Transmissão de **fluidos benéficos** do passista (e, indiretamente, do Espíri
 
 A base doutrinária está em três lugares principais.
 
-**LM, 2ª parte, cap. XIV — Os médiuns curadores.** Kardec define o médium curador como aquele que "curar pelo simples toque, pelo olhar, mesmo por um gesto, sem o concurso de qualquer medicação" (LM, cap. XIV, item 175). A faculdade de curar pela influência fluídica "é muito comum" e "pode desenvolver-se por meio do exercício" (Gênese, cap. XIV, item 34): deriva do magnetismo natural, mas recebe o concurso dos Espíritos: a força magnética "é aumentada pela ação dos Espíritos que ele chama em seu auxílio" (LM, cap. XIV, item 176). Não há dom mágico — há transmissão fluídica regida por leis.
+**LM, 2ª parte, cap. XIV — Os médiuns curadores.** Kardec define o médium curador como aquele que tem o dom de "curar pelo simples toque, pelo olhar, mesmo por um gesto, sem o concurso de qualquer medicação" (LM, cap. XIV, item 175). A faculdade de curar pela influência fluídica "é muito comum" e "pode desenvolver-se por meio do exercício" (Gênese, cap. XIV, item 34): deriva do magnetismo natural, mas recebe o concurso dos Espíritos: a força magnética "é aumentada pela ação dos Espíritos que ele chama em seu auxílio" (LM, cap. XIV, item 176). Não há dom mágico — há transmissão fluídica regida por leis.
 
 A condição operatória é dupla: **vontade firme** do passista de fazer o bem, e **fé sincera**. A intenção é parte da técnica.
 

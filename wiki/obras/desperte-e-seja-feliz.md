@@ -83,7 +83,7 @@ Releitura terapêutica de [[wiki/conceitos/planejamento-reencarnatorio]] e da es
 
 > "Há, no corpo humano, um *médico* às ordens da mente, que o Espírito encarnado comanda, aguardando a diretriz para agir corretamente."
 
-**Cap. 22 — Amorterapia.** Conceito **explicitamente nomeado e proposto como cunhagem joanniana**: *"Amorterapia — eis a proposta de Jesus."* Já mencionado de passagem em [[wiki/obras/o-ser-consciente]] (cap. 24, "base da amorterapia") e [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]], aqui é desenvolvido como tese central. Princípio operativo: "Não se apagam incêndios, usando-se combustíveis":
+**Cap. 22 — Amorterapia.** Conceito **explicitamente nomeado e proposto como cunhagem joanniana**: *"Amorterapia — eis a proposta de Jesus."* Já mencionado de passagem em [[wiki/obras/o-ser-consciente]] (cap. 24) e [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]], aqui é desenvolvido como tese central. Princípio operativo: "Não se apagam incêndios, usando-se combustíveis":
 
 > "A ignorância deve ser combatida e o ignorante educado. O crime necessita de ser eliminado, mas o criminoso merece ser reeducado… O amor não acusa, corrige; não atemoriza, ajuda; não pune, educa; não execra, edifica; não destrói, salva."
 
@@ -95,7 +95,7 @@ Releitura terapêutica de [[wiki/conceitos/planejamento-reencarnatorio]] e da es
 
 **Cap. 19 — Esquecimento providencial.** Defesa pedagógica do esquecimento das vidas passadas: "Tivéssemos conhecimento lúcido das razões que as desencadearam no pretérito… se constituiriam verdadeiros impedimentos para a pacificação, para o equilíbrio emocional, para o perdão". Convergência com C&I 2ª parte cap. VIII (já registrada em [[wiki/personalidades/empregado-domestico]]). Releitura do perdão como "olvido pleno" — não repressão, mas luarização da memória do instante perturbador.
 
-**Cap. 27 — Orações solicitadas.** Crítica à "encomenda de orações" como "atavismo das *preces pagas*". A prece é exercício pessoal intransferível: "Transferir a oportunidade, para que outrem a frua, é negar-se à conquista do equilíbrio emocional e da plenitude espiritual".
+**Cap. 27 — Orações solicitadas.** Crítica ao "hábito das orações encomendadas" como "atavismo das *preces pagas*". A prece é exercício pessoal intransferível: "Transferir a oportunidade, para que outrem a frua, é negar-se à conquista do equilíbrio emocional e da plenitude espiritual".
 
 ## Conceitos tratados
 

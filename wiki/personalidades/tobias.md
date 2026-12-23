@@ -41,7 +41,7 @@ São contrabandistas na vida eterna. Acreditavam que as mercadorias propriamente
 
 - [[wiki/personalidades/andre-luiz]] — instruído por Tobias na segunda metade da obra
 - [[wiki/personalidades/veneranda]] — Ministra da Regeneração, superior hierárquica direta
-- [[wiki/conceitos/camaras-de-retificacao]] — instituição que Tobias chefia
+- [[wiki/conceitos/camaras-de-retificacao]] — instituição em que Tobias orienta o serviço
 - [[wiki/conceitos/ministerios-de-nosso-lar]]
 - [[wiki/conceitos/bonus-hora]]
 

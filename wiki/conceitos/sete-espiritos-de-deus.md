@@ -52,7 +52,7 @@ Três aspectos da função dos Espíritos elevados, que a expressão joanina art
 
 ### O número sete na cosmologia hebraica
 
-O 7 simboliza **plenitude e perfeição** na tradição hebraica: sete dias da criação (Gn 1–2:3); sete anos do jubileu (Lv 25); sete vezes setenta do perdão (Mt 18:22); sete bem-aventuranças no Apocalipse (1:3; 14:13; 16:15; 19:9; 20:6; 22:7, 14). O Apocalipse joanino é **estruturado por septetos** — sete cartas, sete selos, sete trombetas, sete taças — em ciclos paralelos. Os "sete Espíritos" pertencem ao mesmo padrão simbólico: descrevem a **plenitude** da hierarquia espiritual, não enumeração de sete entidades específicas.
+O 7 simboliza **plenitude e perfeição** na tradição hebraica: sete dias da criação (Gn 1–2:3); o descanso da terra no sétimo ano e as sete semanas de anos até o jubileu (Lv 25); o perdão "até setenta vezes sete" (Mt 18:22); sete bem-aventuranças no Apocalipse (1:3; 14:13; 16:15; 19:9; 20:6; 22:7, 14). O Apocalipse joanino é **estruturado por septetos** — sete cartas, sete selos, sete trombetas, sete taças — em ciclos paralelos. Os "sete Espíritos" pertencem ao mesmo padrão simbólico: descrevem a **plenitude** da hierarquia espiritual, não enumeração de sete entidades específicas.
 
 A leitura espírita preserva o sentido de plenitude e dissolve a aritmética literal: tanto faz se são "sete" ou "setenta vezes sete" — a chave é que descrevem **a totalidade** dos Espíritos puros que servem ao plano divino, em escala universal.
 

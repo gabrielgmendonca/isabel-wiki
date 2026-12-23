@@ -17,8 +17,8 @@ url: https://www.febeditora.com.br/listaprodutos.asp?order=0&fil=293892&avancada
 
 - **Nome completo:** Yvonne do Amaral Pereira
 - **Pseudônimo:** *Frederico Francisco* (usado nas crônicas em *Reformador*; homenagem a Frédéric François Chopin)
-- **Nascimento:** 24 de dezembro de 1906, sítio nos arredores da Vila de Santa Teresa, município de Valença, Estado do Rio de Janeiro — hoje cidade de Rio das Flores (data e local conforme a autobiografia da médium em [[wiki/obras/a-luz-do-consolador|À Luz do Consolador]])
-- **Desencarnação:** Rio de Janeiro, 19 de março de 1984
+- **Nascimento:** 24 de dezembro de 1906, sítio nos arredores da Vila de Santa Teresa, município de Valença, Estado do Rio de Janeiro — hoje cidade de Rio das Flores (data e local conforme a autobiografia da médium em [[wiki/obras/a-luz-do-consolador|À Luz do Consolador]]; as notas biográficas da FEB em *Memórias de um Suicida* e *Recordações da Mediunidade* dão **1900**)
+- **Desencarnação:** Rio de Janeiro, 9 de março de 1984 (notas biográficas da FEB em *Memórias de um Suicida* e *Recordações da Mediunidade*; a nota do editor de *À Luz do Consolador* diz 19 de março)
 - **Função:** Médium psicógrafa, receitista, conselheira, passista e oradora; autora espírita
 - **Vínculo institucional:** Federação Espírita Brasileira (FEB)
 - **Nível na hierarquia da wiki:** 3 — Complementar aprovado
@@ -32,7 +32,7 @@ Médium psicógrafa brasileira da linhagem da [[wiki/personalidades/bezerra-de-m
 
 Exerceu por mais de cinquenta anos (1926–1980) trabalho diário de receituário homeopático, passes e curas, com especialidade em obsessão e suicídio, sem nunca aceitar direção de instituição nem remuneração. Foi médium oradora de 1927 a 1971. Submeteu sua produção literária mediúnica exclusivamente à FEB, por orientação dos Guias espirituais [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] e Charles — este último, segundo seu relato, seu pai em existência anterior e Espírito familiar desde o berço.
 
-Seus principais orientadores espirituais foram **Bezerra de Menezes**, **Charles**, **Roberto de Canalejas** (que a acompanhava desde a infância), **Bittencourt Sampaio** e **Augusto Silva**. Episódio doutrinariamente relevante: *Memórias de um Suicida*, recebido do Espírito Camilo Castelo Branco em 1926, foi mais tarde **refeito doutrinariamente por [[wiki/personalidades/leon-denis|Léon Denis]]** ("Vamos refazer o livro sobre o suicídio. Ele está incompleto, não poderá ser publicado como está"), só sendo publicado em 1956.
+Seus principais orientadores espirituais foram **Bezerra de Menezes**, **Charles**, **Roberto de Canalejas** (que a acompanhava desde a infância), **Bittencourt Sampaio** e **Augusto Silva**. Episódio doutrinariamente relevante: *Memórias de um Suicida*, recebido do Espírito Camilo Castelo Branco em 1926, foi mais tarde **refeito doutrinariamente por [[wiki/personalidades/leon-denis|Léon Denis]]** ("Vamos refazer o livro sobre o suicídio. Ele está incompleto, não poderá ser publicado como está"), só sendo publicado "em princípios de 1956", segundo a autobiografia (outras referências dão 1955).
 
 ## Obras associadas
 

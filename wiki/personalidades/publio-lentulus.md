@@ -17,7 +17,7 @@ Senador romano da **gens Cornélia**, comissionado na província da Palestina ao
 
 ## Papel
 
-Públio é o protagonista do romance de Emmanuel e a figura através da qual o autor espiritual confessa, em primeira pessoa, sua própria trajetória de orgulho político, calúnia conjugal contra Lívia e gradual aproximação ao Cristo. Em Cafarnaum, ano 33 d.C., encontra Jesus à margem do lago de Genesaré em diálogo decisivo no qual o Mestre fixa o **minuto glorioso** — o livre-arbítrio na escolha entre o caminho do servo de Jesus e o caminho do servo do mundo. Públio rejeita o convite naquele momento e percorre, ao longo de séculos de existência espiritual, a expiação que o devolve à seara cristã como o Espírito Emmanuel.
+Públio é o protagonista do romance de Emmanuel e a figura através da qual o autor espiritual confessa, em romance narrado em terceira pessoa, sua própria trajetória de orgulho político, calúnia conjugal contra Lívia e gradual aproximação ao Cristo. Em Cafarnaum, entre o ano 32 e a Páscoa de 33, encontra Jesus à margem do lago de Genesaré em diálogo decisivo no qual o Mestre fixa o **minuto glorioso** — o livre-arbítrio na escolha entre o caminho do servo de Jesus e o caminho do servo do mundo. Públio rejeita o convite naquele momento e percorre, ao longo de séculos de existência espiritual, a expiação que o devolve à seara cristã como o Espírito Emmanuel.
 
 A obra explicita, no sonho do capítulo "O Messias de Nazaret" (1ª parte, cap. V), a conexão entre Públio Lêntulus e o cônsul Sura — *"viu-se vestido com as mesmas insígnias de Cônsul ao tempo de Cícero, reviu as atrocidades praticadas por Públio Lentulus Sura, sua expulsão do Consulado, as reuniões secretas de Lucius Sergius Catilina"*. O renascimento como senador no início do séc. I é apresentado pelo tribunal espiritual como oportunidade de reabilitação:
 
@@ -27,7 +27,7 @@ A obra explicita, no sonho do capítulo "O Messias de Nazaret" (1ª parte, cap. 
 
 - **Roma, ano 31** — senador ainda jovem; a filha Flávia, de 7 anos, sofre de lepra. Recorre aos áugures sem êxito.
 - **Palestina, ano 32–33** — comissionado na província; a esposa Lívia é caluniada por Fúlvia Prócula no gabinete de [[wiki/personalidades/poncio-pilatos|Pilatos]].
-- **Cafarnaum, ano 33** — encontro com Jesus à beira do lago. Cura da pequena Flávia. Públio rejeita o "minuto glorioso".
+- **Cafarnaum, anos 32–33** — encontro com Jesus à beira do lago. Cura da pequena Flávia. Públio rejeita o "minuto glorioso".
 - **Cesareia–Roma, ano 46** — retorno a Roma após morte do amigo Flamínio Sevérus.
 - **Roma, ano 58** — sob Nero; Lívia, convertida ao cristianismo, é presa nas catacumbas e martirizada no Circo Máximo. Públio descobre a fé tardia da esposa e sua humildade — *"de joelhos ante a relíquia de Simeão, como de seu recente costume, Públio Lêntulus meditava"*.
 - **Após desencarnação** — sucessivas reencarnações de expiação e serviço, até a apresentação como mentor espiritual de Chico Xavier em Pedro Leopoldo no séc. XX. A primeira reencarnação narrada na wiki é a do escravo cristão [[wiki/personalidades/nestorio|Nestório]], em Roma sob Adriano (séc. II d.C.) — *"sob a veste humilde dos escravos, que o seu orgulhoso coração havia espezinhado outrora"* (Emmanuel, *50 anos depois*, Carta ao leitor) —, narrado em [[wiki/obras/50-anos-depois]].

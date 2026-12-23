@@ -122,7 +122,7 @@ Ver [[wiki/obras/a-caminho-da-luz]].
 
 ## O encontro com Públio Lêntulus em Cafarnaum (Há Dois Mil Anos…)
 
-Em [[wiki/obras/ha-dois-mil-anos]] (1940), Emmanuel narra em primeira pessoa, na encarnação como o senador romano [[wiki/personalidades/publio-lentulus|Públio Lêntulus]], um diálogo direto com Jesus à margem do lago de Genesaré em ano 33 d.C. Cena que articula doutrinariamente a **soteriologia do livre-arbítrio na hora da Graça**:
+Em [[wiki/obras/ha-dois-mil-anos]] (1940), Emmanuel narra, em terceira pessoa, um diálogo direto com Jesus à margem do lago de Genesaré, vivido na encarnação como o senador romano [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] (1ª parte, cap. 5; o romance o situa entre o ano 32 e a Páscoa de 33). Cena que articula doutrinariamente a **soteriologia do livre-arbítrio na hora da Graça**:
 
 > "Senador, porque me procuras? […] Pastor das almas humanas, desde a formação deste planeta, há muitos milênios venho procurando reunir as ovelhas tresmalhadas, tentando trazer-lhes ao coração as alegrias eternas do reinado de Deus e de sua justiça!" (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "O Messias de Nazaret")
 

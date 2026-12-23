@@ -96,7 +96,7 @@ Cap. 41 *Credores diferentes* (Mt 5.44) é a leitura de Kardec mais explícita d
 
 > "Geralmente, somos devedores de altos benefícios a quantos nos perseguem e caluniam; constituem os instrumentos que nos trabalham a individualidade, compelindo-nos a renovações de elevado alcance que raramente compreendemos nos instantes mais graves da experiência. São eles que nos indicam as fraquezas, as deficiências e as necessidades a serem atendidas na tarefa que estamos executando." (cap. 41)
 
-Plenamente alinhado a [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XII]] (*"Amai os vossos inimigos"*) e à doutrina das provas como agentes de retificação ([[wiki/conceitos/livre-arbitrio]]). O inimigo torna-se médico corajoso que faculta corretivo — figura pastoral da mesma função que os "encontros providenciais" cumprem na narrativa de [[wiki/obras/acao-e-reacao]] (1957).
+Plenamente alinhado a [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XII]] (*"Amai os vossos inimigos"*) e à doutrina das provas como agentes de retificação ([[wiki/conceitos/livre-arbitrio]]). O inimigo torna-se médico corajoso que faculta corretivo — figura pastoral da mesma função que os encontros providenciais cumprem na narrativa de [[wiki/obras/acao-e-reacao]] (1957).
 
 ### 7. Cristo caminho-verdade-vida em chave individual
 

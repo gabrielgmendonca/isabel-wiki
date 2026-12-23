@@ -172,7 +172,7 @@ Em 4:8 vem a **disciplina mental**:
 
 > "Quanto ao mais, irmãos, tudo o que é verdadeiro, tudo o que é honesto, tudo o que é justo, tudo o que é puro, tudo o que é amável, tudo o que é de boa fama, se há alguma virtude, e se há algum louvor, nisso pensai." (Fp 4:8)
 
-Para o Espiritismo, é fórmula paulina compacta do **controle do pensamento** como prevenção de obsessão (LM 2ª parte cap. XXIII) e como sintonia com Espíritos elevados (LM 2ª parte cap. XX). André Luiz, em *Mecanismos da Mediunidade* e *Sexo e Destino*, desenvolve amplamente a **higiene mental** como disciplina cotidiana — Paulo em 4:8 oferece a formulação escritural matriz.
+Para o Espiritismo, é fórmula paulina compacta do **controle do pensamento** como prevenção de obsessão (LM 2ª parte cap. XXIII) e como sintonia com Espíritos elevados (LM 2ª parte cap. XX). André Luiz pede ao médium passista "higiene espiritual" e "asseio mental" (*Mecanismos da Mediunidade*, cap. 22), exigência que se pode ler à luz de 4:8.
 
 A partir de 4:10, Paulo agradece a ajuda material dos filipenses e introduz uma das passagens mais célebres do epistolário:
 
@@ -199,7 +199,7 @@ Ver [[wiki/biblia/filipenses/4]].
 6. **"A nossa cidade está nos céus"** (Fp 3:20): formulação paulina compacta da prioridade da vida espírita (LE q. 84–85; C&I 1ª parte cap. III). A transformação do corpo abatido em corpo glorioso (3:21) é eco neotestamentário do perispírito (Gênese cap. XIV).
 7. **"Regozijai-vos sempre no Senhor"** (Fp 4:4): alegria como disciplina conquistada, não estado natural. Serenidade ativa que resulta da confiança em Deus (LE q. 963; ESE cap. V).
 8. **Prece tranquilizadora — paz que excede o entendimento** (Fp 4:6–7): articulação direta com ESE caps. XXVII–XXVIII e LE q. 659. "Ação de graças" é gratidão como disciplina ([[wiki/conceitos/leis-morais/lei-de-adoracao|Lei de Adoração]]); a "paz que excede o entendimento" é efeito da sintonia mediúnica positiva (André Luiz, *Missionários da Luz*, cap. 6).
-9. **Disciplina mental: "nisso pensai"** (Fp 4:8): controle do pensamento como prevenção de obsessão (LM 2ª parte cap. XXIII) e sintonia com Espíritos elevados (LM 2ª parte cap. XX). Formulação paulina compacta da higiene mental que André Luiz desenvolve em *Mecanismos da Mediunidade* e *Sexo e Destino*.
+9. **Disciplina mental: "nisso pensai"** (Fp 4:8): controle do pensamento como prevenção de obsessão (LM 2ª parte cap. XXIII) e sintonia com Espíritos elevados (LM 2ª parte cap. XX). Aproxima-se do "asseio mental" que André Luiz pede ao médium passista (*Mecanismos da Mediunidade*, cap. 22).
 10. **Contentamento aprendido — "posso todas as coisas em Cristo que me fortalece"** (Fp 4:11–13): conquista moral, não estoicismo apático. Confiança no auxílio do modelo Cristo articulada à liderança dos Espíritos protetores (LE q. 489–521; LE q. 625). Distinção crucial: o contentamento espírita é virtude ativa, não resignação passiva.
 
 ## Referências cruzadas com o Pentateuco
@@ -227,7 +227,7 @@ Ver [[wiki/biblia/filipenses/4]].
 | Fp 4:4 — "regozijai-vos sempre no Senhor" | LE q. 963 (Deus se ocupa de todos os seres); ESE cap. V (bem-aventurados os aflitos) |
 | Fp 4:5 — "seja a vossa eqüidade notória" | ESE cap. IX, itens 1–5 (brandura); LE q. 911 (domínio das paixões) |
 | Fp 4:6–7 — "não estejais inquietos [...] paz de Deus que excede todo o entendimento" | **ESE caps. XXVII–XXVIII** (eficácia da prece); LE q. 659; André Luiz, *Missionários da Luz*, cap. 6 |
-| Fp 4:8 — "tudo o que é verdadeiro [...] nisso pensai" | **LM 2ª parte cap. XXIII** (prevenção da obsessão); LM 2ª parte cap. XX (sintonia mediúnica); André Luiz, *Mecanismos da Mediunidade* |
+| Fp 4:8 — "tudo o que é verdadeiro [...] nisso pensai" | **LM 2ª parte cap. XXIII** (prevenção da obsessão); LM 2ª parte cap. XX (sintonia mediúnica); André Luiz, *Mecanismos da Mediunidade*, cap. 22 |
 | Fp 4:11–13 — contentamento aprendido; "posso todas as coisas em Cristo" | LE q. 489–521 (assistência dos Espíritos); LE q. 625 (Jesus como modelo); ESE cap. V; ver [[wiki/conceitos/contentamento]] |
 | Fp 4:22 — "casa de César" | Penetração silenciosa do evangelho na esfera política; ESE cap. XXIV (luz que não se esconde) |
 
@@ -273,3 +273,4 @@ Ver [[wiki/biblia/filipenses/4]].
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte cap. XX (sintonia mediúnica); cap. XXIII (prevenção da obsessão).
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. Esp. caps. 1–3 e 12 (Jesus na direção da Terra e em sua vinda).
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Cap. 6 (prece como vibração energética). Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. FEB, 1960. Cap. 22 (médium passista). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].

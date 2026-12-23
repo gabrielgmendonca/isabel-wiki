@@ -56,7 +56,7 @@ A renúncia que dá nome ao livro é **abnegação consciente em favor de espír
 
 ### Reencarnação expiatória — o ciclo Antero → Robbie
 
-Eixo doutrinário mais denso da obra. Antero de Oviedo, sobrinho-adotivo de D. Margarida e D. Inácio Vilamil, apaixona-se pela prima Madalena; com Susana, faz crer a Cirilo que ela morreu e a ela que o marido naufragou (1ª parte, cap. 4); já na Espanha, cede a Federigo Izaza, dedica-se ao tráfico negreiro e, condenado pelo Santo Ofício, suicida-se com veneno em Madrid (caps. I-5 e I-6). Após dois anos no umbral, em remorsos, como que "mergulhado em noite infinda", ora a Jesus pedindo a presença materna. D. Margarida (no plano espiritual, em halo de luz) aparece-lhe e expõe a mecânica da reparação:
+Eixo doutrinário mais denso da obra. Antero de Oviedo, sobrinho-adotivo de D. Margarida e D. Inácio Vilamil, apaixona-se pela prima Madalena; com Susana, faz crer a Cirilo que ela morreu e a ela que o marido naufragou (1ª parte, cap. 4); já na Espanha, cede a Federigo Izaza, dedica-se ao tráfico negreiro e, condenado pelo Santo Ofício, suicida-se com veneno em Madrid (caps. I-5 e I-6). Após dois anos de sofrimento no plano espiritual, em remorsos, como que "mergulhado em noite infinda", ora a Jesus pedindo a presença materna. D. Margarida (no plano espiritual, em halo de luz) aparece-lhe e expõe a mecânica da reparação:
 
 > *"Jesus perdoa, não com as fórmulas verbais, tão fáceis de enunciar, mas com a renovação do ensejo de purificação. […] Somente na Terra, meu filho, onde imprimiste tão negro cunho aos próprios erros, encontrarás meios de regenerar a saúde espiritual, pervertida no crime."* (1ª parte, cap. 6)
 
@@ -114,7 +114,7 @@ Logo depois, sob direção de Antênio, *"chegavam resplandecentes entidades do 
 - [[wiki/conceitos/prece]] — oração como vigília matinal + balanço noturno; Jesus perdoa pela renovação do ensejo
 - [[wiki/conceitos/culto-do-evangelho-no-lar]] — lar como primeiro santuário (2ª parte, cap. 3)
 - [[wiki/conceitos/morte]] — emancipação assistida (2ª parte, cap. 7)
-- [[wiki/conceitos/suicidio]] — Antero (caps. I-5 e I-6) e dois anos de umbral subsequentes
+- [[wiki/conceitos/suicidio]] — Antero (caps. I-5 e I-6) e dois anos de sofrimento espiritual subsequentes
 - [[wiki/conceitos/pluralidade-dos-mundos-habitados]] — Alcíone vinda de Esfera com três sóis (1ª parte, cap. 1)
 
 ## Personalidades citadas
@@ -142,7 +142,7 @@ Logo depois, sob direção de Antênio, *"chegavam resplandecentes entidades do 
 
 Nenhuma divergência estrutural com Kardec identificada. Pontos sensíveis verificados durante a redação:
 
-- **Reencarnação relativamente curta** (Antero suicida-se → ~2 anos no umbral → renasce como [[wiki/personalidades/antero-de-oviedo|Robbie]] ainda em vida de Madalena). Convergente com LE q. 223-224 (intervalos entre encarnações são variáveis, dependentes do estado moral do espírito; no romance, a intercessão de D. Margarida abre a oportunidade). Não é divergência; é caso particular dentro do espectro doutrinário.
+- **Reencarnação relativamente curta** (Antero suicida-se → ~2 anos de sofrimento no plano espiritual → renasce como [[wiki/personalidades/antero-de-oviedo|Robbie]] ainda em vida de Madalena). Convergente com LE q. 223-224 (intervalos entre encarnações são variáveis, dependentes do estado moral do espírito; no romance, a intercessão de D. Margarida abre a oportunidade). Não é divergência; é caso particular dentro do espectro doutrinário.
 - **Crítica à Inquisição** (caps. I-6 e II-7) — convergente com a *Revista Espírita* e com a posição de Kardec sobre o anti-clericalismo construtivo (denúncia do desvio sem rejeição do cristianismo). Damiano sustenta que *"a Igreja do Cristo é inviolável"* — ao mesmo tempo em que critica os "sacerdotes ambiciosos" e o "poder temporal" do Vaticano.
 - **Posição matizada sobre Lutero** (1ª parte, cap. 6) — Damiano reconhece "necessidade da reforma íntima" mas não adere ao protestantismo institucional; convergente com a leitura espírita do cristianismo restaurado.
 - **Comunicação com os mortos apoiada em exemplos antigos** (1ª parte, cap. 6) — Damiano cita Eneias, Plutarco, Sócrates, Apolônio de Tiana, imperadores romanos, Saul em Endor e o Pentecostes. A pluralidade das existências ele a apoia na palavra de Jesus sobre renascer.

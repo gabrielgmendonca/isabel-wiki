@@ -184,7 +184,7 @@ O texto de Joanna pode sugerir, lido superficialmente, que o ideal é o vazio me
 
 Em **LE q. 649**, a adoração consiste "na elevação do pensamento a Deus", e a prece é "um ato de adoração" (LE q. 659), não fórmula proferida. A prece de Kardec é silêncio interior em ato — o recolhimento que permite à alma se alinhar à esfera divina. Quem se recolhe ora; quem ora se recolhe.
 
-A mesma demarcação aparece pelo lado oposto em **LE q. 771-772**: o **recolhimento** voltado a "trabalhos úteis" ou que torna o espírito mais livre para a comunicação com os Espíritos bons é útil — mas o **voto de silêncio** é "uma tolice", porque priva o homem das relações sociais que facultam o cumprimento da Lei do Progresso. A linha de demarcação é a mesma de Joanna: silêncio que se volta para o convívio é fecundo; silêncio que se isola dele degenera em egoísmo. A [[wiki/conceitos/leis-morais/lei-de-sociedade|Lei de Sociedade]] (LE q. 766-775) fornece, assim, o guard-rail doutrinário que impede a leitura eremítica do cap. 29 — *"Deus condena o abuso e não o uso das faculdades que lhe outorgou"* (q. 772).
+A mesma demarcação aparece pelo lado oposto em **LE q. 771-772**: o **recolhimento** que busca a tranquilidade reclamada por "certos trabalhos" ou que torna o espírito mais livre para a comunicação com os Espíritos bons é útil — mas o **voto de silêncio** é "uma tolice", porque priva o homem das relações sociais que facultam o cumprimento da Lei do Progresso. A linha de demarcação é a mesma de Joanna: silêncio que se volta para o convívio é fecundo; silêncio que se isola dele degenera em egoísmo. A [[wiki/conceitos/leis-morais/lei-de-sociedade|Lei de Sociedade]] (LE q. 766-775) fornece, assim, o guard-rail doutrinário que impede a leitura eremítica do cap. 29 — *"Deus condena o abuso e não o uso das faculdades que lhe outorgou"* (q. 772).
 
 ### 2. Fénelon (ESE cap. V, item 23) — a âncora Pentateuco do diagnóstico de Joanna
 
@@ -209,7 +209,7 @@ A consequência é dupla. Primeira: Joanna não está inovando ao nomear o ego q
 
 Em Freud, ego é instância mediadora entre id (impulso) e superego (norma). Em Joanna, **ego** é mais próximo da "personalidade transitória" descrita na Segunda parte da própria obra — aparência reencarnatória, conjunto de identificações superficiais, oposto ao **Eu profundo** (= individualidade, Espírito imperecível em Jung; **o Espírito individualizado em Kardec, LE q. 79**). Quando Joanna diz desidentificar-se do ego, não está negando a função integradora do ego freudiano — está propondo a transferência do centro de gravidade psíquico do ego à individualidade.
 
-Risco editorial para a palestra: público que conhece superficialmente Freud pode entender mal. Em palestra, explicitar a distinção: o ego "louco e arbitrário" é o ego identificado com o supérfluo, não o ego como função psíquica.
+Risco editorial para a palestra: público que conhece superficialmente Freud pode entender mal. Em palestra, explicitar a distinção: o "ego arbitrário, ambicioso e louco" é o ego identificado com o supérfluo, não o ego como função psíquica.
 
 ### 4. A obsessão lida em chave terapêutica (cap. 31)
 
@@ -281,7 +281,7 @@ Sugestão de arco, ajustável à duração disponível.
 
 - **LE q. 919** ("Conhece-te a ti mesmo") como ponto de partida. Ler em voz alta a resposta dos Espíritos e o comentário de Kardec — texto curto e potente.
 - Apresentar os quatro movimentos da Oitava parte como **um único arco terapêutico**, não quatro temas separados. Cada termo nomeia o movimento do capítulo correspondente:
-  - **Silêncio** (cap. 29) — *aquisição do silêncio interior*: domar a "mente macaco louco" e dar-se a viagem para dentro. É o **ponto de partida** do processo: sem aquietação prévia, os passos seguintes não acontecem.
+  - **Silêncio** (cap. 29) — *aquisição do silêncio interior*: domar a mente irrequieta, o "macaco louco que salta de galho em galho" e dar-se a viagem para dentro. É o **ponto de partida** do processo: sem aquietação prévia, os passos seguintes não acontecem.
   - **Desidentificação** (cap. 30) — *distinguir o que se é do que se acumulou*: separar a essência (Eu profundo, individualidade de Kardec) da substância (hábitos, identificações, conteúdos psíquicos sedimentados). O ego cola-se no supérfluo; desidentificar é descolá-lo.
   - **Libertação** (cap. 31) — *limpeza dos conteúdos negativos sedimentados*: trazer à consciência o que foi reprimido — inclusive resíduos reencarnatórios — e transformá-los pela conscientização e pela moral, em vez de esmagá-los. É aqui que se fecha o canal obsessivo.
   - **Essencial** (cap. 32) — *fixar no centro o que reordena toda a periferia*: o "buscai primeiro o reino" (Mt 6:33) como critério que reorganiza toda a vida; o eu profundo conquistado, ligado à regra de ouro (Mt 7:12) e sustentado pela prece.

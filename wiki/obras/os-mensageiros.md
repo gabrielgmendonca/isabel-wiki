@@ -46,7 +46,7 @@ A obra contém prefácio de Emmanuel e 51 capítulos. Continua imediatamente *No
 ### Personagens centrais
 
 - **André Luiz** — narrador. Sai da rotina das Câmaras com a sensação de "taça iluminada [...] mas vazia" (cap. 1).
-- **Aniceto** — orientador da obra. Antigo lidador da Comunicação, passou pela Regeneração e pelo Auxílio antes de assumir um quadro de cinquenta aprendizes no Centro de Mensageiros. Vive com cinco amigos que foram seus discípulos na Terra. Página própria: [[wiki/personalidades/aniceto]].
+- **Aniceto** — orientador da obra. Instrutor na Comunicação, passou pela Regeneração e pelo Auxílio antes de assumir um quadro de cinquenta aprendizes no Centro de Mensageiros. Vive com cinco amigos que foram seus discípulos na Terra. Página própria: [[wiki/personalidades/aniceto]].
 - **Vicente** — único aprendiz médico de Aniceto até a chegada de André; companheiro de André durante toda a viagem.
 - **Telésforo** — orientador sénior da Comunicação; faz as duas preleções inaugurais (caps. 5–6) sobre o motivo de os médiuns enviados de Nosso Lar fracassarem em massa.
 - **Alfredo e Ismália** — administrador do Posto de Socorro Campo da Paz e sua esposa, hoje em plano superior. O casal é caso paradigmático da obra: Alfredo, na Terra, abandonou Ismália crendo em calúnia de sócio invejoso (Paulo); ela morreu de tuberculose; ele só soube da verdade quando o ex-sócio agonizava. Hoje Alfredo dirige Posto, tutela o próprio caluniador (Paulo) e recebe Ismália em visitas mensais.
@@ -91,7 +91,7 @@ Nos pavilhões em sombra do Posto repousam quase dois mil "abrigados" em estado 
 
 > "A fé sincera é ginástica do Espírito. Quem não a exercita de algum modo, na Terra, preferindo deliberadamente a negação injustificável, encontrar-se-á mais tarde sem movimento." (cap. 22)
 
-No cap. 23, André é conduzido a "ler" mentalmente Ana, mulher dormente cuja tela interior repete sem fim o assassinato do amante: martelada na têmpora, cadáver disposto sobre os trilhos para simular acidente. A pena de Ana, no Umbral, é o **próprio crime em loop interior**, sem recurso. André observa que sua compaixão fraternal já gera fluxo positivo; Aniceto confirma e o retira da observação.
+No cap. 23, André é conduzido a "ler" mentalmente Ana, mulher dormente cuja tela interior repete sem fim o assassinato do homem que a recusou: bebida envenenada, marteladas no crânio, cadáver disposto sobre os trilhos do trem. A pena de Ana, no Umbral, é o **próprio crime em loop interior**, sem recurso. André observa que sua compaixão fraternal já gera fluxo positivo; Aniceto confirma e o retira da observação.
 
 ### Prece como elementos-força (caps. 24–25)
 

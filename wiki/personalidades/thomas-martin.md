@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-**Thomas-Ignace Martin** (1783–1834), camponês iletrado da Beauce, **caso paradigmático de mediunidade vidente histórica documentada em arquivos oficiais**. Nascido em 1783 e falecido a **8 de maio de 1834**, era casado, pai de quatro filhos em tenra idade, residente no burgo de **Gallardon** (a quatro léguas de Chartres). Pequeno trabalhador rural, "perfeitamente honesto" segundo os relatórios oficiais — homem de bom-senso embora de grande ingenuidade pela ignorância das coisas vulgares; caráter brando e pacífico; sem qualquer ambição (recusou diversos donativos após o episódio com o rei: *"como a coisa não vem de mim, nada devo receber por isto"*). Praticava deveres religiosos sem fanatismo, *"no justo limite do necessário"*, sem hipocrisia ou superexcitação. Não lia livros nem jornais; nada nos hábitos exaltava a imaginação.
+**Thomas-Ignace Martin** (1783–1834), camponês da Beauce, **caso histórico de mediunidade vidente que Kardec diz constatado por documentos oficiais**. Nascido em 1783 e falecido a **8 de maio de 1834**, era casado, pai de quatro filhos em tenra idade, residente no burgo de **Gallardon** (a quatro léguas de Chartres). Pequeno trabalhador rural, "perfeitamente honesto" segundo os relatórios oficiais — homem de bom-senso embora de grande ingenuidade pela ignorância das coisas vulgares; caráter brando e pacífico; sem qualquer ambição (recusou diversos donativos após o episódio com o rei: *"como a coisa não vem de mim, nada devo receber por isto"*). Praticava deveres religiosos sem fanatismo, *"no justo limite do necessário"*, sem hipocrisia ou superexcitação. Não lia livros nem jornais; nada nos hábitos exaltava a imaginação.
 
 Aos 33 anos (1816), recebeu durante meses aparições do **anjo Rafael** com missão profética junto ao rei **Luís XVIII** — episódio que mobilizou cura paroquial, bispo de Versalhes, prefeito departamental, ministro da polícia geral, hospício de Charenton, alienista célebre **Dr. Pinel**, arcebispo de Reims (depois cardeal de Périgord) e finalmente o próprio rei.
 
@@ -44,11 +44,13 @@ Kardec dedica artigo extenso ao caso em **RE dez/1866** (*"O trabalhador Thomas 
 
 ### Análise espírita de Kardec — refutação das hipóteses concorrentes
 
-**Hipótese 1: alucinação subjetiva** — descartada pelos próprios exames oficiais. Pinel reduz a *"possibilidade"* sem encontrar sintomas; Royer-Collard observa em Charenton sem detectar patologia. *"malgrado todas as investigações, [não] tivessem constatado a menor aparência ou causa predeterminante de loucura."* Mais decisivamente: a hipótese da alucinação não explica as **revelações verificáveis** (conhecimento prévio de eventos que vão acontecer, identificação de pessoas que Martin não conhece, transcrição de conversa em inglês que Martin não falava).
+**Hipótese 1: alucinação subjetiva** — descartada pelos próprios exames oficiais. Pinel reduz a *"possibilidade"* sem encontrar sintomas; em Charenton, Martin ficou três semanas *"sem que, malgrado todas as investigações, tivessem constatado a menor aparência ou causa predeterminante de loucura"*. Mais decisivamente: a hipótese da alucinação não explica as **revelações verificáveis** (conhecimento prévio de eventos que vão acontecer, identificação de pessoas que Martin não conhece, referência ao que se dissera dele em inglês, língua que não entendia).
 
-**Hipótese 2: efeitos ópticos** (explicação racionalista que Kardec já refutara na *Revista* de jul/1863) — Kardec a destrói pela impossibilidade material: como aparelhos ópticos complicados poderiam ter sido dispostos *"num campo isolado de qualquer habitação"*, em pleno sol, num porão escuro, na escada de um hotel, no interior de um celeiro, dentro de uma igreja durante o ofício, e também segui-lo até Charenton? *"Estas espécies de imagens artificiais são vistas por todos os espectadores. Como é que dentro da igreja e ao sair da igreja somente Martin viu o indivíduo?"*
+**Hipótese 2: efeitos ópticos** (explicação racionalista que Kardec já refutara na *Revista* de jul/1863) — Kardec a destrói pela impossibilidade material: como aparelhos ópticos complicados poderiam ter sido dispostos *"num campo isolado de qualquer habitação"*, em pleno sol, num porão, num celeiro, dentro de uma igreja? *"Estas espécies de imagens artificiais são vistas por todos os espectadores. Como é que dentro da igreja e ao sair da igreja somente Martin viu o indivíduo?"*
 
-**Hipótese 3 (de Kardec): mediunidade vidente, auditiva e escrevente** — diagnóstico positivo. Martin é caso paradigmático de **médium triplo** (visão, audição, e — eventualmente — psicografia, quando o anjo lhe ditou parte de uma carta para o irmão). A prova de identidade do Espírito é **externa e múltipla**: previsão antecipada de fatos verificados, relato exato de uma conversa em inglês, língua que o médium não entendia, reconhecimento das advertências pelo próprio rei.
+**Leitura de Kardec: mediunidade** — Martin foi médium vidente e, numa carta ao irmão, escrevente; a partir de 1821, "de médium vidente, ele tornou-se auditivo". A **realidade da manifestação** tem provas externas: previsão de fatos verificados, referência a uma conversa em inglês, língua que o médium não entendia, e a acolhida das revelações pelo rei.
+
+Já a **identidade** do Espírito fica em aberto: *"Era realmente o anjo Rafael? É mesmo permitido duvidar e haveria muito a dizer contra tal opinião. Mas, em nossa opinião, esta é uma questão muito secundária. O fato capital é o da manifestação"* (RE, dez/1866).
 
 A pista metodológica está no **modo de desaparição**: na primeira aparição, o anjo desaparece *gradualmente* (pés se elevam, corpo apequena, evapora à altura da cintura). Kardec lê: *"sem dúvida tinha por objetivo provar que era um ser fluídico, estranho à humanidade material, circunstância que deveria ser ratificada 50 anos depois e explicada pelo Espiritismo"*.
 
@@ -60,24 +62,24 @@ Caso paralelo estruturalmente a:
 - **Padre Dégenettes** (RE ago/1865) — cura francês de Notre-Dame des Victoires, mediunidade auditiva (3/12/1836) que fundou arquiconfraria do Coração de Maria.
 - **[[wiki/personalidades/francois-paris|François Pâris]]** (RE nov/1859) — diácono jansenista evocado a propósito dos convulsionários de Saint-Médard.
 
-Lidos em conjunto, os quatro casos mostram que fenômenos mediúnicos autênticos ocorrem **dentro do próprio universo católico**, argumento que Kardec usa, no caso do padre Dégenettes, contra a tese do *"demônio único agente"* defendida por bispos contemporâneos (Bispo de Langres, Bispo de Argel) e pela ortodoxia católica em geral. Se Maria d'Agreda, padre Dégenettes, François Pâris e Thomas Martin foram médiuns autênticos, então a Igreja Católica **historicamente reconheceu fenômenos mediúnicos** sem saber identificá-los, e a divisão *milagres santos / fenômenos demoníacos* não se sustenta.
+Lidos em conjunto, esses casos mostram fenômenos mediúnicos **dentro do próprio universo católico**, argumento que Kardec usa, no caso do padre Dégenettes, contra a tese do demônio como único agente defendida por bispos contemporâneos (Bispo de Langres, Bispo de Argel) e pela ortodoxia católica em geral. Do caso Maria d'Agreda, Kardec diz que ele "prova como tais fenômenos são perfeitamente aceitos pela religião" (RE, nov/1860). (Pâris, evocado, negou ter participado dos fenômenos ocorridos em seu túmulo.)
 
 ## Páginas relacionadas
 
 - [[wiki/conceitos/maravilhoso-e-sobrenatural]] — recusa da categoria *sobrenatural*; Thomas Martin é caso de fenômeno natural (mediunidade) inicialmente lido como milagroso.
-- [[wiki/conceitos/identidade-dos-espiritos]] — caso paradigmático de prova externa múltipla (previsão verificada, língua estrangeira, reconhecimento real).
-- [[wiki/conceitos/mediunidade]] — caso de mediunidade tripla (vidente, auditiva, escrevente).
+- [[wiki/conceitos/identidade-dos-espiritos]] — caso em que a manifestação tem provas externas, mas Kardec deixa em dúvida a identidade do Espírito.
+- [[wiki/conceitos/mediunidade]] — mediunidade vidente e escrevente em 1816, auditiva em 1821.
 - [[wiki/personalidades/maria-dagreda]] — paralelo estrutural na série de fenômenos católicos relidos pelo Espiritismo.
 - [[wiki/obras/revista-espirita-1866]] — texto integral da análise.
 
 ## Mensagens centrais transmitidas pelo Anjo Rafael
 
-> *"É para abater o orgulho, [...] de sua parte, você não deve orgulhar-se do que viu e ouviu, porque o orgulho desagrada soberanamente a Deus; pratique a virtude; assista aos ofícios que se fazem em sua paróquia aos domingos e nos feriados; evite os cabarés e as más companhias [...]"* — instrução moral repetida em diversas aparições.
+> *"É para abater o orgulho, [...] de sua parte, você não deve orgulhar-se do que viu e ouviu, porque o orgulho desagrada soberanamente a Deus; pratique a virtude; assista aos ofícios que se fazem em sua paróquia aos domingos e nos feriados; evite os cabarés e as más companhias [...]"* — instrução moral dada em 30 de janeiro de 1816.
 
-> *"Eu me sirvo de você para abater o orgulho e a incredulidade. Eles estão tentando descartar o problema, mas se você não realizar a sua tarefa ela será descoberta por outros caminhos."* — função pedagógica universal do caso, antecipando o trabalho de Kardec 50 anos depois.
+> *"Eu me sirvo de você para abater o orgulho e a incredulidade. Eles estão tentando descartar o problema, mas se você não realizar a sua tarefa ela será descoberta por outros caminhos."* — Kardec generaliza: "Esta missão é a de todos os médiuns destinados a provar, por fatos de todos os gêneros, a existência do mundo espiritual".
 
 ## Fontes
 
 - KARDEC, Allan. "O trabalhador Thomas Martin e Luís XVIII". *Revista Espírita*, ano 1866, dezembro. Disponível em [[raw/kardec/revista-espirita/1866/12-dezembro]].
-- Arquivos oficiais da polícia geral francesa (relatórios do cura de Gallardon, do bispo de Versalhes, do prefeito de Chartres, do ministro Descazes, do Dr. Pinel e do hospício de Charenton — todos consultados por Kardec).
+- *O passado e o futuro explicados pelos acontecimentos extraordinários ocorridos a Thomas Martin, trabalhador de Beauce*. Paris: Bricon, 1832 — obra que Kardec indica, em nota, como fonte dos detalhes e das provas.
 - KARDEC, Allan. *Revista Espírita*, julho de 1863 (refutação prévia da hipótese de efeitos ópticos como explicação universal das aparições, retomada em RE dez/1866).

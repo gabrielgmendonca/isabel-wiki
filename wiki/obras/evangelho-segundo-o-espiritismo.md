@@ -141,7 +141,7 @@ Parábola dos trabalhadores da última hora. "Os últimos serão os primeiros." 
 - **Conceito:** [[wiki/conceitos/parabola-dos-trabalhadores-da-ultima-hora]].
 
 ### Capítulo XXI — Haverá falsos cristos e falsos profetas
-A árvore e seus frutos. Missão dos profetas. Prodígios dos falsos profetas. "Não creiais em todos os Espíritos." Caracteres do verdadeiro profeta. Os falsos profetas da erraticidade (ESE, cap. XXI, itens 1–11).
+A árvore e seus frutos. Missão dos profetas. Prodígios dos falsos profetas. "Não creais em todos os Espíritos." Caracteres do verdadeiro profeta. Os falsos profetas da erraticidade (ESE, cap. XXI, itens 1–11).
 - **NT:** S. Lucas, 6:43–45; S. Mateus, 24:4–5, 11–13, 23–24; S. Marcos, 13:5–6, 21–22; S. João, 1ª Epístola, 4:1–3.
 
 ### Capítulo XXII — Não separareis o que Deus juntou
@@ -222,7 +222,7 @@ Preces gerais (Oração dominical, reuniões espíritas, para médiuns). Preces 
 - [[wiki/personalidades/santo-agostinho]] — instruções nos caps. III, V, XII, XIV e XXVII.
 - [[wiki/personalidades/erasto]] — discípulo de S. Paulo, instruções nos caps. I, XX e XXI.
 - [[wiki/personalidades/sao-luis]] — instruções em vários capítulos.
-- Espírito de Verdade — voz coletiva, instruções nos caps. VI, XX, XXI.
+- Espírito de Verdade — instruções nos caps. VI, XX, XXI.
 - Lázaro — instruções nos caps. XVII, XVIII.
 - Diversos Espíritos anônimos e nomeados ao longo da obra.
 

@@ -10,7 +10,7 @@ status: aberta
 
 ## Passagens em questão
 
-A formulação aparece em **2 Pedro 2:4** e tem paralelo literário direto em **Judas 6** — provável dependência comum de **1 Enoque 6–10** (texto judaico apocalíptico do II–I a.C., amplamente lido no judaísmo do I século):
+A formulação aparece em **2 Pedro 2:4** e tem paralelo literário direto em **Judas 6** — provável dependência comum de **1 Enoque 6–10** (texto judaico apocalíptico do III–II a.C., amplamente lido no judaísmo do I século):
 
 > "Porque, **se Deus não perdoou aos anjos que pecaram, mas, havendo-os lançado no inferno, os entregou às cadeias da escuridão, ficando reservados para o juízo**" (2 Pe 2:4).
 
@@ -113,7 +113,7 @@ Em chave histórica: a doutrina dos anjos caídos foi consolidada por **Agostinh
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). 2 Pedro 2:4; Judas 6, 14–15.
-- *1 Enoque* 6–10 (texto judaico apocalíptico do II–I a.C.; fonte literária comum a 2 Pe 2:4 e Jd 6, citado explicitamente em Jd 14–15). Edição em português: NOGUEIRA, P. A. S. *Hermenêutica do livro de Enoque*. Estudos de Religião, 2002.
+- *1 Enoque* 6–10 (texto judaico apocalíptico do III–II a.C.; fonte literária comum a 2 Pe 2:4 e Jd 6, citado explicitamente em Jd 14–15).
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. **Q. 115** (criação dos Espíritos simples e ignorantes); **q. 128–131** (anjos e demônios); q. 100–113 (escala espírita).
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte cap. IX ("Os demônios")**, itens 4–21 — refutação sistemática da doutrina dos anjos caídos; 1ª parte caps. VI–VII (penas temporárias e medicinais).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo" (refutação do dualismo metafísico).

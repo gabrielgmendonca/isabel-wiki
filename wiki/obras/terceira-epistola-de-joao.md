@@ -31,7 +31,7 @@ Passagens-chave aproveitadas pelo Espiritismo: **1:2** (bem da alma como medida 
 
 **Saudação e voto (1:1–4).** "Desejo que te vá bem em todas as coisas, e que tenhas saúde, **assim como bem vai a tua alma**" (1:2): a prosperidade da alma é a **régua** pela qual se mede toda outra prosperidade — exata inversão da hierarquia mundana, consonante com ESE cap. XVI (o necessário e o supérfluo) e cap. II (vida espiritual acima da material). O maior gozo do ancião é "ouvir que os meus filhos andam na verdade" (1:4): o critério pastoral não é número nem prestígio, é fidelidade moral.
 
-**A hospitalidade como cooperação (1:5–8).** Gaio "procede fielmente" para com "os irmãos, e para com os estranhos" (1:5). Os missionários saíram "pelo seu Nome saíram, nada tomando dos gentios" (1:7) — desinteresse material como sinal de autenticidade (eco de Mt 10:8; cf. o critério petrino e paulino contra a mercantilização do dom, [[wiki/obras/livro-dos-mediuns|LM]] cap. XXVIII). Por isso "**devemos receber, para que sejamos cooperadores da verdade**" (1:8): a caridade prática de quem acolhe **participa da obra** de quem prega. Convergência com a [[wiki/conceitos/leis-morais/lei-de-sociedade|Lei de Sociedade]] (auxílio mútuo como lei natural, LE q. 766–775) e com a caridade ativa de ESE cap. XIII.
+**A hospitalidade como cooperação (1:5–8).** Gaio "procede fielmente" para com "os irmãos, e para com os estranhos" (1:5). Os missionários "pelo seu Nome saíram, nada tomando dos gentios" (1:7) — desinteresse material como sinal de autenticidade (eco de Mt 10:8; cf. o critério petrino e paulino contra a mercantilização do dom, [[wiki/obras/livro-dos-mediuns|LM]] cap. XXVIII). Por isso "**devemos receber, para que sejamos cooperadores da verdade**" (1:8): a caridade prática de quem acolhe **participa da obra** de quem prega. Convergência com a [[wiki/conceitos/leis-morais/lei-de-sociedade|Lei de Sociedade]] (auxílio mútuo como lei natural, LE q. 766–775) e com a caridade ativa de ESE cap. XIII.
 
 **Diótrefes × Demétrio — os dois tipos morais (1:9–12).** O coração da carta:
 
@@ -66,7 +66,7 @@ Passagens-chave aproveitadas pelo Espiritismo: **1:2** (bem da alma como medida 
 ## Personalidades citadas
 
 - [[wiki/personalidades/joao-apostolo]] — autor; "o ancião"/"o presbítero" (1:1).
-- **Gaio** — destinatário; cristão hospitaleiro, "cooperador da verdade" (1:1–8); modelo da caridade prática que sustenta a obra.
+- **Gaio** — destinatário; cristão hospitaleiro, cooperador da verdade (1:1–8); modelo da caridade prática que sustenta a obra.
 - **Diótrefes** — líder local que "procura ter entre eles o primado" (1:9–10); tipo moral negativo do orgulho e do personalismo que tiraniza a comunidade.
 - **Demétrio** — "Todos dão testemunho de Demétrio, até a mesma verdade" (1:12); tipo moral positivo da conduta que se atesta pelos frutos.
 

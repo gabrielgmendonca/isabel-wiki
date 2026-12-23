@@ -34,7 +34,7 @@ Primeiro livro inteiramente de Humberto pela psicografia de Chico. É posterior 
 | após 1934 | Prefácio "De pé, os mortos!" em reedição do *Parnaso* | Texto curto, doutrinário |
 | **1937** | ***Crônicas de Além-Túmulo*** | **Primeiro livro inteiramente de Humberto-espírito; crônica jornalística espiritualizada** |
 | 1938 | *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo]]* | Histórico-providencial; longa duração |
-| 1941 | *Boa Nova* | Evangélico-pastoral; ruptura explícita com a fase "[[wiki/personalidades/humberto-de-campos|Conselheiro XX]]" |
+| 1941 | *Boa Nova* | Evangélico-pastoral; o prefácio avisa que "os meus temas não são os mesmos" |
 
 A obra ocupa o **interstício entre o prefácio ao *Parnaso* e o ciclo de 1938-41**: ainda preserva a voz do cronista da Academia Brasileira de Letras (humor irônico, referências eruditas, retórica de salão), mas já articula doutrina espírita madura — convocação dos desencarnados, reencarnação como pedagogia, primazia evangélica de Jesus. É a peça em que Humberto-espírito se **autoidentifica publicamente** ao médium e ao público leitor.
 
@@ -208,7 +208,7 @@ Personalidades históricas mencionadas:
 - [[wiki/personalidades/chico-xavier]] — médium; cap. 35 é endereçado nominalmente ao médium
 - [[wiki/obras/parnaso-de-alem-tumulo]] — apreciado pelo próprio Humberto ainda encarnado, em 1932 (cap. 35); reedição posterior traz o seu prefácio "De pé, os mortos!"
 - [[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho]] — obra seguinte (1938) que sistematiza a doutrina sobre Ismael/FEB já antecipada nas crônicas 18 e 33
-- [[wiki/obras/boa-nova]] — obra seguinte (1941); ruptura definitiva com o registro de salão e adesão ao registro evangélico-pastoral
+- [[wiki/obras/boa-nova]] — obra seguinte (1941); passagem ao registro evangélico-pastoral
 
 ## Fontes
 

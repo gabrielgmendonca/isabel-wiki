@@ -62,7 +62,7 @@ Chico sustenta que a civilização depende da presença de Jesus na vida de cada
 
 **Nas obras de Chico Xavier.** Em *Boa Nova*, Jesus responde ao sacerdote que zomba da sua empresa: "Esse Reino é a obra divina no coração dos homens!" (Humberto de Campos / Chico Xavier, *Boa Nova*, cap. 3, item 4). O Reino é interior, e é por isso que o centro está na pessoa e na vivência, não na forma exterior.
 
-**No Pentateuco.** Kardec resume: "Jesus não veio destruir a lei (...); veio cumpri-la" (ESE, cap. I, item 3), e a lei se resume em amar a Deus e ao próximo. A "regressão às selvas" é a lei de Deus não praticada; a leitura moral, não o dogma, é o que Chico põe em primeiro plano.
+**No Pentateuco.** Kardec resume: "Jesus não veio destruir a lei (...); veio cumpri-la" (ESE, cap. I, item 3), e a lei se resume em amar a Deus e ao próximo. A "regressão para as selvas" é a lei de Deus não praticada; a leitura moral, não o dogma, é o que Chico põe em primeiro plano.
 
 ### A despedida: o Natal nos três templos
 
@@ -114,7 +114,7 @@ Chico chama a Igreja Católica de "mãe de nossa civilização" e considera leg�
 
 **No Pentateuco.** O Espiritismo, "de acordo com o Evangelho, admitindo a salvação para todos, independente de qualquer crença, contanto que a lei de Deus seja observada", não diz *Fora do Espiritismo não há salvação* (ESE, cap. XV, item 9). A fala de Chico aplica esse princípio.
 
-### "Toda religião boa é um caminho santo"
+### Toda religião boa é um caminho santo
 
 **Pergunta** (Entrevistador, *Pinga-Fogo II*, 2:05:48): Pode-se dizer, ecumenicamente, que a religião boa é a que melhora o homem?
 

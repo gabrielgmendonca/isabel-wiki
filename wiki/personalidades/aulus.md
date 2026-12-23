@@ -21,7 +21,7 @@ Biografia espiritual relatada no cap. 1: interessou-se pelas experimentações m
 Conduz André Luiz e Hilário em curso de 30 capítulos por duas reuniões espíritas — núcleo íntimo dirigido por Raul Silva (com Clementino como mentor) e grande sessão pública conduzida por Gabriel com a médium Ambrosina. Princípios pedagógicos:
 
 - **Mente como fundamento** (cap. 1, recolhendo a aula do Instrutor Albério) — "a mente permanece na base de todos os fenômenos mediúnicos". Mediunidade só por si nada vale: "não existe aperfeiçoamento mediúnico sem acrisolamento da individualidade".
-- **Observação antes de juízo** — usa o psicoscópio (cap. 2) para auscultar moralmente cada caso antes de comentá-lo.
+- **Observação antes de juízo** — apresenta o psicoscópio e o emprega no exame inicial da equipe mediúnica (cap. 2); nos demais casos, convida os discípulos a observar antes de explicar.
 - **Tipologia rigorosa** — distingue possessão (cap. 9), sonambulismo torturado (cap. 10), fascinação (cap. 23) e mandato mediúnico (cap. 16) sem reduzir uma à outra.
 - **Ensino pela cena difícil** — submete os discípulos a casos extremos (epilepsia essencial, licantropia hipnótica, suicidas, dementes) para que extraiam a lição da reciprocidade do passado.
 - **Recusa de denúncia e perseguição** — "Encarrega-se a vida de colocar-nos no lugar que nos compete" (cap. 2).

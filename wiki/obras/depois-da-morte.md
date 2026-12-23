@@ -14,7 +14,7 @@ status: ativo
 
 - **Autor:** [[wiki/personalidades/leon-denis]] (1846–1927)
 - **Título original:** *Après la Mort*
-- **Primeira edição francesa:** 1890
+- **Primeira edição francesa:** 1890 (o catálogo resumido das obras de Denis em `raw/` dá 1889)
 - **Edição utilizada:** 10ª edição em português, tradução FEB (Federação Espírita Brasileira), Rio de Janeiro, 1977
 - **Digitalização:** L. Neilmoris, 2008
 - **Nível:** 3 — Complementar aprovado

@@ -57,7 +57,7 @@ O texto é **anterior a *[[wiki/obras/boa-nova|Boa Nova]]*** (1941) e funciona c
 
 Tema recorrente, independente da escola literária, embora não universal: cerca de metade dos 55 capítulos nomeia Jesus como referência redentora; outros falam só de Deus, e alguns tratam da dor, da morte e da sobrevivência sem nomear nenhum dos dois. Abel Gomes (cap. 1) fixa o eixo: *"Mas vós tendes Jesus em cada dia. / Trabalhemos na dor ou na alegria, / Na conquista de luz da Vida Eterna."* Alberto de Oliveira (cap. 3): *"E no escuro bulcão só Jesus persevera, / Como a luz imortal do amor que nunca morre."* Valado Rosas (cap. 55), fechando a obra: *"Feliz quem pode na dor terrestre / Seguir o Mestre com sua cruz."*
 
-A monotonia temática (apontada por críticos parnasianos como objeção à autenticidade) é resposta ela própria à doutrina: a vida no Além converge naturalmente para Jesus como [[wiki/personalidades/jesus|Diretor angélico do orbe]] (cf. [[wiki/obras/o-consolador]], q. 282), não há contradição em que vozes diversas falem do mesmo centro.
+A monotonia temática (apontada por críticos parnasianos como objeção à autenticidade) é resposta ela própria à doutrina: a vida no Além converge naturalmente para Jesus como [[wiki/personalidades/jesus|Diretor angélico do orbe]] (cf. [[wiki/obras/o-consolador]], q. 283), não há contradição em que vozes diversas falem do mesmo centro.
 
 ### Reencarnação como redenção pedagógica — o caso "Um Desconhecido" (cap. 54)
 
@@ -84,7 +84,7 @@ Peça didática: reencarnação como **inversão de papéis para reaprendizagem 
 - Reencarnação como pedagogia da inversão de papéis (caso "Um Desconhecido")
 - Dor como instrutora e prova voluntária
 - Convocação dos desencarnados ao auxílio dos vivos
-- O médium como instrumento operário, modesto, sem cultura literária prévia — refutação do "mercantilismo mediúnico"
+- O médium como instrumento operário, modesto, sem cultura literária prévia — refutação do mercantilismo mediúnico
 
 ## Conceitos tratados
 
@@ -109,7 +109,7 @@ Personalidades com página própria na wiki:
 
 ## Divergências
 
-**Nenhuma divergência estrutural com Kardec identificada.** Os três prefácios e os poemas dos 55 autores sustentam doutrina alinhada ao Pentateuco: sobrevivência consciente, continuidade da personalidade no Além, primazia de Jesus, reencarnação como pedagogia, dor como instrutora, [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] como condição da Terra. Linguagem poética eventual ("paraísos siderais", "um hino de amor / Dos Paganinis siderais", "ventura sem termos") é metafórica romântico-simbolista — não fixa doutrina sobre topografia espiritual e não conflita com a escala de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. III.
+**Nenhuma divergência estrutural com Kardec identificada.** Os três prefácios e os poemas dos 55 autores sustentam doutrina alinhada ao Pentateuco: sobrevivência consciente, continuidade da personalidade no Além, primazia de Jesus, reencarnação como pedagogia, dor como instrutora, [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] como condição da Terra. Linguagem poética eventual ("um hino de amor / Dos Paganinis siderais", "Nos espaços sem termos") é metafórica romântico-simbolista — não fixa doutrina sobre topografia espiritual e não conflita com a escala de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. III.
 
 ## Fontes
 

@@ -86,7 +86,7 @@ Bloco mais técnico da obra. Flammarion ataca a tese materialista de que pensame
 
 2. **A Personalidade Humana** (cap. III.2): o argumento da identidade pessoal através da renovação celular total. Se o cérebro troca todas as suas partículas constituintes ao longo dos anos, e a consciência conserva identidade contínua, então o "eu" não é a soma das partículas — é entidade distinta. Anticipo do que Léon Denis e mais tarde Bergson formalizarão. Epígrafe tomista: *"A alma conforma o corpo e nele se contém em ato e em potência."*
 
-3. **A Vontade do Homem** (cap. III.3): exemplos históricos — Bernard Palissy queimando a mobília para sustentar o forno da experiência cerâmica, mártires da convicção, gênios criadores — para mostrar que **força de vontade não se reduz a química alimentar** (resposta direta ao "ditirambo do fósforo" de Moleschott). A liberdade é constitutiva da pessoa, condição da moral.
+3. **A Vontade do Homem** (cap. III.3): exemplos históricos — Bernard Palissy queimando a mobília para sustentar o forno da experiência cerâmica, mártires da convicção, gênios criadores — para mostrar que **força de vontade não se reduz a química alimentar** (resposta direta ao "ditirambo" de Moleschott sobre o fósforo). A liberdade é constitutiva da pessoa, condição da moral.
 
 ### Parte IV — Destino dos Seres e das Coisas
 
@@ -102,7 +102,7 @@ Síntese. Flammarion recapitula as quatro partes anteriores e formula a tese ont
 
 > *"Nosso Deus da Natureza permanece inatacável, no seio mesmo da Natureza, força intrínseca e universal governando cada átomo, formando organismos e mundos, princípio e fim das criações que passam, luz incriada a brilhar no mundo invisível e para a qual, oscilantes, se dirigem as almas, como a agulha imantada, que não mais repousa enquanto não se encontra identificada com o plano do pólo magnético."* (Parte V)
 
-Conclui que os dois erros simétricos do tempo — ateísmo científico e superstição religiosa do "Deusinho antropomórfico" — caem juntos diante de uma visão que reconhece Deus *na* Natureza, sem confundir-se com ela.
+Conclui que os dois erros simétricos do tempo — ateísmo científico e superstição religiosa do "Deusinho" feito à imagem do homem — caem juntos diante de uma visão que reconhece Deus *na* Natureza, sem confundir-se com ela.
 
 O livro termina com uma **prosa lírica autobiográfica**: Flammarion contempla o pôr-do-sol no cabo Heve (Sainte-Adresse, Normandia), ajoelha-se ante o crepúsculo e dirige uma prece ao *"misterioso Incógnito"*. Antecipa o tom contemplativo dos finais de *Urânia* e *Estela*.
 

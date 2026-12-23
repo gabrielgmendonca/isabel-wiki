@@ -30,7 +30,7 @@ Sexto volume da *Revue Spirite*, redigido por [[wiki/personalidades/allan-kardec
 
 1863 é **ano de consolidação** entre dois marcos: a publicação de *O Livro dos Médiuns* (jan/1861, fechamento do segundo pilar do Pentateuco) e a publicação de *O Evangelho Segundo o Espiritismo* (abr/1864). Não há livro novo de Kardec nesse ano. A *Revista* funciona como **laboratório editorial do ESE** — artigos sobre prece, caridade, fé, Jesus como mestre moral, ressurreição vs. reencarnação, lei evangélica vs. lei mosaica preparam o material que entrará no Pentateuco no ano seguinte.
 
-A SPEE, no seu sexto ano de atividade, opera em regime estável: sessões gerais e particulares; admissão por carta com profissão de fé; correspondência com Lyon, Bordeaux e Argélia, entre outras. O volume documenta a **primeira ofensiva episcopal coordenada** em terra francesa — pastoral do Bispo de Argel (ago/1863), polêmicas com o Padre Marouzeau, com o Pe. Nampon, com sermões em Lyon, Argel, Tours. A leitura de Kardec é programática: *"a partir desse momento os ataques tomaram um caráter de violência inusitada. Foi dada a palavra de ordem: sermões furibundos, mandamentos, anátemas, excomunhões, perseguições individuais, livros, brochuras, artigos de jornais"* (RE dez/1863, "Período de luta"). Em "Aos leitores da Revista" (abr/1863), Kardec explica que "certas refutações de atualidade" o obrigaram a dar mais espaço aos artigos de fundo e promete restabelecer o equilíbrio.
+A SPEE, no seu sexto ano de atividade, opera em regime estável: sessões gerais e particulares; admissão por carta com profissão de fé; correspondência com Lyon, Bordeaux e Argélia, entre outras. O volume documenta a **primeira ofensiva episcopal coordenada** em terra francesa — pastoral do Bispo de Argel (ago/1863), polêmicas com o Padre Marouzeau e com o Pe. Nampon, que pregara contra o Espiritismo em Lyon. A leitura de Kardec é programática: *"a partir desse momento os ataques tomaram um caráter de violência inusitada. Foi dada a palavra de ordem: sermões furibundos, mandamentos, anátemas, excomunhões, perseguições individuais, livros, brochuras, artigos de jornais"* (RE dez/1863, "Período de luta"). Em "Aos leitores da Revista" (abr/1863), Kardec explica que "certas refutações de atualidade" o obrigaram a dar mais espaço aos artigos de fundo e promete restabelecer o equilíbrio.
 
 ## Marcos cronológicos
 
@@ -59,9 +59,9 @@ A peça doutrinária central de 1863 é o **ciclo de cinco artigos** sobre a epi
 
 **Tese de Kardec.** Em Morzine *"abateu-se, de momento, uma nuvem de Espíritos malfazejos"*. Não são "demônios" no sentido teológico — *"nós os chamamos apenas maus Espíritos e Espíritos inferiores, [...] o que [...] muito diferente pelas consequências, visto como a ideia ligada aos demônios é a de seres à parte, [...] enquanto eles não passam de almas de homens que foram maus na terra, mas que acabarão por se melhorarem um dia"*. Diferença decisiva entre **subjugação obsessional** e a categoria teológica de "possessão diabólica".
 
-**Tratamento.** Nem remédios nem exorcismos; **prece fervorosa coordenada + magnetização mental + força moral**. Caso modelo: a moça internada em manicômio curada por seis pessoas que oravam diariamente "durante alguns instantes" pedindo a Deus e aos bons Espíritos.
+**Tratamento.** Nem remédios nem exorcismos; **prece fervorosa coordenada + magnetização mental + força moral**. Caso modelo: a moça casada a contragosto, que perdera a razão e fora internada, curada por seis pessoas que oravam diariamente "durante alguns instantes" pedindo a Deus e aos bons Espíritos.
 
-Material que entra integralmente em [[wiki/obras/genese|Gênese]] cap. XIV (faits réputés surnaturels) e na metodologia de obsessão de [[wiki/obras/obras-postumas|OPE]]. Referência cruzada explícita no caso Senhorita Júlia (dez/1863).
+O tema volta, em outro texto, em [[wiki/obras/genese|Gênese]] cap. XIV e na metodologia de obsessão de [[wiki/obras/obras-postumas|OPE]]. Referência cruzada explícita no caso Senhorita Júlia (dez/1863).
 
 ### 2. "Período de luta" (dez/1863) — teoria das seis fases do Espiritismo
 
@@ -118,7 +118,7 @@ Kardec marca a data:
 
 > *"Essa data ficará marcada nos anais do Espiritismo, como a de 9 de outubro de 1861, dia para sempre memorável do auto de fé de Barcelona."* (RE, nov/1863)
 
-A resposta combina **argumento jurídico** (a proibição não atinge os não-católicos da diocese — judeus, protestantes, muçulmanos, materialistas, indiferentes), **argumento empírico** (sermões anteriores em Lyon decuplicaram o número de adeptos: em Lyon, "a partir do terceiro ano, contavam-se mais de trinta mil"), **argumento teológico** (se há na ordenação só "uma destas três coisas — charlatanismo, alucinação ou [...] intervenção diabólica", a hipótese da intervenção é fraqueza confessada da Igreja, que não consegue impedir o diabo) e **argumento profético** (comunicação de Espírito de 1861: o Espiritismo penetraria nos campos "pelos padres. [...] A princípio, involuntariamente. Mais tarde, voluntariamente").
+A resposta combina **argumento jurídico** (a proibição não atinge os não-católicos da diocese — judeus, protestantes, muçulmanos, materialistas, indiferentes), **argumento empírico** (os sermões em Lyon não impediram o crescimento: de algumas centenas de espíritas em 1860, "a partir do terceiro ano, contavam-se mais de trinta mil"), **argumento teológico** (se há na ordenação só "uma destas três coisas — charlatanismo, alucinação ou [...] intervenção diabólica", a hipótese da intervenção é fraqueza confessada da Igreja, que não consegue impedir o diabo) e **argumento profético** (comunicação de Espírito de 1861: o Espiritismo penetraria nos campos "pelos padres. [...] A princípio, involuntariamente. Mais tarde, voluntariamente").
 
 Em dez/1863, "O Espiritismo na Argélia" registra o desfecho: *"mais de vinte cartas nos foram mandadas da Argélia, todas confirmando os resultados previstos"* — isto é, multiplicação dos adeptos pelo eco da repressão.
 
@@ -164,11 +164,11 @@ Duas operações de **caridade-em-vida** documentadas nos fascículos:
 
 **Subscrição em favor dos operários de Rouen** (jan–abr/1863, 4 fascículos). A SPEE coordena, no escritório da *Revista*, subscrição em favor dos operários têxteis de Rouen vítimas da crise do algodão (consequência do bloqueio da Confederação durante a Guerra Civil Americana, 1861–1865). Listas publicadas; encerramento em abr/1863.
 
-**Retiro de Cempuis** (out/1863). O Sr. Prévost, membro da SPEE, inaugura em **19 de julho de 1863, dia de São Vicente de Paulo**, capela e retiro em Cempuis (Oise) destinados a idosos desvalidos e órfãos. Discurso de inauguração reproduzido na íntegra. *"Depois de ter sofrido o contragolpe das revoluções que lhe fizeram perdê-la, ele reedificou-a por sua coragem e perseverança. Hoje, que chegou à idade do repouso, [...] ele se contenta com o estritamente necessário."* Caso paradigmático que opõe a caridade **em vida** à caridade testamentária: *"ao contrário de muitos outros, não espera não precisar de mais nada para que seus irmãos em Jesus Cristo participem do seu supérfluo"*.
+**Retiro de Cempuis** (out/1863). O Sr. Prévost, membro da SPEE, inaugura em **19 de julho de 1863, dia de São Vicente de Paulo**, a capela do retiro de Cempuis (Oise). Discurso de inauguração reproduzido na íntegra. *"Depois de ter sofrido o contragolpe das revoluções que lhe fizeram perdê-la, ele reedificou-a por sua coragem e perseverança. Hoje, que chegou à idade do repouso, [...] ele se contenta com o estritamente necessário."* Caso paradigmático que opõe a caridade **em vida** à caridade testamentária: *"ao contrário de muitos outros, não espera não precisar de mais nada para que seus irmãos em Jesus Cristo participem do seu supérfluo"*.
 
 ### 12. "União da filosofia e do Espiritismo" (set + nov/1863) — articulação metafísica
 
-Série de dois artigos de **F. Herrenschneider** sobre a aliança entre Filosofia e Espiritismo. Tese central: o Espiritismo derruba três sistemas concorrentes — **materialismo** (alma como fenômeno material), **hegelianismo** (alma como momento da ideia absoluta), **espiritualismo eclético cousiniano** (alma como força sem extensão nem solidez) — opondo-lhes um fato único: *"a realidade substancial, viva e atual da alma não encarnada"*. Os "quatro princípios primordiais" do *eu* (substância, força, unidade pessoal, destino) são apresentados como inferíveis da consciência sem necessidade de revelação. Texto que articula o Espiritismo com a filosofia francesa pós-cousiniana e antecipa a **Filosofia Espírita** de [[wiki/personalidades/leon-denis|Léon Denis]] (geração seguinte).
+Série de dois artigos de **F. Herrenschneider** sobre a aliança entre Filosofia e Espiritismo. Tese central: o Espiritismo derruba três sistemas concorrentes — **materialismo** (alma como fenômeno material), **hegelianismo** (alma como momento da ideia absoluta), **espiritualismo eclético cousiniano** (alma como força sem extensão nem solidez) — opondo-lhes um fato único: *"a realidade substancial, viva e atual da alma não encarnada"*. Os quatro atributos do *eu* (substância, força, unidade pessoal, destino) são apresentados como inferíveis da consciência sem necessidade de revelação. Texto que articula o Espiritismo com a filosofia francesa pós-cousiniana e antecipa a **Filosofia Espírita** de [[wiki/personalidades/leon-denis|Léon Denis]] (geração seguinte).
 
 ## A SPEE em 1863 — operação polêmica madura
 
@@ -178,7 +178,7 @@ A Sociedade Parisiense em 1863 atravessa o **6º ano de atividade**. O regulamen
 - **Sessão de 23/01/1863** (médium Sr. Leymarie) — palestra familiar com Clara Rivier.
 - **Sessão de 14/08/1863** — comunicação "Instruções dos Espíritos" preparando os adeptos para a fase ofensiva.
 - **Sessão de 09/10/1863** — comunicação de François-Nicolas Madeleine sobre São Paulo, precursor do Espiritismo.
-- **Sessão de outono/1863** — análise do caso Senhorita Júlia.
+- **Sessões de 16/10 e 13/11/1863** — evocações de Fredegunda, no caso Senhorita Júlia (publicadas em jan/1864).
 
 O volume traz notícias de **Lyon, Bordeaux, Argélia** (numerosos relatos enviados após a pastoral do Bispo de Argel), **Sicília** (novo jornal espírita de Palermo, anunciado em jul/1863), **Marselha, Tours, Toulouse, Carcassonne, Saint-Jean d'Angély**. A *Revista* publica respostas a polêmicas com *Le Monde* (antigo *Univers Religieux*), *Revue Française* (favorável, via Flammarion).
 
@@ -196,7 +196,7 @@ O volume traz notícias de **Lyon, Bordeaux, Argélia** (numerosos relatos envia
 
 ## Conceitos tratados
 
-- **Aprofundados em 1863:** [[wiki/conceitos/obsessao]] (ciclo Morzine, 5 artigos; categoria "subjugação obsessional" estabilizada; metodologia de desobsessão por prece coordenada + magnetização mental + força moral) · **possessão verdadeira** (revisão pública, Senhorita Júlia, dez/1863) · [[wiki/conceitos/identidade-dos-espiritos]] (caso Sr. Sab\* + Félicia em Toulouse, jun/1863; Sr. Delanne + esposa viva em Lille, jan/1863) · [[wiki/conceitos/desprendimento-em-vida]] (Sr. Delanne, jan/1863).
+- **Aprofundados em 1863:** [[wiki/conceitos/obsessao]] (ciclo Morzine, 5 artigos; categoria "subjugação obsessional" estabilizada; metodologia de desobsessão por prece coordenada + magnetização mental + força moral) · **possessão verdadeira** (revisão pública, Senhorita Júlia, dez/1863) · [[wiki/conceitos/identidade-dos-espiritos]] (caso Sr. Sab\* + Félicia em Toulouse, jun/1863; Sr. Delanne, em Lille, e a esposa viva em Paris, jan/1863) · [[wiki/conceitos/desprendimento-em-vida]] (Sr. Delanne, jan/1863).
 - **Metodologia editorial e organizacional:** [[wiki/conceitos/organizacao-de-grupos-espiritas]] (artigo "Caráter filosófico da SPEE", jul/1863; "Falsos irmãos e amigos ineptos", mar/1863) · [[wiki/conceitos/discernimento-dos-espiritos]] (advertências contra publicações intempestivas, comunicações apócrifas e prescrições imperiosas).
 - **Ressurreição e reencarnação:** [[wiki/conceitos/perispirito]] (refutação da ressurreição da carne via I Cor 15 — *"corpo espiritual" = perispírito*; argumento químico em "Elias e João Batista") · [[wiki/conceitos/reencarnacao]] (refutação católica) · [[wiki/conceitos/ressurreicao-da-carne]] (negação por argumento escriturístico + químico).
 - **Lei mosaica e Evangelho:** **regra hermenêutica** lei divina permanente × lei civil disciplinar (artigo "Da proibição de evocar os mortos", out/1863) — matriz para toda a leitura espírita do Pentateuco bíblico.
@@ -216,7 +216,7 @@ O volume traz notícias de **Lyon, Bordeaux, Argélia** (numerosos relatos envia
 - **Sr. Prévost** — membro da SPEE; fundador do retiro de Cempuis (Oise); discurso de inauguração de 19/07/1863.
 - **Sr. Sab\*** — espírita de Bordeaux; caso de identificação do Espírito de Félicia em sessão com o Sr. Jaubert (Toulouse, 04/05/1863).
 - **Sr. Jaubert** — magistrado de Carcassonne, médium do Espírito Batedor (caso prolongado).
-- **Sr. Delanne** — colega da SPEE; evocação da esposa viva em Lille (jan/1863) — pai do futuro Gabriel Delanne.
+- **Sr. Delanne** — colega da SPEE; estando em Lille, evoca a esposa viva, que ficara em Paris (jan/1863) — pai do futuro Gabriel Delanne.
 - **Hermann Hobach** · **Paul Albert** — adeptos cujas cartas de admissão à SPEE são publicadas em jul/1863 como modelos.
 - **Dr. Chaigneau** — membro honorário da SPEE; presidente da Sociedade Espírita de Saint-Jean d'Angély; transmite casos para o ciclo Morzine.
 - **Sr. Leymarie** — médium da SPEE; sessão sobre Clara Rivier (23/01/1863).

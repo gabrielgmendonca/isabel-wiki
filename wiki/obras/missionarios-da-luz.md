@@ -57,7 +57,7 @@ A obra se desdobra em prefácio ("Ante os tempos novos") e 20 capítulos. André
 - **Segismundo** — Espírito reencarnante; antes da volta à carne, dirige obra de socorro nas cercanias da colônia. Seu débito antigo com Adelino é a chave da reencarnação.
 - **Herculano** — orientador permanente de Segismundo até os 7 anos da nova existência.
 - **Cesarina e Volpíni** — caso de fracasso (cap. 15): leviandade da gestante leva ao aborto inevitável; Volpíni é desligado prematuramente e recolhido.
-- **Otávia** — médium do grupo, intermediária na incorporação de Dionísio (cap. 16) e na doutrinação de Marinho (cap. 17). Pobreza material, esposo difícil ("Leonardo, canteiro espinhoso").
+- **Otávia** — médium do grupo, intermediária na incorporação de Dionísio (cap. 16) e na doutrinação de Marinho (cap. 17). Pobreza material, esposo difícil (Leonardo, "canteiro espinhoso").
 - **Marinho** — sacerdote desencarnado, orgulhoso, doutrinado por meio de Necésio (intérprete) e do reencontro com a mãe.
 
 ### Anatomia mediúnica e a epífise (caps. 1–2)
@@ -70,7 +70,7 @@ A formulação antecede em 14 anos o tratamento sistemático em *Evolução em D
 
 ### Vampirismo psíquico (caps. 3–5)
 
-Alexandre amplia a percepção de André para que veja, no corpo dos candidatos a médium, **larvas psíquicas** geradas pelas paixões inferiores: corpúsculos negros móveis junto às glândulas genitais (cap. 3), vapores etílicos infiltrando o sistema nervoso (cap. 4), parasitos voracíssimos no aparelho digestivo de uma glutã (cap. 4). Não são bactérias do dicionário médico — são **bacilos psíquicos**, "produzidos pela sede febril de prazeres inferiores", cultivados pela própria vítima e nutridos pelo contato com entidades grosseiras que a visitam à maneira de imperceptíveis vampiros.
+Alexandre amplia a percepção de André para que veja, no corpo dos candidatos a médium, **larvas psíquicas** geradas pelas paixões inferiores: corpúsculos negros móveis junto às glândulas genitais (cap. 3), vapores etílicos infiltrando o sistema nervoso (cap. 3), parasitos voracíssimos no aparelho digestivo de uma glutã (cap. 3). Não são bactérias do dicionário médico — são **bacilos psíquicos**, "produzidos pela sede febril de prazeres inferiores", cultivados pela própria vítima e nutridos pelo contato com entidades grosseiras que a visitam à maneira de imperceptíveis vampiros.
 
 Ao fim da reunião, no cap. 5, três entidades inferiores se grudam ao trio que sai (mãe, filho rapaz, irmã jovem). Fronte do filho se obscurece visivelmente; ele se queixa de "tentações descabidas" sem saber a causa. Apenas a irmã, ainda livre de débitos graves, consegue refletir os pensamentos de Alexandre e responder com lucidez ao irmão. *Missionários da Luz* é, portanto, a **primeira sistematização chicoxaveriana do vampirismo espiritual** — antecede *Evolução em Dois Mundos* (1959, parte I, caps. 14–15) na formulação do conceito. Ver [[wiki/conceitos/vampirismo-espiritual]].
 
@@ -145,7 +145,7 @@ Caso **Cesarina–Volpíni**: a gestante, dois abortos prévios, recusa o consel
 
 ### Obsessão (cap. 18)
 
-Cinco obsidiados na sessão dedicada — "uma jovem reage", outros quatro são atendidos "para socorro, evitando agravo nas provas necessárias". Casos:
+Cinco obsidiados na sessão dedicada — "apenas uma jovem revela possibilidades de melhoras não rápidas"; os demais comparecem "simplesmente para socorro, evitando agravo nas provas necessárias". Casos:
 
 - Senhora jovem em **possessão completa**: o obsessor lhe ocupa "o organismo desde o crânio até os pés", e ela grita "Salvem-me do demônio!" sem perceber que o tratamento opera. Não há cura imediata.
 - Dois irmãos em estado de **idiotia obsidiada** — perseguidos por entidade feminina (vítima sexual de outra encarnação).
@@ -159,7 +159,7 @@ A regra que Alexandre formula: "Apenas o doente convertido voluntariamente em m�
 **Anacleto** dirige seis técnicos em auxílio magnético, envoltos em túnicas alvas. Atendem encarnados (e suas comitivas desencarnadas) em sequência. Mostra a André três casos:
 
 1. Senhora com "tenuíssima nuvem negra" sobre a válvula mitral — gerada por atrito conjugal matinal. Passe longitudinal alivia.
-2. Cavalheiro maduro com fígado profundamente alterado por luta interior contra o orgulho. "A vontade firme de acertar é a sua âncora de salvação."
+2. Cavalheiro idoso com fígado profundamente alterado por luta interior contra o orgulho. "A vontade firme de acertar é a sua âncora de salvação."
 3. Gestante anêmica e desnutrida — recebe passes e infusão de "substância luminosa" no sangue uterino para nutrir o feto.
 
 A regra culminante aparece num quarto caso, num "rebelde amigo" com graves perturbações no fígado e no baço:
@@ -179,16 +179,16 @@ O último capítulo, que termina com a prece de despedida de Alexandre, traz a a
 ## Temas centrais
 
 - **Mediunidade como expressão do Espírito imortal** (cap. 9) — não da carne; subordinada ao Cristo como porta. Manifesto operacional citável que sintetiza Kardec (LM, 2ª parte) na linguagem chicoxaveriana.
-- **Vampirismo psíquico** (caps. 3–5) — primeira sistematização chicoxaveriana, antecede *Evolução em Dois Mundos* (1959). Larvas psíquicas como "bacilos da paixão"; vampirismo dos animais (alimentação carnívora) como contrapartida humana do parasitismo desencarnado.
+- **Vampirismo psíquico** (caps. 3–5) — primeira sistematização chicoxaveriana, antecede *Evolução em Dois Mundos* (1959). Larvas psíquicas: "bacilos psíquicos da tortura sexual"; vampirismo dos animais (alimentação carnívora) como contrapartida humana do parasitismo desencarnado.
 - **Oração como antídoto operacional** (cap. 6) — caso Cecília: a esposa que ora protege o lar mesmo durante o sono físico, pelo "acréscimo de misericórdia". Não substitui o esforço próprio.
 - **A prova escolhida como remédio** (cap. 12) — no Planejamento de Reencarnações, limitações físicas são pedidas contra tendências conhecidas (a perna de Silvério contra a vaidade, a "fealdade corpórea" contra a sedução) ou aceitas como forma atenuada de resgate (a úlcera do antigo homicida). Ilustra LE q. 258–266.
 - **Anatomia da reencarnação** (caps. 13–14) — engenharia fluídica detalhada: mapas cromossômicos, redução perispiritual, fecundação assistida, "geografia dos genes", consolidação aos 7 anos. Aprofunda LE q. 344–345 sem contradizê-la.
 - **Sexo como qualidade positiva/passiva cósmica** (cap. 13) — desloca o conceito do plano fisiológico ao princípio universal de "união de qualidades". Articula-se com Lei de Reprodução de Kardec (LE q. 686–701).
 - **Doutrina da reconciliação prévia à fecundação** (cap. 13) — antes do ato físico, é necessária a reconciliação espiritual entre os Espíritos envolvidos, sob pena de o pensamento envenenado destruir a "substância da hereditariedade, intoxicando a cromatina dentro da própria bolsa seminal".
-- **Limite da assistência espiritual: regra dos 10 socorros** (cap. 19) — dez passes magnéticos plenos para o "rebelde caprichoso"; depois disso, a libertação cabe ao paciente. Aplicação prática da lei de causa e efeito ao trabalho de cura.
+- **Limite da assistência espiritual: regra dos 10 socorros** (cap. 19) — dez passes magnéticos plenos para o enfermo que persiste no erro; depois disso, a libertação cabe ao paciente. Aplicação prática da lei de causa e efeito ao trabalho de cura.
 - **Possessão como capitulação voluntária** (cap. 18) — diferencia possessa (que não reage) da obsidiada que coopera. Refina o quadro de Kardec (LM, 2ª parte, cap. XXIII).
-- **Sono físico como porta vulnerável** (cap. 8) — desprendimento noturno expõe o aprendiz tanto a aulas espirituais quanto a sítios de prazer inferior. A "boa preparação espiritual" decide o destino dos minutos de sono.
-- **Recusa da idolatria do mestre** (cap. 20) — Alexandre se ausenta deliberadamente para que os aprendizes experimentem o que aprenderam. Princípio coerente com a "ausência educadora" pedagógica.
+- **Sono físico como porta vulnerável** (cap. 8) — desprendimento noturno expõe o aprendiz tanto a aulas espirituais quanto a sítios de prazer inferior. A preparação espiritual decide o destino dos minutos de sono.
+- **Recusa da idolatria do mestre** (cap. 20) — Alexandre se ausenta deliberadamente para que os aprendizes experimentem o que aprenderam. A ausência tem função educadora.
 
 ## Conceitos tratados
 

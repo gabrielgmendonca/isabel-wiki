@@ -55,7 +55,7 @@ O Instrutor Albério abre o curso fixando o princípio que organiza o livro: "**
 
 ### O psicoscópio (cap. 2)
 
-Áulus apresenta o **psicoscópio** — aparelho fluídico que ausculta a alma, com radiações análogas aos raios gama. "Destina-se à auscultação da alma, com o poder de definir-lhe as vibrações e com capacidade para efetuar diversas observações em torno da matéria". Ferramenta narrativa que organiza todo o livro: cada caso é primeiro lido pelo psicoscópio, depois interpretado moralmente. Ver [[wiki/conceitos/psicoscopio]].
+Áulus apresenta o **psicoscópio** — aparelho fluídico que ausculta a alma, com radiações análogas aos raios gama. "Destina-se à auscultação da alma, com o poder de definir-lhe as vibrações e com capacidade para efetuar diversas observações em torno da matéria". O aparelho serve à observação inicial da equipe de médiuns; nos casos seguintes, a análise fica a cargo das explicações de Áulus. Ver [[wiki/conceitos/psicoscopio]].
 
 ### Equipagem mediúnica (cap. 3)
 

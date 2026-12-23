@@ -14,7 +14,7 @@ status: ativo
 
 - **Autor:** [[wiki/personalidades/leon-denis]] (1846–1927)
 - **Título original:** *Le problème de l'être et de la destinée*
-- **Primeira edição francesa:** 1908 (após o Congresso de Liège de 1905)
+- **Primeira edição francesa:** 1908 (o catálogo resumido das obras de Denis em `raw/` dá 1905)
 - **Edição utilizada:** 1922 — revista e ampliada pelo autor; última publicada durante sua encarnação
 - **Tradução:** Homero Dias de Carvalho
 - **Editora:** CELD (Centro Espírita Léon Denis), Rio de Janeiro, 2011

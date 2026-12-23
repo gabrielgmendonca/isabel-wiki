@@ -58,8 +58,8 @@ Sobre o caso de Java:
 ## Doutrinas tocadas pela evocação
 
 - **Persistência de inclinações entre encarnações** — o gosto pelas viagens da existência marinheira "refletiu-se" na existência seguinte (LE q. 218, a, "os conhecimentos adquiridos em cada existência não mais se perdem").
-- **Escolha de gênero como prova / atalho** — Pfeiffer escolheu o sexo feminino, em parte, para tentar atenuar o gosto pelas viagens, sem sucesso. Caso pontual em que a Doutrina trata da dimensão antropológica do gênero como instrumento de prova.
-- **Transporte de objetos por Espíritos** — Espíritos de baixa elevação podem **transportar** pedras (mais fácil) em vez de **aglomerar** matéria do elemento universal (modificação fluídica completa, como na pneumatografia).
+- **Escolha de gênero como prova / atalho** — Pfeiffer diz ter escolhido o sexo feminino para se subtrair ao gosto pelas viagens, sem sucesso. Caso pontual em que a Doutrina trata da dimensão antropológica do gênero como instrumento de prova.
+- **Transporte de objetos por Espíritos** — segundo o Espírito, as pedras "eram transportadas", por ser mais fácil trazê-las do que aglomerá-las; o *siri*, ao contrário, foi feito por eles.
 
 ## Páginas relacionadas
 
@@ -70,6 +70,6 @@ Sobre o caso de Java:
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, dez/1859, "Palestras familiares de além-túmulo — Sra. Ida Pfeiffer, Célebre viajante" e "Doutrina da reencarnação entre os Hindus". Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
+- KARDEC, Allan. *Revista Espírita*, dez/1859, "Palestras familiares de além-túmulo — Sra. Ida Pfeiffer, Célebre viajante" e "Doutrina da reencarnação entre os Hindus". Edição local: [[raw/kardec/revista-espirita/1859/12-dezembro|raw/kardec/revista-espirita/1859/]].
 - PFEIFFER, Ida. *Segunda Viagem ao Redor do Mundo*. 1856 (citada em RE, dez/1859, p. 345 da edição francesa).
 - KARDEC, Allan. *Revue de Paris*, 1º de setembro de 1856, e *Dictionnaire des Contemporains* de Vapereau (referências citadas por Kardec na biografia introdutória).

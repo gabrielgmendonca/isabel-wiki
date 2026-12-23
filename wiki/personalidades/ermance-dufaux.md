@@ -16,7 +16,7 @@ status: ativo
 
 ## Papel
 
-Médium psicógrafa precoce — depois também médium falante — escolhida por Kardec para um gênero raro entre os primeiros médiuns: **trabalhos biográficos de fôlego ditados por Espíritos historicamente identificados**. Não foi o caso de respostas avulsas, mas de obras inteiras, encadeadas, com detalhes "pouco ou nada conhecidos sobre a vida da heroína" (RE, jan/1858, "História de Joana d'Arc ditada por ela própria à senhorita Ermance Dufaux"). Kardec assinala explicitamente o critério de não-suficiência da hipótese reducionista: aos catorze anos, com instrução escolar comum, ela não teria como conhecer "documentos íntimos, dificilmente encontradiços nos arquivos da época" (idem).
+Médium psicógrafa precoce — depois também médium falante — conhecida na *Revista* por um gênero particular: **trabalhos biográficos de fôlego ditados por Espíritos historicamente identificados**. Não foi o caso de respostas avulsas, mas de obras inteiras, encadeadas, com detalhes "pouco ou nada conhecidos sobre a vida da heroína" (RE, jan/1858, "História de Joana d'Arc ditada por ela própria à senhorita Ermance Dufaux"). Kardec assinala explicitamente o critério de não-suficiência da hipótese reducionista: aos catorze anos, com instrução escolar comum, ela não teria como conhecer "documentos íntimos, dificilmente encontradiços nos arquivos da época" (idem).
 
 A trajetória mediúnica é descrita com nuance clínica por Kardec:
 
@@ -35,9 +35,8 @@ Dissertações morais ditadas por [[wiki/personalidades/sao-luis]] à Srta. Dufa
 - **A avareza** (RE, fev/1858 — comunicação datada de 6/1/1858)
 - **O orgulho** (RE, mai/1858)
 - **A preguiça** (RE, jun/1858)
-- **A inveja** (RE, jul/1858)
 
-Outras dissertações por São Luís através dela:
+Dissertações por São Luís sem médium nomeado na *Revista*:
 
 - **A fatalidade e os pressentimentos** (RE, mar/1858)
 - **Problemas morais — Perguntas dirigidas a São Luís** (RE, mai/1858)
@@ -56,11 +55,11 @@ Sobre a história de Luís XI (em resposta a quem atribuísse o trabalho à mem�
 
 - [[wiki/obras/revista-espirita-1858]] — médium central deste volume.
 - [[wiki/personalidades/allan-kardec]]
-- [[wiki/personalidades/sao-luis]] — orientador habitual; quatro dissertações morais por seu intermédio.
+- [[wiki/personalidades/sao-luis]] — orientador habitual; três dissertações morais por seu intermédio.
 - [[wiki/personalidades/joana-darc]] · [[wiki/personalidades/luis-xi]]
 
 ## Fontes
 
-- Kardec, Allan. *Revista Espírita*, jan/1858 ("História de Joana d'Arc ditada por ela própria à senhorita Ermance Dufaux"); fev, mai, jun, jul/1858 (dissertações morais); mar, mai, jun/1858 (Confissões de Luís XI).
+- Kardec, Allan. *Revista Espírita*, jan/1858 ("História de Joana d'Arc ditada por ela própria à senhorita Ermance Dufaux"); fev, mai, jun/1858 (dissertações morais); mar, mai, jun/1858 (Confissões de Luís XI).
 - Edição local: [[raw/kardec/revista-espirita/1858/01-janeiro|raw/kardec/revista-espirita/1858/]].
 - DUFAUX, Ermance (méd.). *Histoire de Jeanne d'Arc dictée par elle-même*. Paris: Dentu, Palais-Royal, 1858.

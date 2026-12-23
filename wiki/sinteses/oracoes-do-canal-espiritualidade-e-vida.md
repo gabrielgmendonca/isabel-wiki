@@ -38,7 +38,7 @@ Agrupadas por autor espiritual. A primeira entrada — *Vem Estudar Com a Gente*
 
 #### [[wiki/personalidades/andre-luiz|André Luiz]] / Chico Xavier
 
-- **Sem Desânimo** — metáfora do tráfego: a alma "parada no acostamento" vira peso morto; saída do desânimo passa por escolha deliberada de serviço. [[raw/palestras/espiritualidade-e-vida/oracao-para-vencer-o-desanimo-deus-ainda-tem-trabalho-para-voce-sem-desanimo-andre-luiz]].
+- **Sem Desânimo** — metáfora do tráfego: a alma parada no acostamento vira peso morto; saída do desânimo passa por escolha deliberada de serviço. [[raw/palestras/espiritualidade-e-vida/oracao-para-vencer-o-desanimo-deus-ainda-tem-trabalho-para-voce-sem-desanimo-andre-luiz]].
 
 #### [[wiki/personalidades/meimei|Meimei]] / Chico Xavier
 

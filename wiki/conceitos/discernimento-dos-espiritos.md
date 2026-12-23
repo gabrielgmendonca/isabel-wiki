@@ -27,7 +27,7 @@ Em **janeiro de 1862**, na *Revista Espírita*, Kardec publica dois artigos arti
 
 ### Manifesto de abril de 1864 — texto canônico citado em A Gênese
 
-Em **abril de 1864**, na *Revista Espírita*, Kardec publica o artigo **"Autoridade da doutrina espírita; controle universal do ensino dos Espíritos"** — desenvolvimento sistemático da tese de jan/1862. **Kardec mesmo o cita explicitamente em [[wiki/obras/genese|*A Gênese*]] cap. I, item 54** como matriz direta. Texto-canônico do critério:
+Em **abril de 1864**, na *Revista Espírita*, Kardec publica o artigo **"Autoridade da doutrina espírita; controle universal do ensino dos Espíritos"** — desenvolvimento sistemático da tese de jan/1862. **Kardec mesmo o cita explicitamente em [[wiki/obras/genese|*A Gênese*]] cap. I**, em nota ao item 54. Texto-canônico do critério:
 
 > *"A única séria garantia está na concordância que existe entre as revelações espontâneas feitas por intermédio de grande número de médiuns estranhos uns aos outros e em diversas regiões. [...] Compreende-se que aqui não se trata de comunicações relativas a interesses secundários, mas do que se liga aos princípios mesmos da doutrina. Prova a experiência que quando um princípio novo deve ter a sua solução, é ensinado **espontaneamente** em diversos pontos ao mesmo tempo e de maneira idêntica, senão na forma, ao menos no fundo. Se, pois, a um Espírito agrada formular um sistema excêntrico, baseado em suas próprias ideias e fora da verdade, podemos estar certos de que o sistema ficará **circunscrito** e cairá ante a unanimidade das instruções dadas por toda parte."* (Kardec, RE abr/1864)
 

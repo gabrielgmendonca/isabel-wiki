@@ -13,20 +13,20 @@ status: ativo
 - **Nome:** Nicolas-Toussaint Charlet (1792–1845)
 - **Origem:** Paris, França.
 - **Vida:** Pintor, desenhista, gravador e litógrafo. Aluno de Antoine-Jean Gros. Famoso pela representação heroica e popular da epopeia napoleônica nas suas litografias militares ("croquis lithographiques")
-- **Obra:** mais de 1.100 litografias e centenas de desenhos. Tema dominante: o soldado raso da Grande Armée, o povo francês comum, e a figura do animal na vida cotidiana e militar.
+- **Obra:** mais de 1.100 litografias e centenas de desenhos. Tema dominante: o soldado raso da Grande Armée, e o povo francês comum.
 - **Morte:** 1845, Paris
 
 ## Papel
 
-Espírito autor de **nove dissertações sobre os animais**, recebidas em sessões da Sociedade Parisiense de Estudos Espíritas no primeiro semestre de 1860 e publicadas em [[wiki/obras/revista-espirita-1860]] (jul/1860, "Dos animais"). É a primeira tentativa sistemática, na codificação, de tratar a **alma dos animais** — sua inteligência, seu senso moral em germe, seu progresso dentro do reino animal, sua relação com o homem.
+Espírito autor de **nove dissertações sobre os animais**, recebidas em sessões da Sociedade Parisiense de Estudos Espíritas no primeiro semestre de 1860 e publicadas em [[wiki/obras/revista-espirita-1860]] (jul/1860, "Dos animais"). Tratam da **alma dos animais**, tema já presente em *O Livro dos Espíritos* (q. 592–610) — sua inteligência, seu senso moral em germe, seu progresso dentro do reino animal, sua relação com o homem.
 
-Charlet aborda o tema em registro literário-narrativo (não acadêmico), coerente com sua identidade terrena: linguagem plástica, exemplos populares, uso recorrente do animal próximo (cão, cavalo, jumento). A escolha do tema também é coerente — Charlet, em vida, havia notabilizado-se pelo retrato sensível dos animais na arte militar e popular francesa.
+Charlet aborda o tema em registro literário-narrativo (não acadêmico), coerente com sua identidade terrena: linguagem plástica, exemplos populares, uso recorrente do animal próximo (cão, cavalo, jumento).
 
 A função doutrinária é dupla:
 
 1. **Material-fonte para a doutrina espírita da alma dos animais.** Tese central de Charlet: *"Tudo o que vive, pensa, logo, não se pode viver sem pensar"* (referindo-se à vida animal, não à vegetal); o animal tem instintos morais em germe; sente gratidão e arrependimento; progride dentro de seu reino; em mundos superiores como Júpiter, os animais são *"de tal modo superiores que a mais rigorosa ordem lhes é dada pela palavra"*.
 
-2. **Exemplo de exame crítico das comunicações.** Kardec acompanha as dissertações com o **"Exame crítico das dissertações de Charlet sobre animais"** (RE, jul/1860) — submetendo o teor das comunicações ao crivo da razão e dos fatos, mesmo quando o teor é elogiável. No mesmo fascículo, em outro artigo ("A frenologia e a fisiognomia"), Kardec afirma que entre o animal e o homem há "uma solução de continuidade" e que "nenhum homem é a encarnação do espírito de um animal". Ver [[wiki/conceitos/alma-dos-animais]].
+2. **Exemplo de exame crítico das comunicações.** Kardec acompanha as dissertações com o **"Exame crítico das dissertações de Charlet sobre animais"** (RE, jul/1860) — submetendo o teor das comunicações ao crivo da razão e dos fatos, e achando nelas "uma mistura de ideias justas, profundas e com o cunho do observador, ao lado de outras evidentemente falsas e fundadas mais na imaginação do que na realidade". O próprio Charlet admite ter errado no § IX. No mesmo fascículo, em outro artigo ("A frenologia e a fisiognomia"), Kardec afirma que entre o animal e o homem há "uma solução de continuidade" e que "nenhum homem é a encarnação do espírito de um animal". Ver [[wiki/conceitos/alma-dos-animais]].
 
 ## Citações relevantes
 
@@ -77,4 +77,4 @@ A obra terrena de Charlet (litografias militares e populares) não foi tratada d
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, jul/1860, "Dos animais" (nove dissertações de Charlet) e "Exame crítico (Das dissertações de Charlet sobre animais)". Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- KARDEC, Allan. *Revista Espírita*, jul/1860, "Dos animais" (nove dissertações de Charlet) e "Exame crítico (Das dissertações de Charlet sobre animais)". Edição local: [[raw/kardec/revista-espirita/1860/07-julho|raw/kardec/revista-espirita/1860/]].

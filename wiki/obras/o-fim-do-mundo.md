@@ -87,7 +87,7 @@ Eixo central da obra. Diferentemente de *Urânia* (Spero individual reencarnado 
 
 > *"Júpiter recebeu a herança da Terra. Nosso mundo completou sua tarefa, não mais haverá gerações neste ambiente... Adeus!"* (Parte II, cap. VI — fala da mãe de Eva "ressurgida")
 
-A formulação é consistente com a doutrina de Kardec, ainda que Flammarion a leve a uma escala literária extrema: (LE q. 173) sustenta que o Espírito pode viver muitas vezes no mesmo globo ou passar a um mundo superior; (LE q. 222) ensina que os mundos diferem pelo grau de adiantamento físico e moral; (ESE cap. III) articula a escala canônica dos cinco tipos de mundos habitados — ver [[wiki/conceitos/pluralidade-dos-mundos-habitados]]. Júpiter na narrativa funciona como mundo destinatário sucessor — sem que Flammarion articule explicitamente a escala de Kardec, a posição doutrinária é coerente.
+A formulação é consistente com a doutrina de Kardec, ainda que Flammarion a leve a uma escala literária extrema: (LE q. 173) sustenta que o Espírito pode viver muitas vezes no mesmo globo ou passar a um mundo superior; (LE q. 181–188) ensina que os mundos diferem pelo grau de adiantamento físico e moral; (ESE cap. III) articula a escala canônica dos cinco tipos de mundos habitados — ver [[wiki/conceitos/pluralidade-dos-mundos-habitados]]. Júpiter na narrativa funciona como mundo destinatário sucessor — sem que Flammarion articule explicitamente a escala de Kardec, a posição doutrinária é coerente.
 
 ### 2. Aparição de Khéops — núcleo doutrinário (Parte II, cap. VII)
 
@@ -139,7 +139,7 @@ Convergência integral com (LE q. 776–800, Lei do Progresso) e com a moldura k
 
 A obra é também a mais **socialmente satírica** dos três romances-ensaio. Quatro frentes principais:
 
-- **Imprensa mercantilista** (Parte I, cap. II) — *"a imprensa periódica de todo o mundo, sem exceção, transformara-se de há muito em mero agente de mercantilismo. [...] Por isso e para isso, maquinavam falsas notícias [...] minavam a todo o instante a segurança do Espaço, mascaravam a verdade, atribuíam aos sábios falsos conceitos, caluniavam atrevidamente, semeavam escândalos, mentiam, arrazoavam assassínios e ladroeiras"*. A reviravolta narrativa do "papa esmagado" (cap. VII) é a personificação desta crítica.
+- **Imprensa mercantilista** (Parte I, cap. I) — *"a imprensa periódica de todo o mundo, sem exceção, transformara-se de há muito em mero agente de mercantilismo. [...] Por isso e para isso, maquinavam falsas notícias [...] minavam a todo o instante a segurança do Espaço, mascaravam a verdade, atribuíam aos sábios falsos conceitos, caluniavam atrevidamente, semeavam escândalos, mentiam, arrazoavam assassínios e ladroeiras"*. A reviravolta narrativa do "papa esmagado" (cap. VII) é a personificação desta crítica.
 - **Capitalismo financeiro** (Parte I, cap. III e cap. VII) — figura recorrente do "judeu americano, príncipe das finanças, diretor do periódico *Século XXV*" que opera arbitragem na Bolsa antes, durante e depois do cataclismo. **Personagem que veicula estereótipo antissemita típico do séc. XIX** (a equivalência judeu/finança como construção literária) — ver "Divergências" abaixo.
 - **Militarismo** (Parte II, cap. I) — passagem extensa sobre como a guerra foi abolida na Europa pela liga feminina internacional que se recusou a casar com militares. A análise é doutrinariamente convergente com a posição de Kardec da paz universal como decorrência natural da elevação moral (cf. ESE cap. XII; LE q. 743, sobre o fim da guerra quando os homens praticarem a lei de Deus).
 - **Funcionalismo burocrático** (Parte II, cap. I) — *"praga do funcionalismo burocrático, que [...] ameaçava as nações de esgotamento"* — abolido após a revolução internacional-anarquista de 1950. Crítica econômica de tom liberal-cooperativista, não doutrina espírita stricto sensu.
@@ -187,7 +187,7 @@ Personalidades **históricas tangenciais** (não geram página): Khéops (faraó
 ## Páginas relacionadas
 
 - [[wiki/personalidades/camille-flammarion]]
-- [[wiki/obras/como-acabara-o-mundo]] — coletânea ensaística (~1891–1893) cujo ensaio 1 prefigura textualmente a Parte I deste romance.
+- [[wiki/obras/como-acabara-o-mundo]] — coletânea ensaística (sem data na fonte) cujo ensaio 1 coincide em boa parte com a Parte I deste romance.
 - [[wiki/obras/urania]] — primeira obra do arco romance-ensaio (1889), escala cósmica.
 - [[wiki/obras/estela]] — terceira obra do arco (1897), escala individual-casal.
 - [[wiki/conceitos/pluralidade-dos-mundos-habitados]]

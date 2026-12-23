@@ -64,7 +64,11 @@ Sobre a doença que o reteve:
 > *"— Qual a doença que vos retém em casa?  
 > — A gota.  
 > — Há um remédio para a gota? Se o conheceis, poderíeis indicá-lo, pois prestaríeis um grande serviço.  
-> — Poderia, mas não o farei. O remédio seria pior que o mal."* (RE, jan/1860)
+> — Poderia, mas não o farei. O remédio seria pior que o mal.<br>
+> — Pior ou não, poderíeis indicá-lo, com a condição de não fazer uso dele?<br>
+> — Há diversos, entre os quais o cólquico."* (RE, jan/1860)
+
+Kardec anota que, desperto, o Conde reconheceu jamais ter ouvido falar no emprego dessa planta contra a gota.
 
 ## Obras associadas
 

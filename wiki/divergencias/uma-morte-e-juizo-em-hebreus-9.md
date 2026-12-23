@@ -35,7 +35,7 @@ A reencarnação é afirmada pelo **próprio Jesus**, segundo a leitura espírit
 
 1. **Jesus a Nicodemos** — "Na verdade, na verdade te digo que aquele que não nascer de novo, não pode ver o reino de Deus" (Jo 3:3). Kardec comenta em ESE cap. IV, itens 5–9: a expressão "nascer de novo" é, literalmente, referência à reencarnação como condição do progresso espiritual que dá acesso ao "reino de Deus".
 
-2. **Elias retornado em João Batista** — "E, se quereis dar crédito, é este o Elias que havia de vir" (Mt 11:14); "Eu vos declaro que Elias já veio, e eles não o conheceram [...]. Então entenderam os discípulos que lhes falara de João Batista" (Mt 17:12–13). Kardec: "Pois que João Batista fora Elias, houve reencarnação do Espírito ou da alma de Elias no corpo de João Batista" (LE, q. 222; cf. ESE, cap. IV).
+2. **Elias retornado em João Batista** — "E, se quereis dar crédito, é este o Elias que havia de vir" (Mt 11:14); "Mas digo-vos que Elias já veio, e não o conheceram [...]. Então entenderam os discípulos que lhes falara de João o Batista" (Mt 17:12–13). Kardec: "Pois que João Batista fora Elias, houve reencarnação do Espírito ou da alma de Elias no corpo de João Batista" (LE, q. 222; cf. ESE, cap. IV).
 
 O "juízo" após a morte existe — mas não é tribunal cosmogônico final que encerre a trajetória do Espírito. É a **retomada de consciência**, no estado errante, do balanço moral da existência recém-encerrada, que alimenta a escolha das provas futuras:
 

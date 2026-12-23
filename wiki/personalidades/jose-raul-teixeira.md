@@ -22,11 +22,11 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=469243&avancada=true&tf
 
 ## Papel
 
-Um dos oradores espíritas de maior projeção internacional na atualidade e médium psicógrafo do Espírito **Camilo**. A série *Vida e Valores* (3 volumes) é psicografia atribuída a Camilo, voltada à aplicação prática da Doutrina à conduta e à educação moral.
+Orador espírita de projeção internacional e médium psicógrafo do Espírito **Camilo**. A série *Vida e Valores* (3 volumes; autoria espiritual não confirmada) é voltada à aplicação prática da Doutrina à conduta e à educação moral.
 
 ## Obras associadas
 
-Catálogo da FEB Editora (loja, scrape em 2026-05-15) — psicografias do Espírito **Camilo / José Raul Teixeira** (autor espiritual a confirmar por obra na ingestão). Sem página própria em `wiki/obras/`:
+Catálogo da FEB Editora (loja, scrape em 2026-05-15) — obras de José Raul Teixeira (se há autor espiritual, confirmar por obra na ingestão). Sem página própria em `wiki/obras/`:
 
 - *Vida e valores* — [FEB](https://www.febeditora.com.br/vida-e-valores)
 - *Vida e valores — vol. 2* — [FEB](https://www.febeditora.com.br/vida-e-valores---volume-ii)

@@ -60,7 +60,7 @@ O capítulo encerra com o mandato direto a Timóteo — "Este mandamento te dou,
 > [!warning] Divergência com Kardec — silêncio e sujeição da mulher
 > 1 Tm 2:11–15 é uma das três passagens-chave do quadro paulino de subordinação feminina (junto com 1 Co 14:34–35 e Ef 5:22–24). A leitura espírita **recusa**:
 >
-> 1. **A proibição de a mulher ensinar e exercer autoridade** — direito apostólico fundacional desde Pentecostes ("as filhas profetizarão", At 2:17); a Codificação contou com médiuns mulheres (Ermance Dufaux, Ruth Japhet) e, depois dela, a literatura espírita teve Yvonne Pereira.
+> 1. **A proibição de a mulher ensinar e exercer autoridade** — direito apostólico fundacional desde Pentecostes ("vossas filhas profetizarão", At 2:17); a Codificação contou com médiuns mulheres (Ermance Dufaux, Ruth Japhet) e, depois dela, a literatura espírita teve Yvonne Pereira.
 > 2. **A fundamentação na ordem da criação** — LE q. 200–203 e q. 817–822 ([[wiki/conceitos/leis-morais/lei-de-igualdade|Lei de Igualdade]]) afirmam que os Espíritos não têm sexo intrínseco; o sexo é traço da encarnação, não da hierarquia ontológica. Adão/Eva é alegoria pedagógica, não fundamento jurídico de subordinação (ver [[wiki/obras/genese|Gênese]] cap. XII sobre a alegoria de Adão e Eva).
 > 3. **A salvação "dando à luz filhos"** (2:15) — a salvação espírita é progresso moral individual, não cumprimento de papel social fixado pelo sexo.
 >
@@ -110,7 +110,7 @@ Ver [[wiki/biblia/1-timoteo/4]].
 *5:22 — "A ninguém imponhas precipitadamente as mãos, nem participes dos pecados alheios; conserva-te a ti mesmo puro."* Versículo crucial para a doutrina espírita do passe. Lido à luz de Kardec:
 
 - **"Imposição precipitada" é transmissão fluídica sem discernimento** sobre o estado moral do receptor — o passe sobre quem está em estado obsessivo intenso, sobre quem se nega a colaborar no próprio progresso, ou sobre quem o pediria por curiosidade superficial pode **comunicar afinidades fluídicas indesejadas ao passista** (LM cap. XIV; Gênese cap. XIV sobre como os fluidos se contagiam).
-- **"Nem participes dos pecados alheios"** — formulação compacta da **contaminação fluídica recíproca** que André Luiz desenvolve longamente em *Mecanismos da Mediunidade*: o médium ou passista que não se mantém em estado de pureza moral fica vulnerável à contraminação dos planos inferiores afins ao paciente.
+- **"Nem participes dos pecados alheios"** — aplicado ao passe, lembra a "higiene espiritual" que André Luiz pede ao médium passista, da qual "resultará o reflexo benfazejo naqueles que se proponha socorrer" (André Luiz / Chico Xavier e Waldo Vieira, *Mecanismos da Mediunidade*, cap. 22).
 - **"Conserva-te a ti mesmo puro"** — não é purismo ascético (que o cap. 4 acabou de denunciar), é **higiene moral cotidiana** como condição operacional do serviço. Princípio assimilado por toda a literatura espírita sobre mediunidade saudável.
 
 A frase "não bebas mais água só, mas usa de um pouco de vinho, por causa do teu estômago e das tuas freqüentes enfermidades" (5:23) — conselho pessoal e médico, sem peso doutrinário — é citada como evidência de que a Pastoral é correspondência genuína, e não tratado teológico póstumo.
@@ -245,5 +245,5 @@ Status de ambas: tratamento concluído por referência.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. I (não vim destruir a lei), itens 9–11; cap. V (bem-aventurados os afligidos), item 20; cap. X (misericórdia); cap. XI (amar o próximo); cap. XII (amai os inimigos); cap. XIV (honrai a vosso pai e a vossa mãe); cap. XV (fora da caridade não há salvação); **cap. XVI (Não se pode servir a Deus e a mamon)**, esp. itens 7–14; cap. XVII (sede perfeitos), esp. itens 4 e 7; cap. XXIII (estranha moral); cap. XXVII (pedi e obtereis), itens 9–10; cap. XXVIII (prece pelos inimigos).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. I (ciência como aliada do Espiritismo); cap. XII (gênese mosaica; alegoria de Adão e Eva); cap. XIV (fluidos e ação fluídica); cap. XV (os milagres do Evangelho).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Caracteres da revelação espírita" (Espiritismo como ciência de observação).
-- André Luiz / Chico Xavier. *Mecanismos da Mediunidade*. FEB. Contágio fluídico recíproco entre passista e paciente; condição moral do exercício mediúnico.
+- André Luiz / Chico Xavier. *Mecanismos da Mediunidade*. FEB, 1960. Cap. 22 (higiene espiritual do médium passista). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - André Luiz / Chico Xavier. *Obreiros da Vida Eterna*. FEB, 1946. Cap. 3 — Asclépios aplica 1 Tm 6:11 ("foge destas coisas, e segue a justiça, a piedade, a fé, o amor, a paciência, a mansidão") como prescrição moral ao Irmão Raimundo, do grupo socorrista de assistência aos loucos. Edição: [[raw/mediuns/chico-xavier/andre-luiz/obreiros-da-vida-eterna]].

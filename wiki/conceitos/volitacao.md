@@ -45,7 +45,7 @@ Auxiliar imprescindível da volitação: "**os habitantes mais elevados da colô
 
 ### Os encarnados que volitam (cap. 33)
 
-Há também o caso reverso: encarnados em "missão redentora" que abandonam temporariamente o veículo corpóreo e transitam pelos planos espirituais como "Espíritos extraordinariamente espiritualizados", identificáveis pelos "filamentos e fios" que pendem dos membros e da cabeça — sinal do vínculo com o corpo deixado na Terra. É volitação por [[wiki/conceitos/emancipacao-da-alma|emancipação da alma]] (LE, q. 400–419), não por desencarnação.
+Há também o caso reverso: encarnados em "missão redentora" que abandonam temporariamente o veículo corpóreo e transitam pelos planos espirituais como "criaturas extraordinariamente espiritualizadas", identificáveis pelos "filamentos e fios" que pendem dos membros e da cabeça — sinal do vínculo com o corpo deixado na Terra. É volitação por [[wiki/conceitos/emancipacao-da-alma|emancipação da alma]] (LE, q. 400–419), não por desencarnação.
 
 ### Limites e densidade da matéria
 

@@ -18,7 +18,7 @@ Conceito desenvolvido por André Luiz em *Nos Domínios da Mediunidade* (1955), 
 
 ## Sinais visíveis
 
-No psicoscópio, Ambrosina aparece com **pequeno funil de luz** sobre a cabeça — "aparelho magnético ultra-sensível com que a médium vive em constante contato com o responsável pela obra espiritual que por ela se realiza". Entre médium e mentor estende-se "extensa faixa elástica de luz azulínea", canal exclusivo do enlace.
+Ambrosina aparece com **pequeno funil de luz** sobre a cabeça — "aparelho magnético ultra-sensível com que a médium vive em constante contato com o responsável pela obra espiritual que por ela se realiza". Entre médium e mentor estende-se "extensa faixa elástica de luz azulínea", canal exclusivo do enlace.
 
 A aura do médium com mandato é estável: "por mais que projeções de substância sombria a buscassem, através das requisições dos sofredores que a ela se dirigiam, conservava a própria aura sempre lúcida".
 
@@ -28,7 +28,7 @@ Não por desejo do médium, mas por **convergência de mérito moral, planejamen
 
 1. **Programa pré-encarnatório** — "Gabriel e Ambrosina planejaram a experiência atual, muito antes que ela se envolvesse nos densos fluidos da vida física" (cap. 16).
 2. **Crédito moral acumulado** — pelo "tempo de atividade na Causa do Bem e pelos sacrifícios a que se consagrou" (cap. 16). Ambrosina, por amor ao ideal, "atravessou a mocidade trabalhando, sem a consolação do casamento".
-3. **Liberdade de cancelamento** — "Os orientadores da Espiritualidade procuram companheiros, não escravos. (...) [Ambrosina] poderia desejar imprimir novo rumo ao seu idealismo de mulher, embora adiando realizações sem as quais não se erguerá livremente do mundo" (cap. 16).
+3. **Liberdade de cancelamento** — Ambrosina "poderia desejar imprimir novo rumo ao seu idealismo de mulher, embora adiando realizações sem as quais não se erguerá livremente do mundo. Os orientadores da Espiritualidade procuram companheiros, não escravos" (cap. 16).
 
 ## O mandato não é santificação
 
@@ -72,7 +72,7 @@ O conceito não é estranho à codificação. No [[wiki/obras/livro-dos-mediuns|
 - [[wiki/conceitos/mediunidade]] — moldura geral
 - [[wiki/conceitos/educacao-mediunica]] — disciplina indispensável
 - [[wiki/conceitos/perfeicao-moral]] — meta que o mandato não dispensa
-- [[wiki/conceitos/livre-arbitrio]] — base do "podem cancelar"
+- [[wiki/conceitos/livre-arbitrio]] — base da possibilidade de o tarefeiro cair
 - [[wiki/obras/livro-dos-mediuns]] — referência de Kardec
 - [[wiki/obras/nos-dominios-da-mediunidade]] — obra de origem do conceito explícito
 

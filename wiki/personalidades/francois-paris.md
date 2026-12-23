@@ -38,7 +38,7 @@ A função doutrinária é tripla:
 
 1. **Releitura magnética + espírita de fenômeno pré-espírita célebre** — Kardec aplica ao caso a hipótese do **sonambulismo acordado mútuo** (os crisíacos magnetizando-se uns aos outros inadvertidamente) acrescida da intervenção de Espíritos de baixa elevação atraídos pela exaltação coletiva.
 2. **Recusa da hagiografia jansenista** — o próprio diácono nega ter participado dos fenômenos. *"Pensais que eu tenha sido consultado? Escolheram o meu túmulo calculadamente. Minhas opiniões religiosas, em primeiro lugar, e o pouco de bem que eu tinha procurado fazer foram explorados."*
-3. **Limite do "milagre"** — o caso é tratado em coerência com "Os milagres" (out/1859) e "Observações a propósito do vocábulo milagre" (nov/1859): nenhum dos fenômenos exige derrogação de leis naturais. Tudo se explica por mediunidade coletiva mal conduzida.
+3. **Limite do "milagre"** — o caso é tratado em coerência com "Os milagres" (out/1859) e "Observações a propósito do vocábulo milagre" (nov/1859): nenhum dos fenômenos exige derrogação de leis naturais. As causas apontadas são a intriga, o magnetismo e a participação de Espíritos pouco elevados (nov/1859); em dez/1859, São Vicente de Paulo acrescenta que "um grande papel foi representado pelo charlatanismo".
 
 ## Citações relevantes
 
@@ -87,7 +87,7 @@ Os comentários bíblicos do diácono Pâris (sobre Romanos, Gálatas e Hebreus)
 - [[wiki/obras/revista-espirita-1859]] — fascículos de novembro e dezembro.
 - [[wiki/obras/revista-espirita-1860]] — sessão de 01/06/1860 com retratação da "grande Françoise".
 - [[wiki/conceitos/manifestacoes-espiritas]] — releitura espírita do caso.
-- [[wiki/conceitos/mediunidade]] — conceito de "sonambulismo acordado mútuo" aplicado.
+- [[wiki/conceitos/mediunidade]] — conceito de "sonambulismo acordado" provocado pela influência recíproca, aplicado.
 - [[wiki/conceitos/escala-espirita]] — Espíritos de natureza pouco elevada como agentes do fenômeno.
 
 ## Fontes

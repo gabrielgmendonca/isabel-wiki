@@ -41,7 +41,7 @@ Os ovóides são **instrumentos passivos de hipnotizadores perversos**, que os d
 
 > "A vampirização era incessante. As energias usuais do corpo pareciam transportadas às 'formas ovóides', que se alimentavam delas, automaticamente, num movimento indefinível de sucção." (*Libertação*, cap. 9)
 
-A ligação se faz pela medula alongada: o sistema nervoso central da vítima é capturado, com ulcerações na epiderme torácica, controle da pressão arterial e alucinações por bloqueio dos nervos óticos. É **obsessão coletiva** (LM, 2ª parte, cap. XXIII, item 240 — subjugação) com tecnologia psíquica refinada.
+A ligação se faz pela medula alongada: o sistema nervoso central da vítima é capturado, com ulcerações na epiderme torácica, controle da pressão arterial e alucinações por bloqueio dos nervos óticos. É obsessão exercida por um grupo, com tecnologia psíquica refinada; pelo efeito, corresponde à subjugação corporal de Kardec (LM, 2ª parte, cap. XXIII, item 240).
 
 ## Desdobramentos
 

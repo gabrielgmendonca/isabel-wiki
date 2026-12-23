@@ -38,7 +38,7 @@ Em **janeiro de 1862**, na *Revista Espírita*, Kardec publica o artigo doutrin�
 
 **5. Mateus 24:34 reinterpretado.** *"Não passará esta geração sem que todas estas coisas aconteçam"* — não a geração biológica do tempo do Cristo, mas a geração dos Espíritos que percorreram seus períodos de reencarnação na Terra e estão prestes a deixá-la. Tese da [[wiki/conceitos/transicao-planetaria|transição planetária]] articulada com [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]].
 
-Material integralmente reaproveitado em *A Gênese*, cap. XI, itens 38–44 (1868) — seis anos depois.
+Material reaproveitado em parte em *A Gênese*, cap. XI, itens 38–44 (1868) — seis anos depois.
 
 ### Anterioridade da presença humana
 

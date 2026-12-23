@@ -26,7 +26,7 @@ Tito é o **cooperador enviado às situações difíceis**. Em [[wiki/obras/segu
 
 - **Inquietação por Tito (2 Co 2:13)** — Paulo, sem encontrá-lo em Trôade, não tem sossego no espírito e parte para a Macedônia à sua procura: medida da confiança e do afeto.
 - **Consolação trazida por Tito (2 Co 7:6–7, 13–15)** — "Deus, que consola os abatidos, nos consolou com a vinda de Tito" (7:6). Tito retorna de Corinto com boas notícias da comunidade reconciliada; seu próprio espírito "foi recreado por vós todos" (7:13). Função **consoladora**, paralela à que Paulo atribui a Timóteo em 1 Ts 3:2.
-- **Organizador da coleta para os santos (2 Co 8:6, 16–24)** — Tito conduz e completa a coleta inter-comunitária para os pobres de Jerusalém, descrito como "companheiro e cooperador" de Paulo (8:23), movido por "diligente cuidado" (8:16–17). É a **caridade prática organizada** — os quatro princípios da coleta autêntica tratados na página de 2 Coríntios.
+- **Organizador da coleta para os santos (2 Co 8:6, 16–24)** — Tito conduz e completa a coleta inter-comunitária para os pobres de Jerusalém, descrito como "companheiro e cooperador" de Paulo (8:23), movido por "solicitude" (8:16–17). É a **caridade prática organizada** — os quatro princípios da coleta autêntica tratados na página de 2 Coríntios.
 
 ### Organizador das comunidades de Creta (Epístola a Tito)
 

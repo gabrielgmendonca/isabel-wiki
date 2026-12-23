@@ -83,7 +83,7 @@ Atos só descreve Estêvão pregando uma vez — o discurso longo perante o Sin�
 
 > "Moisés foi a porta, Cristo é a chave. […] A Lei é humana; o Evangelho é divino. Moisés é o condutor; Cristo o Salvador. Os profetas foram mordomos fiéis; Jesus, porém, é o Senhor da Vinha. Com a Lei, éramos servos, com o Evangelho somos filhos livres de um Pai amoroso e justo!…"
 
-A formulação anuncia a leitura paulina de Romanos/Gálatas (Gl 3:24, *"A lei nos serviu de aio para nos conduzir a Cristo"*) em chave de **continuidade-em-cumprimento**, não de ruptura. Convergente com 2 Co 3:6 (*"a letra mata, mas o espírito vivifica"*) — frase que o próprio Emmanuel evoca no prefácio para situar sua obra. Saulo interrompe a prédica com o desafio retórico *"Quem era esse Cristo? Não foi um simples carpinteiro?"*, e Estêvão devolve sem alterar a serenidade: *"Ainda bem que o Messias fora carpinteiro: porque, nesse caso, a Humanidade já não ficaria sem abrigo."*
+A formulação anuncia a leitura paulina de Romanos/Gálatas (Gl 3:24, *"A lei nos serviu de aio para nos conduzir a Cristo"*) em chave de **continuidade-em-cumprimento**, não de ruptura. Convergente com 2 Co 3:6 (*"a letra mata e o espírito vivifica"*) — frase que o próprio Emmanuel evoca no prefácio para situar sua obra. Saulo interrompe a prédica com o desafio retórico *"Quem era esse Cristo? Não foi um simples carpinteiro?"*, e Estêvão devolve sem alterar a serenidade: *"Ainda bem que o Messias fora carpinteiro: porque, nesse caso, a Humanidade já não ficaria sem abrigo."*
 
 ### Fenomenologia mediúnica na morte de Estêvão (1ª parte, cap. 8)
 
@@ -103,7 +103,7 @@ O arco final do romance preenche o **silêncio narrativo entre At 28:30-31** (*"
 
 A defesa abala Nero, que concede liberdade provisória para *"parecer magnânimo e sagaz"* — mas combina de imediato com Tigelinus, Prefeito dos Pretorianos, mantê-lo em custódia oculta e fazê-lo desaparecer na primeira oportunidade. Paulo é decapitado junto aos cemitérios da Via Ápia, em execução sumária de madrugada, sem novo julgamento; seu último diálogo é com o algoz hesitante: *"Não sou digno de lástima. Tende antes compaixão de vós mesmo, porquanto morro cumprindo deveres sagrados, em função de vida eterna; enquanto que vós ainda não podeis fugir às obrigações grosseiras da vida transitória."* Lembra o perdão das ofensas e o amor aos inimigos (ESE, caps. X e XII). O elenco de cooperadores no cativeiro final — **Lucas, Timóteo, Demas, Crescêncio, Lino, Cláudia** — é nominalmente lucaniano-paulino: a maioria figura em 2 Tm 4:9-21 (*Só Lucas está comigo. Toma a Marcos… Demas me desamparou… Crescente foi para Galácia… te saúda Lino, e Cláudia, e todos os irmãos*).
 
-### Recepção pós-morte e fechamento — *"verdugos e mártires reunidos no meu reino"*
+### Recepção pós-morte e fechamento — *"que os verdugos e os mártires se reúnam, para sempre, no meu reino"*
 
 Decapitado, Paulo desperta perto das catacumbas da Via Ápia, **cego no plano espiritual** — paralelo deliberado da cegueira de Damasco — e é tocado por Ananias, agora desencarnado, que repete o gesto trinta anos depois: *"um dia Jesus mandou que te restituísse a visão, para que pudesses conhecer o caminho áspero dos seus discípulos e hoje, Paulo, concedeu-me a dita de abrir-te os olhos para a contemplação da vida eterna."* Junta-se Gamaliel, os mártires da véspera no circo e uma assembleia luminosa. Paulo, indagado do primeiro desejo, escolhe rever Jerusalém — e a caravana espiritual percorre as cidades onde fundara igrejas (Arícia, Pouzzoles, Malta, Corinto, Atenas, Tessalônica, Filipes, Neápolis, Trôade, Éfeso, Panfília, Cilícia) até o cimo do Calvário, onde se desenha *"na tela do Infinito"* o quadro final: *"O Mestre estava no centro, conservando Estevam à direita e Abigail ao lado do coração."* A frase final do Mestre sintetiza a tese doutrinária:
 
@@ -116,7 +116,7 @@ Síntese narrativa da [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de 
 - **Lei de causa e efeito convertida em lei de amor pela intercessão e pelo trabalho útil** — Saulo paga em décadas de apostolado a culpa pela morte de Estêvão; o Cristo recebe verdugo e vítima no mesmo Reino.
 - **Cooperação encarnados-desencarnados como motor da conversão** — oração de Estêvão pelo algoz na hora do martírio + intercessão póstuma de Abigail. Anuncia o que Kardec sistematizará em ESE cap. XXVII (a eficácia da prece).
 - **Mediunidade visual e ação fluídica na hora extrema** — Estêvão vê "os céus abertos" (At 7:55-56) como vidência espiritual ampliada; Saulo é curado da cegueira por imposição de mãos de Ananias (At 9:18, "escamas") — ambas leituras coerentes com Gênese cap. XIV e LM 2ª parte cap. XIV (médiuns videntes; médiuns curadores).
-- **Hermenêutica espírita Lei→Evangelho** — *"Moisés foi a porta, Cristo é a chave"* (sermão de Estêvão, 1ª parte cap. 5) anuncia a leitura paulina de Gl 3:24 e converge com 2 Co 3:6 (*"a letra mata, mas o espírito vivifica"*, evocado em ESE, cap. X, item 13).
+- **Hermenêutica espírita Lei→Evangelho** — *"Moisés foi a porta, Cristo é a chave"* (sermão de Estêvão, 1ª parte cap. 5) anuncia a leitura paulina de Gl 3:24 e converge com 2 Co 3:6 (*"a letra mata e o espírito vivifica"*, evocado em ESE, cap. X, item 13).
 - **Conversão como exame de consciência forçado pela perda** — Saulo não converte por iluminação súbita: a estrada de Damasco fecha um trabalho psicológico iniciado meses antes pelo trauma duplo da lapidação de Estêvão e da morte de Abigail. Modelo da [[wiki/conceitos/livre-arbitrio|liberdade]] que escolhe responder ao apelo divino quando este chega.
 - **O trabalho humilde como escola do apóstolo** — o exílio no oásis de Dan e os anos de tapeceiro em Tarso (2ª parte, caps. 2-3) fazem do ofício manual condição da maturação espiritual, e não acidente biográfico (cf. At 18:3).
 - **Prestação de contas pós-morte em discurso público** — defesa de Paulo perante Nero como modelo de coragem cívica coerente com o exame de consciência de LE q. 919a.
@@ -150,7 +150,7 @@ A pregação na igreja humilde é elaboração de Emmanuel sobre o substrato de 
 |--------------------------|-------------|
 | *"A Lei é humana; o Evangelho é divino. […] Com a Lei, éramos servos, com o Evangelho somos filhos livres"* | Gl 3:24 (*"a lei nos serviu de aio para nos conduzir a Cristo"*); Rm 8:14-17 |
 | *"Cristo nos libertou para sempre"* e o duplo mandamento que "confirma Moisés" | Mt 22:37-40; Jo 13:34; Gl 5:1 |
-| *"a letra mata, mas o espírito vivifica"* (evocado por Emmanuel no prefácio) | 2 Co 3:6 |
+| *"a letra mata e o espírito vivifica"* (evocado por Emmanuel no prefácio) | 2 Co 3:6 |
 | Carpinteiro como abrigo da humanidade (resposta a Saulo) | Mc 6:3; Mt 13:55 |
 
 ### Martírio de Estêvão (1ª parte, cap. 8) — oração pelo algoz
@@ -162,7 +162,7 @@ A oração final de Estêvão na lapidação é o eco mais explícito de **Lc 23
 | *"Senhor, não lhe imputes este pecado!…"* (oração final do mártir pelo algoz) | At 7:60 (*"Senhor, não lhes imputes este pecado"* — Almeida; Estêvão histórico na mesma cena); Lc 23:34 (*"Pai, perdoa-lhes, porque não sabem o que fazem"* — Jesus na cruz) |
 | *"Eis que vejo os céus abertos e o Cristo ressuscitado na grandeza de Deus!…"* | At 7:55-56 |
 
-A variação "lhe" (singular) no romance vs. "lhes" (plural) em Almeida é deliberada: Emmanuel singulariza Saulo como destinatário direto da intercessão, tornando narrativamente visível o que a leitura espírita afirma como mecanismo — a oração do mártir pelo algoz como assistência espiritual concreta. Para a fenomenologia mediúnica adjacente da cena (assistência fluídica, emancipação da alma), ver seção "Fenomenologia mediúnica na morte de Estêvão" acima.
+A variação "lhe" (singular) no romance vs. "lhes" (plural) em Almeida singulariza Saulo como destinatário direto da intercessão e torna narrativamente visível o que a leitura espírita afirma como mecanismo — a oração do mártir pelo algoz como assistência espiritual concreta. Para a fenomenologia mediúnica adjacente da cena (assistência fluídica, emancipação da alma), ver seção "Fenomenologia mediúnica na morte de Estêvão" acima.
 
 ### Martírio de Paulo (2ª parte, cap. 10)
 
@@ -270,7 +270,7 @@ Outras tensões menores **não** justificam callout próprio:
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Substrato neotestamentário do romance:
   - **Atos dos Apóstolos** caps. 6 (eleição dos sete diáconos); 7 (sermão e martírio de Estêvão); 8:1-3 (perseguição organizada por Saulo); 9:1-19 (conversão de Damasco — narrativa de Lucas); 13-14 (primeira viagem missionária, com Sérgio Paulo em 13:6-12); 15 (assembleia de Jerusalém); 16-20 (viagens seguintes); 21:17-26:32 (prisão e processos); 27-28 (viagem a Roma e final aberto); 22:3-21 e 26:12-18 (autorrelatos da conversão). Página da wiki: [[wiki/obras/atos-dos-apostolos]].
   - **Epístolas paulinas autobiográficas:** Gálatas 1:11-24 (vocação e ida à Arábia); 2:11-14 (incidente de Antioquia); 1 Coríntios 15:8-10 (*"como a um abortivo", me apareceu também*); Filipenses 3:4-14 (currículo pré-conversão); 1 Timóteo 1:12-16 (memória da misericórdia); 2 Timóteo 4:6-21 (vigília do martírio e cooperadores romanos); 2 Coríntios 11:22-33 (catálogo de sofrimentos); 12:1-4 (arrebatamento ao terceiro céu).
-  - **Outras passagens:** Mc 6:3 / Mt 13:55 (Jesus carpinteiro); Lc 23:34 (oração de Jesus na cruz, paralelo a At 7:60); Gl 3:24 (a Lei como aio); 2 Co 3:6 (*"a letra mata, mas o espírito vivifica"*).
+  - **Outras passagens:** Mc 6:3 / Mt 13:55 (Jesus carpinteiro); Lc 23:34 (oração de Jesus na cruz, paralelo a At 7:60); Gl 3:24 (a Lei como aio); 2 Co 3:6 (*"a letra mata e o espírito vivifica"*).
 - Eusébio de Cesareia, *Historia Ecclesiastica* II.22; 1 Clemente 5 — tradição patrística das **duas prisões romanas** de Paulo, base histórica do segundo cativeiro narrado no cap. 10 da segunda parte.
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII, item 21 (cada um responde só pelas próprias faltas).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. V, X (item 13: 2 Co 3:6), XII, XV, XVII.

@@ -67,7 +67,7 @@ Mecanismo: a força nervosa se desarticula dos centros vitais e se incorpora aos
 
 ### 5. Desdobramento como fenômeno de gradiente (cap. 21)
 
-O perispírito se desprende do corpo físico em três regimes: artificial (hipnose, com "vapor branquicento" condensando-se à esquerda do "sujet" e fio fluídico tenuíssimo de ligação); natural (sono comum, em automatismo egoico — "narcisista" — em que a alma "configura na onda mental que lhe é característica as imagens com que se acalenta"); voluntário/instruído (médiuns desdobrantes — "todos os grandes místicos da fé"). Ver [[wiki/conceitos/desdobramento]].
+O perispírito se desprende do corpo físico em três regimes: artificial (hipnose, com "vapor branquicento" condensando-se à esquerda do "sujet" e fio fluídico tenuíssimo de ligação); natural (sono comum, em automatismo egoico, em que a alma, "atreita ao narcisismo", "configura na onda mental que lhe é característica as imagens com que se acalenta"); voluntário/instruído (médiuns desdobrantes — "todos os grandes místicos da fé"). Ver [[wiki/conceitos/desdobramento]].
 
 ### 6. Mediunidade curativa pelo circuito sangue–fluido cósmico (cap. 22)
 
@@ -79,7 +79,7 @@ Contra a redução cética que "todos os sucessos medianímicos se reduzem à in
 
 ### 8. Etiologia espírita das psicopatias (caps. 23 e 24)
 
-"Os manicômios e as penitenciárias estão repletos de irmãos nossos obsidiados" (cap. 23). No cap. 24, Espíritos vindos das "zonas purgatoriais" reencarnam jungidos às linhas inferiores, "perfeitamente classificáveis entre os psicopatas amorais, segundo o conceito da 'moral insanity'". Médiuns enfermos — sim, o livro chama-os assim — devem ser acolhidos no Espiritismo como pacientes, não como mistificadores. O parágrafo conclusivo enfatiza a Doutrina Espírita "como sendo o recurso mais sólido na assistência às vítimas do desequilíbrio espiritual de qualquer matiz". Cf. [[wiki/conceitos/obsessao]] e LM, 2ª parte, cap. XXIII.
+"Os manicômios e as penitenciárias estão repletos de irmãos nossos obsidiados" (cap. 23). No cap. 24, Espíritos vindos das "zonas purgatoriais" reencarnam jungidos às linhas inferiores, "perfeitamente classificáveis entre os psicopatas amorais, segundo o conceito da 'moral insanity'". São "médiuns doentes", diz o livro, e devem ser acolhidos no Espiritismo como pacientes, não como mistificadores. O parágrafo conclusivo enfatiza a Doutrina Espírita "como sendo o recurso mais sólido na assistência às vítimas do desequilíbrio espiritual de qualquer matiz". Cf. [[wiki/conceitos/obsessao]] e LM, 2ª parte, cap. XXIII.
 
 ### 9. Jesus, Médium de Deus (cap. 26)
 

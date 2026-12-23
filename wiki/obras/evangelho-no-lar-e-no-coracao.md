@@ -57,7 +57,7 @@ A edição anterior do livreto explicitava esse terceiro passo com uma seção f
 
 A fundamentação fecha com a citação-âncora de [[wiki/personalidades/emmanuel|Emmanuel]] que reaparece duas vezes no livreto (p. 9 e p. 14):
 
-> "O culto do Evangelho no lar não é uma inovação. É uma necessidade em toda parte onde o Cristianismo lance raízes de aperfeiçoamento e sublimação. [...] Quando o ensinamento do Mestre vibre entre as quatro paredes de um templo doméstico, os pequeninos sacrifícios tecem a felicidade comum." (Emmanuel / Chico Xavier, *Luz no Lar*, cap. 1)
+> "O culto do Evangelho no lar não é uma inovação. É uma necessidade em toda parte onde o Cristianismo lance raízes de aperfeiçoamento e sublimação. [...] Quando o ensinamento do Mestre vibra entre as quatro paredes de um templo doméstico, os pequeninos sacrifícios tecem a felicidade comum." (Emmanuel / Chico Xavier, *Luz no Lar*, cap. 1)
 
 E a tese pedagógica complementar:
 
@@ -114,9 +114,9 @@ Capítulo 1 de [[wiki/obras/jesus-no-lar|*Jesus no Lar*]], antologizado integral
 
 ### 2. "A Escola do Coração" — Emmanuel / Chico Xavier (p. 23-24)
 
-Questão 341 de *Seara dos Médiuns* (reunião pública de 25/7/60). Lista de 20 binômios curtos descrevendo o lar como "academia da alma": *"A responsabilidade governa. A afeição inspira. O dever obriga. O trabalho soluciona. [...] A dor ilumina. A exigência destrói. A humildade refunde."* Fecha com a tese:
+Cap. 53 de *Seara dos Médiuns* (reunião pública de 25/7/60), que comenta o item 341 de *O Livro dos Médiuns*. Lista de 20 binômios curtos descrevendo o lar como "academia da alma": *"A responsabilidade governa. A afeição inspira. O dever obriga. O trabalho soluciona. [...] A dor ilumina. A exigência destrói. A humildade refunde."* Fecha com a tese:
 
-> "Todas as disciplinas referentes ao aprimoramento do cérebro são facilmente encontradas nas universidades da Terra, mas **a família é a escola do coração**, erguendo seres amados à condição de professores do espírito." (Emmanuel / Chico Xavier, *Seara dos Médiuns*, q. 341)
+> "Todas as disciplinas referentes ao aprimoramento do cérebro são facilmente encontradas nas universidades da Terra, mas **a família é a escola do coração**, erguendo seres amados à condição de professores do espírito." (Emmanuel / Chico Xavier, *Seara dos Médiuns*, cap. 53)
 
 ### 3. "No Recinto Doméstico" — André Luiz / Chico Xavier (p. 25-26)
 
@@ -156,7 +156,7 @@ De *S.O.S. Família* (LEAL, Salvador). Texto-síntese: *"Decida uma das sete noi
 
 ## Personalidades citadas
 
-- [[wiki/personalidades/emmanuel|Emmanuel]] — *Luz no Lar* cap. 1 (citação-âncora), *O Consolador* q. 110, *Seara dos Médiuns* q. 341 ("A Escola do Coração"), *Palavras de Vida Eterna* ("Testemunho Doméstico"), *Cinquenta anos depois* (epígrafe do prefácio)
+- [[wiki/personalidades/emmanuel|Emmanuel]] — *Luz no Lar* cap. 1 (citação-âncora), *O Consolador* q. 110, *Seara dos Médiuns* cap. 53 ("A Escola do Coração"), *Palavras de Vida Eterna* ("Testemunho Doméstico"), *Cinquenta anos depois* (epígrafe do prefácio)
 - [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] — *Temas da Vida* (duas passagens), "Evangelho no Lar"
 - [[wiki/personalidades/andre-luiz|André Luiz]] — *Desobsessão* cap. 70, *Sinal Verde* ("No Recinto Doméstico")
 - [[wiki/personalidades/neio-lucio|Neio Lúcio]] — *Jesus no Lar* cap. 1 ("O Culto Cristão no Lar")
@@ -174,7 +174,7 @@ Nenhuma divergência com Kardec identificada. Convergente com ESE caps. XVII (se
 - FEDERAÇÃO ESPÍRITA BRASILEIRA. *Paz no Lar, Paz na Humanidade — Favor da Família e Contra o Desamor Social* (livreto FEB, edição anterior, sem ISBN nem data legíveis na digitalização disponível). Edição: [[raw/artigos/feb/livreto-evangelho-no-lar]].
 - Textos antologizados (citação por *Autor / Médium*):
   - XAVIER, Francisco Cândido (Neio Lúcio). *Jesus no Lar*, cap. 1. FEB.
-  - XAVIER, Francisco Cândido (Emmanuel). *Seara dos Médiuns*, q. 341 (reunião pública 25/7/60). FEB.
+  - XAVIER, Francisco Cândido (Emmanuel). *Seara dos Médiuns*, cap. 53 (reunião pública 25/7/60). FEB.
   - XAVIER, Francisco Cândido (André Luiz). *Sinal Verde*. FEB-CEC.
   - XAVIER, Francisco Cândido (Emmanuel / Bezerra de Menezes). *Temas da Vida*. FEB-CEU.
   - XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*. FEB-CEC.

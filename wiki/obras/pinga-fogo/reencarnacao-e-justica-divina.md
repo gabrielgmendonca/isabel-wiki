@@ -163,7 +163,7 @@ Chico atribui a imagem a Emmanuel: numa firma familiar, o filho pode aperfeiçoa
 ## Síntese
 
 - Chico responde a objeção à reencarnação com a justiça de Deus: a dor das crianças só seria compatível com a misericórdia se tivesse causa em atos anteriores.
-- Na objeção de Caim em Nod, ele aponta que o texto bíblico exige estudo; a resposta sobre a origem dos primeiros homens está em Kardec (Gênese, cap. XI, itens 38-39), não em Chico.
+- Na objeção de Caim em Nod, ele aponta que o texto bíblico exige estudo; a explicação de que a Terra já era povoada quando chegou a raça adâmica está em Kardec (Gênese, cap. XI, itens 38-39), não em Chico.
 - A tabela de enfermidades por tipo de suicídio vai além do Pentateuco, que ensina que não há penas determinadas (LE, q. 957), e deve ser lida com a ressalva de que nem toda prova é expiação (ESE, cap. V, item 9).
 - Provações coletivas como resgate de cumplicidades de grupo são desenvolvimento de Chico e André Luiz; Kardec trata os flagelos como instrumento de progresso e prova (LE, q. 737-740).
 - Em Judas, Chico converge com Kardec: há tendências trazidas, mas o livre-arbítrio permanece (LE, q. 851, 872).

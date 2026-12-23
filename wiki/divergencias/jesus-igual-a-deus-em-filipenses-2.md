@@ -51,7 +51,7 @@ Aplicado a Fp 2:11 ("Jesus Cristo é o Senhor, **para glória de Deus Pai**"), a
 
 OPE §VI compila referências apostólicas (as de Rm 5:15 e 1 Co 15:28; a de 1 Tm 2:5 é acréscimo nosso):
 
-- Paulo o chama "**um só homem**, que é Jesus Cristo" (Rm 5:15).
+- Paulo o chama "**um só homem**, Jesus Cristo" (Rm 5:15).
 - "O Filho estará, ele mesmo, submetido àquele que lhe terá submetido todas as coisas, a fim de que Deus seja tudo em todos" (1 Co 15:28) — texto definitivo: o Filho **será submetido** ao Pai no fim. Não há consubstancialidade aqui; há **subordinação escatológica**.
 - "Há um só Deus, e um só Mediador entre Deus e os homens, Jesus Cristo homem" (1 Tm 2:5) — a formulação distingue **Deus** e **mediador**, e qualifica Jesus de **homem**.
 

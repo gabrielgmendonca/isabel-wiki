@@ -84,7 +84,7 @@ A primeira descrição detalhada da **mecânica fluídica de uma reencarnação 
 
 → Ver [[wiki/conceitos/planejamento-reencarnatorio]] para a doutrina completa: reconciliação espiritual, mapas cromossômicos, redução perispiritual, fecundação assistida, gestação cooperativa, consolidação aos sete anos, e o caso Volpíni como contraexemplo.
 
-A formulação amplia LE q. 344–345 (união do perispírito com o corpo) sem contradizê-la — é aprofundamento, não divergência.
+A formulação amplia LE q. 344–345 (união da alma com o corpo, por "um laço fluídico") sem contradizê-la — é aprofundamento, não divergência.
 
 ## Mecânica fluídica (André Luiz, *Entre a Terra e o Céu*, 1954)
 
@@ -99,7 +99,7 @@ Ver [[wiki/obras/entre-a-terra-e-o-ceu]].
 
 ## Confissão reencarnatória de Emmanuel (Há Dois Mil Anos…, 1940)
 
-[[wiki/obras/ha-dois-mil-anos]] é, ela mesma, **um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita** — não em registro teórico, mas em primeira pessoa. Emmanuel narra sua trajetória pessoal pelo ciclo Públio Lêntulus Sura (cônsul ao tempo de Cícero, estrangulado em 63 a.C.) → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] (senador romano contemporâneo de Tibério) → Espírito comunicante.
+[[wiki/obras/ha-dois-mil-anos]] é, ela mesma, **um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita** — não em registro teórico, mas como história do próprio autor espiritual, contada em terceira pessoa. Emmanuel narra sua trajetória pessoal pelo ciclo Públio Lêntulus Sura (cônsul ao tempo de Cícero, estrangulado em 63 a.C.) → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] (senador romano contemporâneo de Tibério) → Espírito comunicante.
 
 No capítulo "Dois amigos", Públio relata um sonho-revelação em que comparece, antes do renascimento na gens Cornélia, ante o tribunal de magistrados em togas alvas que fixa o programa expiatório:
 

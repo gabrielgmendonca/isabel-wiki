@@ -34,7 +34,7 @@ Cinquenta capítulos curtos (cerca de 20 a 30 linhas cada), em cenário único: 
 | Talismã e tempo | 21–27 | Riqueza, tempo, dons e a coragem como dom esquecido |
 | Respostas do Céu | 28–34 | Providência divina; parábola do bom samaritano relida |
 | Razão da dor e antagonistas | 35–42 | Dor como proteção; tristeza destrutiva; compaixão diante do agressor |
-| Imperativo da ação | 43–50 | Ação como fé operante; cortejo final em prece pelos "delinquentes do esquecimento" |
+| Imperativo da ação | 43–50 | Ação como fé operante; cortejo final em prece pelos culpados de "delitos de esquecimento" |
 
 ## Resumo por eixos
 
@@ -48,7 +48,7 @@ A instituição se dá em registro **familiar, não cúltico-litúrgico**: Jesus
 
 ### Familiares como instrumentos da perfeição (cap. 6)
 
-Pedro chega à reunião agastado com tio e primo que o haviam acusado e ameaçado em via pública. Jesus, depois de levá-lo a reconhecer que o carpinteiro trabalha "com ferramentas", inverte a queixa:
+Pedro chega à reunião agastado com tio e primo que o haviam acusado e ameaçado em via pública. Jesus, depois de levá-lo a reconhecer que o carpinteiro trabalha usando ferramentas, inverte a queixa:
 
 > "As pessoas com as quais nascemos e vivemos na Terra são os primeiros e mais importantes instrumentos que recebemos do Pai, para a edificação do Reino do Céu em nós mesmos. [...] Os parentes próximos, na maioria das vezes, são o martelo ou o serrote que podemos utilizar a benefício da construção do templo vivo e sublime." (cap. 6)
 
@@ -115,7 +115,7 @@ Os apóstolos debatem qual a melhor preparação para o Reino Divino — medita�
 
 A fórmula condensa a [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] (LE q. 873–892) na sua versão operacional — a fé é ato, não estado.
 
-### Prece final pelos "delinquentes do esquecimento" (cap. 50)
+### Prece final pelos "delitos de esquecimento" (cap. 50)
 
 Na véspera da partida do Senhor para Sídon, "o culto do Evangelho, na residência de Pedro" reveste-se de melancolia. Mateus lê Isaías; ninguém formula indagação. Jesus encerra com uma prece de **intercessão pelos esquecidos** — pelos que olvidaram o pão dos famintos, pelos que ostentam felicidade ao lado da miséria, pelos que olvidaram a obrigação de serviço, pelos que se acreditam detentores de "fantasioso poder", pelos que "envenenam o caminho dos outros com a agressão espiritual dos gestos intempestivos":
 
@@ -127,7 +127,7 @@ A categoria *"delitos de esquecimento"* é o aporte original do capítulo final:
 
 - O lar como "primeira escola" e "primeiro templo" da alma — o convívio doméstico precede o ministério público
 - Instituição narrativa do **Evangelho no Lar** como prática espírita
-- Familiares como "instrumentos da perfeição" — afinidades por reencarnação
+- Familiares difíceis como "o martelo ou o serrote" que ajudam a construir o templo interior (cap. 6)
 - Fé sem obras (santo desiludido) — fé raciocinada como fé operante
 - Caridade desconhecida — combate silencioso ao mal no cotidiano
 - O tempo como talismã divino — Lei do Trabalho em chave parabólica
@@ -140,7 +140,7 @@ A categoria *"delitos de esquecimento"* é o aporte original do capítulo final:
 
 - [[wiki/conceitos/culto-do-evangelho-no-lar]] — encenação do conceito (caps. 1, 2, 50)
 - [[wiki/conceitos/caridade]] — caridade desconhecida e caridade direta (caps. 9, 20, 29)
-- [[wiki/conceitos/fe-raciocinada]] — fé sem obras como "matar a coragem" (cap. 11)
+- [[wiki/conceitos/fe-raciocinada]] — o devoto sem obras como "matador da coragem e da esperança" (cap. 11)
 - [[wiki/conceitos/dor]] — razão pedagógica da dor (cap. 31)
 - [[wiki/conceitos/humildade]] — humildade verdadeira vs. tristeza-penitência (caps. 17, 40)
 - [[wiki/conceitos/bonus-hora]] — tempo como talismã divino (cap. 22)
@@ -171,7 +171,7 @@ A categoria *"delitos de esquecimento"* é o aporte original do capítulo final:
 
 Nenhuma divergência estrutural com Kardec identificada. A obra é estritamente alinhada com ESE (caps. V, XV, XVII, XIX, XXVII–XXVIII), LE (Leis de Adoração, Trabalho, Justiça-Amor-Caridade), Gênese (Providência) e com o eixo ético do Pentateuco. Os apólogos ampliam narrativamente teses de Kardec, sem cunhar doutrina nova.
 
-A advertência do cap. 40 contra a "tristeza-penitência" (sugestão demoníaca disfarçada de humildade que destrói famílias inteiras) merece registro especial: é **anti-corretivo doutrinário** contra leituras devocionalistas do Cristianismo que associam santidade a culpa estagnante — leitura plenamente compatível com Kardec mas explicitada em registro pastoral pelo próprio Neio Lúcio.
+A advertência do cap. 40 contra a tristeza-penitência (sugestão demoníaca disfarçada de humildade que destrói famílias inteiras) merece registro especial: é **anti-corretivo doutrinário** contra leituras devocionalistas do Cristianismo que associam santidade a culpa estagnante — leitura plenamente compatível com Kardec mas explicitada em registro pastoral pelo próprio Neio Lúcio.
 
 ## Fontes
 

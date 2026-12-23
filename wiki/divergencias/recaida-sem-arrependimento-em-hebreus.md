@@ -102,7 +102,7 @@ Tanto a leitura protestante contemporânea crítica (que lê Hb 6:4–6 como exo
 | Leitura literalista de Hb 6:4–6 / 10:26–27 | Kardec |
 |---|---|
 | Após recaída voluntária, renovação para arrependimento é **impossível** | Não há faltas irremissíveis (LE, Introdução, item VI); o arrependimento sempre é possível, mesmo que lento e doloroso |
-| Consequência: "juízo horrível", "fogo devorador" | Penas **temporárias e reparadoras**, pedagogicamente orientadas à recuperação (C&I 1ª parte caps. VI–VII) |
+| Consequência: "expectação horrível de juízo, e ardor de fogo" | Penas **temporárias e reparadoras**, pedagogicamente orientadas à recuperação (C&I 1ª parte caps. VI–VII) |
 | Deus se retira e a alma não pode ser "renovada" | Deus **jamais abandona** nenhum Espírito (LE q. 116); os bons Espíritos estão sempre prontos a socorrer |
 | Risco real de perdição eterna para o apóstata | Todos, cedo ou tarde, chegam à perfeição (LE q. 116); universalismo da salvação |
 
