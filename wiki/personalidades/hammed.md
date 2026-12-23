@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-**Hammed** é o Espírito comunicante que psicografa, por meio de **Francisco do Espírito Santo Neto** (Catanduva-SP), uma série de obras de psicologia espírita ancoradas em *O Livro dos Espíritos*. O nome de autor espiritual não corresponde a uma identidade histórica documentada nas obras da codificação — apresenta-se como **missionário de estudo da psique humana à luz do Espiritismo**, inserido em uma falange de Espíritos dedicada à reflexão moral.
+**Hammed** é o Espírito comunicante que dita, por meio de **Francisco do Espírito Santo Neto** (Catanduva-SP), uma série de obras de psicologia espírita ancoradas em *O Livro dos Espíritos*. O nome de autor espiritual não corresponde a uma identidade histórica documentada nas obras da codificação — apresenta-se como **missionário de estudo da psique humana à luz do Espiritismo**, inserido em uma falange de Espíritos dedicada à reflexão moral.
 
 ## Papel
 
@@ -33,7 +33,7 @@ Hammed encerra a dedicatória citando Pascal: *"O coração tem razões que a pr
 
 ## Citações relevantes
 
-> "Entendemos que as 'dores da alma' são fases naturais da evolução terrena, nas quais estagiam todos os seres em crescimento espiritual, aprendendo a usar, convenientemente, seus impulsos inatos ou forças interiores." (Hammed, *As Dores da Alma*, "Dores da Alma")
+> "Entendemos que as 'dores da alma' são fases naturais da evolução terrena, nas quais estagiam todos os seres em crescimento espiritual, aprendendo a usar, convenientemente, seus impulsos inato ou forças interiores." (Hammed, *As Dores da Alma*, "Dores da Alma")
 
 > "Quem tem hoje um mínimo de clareza íntima procura discernir esses processos psicológicos em desalinho da psique humana, não levá-los a um sacerdote para que os absolva; ou, simplesmente apontá-los como faltas ou erros provocados pela ação dos espíritos infelizes, sem assumir nenhuma responsabilidade." (Hammed, *As Dores da Alma*, "Dores da Alma")
 

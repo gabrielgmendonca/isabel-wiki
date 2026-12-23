@@ -70,7 +70,7 @@ A *Gênese* confirma que o sofrimento cessa com o arrependimento e a reparação
 
 > "No estado espiritual; mas também pode ocorrer no estado corporal, quando bem compreendeis a diferença entre o bem e o mal." (LE, q. 990.)
 
-O arrependimento pode ocorrer em ambos os estados, mas é no mundo espiritual — despido do véu da matéria — que o Espírito percebe com clareza a extensão de suas faltas. No estado corporal, a percepção é filtrada pela matéria, o que torna o arrependimento mais difícil, porém mais meritório, pois exige esforço de consciência.
+O arrependimento pode ocorrer em ambos os estados, mas é no mundo espiritual — despido do véu da matéria — que o Espírito percebe com clareza a extensão de suas faltas. No estado corporal, a percepção é filtrada pela matéria, e o arrependimento ocorre quando o homem "bem compreende" a diferença entre o bem e o mal.
 
 O *Céu e o Inferno* complementa: "O arrependimento pode ocorrer em todo lugar e a qualquer tempo; se for tardio, o culpado sofre por mais longo tempo" (C&I, 1ª parte, cap. VII, item 17).
 
@@ -94,7 +94,7 @@ Quem não repara suas faltas nesta vida encontrar-se-á, "numa existência ulter
 
 > "Fazer que, já na vida atual, o Espírito progrida, se tiver tempo de reparar suas faltas. Quando a consciência o exprobra e lhe mostra uma imperfeição, o homem pode sempre melhorar-se." (LE, q. 992.)
 
-A consciência moral funciona como bússola interior — eco da [[wiki/conceitos/lei-natural]] inscrita no íntimo de cada ser (LE, q. 621). A *Gênese* confirma o princípio: "Para nos melhorarmos, outorgou-nos Deus, precisamente, o de que necessitamos e nos basta: a voz da consciência e as tendências instintivas" (ESE, cap. V, item 11).
+A consciência moral funciona como bússola interior — eco da [[wiki/conceitos/lei-natural]] inscrita no íntimo de cada ser (LE, q. 621). O *Evangelho Segundo o Espiritismo* confirma o princípio: "Para nos melhorarmos, outorgou-nos Deus, precisamente, o de que necessitamos e nos basta: a voz da consciência e as tendências instintivas" (ESE, cap. V, item 11).
 
 O arrependimento em vida é especialmente valioso porque permite a reparação imediata: em vez de aguardar a erraticidade para reconhecer o erro, o Espírito encarnado pode já agir no sentido de corrigir-se e fazer o bem a quem prejudicou.
 
@@ -138,9 +138,9 @@ Contudo, nenhum Espírito é abandonado: "Sejam quais forem a inferioridade e a 
 
 > "Desejam-no, sem dúvida, mas falta-lhes energia bastante para quererem o que os poderia aliviar. Quantos indivíduos se contam, entre vós, que preferem morrer de miséria a trabalhar?" (LE, q. 995a.)
 
-A inércia espiritual é também fonte de sofrimento. A dor funciona como agulhão do progresso quando falta ao Espírito a vontade própria de avançar. A analogia com a preguiça material é significativa: assim como na Terra há quem "prefira morrer de miséria a trabalhar", no plano espiritual há quem prefira o sofrimento passivo ao esforço de reformar-se.
+A inércia espiritual é também fonte de sofrimento. A dor funciona como agulhão do progresso quando falta ao Espírito a vontade própria de avançar. A analogia com a preguiça material é significativa: assim como na Terra há quem prefira morrer de miséria a trabalhar, no plano espiritual há quem prefira o sofrimento passivo ao esforço de reformar-se.
 
-A reparação indireta descrita em C&I aplica-se aqui: quando a falta não causou prejuízo direto a outrem, a reparação se realiza "cumprindo os deveres negligenciados" — "sendo humilde se foi orgulhoso, caridoso se foi egoísta, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17). O antídoto da inércia é o trabalho ativo no bem.
+A reparação indireta descrita em C&I aplica-se aqui: quando a falta não causou prejuízo direto a outrem, a reparação se realiza "cumprindo os deveres que foram negligenciados ou ignorados" — "sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta, benevolente se foi malevolente, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17). O antídoto da inércia é o trabalho ativo no bem.
 
 ---
 
@@ -236,7 +236,7 @@ Quando a falta não acarretou prejuízo direto a alguém, a reparação se dá p
 
 > "Nenhum mérito não é o termo. Isso sempre é melhor do que nada. A desgraça, porém, é que aquele que só depois de morto dá é quase sempre mais egoísta do que generoso. Quer ter o fruto do bem, sem o trabalho de praticá-lo. Duplo proveito tira aquele que, em vida, se priva de alguma coisa: o mérito do sacrifício e o prazer de ver felizes os que lhe devem a felicidade. Mas lá está o egoísmo a dizer-lhe: O que dás tiras aos teus gozos. Então, como o egoísmo fala mais alto do que o desinteresse e a caridade, o homem guarda o que possui, pretextando suas necessidades pessoais e as exigências da sua posição! Ah! Lastimai aquele que desconhece o prazer de dar; acha-se verdadeiramente privado de um dos mais puros e suaves gozos. Submetendo-o à prova da riqueza, tão escorregadia e perigosa para o seu futuro, houve Deus por bem conceder-lhe, como compensação, a ventura da generosidade, de que já neste mundo pode gozar." (LE, q. 1001; remissão a LE, q. 814.)
 
-O verdadeiro mérito está na generosidade **em vida**, que implica sacrifício real. O egoísmo é identificado como raiz da retenção dos bens — "a chaga da sociedade" (LE, q. 913). A prova da riqueza é "escorregadia e perigosa", mas Deus oferece como compensação "a ventura da generosidade".
+O verdadeiro mérito está na generosidade **em vida**, que implica sacrifício real. O egoísmo é identificado como raiz da retenção dos bens — "a verdadeira chaga da sociedade" (LE, q. 913). A prova da riqueza é "escorregadia e perigosa", mas Deus oferece como compensação "a ventura da generosidade".
 
 A punição do egoísta na vida espiritual é descrita em C&I com força plástica: "Para o egoísta, ser abandonado por todos e sofrer tudo o que outros sofreram por sua causa: terá sede, e ninguém lhe dará de beber; terá fome, e ninguém lhe dará de comer; nenhuma mão amiga vem apertar a sua, nenhuma voz compassiva o vem consolar; não pensou senão em si próprio durante a vida, ninguém pensa nele nem o lastima depois da morte" (C&I, 1ª parte, cap. VII, item 26). O contraste com a "ventura da generosidade" prometida na q. 1001 é eloquente.
 
@@ -281,11 +281,11 @@ Estas treze questões formam um arco completo: do reconhecimento da falta (arrep
 
 ### 1. O sofrimento como remédio, não como vingança
 
-A visão espírita do sofrimento distingue-se radicalmente da teologia do castigo eterno. C&I usa a metáfora médica: os Espíritos em punição são "como doentes no hospital" que "saram tanto mais depressa se seguirem mais exatamente as prescrições do médico" (C&I, 1ª parte, cap. VII, item 30). A duração do sofrimento está subordinada ao aperfeiçoamento — "cessa quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13). O sofrimento não é fim em si mesmo: é instrumento pedagógico a serviço do progresso.
+A visão espírita do sofrimento distingue-se radicalmente da teologia do castigo eterno. C&I usa a metáfora médica: os Espíritos em punição são "como doentes no hospital" que "saram tanto mais depressa se seguirem mais exatamente as prescrições do médico" (C&I, 1ª parte, cap. VII, item 30). A duração do sofrimento está subordinada ao aperfeiçoamento — cessa "quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13). O sofrimento não é fim em si mesmo: é instrumento pedagógico a serviço do progresso.
 
 ### 2. Arrependimento estéril vs. arrependimento produtivo
 
-A doutrina distingue dois tipos de arrependimento. O arrependimento estéril — "que não é senão a consequência do sofrimento" (C&I, 2ª parte, evocação de Lisbeth) — resume-se a lamentar por se estar sofrendo. O arrependimento produtivo tem "por base o pesar de ter ofendido Deus, e o ardente desejo de reparar". A q. 1000 do LE desenvolve esse contraste com exemplos práticos: bater no peito é fácil; perder o dedo mínimo prestando serviço é o que realmente apaga faltas.
+A doutrina distingue dois tipos de arrependimento. O arrependimento estéril — que "não é senão a consequência do sofrimento" (C&I, 2ª parte, evocação de Lisbeth) — resume-se a lamentar por se estar sofrendo. O arrependimento produtivo tem "por base o pesar de ter ofendido Deus, e o ardente desejo de reparar". A q. 1000 do LE desenvolve esse contraste com exemplos práticos: bater no peito é fácil; perder o dedo mínimo prestando serviço é o que realmente apaga faltas.
 
 ### 3. Reparação direta e indireta
 
@@ -310,7 +310,7 @@ A reparação, ao contrário do medo do inferno, é motor de ação positiva: n�
 
 ### 6. Provas e expiações: a distinção do ESE
 
-O ESE (cap. V, item 9) distingue prova de expiação: toda expiação é prova, mas nem toda prova é expiação. Provas podem ser escolhidas livremente por Espíritos já avançados, como missão de crescimento. As "tribulações são, ao mesmo tempo, expiações do passado, que recebe nelas o merecido castigo, e provas com relação ao futuro, que elas preparam" (ESE, cap. V, item 8). Essa dupla perspectiva — olhar para trás (expiação) e para frente (prova) — evita tanto o fatalismo ("estou pagando e nada posso fazer") quanto a autoindulgência ("não tenho nada a corrigir").
+O ESE (cap. V, item 9) distingue prova de expiação: toda expiação é prova, mas nem toda prova é expiação. Provas podem ser escolhidas livremente por Espíritos já avançados, como missão de crescimento. As tribulações "são, ao mesmo tempo, expiações do passado, que recebe nelas o merecido castigo, e provas com relação ao futuro, que elas preparam" (ESE, cap. V, item 8). Essa dupla perspectiva — olhar para trás (expiação) e para frente (prova) — evita tanto o fatalismo (*estou pagando e nada posso fazer*) quanto a autoindulgência (não tenho nada a corrigir).
 
 ### 7. O papel da prece e da caridade dos encarnados
 
@@ -324,12 +324,12 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 
 ### Parábolas evangélicas (ESE)
 
-- **[[wiki/conceitos/parabola-do-filho-prodigo]]** (ESE, cap. XXVIII) — imagem central do retorno do Espírito faltoso. Ilustra o princípio da q. 1002: "diante dele não se desdobra o futuro, que jamais se lhe fecha". O pai corre ao encontro do filho antes mesmo da reparação — o arrependimento abre a porta, e a festa (reabilitação) pressupõe o caminho de volta (reparação). Útil na abertura e no encerramento.
-- **[[wiki/conceitos/parabola-do-credor-incompassivo]]** (ESE, cap. X) — articula perdão e reparação: quem recebeu misericórdia e nega-a ao próximo reativa sua própria dívida. Ilumina a q. 997 (a prece só age sobre quem se abre ao arrependimento) e a distinção entre perdão que "anularia" e reparação que "destrói a causa" (C&I, 1ª parte, cap. VII, item 16).
+- **[[wiki/conceitos/parabola-do-filho-prodigo]]** (Lc 15:11–32) — imagem central do retorno do Espírito faltoso. Ilustra o princípio da q. 1002: "diante dele não se desdobra o futuro, que jamais se lhe fecha". O pai corre ao encontro do filho antes mesmo da reparação — o arrependimento abre a porta, e a festa (reabilitação) pressupõe o caminho de volta (reparação). Útil na abertura e no encerramento.
+- **[[wiki/conceitos/parabola-do-credor-incompassivo]]** (ESE, cap. XI, item 3) — articula perdão e reparação: quem recebeu misericórdia e nega-a ao próximo reativa sua própria dívida. Ilumina a q. 997 (a prece só age sobre quem se abre ao arrependimento) e a distinção entre perdão, que "seria uma graça e não uma anulação", e reparação, que anula o efeito "destruindo a causa" (C&I, 1ª parte, cap. VII, item 16).
 - **[[wiki/conceitos/parabola-dos-trabalhadores-da-ultima-hora]]** (ESE, cap. XX) — misericórdia divina e pluralidade das existências. Sustenta a q. 993 (nenhum Espírito é irrecuperável) e a q. 1002 (futuro sempre aberto): a "última hora" não é hora cronológica, é qualquer momento em que o Espírito volta-se ao bem.
 - **[[wiki/conceitos/parabola-do-rico-insensato]]** + **[[wiki/personalidades/zaqueu]]** (ESE, cap. XVI) — contraste direto para ilustrar q. 1000–1001. O rico insensato acumula sem partilhar e morre antes de "dar o fruto"; Zaqueu, ainda em vida, restitui quádruplo o que extorquiu — protótipo evangélico da **reparação ativa em vida**. Bloco forte para a q. 1001.
 - **[[wiki/conceitos/parabola-da-figueira-seca]]** (ESE, cap. XIX) — a árvore que tem folhas mas não frutos é imagem do arrependimento estéril (q. 1000, Lisbeth): piedade exterior sem obras que a traduzam.
-- **[[wiki/conceitos/parabola-dos-talentos]]** (ESE, cap. XV) — reparação como uso ativo dos dons recebidos. Dialoga com a q. 995 (a inércia é sofrimento) e com a reparação indireta de C&I (item 17): "útil se foi inútil, laborioso se foi preguiçoso".
+- **[[wiki/conceitos/parabola-dos-talentos]]** (ESE, cap. XVI, item 6) — reparação como uso ativo dos dons recebidos. Dialoga com a q. 995 (a inércia é sofrimento) e com a reparação indireta de C&I (item 17): "laborioso se foi preguiçoso, útil se foi inútil".
 
 ### Casos espíritas (C&I, 2ª parte)
 
@@ -338,10 +338,10 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 
 ### Referências complementares (nível 3)
 
-- **Emmanuel / Chico Xavier, *O Consolador*** — sistematiza a ação da prece pelos desencarnados sofredores e a economia espiritual da reparação (alinhado a q. 997 e ao ESE cap. V, item 27). Útil para fechar o tema da caridade pelos que sofrem no além.
-- **André Luiz / Chico Xavier** (*Nosso Lar*, *Os Mensageiros*, *Ação e Reação*) — testemunhos mediúnicos da justiça restaurativa descrita em C&I (item 6): o Espírito reencontra aqueles a quem ofendeu, em "meios análogos" ao dano cometido. *Ação e Reação* é particularmente pertinente para ilustrar q. 991 (reencarnação como reparação) com casos concretos.
+- **Emmanuel / Chico Xavier, *O Consolador*** — sistematiza a ação da prece pelos desencarnados sofredores e a economia espiritual da reparação (alinhado a LE q. 997). Útil para fechar o tema da caridade pelos que sofrem no além.
+- **André Luiz / Chico Xavier** (*Nosso Lar*, *Os Mensageiros*, *Ação e Reação*) — testemunhos mediúnicos da justiça restaurativa descrita em C&I, 1ª parte, cap. V, item 6: o Espírito reencontra aqueles a quem ofendeu, em "meios análogos" ao dano cometido. *Ação e Reação* é particularmente pertinente para ilustrar q. 991 (reencarnação como reparação) com casos concretos.
 - **Léon Denis, *O Problema do Ser, do Destino e da Dor*** — desenvolve a "pedagogia da dor" em chave filosófica, complementando a metáfora médica de C&I (item 30). Bom para a abertura da palestra ao tratar do sofrimento como remédio.
-- **Divaldo Franco** (palestras e obras via Joanna de Ângelis) — aplicação pastoral e cotidiana. Em *Lições da Vida* e *A Conquista da Saúde Psicológica*, articula reparação, perdão e libertação de obsessões como desdobramento prático das q. 995–997.
+- **Divaldo Franco** (palestras) — aplicação pastoral e cotidiana. Em *Lições da Vida* e *A Conquista da Saúde Psicológica*, palestras transcritas em `raw/palestras/`, articula reparação, perdão e libertação de obsessões como desdobramento prático das q. 995–997.
 
 > [!note] Critério de uso
 > Sempre abrir pelo Pentateuco (LE/C&I/ESE/Gênese) e só então trazer o complementar como ilustração ou aprofundamento. Se citar André Luiz ou Emmanuel, indicar explicitamente "Emmanuel/Chico Xavier" e a obra — conforme §3 do CLAUDE.md.
@@ -383,6 +383,6 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte Quarta, Cap. II — Das penas e gozos futuros, seção "Expiação e arrependimento", q. 990–1002. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Kardec, Allan. *O Céu e o Inferno*. FEB. 1ª parte, cap. VII — "Código penal da vida futura", itens 6–7, 13, 16–20, 24–32. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII — "Código penal da vida futura", itens 6–7, 13, 16–20, 24–32. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. III, itens 4, 18; Cap. V — "Bem-aventurados os aflitos", itens 7–12, 27. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. I, itens 32–34. Edição: [[raw/kardec/pentateuco/genese]].

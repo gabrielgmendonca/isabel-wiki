@@ -15,9 +15,9 @@ status: ativo
 
 # À Luz do Consolador
 
-Coletânea **póstuma** (FEB, 1ª ed. 1997) de cerca de 33 crônicas doutrinárias que a médium [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] publicou no periódico *Reformador* (órgão da Federação Espírita Brasileira) entre os anos 1960 e 1980, sob o pseudônimo **Frederico Francisco** — homenagem ao compositor Frédéric François Chopin, a quem ela se sentia ligada por afeto de existências passadas. O volume abre com a **autobiografia mediúnica** que Yvonne redigiu para a FEB em 1973 (revista por ela em 1981), fonte primária sobre sua vida e tarefa.
+Coletânea **póstuma** (FEB, 1ª ed. 1997) de 34 crônicas doutrinárias que a médium [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] publicou no periódico *Reformador* (órgão da Federação Espírita Brasileira) entre os anos 1960 e 1980, sob o pseudônimo **Frederico Francisco** — homenagem ao compositor Frédéric François Chopin, a quem ela se sentia ligada por afeto de existências passadas. O volume abre com a **autobiografia mediúnica** que Yvonne redigiu para a FEB em 1973 (revista por ela em 1981), fonte primária sobre sua vida e tarefa.
 
-Diferente dos romances psicografados da autora (*Memórias de um Suicida*, *Devassando o Invisível*), aqui é a **própria autora encarnada** quem assina os artigos — produção que ela declara "mediúnica, ou pelo menos inspiração espiritual", sem autor espiritual discreto único. O fio que costura toda a obra é a **fidelidade rigorosa à Codificação de Allan Kardec** como critério de aferição de qualquer produção mediúnica.
+Diferente dos romances psicografados da autora (*Memórias de um Suicida*, *Nas Voragens do Pecado*), aqui é a **própria autora encarnada** quem assina os artigos — produção que ela declara mediúnica, ou pelo menos inspiração espiritual, sem autor espiritual discreto único. O fio que costura toda a obra é a **fidelidade rigorosa à Codificação de Allan Kardec** como critério de aferição de qualquer produção mediúnica.
 
 ## Dados bibliográficos
 
@@ -33,17 +33,17 @@ Diferente dos romances psicografados da autora (*Memórias de um Suicida*, *Deva
 Duas partes:
 
 1. **"Dados biográficos de [[wiki/personalidades/yvonne-pereira|Yvonne A. Pereira]] para a Federação Espírita Brasileira"** — autobiografia em 11 seções (filiação, criação, instrução, mediunidade, curas, encargos, literatura, correspondência, Esperanto, FEB). Documento primário: nascimento, faculdades, relação com a Casa-Máter, gênese dos livros psicografados.
-2. **Coletânea de ~33 crônicas** do *Reformador*, doutrinárias e pastorais, geralmente disparadas por uma carta ou visita de consulente e respondidas à luz da Codificação.
+2. **Coletânea de 34 crônicas** do *Reformador*, doutrinárias e pastorais, geralmente disparadas por uma carta ou visita de consulente e respondidas à luz da Codificação.
 
 ## Resumo por eixos
 
 - **Mediunidade séria e responsabilidade do médium** (*A verdade mediúnica*, *Incompreensão*, *Mediunidade e doutrina*, *O grande compromisso*, *Os espinhos da mediunidade*): o médium é "aparelho receptor" falível, não semideus; a faculdade não se força, brota se existir; escrever livros mediúnicos é "resgate" antes de missão. Falhas e mistificações não desacreditam a Doutrina — denunciam falta de estudo.
-- **Primado das obras básicas / antídoto ao sofisma** (*A grande doutrina dos fortes*, *O estranho mundo dos suicidas*, *Convite ao estudo*, *Psicografia e caridade*): estudar a Doutrina **metodicamente, pela base** — *O Livro dos Espíritos*, *O Livro dos Médiuns*, *O Evangelho segundo o Espiritismo* —; as obras mediúnicas devem ser "calcadas sobre os princípios inabaláveis erigidos por Allan Kardec". Ver [[wiki/conceitos/fe-raciocinada]].
+- **Primado das obras básicas / antídoto ao sofisma** (*A grande doutrina dos fortes*, *O estranho mundo dos suicidas*, *Convite ao estudo*, *Psicografia e caridade*): estudar a Doutrina **metodicamente, pela base** — *O Livro dos Espíritos*, *O Livro dos Médiuns*, *O Evangelho segundo o Espiritismo* —; as obras mediúnicas devem ser calcadas "sobre os princípios inabaláveis erigidos por Allan Kardec". Ver [[wiki/conceitos/fe-raciocinada]].
 - **Suicídio** (*O estranho mundo dos suicidas*, *Tormentos voluntários*, *Destino e livre-arbítrio*): nenhum "motivo nobre" o justifica perante as Leis de Deus; as consequências são *efeito natural de causa desarmonizada*, não castigo enviado por Deus. Ver [[wiki/conceitos/suicidio]].
 - **Causas atuais das aflições e livre-arbítrio** (*Tormentos voluntários*, *Destino e livre-arbítrio*): a maior parte dos sofrimentos é criada pelo próprio proceder na existência atual (ESE, cap. V, "Causas atuais das aflições"); ninguém reencarna com destino de matar ou de suicidar-se. Ver [[wiki/conceitos/provas-e-expiacoes]], [[wiki/conceitos/livre-arbitrio]].
 - **Obsessão e desobsessão** (*Obsessão*, *Um estranho caso de obsessão*): trabalho sagrado, não superado; obsessores são irmãos sofredores conquistáveis pelo amor e pela prece (LM, cap. XXIII; LE, q. 473). Ver [[wiki/conceitos/obsessao]].
 - **Prece particular pelo sofredor** (*Preces especiais*, *O melhor remédio*): a prece especialmente feita por um obsidiado, doente ou desencarnado não exclui a prece geral; nenhum guia jamais a desaconselhou (ESE, caps. XXVII–XXVIII). Ver [[wiki/conceitos/prece]].
-- **Emancipação da alma e sonhos** (*Sonhos...*): distinção entre sonhos fisiológicos, "sonhos magnéticos" e "mediunidade pelo sonho" (LE, q. 400–402). Ver [[wiki/conceitos/emancipacao-da-alma]].
+- **Emancipação da alma e sonhos** (*Sonhos...*): distinção entre sonhos fisiológicos, "sonhos magnéticos" e "mediunidade pelo sonho" (cf. LE, q. 400–402). Ver [[wiki/conceitos/emancipacao-da-alma]].
 - **Concordância das revelações — Swedenborg** (*Emmanuel Swedenborg*, *Ontem como hoje*): Swedenborg como o último dos Espíritos reveladores nos *Prolegômenos* do LE; o "vapor aquoso" que ele descrevia no séc. XVIII é o ectoplasma; defesa de André Luiz pelo princípio da concordância (ESE, Introdução). Ver [[wiki/personalidades/swedenborg]].
 - **Caridade e infância abandonada** (*Página dolorosa*, *Também os pequeninos...*, *Psicografia e caridade*): a psicografia legítima inicia-se pela Caridade, não pela literatura; apelo à adoção de órfãos (ESE, cap. XIII, item 18, "Os órfãos").
 
@@ -72,10 +72,10 @@ Duas partes:
 - [[wiki/personalidades/leon-denis]] — refez doutrinariamente *Memórias de um Suicida* (relato autobiográfico desta obra)
 - [[wiki/personalidades/swedenborg]] — capítulo dedicado: revelador do LE, precursor do conceito de ectoplasma
 - Charles, Roberto de Canalejas, Bittencourt Sampaio, Augusto Silva — Guias espirituais da médium (sem páginas dedicadas)
-- Camilo Castelo Branco — autor espiritual de *Memórias de um Suicida*, citado por comunicação sobre o suicídio (sem página dedicada na wiki)
+- [[wiki/personalidades/camilo-castelo-branco|Camilo Castelo Branco]] — autor espiritual de *Memórias de um Suicida*, citado por comunicação sobre o suicídio
 
 > [!note] Sobre a linguagem de *Convite ao estudo* ("pecado mortal", "inferno", "prisioneiros para sempre")
-> Ao responder uma leitora sobre Justiça e Perdão, Yvonne usa vocabulário tradicional forte — "pecado mortal", "irá para o inferno", réprobos "prisioneiros para sempre". A própria autora **resolve a expressão no mesmo trecho**, em chave kardecista: o "inferno" é "uma encarnação imposta pela Lei, na Terra mesma ou em outros planetas inferiores"; o delinquente "não estará perdido", "à custa de sofrimentos resgatará os débitos do passado, tornando, assim, ao Pai redimido", e ela invoca a [[wiki/conceitos/parabola-do-filho-prodigo|parábola do filho pródigo]]. Não é divergência: alinha-se às **penas relativas e temporárias** de Kardec (LE, q. 1009 ss.; negação do inferno eterno). Registrado apenas para evitar leitura fora de contexto.
+> Ao responder uma leitora sobre Justiça e Perdão, Yvonne usa vocabulário tradicional forte — "pecado mortal", "irá para o inferno", réprobos "prisioneiros para sempre". A própria autora **resolve a expressão no mesmo trecho**, em chave espírita: o "inferno" é "uma encarnação imposta pela Lei, na Terra mesma ou em outros planetas inferiores"; o delinquente "não estará perdido", "à custa de sofrimentos resgatará os débitos do passado, tornando, assim, ao Pai redimido", e ela invoca a [[wiki/conceitos/parabola-do-filho-prodigo|parábola do filho pródigo]]. Não é divergência: alinha-se às **penas relativas e temporárias** de Kardec (LE, q. 1009 ss.; negação do inferno eterno). Registrado apenas para evitar leitura fora de contexto.
 
 ## Divergências
 

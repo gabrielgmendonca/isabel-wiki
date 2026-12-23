@@ -17,38 +17,38 @@ status: ativo
 - **Autor espiritual:** Emmanuel
 - **Médium:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier)
 - **Recepção:** 24/10/1938 a 09/02/1939, em Pedro Leopoldo–MG
-- **Primeira edição:** 1939
+- **Primeira edição:** 1940 (mensagens datadas de 1938–1939)
 - **Editora:** FEB
 - **Gênero:** romance histórico psicografado — confissão reencarnatória de Emmanuel
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ha/HaIntrod.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ha/HaIntrod.html)
 
 ## Estrutura
 
-A obra abre com o testemunho íntimo "Ao leitor — Na intimidade de Emmanuel" — comunicações do autor espiritual ao grupo mediúnico de Pedro Leopoldo durante a recepção — seguido por **20 capítulos organizados em dois arcos narrativos intercalados**: o "passado" (Roma e Galileia, 31–33 d.C., culminando no Calvário) e o "presente posterior" (Cafarnaum/Roma, 46 d.C., até a destruição de Pompeia em 79 d.C.).
+A obra abre com o testemunho íntimo "Ao leitor — Na intimidade de Emmanuel" — comunicações do autor espiritual ao grupo mediúnico de Pedro Leopoldo durante a recepção — seguido por **20 capítulos em duas partes de dez, em ordem cronológica**: a primeira (Roma e Galileia, 31–33 d.C., culminando no Calvário) e a segunda (Cafarnaum/Roma, 46 d.C., até a destruição de Pompeia em 79 d.C.).
 
-| Arco | Cap. | Título | Ambientação |
-|------|------|--------|-------------|
-| Passado | 1 | Dois amigos | Roma, ano 31 — Públio e [[wiki/personalidades/flaminio-severus|Flamínio Severus]], sonho de vida pregressa |
-| Presente | 1 | A morte de Flamínio | Cafarnaum, ano 46 — retorno de Públio a Roma |
-| Passado | 2 | Um escravo | Roma, ano 31–32 |
-| Presente | 2 | Sombras e núpcias | Roma, ano 46 |
-| Passado | 3 | Em casa de [[wiki/personalidades/poncio-pilatos|Pilatos]] | Jerusalém, ano 32 — assédio de Pilatos; pacto de Fúlvia e Sulpício |
-| Presente | 3 | Planos da treva | Roma, intrigas familiares |
-| Passado | 4 | Na Galileia | Cafarnaum, doença de Flávia |
-| Presente | 4 | Tragédias e esperanças | Roma |
-| Passado | 5 | O Messias de Nazaret | Cafarnaum, ano 33 — encontro de Públio com Jesus |
-| Presente | 5 | Nas catacumbas da fé e no circo do martírio | Roma, ano 58 — prisão nas catacumbas e martírio, sob Nero |
-| Passado | 6 | O rapto | Galileia, sequestro de Márcus |
-| Presente | 6 | Alvoradas do Reino do Senhor | Plano espiritual — Lívia recebida por Jesus |
-| Passado | 7 | As pregações do Tiberíade | Galileia, sermão à beira-mar |
-| Presente | 7 | Teias do infortúnio | Roma, expiação de Públio |
-| Passado | 8 | No grande dia do Calvário | Jerusalém, ano 33 |
-| Presente | 8 | Na destruição de Jerusalém | Palestina, ano 70 |
-| Passado | 9 | A calúnia vitoriosa | Palestina, expulsão de Lívia |
-| Presente | 9 | Lembranças amargas | Roma |
-| Passado | 10 | O Apóstolo da Samaria | Vale de Siquém — martírio de Simeão |
-| Presente | 10 | Nos derradeiros minutos de Pompeia | Pompeia, ano 79 |
+| Parte | Cap. | Título | Ambientação |
+|-------|------|--------|-------------|
+| 1ª | 1 | Dois amigos | Roma, ano 31 — Públio e [[wiki/personalidades/flaminio-severus|Flamínio Severus]], sonho de vida pregressa |
+| 1ª | 2 | Um escravo | Roma, ano 31–32 |
+| 1ª | 3 | Em casa de [[wiki/personalidades/poncio-pilatos|Pilatos]] | Jerusalém, ano 32 — assédio de Pilatos; pacto de Fúlvia e Sulpício |
+| 1ª | 4 | Na Galileia | Cafarnaum, doença de Flávia |
+| 1ª | 5 | O Messias de Nazaret | Cafarnaum, ano 33 — encontro de Públio com Jesus |
+| 1ª | 6 | O rapto | Galileia, sequestro de Márcus |
+| 1ª | 7 | As pregações do Tiberíade | Galileia, sermão à beira-mar |
+| 1ª | 8 | No grande dia do Calvário | Jerusalém, ano 33 |
+| 1ª | 9 | A calúnia vitoriosa | Palestina, expulsão de Lívia |
+| 1ª | 10 | O Apóstolo da Samaria | Vale de Siquém — martírio de Simeão |
+| 2ª | 1 | A morte de Flamínio | Cafarnaum, ano 46 — retorno de Públio a Roma |
+| 2ª | 2 | Sombras e núpcias | Roma, ano 46 |
+| 2ª | 3 | Planos da treva | Roma, intrigas familiares |
+| 2ª | 4 | Tragédias e esperanças | Roma |
+| 2ª | 5 | Nas catacumbas da fé e no circo do martírio | Roma, ano 58 — prisão nas catacumbas e martírio, sob Nero |
+| 2ª | 6 | Alvoradas do Reino do Senhor | Plano espiritual — Lívia recebida por Jesus |
+| 2ª | 7 | Teias do infortúnio | Roma, expiação de Públio |
+| 2ª | 8 | Na destruição de Jerusalém | Palestina, ano 70 |
+| 2ª | 9 | Lembranças amargas | Roma |
+| 2ª | 10 | Nos derradeiros minutos de Pompeia | Pompeia, ano 79 |
 
 ## Resumo por eixos
 
@@ -58,7 +58,7 @@ A obra abre com mensagens psicografadas em Pedro Leopoldo entre setembro de 1938
 
 > "Para mim essas recordações têm sido muito suaves, mas também muito amargas. Suaves pela rememoração das lembranças amigas, mas profundamente dolorosas, considerando o meu coração empedernido, que não soube aproveitar o minuto radioso que soara no relógio da minha vida de Espírito, há dois mil anos."
 
-### O minuto glorioso (cap. 5 do passado)
+### O minuto glorioso (1ª parte, cap. 5)
 
 Núcleo doutrinário do livro. Em Cafarnaum, no crepúsculo de um dia da Galileia, Públio encontra Jesus à margem do lago de Genesaré. O Mestre o reconhece como *"senador"*, anuncia-se *"Pastor das almas humanas, desde a formação deste planeta"* e fixa o livre-arbítrio como eixo da redenção:
 
@@ -70,11 +70,11 @@ A filha leprosa [[wiki/personalidades/flavia-lentulia|Flávia]] é curada não p
 
 Caluniada por [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] e pelo lictor [[wiki/personalidades/sulpicio-tarquinius|Sulpício Tarquínius]] no gabinete de [[wiki/personalidades/poncio-pilatos|Pilatos]], [[wiki/personalidades/livia|Lívia]] é afastada afetivamente por Públio durante 25 anos. Cristã convertida pela serva [[wiki/personalidades/ana-samaritana|Ana]] e pelo apóstolo [[wiki/personalidades/simeao-da-samaria|Simeão da Samaria]], frequenta as catacumbas em Roma sob Nero. Presa numa reunião dirigida por [[wiki/personalidades/joao-de-cleofas|João de Cleofas]] (emissário da igreja de Antioquia), troca, no cárcere, a toga patrícia pela túnica da serva — "buscar o Reino de Jesus com as vestiduras singelas dos que passaram pelo mundo no torvelinho doloroso das provações" — e morre nas feras do Circo Máximo.
 
-### O Plano espiritual após a desencarnação (cap. 6 do presente)
+### O Plano espiritual após a desencarnação (2ª parte, cap. 6)
 
 Lívia desperta nos braços de Simeão, contempla o "caminho radioso" entre a Terra e o Céu, é recebida por Jesus em paisagem de "muitas moradas" e pede para retornar como espírito protetor de Públio. Página doutrinária central da obra sobre a continuidade da vida após a morte e a ação dos espíritos protetores sobre os encarnados.
 
-### Simeão da Samaria (cap. 10 do passado)
+### Simeão da Samaria (1ª parte, cap. 10)
 
 Apóstolo samaritano septuagenário, recolhe Lívia e Ana em fuga do lictor [[wiki/personalidades/sulpicio-tarquinius|Sulpício Tarquínius]], esconde-as em refúgio escavado nas rochas e enfrenta o martírio na cruz para salvá-las. Encarna a doutrina do perdão até a morte e da rejeição da legítima defesa: *"sou dos que negam o próprio direito da chamada legítima defesa, porque está escrito na Lei que 'Não Matarás', sem nenhuma cláusula que autorize o homem a eliminar o seu irmão"*. Quando Sulpício também morre — a cruz tomba sobre seu crânio — Lívia toma a frente da assembleia samaritana e pronuncia oração que inclui o algoz: *"Queremos esquecer a sua infâmia, como perdoaste aos teus algozes do alto da cruz infamante do martírio… Ajuda-nos, Senhor, para que compreendamos e pratiquemos os teus ensinos!"*
 
@@ -144,15 +144,15 @@ Figuras menores sem página própria: os servos **Comênio**, homem de confianç
 
 Não-divergências (registradas, mas sem callout):
 
-- O **tribunal espiritual de magistrados** que sentencia Públio antes do renascimento é dramatização literária do exame da vida que LE q. 330+ trata em chave fenomenológica — não constitui divergência doutrinária.
+- O **tribunal espiritual de magistrados** que sentencia Públio antes do renascimento é dramatização literária do exame da vida que LE q. 258 e 975 trata em chave fenomenológica — não constitui divergência doutrinária.
 - A **cura por contato direto de Jesus** em Cafarnaum é coerente com a ação fluídica que Kardec acolhe em Gênese cap. XIV (Os fluidos).
 - O **suicídio de [[wiki/personalidades/poncio-pilatos|Pilatos]] nas Gálias** segue tradição patrística (Eusébio); não é matéria doutrinária.
 
 ## Continuação
 
-A obra tem continuação narrativa direta em [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1939) — recepção concluída em Pedro Leopoldo, 19/12/1939, ainda no mesmo ciclo. Centrada em Célia, a história desloca o eixo doutrinário do "minuto glorioso" do livre-arbítrio (cap. 5 daqui) para o **perdão setenta vezes sete como gate da reencarnação coletiva** (cap. 7 "Nas Esferas Espirituais" de lá), trazendo Pompílio Crasso reencarnado como [[wiki/personalidades/helvidio-lucius|Helvídio Lucius]] e Públio Lêntulus retornando como o escravo [[wiki/personalidades/nestorio|Nestório]].
+A obra tem continuação narrativa direta em [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1940) — recepção concluída em Pedro Leopoldo, 19/12/1939, ainda no mesmo ciclo. Centrada em Célia, a história desloca o eixo doutrinário do "minuto glorioso" do livre-arbítrio (cap. 5 daqui) para o **perdão setenta vezes sete como gate da reencarnação coletiva** (cap. 7 "Nas Esferas Espirituais" de lá), trazendo Pompílio Crasso reencarnado como [[wiki/personalidades/helvidio-lucius|Helvídio Lucius]] e Públio Lêntulus retornando como o escravo [[wiki/personalidades/nestorio|Nestório]].
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ha/HaIntrod.htm>
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ha/HaIntrod.html>

@@ -39,7 +39,7 @@ Este é o pórtico natural do capítulo — e o melhor ponto de partida para uma
 
 A epígrafe, como impressa em *Pão Nosso*:
 
-> "Mas recebereis o poder do Espírito Santo, que há de vir sobre vós; e ser-me-eis testemunhas, tanto em Jerusalém como em toda a Judeia e Samaria, e até aos confins da Terra." (At 1.8)
+> "Mas recebereis a virtude do Espírito Santo, que há de vir sobre vós; e ser-me-eis testemunhas, tanto em Jerusalém como em toda a Judeia e Samaria, e até aos confins da Terra." (At 1.8)
 
 Atos 1.8 é a **última palavra de Jesus antes da ascensão** e retoma o que Ele havia prometido no cenáculo, em [[wiki/biblia/joao/14#16|João 14:16-17]] e [[wiki/biblia/joao/14#26|14:26]] — passagem que Kardec recolhe integralmente como epígrafe do capítulo do [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] dedicado ao Cristo Consolador:
 
@@ -53,11 +53,11 @@ Vale reparar em **onde a epígrafe de Kardec começa**. Ele não recorta o vers�
 
 Três consequências para a leitura do capítulo:
 
-1. **O "poder" não é faculdade psíquica; é revelação.** Na chave espírita, "receber o poder do Espírito Santo" não é ganhar dom mediúnico nem experiência extática: é ser alcançado pela Terceira Revelação — o [[wiki/conceitos/tres-revelacoes|Consolador prometido]] — e passar a saber *donde vem, para onde vai e por que está na Terra*. É conhecimento que responsabiliza.
+1. **O "poder" não é faculdade psíquica; é revelação.** Na chave espírita, *receber o poder do Espírito Santo* não é ganhar dom mediúnico nem experiência extática: é ser alcançado pela Terceira Revelação — o [[wiki/conceitos/tres-revelacoes|Consolador prometido]] — e passar a saber *donde vem, para onde vai e por que está na Terra*. É conhecimento que responsabiliza.
 2. **Pentecostes não é evento encerrado.** At 2:17 cumpre Joel — a [[wiki/conceitos/mediunidade|mediunidade]] deixa de ser privilégio sacerdotal e se universaliza. Nessa leitura, o "poder" de At 1.8 continua sendo derramado; o que muda é quem se dispõe a recebê-lo.
 3. **A promessa e o encargo estão na mesma frase.** Receber o poder e ser testemunha não são dois momentos do versículo — são um só. Emmanuel apenas leva a sério a conjunção: **quem recebe sem testemunhar não recebeu**.
 
-A literatura de nível 3 prolonga a mesma tese. [[wiki/obras/o-consolador|*O Consolador*]] (Emmanuel/Chico, 1940) dedica-lhe o título e reafirma que o Espiritismo evangélico é o Consolador de Jo 14:16, e que ele não vem exterminar as outras crenças, mas transformá-las pelo esclarecimento; e [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] (1939) localiza a promessa na história — [[wiki/personalidades/allan-kardec|Allan Kardec]] nasce em 1804 *"com a sagrada missão de abrir caminho ao Espiritismo, a grande voz do Consolador prometido ao mundo pela misericórdia de Jesus-Cristo"* (cap. 22).
+A literatura de nível 3 prolonga a mesma tese. [[wiki/obras/o-consolador|*O Consolador*]] (Emmanuel/Chico, 1941) dedica-lhe o título e reafirma que o Espiritismo evangélico é o Consolador de Jo 14:16, e que ele não vem exterminar as outras crenças, mas transformá-las pelo esclarecimento; e [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] (1939) localiza a promessa na história — [[wiki/personalidades/allan-kardec|Allan Kardec]] nasce em 1804 *"com a sagrada missão de abrir caminho ao Espiritismo, a grande voz do Consolador prometido ao mundo pela misericórdia de Jesus-Cristo"* (cap. 22).
 
 > [!note] Nota de tradução — "poder" ou "virtude"?
 > A Almeida Corrigida Fiel publicada em [[wiki/biblia/atos/1#8|Atos 1:8]] verte o mesmo termo grego (*dýnamis*) por **"virtude"**: *"recebereis a virtude do Espírito Santo"*. A diferença não é ornamental — **todo o capítulo gira sobre a palavra "poder"**. Emmanuel aproveita a versão que traz "poder" para construir, nas sentenças 6 e 7, uma antítese entre dois poderes: o que a Terra já conhece e o que Jesus concede. Com "virtude" a antítese se desfaz. Quem usar o capítulo em palestra deve saber que está trabalhando com uma escolha de tradução, e que ela é produtiva.
@@ -74,7 +74,7 @@ A literatura de nível 3 prolonga a mesma tese. [[wiki/obras/o-consolador|*O Con
 
 A abertura concede o título — *Salvador do Mundo* — e imediatamente o esvazia de sentido vicário. O "mas" é a articulação inteira do capítulo: a salvação de Jesus **opera por cooperação, não por substituição**. O erro que Emmanuel corta pela raiz é o do discípulo que, tendo aceito o Cristo, considera a conta liquidada.
 
-Kardec fecha a mesma porta no capítulo que traz a divisa da Doutrina:
+O Espírito Paulo fecha a mesma porta no capítulo do ESE que traz a divisa da Doutrina:
 
 > "Não só ela evitará que pratiqueis o mal, como também fará que pratiqueis o bem, porquanto uma virtude negativa não basta: é necessária uma virtude ativa; para fazer-se o bem, mister sempre se torna a ação da vontade; para não se praticar o mal, bastam as mais das vezes a inércia e a despreocupação." (ESE, cap. XV, item 10)
 
@@ -96,7 +96,7 @@ O Pentateuco oferece o caso clínico. Em [[wiki/obras/ceu-e-inferno|*O Céu e o 
 
 > "Sua vida foi inútil para o bem e por isso mesmo culpada, pois o mal nasce do bem negligenciado. Compreendei bem todos que não basta abster-vos das faltas: é preciso praticar as virtudes que lhes são opostas." (C&I, 2ª parte, cap. VII, "Angèle")
 
-*"O mal nasce do bem negligenciado"* é a formulação mais compacta de LE q. 642 em toda a Codificação, e o antídoto exato contra a leitura confortável do cap. 173.
+*"O mal nasce do bem negligenciado"* resume em uma frase o que LE q. 642 ensina, e o antídoto exato contra a leitura confortável do cap. 173.
 
 O nível 3 dá o mesmo caso em registro narrativo. O próprio [[wiki/personalidades/andre-luiz|André Luiz]] de [[wiki/obras/nosso-lar|*Nosso Lar*]] (1944) desperta em sofrimento nas zonas inferiores **sem ter sido, aos olhos do mundo, uma má pessoa**: médico respeitado, sem crime que a lei alcançasse. O diagnóstico é de imprevidência moral, não de perversidade — e a lição que Clarêncio dá à mãe queixosa do cap. 13 vale para todo o eixo: *"Os que não cooperam não recebem cooperação. Isso é da lei eterna."*
 
@@ -175,7 +175,7 @@ O verbo é *observando-vos*. A credencial é visível e alheia — quem certific
 
 #### Um caso: o Nobel recusado como mérito
 
-O maior título que o mundo tinha a oferecer chegou a ser proposto a Chico Xavier. Em fins dos anos 1970 correu campanha, no Brasil e fora dele, para indicá-lo ao **Prêmio Nobel da Paz**. Perguntado a respeito, respondeu que aceitaria a gentileza por cortesia, mas registrou:
+O maior título que o mundo tinha a oferecer chegou a ser proposto a Chico Xavier. Por volta de 1980 correu campanha, no Brasil e fora dele, para indicá-lo ao **Prêmio Nobel da Paz**. Perguntado a respeito, respondeu que aceitaria a gentileza por cortesia, mas registrou:
 
 > "Num caso de generosidade espontânea (…) e conquanto me reconheça sem qualquer merecimento para a concessão proposta (…) creio que ele terá tido o propósito de homenagear a Doutrina Espírita ligada ao Evangelho de Jesus, e não a mim." (Chico Xavier, entrevista, in *Entender Conversando*, cap. 9)
 
@@ -225,9 +225,9 @@ Emmanuel registra o saldo em duas colunas simétricas: com as vitórias, garanti
 
 > "sou recompensado além de minhas secretas aspirações. Sou hoje feliz, muito feliz por poder dizer-vos que todo aquele que se elevar será abaixado, e que aquele que se humilhar será elevado." (C&I, 2ª parte, cap. VIII, "Szymel Slizgol")
 
-O detalhe mais fino do relato é a virada moral. Slizgol conta que, um dia antes de começar a estender a mão, ouviu *"Não façais aos outros aquilo que não gostaríeis que vos fizessem"* — e que se surpreendia acrescentando: *"Mas fazei-lhes ao contrário o que gostaríeis que vos fosse feito."* É a passagem da regra negativa à positiva, exatamente o movimento de LE q. 642, encontrado sozinho por um mendigo analfabeto de Vilna.
+O detalhe mais fino do relato é a virada moral. Slizgol conta que, um dia antes de começar a estender a mão, ouviu *"Não façais aos outros aquilo que não gostaríeis que vos fizessem"* — e que se surpreendia acrescentando: *"Mas fazei-lhes ao contrário o que gostaríeis que vos fosse feito."* É a passagem da regra negativa à positiva, exatamente o movimento de LE q. 642, encontrado pelo mendigo de Vilna.
 
-Os dois casos são o mesmo Espírito em posições opostas da tabela: **Slizgol foi rainha de Oude, e deixou de ser**.
+São dois Espíritos distintos, um em cada coluna da tabela. Mas o segundo já esteve na primeira: antes de ser mendigo, Slizgol fora ele próprio soberano. Ele mostra que se pode passar de uma coluna à outra.
 
 ### 5. Pregadores, literatos, simpatizantes — e testemunhas (sentença 8)
 
@@ -237,7 +237,7 @@ O fecho enumera três figuras respeitáveis — o **orador**, o **escritor**, o 
 
 "Trabalhador Divino" retoma o cap. 90 da mesma obra, onde Emmanuel prefere ao Cristo dos títulos sublimes a apresentação do Batista: Jesus de pá nas mãos. Identificar-se com Ele, portanto, é identificar-se pelo trabalho — coerente com o eixo de abertura de *Pão Nosso* ([[wiki/obras/pao-nosso]], eixo 1).
 
-Kardec formula o mesmo critério em termos de prova pública:
+O Espírito Luís formula o mesmo critério em termos de prova pública:
 
 > "se, em apoio das palavras, apresentam os atos, podereis então dizer: Estes são realmente enviados de Deus. Desconfiai, porém, das palavras melífluas" (ESE, cap. XXI, item 8)
 
@@ -253,7 +253,7 @@ Não foi retórica. O apóstolo sustentou-se com as próprias mãos, no ofício 
 
 [[wiki/obras/paulo-e-estevao|*Paulo e Estêvão*]] (Emmanuel/Chico, 1942) dedica ao episódio um capítulo inteiro — o cap. 2 da 2ª parte, intitulado **"O tecelão"** — e nomeia o ofício pelo lado do tear em vez do produto acabado. Não há divergência entre as duas designações: o posto de trabalho no oásis, descrito no romance, produzia *"tapetes de lã e dos tecidos resistentes do pelo caprino, destinados a barracas de viagem"* — o *cilicium*, tecido de pelo de cabra com que se faziam as tendas, especialidade da Cilícia natal de Paulo. **Tecelão e fabricante de tendas são o mesmo ofício**, visto do tear ou da barraca; e Emmanuel põe justamente **Áquila e Prisca** como o casal de tecelões com quem Saulo trabalha, os mesmos de At 18, *"do mesmo ofício"*.
 
-O que o romance acrescenta é o **sentido moral do retorno ao tear**, e é onde ele toca o cap. 173 de perto. Convertido, sem recursos e sem prestígio, Saulo recebe de Gamaliel um conselho que é a sentença 4 dita noventa anos antes:
+O que o romance acrescenta é o **sentido moral do retorno ao tear**, e é onde ele toca o cap. 173 de perto. Convertido, sem recursos e sem prestígio, Saulo recebe de Gamaliel um conselho que é a sentença 4 dita oito anos antes:
 
 > "Foste humilde tecelão antes de conquistar os títulos honoríficos de Jerusalém… Agora que te candidatas a servir o Messias na Jerusalém da Humanidade, é bom que voltes a ser modesto tecelão. (…) Ser tecelão, depois de ter sido rabino, é para mim mais honroso que descansar sobre os títulos ilusórios, conquistados num mundo onde a maioria dos homens ignora o bem e a verdade." (Emmanuel / Chico Xavier, *Paulo e Estêvão*, 2ª parte, cap. 2)
 
@@ -353,7 +353,7 @@ O material dá um arco fechado de cerca de **60 minutos, em sete tempos**, com m
    Ou seja: a plateia ouve a resposta antes da pergunta, sem saber que a ouviu. Quando o tempo 5 chegar à tríade (pregador, literato, simpatizante) e ao critério que a desmonta, o ouvinte já tem o refrão na cabeça. **Não anunciar isso na abertura** — o efeito depende de a ligação ser feita pelo ouvinte, não pelo expositor; no máximo, retomar o verso de passagem no tempo 5.
 1. **Abertura — a promessa** (≈8 min). Jo 14:16-17 e 26, depois At 1.8. A pergunta que abre: *o que Jesus prometeu, exatamente?* Resposta em ESE cap. VI, item 4 — o Consolador é a Terceira Revelação, e ela chega junto com um encargo, na mesma frase do versículo. Entra-se no tema pelo dom recebido, não pela cobrança.
 2. **A tabela dos dois poderes** (≈10 min). Visual, memorável; a assimetria dos gerúndios dá um minuto inteiro de desenvolvimento. Fechar com Mt 20:26 em ESE cap. VII.
-3. **Os dois casos de Kardec** (≈12 min). A rainha de Oude e Szymel Slizgol, nessa ordem — a mesma alma nas duas colunas. É o momento narrativo da palestra, e o mais eficaz: Kardec, não literatura posterior, e com falas dos próprios Espíritos.
+3. **Os dois casos de Kardec** (≈12 min). A rainha de Oude e Szymel Slizgol, nessa ordem — dois Espíritos, um em cada coluna; o segundo já fora príncipe tirano e mudou de lado. É o momento narrativo da palestra, e o mais eficaz: Kardec, não literatura posterior, e com falas dos próprios Espíritos.
 4. **Não basta não fazer o mal** (≈10 min). Ler e discutir **LE q. 642** em voz alta com a plateia; o caso de Angèle como ilustração. Aqui a palestra vira exame de consciência, e a maioria dos ouvintes se descobre na descrição — é o ponto de virada.
 5. **A tríade final e o fecho** (≈10 min). Pregador, literato, simpatizante. Funciona como espelho para plateia de casa espírita, inclusive para quem está na tribuna — e dizê-lo do próprio púlpito é o que dá autoridade à frase. Depois, **LE q. 625** lida integralmente: o Cristo salva enquanto modelo, o que devolve a pergunta ao ouvinte.
 6. **Encerramento — a condição** (≈5 min). **"Redenção"**, de Ariovaldo Filho e Humberto Braga, cuja letra é a própria passagem de João 14: *"Se me amais então guardai os meus mandamentos / E eu pedirei ao meu pai e ele vos enviará…"*, com o refrão *"Com o Consolador a redenção virá"*. Cifra em [Acervo Espírita](https://acervoespirita.com.br/cifra/musica/id/245/nome/REDEN%C3%87%C3%83O).
@@ -418,10 +418,10 @@ Dois recursos de reserva, conforme o tempo e a plateia: o caso do **Nobel** de C
 
 ### Nível 3 — autores consagrados
 
-- XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*, cap. 173 ("Como testemunhar"). Rio de Janeiro: FEB, 1950. Edição consultada: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]]. Transcrição online: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pn/Pn173.htm). Obra protegida (detentor: FEB) — citações curtas, análise majoritariamente em paráfrase; aquisição em [FEB Editora](https://www.febeditora.com.br/pao-nosso--brochura-).
+- XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*, cap. 173 ("Como testemunhar"). Rio de Janeiro: FEB, 1950. Edição consultada: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]]. Transcrição online: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pn/Pn173.html). Obra protegida (detentor: FEB) — citações curtas, análise majoritariamente em paráfrase; aquisição em [FEB Editora](https://www.febeditora.com.br/pao-nosso--brochura-).
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*, cap. 22. Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]].
 - XAVIER, Francisco Cândido (Emmanuel). *Paulo e Estêvão*, 2ª parte, cap. 2 ("O tecelão"). Rio de Janeiro: FEB, 1942. Edição: [[raw/mediuns/chico-xavier/emmanuel/paulo-e-estevao]].
-- XAVIER, Francisco Cândido (Emmanuel). *O Consolador*. Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]]. **Citada sem número de questão** — a transcrição em `raw/` perdeu a numeração da maioria das 412 questões; conferir na edição impressa antes de fixar número em slide.
+- XAVIER, Francisco Cândido (Emmanuel). *O Consolador*. Rio de Janeiro: FEB, 1941. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]]. **Citada sem número de questão** — a transcrição em `raw/` perdeu a numeração da maioria das 411 questões; conferir na edição impressa antes de fixar número em slide.
 - XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*, caps. 4 e 13. Rio de Janeiro: FEB, 1944. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
 - XAVIER, Francisco Cândido (Humberto de Campos). *Brasil, Coração do Mundo, Pátria do Evangelho*. Rio de Janeiro: FEB, 1938. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/brasil-coracao-do-mundo-patria-do-evangelho]].
 - XAVIER, Francisco Cândido. *Entender Conversando*, caps. 8 e 9. Compilação de 22 entrevistas concedidas entre 1950 e 1983. Edição: [[raw/mediuns/chico-xavier/emmanuel/entender-conversando]]. **As falas citadas são do próprio Chico Xavier**, em voz própria — não de Emmanuel.

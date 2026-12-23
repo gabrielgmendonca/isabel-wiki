@@ -24,9 +24,9 @@ Kardec lista entre as variedades de médiuns os **sensitivos** (sensíveis à pr
 
 ### Atmosferas fluídicas (OPE)
 
-> "Cada indivíduo possui um fluido próprio que o envolve como atmosfera. [...] O pensamento cria imagens fluídicas no perispírito, como fotografias, permitindo que videntes e Espíritos leiam pensamentos alheios." (OPE, "Manifestações dos Espíritos — Fotografia e telegrafia do pensamento")
+Cada indivíduo possui um fluido próprio que o envolve como atmosfera. [...] O pensamento cria imagens fluídicas no perispírito, como fotografias, permitindo que videntes e Espíritos leiam pensamentos alheios. (OPE, "Fotografia e telegrafia do pensamento")
 
-A doutrina de Kardec das atmosferas fluídicas é o substrato: objetos manuseados longamente por uma pessoa **impregnam-se de sua emanação perispiritual**; um sensitivo extrovertido capta a impressão como se lesse uma fotografia. O fenômeno é parte da mesma fenomenologia das simpatias e antipatias instintivas (LE, q. 458).
+A doutrina de Kardec das atmosferas fluídicas é o substrato: objetos manuseados longamente por uma pessoa **impregnam-se de sua emanação perispiritual**; um sensitivo extrovertido capta a impressão como se lesse uma fotografia. O fenômeno se aproxima das simpatias e antipatias instintivas (LE, q. 386–391).
 
 ## Desdobramento em André Luiz (*Mecanismos da Mediunidade*, cap. 20)
 
@@ -34,7 +34,7 @@ A doutrina de Kardec das atmosferas fluídicas é o substrato: objetos manuseado
 
 > "Em certos indivíduos, a onda mental a expandir-se, quando em regime de 'circuito fechado', na atenção profunda, carreia consigo agentes de percepção avançada com capacidade de transportar os sentidos vulgares para além do corpo físico, no estado natural de vigília. **O fluido nervoso ou força psíquica, a desarticular-se dos centros vitais, incorpora-se aos raios de energia mental exteriorizados**, neles configurando o campo de percepção que se deseje plasmar." (*Mecanismos*, cap. 20)
 
-A função operativa: o psicômetra "desarticula" a força nervosa de núcleos específicos (visão, audição) e a transfere para a onda mental projetada, "possuindo olhos e ouvidos a distância do envoltório denso". O fenômeno é caso particular do [[wiki/conceitos/desdobramento]], em regime parcial e voluntário.
+A função operativa: o psicômetra "desarticula" a força nervosa de núcleos específicos (visão, audição) e a transfere para a onda mental projetada, possuindo "olhos e ouvidos a distância do envoltório denso". O fenômeno é caso particular do [[wiki/conceitos/desdobramento]], em regime parcial e voluntário.
 
 ### Psicometria como reflexo condicionado
 
@@ -58,7 +58,7 @@ A psicometria, como toda mediunidade, é regida pela [[wiki/conceitos/escala-esp
 
 ### Domínio estendido (cap. 20)
 
-André Luiz inclui, na mesma família de fenômenos: visão através de corpos opacos, **clarividência e clariaudiência telementadas**, "apreensão críptica da sensibilidade" (impressão de motivação oculta), recursos **radiestésicos** ("filiados notadamente aos chamados fenômenos de telestesia"). A psicometria é, portanto, espécie do gênero amplo das **percepções extra-sensoriais induzidas**, todas operadas pela mesma extroversão da força nervosa em ondas mentais carreadas por Espíritos cooperantes.
+André Luiz inclui, na mesma família de fenômenos: visão através de corpos opacos, **clarividência e clariaudiência telementadas**, "apreensão críptica da sensibilidade" (impressão de motivação oculta), recursos **radiestésicos** (filiados "notadamente aos chamados fenômenos de telestesia"). A psicometria é, portanto, espécie do gênero amplo das **percepções extra-sensoriais induzidas**, todas operadas pela mesma extroversão da força nervosa em ondas mentais carreadas por Espíritos cooperantes.
 
 ## Aplicação prática
 
@@ -93,6 +93,6 @@ Objetos colecionáveis — joias, armas, documentos antigos — são "francos me
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, caps. XIV–XVI (variedades de médiuns sensitivos, videntes, sonâmbulos). FEB.
-- Kardec, Allan. *Obras Póstumas*, "Manifestações dos Espíritos — Fotografia e telegrafia do pensamento". FEB.
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. Cap. 20 (Psicometria). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- Kardec, Allan. *Obras Póstumas*, "Fotografia e telegrafia do pensamento". FEB.
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. Cap. 20 (Psicometria). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - XAVIER, Francisco Cândido (André Luiz). *Nos Domínios da Mediunidade*. Rio de Janeiro: FEB, 1955. Cap. 26 (psicometria como espécie da fenomenologia mediúnica). Edição: [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]].

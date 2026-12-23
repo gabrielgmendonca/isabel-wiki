@@ -34,4 +34,4 @@ O guia do médium classificou-o como "Espírito endurecido" e exortou à perseve
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Xumène". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Xumène". Trad. Maria Leonor Loureiro. IPEAK.

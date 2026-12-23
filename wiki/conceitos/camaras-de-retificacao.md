@@ -16,9 +16,9 @@ Em *[[wiki/obras/nosso-lar|Nosso Lar]]*, **complexo hospitalar do [[wiki/conceit
 
 Kardec não descreve câmaras específicas, mas a base doutrinária é dada:
 
-- **Penas e gozos futuros não são lugares, são estados** (LE, q. 957–977; ESE cap. VII): o sofrimento espiritual é consequência do estado moral, não topografia infernal. As Câmaras de Retificação encarnam essa tese — são instituição de cuidado para esgotar consequências, não masmorra punitiva.
-- **Perispírito como veículo registrador** (LE, q. 257) e fluidos como suporte das paixões (Gênese, cap. XIV, item 7): o corpo fluídico guarda os efeitos das paixões. A "retificação" é, justamente, reordenação fluídica do perispírito.
-- **Sofredores antes do Umbral: erraticidade dolorosa** (LE, q. 237–257): espíritos que se separam do corpo "ainda não estão preparados para a vida espiritual" e padecem durante o tempo necessário ao despertar. As Câmaras são local de tratamento dessa fase quando a duração e a gravidade ultrapassam o que o Auxílio comporta.
+- **Penas e gozos futuros não são lugares, são estados** (LE, q. 1012; C&I, 1ª parte, cap. III): o sofrimento espiritual é consequência do estado moral, não topografia infernal. As Câmaras de Retificação encarnam essa tese — são instituição de cuidado para esgotar consequências, não masmorra punitiva.
+- **Perispírito como veículo das sensações** (LE, q. 257) e fluidos como suporte das paixões (Gênese, cap. XIV, itens 16–18): o corpo fluídico guarda os efeitos das paixões. A "retificação" é, justamente, reordenação fluídica do perispírito.
+- **Sofredores antes do Umbral: erraticidade dolorosa** (LE, q. 257): logo após a morte o Espírito não encontra explicação para o estado em que se acha, e essa situação dura enquanto houver ligação entre o corpo e o perispírito. As Câmaras são local de tratamento dessa fase quando a duração e a gravidade ultrapassam o que o Auxílio comporta.
 
 A inovação narrativa de André Luiz é apresentar o **dispositivo institucional** que mobiliza esse cuidado: enfermarias, passes de fortalecimento, expulsão de fluidos venenosos pela boca, regime de longas estadias, cooperação animal (cães, muares, íbis viajores). Tudo se aplica sobre a doutrina de Kardec das penas reparadoras como processo, não como suplício eterno.
 
@@ -47,7 +47,7 @@ A imagem é fisiológica deliberadamente: a doutrina espírita não trata o mate
 - **Separação por sexo** — pavilhões masculinos e femininos. O cap. 31 menciona "desequilibrados do sexo", em pavilhão separado.
 - **Plantões de doze horas** — máximo de doze horas por dia (oito ordinárias + quatro voluntárias) — em circunstâncias graves, mais.
 - **Hierarquia** — Tobias chefe; servidoras veteranas (Narcisa, Nemésia) como instrutoras-chave; assistentes como Salústio, Lourenço, Hermes, Venâncio.
-- **Receptor com os Samaritanos** — turmas em operação no Umbral transmitem balanços convencionais ("trinta e cinco resgatados, sete em inanição psíquica..."), e a estrutura das Câmaras prepara internação coletiva da leva.
+- **Receptor com os Samaritanos** — turmas em operação no Umbral transmitem balanços convencionais ("vinte e nove irmãos. Vinte e dois em desequilíbrio mental e sete em completa inanição psíquica"), e a estrutura das Câmaras prepara internação coletiva da leva.
 - **Cooperação com Comunicação** — quando a família terrena emite "carga de pensamentos sombrios", as Câmaras pedem providências ao Ministério da Comunicação (cap. 27, caso Ribeiro).
 
 ### Tipologia dos casos atendidos
@@ -55,7 +55,7 @@ A imagem é fisiológica deliberadamente: a doutrina espírita não trata o mate
 Ao longo dos caps. 27–34, André Luiz vê:
 
 - **Suicidas conscientes e inconscientes**, com perispírito comprometido conforme [[wiki/conceitos/suicidio|categoria diagnóstica]] estabelecida no cap. 4.
-- **"Visão de Francisco"** (cap. 29) — espíritos atormentados pela imagem do próprio cadáver, criação mental persistente. Narcisa: "A visão do cadáver, como forte criação mental deles mesmos, atormenta-os no imo da alma."
+- **"Visão de Francisco"** (cap. 29) — espíritos atormentados pela imagem do próprio cadáver, criação mental persistente. Narcisa: "A visão do cadáver, porém, como forte criação mental deles mesmos, atormenta-os no imo da alma."
 - **Casos de herança e eutanásia** (cap. 30) — vítimas e algozes de disputas patrimoniais e mortes apressadas.
 - **Vampirismo vibratório** (cap. 31) — ver [[wiki/conceitos/vampirismo-espiritual]].
 - **Mutilados, dementes, sofredores sexuais** (cap. 5, antecipado por [[wiki/personalidades/lisias|Lísias]]): pacientes cujos hábitos terrenos se imprimiram no perispírito como deformação.
@@ -69,7 +69,7 @@ A tese de Tobias condensa a teoria: "São aves e têm asas, tanto o avestruz com
 - **Em palestra sobre vida espiritual** — recurso para mostrar que **o pós-morte não é juízo instantâneo nem repouso uniforme**: há trabalho clínico continuado, com tempo proporcional ao estado moral. Ajuda a desfazer tanto a expectativa devocional ("acordo no céu") quanto a materialista ("acabou tudo").
 - **Em apoio a enlutados** — a noção de que entes queridos sofredores **estão sendo atendidos** num lugar específico, com método e companhia, transforma o luto. Sem milagre, sem desespero.
 - **Cuidado de tier** — descrição narrativa, não cartografia universal. O sofrimento pós-mortem como estado é doutrina (Kardec); a forma "Câmara de Retificação" é detalhe institucional de "Nosso Lar".
-- **Antídoto à curiosidade morbida** — Tobias corta a curiosidade voyeurística de André repetidamente (cap. 31, sobre os "desequilibrados do sexo"): "Não prossiga. O quadro seria extremamente doloroso para seus olhos. Guarde essa emoção para mais tarde." O leitor da palestra recebe o quadro completo só na medida do que tem força de aplicar.
+- **Antídoto à curiosidade morbida** — Tobias corta a curiosidade voyeurística de André repetidamente (cap. 31, sobre os "desequilibrados do sexo"): "Não prossiga [...] O quadro seria extremamente doloroso para seus olhos. Guarde essa emoção para mais tarde." O leitor da palestra recebe o quadro completo só na medida do que tem força de aplicar.
 
 ## Páginas relacionadas
 
@@ -85,6 +85,6 @@ A tese de Tobias condensa a teoria: "São aves e têm asas, tanto o avestruz com
 ## Fontes
 
 - XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944, caps. 27–34, 38, 40. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
-- Kardec, Allan. *O Livro dos Espíritos*, q. 237–257 e q. 957–977. FEB.
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. VII ("Bem-aventurados os pobres de espírito") e cap. V ("Bem-aventurados os aflitos"). FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 257 e q. 957–977. FEB.
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V ("Bem-aventurados os aflitos"). FEB.
 - Kardec, Allan. *A Gênese*, cap. XIV ("Os fluidos"), item 7. FEB.

@@ -10,15 +10,15 @@ status: ativo
 
 ## Identificação
 
-Antiga plebeia da Suburra, alçada à mais alta sociedade romana pelo casamento com **Lólio Urbico**, prefeito dos pretorianos sob Adriano. Mãe biológica oculta de **Silano Pláutius** — fruto de relação anterior com Helvídio Lucius (em sua mocidade), entregue logo após o nascimento aos cuidados de Cneio Lucius como enjeitado anônimo. Antagonista central de [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1939).
+Antiga plebeia da Suburra, alçada à mais alta sociedade romana pelo casamento com **Lólio Urbico**, prefeito dos pretorianos sob Adriano. Mãe biológica oculta de **Silano Pláutius** — de paternidade incerta para ela própria (atribuída por boatos a Helvídio Lucius, com quem se envolvera na mocidade), deixado logo após o nascimento aos cuidados de Cneio Lucius como enjeitado. Antagonista central de [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1940).
 
 ## Papel
 
-Apaixonada de longa data por Helvídio Lucius — relação que ela sabe nunca poder reaver, dada a fidelidade do tribuno a Alba Lucínia —, Cláudia Sabina interpreta o assédio do próprio marido sobre a esposa de Helvídio como traição imperdoável (não da parte do marido, mas da rival imaginada). Aliada à serva **Hatéria** e à vendedora de sortilégios da Suburra **Plotina**, urde a maquinação que destruirá a família de Helvídio: arma um encontro indecente para que a calúnia atinja Alba Lucínia e a expulse do lar. O alvo direto é a esposa; a vítima efetiva é a filha **Célia**, que se exila silenciosamente em substituição.
+Apaixonada de longa data por Helvídio Lucius, Cláudia Sabina quer separá-lo de Alba Lucínia e vê no assédio do próprio marido à rival um meio para isso: "parece querer facilitar a realização de meus projetos" (1ª parte, cap. 4). Com a serva **Hatéria** e a vendedora de sortilégios **Plotina**, da Suburra, arma a cena que faria Alba passar por adúltera: um recém-nascido enjeitado posto a seu lado enquanto dorme sob narcótico. A morte de Lólio Urbico, apresentada como suicídio, "constava do programa sinistro de Cláudia". A vítima efetiva é **Célia**, que assume a criança no lugar da mãe e é expulsa de casa (2ª parte, cap. 2).
 
 Após a morte de Adriano e o ostracismo social que se segue, Cláudia se recolhe a chácara nos arredores de Roma, entre as Vias Salária e Nomentana, e aproxima-se das comunidades cristãs sem nunca conseguir converter-se — *"sentia o coração assaz intoxicado de ódio para identificar-se com os postulados de amor e singeleza"*.
 
-Quando, dez anos depois, Hatéria confessa a maquinação à família de Helvídio, o velho censor **Fábio Cornélio** despacha à diligência punitiva o oficial de sua confiança: **Silano Pláutius** — sem saber que Silano é filho biológico de Cláudia. No instante da execução, antes de o sangue jorrar, Cláudia revela ao filho a paternidade dele e implora vingança contra Fábio. Silano cumpre o pedido: **apunhala Fábio Cornélio** em seu próprio gabinete e é, em seguida, abatido pelos pretorianos.
+Quando, dez anos depois, Hatéria confessa a maquinação à família de Helvídio, o velho censor **Fábio Cornélio** despacha à diligência punitiva o oficial de sua confiança: **Silano Pláutius** — sem saber que Silano é filho biológico de Cláudia. Já com as veias abertas, Cláudia revela ao oficial que é sua mãe e, com novas calúnias, incita-o contra o censor. Transtornado, Silano volta a Roma, **mata Fábio Cornélio** em seu gabinete e é em seguida abatido pelos guardas (2ª parte, cap. 5).
 
 No plano espiritual, Cláudia Sabina passa a habitar as **regiões mais sombrias**, atormentada pelo remorso. Cneio Lucius a visita repetidas vezes — *"as últimas visitas que lhe fiz, na região das sombras, deixaram-me envolto num véu de amargura"* — sem conseguir penetrar a "caligem dos pensamentos". Na assembleia que decide a próxima reencarnação coletiva do grupo, Cneio é o **primeiro a estender-lhe os braços**, acolhendo-a como filha em seu lar futuro — gesto que, somado à aparição luminosa de Célia, finalmente comove Cláudia ao perdão.
 
@@ -35,4 +35,4 @@ No plano espiritual, Cláudia Sabina passa a habitar as **regiões mais sombrias
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
+- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].

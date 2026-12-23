@@ -12,11 +12,11 @@ status: rascunho
 
 Marcha ascendente do Espírito em direção à perfeição, **finalidade da criação** e motivo da encarnação. Princípio transversal ao LE; ver especialmente q. 115–122 e q. 780–784.
 
-> "Deus criou todos os Espíritos simples e ignorantes, isto é, sem saber. A cada um deu determinada missão, com o fim de esclarecê-los e de os fazer chegar progressivamente à perfeição, pelo conhecimento da verdade, para aproximá-los de si." (LE, q. 115)
+> "Deus criou todos os Espíritos simples e ignorantes, isto é, sem saber. A cada um deu determinada missão, com o fim de esclarecê-los e de os fazer chegar progressivamente à perfeição, pelo conhecimento da verdade, e para aproximá-los de si." (LE, q. 115)
 
 ## Igualdade de origem
 
-**Todos** os Espíritos são criados simples e ignorantes; nenhum é criado bom ou mau, superior ou inferior (LE, q. 115). A desigualdade atual é fruto das trajetórias — uns avançaram mais depressa no livre exercício da vontade (LE, q. 115).
+**Todos** os Espíritos são criados simples e ignorantes; nenhum é criado bom ou mau, superior ou inferior (LE, q. 115). A desigualdade atual é fruto das trajetórias — uns avançaram mais depressa, conforme a experiência alcançada e a vontade com que obram (LE, q. 115, 804).
 
 ## Não-retrogressão
 
@@ -52,7 +52,7 @@ Em *Cristianismo e Espiritismo* (cap. XI, "Renovação"), Denis destaca que o Es
 
 Ver [[wiki/obras/cristianismo-e-espiritismo]].
 
-Em *O Grande Enigma* (caps. VI e XV–XVI), Denis desenvolve a "lei circular": a vida se desenrola em ciclos — nascimento, juventude, maturidade, velhice, morte — que se repetem em espiral ascendente. "A lei do progresso não se detém no homem; ela prossegue através dos mundos invisíveis, sob formas cada vez mais sutis, de potências em potências, de glórias em glórias até ao infinito, até Deus" (cap. VI). No cap. XVI, Denis projeta o progresso coletivo: o séc. XX como "século do espírito", sucedendo ao séc. XIX da matéria.
+Em *O Grande Enigma* (caps. VI e XV–XVI), Denis desenvolve a "lei circular": a vida se desenrola em ciclos — nascimento, juventude, maturidade, velhice, morte — que se repetem em espiral ascendente. "ela prossegue através dos mundos invisíveis, sob formas cada vez mais sutis; ela prossegue de potências em potências, de glórias em glórias até ao infinito, até Deus" (cap. VI). No cap. XVI, Denis projeta o progresso coletivo: o séc. XX como "século do espírito", sucedendo ao séc. XIX da matéria.
 
 Ver [[wiki/obras/o-grande-enigma]].
 

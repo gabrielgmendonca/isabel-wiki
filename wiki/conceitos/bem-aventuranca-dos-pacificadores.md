@@ -26,7 +26,7 @@ A fórmula tem peso preciso. Kardec conecta-a à promessa aos brandos: "justiça
 
 "Pesquisai a origem desses acessos de demência passageira que vos assemelham ao bruto (...); pesquisai e, quase sempre, deparareis com o orgulho ferido" (Espírito protetor, ESE, cap. IX, item 9). O pacificador é, antes de tudo, quem pacificou **em si próprio** a fonte habitual das brigas: o amor-próprio. Enquanto o orgulho reinar internamente, não há como levar paz a fora.
 
-Kardec rebate a desculpa fisiológica: "O corpo não dá cólera àquele que não na tem. (...) Todas as virtudes e todos os vícios são inerentes ao Espírito" (ESE, cap. IX, item 10). O temperamento pode inclinar, mas não determina; o Espírito pacificador é pacificador também num corpo irritável.
+Uma instrução assinada por Hahnemann rebate a desculpa fisiológica: "O corpo não dá cólera àquele que não na tem. (...) Todas as virtudes e todos os vícios são inerentes ao Espírito" (Hahnemann, ESE, cap. IX, item 10). O temperamento pode inclinar, mas não determina; o Espírito pacificador é pacificador também num corpo irritável.
 
 ### Reconciliação como dever prioritário
 
@@ -44,7 +44,7 @@ A bem-aventurança é inseparável do preceito do capítulo X: "Reconciliai-vos 
 
 ### Pacificadores vs. apaziguadores falsos
 
-Há paz aparente que só acomoda a injustiça, adiando-a. Jesus adverte: "Não julgueis que vim trazer a paz à Terra; não vim trazer a paz, mas a espada" (S. Mateus, 10:34). A bem-aventurança não abençoa quem "apaga a luz para que não haja brigas"; abençoa quem **constrói paz real**, a custo de verdade dita, injustiça denunciada e reconciliação promovida. Paz sem justiça é indiferença travestida.
+Há paz aparente que só acomoda a injustiça, adiando-a. Jesus adverte: "Não cuideis que vim trazer a paz à terra; não vim trazer paz, mas espada" (S. Mateus, 10:34). A bem-aventurança não abençoa quem *apaga a luz para que não haja brigas*; abençoa quem **constrói paz real**, a custo de verdade dita, injustiça denunciada e reconciliação promovida. Paz sem justiça é indiferença travestida.
 
 ### Paz interior como condição
 
@@ -71,5 +71,5 @@ Pacificar começa por não atiçar: não repassar fofoca, não esquentar discór
 ## Fontes
 
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. IX ("Bem-aventurados os que são brandos e pacíficos"), itens 1–10.
-- Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. XVIII ("Os tempos chegados").
+- Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. XVIII ("São chegados os tempos").
 - *Novo Testamento*. S. Mateus 5:9, 21–22.

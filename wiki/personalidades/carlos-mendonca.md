@@ -18,11 +18,11 @@ A wiki não dispõe de detalhes biográficos ou de obra editorial publicada de s
 
 Carlos Mendonça opera como **estudioso-expositor**, não como autor doutrinário. Três traços metodológicos se repetem nas palestras ingeridas:
 
-1. **Pergunta evangélica como ponto de partida.** O texto bíblico (geralmente Marcos ou Mateus) é lido in extenso e interrogado: "qual o sentido literal? qual o sentido espiritual? como Kardec o lê?". A leitura literal nunca é descartada — é o degrau inicial; a leitura espírita é o degrau seguinte, sustentada por citações do ESE e por comentadores complementares.
+1. **Pergunta evangélica como ponto de partida.** O texto bíblico (geralmente Marcos ou Mateus) é lido in extenso e interrogado: *qual o sentido literal? qual o sentido espiritual? como Kardec o lê?*. A leitura literal nunca é descartada — é o degrau inicial; a leitura espírita é o degrau seguinte, sustentada por citações do ESE e por comentadores complementares.
 2. **Cruzamento sistemático com complementares de nível 3.** Mendonça cita reiteradamente **Vinícius (Pedro de Camargo)** em *Em torno do Mestre* e **Emmanuel** (em obras psicografadas por Chico Xavier) como vozes auxiliares. A função desses complementares é didática — esclarecem o que Kardec deixou condensado.
 3. **Aplicação prática como fechamento.** As palestras terminam invariavelmente em apelo de **reforma íntima**: em qual solo o ouvinte é a semente? está vivendo a primeira bem-aventurança? sustenta a fé sob obsessão? O método aproxima-se da pregação evangélica protestante na ênfase aplicativa, mas mantém-se kardecista no quadro doutrinário (reencarnação, mediunidade, ação dos Espíritos).
 
-Por essa configuração, o material de Carlos Mendonça serve sobretudo como **insumo para preparação de palestras**: cada estudo do EELDE é um caso-limite de "como fazer um estudo de Evangelho à luz de Kardec" — útil de imitar, citar com economia.
+Por essa configuração, o material de Carlos Mendonça serve sobretudo como **insumo para preparação de palestras**: cada estudo do EELDE é um caso-limite de *como fazer um estudo de Evangelho à luz de Kardec* — útil de imitar, citar com economia.
 
 ## Obras associadas
 
@@ -36,7 +36,7 @@ Palestras presentes na wiki:
 - [[wiki/obras/instituicao-dos-doze-carlos-mendonca]] — Marcos 3:13-21 em 2 partes. Tese do "Novo Israel" universalizado; treze princípios da missão apostólica a partir de *Boa Nova* (Humberto de Campos / Chico Xavier).
 - [[wiki/obras/parabola-do-joio-e-do-trigo-carlos-mendonca]] — Mateus 13:24-30. Tolerância como tese pedagógica; convivência forçada bem/mal como escola de discernimento.
 - [[wiki/obras/parabola-do-grao-de-mostarda-carlos-mendonca]] — Mateus 13:31-32. Fé como disposição ativa de estudo; cita Emmanuel/*Vinha de Luz* sobre os tarefeiros que recuam diante dos "pântanos desprezados".
-- [[wiki/obras/parabola-do-fermento-carlos-mendonca]] — Mateus 13:33. "Fermento guardado na gaveta é capital morto" — conhecimento doutrinário precisa ser misturado à vida.
+- [[wiki/obras/parabola-do-fermento-carlos-mendonca]] — Mateus 13:33. Fermento guardado na gaveta é capital morto — conhecimento doutrinário precisa ser misturado à vida.
 
 ## Citações relevantes
 
@@ -46,7 +46,7 @@ Sobre o sentido espiritual da pobreza beatificada por Jesus:
 
 Sobre o método pedagógico de Jesus, citando Vinícius:
 
-> "Jesus como sábio educador costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os ouvintes." (Vinícius / *Em torno do Mestre*, citado por Carlos Mendonça em "Parábola do Semeador", EELDE)
+> "Jesus, como sábio educador, costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os seus ouvintes." (Vinícius / *Em torno do Mestre*, citado por Carlos Mendonça em "Parábola do Semeador", EELDE)
 
 Sobre persistência no bem como tarefa cristã:
 

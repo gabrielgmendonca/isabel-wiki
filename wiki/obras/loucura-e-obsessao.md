@@ -46,8 +46,8 @@ Capítulos 1–15 fora do escopo do material baixado nesta primeira passada — 
 
 - **Processo desobsessivo em três planos articulados** — atendimento mediúnico (sessão doutrinária com presença de mentores como [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]]), terapia de amor (reconciliação afetiva entre vítima e algoz através da reconstituição da história espiritual) e educação consciente do espírito atendido (a luta redentora se faz consciente após o socorro).
 - **Persistência de tendências viciosas após o socorro** (cap. 16) — Manoel Philomeno faz Lício e Nicomedes constatarem melhora *parcial* no dia seguinte ao atendimento: a volúpia mórbida diminui, mas as inclinações persistem. A reencarnação não suprime hábitos viciados; oferece campo para sua reorientação.
-- **"A doutrinação é uma terapia de amor"** (cap. 16, Emerenciana) — crítica explícita aos longos discursos mediúnicos exibicionistas, *"que servem frequentemente apenas à exibição de cultura, raramente à libertação dos que sofrem."*
-- **Distinção liberdade × libertinagem** (cap. 16, comentário de Laudelino sobre Madame Roland) — *"liberação em vez de educação, vivência do desequilíbrio em vez de reajustamento"* como crítica ao anarquismo existencial moderno; convergente com ESE cap. XVII.
+- **"A doutrinação, amigo Miranda, é uma terapia de amor"** (cap. 16, Emerenciana) — crítica explícita aos longos discursos mediúnicos exibicionistas, que "às vezes servem apenas para exibição de cultura e habilidade verbal, raramente para esclarecer e liberar os que se sentem lesados".
+- **Distinção liberdade × libertinagem** (cap. 16, reflexão de Miranda sobre a busca desenfreada do prazer, que Laudelino comenta e liga à frase de Madame Roland) — *"liberação em vez de educação, vivência do desequilíbrio em vez de reajustamento"* como crítica ao anarquismo existencial moderno; convergente com ESE cap. XVII.
 - **Doutrina do prazer e circuito de recompensa** (cap. 16, comentário de Ângela) — diálogo com neurociência contemporânea (referência ao livro *Nação da Dopamina*); inversão da equação prazer/felicidade na sociedade hipersexualizada.
 - **Processo desencarnatório** (cap. 20) — apontamento para [[wiki/conceitos/morte]], [[wiki/conceitos/vida-futura]] e [[wiki/conceitos/perturbacao]] (conceito específico de desencarnação a criar em passe futuro, se a substância dos caps. 20 sustentar).
 
@@ -76,7 +76,7 @@ Material em [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-
 
 ## Divergências
 
-Nenhuma divergência estrutural identificada nos caps. 16–21 cobertos. **Atenção pontual** (a revisar na ingestão completa): a leitura de **Laudelino** no cap. 16 articula a homossexualidade como possível "semente de libertinagem em encarnação anterior" — tema delicado já tratado de modo mais granular e despatologizado em [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]]; verificar se há tensão real com a posição joanniana ou se é apenas mudança de registro pastoral.
+Nenhuma divergência estrutural identificada nos caps. 16–21 cobertos. **Atenção pontual** (a revisar na ingestão completa): a leitura de **Laudelino** no cap. 16 vê nos conflitos da homossexualidade, muitas vezes, o fruto de "sementes plantadas" em excessos de libertinagem de uma vida heterossexual anterior — tema delicado já tratado de modo mais granular e despatologizado em [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]]; verificar se há tensão real com a posição joanniana ou se é apenas mudança de registro pastoral.
 
 Revisão completa após ingestão integral.
 

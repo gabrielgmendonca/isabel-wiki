@@ -8,7 +8,7 @@ status: rascunho
 
 # O que é Deus?
 
-Primeira pergunta do *Livro dos Espíritos* (LE, q. 1). A brevidade da resposta — dez palavras — é inversamente proporcional ao peso doutrinário: fixa, de saída, os dois atributos mínimos sem os quais a codificação inteira ruiria — Deus é **inteligente** e é **causa primária**.
+Primeira pergunta do *Livro dos Espíritos* (LE, q. 1). A brevidade da resposta — onze palavras — é inversamente proporcional ao peso doutrinário: fixa, de saída, os dois atributos mínimos sem os quais a codificação inteira ruiria — Deus é **inteligente** e é **causa primária**.
 
 ## Pergunta
 
@@ -28,7 +28,7 @@ Por isso o Espírito comunicante recusa a tentativa de Kardec de definir Deus pe
 
 ### Os dois atributos mínimos da resposta
 
-A definição em dez palavras condensa duas afirmações indissociáveis:
+A definição em onze palavras condensa duas afirmações indissociáveis:
 
 | Atributo | Afirmação | Refuta |
 |----------|-----------|--------|
@@ -37,13 +37,13 @@ A definição em dez palavras condensa duas afirmações indissociáveis:
 
 ### O argumento cosmológico
 
-Kardec fundamenta a primeira resposta na q. 4, onde a prova de Deus é o axioma científico **"não há efeito sem causa"**: "Procurai a causa de tudo o que não é obra do homem e a vossa razão responderá" (LE, q. 4). Trata-se do mesmo argumento cosmológico retomado em Aquino e em toda a tradição espiritualista, mas aqui despido de ornamento escolástico.
+Kardec fundamenta a primeira resposta na q. 4, onde a prova de Deus é o axioma científico **"não há efeito sem causa"**: "Procurai a causa de tudo o que não é obra do homem e a vossa razão responderá" (LE, q. 4). Trata-se do mesmo argumento cosmológico já presente em Aquino e em toda a tradição espiritualista, mas aqui despido de ornamento escolástico.
 
 A ordem e a harmonia do universo revelam uma inteligência — "o acaso é cego e não pode produzir os efeitos que a inteligência produz. Um acaso inteligente já não seria acaso" (LE, q. 8, nota). O argumento do design, em versão de Kardec, é sóbrio: observa-se a obra, infere-se o Autor. "Pela obra se reconhece o autor" (LE, q. 9).
 
 ### Por que "causa primária" e não "criador"
 
-A escolha do termo é técnica. "Causa primária" é categoria filosófica universal — aceita por deístas, teístas e espiritualistas sem confusão de escola. "Criador" carrega pressuposto temporal (um começo) que o Espiritismo não afirma no sentido tradicional: a matéria e os Espíritos são coeternos com Deus em *ato criador contínuo*, não em criação *ex nihilo* pontual (ver Gênese, cap. II, "Deus"). A expressão "causa primária" mantém a precedência ontológica sem fixar cosmologia literal.
+A escolha do termo é técnica. "Causa primária" é categoria filosófica universal — aceita por deístas, teístas e espiritualistas sem confusão de escola. Não exclui a ideia de Criador: o universo é obra de Deus (LE, q. 37), os Espíritos tiveram princípio e são criação sua (LE, q. 78), e "Deus jamais deixou de criar" (LE, q. 80). Se a matéria existe desde toda a eternidade, "só Deus o sabe" (LE, q. 21). A expressão "causa primária" afirma essa dependência sem fixar uma data ou um relato literal da criação.
 
 ### Por que "inteligência suprema" e não "pessoa"
 

@@ -43,7 +43,7 @@ Chico conta, com humor, o voo de 1959 de Uberaba a Belo Horizonte: o avião incl
 
 **Nas obras de Chico Xavier.** Emmanuel reconhece que a desencarnação por acidente traz dor: "A desencarnação por acidentes, os casos fulminantes de desprendimento proporcionam sensações muito dolorosas à alma desencarnada, em vista da situação de surpresa" (Emmanuel / Chico Xavier, [[wiki/obras/o-consolador|*O Consolador*]], sem numeração no raw). O conselho do episódio é preparar-se antes.
 
-**No Pentateuco.** Kardec reconhece que o temor da passagem é comum mesmo a quem crê na vida futura e que "a morte pode ser mais ou menos penosa" conforme a lentidão da separação (C&I, 2ª parte, cap. I, itens 1 e 4). A resposta é a mesma de Chico: encarar a morte "do seu verdadeiro ponto de vista" (C&I, 1ª parte, cap. II, item 4).
+**No Pentateuco.** Kardec reconhece que o temor da passagem é comum mesmo a quem crê na vida futura e que "a morte pode ser mais ou menos penosa" conforme a lentidão da separação (C&I, 2ª parte, cap. I, itens 1 e 4). A resposta é a mesma de Chico: encarar a morte "de seu verdadeiro ponto de vista" (C&I, 1ª parte, cap. II, item 4).
 
 ### Mortes coletivas: provações que coletivamente adquirimos
 
@@ -139,7 +139,7 @@ Chico desfaz a ideia de que o silêncio de um desencarnado indique atraso. Falta
 
 **Nas obras de Chico Xavier.** Não localizei, nas buscas feitas, obra psicografada específica sobre a ausência de comunicação de um desencarnado.
 
-**No Pentateuco.** Kardec afirma que os Espíritos afeiçoados "acodem com prazer" ao chamado feito com respeito (LE, q. 935) e que a doutrina mostra "a presença em torno de nós daqueles a quem amamos" (LE, q. 936). Ele não faz da comunicação um critério de elevação. Ver [[wiki/conceitos/evocacao]].
+**No Pentateuco.** Kardec afirma que os Espíritos afeiçoados "acodem com prazer" ao chamado feito com respeito (LE, q. 935) e que a doutrina mostra a "presença em torno de nós daqueles a quem amamos" (LE, q. 936). Ele não faz da comunicação um critério de elevação. Ver [[wiki/conceitos/evocacao]].
 
 ### Comunicação eletrônica e imortalidade
 

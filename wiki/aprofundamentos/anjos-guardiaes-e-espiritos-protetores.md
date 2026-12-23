@@ -212,7 +212,7 @@ Kardec deduz, na sequência, o quadro que sintetiza todo o bloco:
 | **Espíritos simpáticos** | bons ou maus, conforme a afinidade | aproximam-se por semelhança de gostos | subordinado às circunstâncias |
 | **Mau gênio** | imperfeito ou perverso | desviar do bem — por impulso próprio | não é missão; proporcional à porta que o homem abre |
 
-O ponto doutrinário decisivo do quadro: só a **primeira** categoria age por missão; o mau gênio "obra por impulso próprio", e o homem "goza sempre da liberdade de escutar-lhe a voz ou de lhe cerrar os ouvidos".
+O ponto doutrinário decisivo do quadro: só a **primeira** categoria age por missão; o mau gênio "obra, porém, por impulso próprio", e o homem "goza sempre da liberdade de escutar-lhe a voz ou de lhe cerrar os ouvidos".
 
 ### A fascinação de pessoa a pessoa (q. 515)
 
@@ -234,7 +234,7 @@ A proteção familiar existe, mas Kardec corta pela raiz sua deformação: **nã
 
 ### Povos e sociedades atraem por semelhança (q. 518–520)
 
-Os agregados — sociedades, cidades, povos — atraem Espíritos "de acordo com as paixões e o caráter neles predominantes" (LE, q. 518), porque são "individualidades coletivas que, caminhando para um objetivo comum, precisam de uma direção superior" (LE, q. 519). A elevação desses protetores é "relativa ao grau de adiantamento, quer das coletividades, quer dos indivíduos" (LE, q. 520). Kardec destaca, no comentário, o papel das **leis** de um povo:
+Os agregados — sociedades, cidades, povos — atraem Espíritos "de acordo com as paixões e o caráter neles predominantes" (LE, q. 518), porque são "individualidades coletivas que, caminhando para um objetivo comum, precisam de uma direção superior" (LE, q. 519). A elevação desses protetores é relativa "ao grau de adiantamento, quer das coletividades, quer dos indivíduos" (LE, q. 520). Kardec destaca, no comentário, o papel das **leis** de um povo:
 
 > "Nos povos, determinam a atração dos Espíritos os costumes, os hábitos, o caráter dominante e as leis, as leis sobretudo, porque o caráter de uma nação se reflete nas suas leis. Fazendo reinar em seu seio a justiça, os homens combatem a influência dos maus Espíritos." (LE, q. 521, comentário.)
 
@@ -258,10 +258,10 @@ Os "deuses" tutelares dos antigos eram Espíritos protetores lidos sob forma ale
 |------|----------|-------------|
 | 1 — Quem é o protetor | 489–492 | Espírito protetor de ordem elevada; missão paterna; do nascimento à morte e além |
 | 2 — A missão | 493–494 | Livre na origem, obrigatória depois de aceita; delegável e substituível |
-| 3 — Afastamento e retorno | 495–500 | O protetor nunca abandona de todo — "é o homem quem tapa os ouvidos" |
+| 3 — Afastamento e retorno | 495–500 | O protetor nunca abandona de todo — é "o homem quem tapa os ouvidos" |
 | 4 — Ação oculta, nomes, delegação | 501–510 | Discrição preserva o livre-arbítrio; nomes são para nós; amparo proporcional e delegável |
 | 5 — As quatro categorias | 511–516 | Protetor · familiar · simpático · mau gênio; só o primeiro age por missão |
-| 6 — Coletividades | 517–521 | Famílias, povos e artes atraem por afinidade; sem "protetor do orgulho das raças" |
+| 6 — Coletividades | 517–521 | Famílias, povos e artes atraem por afinidade; sem *protetor do orgulho das raças* |
 
 O arco vai do **indivíduo** (quem é o guia, o que faz, se abandona) às **categorias** de Espíritos que se afeiçoam a cada um, e fecha nas **coletividades**. Dois fios atravessam o bloco inteiro: a assistência dos bons Espíritos **jamais nos falta** (só depende de nós o afastamento dos maus), e ela é sempre **regulada para não tolher o livre-arbítrio**.
 
@@ -279,7 +279,7 @@ N'*A Gênese*, o mesmo princípio da q. 500 reaparece na chave do **instinto com
 
 ### Nos autores consagrados (nível 3)
 
-A literatura consagrada desenvolve o quadro sem contrariá-lo. Yvonne A. Pereira, em [[wiki/obras/recordacoes-da-mediunidade|*Recordações da Mediunidade*]], exalta os **protetores humildes** — ilustração concreta dos "menos elevados, não menos bons" do ESE item 11, contra a vaidade de supor que só nos assistem Espíritos célebres (ecoa a advertência de q. 505). E [[wiki/personalidades/andre-luiz|André Luiz]], na série psicografada por Chico Xavier ([[wiki/obras/os-mensageiros]], [[wiki/obras/obreiros-da-vida-eterna]]), amplia os "Espíritos protetores e familiares" num quadro de **amparo organizado** — mentores, amparadores e equipes sob hierarquia e disciplina —, desenvolvimento de ênfase subordinado ao princípio já fixado em LE q. 494, 510 e 514: a assistência é regulada, delegável e coletiva.
+A literatura consagrada desenvolve o quadro sem contrariá-lo. Yvonne A. Pereira, em [[wiki/obras/recordacoes-da-mediunidade|*Recordações da Mediunidade*]], exalta os **protetores humildes** — ilustração concreta dos "menos elevados, não são menos bons" do ESE item 11, contra a vaidade de supor que só nos assistem Espíritos célebres (ecoa a advertência de q. 505). E [[wiki/personalidades/andre-luiz|André Luiz]], na série psicografada por Chico Xavier ([[wiki/obras/os-mensageiros]], [[wiki/obras/obreiros-da-vida-eterna]]), amplia os "Espíritos protetores e familiares" num quadro de **amparo organizado** — mentores, amparadores e equipes sob hierarquia e disciplina —, desenvolvimento de ênfase subordinado ao princípio já fixado em LE q. 494, 510 e 514: a assistência é regulada, delegável e coletiva.
 
 ---
 

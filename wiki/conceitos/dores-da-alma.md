@@ -20,25 +20,25 @@ Kardec não emprega o termo "dores da alma", mas fornece os fundamentos doutrin�
 
 ### Imperfeições como estado a superar, não como culpa absoluta
 
-> "Dize — da falta de desenvolvimento do senso moral; não digas da carência, porquanto o senso moral existe, como princípio, em todos os homens. É esse senso moral que dos seres cruéis fará mais tarde seres bons e humanos. Ele, pois, existe no selvagem, mas como o princípio do perfume no germe da flor que ainda não desabrochou." (LE, q. 754)
+> "Dize — da falta de desenvolvimento do senso moral; não digas da carência, porquanto o senso moral existe, como princípio, em todos os homens. É esse senso moral que dos seres cruéis fará mais tarde seres bons e humanos. Ele, pois, existe no selvagem, mas como o princípio do perfume no gérmen da flor que ainda não desabrochou." (LE, q. 754)
 
 A crueldade — e, por extensão, todas as demais imperfeições — não é substância do ser, mas **latência não desenvolvida** do senso moral. Essa formulação é a base direta sobre a qual Hammed constrói seu conceito.
 
 ### Bem e mal como relativos ao progresso
 
-> "São absolutos, para todos os homens, o bem e o mal?" — "A lei de Deus é a mesma para todos; porém, o mal está sobretudo na intenção de fazê-lo. O bem está sempre no bem e o mal no mal, qualquer que seja a posição do homem (...)" (LE, q. 636)
+> "São absolutos, para todos os homens, o bem e o mal?" — "A lei de Deus é a mesma para todos; porém, o mal depende principalmente da vontade que se tenha de o praticar. O bem é sempre o bem e o mal sempre o mal, qualquer que seja a posição do homem." (LE, q. 636)
 
 O progresso espiritual se mede pela **superação gradual** das inclinações inferiores, não por uma linha moral fixa de condenação.
 
 ### A compaixão sobre o erro alheio
 
-> "Incorrerá em grande culpa, se o fizer para os criticar e divulgar; porque será faltar com a caridade. Se o fizer para tirar daí proveito, para evitá-los, tal estudo poderá ser-lhe de alguma utilidade. Importa, porém, não esquecer que a indulgência para com os defeitos de outrem é uma das virtudes contidas na caridade." (LE, q. 903)
+> "Incorrerá em grande culpa, se o fizer para os criticar e divulgar, porque será faltar com a caridade. Se o fizer para sua instrução pessoal e para evitá-los em si próprio, tal estudo poderá algumas vezes ser-lhe útil. Importa, porém, não esquecer que a indulgência para com os defeitos de outrem é uma das virtudes contidas na caridade." (LE, q. 903)
 
 O olhar sobre a imperfeição — própria ou alheia — é pedagógico, não punitivo. É essa direção que Hammed radicaliza psicologicamente.
 
 ### O autoexame
 
-Na Conclusão de *O Livro dos Espíritos* (item III), Kardec propõe ao estudante o autoexame por perguntas diretas: "Que fiz do orgulho e da vaidade? Sacrifiquei-os?" A reforma íntima se faz por sondagem das próprias imperfeições — prática que Hammed expande em 47 comentários.
+Em *O Livro dos Espíritos* (q. 919, a), Santo Agostinho propõe o autoexame diário: "interrogava a minha consciência, passava revista ao que fizera e perguntava a mim mesmo se não faltara a algum dever". A reforma íntima se faz por sondagem das próprias imperfeições — prática que Hammed expande em 47 comentários.
 
 ## Desdobramentos — Hammed / *As Dores da Alma*
 
@@ -48,7 +48,7 @@ No prefácio "Dores da Alma", Hammed articula a tese:
 
 > "A moralidade medieval, em seu ardoroso empenho de regulamentar uma linha de conduta, instituiu os 'sete pecados capitais', que supomos ter sido uma tentativa de impedir que as criaturas enveredassem pelos imaginários caminhos do mal, com o temor de serem levadas a uma completa ruína por toda a eternidade." (Hammed, *As Dores da Alma*)
 
-> "Em nossos apontamentos, denominamos os 'sete pecados capitais' como as 'dores da alma'. (...) graças a valioso concurso das doutrinas psíquicas, de modo geral, e da psicologia espírita, especificamente, esses 'pecados' são considerados mais como desajustes, neuroses ou desequilíbrios íntimos. Em verdade os 'pecadores' precisam mais de auto-análise, reparação e tratamento do que de condenação, repressão ou castigo." (Hammed, *As Dores da Alma*)
+> "Em nossos apontamentos, denominamos os 'sete pecados capitais' como as 'dores da alma'. (...) graças a valioso concurso das doutrinas psíquicas, de modo geral, e da psicologia espírita, especificamente, esses 'pecados' são considerados ma como desajustes, neuroses ou desequilíbrios íntimos. Em verdade os 'pecadores' precisam mais de auto-análise, reparação e tratamento do que de condenação, repressão ou castigo." (Hammed, *As Dores da Alma*)
 
 ### As 21 dores mapeadas
 
@@ -80,7 +80,7 @@ Hammed trabalha **21 "dores da alma"**, cada uma ancorada em uma ou duas questõ
 
 ### Função pedagógica das dores
 
-> "Entendemos que as 'dores da alma' são fases naturais da evolução terrena, nas quais estagiam todos os seres em crescimento espiritual, aprendendo a usar, convenientemente, seus impulsos inatos ou forças interiores." (Hammed, *As Dores da Alma*)
+> "Entendemos que as 'dores da alma' são fases naturais da evolução terrena, nas quais estagiam todos os seres em crescimento espiritual, aprendendo a usar, convenientemente, seus impulsos inato ou forças interiores." (Hammed, *As Dores da Alma*)
 
 > "As pessoas, entretanto, tendem a condenar e punir, olvidando-se de que todos somos alunos, não malfeitores, na escola da vida; que as 'dores da alma' são as educadoras ou instrutoras particulares que a Harmonia da Vida nos concedeu, para vencermos bloqueios e obstáculos íntimos." (Hammed, *As Dores da Alma*)
 
@@ -88,7 +88,7 @@ Hammed trabalha **21 "dores da alma"**, cada uma ancorada em uma ou duas questõ
 
 [[wiki/obras/autodescobrimento]] (Joanna de Ângelis / Divaldo, LEAL, 1995) enquadra um subconjunto contíguo dessas dores sob o título **"Conteúdos perturbadores"** (cap. 10): raiva, ressentimento, lamentação, perda pela morte, amargura. Onde Hammed cataloga 21 dores em chave moral-psicológica, Joanna trata cinco delas em chave terapêutica — com prescrições específicas para cada uma:
 
-- **Raiva** como reação normal a ser canalizada, não reprimida (Rolfismo, descarga em trabalho físico, "elucidação até diluir" diante de espelho); o "perdão das ofensas" de Jesus reinterpretado como "esquecimento — diluição na água lustral do amor", não repressão.
+- **Raiva** como reação normal a ser canalizada, não reprimida (Rolfismo, descarga em trabalho físico, "elucidação até diluir" diante de espelho); o "perdão das ofensas" de Jesus reinterpretado como esquecimento — "diluição na água lustral do amor", não repressão.
 - **Ressentimento** como raiva não extravasada que se converte em "verdugo" interior, somatizando tumores e distonias — superável pelo autoamor, segurança pessoal e reciclagem do subconsciente.
 - **Lamentação** como hábito alienante apoiado na "preguiça física e mental" — combatido pelo "vício do otimismo".
 - **Perda pela morte** como dor justa que se torna patologia quando vira desespero ou autopunição; recursos: lágrimas, recordações, repartição dos haveres, oração.
@@ -102,12 +102,12 @@ O conceito é especialmente útil:
 
 - **Em palestras e atendimentos fraternos** — substitui o vocabulário teológico culpabilizante ("pecado") por categorias evolutivas ("dor", "desajuste", "processo"), preservando a seriedade moral sem o peso condenatório.
 - **Em estudo sistemático das imperfeições** — oferece um mapa psicológico das 21 dores, cada uma com gatilho, sintoma e caminho de superação ancorado em LE.
-- **Como método de autoexame** — prolonga o questionário da Conclusão do LE com uma grelha psicológica mais fina.
+- **Como método de autoexame** — prolonga o autoexame de LE q. 919 a com uma grelha psicológica mais fina.
 - **Como ponte com a psicologia contemporânea** — permite ler categorias modernas (perfeccionismo, projeção, ansiedade generalizada) à luz da doutrina sem abandonar Kardec.
 
 ## Divergências
 
-Não há divergência substantiva com Kardec. O conceito é um **aprofundamento psicológico** do princípio kardecista de que as imperfeições são latências a serem desenvolvidas (LE, q. 754), não faltas absolutas. Duas observações de vocabulário registradas na página da obra ([[wiki/obras/as-dores-da-alma]], seção "Vocabulário e método") — uso pontual de "carmas" e "chakras" — não atingem este conceito.
+Não há divergência substantiva com Kardec. O conceito é um **aprofundamento psicológico** do ensino de que o senso moral existe em todos como princípio a desenvolver (LE, q. 754), não faltas absolutas. Duas observações de vocabulário registradas na página da obra ([[wiki/obras/as-dores-da-alma]], seção "Vocabulário e método") — uso pontual de "carmas" e "chakras" — não atingem este conceito.
 
 ## Páginas relacionadas
 
@@ -124,5 +124,5 @@ Não há divergência substantiva com Kardec. O conceito é um **aprofundamento 
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Q. 636 (bem e mal relativos), q. 754 (senso moral em estado embrionário), q. 903 (estudar defeitos alheios), Conclusão item III (autoexame).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Q. 636 (o bem e o mal; grau de responsabilidade), q. 754 (senso moral em estado embrionário), q. 903 (estudar defeitos alheios), Conclusão item III (autoexame).
 - ESPÍRITO SANTO NETO, Francisco do (Hammed). *As Dores da Alma*. 8ª ed. Catanduva: Boa Nova, ago/2000. 1ª ed. 1998. Edição: [[raw/mediuns/francisco-neto/diversos/francisco-do-espirito-santo-neto-as-dores-da-alma/francisco-do-espirito-santo-neto-as-dores-da-alma]].

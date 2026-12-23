@@ -31,13 +31,13 @@ status: ativo
 
 ## Tese central
 
-**Vol. 4 da [[wiki/sinteses/serie-psicologica-joanna-de-angelis|Série Psicológica]]** de [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]]. Compartilha com [[wiki/obras/momentos-de-felicidade]] (1990, da *Série Momentos*) o padrão editorial — capítulos breves emoldurados por listas de **mantras/afirmações** no início e no fim, prosa exortativa em segunda pessoa, separadores `* * *` cadenciando blocos —, mas pertence à Série Psicológica e não à Série Momentos pastoral. A diferença em relação ao volume de 1990 é o foco: aqui a obra articula explicitamente **saúde integral** (Parte 1) e **consciência como sede da lei de Deus** (Parte 2), em diálogo aberto com a Psicossomática e com as Psicologias Transpessoal, Transacional e Criativa.
+**Vol. 4 da [[wiki/sinteses/serie-psicologica-joanna-de-angelis|Série Psicológica]]** de [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]]. Compartilha com [[wiki/obras/momentos-de-felicidade]] (1990, da *Série Momentos*) o padrão editorial — capítulos breves, prosa exortativa em segunda pessoa, separadores `* * *` cadenciando blocos —, mas pertence à Série Psicológica e não à Série Momentos pastoral. A diferença em relação ao volume de 1990 é o foco: aqui a obra articula explicitamente **saúde integral** (Parte 1) e **consciência como sede da lei de Deus** (Parte 2), em diálogo aberto com a Psicossomática e com as Psicologias Transpessoal, Transacional e Criativa.
 
 A tese da Parte 1 é enunciada no prefácio:
 
 > "Sintese de ímpar sabedoria, o amor é a chave para o enigma da enfermidade / saúde. Posteriormente, atualizando o pensamento do Mestre, Allan Kardec estabeleceu, na Caridade, a terapia para a paz e o modelo de aplicação correta para o amor."
 
-A tese da Parte 2 é o ensino de [[wiki/obras/livro-dos-espiritos|LE]] q. 621 lido em chave psicológica: a consciência **não é faculdade intelectual**, é "a força que propele os mecanismos cerebrais", herdada das experiências evolutivas; e por isso pode ser **treinada** mediante o exercício dos valores morais elevados.
+A tese da Parte 2 é o ensino de [[wiki/obras/livro-dos-espiritos|LE]] q. 621 lido em chave psicológica: a consciência **não é faculdade intelectual**, é a força que propele os mecanismos cerebrais, herdada das experiências evolutivas; e por isso pode ser **treinada** mediante o exercício dos valores morais elevados.
 
 ## Estrutura
 
@@ -45,7 +45,7 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 
 ### Parte 1 — Momentos de Saúde (1992)
 
-20 capítulos (3-6 páginas cada). Cada capítulo abre e fecha com mantras/afirmações em primeira pessoa ("O psiquismo divino flui através de mim…"), entre os quais a prosa exortativa avança em três blocos separados por `* * *`.
+20 capítulos (3-6 páginas cada). A prosa exortativa avança em três blocos separados por `* * *`; entre um capítulo e outro há uma lista breve de afirmações em primeira pessoa ("O psiquismo divino flui através de mim…").
 
 **Eixo I — Decisão e liberdade (caps. 1-3)**
 - **1. Decisão de ser feliz.** Felicidade como escolha; galeria moral (Buda, Maomé, Gandhi, Jesus) como casos de fidelidade à própria meta.
@@ -66,7 +66,7 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 
 **Eixo IV — Recursos espirituais (caps. 12-13)**
 - **12. Percepção extrafísica.** Mediunidade discreta como recurso normal de vida; alerta contra ostentação.
-- **13. Recurso da oração.** Oração como "permanente vinculação com Deus" — convergência direta com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XXVII.
+- **13. Recurso da oração.** Oração como permanente vinculação com Deus — convergência direta com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XXVII.
 
 **Eixo V — Travessia das sombras (caps. 14-17)**
 - **14. Dias de sombra.** As provações como períodos formadores.
@@ -84,8 +84,8 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 20 capítulos. Aberta por epígrafe de [[wiki/obras/livro-dos-espiritos|LE]] q. 630 ("Como se pode distinguir o bem do mal? — *O bem é tudo o que é conforme a lei de Deus; o mal, tudo o que lhe é contrário*"), e por uma parábola sobre o jovem que aspirava conquistar as estrelas, depois a terra, depois a pátria, depois a comunidade, depois a família — e só na velhice descobriu que **a conquista a fazer era de si mesmo**.
 
 **Eixo I — Aquisição da consciência (caps. 1-3)**
-- **01. Aquisição da consciência.** Consciência **não-intelectual** — "a força que propele os mecanismos cerebrais"; treinável pelo exercício dos valores morais. Encerra com [[wiki/obras/livro-dos-espiritos|LE]] q. 621 ("Onde está escrita a lei de Deus? — *Na consciência*").
-- **02. Conhecimento e consciência.** Jung e os três princípios universais (Deus, sobrevivência da alma, ação benfazeja) — Joanna reinterpreta o "arquétipo coletivo" não como herança cultural, mas como "trazido da Erraticidade onde o eu espiritual se encontrava antes da reencarnação".
+- **01. Aquisição da consciência.** Consciência **não-intelectual** — a força que propele os mecanismos cerebrais; treinável pelo exercício dos valores morais. Encerra com [[wiki/obras/livro-dos-espiritos|LE]] q. 621 ("Onde está escrita a lei de Deus? — *Na consciência*").
+- **02. Conhecimento e consciência.** Jung e os três princípios universais (Deus, sobrevivência da alma, ação benfazeja) — Joanna reinterpreta o "arquétipo coletivo" não como herança cultural, mas como trazido da Erraticidade onde o eu espiritual se encontrava antes da reencarnação.
 - **03. Comportamento e consciência.** O comportamento como exteriorização da consciência atingida.
 
 **Eixo II — Conflitos e culpa (caps. 4-6)**
@@ -105,7 +105,7 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 
 **Eixo V — Discernimento e dever (caps. 13-15)**
 - **13. Consciência e discernimento.** Discernimento como aplicação da consciência adquirida.
-- **14. Consciência e dever.** Encerra com [[wiki/obras/livro-dos-espiritos|LE]] q. 919, item 19 ("Trabalhe sem cessar para te aproximares da perfeição"; e o resumo do Mestre: "Conhece-te a ti mesmo").
+- **14. Consciência e dever.** Encerra com [[wiki/obras/livro-dos-espiritos|LE]] q. 919, na resposta de Santo Agostinho: "Fazei o que eu fazia, quando vivi na terra: ao fim do dia, interrogava a minha consciência [...]".
 - **15. Consciência e caráter.** Caráter como consciência consolidada em conduta.
 
 **Eixo VI — Responsabilidade e integridade (caps. 16-18)**
@@ -115,7 +115,7 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 
 **Eixo VII — Mediunidade e plenitude (caps. 19-20)**
 - **19. Consciência e mediunidade.** Mediunidade como faculdade da "consciência superior ou espírito imortal", indissociável da responsabilidade moral. Encerra com [[wiki/obras/livro-dos-espiritos|LE]] q. 408 (vozes psíquicas como eco de Espírito comunicante).
-- **20. Consciência e plenitude.** Encerramento — a busca da plenitude como meta da consciência lúcida; sintonia direta com o título da obra-irmã [[wiki/obras/plenitude]] (1991). Encerra com Jo 10:30 ("Eu e meu Pai somos um") e [[wiki/obras/livro-dos-espiritos|LE]] q. 967 ("Em que consiste a felicidade dos bons espíritos?").
+- **20. Consciência e plenitude.** Encerramento — a busca da plenitude como meta da consciência lúcida; sintonia direta com o título da obra-irmã [[wiki/obras/plenitude]] (1991). Encerra com Jo 10:30 ("Eu e meu Pai somos um") e [[wiki/obras/livro-dos-espiritos|LE]] q. 967 ("Em que consiste a felicidade dos Espíritos bons?").
 
 ## Temas centrais
 
@@ -146,13 +146,13 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 - [[wiki/personalidades/buda]] — galeria moral da Parte 1 cap. 1 (renúncia ao conforto principesco para iluminação).
 - [[wiki/personalidades/carl-gustav-jung]] — citado na Parte 2 cap. 2 (três princípios universais; arquétipo coletivo relido como herança da Erraticidade).
 
-### Personalidades históricas mencionadas (sem página própria na wiki)
+### Personalidades históricas mencionadas
 
-- **Heróis morais da Parte 1 cap. 1**: Maomé (perseguições e persistência), Gandhi (não-violência e prisão).
+- **Heróis morais da Parte 1 cap. 1**: [[wiki/personalidades/maome|Maomé]] (perseguições e persistência), Gandhi (não-violência e prisão).
 
 ## Divergências com Kardec
 
-**Nenhuma divergência estrutural identificada.** A obra ancora-se explicitamente em Kardec via citações textuais de [[wiki/obras/livro-dos-espiritos|LE]] q. 408, q. 621, q. 630, q. 912, q. 919 e q. 967, e atribui ao próprio Codificador a fórmula "a Caridade como terapia para a paz e o modelo de aplicação correta para o amor". A leitura da consciência como "força que propele os mecanismos cerebrais" (Parte 2 cap. 1) é desdobramento, não divergência, de [[wiki/obras/livro-dos-espiritos|LE]] q. 621.
+**Nenhuma divergência estrutural identificada.** A obra ancora-se explicitamente em Kardec via citações textuais de [[wiki/obras/livro-dos-espiritos|LE]] q. 408, q. 621, q. 630, q. 912, q. 919 e q. 967, e afirma que o próprio Codificador "estabeleceu, na Caridade, a terapia para a paz e o modelo de aplicação correta para o amor". A leitura da consciência como força que propele os mecanismos cerebrais (Parte 2 cap. 1) é desdobramento, não divergência, de [[wiki/obras/livro-dos-espiritos|LE]] q. 621.
 
 > [!note] Léxico fora de Kardec
 > Aparece pontualmente o termo "Consciência Cósmica" (Parte 1 cap. 1) — expressão de origem teosófica/Bucke. Joanna o usa em contexto de sinônimo de Deus/integração espiritual ("Todos quantos anelam pela integração com a Consciência Cósmica geram simpatia e animosidade no mundo"), não estruturando tensão doutrinária. Mesma dinâmica do callout de léxico em [[wiki/obras/plenitude]] cap. XI.
@@ -163,7 +163,7 @@ Duas partes independentes (psicografadas em momentos distintos) reunidas pela LE
 - [[wiki/obras/plenitude]] — vol. 3, antecessor imediato na Série (LEAL, 1991): a Parte 2 desta obra encerra justamente em "Consciência e [[wiki/obras/plenitude|Plenitude]]", ressoando o título.
 - [[wiki/obras/o-homem-integral]] — vol. 2 (LEAL, 1990) que abriu o eixo da "Quarta Força" na bibliografia Joanna.
 - [[wiki/obras/o-ser-consciente]] — vol. 5 sucessor (LEAL, 1993) que sistematiza a tese aqui aflorada.
-- [[wiki/obras/momentos-de-felicidade]] — paralelo editorial (LEAL, 1990, *Série Momentos*): mesmo padrão de capítulos curtos com mantras emoldurando, mas **fora** da Série Psicológica.
+- [[wiki/obras/momentos-de-felicidade]] — paralelo editorial (LEAL, 1990, *Série Momentos*): mesmo padrão de capítulos curtos em blocos, mas **fora** da Série Psicológica.
 - [[wiki/obras/conquista-da-saude-psicologica]] — palestra que retoma o eixo da Parte 1 em chave clínica.
 
 ## Fontes

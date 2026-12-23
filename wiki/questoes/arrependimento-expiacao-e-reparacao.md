@@ -22,11 +22,11 @@ Segundo *O Céu e o Inferno*, qual a diferença entre arrependimento, expiação
 
 ## Comentário de Kardec
 
-Kardec sublinha que a reparação é **a verdadeira lei de reabilitação moral** — contribuição inédita da Doutrina Espírita frente à teologia cristã tradicional:
+Kardec sublinha que a reparação é **a verdadeira lei de reabilitação moral, princípio que, a seu ver, "nenhuma religião proclamou ainda":**
 
 > "A necessidade da reparação é um princípio de rigorosa justiça que se pode considerar como a verdadeira lei de reabilitação moral dos Espíritos. É uma doutrina que nenhuma religião proclamou ainda." (C&I, 1ª parte, cap. VII, item 17, nota)
 
-Refuta-se assim a ideia de que o arrependimento sozinho — "algumas palavras e algumas fórmulas" — bastaria para absolver o culpado. A analogia é humana: ninguém se satisfaria com um devedor que, tendo arruinado outrem por abuso de confiança, se limitasse a "lamentar infinitamente" sem restituir o que tomou. A justiça de Deus não pode ser inferior à dos homens (C&I, 1ª parte, cap. VII, item 17, nota).
+Refuta-se assim a ideia de que o arrependimento sozinho — algumas palavras e algumas fórmulas — bastaria para absolver o culpado. A analogia é humana: ninguém se satisfaria com um devedor que, tendo arruinado outrem por abuso de confiança, se limitasse a "lamentar infinitamente" sem restituir o que tomou. A justiça de Deus não pode ser inferior à dos homens (C&I, 1ª parte, cap. VII, item 17, nota).
 
 ## Análise
 
@@ -41,27 +41,27 @@ Refuta-se assim a ideia de que o arrependimento sozinho — "algumas palavras e 
 ### Onde cada elemento se realiza
 
 - O **arrependimento** pode ocorrer em qualquer tempo e lugar — na vida corporal ou espiritual (LE, q. 990–994). Se tardio, apenas prolonga o sofrimento, mas nunca é tarde demais: pretender que certos Espíritos nunca se arrependerão seria negar a lei do progresso (LE, q. 1007).
-- A **expiação** pode dar-se em três esferas: nesta vida, na vida espiritual após a morte, ou numa nova existência corpórea. Dura "até que os traços da falta sejam completamente apagados" (C&I, 1ª parte, cap. VII, item 17), e cessa quando o mal não existe mais (C&I, 1ª parte, cap. VII, item 13).
+- A **expiação** pode dar-se em três esferas: nesta vida, na vida espiritual após a morte, ou numa nova existência corpórea. Dura "até que os traços da falta sejam apagados" (C&I, 1ª parte, cap. VII, item 17), e cessa quando o mal não existe mais (C&I, 1ª parte, cap. VII, item 13).
 - A **reparação**, quando não feita nesta vida, implica reencontro reencarnatório: o Espírito reencontra, em existência ulterior, as mesmas pessoas que lhe tiveram queixas, em condições escolhidas por ele mesmo, para fazer-lhes tanto bem quanto lhes fez mal (C&I, 1ª parte, cap. VII, item 17).
 
 ### A reparação quando não há vítima direta
 
-Quando a falta não atingiu outrem especificamente, a reparação se faz pela **prática da virtude oposta ao vício**: "cumprindo os deveres negligenciados, sendo humilde se foi orgulhoso, caridoso se foi egoísta, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17).
+Quando a falta não atingiu outrem especificamente, a reparação se faz pela **prática da virtude oposta ao vício**: "cumprindo os deveres que foram negligenciados [...] sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta, benevolente se foi malevolente, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17).
 
 ### Por que o arrependimento sozinho não basta
 
-A objeção recorrente — "basta pedir perdão para ser absolvido" — é respondida pela própria arquitetura moral da tríade: o arrependimento é *subjetivo* (altera o Espírito interiormente); a expiação é *passiva* (o sofrimento é sofrido); só a reparação é *ativa e objetiva* (destrói a causa externa do mal, restaurando o equilíbrio moral violado).
+A objeção recorrente — *basta pedir perdão para ser absolvido* — é respondida pela própria arquitetura moral da tríade: o arrependimento é *subjetivo* (altera o Espírito interiormente); a expiação é *passiva* (o sofrimento é sofrido); só a reparação é *ativa e objetiva* (destrói a causa externa do mal, restaurando o equilíbrio moral violado).
 
 ### O gancho neotestamentário: "o amor cobrirá a multidão de pecados" (1Pe 4:8)
 
-A formulação petrina de [[wiki/obras/primeira-epistola-de-pedro|1 Pedro]] 4:8 — "**tende ardente amor uns para com os outros; porque o amor cobrirá a multidão de pecados**" (citação livre de Pv 10:12 LXX, retomada também em Tg 5:20) — é o gancho neotestamentário mais limpo da tríade de Kardec arrependimento → expiação → reparação. O "cobrir" petrino **não é apagamento mágico**: é a constatação moral-psicológica de que o **amor ativo opera reparação efetiva**.
+A formulação petrina de [[wiki/obras/primeira-epistola-de-pedro|1 Pedro]] 4:8 — "**tende ardente amor uns para com os outros; porque o amor cobrirá a multidão de pecados**" (citação livre de Pv 10:12, retomada também em Tg 5:20) — é o gancho neotestamentário mais limpo da tríade de Kardec arrependimento → expiação → reparação. O "cobrir" petrino **não é apagamento mágico**: é a constatação moral-psicológica de que o **amor ativo opera reparação efetiva**.
 
 A articulação com a doutrina espírita é direta:
 
 - Quando a **reparação direta** é possível (o ofendido está vivo, a falta é localizável), Kardec a impõe como caminho preferencial — fazer bem àquele a quem se fez mal (C&I, 1ª parte, cap. VII, item 17).
-- Quando a reparação direta é **impossível** (o ofendido morreu, a falta foi coletiva e indeterminada, o tempo é irrecuperável, ou a falta atingiu apenas o próprio Espírito), abre-se o caminho da **reparação indireta pela virtude oposta** — "cumprindo os deveres negligenciados, sendo humilde se foi orgulhoso, caridoso se foi egoísta" (item 17, in fine). É exatamente esse caminho que 1Pe 4:8 nomeia em vocabulário apostólico: o **amor ativo** "cobre" os pecados porque os **trabalha** — neutraliza-os pela edificação do bem oposto.
+- Quando a reparação direta é **impossível** (o ofendido morreu, a falta foi coletiva e indeterminada, o tempo é irrecuperável, ou a falta atingiu apenas o próprio Espírito), abre-se o caminho da **reparação indireta pela virtude oposta** — "cumprindo os deveres que foram negligenciados [...] sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta" (item 17, in fine). É exatamente esse caminho que 1Pe 4:8 nomeia em vocabulário apostólico: o **amor ativo** "cobre" os pecados porque os **trabalha** — neutraliza-os pela edificação do bem oposto.
 
-Para o estudante, é instrumento didático poderoso: a doutrina de Kardec da reabilitação **não está restrita ao Pentateuco** — tem âncora apostólica direta em Pedro, em [[wiki/obras/epistola-de-tiago|Tiago]] (Tg 2:14–17 — "fé sem obras é morta") e em [[wiki/obras/primeira-epistola-de-joao|João]] (1 Jo 4:7–21 — "Deus é amor"). Os três apóstolos convergem **na mesma tese**: o amor ativo, não a confissão verbal nem o ritual, é o que reabilita.
+Para o estudante, é instrumento didático poderoso: a doutrina de Kardec da reabilitação **não está restrita ao Pentateuco** — tem âncora apostólica direta em Pedro, em [[wiki/obras/epistola-de-tiago|Tiago]] (Tg 2:14–26 — "fé sem obras é morta") e em [[wiki/obras/primeira-epistola-de-joao|João]] (1 Jo 4:7–21 — "Deus é amor"). Os três apóstolos convergem **na mesma tese**: o amor ativo, não a confissão verbal nem o ritual, é o que reabilita.
 
 ### Valor prático e social
 
@@ -85,5 +85,5 @@ Para o estudo e a palestra, a tríade oferece chave interpretativa para as prova
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII — "Código penal da vida futura", itens 16–17 (e nota). FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII — "Código penal da vida futura", itens 16–17 (e nota). Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 4, cap. II, q. 990–994. Trad. Guillon Ribeiro. FEB.

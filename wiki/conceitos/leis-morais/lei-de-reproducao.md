@@ -11,7 +11,7 @@ status: ativo
 
 ## Definição
 
-Quarta lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. IV (q. 686–701).
+Terceira lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. IV (q. 686–701).
 
 > "É Lei da Natureza a reprodução dos seres vivos? — Evidentemente. Sem a reprodução, o mundo corporal pereceria." (LE, q. 686)
 
@@ -21,7 +21,7 @@ A Terra não corre risco de excesso: "Deus a isso provê e mantém sempre o equi
 
 ## Sucessão das raças e reencarnação
 
-Os homens atuais **não são uma criação nova** — são os mesmos Espíritos que voltam para se aperfeiçoar em novos corpos. A raça atual tende a invadir toda a Terra e a substituir as que se extinguem, mas "ainda está longe da perfeição"; outras, mais aperfeiçoadas, a substituirão (LE, q. 688–689).
+Os homens atuais **não são uma criação nova** — são os mesmos Espíritos que voltam para se aperfeiçoar em novos corpos. A raça atual tende a invadir toda a Terra e a substituir as que se extinguem, mas ainda está longe da perfeição; outras, mais aperfeiçoadas, a substituirão (LE, q. 688–689).
 
 Do ponto de vista físico, "a origem das raças se perde na noite dos tempos", mas todas pertencem à grande família humana e puderam aliar-se entre si (LE, q. 690). O traço distintivo das raças primitivas foi a **força bruta à custa da força intelectual**; hoje o homem faz cem vezes mais pela inteligência, porque soube tirar proveito das forças da Natureza (LE, q. 691).
 
@@ -37,7 +37,7 @@ Leis e costumes humanos que criem obstáculos artificiais à reprodução são, 
 
 ## Casamento como progresso
 
-> "Será contrário à Lei da Natureza o casamento? — É um progresso na marcha da humanidade." (LE, q. 695)
+> "Será contrário à Lei da Natureza o casamento [...] É um progresso na marcha da humanidade." (LE, q. 695)
 
 A abolição do casamento seria "regressão à vida dos animais" (LE, q. 696). A união livre e fortuita dos sexos é o estado de natureza bruto; o casamento "constitui um dos primeiros atos de progresso nas sociedades humanas, porque estabelece a solidariedade fraterna" (LE, q. 696, nota).
 
@@ -49,11 +49,11 @@ A indissolubilidade absoluta é criação humana. O capítulo "Não separareis o
 
 ## Celibato voluntário
 
-O celibato por **egoísmo** desagrada a Deus e "engana o mundo" (LE, q. 698). Mas o celibato como **sacrifício pessoal em prol da humanidade** — renúncia às alegrias da família para servir mais amplamente — é meritório: "todo sacrifício pessoal, quando feito para o bem, eleva o homem acima da sua condição material" (LE, q. 699, nota).
+O celibato por **egoísmo** desagrada a Deus e engana o mundo (LE, q. 698). Mas o celibato como **sacrifício pessoal em prol da humanidade** — renúncia às alegrias da família para servir mais amplamente — é meritório: "Todo sacrifício pessoal é meritório, quando feito para o bem" (LE, q. 699).
 
 ## Poligamia
 
-A igualdade numérica dos sexos indica a proporção em que devem unir-se: "tudo, na Natureza, tem um fim" (LE, q. 700). A poligamia é **lei humana**, não natural; "sua abolição marca um progresso social" (LE, q. 701). O casamento, "segundo as vistas de Deus, tem que se fundar na afeição dos seres que se unem. Na poligamia não há afeição real: há apenas sensualidade." (LE, q. 701)
+A igualdade numérica dos sexos indica a proporção em que devem unir-se: "tudo, na Natureza, tem um fim" (LE, q. 700). A poligamia é **lei humana**, não natural; sua "abolição marca um progresso social" (LE, q. 701). O casamento, "segundo as vistas de Deus, tem que se fundar na afeição dos seres que se unem. Na poligamia não há afeição real: há apenas sensualidade." (LE, q. 701)
 
 ## Aplicação prática
 
@@ -64,9 +64,9 @@ A igualdade numérica dos sexos indica a proporção em que devem unir-se: "tudo
 
 ## Em André Luiz: afeto verdadeiro e obsessão (*Sexo e Destino*, 1963)
 
-[[wiki/personalidades/andre-luiz|André Luiz]] aplica a tese de Kardec ao drama familiar concreto em [[wiki/obras/sexo-e-destino]]. A obra mostra como uniões movidas por paixão sem afeto verdadeiro **abrem o casal a obsessão e [[wiki/conceitos/possessao-partilhada|possessão partilhada]]**, gerando ciclos cármicos que se prolongam pela reencarnação. Félix expõe na Parte 2, cap. 5:
+[[wiki/personalidades/andre-luiz|André Luiz]] aplica a tese de Kardec ao drama familiar concreto em [[wiki/obras/sexo-e-destino]]. A obra mostra como uniões movidas por paixão sem afeto verdadeiro **abrem o casal a obsessão e [[wiki/conceitos/possessao-partilhada|possessão partilhada]]**, gerando ciclos cármicos que se prolongam pela reencarnação. Félix expõe na Parte 2, cap. 9:
 
-> "Qualquer ligação sexual, instalada no campo emotivo, engendra sistemas de compensação vibratória, e o parceiro que lesa o outro, até o ponto em que suscitou os desastres morais consequentes, passa a responder por dívida justa. Todo desmando sexual danificando consciências reclama corrigenda, tanto quanto qualquer abuso do raciocínio." (André Luiz / Chico Xavier + Waldo Vieira, *Sexo e Destino*, Parte 2, cap. 5)
+> "Qualquer ligação sexual, instalada no campo emotivo, engendra sistemas de compensação vibratória, e o parceiro que lesa o outro, até o ponto em que suscitou os desastres morais consequentes, passa a responder por dívida justa. Todo desmando sexual danificando consciências reclama corrigenda, tanto quanto qualquer abuso do raciocínio." (André Luiz / Chico Xavier + Waldo Vieira, *Sexo e Destino*, Parte 2, cap. 9)
 
 É comentário fenomenológico ao princípio doutrinário de LE q. 701 ("na poligamia não há afeição real: há apenas sensualidade") — sem contradizê-lo, descreve o mecanismo de compensação que se segue à infração. A obra sustenta também que o casamento por sedução ou interesse social, sem afinidade espiritual, é pasto fértil para a presença de vampirizadores que partilham as paixões do casal — tema desenvolvido em [[wiki/conceitos/possessao-partilhada]].
 
@@ -86,9 +86,9 @@ Em público, no *Pinga-Fogo* de dez/1971, Chico aplica a mesma leitura de q. 693
 - [[wiki/conceitos/leis-morais/lei-do-progresso]] · [[wiki/conceitos/leis-morais/lei-de-sociedade]]
 - [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]] · [[wiki/conceitos/raca-adamica]]
 - [[wiki/conceitos/energia-sexual]] — fio conceitual que articula a Lei de Reprodução com a "carga magnética" em Emmanuel e o centro genésico em André Luiz.
-- [[wiki/questoes/paternidade-como-missao]] — paternidade como missão espiritual; janela providencial da infância (LE, q. 582–583).
+- [[wiki/questoes/paternidade-como-missao]] — paternidade como missão espiritual; janela providencial da infância (LE, q. 385, 582–583).
 - [[wiki/aprofundamentos/sexualidade-em-emmanuel]] · [[wiki/aprofundamentos/sexualidade-em-andre-luiz]] — aplicações pastorais.
-- [[wiki/obras/vida-e-sexo]] — Emmanuel/Chico Xavier (1970): tratado pastoral em 25 capítulos.
+- [[wiki/obras/vida-e-sexo]] — Emmanuel/Chico Xavier (1970): tratado pastoral em 26 capítulos.
 - [[wiki/obras/sexo-e-destino]] — André Luiz/Chico Xavier+Waldo Vieira (1963): drama familiar quando o casamento se funda em paixão sem afeto verdadeiro.
 - [[wiki/conceitos/possessao-partilhada]] — fenômeno correlato observado por André Luiz nas relações sexuais desregradas.
 
@@ -97,5 +97,5 @@ Em público, no *Pinga-Fogo* de dez/1971, Chico aplica a mesma leitura de q. 693
 - Kardec, Allan. *O Livro dos Espíritos*, Parte 3, Cap. IV (q. 686–701). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XXII. Trad. Guillon Ribeiro. FEB.
 - XAVIER, Francisco Cândido (Emmanuel). *Vida e Sexo*. Rio de Janeiro: FEB, 1970. Edição: [[raw/mediuns/chico-xavier/emmanuel/vida-e-sexo]].
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Sexo e Destino*, Parte 2, cap. 5. Rio de Janeiro: FEB, 1963. Edição: [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Sexo e Destino*, Parte 2, cap. 9. Rio de Janeiro: FEB, 1963. Edição: [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]].
 - Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

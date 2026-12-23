@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Senador romano, amigo íntimo de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Casado com [[wiki/personalidades/calpurnia|Calpúrnia]], pai de [[wiki/personalidades/agripa-severus|Agripa]] e de [[wiki/personalidades/plinio-severus|Plínio Severus]]. Morre em Roma em 46, pouco depois do regresso do amigo, e volta no plano espiritual como o seu conselheiro. A carta de *50 anos depois* fala da "família Sevérus" entre os companheiros do mesmo drama (Emmanuel / Chico Xavier, *50 anos depois*, Carta ao leitor).
+Senador romano, amigo íntimo de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Casado com [[wiki/personalidades/calpurnia|Calpúrnia]], pai de [[wiki/personalidades/agripa-severus|Agripa]] e de [[wiki/personalidades/plinio-severus|Plínio Severus]]. Morre em Roma em 46, pouco depois do regresso do amigo, e volta no plano espiritual como o seu conselheiro. A carta de *50 anos depois* fala da "família Sevérus" entre os companheiros do mesmo drama (Emmanuel / Chico Xavier, *50 anos depois*, Carta ao leitor).
 
 ## Papel
 
@@ -43,6 +43,6 @@ O romance mostra no mesmo homem o conselheiro patrício, que reforça o orgulho 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. I, II e X; 2ª parte, caps. I, III, IV, V, VII, VIII e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1939. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. I, II e X; 2ª parte, caps. I, III, IV, V, VII, VIII e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 489 e 495. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

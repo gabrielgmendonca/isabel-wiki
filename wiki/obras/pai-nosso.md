@@ -20,18 +20,18 @@ status: ativo
 - **Editora:** FEB
 - **Gênero:** livro de **evangelização infantil** — comentário da oração dominical em prosa poética, com contos, lendas, máximas e quadras
 - **Texto integral:** [[raw/mediuns/chico-xavier/meimei/pai-nosso]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pno/PnoPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pno/PnoPref.html)
 
 ## Estrutura
 
-Oito capítulos, cada um dedicado a uma petição da **oração dominical** (o Pai-Nosso, S. Mateus 6:9–13). Abre com um prefácio assinado em Pedro Leopoldo, 12/6/1952 — atribuído a **Emmanuel** (o texto não o nomeia; descreve Meimei em terceira pessoa como "devotada orientadora de crianças, no mundo espiritual"). Cada capítulo repete a mesma forma pedagógica:
+Oito capítulos, cada um dedicado a uma petição da **oração dominical** (o Pai-Nosso, S. Mateus 6:9–13). Abre com um prefácio assinado em Pedro Leopoldo, 12/6/1952 — atribuído a **Emmanuel** (o texto não o nomeia; descreve Meimei em terceira pessoa como "devotada orientadora de crianças [...] no mundo espiritual"). Os capítulos repetem, em geral, a mesma forma pedagógica (o oitavo termina em prece, não em quadra):
 
 1. **Comentário doutrinário** da petição;
 2. **Contos, lendas e parábolas** — narrativas curtas (o velho árabe analfabeto, o menino Antoninho, o escravo André, a árvore que abriga o ladrão, o morcego que salva o trem) que ilustram a lição;
 3. **Máximas numeradas** — uma série de sentenças-resumo;
 4. **Quadra final** — estrofe em verso que sintetiza o capítulo.
 
-A obra é destinada a crianças, mas sustenta-se em chave plenamente de Kardec: cada petição reproduz, em linguagem infantil, a leitura que **Kardec fixa no comentário ao Pai-Nosso** (ESE, cap. XXVIII, item 3, "Oração dominical"). É **obra-irmã de título** com [[wiki/obras/pao-nosso|Pão Nosso]] (Emmanuel/Chico, 1950), que toma a 4ª petição ("o pão nosso de cada dia") como organizador semântico — aqui a oração inteira é o eixo.
+A obra é destinada a crianças, mas sustenta-se em chave plenamente fiel a Kardec: cada petição reproduz, em linguagem infantil, a leitura que **Kardec fixa no comentário ao Pai-Nosso** (ESE, cap. XXVIII, item 3, "Oração dominical"). É **obra-irmã de título** com [[wiki/obras/pao-nosso|Pão Nosso]] (Emmanuel/Chico, 1950), que toma a 4ª petição ("o pão nosso de cada dia") como organizador semântico — aqui a oração inteira é o eixo.
 
 > [!note] Gênero: alegoria didática, não cosmologia literal
 > Vários contos antropomorfizam a natureza — animais que "combinam" santificar o nome de Deus produzindo diamantes, leite, mel e seda (cap. 2); a primeira árvore que recebe a "recomendação" de alimentar o homem (cap. 5); o morcego que bate as asas como dois braços para deter o trem (cap. 8). São **fábulas pedagógicas para crianças** ("Conta-se que…", "Dizem que…"), recurso literário a serviço da lição moral — não afirmações sobre a evolução das espécies ou a criação. A doutrina da obra está nas máximas e no comentário, não na letra das fábulas, e não conflita com a [[wiki/conceitos/pluralidade-dos-mundos-habitados|cosmologia espírita]].
@@ -52,7 +52,7 @@ O Reino de Deus se edifica pela **bondade sincera do coração** e "começa em n
 
 ### 4. "Seja feita a tua vontade" — discernir e cumprir, com alegria
 
-Fazer a vontade de Deus é **obedecer-lhe às leis e submeter-se sem queixa**. O sofrimento é "chama invisível" que aperfeiçoa a alma, como o fogo que apura o vaso do oleiro. O apóstolo **João**, que cumpre a tarefa pedida pelo pai Zebedeu mas volta de "semblante contrafeito", recebe de Jesus a lição de que falta "ainda um dever a cumprir — o dever de permaneceres alegre por haveres correspondido à confiança do Céu". Corresponde ao comentário de Kardec sobre a submissão filial à vontade divina (ESE, cap. XXVIII, item 3-III).
+Fazer a vontade de Deus é **obedecer-lhe às leis e submeter-se sem queixa**. O sofrimento é "chama invisível" que aperfeiçoa a alma, como o fogo que apura o vaso do oleiro. O apóstolo **João**, que cumpre a tarefa pedida pelo pai Zebedeu mas volta de "semblante contrafeito", recebe de Jesus a lição de que falta ainda "um dever a cumprir — o dever de permaneceres alegre por haveres correspondido à confiança do Céu". Corresponde ao comentário de Kardec sobre a submissão filial à vontade divina (ESE, cap. XXVIII, item 3-III).
 
 ### 5. "O pão nosso de cada dia" — pão material e pão espiritual; o trabalho
 
@@ -68,7 +68,7 @@ A obra fixa, em chave infantil, a tese **exata** de Kardec: a causa primária do
 
 ### 8. "Livra-nos do mal" — livre-arbítrio e o livro como dádiva
 
-A última petição ensina que **nós mesmos criamos o mal** pelo mau uso da liberdade — "em nosso círculo de ação, a vontade é nossa". A fonte que recebe pedras e lodo sem se revoltar e segue para o oceano é o modelo de quem "marcha para diante, com o trabalho que Deus lhe confia". O capítulo eleva o **livro** a "dádiva de Deus à Humanidade", e o Evangelho ao "Livro Divino em cujas lições podemos encontrar a libertação de todo o mal". Fecha com o maquinista que, salvo pelo morcego, recita a oração dominical inteira — e a obra encerra com uma prece de Meimei. Corresponde ao comentário de Kardec: "Somos nós mesmos que criamos o mal, infringindo as tuas leis e fazendo mau uso da liberdade que nos outorgaste" (ESE, cap. XXVIII, item 3-VI).
+A última petição ensina que **nós mesmos criamos o mal** pelo mau uso da liberdade — "em nosso círculo de ação, a vontade é nossa". A fonte que recebe pedras e lodo sem se revoltar e segue para o oceano é o modelo de quem marcha para diante, com o trabalho que Deus lhe confia. O capítulo eleva o **livro** a "dádiva de Deus à Humanidade", e o Evangelho ao "Livro Divino em cujas lições podemos encontrar a libertação de todo o mal". Fecha com o maquinista que, salvo pelo morcego, recita a oração dominical inteira — e a obra encerra com uma prece de Meimei. Corresponde ao comentário de Kardec: "Somos nós mesmos que criamos o mal, infringindo as tuas leis e fazendo mau uso da liberdade que nos outorgaste" (ESE, cap. XXVIII, item 3-VI).
 
 ## Temas centrais
 
@@ -102,5 +102,5 @@ A última petição ensina que **nós mesmos criamos o mal** pelo mau uso da lib
 ## Fontes
 
 - XAVIER, Francisco Cândido (Meimei). *Pai Nosso*. Rio de Janeiro: FEB, 1952. Edição: [[raw/mediuns/chico-xavier/meimei/pai-nosso]].
-- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pno/PnoPref.htm) (transcrição online não-oficial).
+- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pno/PnoPref.html) (transcrição online não-oficial).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. XXVIII ("Coletânea de preces espíritas"), itens 2–3 — "Oração dominical". Trad. Guillon Ribeiro. Rio de Janeiro: FEB.

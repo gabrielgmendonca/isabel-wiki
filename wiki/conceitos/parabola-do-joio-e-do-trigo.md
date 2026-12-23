@@ -14,11 +14,11 @@ Parábola narrada por Jesus em Mateus 13:24–30 (explicada em 13:36–43). Desc
 
 ## Texto da parábola
 
-> "O reino dos céus é semelhante ao homem que semeia boa semente no seu campo; mas, dormindo os homens, veio o seu inimigo, e semeou joio no meio do trigo, e retirou-se. E, quando a erva cresceu e frutificou, apareceu também o joio. [...] Deixai crescer ambos juntos até à ceifa; e, por ocasião da ceifa, direi aos ceifeiros: Colhei primeiro o joio, e atai-o em molhos para o queimar; mas o trigo, ajuntai-o no meu celeiro." (S. Mateus, 13:24–30)
+> "O reino dos céus é semelhante ao homem que semeia a boa semente no seu campo; mas, dormindo os homens, veio o seu inimigo, e semeou joio no meio do trigo, e retirou-se. E, quando a erva cresceu e frutificou, apareceu também o joio. [...] Deixai crescer ambos juntos até à ceifa; e, por ocasião da ceifa, direi aos ceifeiros: Colhei primeiro o joio, e atai-o em molhos para o queimar; mas o trigo, ajuntai-o no meu celeiro." (S. Mateus, 13:24–30)
 
 ## Ensino de Kardec
 
-Kardec aborda esta parábola no ESE, cap. XVIII ("Muitos são os chamados, poucos os escolhidos"), articulando-a à lógica da **triagem moral** que caracteriza a transição da Terra de [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] a [[wiki/conceitos/mundos-regeneradores|mundo regenerador]]. O joio e o trigo convivem enquanto os Espíritos podem progredir — cada existência é oportunidade de transformação. A "ceifa" é a separação: os Espíritos endurecidos no mal passam a mundos inferiores para continuar sua evolução; os que se emendaram permanecem no mundo renovado (ESE, cap. XVIII, item 7; Gênese, cap. XVIII).
+Kardec não comenta esta parábola no ESE; ela se articula, por leitura do estudante, à lógica da **triagem moral** que caracteriza a transição da Terra de [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] a [[wiki/conceitos/mundos-regeneradores|mundo regenerador]]. O joio e o trigo convivem enquanto os Espíritos podem progredir — cada existência é oportunidade de transformação. A "ceifa" é a separação: os Espíritos endurecidos no mal passam a mundos inferiores para continuar sua evolução; os que se emendaram permanecem no mundo renovado (Gênese, cap. XVIII).
 
 A parábola responde a uma inquietação prática: por que Deus tolera que bons e maus convivam? Porque a coexistência é oportunidade de aprendizado mútuo, e porque a separação precipitada arrancaria também trigo bom ainda em formação.
 
@@ -35,12 +35,12 @@ A parábola desaconselha o julgamento moral precipitado. Quem somos nós para de
 ## Páginas relacionadas
 
 - [[wiki/conceitos/transicao-planetaria]] · [[wiki/conceitos/mundos-de-expiacao-e-provas]]
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XVIII
+- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. III (mundos de expiação e regeneradores)
 - [[wiki/obras/evangelho-segundo-mateus]] — cap. 13
 - [[wiki/obras/parabola-do-joio-e-do-trigo-carlos-mendonca]] — estudo Mendonça/EELDE: tolerância como tese pedagógica, ceifeiros como Espíritos esclarecidos
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XVIII. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. III, itens 13–19. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, cap. XVIII. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). S. Mateus, 13:24–30, 36–43.

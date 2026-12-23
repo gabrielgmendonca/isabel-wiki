@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição
 
-Quinta bem-aventurança do Sermão da Montanha: *"Bem-aventurados os que são misericordiosos, porque obterão misericórdia"* (S. Mateus, 5:7). O termo **misericórdia** vem do latim *misericordia* — abstrato formado do adjetivo *misericors* ("compassivo") com o sufixo *-ia*; e *misericors*, por sua vez, compõe-se de *miser* ("o que sofre, o miserável") e *cor, cordis* ("coração"). É, à letra, o *coração voltado para a miséria do outro*, que dela se compadece e se move a perdoar e a socorrer — sentido que Agostinho fixou ("a compaixão, em nosso coração, pela miséria alheia, que nos compele a socorrê-la, se podemos", *De Civitate Dei*, IX, 5) e que Tomás de Aquino condensou na fórmula *miserum cor habens*, "ter o coração tornado miserável" pela dor alheia (*Summa Theologiae*, II-II, q. 30, a. 1). Kardec dedica-lhe o capítulo X do ESE. A misericórdia, para Kardec, é "o complemento da brandura" e "consiste no esquecimento e no perdão das ofensas" (ESE, cap. X, item 4). A lógica da bem-aventurança é exata: como a reciprocidade está inscrita na lei moral, **só obtém misericórdia quem a pratica**.
+Quinta bem-aventurança do Sermão da Montanha: *"Bem-aventurados os que são misericordiosos, porque obterão misericórdia"* (S. Mateus, 5:7). O termo **misericórdia** vem do latim *misericordia* — abstrato formado do adjetivo *misericors* ("compassivo") com o sufixo *-ia*; e *misericors*, por sua vez, compõe-se de *miser* (*o que sofre, o miserável*) e *cor, cordis* ("coração"). É, à letra, o *coração voltado para a miséria do outro*, que dela se compadece e se move a perdoar e a socorrer — sentido que Agostinho fixou ("a compaixão, em nosso coração, pela miséria alheia, que nos compele a socorrê-la, se podemos", *De Civitate Dei*, IX, 5, em tradução livre) e que Tomás de Aquino retoma ao derivar *misericordia* de *miserum cor*, o coração compadecido pela miséria alheia (*Summa Theologiae*, II-II, q. 30, a. 1). Kardec dedica-lhe o capítulo X do ESE. A misericórdia, para Kardec, é "o complemento da brandura" e "consiste no esquecimento e no perdão das ofensas" (ESE, cap. X, item 4). A lógica da bem-aventurança é exata: como a reciprocidade está inscrita na lei moral, **só obtém misericórdia quem a pratica**.
 
 ## Ensino de Kardec
 
@@ -24,10 +24,10 @@ Kardec comenta: "Ai daquele que diz: nunca perdoarei. Esse, se não for condenad
 
 Kardec distingue duas posturas (ESE, cap. X, item 4):
 
-- **Perdão verdadeiro** — "grande, nobre, verdadeiramente generoso, sem pensamento oculto, que evita, com delicadeza, ferir o amor-próprio e a suscetibilidade do adversário".
-- **Perdão falso** — "em que o ofendido impõe ao outro condições humilhantes e lhe faz sentir o peso de um perdão que irrita"; é forma de orgulho travestido.
+- **Perdão verdadeiro** — "grande, nobre, verdadeiramente generosa, sem pensamento oculto, que evita, com delicadeza, ferir o amor-próprio e a suscetibilidade do adversário".
+- **Perdão falso** — "em que o ofendido [...] impõe ao outro condições humilhantes e lhe faz sentir o peso de um perdão que irrita"; é forma de orgulho travestido.
 
-"Nessas circunstâncias, é impossível uma reconciliação sincera. Não, não há aí generosidade; há apenas uma forma de satisfazer ao orgulho" (ibid.).
+"Nessas circunstâncias, é impossível uma reconciliação sincera. [...] Não, não há aí generosidade; há apenas uma forma de satisfazer ao orgulho" (ibid.).
 
 O apóstolo Paulo, ditando da espiritualidade, complementa: "há o perdão dos lábios e o perdão do coração. Muitas pessoas dizem, com referência ao seu adversário: 'Eu lhe perdoo', mas, interiormente, alegram-se com o mal que lhe advém" (ESE, cap. X, item 15). Só o perdão do coração — que lança véu absoluto sobre o passado — é evangélico.
 

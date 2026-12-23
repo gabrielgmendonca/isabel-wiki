@@ -23,7 +23,7 @@ Médium **de efeitos físicos** mais célebre do século XIX. Notório por levit
 A defesa metodológica de Kardec gira em torno de dois argumentos:
 
 1. **Desinteresse financeiro como teste de fraude.** Home recusou ofertas lucrativas de "magníficas ofertas de muitos estabelecimentos públicos" e jamais cobrou pelas sessões. "Seu desinteresse é a resposta mais peremptória que se pode dar aos seus detratores. Um charlatanismo desinteressado seria uma insensatez e uma monstruosidade" (RE, jan/1858, "Manifestações físicas").
-2. **Testemunho de elite social.** Os fenômenos foram presenciados por "a fina flor da sociedade" — pessoas que "não se prestariam de bom grado a lhe servir de parceira" em uma fraude (idem).
+2. **Testemunho de elite social.** Os fenômenos foram presenciados por "a fina flor da sociedade" — pessoas que "não se prestaria[m] de bom grado a lhe servir de parceira" em uma fraude (idem).
 
 Quando interrogado sobre a origem do poder de Home, São Luís responde de modo lacônico:
 
@@ -35,7 +35,7 @@ Trata-se, portanto, de **aptidão física constitucional** do médium — não d
 
 ## Obras associadas
 
-- **"O Sr. Home — I"** (RE, fev/1858)
+- **"O Sr. Home" — I** (RE, fev/1858)
 - **"O Sr. Home — II"** (RE, mar/1858)
 - **"O Sr. Home — III"** (RE, abr/1858)
 - Comentários adicionais em "Teoria das manifestações físicas — II" (RE, jun/1858), nas perguntas 15 a 18 dirigidas a São Luís.

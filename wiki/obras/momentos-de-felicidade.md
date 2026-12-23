@@ -64,7 +64,7 @@ Os 20 capítulos podem ser agrupados em seis eixos:
 **5. Oração, cura e Cristo** (caps. 7, 8, 9)
 
 - **7 — Equipamento da oração**: *"a prece é a mais eficaz terapia que se conhece"*; ela *"interrompe o tropel das desgraças […] proporciona claridade mental […] acalma, conforta e propõe os métodos para contornar e resolver"*. Quando habitual, deixa de ser súplica isolada e *"se transforma em uma constante vinculação com Deus"*. Convergência direta com ESE cap. XXVII.
-- **8 — Em favor dos enfermos**: passe e magnetização da água como prática socorrista — *"a irradiação da mente concentrada no bem, em favor de alguém, opera admiráveis resultados […] a magnetização da água completa a operação socorrista, ao ser ingerida pelo paciente"*. Reforça LM, 2ª parte, caps. XIV-XV (médiuns curadores e fluidos magnéticos).
+- **8 — Em favor dos enfermos**: passe e magnetização da água como prática socorrista — *"a irradiação da mente concentrada no bem, em favor de alguém, opera admiráveis resultados […] a magnetização da água completa a operação socorrista, ao ser ingerida pelo paciente"*. Reforça LM, 2ª parte, cap. XIV, itens 175–178 (médiuns curadores), e cap. VIII, item 131 (ação magnética sobre a água).
 - **9 — Jesus e a barca** (Mt 13:2): leitura simbólica — *"a barca: o destino; a multidão: as tuas necessidades; o mar: a tua atual jornada"*. Cristo como comandante.
 
 **6. Emoções perturbadoras, medo e ira** (caps. 6, 10, 11, 12, 18, 19)
@@ -109,16 +109,16 @@ Os 20 capítulos podem ser agrupados em seis eixos:
 ### Personalidades históricas mencionadas (sem página própria na wiki)
 
 - **Heróis morais**: Francisco de Assis (humildade), Vicente de Paulo (caridade), Gandhi (não-violência) — galeria do cap. 1.
-- **Antagonistas evangélicos**: Judas (ambição), [[wiki/personalidades/poncio-pilatos|Pilatos]] (covardia), Anás, Caifás (medo do "Homem Livre") — caps. 6, 11.
+- **Antagonistas evangélicos**: Judas (medo, cap. 11; ambição, cap. 18), [[wiki/personalidades/poncio-pilatos|Pilatos]] (covardia), Anás, Caifás (medo do "Homem Livre") — cap. 11.
 
 ## Divergências
 
-**Nenhuma divergência identificada com o Pentateuco.** Volume pastoral integralmente alinhado: reforça a lei do progresso pelo sofrimento (ESE V), a eficácia da prece (ESE XXVII), a primazia de Jesus (ESE em geral), a mediunidade séria pela autenticação do conteúdo (LM cap. XXIV) e o passe/magnetização da água (LM caps. XIV-XV).
+**Nenhuma divergência identificada com o Pentateuco.** Volume pastoral integralmente alinhado: reforça a lei do progresso pelo sofrimento (ESE V), a eficácia da prece (ESE XXVII), a primazia de Jesus (ESE em geral), a mediunidade séria pela autenticação do conteúdo (LM cap. XXIV) e o passe/magnetização da água (LM, 2ª parte, cap. XIV, itens 175–178; cap. VIII, item 131).
 
 ## Fontes
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Momentos de Felicidade*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 1ª edição, 1990.
 - Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/momentos-de-felicidade/momentos-de-felicidade]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V (Bem-aventurados os aflitos), cap. XXVII (Pedi e obtereis). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XIV (Médiuns curadores), cap. XV (Médiuns sonâmbulos e curadores), cap. XXIV (Identificação dos Espíritos). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XIV (Médiuns sonambúlicos e curadores), cap. XXIV (Identificação dos Espíritos). Trad. Guillon Ribeiro. FEB.
 - Bíblia. Mateus 13:2 (Jesus na barca); Lucas 16:9; João 14:12.

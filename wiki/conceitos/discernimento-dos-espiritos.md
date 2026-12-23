@@ -12,7 +12,7 @@ status: ativo
 
 Faculdade e prática crítica de avaliar a **natureza, o grau moral e a veracidade** dos Espíritos que se comunicam por mediunidade. Não se reduz a identificar um nome ou biografia passada — consiste em julgar o **fundo moral e racional** da mensagem, confrontando-a com a moral do Cristo e com a razão.
 
-A expressão é neotestamentária: Paulo lista, entre os dons do Espírito, o "**discernimento dos espíritos**" (1 Co 12:10, ACF). João o eleva a dever geral do crente: "**não creiais em todo o espírito, mas provai se os espíritos são de Deus**" (1 Jo 4:1). O próprio Cristo, no [[wiki/obras/apocalipse|Apocalipse]], elogia a igreja de Éfeso porque *"puseste à prova os que dizem ser apóstolos, e o não são, e tu os achaste mentirosos"* (Ap 2:2) — exercício comunitário do discernimento aplicado a falsos pregadores; e em Ap 19:10 condensa o critério moral em fórmula compacta: *"o testemunho de Jesus é o espírito de profecia"* — a profecia autêntica é a que confirma e desenvolve a moral do Cristo. Kardec retoma os três loci e os sistematiza em LM, 2ª parte, cap. XXIV (identificação dos Espíritos) e em ESE, cap. XXI (haverá falsos cristos e falsos profetas).
+A expressão é neotestamentária: Paulo lista, entre os dons do Espírito, o "**discernimento dos espíritos**" (1 Co 12:10, ACF). João o eleva a dever geral do crente: "**não creiais a todo o espírito, mas provai se os espíritos são de Deus**" (1 Jo 4:1). O próprio Cristo, no [[wiki/obras/apocalipse|Apocalipse]], elogia a igreja de Éfeso porque *"puseste à prova os que dizem ser apóstolos, e o não são, e tu os achaste mentirosos"* (Ap 2:2) — exercício comunitário do discernimento aplicado a falsos pregadores; e em Ap 19:10 condensa o critério moral em fórmula compacta: *"o testemunho de Jesus é o espírito de profecia"* — a profecia autêntica é a que confirma e desenvolve a moral do Cristo. Kardec comenta a passagem de João (ESE, cap. XXI, itens 6 e 7) e sistematiza o exame dos Espíritos em LM, 2ª parte, cap. XXIV (identificação dos Espíritos) e em ESE, cap. XXI (haverá falsos cristos e falsos profetas).
 
 ## Ensino de Kardec
 
@@ -23,7 +23,7 @@ Em **janeiro de 1862**, na *Revista Espírita*, Kardec publica dois artigos arti
 **"Controle do ensino espírita"** define a tese:
 > *"Em caso de divergência, o melhor critério é a conformidade dos ensinos por diferentes Espíritos e transmitidos por médiuns diferentes e estranhos uns aos outros. Quando o mesmo princípio for proclamado ou condenado pela maioria, é preciso nos rendermos à evidência."* (RE, jan/1862)
 
-**"Questões e problemas propostos aos vários grupos espíritas"** opera o método: Kardec envia cinco questões doutrinárias aos grupos correspondentes — incluindo, deliberadamente, teorias errôneas como a [[wiki/conceitos/incrustacao-planetaria|incrustação planetária]] — para teste prático do critério. Tese implícita: *"se a doutrina ou quaisquer pontos doutrinários que professamos fossem reconhecidos como errados, num julgamento unânime, submeter-nos-íamos sem murmuração"*. Material reaproveitado em [[wiki/obras/genese|Gênese]] cap. I ("Caráter da revelação espírita"). Ver [[wiki/obras/revista-espirita-1862]].
+**"Questões e problemas propostos aos vários grupos espíritas"** opera o método: Kardec envia seis questões doutrinárias aos grupos correspondentes — incluindo, deliberadamente, teorias errôneas como a [[wiki/conceitos/incrustacao-planetaria|incrustação planetária]] — para teste prático do critério. Tese implícita: *"se a doutrina ou quaisquer pontos doutrinários que professamos fossem reconhecidos como errados, num julgamento unânime, submeter-nos-íamos sem murmuração"*. Ver [[wiki/obras/revista-espirita-1862]].
 
 ### Manifesto de abril de 1864 — texto canônico citado em A Gênese
 
@@ -35,7 +35,7 @@ A passagem mais radical do artigo — em que Kardec **se exclui programaticament
 
 > *"Não é à opinião de um homem que eles se aliarão, é a voz unânime dos Espíritos. Não é um homem, **nem nós mais que outro**, que fundará a ortodoxia espírita; também não é um Espírito vindo impor-se a quem quer que seja: é a universalidade dos Espíritos, comunicando-se em toda a Terra, por ordem de Deus."* (Kardec, RE abr/1864)
 
-Aplicação operacional do critério em **dezembro/1864**: o caso "Jobard e os médiuns mercenários — Notável exemplo de concordância" (RE dez/1864) — uma sonâmbula apresenta comunicação atribuída a Jobard sobre cobrar consultas dos ricos para dar gratuitamente aos pobres; a SPEE submete a comunicação ao escrutínio coletivo e verifica unanimemente a inautenticidade. Caso-modelo do **controle universal aplicado à fraude mediúnica de boa-fé**. Ver [[wiki/obras/revista-espirita-1864]].
+Aplicação operacional do critério em **dezembro/1864**: o caso "Jobard e os médiuns mercenários — Notável exemplo de concordância" (RE dez/1864) — uma sonâmbula apresenta comunicação atribuída a Jobard sobre cobrar consultas dos ricos para dar gratuitamente aos pobres; Kardec pede a seis médiuns que consultem o Espírito, e as respostas concordam em negar a autoria. Exemplo da **concordância** aplicada a uma comunicação apócrifa. Ver [[wiki/obras/revista-espirita-1864]].
 
 ### Necessidade absoluta
 
@@ -47,9 +47,9 @@ Kardec é taxativo: a mediunidade é **meio**, não autoridade em si. Cada comun
 
 ### Critérios positivos de autenticidade
 
-Os Espíritos verdadeiros não se impõem; **submetem-se ao exame**:
+Os Espíritos bons não se impõem:
 
-> O verdadeiro Espírito justo não se assusta com o exame; ao contrário, convida a ele; é o culpado que foge à luz. (LM, 2ª parte, cap. XXIV, item 267)
+> "Os bons Espíritos nunca ordenam; não se impõem, aconselham; se não são escutados, retiram-se." (LM, 2ª parte, cap. XXIV, item 267, 10º)
 
 Cinco critérios convergentes de qualidade:
 
@@ -73,7 +73,7 @@ Atenção redobrada a:
 - Previsões datadas que multiplicam precisão supérflua (nome, ano, local exato — frequentemente se revelam falsas).
 - Mensagens que dispensam estudo, prece, caridade — sugerindo atalhos místicos ou "revelações exclusivas".
 - Tom que divide a humanidade em eleitos e reprovados.
-- Adulação ao médium ou ao grupo ("sois especiais, escolhidos, únicos").
+- Adulação ao médium ou ao grupo (*sois especiais, escolhidos, únicos*).
 
 ### Julgamento coletivo
 
@@ -85,7 +85,7 @@ A **concordância universal** entre comunicações independentes é um dos pilar
 
 ### Identificação nominal é secundária
 
-Um ponto crucial, frequentemente mal compreendido: **o nome que um Espírito assina não é critério primário de autenticidade**. Espíritos inferiores tomam emprestado nomes ilustres para ganhar autoridade (LM, 2ª parte, cap. XXIV, itens 265–267). "Pela qualidade da comunicação se conhece o Espírito", não pelo rótulo que ele coloca.
+Um ponto crucial, frequentemente mal compreendido: **o nome que um Espírito assina não é critério primário de autenticidade**. Espíritos inferiores tomam emprestado nomes ilustres para ganhar autoridade (LM, 2ª parte, cap. XXIV, itens 265–267). Pela qualidade da comunicação se conhece o Espírito, não pelo rótulo que ele coloca.
 
 > "Desde que o Espírito só diz coisas aproveitáveis, pouco importa o nome sob o qual as diga." (LM, 2ª parte, cap. XXIV, item 255)
 
@@ -105,7 +105,7 @@ Em 2 Coríntios, Paulo formula o alerta mais forte do NT sobre o engano por apar
 
 > "Porque tais falsos apóstolos são obreiros fraudulentos, transfigurando-se em apóstolos de Cristo. **E não é maravilha, porque o próprio Satanás se transfigura em anjo de luz**. Não é muito, pois, que os seus ministros se transfigurem em ministros da justiça; o fim dos quais será conforme as suas obras." (2 Co 11:13–15)
 
-Para o Espiritismo, a passagem é doutrinariamente decisiva: **aparência espiritual elevada não autentica origem elevada**. Espíritos inferiores e mistificadores podem revestir-se de fenomenologia impressionante, vocabulário angélico, sinais espetaculares — e ainda assim serem "obreiros fraudulentos". O critério final, de Paulo e de Kardec, é **moral e prático**: "pelos seus frutos os conhecereis" (Mt 7:16; ESE cap. XXI). Daí a regra de Kardec em LM, 2ª parte, cap. XXIV — **não é o nome (nem a luminosidade, nem o prodígio) que faz o valor da comunicação; é o ensino que faz o valor da assinatura**.
+Para o Espiritismo, a passagem é doutrinariamente decisiva: **aparência espiritual elevada não autentica origem elevada**. Espíritos inferiores e mistificadores podem revestir-se de fenomenologia impressionante, vocabulário angélico, sinais espetaculares — e ainda assim serem "obreiros fraudulentos". O critério final, de Paulo e de Kardec, é **moral e prático**: "pelos seus frutos os conhecereis" (Mt 7:20; ESE cap. XXI). Daí a regra de Kardec em LM, 2ª parte, cap. XXIV — **não é o nome (nem a luminosidade, nem o prodígio) que faz o valor da comunicação; é o ensino que faz o valor da assinatura**.
 
 Ver [[wiki/obras/segunda-epistola-aos-corintios]].
 
@@ -125,13 +125,13 @@ Em Colossenses, Paulo combate uma "filosofia" sincrética do vale do Lico que mi
 
 > "Ninguém vos domine a seu bel-prazer com pretexto de humildade e culto dos anjos, envolvendo-se em coisas que não viu; estando debalde inchado na sua carnal compreensão, e não ligado à cabeça [Cristo]." (Cl 2:18, ACF)
 
-Para o Espiritismo, é texto-âncora paulino: a comunicação com Espíritos elevados **não é adoração**. A devoção é a Deus, mediada pelo Cristo; os Espíritos amigos são companheiros de jornada, nunca objetos de culto. O alerta paulino acrescenta um critério prático ao discernimento: **Espíritos que demandam reverência pessoal, títulos pomposos ou rituais de adoração específica são, por isso mesmo, suspeitos** — orgulho espiritual e exigência de culto são marcas de inferioridade moral, não de elevação. Articula com ESE cap. I, item 11 (adoração devida só a Deus) e com a regra da humildade dos Espíritos elevados (LM 2ª parte cap. XXIV, item 267).
+Para o Espiritismo, é texto-âncora paulino: a comunicação com Espíritos elevados **não é adoração**. A devoção é a Deus, mediada pelo Cristo; os Espíritos amigos são companheiros de jornada, nunca objetos de culto. O alerta paulino acrescenta um critério prático ao discernimento: **Espíritos que demandam reverência pessoal, títulos pomposos ou rituais de adoração específica são, por isso mesmo, suspeitos** — orgulho espiritual e exigência de culto são marcas de inferioridade moral, não de elevação. Articula com ESE cap. I, item 2 (adoração devida só a Deus) e com a regra da humildade dos Espíritos elevados (LM 2ª parte cap. XXIV, item 267).
 
 Ver [[wiki/obras/epistola-aos-colossenses]].
 
 ### João — "provai os espíritos" (1 Jo 4:1)
 
-> "Amados, não creiais em todo o espírito, mas provai se os espíritos são de Deus; porque já muitos falsos profetas se têm levantado no mundo." (1 Jo 4:1, ACF)
+> "Amados, não creiais a todo o espírito, mas provai se os espíritos são de Deus; porque já muitos falsos profetas se têm levantado no mundo." (1 Jo 4:1, ACF)
 
 João oferece critério cristológico:
 
@@ -139,13 +139,13 @@ João oferece critério cristológico:
 
 Kardec preserva a **substância moral** desse critério: é Espírito de Deus quem reconhece a missão redentora do Cristo e se alinha à sua moral. Não importa a confissão ritual ou a assinatura — importa o alinhamento com a moral evangélica (ESE, cap. XXI, itens 9–10).
 
-A figura do **espírito da verdade vs. espírito do erro** (1 Jo 4:6) que João formula em seguida — "Nisto conhecemos nós o espírito da verdade e o espírito do erro" — é, para Kardec, o **mesmo Espírito de Verdade** prometido em Jo 14:16–17 como Consolador, e signatário central dos Prolegômenos do ESE. A continuidade vocabular sustenta a leitura de Kardec do Espiritismo como cumprimento da promessa joanina (cf. [[wiki/conceitos/tres-revelacoes]]; [[wiki/personalidades/espiritos-reveladores]]).
+A figura do **espírito da verdade vs. espírito do erro** (1 Jo 4:6) que João formula em seguida — "Nisto conhecemos nós o espírito da verdade e o espírito do erro" — retoma o vocabulário de Jo 14:16–17, onde o Espírito de Verdade é prometido como Consolador; é também o nome de um dos signatários dos Prolegômenos do LE. Kardec lê o Espiritismo como cumprimento da promessa joanina (ESE, cap. VI) (cf. [[wiki/conceitos/tres-revelacoes]]; [[wiki/personalidades/espiritos-reveladores]]).
 
 Ver [[wiki/obras/primeira-epistola-de-joao]] para tratamento exegético completo de 1 Jo 4:1–6 dentro do conjunto da carta.
 
 ### Jesus — "falsos cristos e falsos profetas"
 
-> "Porque se levantarão falsos cristos e falsos profetas, e farão grandes sinais e prodígios; de maneira que, se possível fora, enganariam até os escolhidos." (Mt 24:24, paralelo Mc 13:22)
+> "Porque surgirão falsos cristos e falsos profetas, e farão tão grandes sinais e prodígios que, se possível fora, enganariam até os escolhidos." (Mt 24:24, paralelo Mc 13:22)
 
 Jesus **antecipa a necessidade do discernimento**. O prodígio em si (milagre, cura, fenômeno) não valida a origem. Kardec cita esta passagem repetidamente como base do imperativo crítico espírita (ESE, cap. XXI — "Haverá falsos cristos e falsos profetas").
 
@@ -200,10 +200,10 @@ A alegoria matriz é o **viajante perdido no deserto** (ESE, cap. XXVII, item 8)
 
 **Sinais de sugestão inferior (ou de projeção da própria mente desequilibrada):**
 
-- **Agitação, urgência ansiosa** — "tem que ser agora, sem pensar mais".
+- **Agitação, urgência ansiosa** — *tem que ser agora, sem pensar mais*.
 - **Impulso egoísta** — privilegia a gratificação imediata, despreza o efeito sobre os outros.
-- **Terceirização** — "o Espírito decide por mim", "esta foi a vontade de Deus". A Doutrina admite o livre-arbítrio "em toda a sua plenitude" (LE, q. 872); inspirações que retiram do orante a responsabilidade da escolha são suspeitas por construção.
-- **Desejo de gratificação ou vingança** — "ele vai ver", "vou provar para todos".
+- **Terceirização** — *o Espírito decide por mim*, *esta foi a vontade de Deus*. A Doutrina admite o livre-arbítrio "em toda a sua plenitude" (LE, q. 872); inspirações que retiram do orante a responsabilidade da escolha são suspeitas por construção.
+- **Desejo de gratificação ou vingança** — "ele vai ver", *vou provar para todos*.
 - **Descolamento da realidade prática** — promete resultados sem caminho, ignora obrigações concretas, fantasia fugitiva.
 - **Confirmação cega da vaidade** — a "inspiração" diz exatamente o que se queria ouvir, sem custo nem reforma.
 
@@ -233,7 +233,7 @@ Nenhuma divergência registrada entre Kardec e as fontes neotestamentárias cent
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Primeira Epístola aos Coríntios, 12:10; 14:29, 32–33. Segunda Epístola aos Coríntios, 11:13–15. Primeira Epístola de João, 4:1–3. Evangelho de Mateus, 24:24.
-- KARDEC, Allan. *O Livro dos Médiuns*. 2ª parte, cap. XXIV ("Da identificação dos Espíritos"), itens 265–268; cap. XXVI ("Das perguntas que se podem fazer aos Espíritos"), item 279 (concordância universal). Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Livro dos Médiuns*. 2ª parte, cap. XXIV ("Da identidade dos Espíritos"), itens 265–268; cap. XXVI ("Das perguntas que se podem fazer aos Espíritos"), item 279 (concordância universal). Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. XXI ("Haverá falsos cristos e falsos profetas"), itens 1–11. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Livro dos Espíritos*. Introdução, item VI (escala espírita). Trad. Guillon Ribeiro. FEB.
 - DENIS, Léon. *O Grande Enigma*. Cap. VII. Trad. Maria Lucia Alcantara de Carvalho. CELD, 2011.

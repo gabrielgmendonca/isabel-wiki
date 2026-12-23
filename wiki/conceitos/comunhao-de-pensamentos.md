@@ -48,7 +48,7 @@ A doutrina **não condena os edifícios religiosos** nem as assembleias — cond
 
 ### 3. Ponte com Mateus 18:20
 
-A passagem do Evangelho — *"Quando dois ou três estiverem reunidos em meu nome, eu estarei entre eles"* — é relida em chave fluídica:
+A passagem do Evangelho — *"Quando diversos de vós estiverdes reunidos em meu nome, eu estarei entre vós"* — é relida em chave fluídica:
 
 > *"'Reunidos em meu nome' quer dizer com um pensamento comum, mas não podemos estar reunidos em nome de Jesus sem assimilar os seus princípios, a sua doutrina. Ora, qual é o princípio fundamental da doutrina de Jesus? A caridade em pensamentos, palavras e obras."* (RE dez/1868)
 

@@ -18,11 +18,11 @@ O mal não é uma criação divina nem o atributo de um ser especial (Satanás),
 
 > "Sendo Deus o princípio de todas as coisas e sendo todo sabedoria, todo bondade, todo justiça, tudo o que dele procede há de participar dos seus atributos [...]. O mal que observamos não pode ter nele a sua origem." (Gênese, cap. III, item 1)
 
-A hipótese de um ser equipotente a Deus (Arimã ou Satanás) é refutada por contradição lógica: se fosse igual a Deus, haveria duas potências rivais, "hipótese inconciliável com a unidade de vistas que se revela na estrutura do universo"; se fosse inferior, teria sido criado por Deus, o que negaria a bondade infinita (Gênese, cap. III, item 2).
+A hipótese de um ser equipotente a Deus (Arimã ou Satanás) é refutada por contradição lógica: se fosse igual a Deus, haveria duas potências rivais, hipótese "inconciliável com a unidade de vistas que se revela na estrutura do universo"; se fosse inferior, teria sido criado por Deus, o que negaria a bondade infinita (Gênese, cap. III, item 2).
 
 ### Duas categorias de males
 
-1. **Males que o homem pode evitar** — os mais numerosos, provêm dos vícios: "orgulho, egoísmo, ambição, cupidez, de seus excessos em tudo" (Gênese, cap. III, item 6).
+1. **Males que o homem pode evitar** — os mais numerosos, provêm dos vícios: orgulho, egoísmo, ambição, cupidez, de seus excessos em tudo (Gênese, cap. III, item 6).
 2. **Males que independem da vontade humana** — flagelos naturais, que servem como estimulante para o progresso: "A dor é o aguilhão que o impele para a frente, na senda do progresso" (Gênese, cap. III, item 5).
 
 ### O mal é relativo
@@ -33,7 +33,7 @@ As paixões têm "utilidade providencial" nas fases iniciais do progresso espiri
 
 > "Deus somente quer o bem; só do homem procede o mal. Se na criação houvesse um ser preposto ao mal, ninguém o poderia evitar; mas, tendo o homem a causa do mal em SI MESMO, tendo simultaneamente o livre-arbítrio e por guia as leis divinas, evitá-lo-á sempre que o queira." (Gênese, cap. III, item 8)
 
-O Espírito não foi criado perfeito, mas "simples e ignorante" (LE, q. 115), com aptidão igual para progredir. A perfeição resulta do trabalho próprio: "quis Deus que a perfeição resulte da depuração gradual do Espírito e seja obra sua" (Gênese, cap. III, item 9, nota).
+O Espírito não foi criado perfeito, mas simples e ignorante (LE, q. 115), com aptidão igual para progredir. A perfeição resulta do trabalho próprio: "quis que a perfeição resulte da depuração gradual do Espírito e seja obra sua" (Gênese, cap. III, item 9, nota).
 
 ### O remédio ao lado do mal
 

@@ -42,7 +42,7 @@ Nos animais já há princípio inteligente — independente da matéria e que so
 
 O ponto decisivo é a transição. O princípio inteligente do animal não "vira" Espírito humano por acumulação contínua, e sim por um salto qualitativo: "Desde que o princípio inteligente atinge o grau necessário para ser Espírito e entrar no período humano, já não guarda relação com o seu estado primitivo e já não é a alma dos animais, como a árvore já não é a semente" (LE, q. 611). Encarnando no corpo do homem, "o Espírito lhe traz o princípio intelectual e moral, que o torna superior aos animais" (LE, q. 605).
 
-Entre os dois reinos há, no plano moral, "solução de continuidade" (LE, q. 613): fisicamente o homem é um elo da cadeia dos seres vivos, mas moralmente possui "sua própria alma ou Espírito, centelha divina que lhe confere o senso moral e um alcance intelectual de que carecem os animais".
+Kardec registra também um segundo modo de ver, sem decidir entre os dois: há, no plano moral, "solução de continuidade" entre o animal e o homem (LE, q. 613): fisicamente o homem é um elo da cadeia dos seres vivos, mas moralmente possui "sua própria alma ou Espírito, centelha divina que lhe confere o senso moral e um alcance intelectual de que carecem os animais".
 
 ## Desdobramentos
 
@@ -60,7 +60,7 @@ A planta tem só vida (princípio vital). O animal tem vida e princípio intelig
 
 ### A origem do Espírito é mistério reservado
 
-Kardec recusa fechar dogmaticamente a pergunta "o Espírito forma-se do princípio inteligente individualizado?": "Tudo isso são mistérios que seria inútil querer devassar" (LE, q. 613). O "ponto inicial do Espírito é uma dessas questões que se prendem à origem das coisas e de que Deus guarda o segredo" (LE, q. 613). O que a doutrina afirma com certeza é a sobrevivência do Espírito, a conservação de sua individualidade e sua faculdade de progredir — não a mecânica de seu surgimento.
+Kardec não fecha a pergunta. No comentário à q. 613, ao expor o segundo sistema, escreve: "Forma-se do princípio inteligente individualizado? Tudo isso são mistérios que seria inútil querer devassar" (LE, q. 613). O "ponto inicial do Espírito é uma dessas questões que se prendem à origem das coisas e de que Deus guarda o segredo" (LE, q. 613). O que a doutrina afirma com certeza é a sobrevivência do Espírito, a conservação de sua individualidade e sua faculdade de progredir — não a mecânica de seu surgimento.
 
 ### Recusa da metempsicose
 
@@ -74,7 +74,7 @@ A origem comum no princípio inteligente **não** consagra a metempsicose (LE, q
 
 ## Divergências
 
-A questão de **se o princípio inteligente ascende pelos reinos inferiores até o estado humano** (sistema 1) ou de **se o Espírito do homem sempre pertenceu à raça humana** (sistema 2) é deixada **em aberto** por Kardec em LE q. 613, que inclina ao segundo como "mais conforme à dignidade do homem". Autores de nível 3 (Léon Denis, André Luiz) desenvolvem o primeiro como leitura assentada — tensão registrada em [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]] (status: aberta): Kardec não fixou tese, apenas expôs dois sistemas e reservou a questão.
+A questão de **se o princípio inteligente ascende pelos reinos inferiores até o estado humano** (sistema 1) ou de **se o Espírito do homem sempre pertenceu à raça humana** (sistema 2) é deixada **em aberto** por Kardec em LE q. 613, que chama o segundo de "mais conforme à dignidade do homem" e reconhece no primeiro a vantagem de dar um alvo ao futuro dos animais. O primeiro é o ensino dos Espíritos na q. 607, a, e na comunicação de *A Gênese*, cap. VI, item 19; Kardec volta a ele, sem decidir, em *A Gênese*, cap. XI, item 23. Autores de nível 3 (Léon Denis, André Luiz) o tomam como leitura assentada — tensão registrada em [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]] (status: aberta): Kardec expôs os dois sistemas e reservou a questão.
 
 ## Páginas relacionadas
 

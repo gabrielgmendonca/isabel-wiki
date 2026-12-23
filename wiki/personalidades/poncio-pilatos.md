@@ -14,7 +14,7 @@ status: ativo
 
 ## Identificação
 
-Procurador romano da Judeia entre c. 26 e 36 d.C., sob o imperador Tibério. Conhecido nos Evangelhos como o magistrado que presidiu o julgamento de Jesus em Jerusalém. Aparece como personagem em *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1939), em registro mais sombrio do que o evangélico — Emmanuel o retrata como tirano libidinoso, cujo assédio a Lívia dá pretexto à calúnia que a separa de Públio Lêntulus e por massacres entre samaritanos no vale de Siquém após o martírio de Simeão.
+Procurador romano da Judeia entre c. 26 e 36 d.C., sob o imperador Tibério. Conhecido nos Evangelhos como o magistrado que presidiu o julgamento de Jesus em Jerusalém. Aparece como personagem em *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1940), em registro mais sombrio do que o evangélico — Emmanuel o retrata como tirano libidinoso, cujo assédio a Lívia dá pretexto à calúnia que a separa de Públio Lêntulus e por massacres entre samaritanos no vale de Siquém após o martírio de Simeão.
 
 ## Papel
 
@@ -28,7 +28,7 @@ A presença de Pilatos no romance é o fio que conecta a esfera política do Imp
 
 ## Citações relevantes
 
-> "Quando o cérebro de um governo está envenenado, o coração dos governados padece da mesma peçonha. Esperaríamos em vão qualquer providência a favor dos mais humildes e dos mais infelizes, porque a Judeia está sob a tirania de um homem cruel e tenebroso." (Lívia, sobre Pilatos, em *Há Dois Mil Anos…*, 1ª parte, cap. X)
+> "Quando o cérebro de um governo está envenenado, o coração dos governados padecem da mesma peçonha. Esperaríamos em vão qualquer providência a favor dos mais humildes e dos mais infelizes, porque a Judeia está sob a tirania de um homem cruel e tenebroso." (Lívia, sobre Pilatos, em *Há Dois Mil Anos…*, 1ª parte, cap. X)
 
 ## Páginas relacionadas
 
@@ -43,5 +43,5 @@ A presença de Pilatos no romance é o fio que conecta a esfera política do Imp
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - EUSÉBIO DE CESAREIA. *História Eclesiástica*, livro II, cap. 7 (referência ao banimento e suicídio).

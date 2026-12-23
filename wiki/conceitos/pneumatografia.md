@@ -30,8 +30,8 @@ A análise microscópica empreendida por Kardec da matéria depositada confirma 
 
 ## Casos de referência (RE 1859)
 
-- **Estrofe alemã do Conde de B...** (russo): irmã do Barão de Guldenstubbé obtém dez versos alemães em **caracteres tipográficos** sob pedestal de relógio de chaminé. O papel queimado é reproduzido idêntico em segundo papel — caracteres "com sinais de pressão como se tivessem acabado de sair do prelo".
-- **"Por Fénelon" e "Sede humildes"** (Sr. Didier, sócio da SPEE): folhas de papel deixadas em Notre-Dame des Victoires, em Saint-Germain l'Auxerrois e no Louvre (sob o boné de uma criança apoiado no pedestal da estátua de Luís XIV) recebem palavras em pequena quantidade, atribuídas a Fénelon.
+- **Estrofe alemã do Conde de B...** (russo): irmã do Barão de Guldenstubbé obtém dez versos alemães em **caracteres tipográficos** sob pedestal de relógio de chaminé. O papel queimado é reproduzido idêntico em segundo papel — caracteres com sinais de pressão como se tivessem acabado de sair do prelo.
+- **"Por Fénelon" e "Sede humildes"** (Sr. Didier, sócio da SPEE): folhas de papel deixadas em Nossa Senhora das Vitórias ("Por Fénelon"), em Saint-Germain l'Auxerrois ("Sede humildes. Fénelon") e no Louvre (sob o boné de uma criança apoiado no pedestal da estátua de Luís XIV) recebem palavras em pequena quantidade, atribuídas a Fénelon.
 - **"Amai a Deus"** (Louvre): caso especialmente documentado pela aparição **progressiva** das letras — três letras na primeira inspeção, frase completa minutos depois — provando que não se tratava de inscrição prévia disfarçada.
 
 ## Desdobramentos

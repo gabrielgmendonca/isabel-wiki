@@ -16,15 +16,15 @@ status: ativo
 
 - **Autor espiritual:** Emmanuel
 - **Médium:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier)
-- **Primeira edição:** 1940
+- **Primeira edição:** 1941 (nota datada de 8/3/1940)
 - **Editora:** FEB (312 p., formato 14×21)
 - **Gênero:** tratado doutrinário em formato de perguntas e respostas
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/o-consolador]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ocs/OcsP1C1It5.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ocs/OcsP1C1It5.html)
 
 ## Estrutura
 
-Terceira obra da série Emmanuel/Chico Xavier (após *Há Dois Mil Anos…* e *Cinquenta Anos Depois*), construída em **412 perguntas e respostas** nos moldes do Pentateuco de Kardec. A obra é dividida em três grandes partes:
+Obra de Emmanuel/Chico Xavier posterior a *Emmanuel* (1938), *A Caminho da Luz* (1939), *Há Dois Mil Anos…* e *Cinquenta Anos Depois* (1940), construída em **411 perguntas e respostas** nos moldes do Pentateuco de Kardec. A obra é dividida em três grandes partes:
 
 | Parte | Eixo | Descrição |
 |-------|------|-----------|
@@ -32,13 +32,13 @@ Terceira obra da série Emmanuel/Chico Xavier (após *Há Dois Mil Anos…* e *C
 | II | **Ciência** | Diálogo com Física, Química, Biologia e Psicologia; limites do racionalismo |
 | III | **Religião** | Cristianismo, Evangelho de Jesus, identidade do Espiritismo como Consolador, fé, fraternidade |
 
-A versão em [[raw/mediuns/chico-xavier/emmanuel/o-consolador]] é uma **seleção curatorial** da Bíblia do Caminho que reagrupa 72 das 412 questões em 44 blocos temáticos (Sociologia, Jesus, Revelação, Ensinamentos, Virtude, Razão, União, Fé, Fraternidade etc.), em vez de seguir a numeração linear.
+A versão em [[raw/mediuns/chico-xavier/emmanuel/o-consolador]] é uma **seleção curatorial** da Bíblia do Caminho que reagrupa 72 das 411 questões em 44 blocos temáticos (Sociologia, Jesus, Revelação, Ensinamentos, Virtude, Razão, União, Fé, Fraternidade etc.), em vez de seguir a numeração linear.
 
 ## Resumo por eixos
 
 ### O Consolador prometido por Jesus (q. 352)
 
-Eixo que dá nome à obra. Emmanuel reafirma o **Espiritismo evangélico como o Consolador prometido por Jesus em João 14:16** — *"E eu rogarei ao Pai, e ele vos dará outro Consolador"* — em consonância direta com Kardec ([[wiki/obras/genese|Gênese, cap. XVII]] e [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. VI]]). O Consolador *"não vem destruir a Lei"*: não pretende exterminar as outras crenças, mas **transformá-las pelo esclarecimento**, restabelecendo o Cristianismo redivivo. A missão se cumpre junto das almas, não nos triunfos materiais.
+Eixo que dá nome à obra. Emmanuel reafirma o **Espiritismo evangélico como o Consolador prometido por Jesus em João 14:16** — *"E eu rogarei ao Pai, e ele vos dará outro Consolador"* — em consonância direta com Kardec ([[wiki/obras/genese|Gênese, cap. XVII]] e [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. VI]]). O Consolador *"Não vim destruir a Lei"*: não pretende exterminar as outras crenças, mas **transformá-las pelo esclarecimento**, restabelecendo o Cristianismo redivivo. A missão se cumpre junto das almas, não nos triunfos materiais.
 
 ### Jesus como Diretor angélico do orbe (q. 282 da Parte III)
 
@@ -56,13 +56,13 @@ A divisa de Kardec *"fora da caridade não há salvação"* é reafirmada (q. 25
 
 ### Sociologia espírita (q. 54 da Parte I)
 
-A igualdade absoluta é "erro grave dos sociólogos": existe uma igualdade absoluta de **direitos** perante Deus (acesso aos tesouros do tempo), não de posições. A desigualdade social é "elevado testemunho da reencarnação" — cada espírito tem posição definida pelo próprio esforço. Emmanuel critica o **racismo** como erro grave sem base séria, defende o socialismo nos limites do não-extremismo, e qualifica o Espiritismo como "iniciador da Sociologia" por restaurar o Evangelho que as religiões literalistas inumaram nos interesses econômicos. Tema dialoga com [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] e o eixo da [[wiki/conceitos/leis-morais/lei-de-igualdade|Lei de Igualdade]] (LE, q. 803-824).
+A igualdade absoluta é "erro grave dos sociólogos": existe uma igualdade absoluta de **direitos** perante Deus (acesso aos tesouros do tempo), não de posições. A desigualdade social é "o mais elevado testemunho da verdade da reencarnação" — cada espírito tem posição definida pelo próprio esforço. Emmanuel critica o **racismo** como erro grave sem base séria, defende o socialismo nos limites do não-extremismo, e qualifica o Espiritismo como "iniciador da Sociologia" por restaurar o Evangelho que as religiões literalistas inumaram nos interesses econômicos. Tema dialoga com [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] e o eixo da [[wiki/conceitos/leis-morais/lei-de-igualdade|Lei de Igualdade]] (LE, q. 803-824).
 
 ### Velho Testamento como pedra angular da Revelação
 
 > "A Bíblia é o alicerce da Revelação Divina. O Evangelho é o edifício da redenção das almas."
 
-Apesar das expressões altamente simbólicas, o Antigo Testamento é tratado como **fonte-máter** da revelação, em alinhamento com [[wiki/obras/genese|Gênese cap. XI]]. Israel é símbolo de toda a humanidade terrestre, e o **Judaísmo** é creditado como o único entre os antigos cultos a sustentar o monoteísmo, merecendo respeito mesmo nos sofrimentos históricos.
+Apesar das expressões altamente simbólicas, o Antigo Testamento é tratado como **fonte-máter** da revelação, em alinhamento com [[wiki/obras/genese|Gênese, cap. XII]]. Israel é símbolo de toda a humanidade terrestre, e o **Judaísmo** é creditado como o único entre os antigos cultos a sustentar o monoteísmo, merecendo respeito mesmo nos sofrimentos históricos.
 
 ### Religião, Filosofia e Ciência
 
@@ -99,7 +99,7 @@ Religião é "o sentimento Divino" cuja exteriorização é o Amor; Ciência e F
 ## Divergências
 
 > [!warning] Divergência com Kardec — Almas gêmeas (q. 378)
-> Emmanuel formula uma teoria de "almas gêmeas" criadas uma para outra, contrariando explicitamente Kardec em LE, q. 298 ("Não há união particular e fatal entre duas almas"). A própria Casa de Ismael (editora de O Consolador) registrou a objeção em "Nota final"; Emmanuel respondeu pedindo modificação do texto da q. 378 e mantendo apenas uma "ressalva". A tese atenuada permanece divergente.
+> Emmanuel formula uma teoria de "almas gêmeas" criadas uma para outra, contrariando explicitamente Kardec em LE, q. 298 ("Não há união particular e fatal de duas almas"). A própria Casa de Ismael (editora de O Consolador) registrou a objeção em "Nota final"; Emmanuel respondeu pedindo modificação do texto da q. 378 e mantendo apenas uma "ressalva". A tese atenuada permanece divergente.
 > Ver [[wiki/divergencias/almas-irmas-criadas-aos-pares]].
 
 > [!warning] Divergência com Kardec — a necessidade da carne
@@ -107,6 +107,6 @@ Religião é "o sentimento Divino" cuja exteriorização é o Amor; Ciência e F
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *O Consolador*. Rio de Janeiro: FEB, 1940 (312 p., formato 14×21). Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ocs/OcsP1C1It5.htm>
+- XAVIER, Francisco Cândido (Emmanuel). *O Consolador*. Rio de Janeiro: FEB, 1941 (312 p., formato 14×21). Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]].
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ocs/OcsP1C1It5.html>
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 298. Trad. Guillon Ribeiro. FEB. (Cotejo da divergência das almas gêmeas.)

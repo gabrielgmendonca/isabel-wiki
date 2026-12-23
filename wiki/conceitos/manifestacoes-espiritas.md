@@ -36,7 +36,7 @@ Fenômenos que ocorrem independentemente da vontade do médium ou dos assistente
 
 **Caso-paradigma na codificação:** o **trapeiro da Rua des Noyers** (Paris, 1860). Espírito perturbador identificado como [[wiki/personalidades/jeannet-trapeiro|"Jeannet"]] arremessava projéteis (carvões, tições) na casa do Sr. Lesage, ferindo a criada e os agentes de polícia. Evocado pela SPEE em 29/06/1860, confessou ter usado uma criada da casa como **médium auxiliar inconsciente**: *"Eu me servi da natureza elétrica daquela moça, adicionada à minha, menos material. Assim pudemos juntos transportar aqueles diversos materiais"* (RE, ago/1860). A teoria operacional — Espírito perturbador + médium fisicamente presente, mesmo sem consciência da faculdade — entra em LM, 2ª parte, cap. V. Casos correlatos no mesmo volume: padeiro de Dieppe (mar/1860), fabricante de São Petersburgo (abr/1860).
 
-As manifestações espontâneas ligadas a um **lugar** ("casas mal-assombradas", *poltergeist*) constituem subtipo autônomo com tratamento próprio — definição, agentes, leitura objetivo/subjetivo e protocolo pastoral — em [[wiki/conceitos/casas-mal-assombradas]]. O maior dossiê crítico do fenômeno é [[wiki/obras/as-casas-mal-assombradas|*As Casas Mal-Assombradas*]] de [[wiki/personalidades/camille-flammarion|Camille Flammarion]] (1923, >10.000 casos), cuja conclusão — o médium como *"dinamógeno"*/núcleo, mas com seres invisíveis como causa inteligente — redescobre indutivamente a teoria de LM cap. V.
+As manifestações espontâneas ligadas a um **lugar** ("casas mal-assombradas", *poltergeist*) constituem subtipo autônomo com tratamento próprio — definição, agentes, leitura objetivo/subjetivo e protocolo pastoral — em [[wiki/conceitos/casas-mal-assombradas]]. O maior dossiê crítico do fenômeno é [[wiki/obras/as-casas-mal-assombradas|*As Casas Mal-Assombradas*]] de [[wiki/personalidades/camille-flammarion|Camille Flammarion]] (1923), cuja conclusão — o médium como *"dinamógeno"*/núcleo, mas com seres invisíveis como causa inteligente — redescobre indutivamente a teoria de LM cap. V.
 
 ### Manifestações inteligentes
 
@@ -48,7 +48,7 @@ A divisão **manifestações físicas × inteligentes** que estrutura LM já est
 
 ## Princípio fundamental
 
-Nada de sobrenatural: "Os Espíritos não são mais do que as almas dos homens [...]. Se se admite que as almas estão por toda parte, ter-se-á que admitir, do mesmo modo, que os Espíritos estão por toda parte" (LM, 1ª parte, cap. I, item 2). As manifestações "entram no cômputo dos fatos naturais" (LM, 2ª parte, cap. I, item 52).
+Nada de sobrenatural: "Se se admite que as almas estão por toda parte, ter-se-á que admitir, do mesmo modo, que os Espíritos estão por toda parte" (LM, 1ª parte, cap. I, item 2). As manifestações "entram no cômputo dos fatos naturais" (LM, 2ª parte, cap. I, item 52).
 
 ## Subtipos limítrofes refinados na Revista Espírita (1859–1860)
 

@@ -31,4 +31,4 @@ Sofre profundamente, com consciência de suas faltas. O orgulho o fez sucumbir e
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Príncipe Ouran". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Príncipe Ouran". Trad. Maria Leonor Loureiro. IPEAK.

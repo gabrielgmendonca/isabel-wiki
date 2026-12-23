@@ -16,15 +16,15 @@ Conjunto dos fenômenos psíquicos produzidos com **cooperação consciente ou i
 
 ## Origem do conceito
 
-O termo "animismo", no sentido aqui usado, foi consolidado pelo psiquiatra italiano **Alexandre Aksakof** em *Animisme et Spiritisme* (1890), defendendo que parte significativa dos fenômenos do magnetismo e da mediunidade pode ser explicada pela ação da própria alma do sensitivo em desdobramento — sem precisar invocar a comunicação com desencarnados. Aksakof não pretendia negar o Espiritismo: queria proteger a hipótese espírita de ser confundida com fenomenologia anímica genuína.
+O termo "animismo", no sentido aqui usado, foi consolidado pelo pesquisador russo **Alexandre Aksakof** em *Animisme et Spiritisme* (1890), defendendo que parte significativa dos fenômenos do magnetismo e da mediunidade pode ser explicada pela ação da própria alma do sensitivo em desdobramento — sem precisar invocar a comunicação com desencarnados. Aksakof não pretendia negar o Espiritismo: queria proteger a hipótese espírita de ser confundida com fenomenologia anímica genuína.
 
 A história da recepção do termo, porém, foi a história de seu **uso polêmico** contra o Espiritismo: o "tudo é animismo" virou bandeira cética, ignorando que o próprio Aksakof mantinha a comunicação espiritual como fenômeno real distinto.
 
 ### A posição de Flammarion — o "dinamógeno" e o limite da hipótese anímica
 
-[[wiki/personalidades/camille-flammarion|Camille Flammarion]], em [[wiki/obras/as-casas-mal-assombradas|*As Casas Mal-Assombradas*]] (1923, cap. XIII), dá ao animismo a formulação investigativa madura. Reconhece o **coeficiente humano** — casos de assombração ligados a adolescentes e histéricos (Sra. Karin na Suécia, Floralina em Ooty, o rapaz de Molignon) — e propõe chamar o médium de **"dinamógeno"** ("aquele que engendra força"), termo que prefere a "médium" por não prejulgar a presença de um Espírito. **William Barrett** completa com a metáfora química: o *sujet* é o **núcleo** que cristaliza uma solução supersaturada — o foco humano é necessário, mas não é a causa inteligente.
+[[wiki/personalidades/camille-flammarion|Camille Flammarion]], em [[wiki/obras/as-casas-mal-assombradas|*As Casas Mal-Assombradas*]] (1923, cap. XIII), dá ao animismo a formulação investigativa madura. Reconhece o **coeficiente humano** — casos de assombração ligados a adolescentes e histéricos (Sra. Karin na Suécia, Floralina em Ooty, o rapaz de Molignon) — e propõe chamar o médium de **"dinamógeno"** ("pois que engendra força"), termo que prefere a "médium" por não prejulgar a presença de um Espírito. **William Barrett** completa com a metáfora química: o *sujet* é o **núcleo** que cristaliza uma solução supersaturada — o foco humano é necessário, mas não é a causa inteligente.
 
-O ponto decisivo, e doutrinariamente convergente, é a **recusa do exclusivismo animista**: *"As faculdades desconhecidas do ser humano cooperam mas não bastam, por si sós, para explicar umas tantas manifestações póstumas. [...] Os fatos são reais, extrínsecos e revelam a existência de um mundo psíquico invisível"* (cap. XIII). Flammarion percorre a hipótese anímica **até o fim** antes de admitir a ação do desencarnado — exatamente a ordem metódica de Kardec (esgotar a força do médium antes de afirmar o Espírito externo) e a "escada de hipóteses" de [[wiki/conceitos/prova-experimental-da-sobrevivencia]].
+O ponto decisivo, e doutrinariamente convergente, é a **recusa do exclusivismo animista**: *"As faculdades desconhecidas do ser humano cooperam mas não bastam, por si sós, para explicar umas tantas manifestações póstumas."* — e, adiante, *"Os fatos são reais, extrínsecos e revelam a existência de um mundo psíquico invisível"* (cap. XIII). Flammarion percorre a hipótese anímica **até o fim** antes de admitir a ação do desencarnado — exatamente a ordem metódica de Kardec (esgotar a força do médium antes de afirmar o Espírito externo) e a "escada de hipóteses" de [[wiki/conceitos/prova-experimental-da-sobrevivencia]].
 
 ## Posição de Kardec
 
@@ -38,19 +38,19 @@ Mesmo em médiuns mecânicos "o cérebro desempenha sempre um papel ativo" (LM, 
 
 ### Identidade dos Espíritos
 
-O exame de [[wiki/conceitos/identidade-dos-espiritos]] (LM cap. XXIV) já contém o problema anímico: parte das comunicações pode ser **eco do próprio médium** travestido em comunicação alheia. Daí a regra do exame conjunto: "falem dois ou três profetas, e os outros julguem" (1 Co 14:29; cf. LM, 2ª parte, cap. XXVI, item 279).
+O exame de [[wiki/conceitos/identidade-dos-espiritos]] (LM cap. XXIV) já contém o problema anímico: parte das comunicações pode ser **eco do próprio médium** travestido em comunicação alheia. Daí a regra do exame conjunto: "falem dois ou três profetas, e os outros julguem" (1 Co 14:29; cf. LM, 2ª parte, cap. XXIV, item 267).
 
 No *Pinga-Fogo* de 1971, o católico João de Scantimburgo contrapõe a Chico Xavier a hipótese da escrita automática inconsciente; Chico admite o fato anímico em geral, mas nega que explique 400+ estilos que não conhecia (Chico Xavier, *Pinga-Fogo I*, 0:57:52–1:02:20). Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
 
 ### Médiuns sonâmbulos e extáticos (LM cap. XIV)
 
-Kardec já reconhecia que nos médiuns sonâmbulos ("o sonambulismo natural ou provocado pode ser auxiliado pelos Espíritos, mas o próprio sonâmbulo recebe sua inspiração de seu próprio Espírito que se desprende") há fenômeno **misto**: parte é desdobramento anímico do encarnado, parte é influência espiritual. A formulação antecipa a tese fundamental de André Luiz.
+Kardec já reconhecia que nos médiuns sonâmbulos ("O sonâmbulo age sob a influência do seu próprio Espírito", mas "o Espírito que se comunica com um médium comum também o pode fazer com um sonâmbulo" — LM, 2ª parte, cap. XIV, item 172) há fenômeno **misto**: parte é desdobramento anímico do encarnado, parte é influência espiritual. A formulação antecipa a tese fundamental de André Luiz.
 
 ## Desdobramento em André Luiz
 
 ### Animismo como gradiente, não dicotomia (*Mecanismos da Mediunidade*, cap. 23)
 
-Contra a redução cética que reduz "todos os sucessos medianímicos à influência de uma força nervosa que efetua, fora do corpo carnal, determinadas ações mecânicas e plásticas", André Luiz reinscreve o animismo no quadro doutrinário:
+Contra a redução cética que reduz "todos os sucessos medianímicos se reduzem à influência de uma força nervosa que efetua, fora do corpo carnal, determinadas ações mecânicas e plásticas", André Luiz reinscreve o animismo no quadro doutrinário:
 
 > "Somos necessariamente impelidos a reconhecer que, se os vivos da Terra e os vivos do Além respirassem climas evolutivos fundamentalmente diversos, a comunicação entre eles resultaria de todo impossível, pela impraticabilidade do ajuste mental. Seres em desenvolvimento para a vida eterna, uns e outros guardam consigo [...] faculdades adquiridas no vasto caminho da experiência." (*Mecanismos*, cap. 23)
 
@@ -58,15 +58,15 @@ Como o encarnado conserva — em estado potencial — as faculdades já adquirid
 
 ### Animismo e hipnose (cap. 23)
 
-A analogia operativa é a hipnose regressiva. Um sensitivo conduzido pelo magnetizador a uma encarnação pretérita declara-se a personalidade invocada, "entrando em conflito com a realidade objetiva, mas não deixaria, por isso, de ser ele mesmo sob controle da ideia que o domina" (cap. 23). Em obsessão prolongada o quadro é análogo: o médium pode personificar "entidades outras, quando, na realidade, exprime a si mesmo, a emergir da subconsciência nos trajes mentais em que se externava noutras épocas, sob o fascínio constante dos desencarnados que o subjugam".
+A analogia operativa é a hipnose regressiva. Um sensitivo conduzido pelo magnetizador a uma encarnação pretérita declara-se a personalidade invocada, "entrando em conflito com a realidade objetiva, mas não deixaria, por isso, de ser ele mesmo sob controle da ideia que o domina" (cap. 23). Em obsessão prolongada o quadro é análogo: o médium pode personificar entidades outras, quando, na realidade, exprime a si mesmo, a emergir da subconsciência nos trajes mentais em que se externava noutras épocas, sob o fascínio constante dos desencarnados que o subjugam.
 
 ### A advertência de Calderaro contra o "Cérbero animista" (*No Mundo Maior*, cap. 9)
 
-Doze anos antes de *Mecanismos*, o Assistente Calderaro já advertia contra o **uso inquisitorial** da hipótese animista nos centros espíritas:
+Treze anos antes de *Mecanismos*, o Assistente Calderaro já advertia contra o **uso inquisitorial** da hipótese animista nos centros espíritas:
 
 > "A tese animista é respeitável. Partiu de investigadores conscienciosos e sinceros, e nasceu para coibir os prováveis abusos da imaginação; entretanto, vem sendo usada cruelmente pela maioria dos nossos colaboradores encarnados, que fazem dela um órgão inquisitorial, quando deveriam aproveitá-la como elemento educativo, na ação fraterna. Milhares de companheiros fogem ao trabalho, amedrontados, recuam ante os percalços da iniciação mediúnica, **porque o animismo se converteu em Cérbero**." (*No Mundo Maior*, cap. 9)
 
-A passagem é decisiva para a prática: o animismo é categoria de **diagnóstico fraterno** ("ainda há ruído próprio do médium aqui, vamos burilar"), não de exclusão moral ("você não serve, é tudo invenção sua"). A "mistificação inconsciente" é fenômeno real — o caso da médium Eulália, no mesmo capítulo, demonstra-o empiricamente — mas é etapa de aprendizado, não veredicto.
+A passagem é decisiva para a prática: o animismo é categoria de **diagnóstico fraterno** (*ainda há ruído próprio do médium aqui, vamos burilar*), não de exclusão moral (*você não serve, é tudo invenção sua*). A "mistificação inconsciente" é fenômeno real — o caso da médium Eulália, no mesmo capítulo, demonstra-o empiricamente — mas é etapa de aprendizado, não veredicto.
 
 ## Desobsessão e animismo
 
@@ -94,14 +94,14 @@ Implicação operativa decisiva para reuniões de [[wiki/conceitos/obsessao|deso
 - [[wiki/conceitos/obsessao]] — em obsessão prolongada, médium personifica conteúdo próprio recalcado
 - [[wiki/conceitos/obsessao]] — protocolo de desobsessão válido também para manifestações anímicas
 - [[wiki/conceitos/escala-espirita]] — sintonia anímica obedece à mesma lei magnética
-- [[wiki/obras/livro-dos-mediuns]] — caps. XIV, XIX, XXIV (médium como intérprete)
+- [[wiki/obras/livro-dos-mediuns]] — caps. XIV (médiuns), XIX (médium como intérprete), XXIV (identidade dos Espíritos)
 - [[wiki/obras/mecanismos-da-mediunidade]] — cap. 23
 - [[wiki/obras/no-mundo-maior]] — cap. 9 (Cérbero animista; caso Eulália)
 
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XVI (item 187), cap. XIX (item 223), cap. XXIV. FEB.
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. Cap. 23 (Animismo). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. Cap. 23 (Animismo). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 9 (crítica ao "Cérbero animista", caso Eulália). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
 - AKSAKOF, Alexandre. *Animisme et Spiritisme* (1890). Referência histórica do termo.
 - Flammarion, Camille. *As Casas Mal-Assombradas* (1923), cap. XIII (o "dinamógeno"; Aksakof; teoria do poltergeist de Barrett). Edição: [[raw/autores/camille-flammarion/as-casas-mal-assombradas/as-casas-mal-assombradas]].

@@ -35,4 +35,4 @@ Após o despertar, maravilhou-se com o novo mundo — formas ligeiras de Espíri
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sr. Van Durst". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sr. Van Durst". Trad. Maria Leonor Loureiro. IPEAK.

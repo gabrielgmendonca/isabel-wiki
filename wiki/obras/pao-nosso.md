@@ -21,24 +21,24 @@ status: ativo
 - **Editora:** FEB
 - **Gênero:** coletânea evangélica em forma de epígrafe + comentário pastoral
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pn/PnPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pn/PnPref.html)
 
 ## Estrutura
 
-**180 capítulos curtos** (1–3 parágrafos cada) precedidos de um prólogo "No serviço cristão" (epígrafe de 2 Coríntios 5.10). Cada capítulo segue a forma do Pentateuco de Kardec (versículo + comentário): epígrafe **predominantemente paulina ou evangélica** seguida de meditação aplicada ao cotidiano do discípulo.
+**180 capítulos curtos** (cerca de 250 palavras cada) precedidos de um prólogo "No serviço cristão" (epígrafe de 2 Coríntios 5.10). Cada capítulo segue forma próxima à do ESE (versículo + comentário): epígrafe **predominantemente paulina ou evangélica** seguida de meditação aplicada ao cotidiano do discípulo.
 
-O título toma a quarta petição da [[wiki/conceitos/oracao-dominical|oração dominical]] (Mateus 6.11 — *"o pão nosso de cada dia nos dá hoje"*) como organizador semântico: a obra foi composta como **alimento espiritual cotidiano**, leitura devocional de uma página por dia, em paralelo à função catequética que [[wiki/obras/o-consolador]] (1940) cumpria em Q&A e que [[wiki/obras/caminho-verdade-e-vida]] (1948) inaugurara em comentário pastoral. Não confundir com [[wiki/obras/pai-nosso|*Pai Nosso*]] (Meimei/Chico, 1952), obra-irmã de título que comenta a oração dominical **inteira** em chave de evangelização infantil.
+O título toma a quarta petição da [[wiki/conceitos/oracao-dominical|oração dominical]] (Mateus 6.11 — *"o pão nosso de cada dia nos dá hoje"*) como organizador semântico: a obra foi composta como **alimento espiritual cotidiano**, leitura devocional de uma página por dia, em paralelo à função catequética que [[wiki/obras/o-consolador]] (1941) cumpria em Q&A e que [[wiki/obras/caminho-verdade-e-vida]] (1949) inaugurara em comentário pastoral. Não confundir com [[wiki/obras/pai-nosso|*Pai Nosso*]] (Meimei/Chico, 1952), obra-irmã de título que comenta a oração dominical **inteira** em chave de evangelização infantil.
 
 É a **segunda de quatro coletâneas evangélicas** psicografadas por Chico nos moldes de comentário ao Evangelho:
 
 | Obra | Ano |
 |------|-----|
-| [[wiki/obras/caminho-verdade-e-vida|Caminho, Verdade e Vida]] | 1948 |
+| [[wiki/obras/caminho-verdade-e-vida|Caminho, Verdade e Vida]] | 1949 |
 | **Pão Nosso** | 1950 |
 | *Vinha de Luz* | 1952 |
 | *Fonte Viva* | 1956 |
 
-A diferença de ênfase em relação a CVV é nítida: enquanto CVV se organiza em torno do **Cristo** como caminho-verdade-vida (João 14.6) e privilegia epígrafes do quarto Evangelho, *Pão Nosso* desloca o centro de gravidade para a **vida cotidiana do discípulo trabalhador** e adota Paulo como protagonista hermenêutico — o ciclo paulino (Romanos, 1–2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1–2 Tessalonicenses, 1–2 Timóteo, Tito, Filemom, Hebreus) fornece a maioria das epígrafes.
+A diferença de ênfase em relação a CVV é nítida: enquanto CVV se organiza em torno do **Cristo** como caminho-verdade-vida (João 14.6) e privilegia epígrafes do quarto Evangelho, *Pão Nosso* desloca o centro de gravidade para a **vida cotidiana do discípulo trabalhador** e adota Paulo como protagonista hermenêutico — o ciclo paulino (Romanos, 1–2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1–2 Tessalonicenses, 1–2 Timóteo, Tito, Hebreus) fornece quase metade das epígrafes.
 
 ## Resumo por eixos
 
@@ -74,7 +74,7 @@ Cap. 177 *Guardemos saúde mental* (Colossenses 3.2 — *"Pensai nas coisas que 
 
 > "Quem se apaixona pelas organizações caprichosas do 'eu', gasta longos dias para desfazer as teias de ilusão em que se lhe segrega a personalidade. (…) O pensamento é energia irradiante. Espraiemo-lo na Terra e prender-nos-emos, naturalmente, ao chão. Elevemo-lo para o Alto e conquistaremos a espiritualidade sublime. Nosso Espírito residirá onde projetarmos nossos pensamentos, alicerces vivos do bem e do mal." (cap. 177)
 
-Tratamento pastoral **antecipa em meia década** a pneumatologia da mente que aparecerá no fim dos anos 50 na série André Luiz — *Nos Domínios da Mediunidade* (1955), *Mecanismos da Mediunidade* (1959), *Evolução em Dois Mundos* (1958). A diferença de registro é importante: aqui não se descreve o mecanismo perispiritual da emissão de pensamento; declara-se o **princípio moral** de que a residência espiritual segue o pensamento. A formulação fenomenológica virá depois, mas o eixo doutrinário já está fixado em chave evangélica.
+Tratamento pastoral **antecipa em meia década** a pneumatologia da mente que aparecerá no fim dos anos 50 na série André Luiz — *Nos Domínios da Mediunidade* (1955), *Mecanismos da Mediunidade* (1960), *Evolução em Dois Mundos* (1959). A diferença de registro é importante: aqui não se descreve o mecanismo perispiritual da emissão de pensamento; declara-se o **princípio moral** de que a residência espiritual segue o pensamento. A formulação fenomenológica virá depois, mas o eixo doutrinário já está fixado em chave evangélica.
 
 ### 4. Reforma íntima como combate paulino
 
@@ -125,7 +125,7 @@ Além dos sete eixos acima, a obra trabalha de modo recorrente:
 - [[wiki/conceitos/leis-morais/lei-do-trabalho]] — eixo abertura (caps. 1-5)
 - [[wiki/conceitos/livre-arbitrio]] — eixo reforma íntima (cap. 178); responsabilidade do convertido
 - [[wiki/conceitos/caridade]] — eixo difuso, mais aplicado que tematizado; cap. 180
-- [[wiki/conceitos/fe-raciocinada]] — recepção do dúbio sem dogmatismo (cap. 83)
+- [[wiki/conceitos/fe-raciocinada]] — paciência com quem ainda se prende a preconceitos dogmáticos (cap. 83)
 - [[wiki/conceitos/mediunidade]] — implícito no eixo da restauração apostólica (cap. 176)
 - [[wiki/conceitos/prece]] — dimensão interior do trabalho (eixo 1)
 - [[wiki/conceitos/leis-morais/lei-de-igualdade]] — igualdade entre os sexos (caps. 85, 93)
@@ -133,8 +133,8 @@ Além dos sete eixos acima, a obra trabalha de modo recorrente:
 ## Personalidades citadas
 
 - [[wiki/personalidades/jesus]] — figura organizadora; epígrafes evangélicas distribuídas por toda a obra
-- [[wiki/personalidades/paulo-de-tarso]] — protagonista hermenêutico de *Pão Nosso* (epígrafe da maior parte dos capítulos comentados, biografia condensada no cap. 178)
-- [[wiki/personalidades/joao-apostolo]] — fonte das principais epígrafes evangélicas, em especial Jo 17 no cap. 180 de fechamento
+- [[wiki/personalidades/paulo-de-tarso]] — protagonista hermenêutico de *Pão Nosso* (epígrafe de 80 dos 180 capítulos, contada Hebreus; biografia condensada no cap. 178)
+- [[wiki/personalidades/joao-apostolo]] — epígrafe de 18 capítulos, entre eles o de fechamento (Jo 17, cap. 180); o evangelista mais usado é Lucas (28)
 - [[wiki/personalidades/pedro-apostolo]] — referenciado em meditações sobre a comunidade apostólica
 - [[wiki/personalidades/emmanuel]] — autor espiritual
 - [[wiki/personalidades/chico-xavier]] — médium psicógrafo
@@ -148,4 +148,4 @@ Além dos sete eixos acima, a obra trabalha de modo recorrente:
 ## Fontes
 
 - XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*. Rio de Janeiro: FEB, 1950. Edição: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]].
-- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pn/PnPref.htm) (transcrição online não-oficial).
+- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pn/PnPref.html) (transcrição online não-oficial).

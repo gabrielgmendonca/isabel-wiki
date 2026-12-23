@@ -6,23 +6,23 @@ atualizado_em: 2026-04-06
 status: ativo
 ---
 
-# Louvet Francois-Simon (do Havre)
+# Louvet François-Simon (do Havre)
 
-## Identificacao
+## Identificação
 
-Francois-Victor-Simon Louvet, antigo puxador de sirga, 67 anos. Vivia em miseria e entregou-se a bebedeira por desgosto. Lancou-se da torre de Francisco I, no Havre, em 22 de julho de 1857. Comunicou-se espontaneamente numa reuniao espirita no Havre em 12 de fevereiro de 1863, quase seis anos apos a morte. Sua identidade foi confirmada por nota publicada no Jornal do Havre de 23 de julho de 1857.
+François-Victor-Simon Louvet, antigo puxador de sirga, 67 anos. Vivia em miséria e entregou-se à bebedeira por desgosto. Lançou-se da torre de Francisco I, no Havre, em 22 de julho de 1857. Comunicou-se espontaneamente numa reunião espírita no Havre em 12 de fevereiro de 1863, quase seis anos após a morte. Sua identidade foi confirmada por nota publicada no Jornal do Havre de 23 de julho de 1857.
 
-## Situacao no mundo espiritual
+## Situação no mundo espiritual
 
-Mesmo apos quase seis anos, Louvet ainda revive incessantemente a queda da torre: ve o vazio abaixo de si, sente-se caindo e despedacando-se nas pedras. Suplica por preces e compara seu sofrimento a uma fome invisivel. A incerteza sobre quanto tempo durara essa condicao agrava suas angustias (C&I, 2a parte, cap. V, "Louvet Francois-Simon").
+Mesmo após quase seis anos, Louvet ainda revive incessantemente a queda da torre: vê o vazio abaixo de si, sente-se caindo e despedaçando-se nas pedras. Suplica por preces e compara seu sofrimento a uma fome invisível. A incerteza sobre quanto tempo durará essa condição agrava suas angústias (C&I, 2ª parte, cap. V, "Louvet François-Simon").
 
-## Licoes principais
+## Lições principais
 
-1. **Repeticao indefinida do ato** — O suicida revive o momento da morte como um suplicio continuo, sem saber quando cessara. Kardec observa que isso "nao equivale ao inferno e suas chamas?" (C&I, 2a parte, cap. V, "Louvet Francois-Simon").
-2. **Miseria nao justifica o suicidio** — Faltou-lhe coragem e fe; em vez de olhar para o alto, entregou-se ao desespero. O guia do medium esclareceu que ele "pos fim a sua triste prova" prematuramente (C&I, 2a parte, cap. V, "Louvet Francois-Simon").
-3. **Espontaneidade das comunicacoes** — Louvet veio por iniciativa propria, sem que ninguem pensasse nele, o que exclui a hipotese de imaginacao dos presentes.
+1. **Repetição indefinida do ato** — O suicida revive o momento da morte como um suplício contínuo, sem saber quando cessará. Kardec observa que isso "não equivale ao inferno e suas chamas?" (C&I, 2ª parte, cap. V, "Louvet François-Simon").
+2. **Miséria não justifica o suicídio** — Faltou-lhe coragem e fé; em vez de olhar para o alto, entregou-se ao desespero. O guia do médium esclareceu que ele "pôs fim à sua triste prova" prematuramente (C&I, 2ª parte, cap. V, "Louvet François-Simon").
+3. **Espontaneidade das comunicações** — Louvet veio por iniciativa própria, sem que ninguém pensasse nele, o que exclui a hipótese de imaginação dos presentes.
 
-## Paginas relacionadas
+## Páginas relacionadas
 
 - [[wiki/obras/ceu-e-inferno]]
 - [[wiki/conceitos/suicidio]]
@@ -31,4 +31,4 @@ Mesmo apos quase seis anos, Louvet ainda revive incessantemente a queda da torre
 
 ## Fontes
 
-- Kardec, Allan. *O Ceu e o Inferno*. 2a parte, cap. V, "Louvet Francois-Simon (do Havre)". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V, "Louvet François-Simon (do Havre)". Trad. Maria Leonor Loureiro. IPEAK.

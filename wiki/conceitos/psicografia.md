@@ -17,24 +17,24 @@ Escrita dos Espíritos pela mão de um médium. Do grego *psiké* (alma) e *grap
 ### Psicografia indireta e direta
 
 - **Indireta**: o médium coloca as mãos sobre uma cesta ou prancheta (com lápis adaptado), que é movida pelo Espírito. Foi o primeiro método para obter comunicações escritas extensas (LM, 2ª parte, cap. XIII, item 152).
-- **Direta ou manual**: o médium segura o lápis diretamente na mão. Substituiu a cesta/prancheta "como mais cômodo e simples" e tornou-se o método predominante (LM, 2ª parte, cap. XIII, item 157).
+- **Direta ou manual**: o médium segura o lápis diretamente na mão. Substituiu a cesta/prancheta como mais cômodo e simples e tornou-se o método predominante (LM, 2ª parte, cap. XIII, item 157).
 
 ### Progressão técnica documentada em 1858
 
-Em [[wiki/obras/instrucoes-praticas-sobre-as-manifestacoes-espiritas|*Instruções Práticas sobre as Manifestações Espíritas*]] (Cap. IV), Kardec descreve a sucessão exata dos dispositivos antes de a psicografia direta consolidar-se: **cesta-pitorra** (cesta de 15-20 cm com lápis fixado pelo fundo, escreve em espiral) → **cesta de bico** (haste inclinada como mastro de proa, escreve em linhas paralelas) → **prancheta** sem pés → **lápis diretamente na mão do médium**. A análise mecânica é central: *"não é a cesta que se torna inteligente; é um instrumento dirigido por uma inteligência; na realidade, não passa de um porta-lápis, de um apêndice da mão, um intermediário inerte. Suprima-se esse intermediário e coloque-se o lápis na mão e ter-se-á o mesmo resultado, com um mecanismo muito mais simples"*. A passagem fixa o argumento que LM cap. XIII consolidará: o aparato é acessório, o que importa é o vínculo Espírito → alma do médium → mão.
+Em [[wiki/obras/instrucoes-praticas-sobre-as-manifestacoes-espiritas|*Instruções Práticas sobre as Manifestações Espíritas*]] (Cap. IV), Kardec descreve a sucessão exata dos dispositivos antes de a psicografia direta consolidar-se: **cesta-pitorra** (cesta de 15-20 cm com lápis fixado pelo fundo, escreve em espiral) → **cesta de bico** (haste inclinada como mastro de proa, escreve em linhas paralelas) → **prancheta** sem pés → **lápis diretamente na mão do médium**. A análise mecânica é central: *"não é a cesta que se torna inteligente; é um instrumento dirigido por uma inteligência; na realidade, não passa de um porta-lápis, de um apêndice da mão, um intermediário inerte. [...] Suprima-se esse intermediário e coloque-se o lápis na mão e ter-se-á o mesmo resultado, com um mecanismo muito mais simples"*. A passagem fixa o argumento que LM cap. XIII consolidará: o aparato é acessório, o que importa é o vínculo Espírito → alma do médium → mão.
 
 ### Variedades de médiuns psicógrafos (itens 178–184, 191)
 
 | Tipo | Mecanismo |
 |------|-----------|
-| **Mecânico** | A mão recebe impulso involuntário; o médium não tem consciência do que escreve. "Muito raros" (LM, 2ª parte, cap. XV, item 179) |
+| **Mecânico** | A mão recebe impulso involuntário; o médium não tem consciência do que escreve. (LM, 2ª parte, cap. XV, item 179) |
 | **Semimecânico** | O médium sente a impulsão na mão, mas tem consciência parcial das palavras à medida que as forma (LM, 2ª parte, cap. XV, item 181) |
 | **Intuitivo** | O Espírito transmite o pensamento ao Espírito do médium, que o traduz em palavras; a distinção com o pensamento próprio exige experiência (LM, 2ª parte, cap. XV, item 180) |
 | **Inspirado** | O pensamento é sugerido de fora, sem escrita automática; distingue-se por sua espontaneidade e superioridade em relação às ideias habituais do médium (LM, 2ª parte, cap. XV, item 182) |
 
 ### O papel do cérebro
 
-Mesmo na psicografia mecânica, "o cérebro desempenha sempre um papel ativo" — o Espírito do médium serve de intermediário inteligente (LM, 2ª parte, cap. XVI, item 187, nota dos Espíritos; cap. XIX, item 223, 9ª–10ª).
+Mesmo na psicografia mecânica, "o cérebro desempenha sempre um papel ativo" — o Espírito do médium serve de intermediário inteligente (LM, 2ª parte, cap. XVI, item 189, nota; cap. XIX, item 223, 9ª–10ª).
 
 ### Distinção de pneumatografia
 
@@ -50,9 +50,9 @@ A psicografia é o principal meio pelo qual o movimento espírita recebeu os ens
 
 Em abril de 1970, no Rio de Janeiro, o Espírito de [[wiki/personalidades/victor-hugo]] apareceu a Divaldo Franco e iniciou a psicografia de romances. O primeiro foi escrito em 20 dias (408 páginas, corpo 8), com detalhes históricos verificáveis (pórtico em Siena, Itália). Victor Hugo escrevia os capítulos **fora de ordem** para que Divaldo não interferisse com suas emoções. Até ~2023, já somavam **11 romances**. Divaldo distingue os Espíritos pelo estilo: Hugo é minudente, Joanna de Ângelis é sintética, Marco Prisco é ainda mais conciso — critério recomendado por Kardec (LM, 2ª parte, cap. XXIV). Ver [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]].
 
-### Meimei via Chico Xavier (1948)
+### Meimei via Chico Xavier
 
-Em Pedro Leopoldo (MG), Chico Xavier psicografou **30 páginas** de [[wiki/personalidades/meimei]], esposa de Arnaldo Rocha falecida um mês após o casamento. De olhos fechados, luz acesa, sem erro de ortografia, a mensagem trazia detalhes íntimos e referências a existência anterior compartilhada. O caso converteu o marido ateu. Ver [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]].
+Em Pedro Leopoldo (MG), Chico Xavier psicografou **30 páginas** de [[wiki/personalidades/meimei]], esposa de Arnaldo Rocha falecida em 1946, após pouco mais de quatro anos de casamento. De olhos fechados, luz acesa, sem erro de ortografia, a mensagem trazia detalhes íntimos e referências a existência anterior compartilhada. O caso converteu o marido ateu. Ver [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]].
 
 ### A defesa pública de Chico Xavier (*Pinga-Fogo*, 1971)
 

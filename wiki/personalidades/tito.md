@@ -18,14 +18,14 @@ A posição de Tito é o **espelho complementar da de Timóteo**: ambos "filhos 
 
 ### Caso-teste da liberdade cristã sobre a Lei (Gálatas 2:1–3)
 
-No episódio da subida a Jerusalém com Paulo e Barnabé, Tito — grego, presente como cooperador — **não foi constrangido a circuncidar-se** (Gl 2:3), apesar da pressão dos "falsos irmãos" judaizantes. É o **precedente concreto** da decisão doutrinária que [[wiki/obras/epistola-aos-galatas|Gálatas]] inteira defende: a justificação se dá pela "fé que opera pelo amor" (Gl 5:6), não pelo rito. Para o estudo espírita, Tito incircunciso é figura da **universalidade da lei moral**: a lei de Deus está gravada na consciência de todos os homens, independentemente de nação ou cerimônia ([[wiki/obras/livro-dos-espiritos|LE]] q. 621; eco do princípio de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. I — "não vim destruir a lei, mas cumpri-la", lida como primado da moral interior sobre o preceito ritual).
+No episódio da subida a Jerusalém com Paulo e Barnabé, Tito — grego, presente como cooperador — **não foi constrangido a circuncidar-se** (Gl 2:3), apesar da pressão dos "falsos irmãos" judaizantes. É o **precedente concreto** da decisão doutrinária que [[wiki/obras/epistola-aos-galatas|Gálatas]] inteira defende: a justificação se dá pela "fé que opera pelo amor" (Gl 5:6), não pelo rito. Para o estudo espírita, Tito incircunciso é figura da **universalidade da lei moral**: a lei de Deus está gravada na consciência de todos os homens, independentemente de nação ou cerimônia ([[wiki/obras/livro-dos-espiritos|LE]] q. 621; eco do princípio de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. I — "não vim destruir a lei [...] mas cumpri"-la, lida como primado da moral interior sobre o preceito ritual).
 
 ### Emissário e pacificador da comunidade de Corinto (2 Coríntios)
 
 Tito é o **cooperador enviado às situações difíceis**. Em [[wiki/obras/segunda-epistola-aos-corintios|2 Coríntios]], aparece três vezes em serviço:
 
 - **Inquietação por Tito (2 Co 2:13)** — Paulo, sem encontrá-lo em Trôade, não tem sossego no espírito e parte para a Macedônia à sua procura: medida da confiança e do afeto.
-- **Consolação trazida por Tito (2 Co 7:6–7, 13–15)** — "Deus, que consola os abatidos, nos consolou com a vinda de Tito" (7:6). Tito retorna de Corinto com boas notícias da comunidade reconciliada; seu próprio espírito "foi recreado por todos vós" (7:13). Função **consoladora**, paralela à que Paulo atribui a Timóteo em 1 Ts 3:2.
+- **Consolação trazida por Tito (2 Co 7:6–7, 13–15)** — "Deus, que consola os abatidos, nos consolou com a vinda de Tito" (7:6). Tito retorna de Corinto com boas notícias da comunidade reconciliada; seu próprio espírito "foi recreado por vós todos" (7:13). Função **consoladora**, paralela à que Paulo atribui a Timóteo em 1 Ts 3:2.
 - **Organizador da coleta para os santos (2 Co 8:6, 16–24)** — Tito conduz e completa a coleta inter-comunitária para os pobres de Jerusalém, descrito como "companheiro e cooperador" de Paulo (8:23), movido por "diligente cuidado" (8:16–17). É a **caridade prática organizada** — os quatro princípios da coleta autêntica tratados na página de 2 Coríntios.
 
 ### Organizador das comunidades de Creta (Epístola a Tito)
@@ -34,7 +34,7 @@ Paulo o **deixa em Creta** "para que pusesses em boa ordem as coisas que ainda r
 
 ### Último registro: Dalmácia (2 Timóteo 4:10)
 
-Na carta-testamento das vésperas do martírio paulino, Tito aparece em missão final — "Tito [partiu] para a Dalmácia" (2 Tm 4:10) —, listado entre os cooperadores dispersos em serviço, em contraste com Demas, que "amando o presente século" desertou. Tito permanece **na obra até o fim**.
+Na carta-testamento das vésperas do martírio paulino, Tito aparece em missão final — "Tito para Dalmácia" (2 Tm 4:10) —, listado entre os cooperadores dispersos em serviço, em contraste com Demas, que "amando o presente século" desertou. Tito permanece **na obra até o fim**.
 
 ## Obras associadas
 
@@ -51,7 +51,7 @@ Na carta-testamento das vésperas do martírio paulino, Tito aparece em missão 
 - "Mas nem ainda Tito, que estava comigo, sendo grego, foi constrangido a circuncidar-se" (Gl 2:3) — o caso-teste da liberdade cristã.
 - "Deus, que consola os abatidos, nos consolou com a vinda de Tito" (2 Co 7:6) — função consoladora.
 - "Quanto a Tito, é meu companheiro, e cooperador para convosco" (2 Co 8:23) — confiança apostólica plena na obra da caridade.
-- "Tito para a Dalmácia" (2 Tm 4:10) — cooperador na obra até a vigília do martírio paulino.
+- "Tito para Dalmácia" (2 Tm 4:10) — cooperador na obra até a vigília do martírio paulino.
 
 ## Páginas relacionadas
 

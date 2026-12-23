@@ -64,7 +64,7 @@ Para o estudo individual, o capítulo convida à reflexão sobre a coerência in
 
 ## Na *Viagem Espírita em 1862*
 
-Na Instrução VIII, Kardec retoma o tema com os mesmos argumentos de *O Céu e o Inferno*, reforçando dois pontos: (1) a proibição de Moisés implica que é possível evocar os mortos — "seria necessário fazer-se uma lei proibindo a subida à Lua?"; (2) Moisés proibiu por razões práticas — os hebreus traziam do Egito práticas abusivas e supersticiosas que precisavam ser erradicadas. "Hoje, as coisas não são mais as mesmas, e o que podia ser outrora um inconveniente já não o é no estado atual da sociedade."
+Na Instrução VIII, Kardec retoma o tema com os mesmos argumentos de *O Céu e o Inferno*, reforçando dois pontos: (1) a proibição de Moisés implica que é possível evocar os mortos — "seria necessário, por exemplo, fazer-se uma lei proibindo a subida à Lua?"; (2) Moisés proibiu por razões práticas — os hebreus traziam do Egito práticas abusivas e supersticiosas que precisavam ser erradicadas. "Hoje, as coisas não são mais as mesmas, e o que podia ser outrora um inconveniente já não o é no estado atual da sociedade."
 
 Ver [[wiki/obras/viagem-espirita-em-1862]].
 
@@ -78,4 +78,4 @@ Ver [[wiki/obras/viagem-espirita-em-1862]].
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. XI — "Da proibição de evocar os mortos". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. XI — "Da proibição de evocar os mortos". Trad. Maria Leonor Loureiro. IPEAK.

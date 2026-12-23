@@ -30,4 +30,4 @@ Na primeira evocação, encontrava-se em plena perturbação: não compreendia s
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sra. Hélène Michel". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sra. Hélène Michel". Trad. Maria Leonor Loureiro. IPEAK.

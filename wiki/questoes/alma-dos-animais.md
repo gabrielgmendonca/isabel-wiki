@@ -8,7 +8,7 @@ status: rascunho
 
 # A alma dos animais sobrevive ao corpo?
 
-A questão 597 de *O Livro dos Espíritos* abre a discussão de Kardec sobre o **[[wiki/conceitos/principio-inteligente|princípio inteligente]] nos animais** e suas diferenças com relação à alma humana. A resposta afirma que há nos animais um princípio independente da matéria que sobrevive ao corpo, mas **inferior** ao do homem em natureza — não apenas em grau. O tema é delicado porque articula ao mesmo tempo três princípios: a unidade da criação, a hierarquia dos reinos e a negação da metempsicose.
+A questão 597 de *O Livro dos Espíritos* abre a discussão de Kardec sobre o **[[wiki/conceitos/principio-inteligente|princípio inteligente]] nos animais** e suas diferenças com relação à alma humana. A resposta afirma que há nos animais um princípio independente da matéria que sobrevive ao corpo, mas **inferior** ao do homem. O tema é delicado porque articula ao mesmo tempo três princípios: a unidade da criação, a hierarquia dos reinos e a negação da metempsicose.
 
 ## Pergunta
 
@@ -50,26 +50,26 @@ A resposta de Kardec é de precisão técnica rara. Contra tanto o materialismo 
 
 ### A imagem da distância
 
-A formulação mais forte da questão é a proporção: **"Há entre a alma dos animais e a do homem distância equivalente à que medeia entre a alma do homem e Deus."** É uma imagem que resiste à leitura "contínua" ingênua — como se animais fossem Espíritos humanos em estágio anterior. Não o são. A distância é abissal em ambos os lados.
+A formulação mais forte da questão é a proporção: **"Há entre a alma dos animais e a do homem distância equivalente à que medeia entre a alma do homem e Deus."** A imagem mede a distância atual entre um e outro; não nega que o princípio inteligente se elabore nos seres inferiores antes de se tornar Espírito (LE, q. 607, a).
 
-Essa distância é, ao mesmo tempo, metafísica (diferença de natureza entre princípio inteligente com e sem livre-arbítrio) e moral (só onde há livre-arbítrio há responsabilidade, mérito, expiação, progresso pela vontade).
+Essa distância é, ao mesmo tempo, de faculdades (princípio inteligente com e sem livre-arbítrio) e moral (só onde há livre-arbítrio há responsabilidade, mérito, expiação, progresso pela vontade).
 
 ### Por que não é metempsicose
 
-A doutrina é explicitada logo no início do LE (introdução, item VI e nota da q. 613): **o Espírito humano jamais encarna em corpo animal**. A q. 599 remove o contraponto inverso: o princípio inteligente do animal também **não escolhe** o corpo em que encarna — é "classificado pelos Espíritos a quem incumbe essa tarefa e utilizado quase imediatamente" (q. 600).
+A doutrina é explicitada no LE (q. 612 e comentário à q. 613): **o Espírito humano jamais encarna em corpo animal**. A q. 599 remove o contraponto inverso: o princípio inteligente do animal também **não escolhe** o corpo em que encarna — é "classificado pelos Espíritos a quem incumbe essa tarefa e utilizado quase imediatamente" (q. 600).
 
 Os reinos se comunicam na economia geral da criação, mas não por trânsito direto de almas. A "metempsicose" popular (alma humana que volta como cavalo ou inseto) é, para Kardec, erro frontal.
 
 ### O estado latente e a hierarquia
 
-A expressão "a vida inteligente lhe permanece em estado latente" (LE, q. 598) tem alcance doutrinário, mas também marca o limite do que Kardec fixou. Alguns leem nela uma **continuidade do princípio inteligente** que, atravessando a escala dos seres, alcançaria por fim o estado humano — não por migração direta, mas por elaboração progressiva. Kardec, porém, **não estabelece** essa ascensão: questionado diretamente, expõe dois sistemas concorrentes e suspende o juízo (LE, q. 613).
+A expressão "a vida inteligente lhe permanece em estado latente" (LE, q. 598) tem alcance doutrinário, mas também marca o limite do que Kardec fixou. Alguns leem nela uma **continuidade do princípio inteligente** que, atravessando a escala dos seres, alcançaria por fim o estado humano — não por migração direta, mas por elaboração progressiva. É o que os Espíritos respondem na q. 607, a: nos seres inferiores o princípio inteligente "se elabora, se individualiza pouco a pouco e se ensaia para a vida", até que "sofre uma transformação e se torna Espírito". No comentário à q. 613, porém, Kardec expõe dois sistemas concorrentes e suspende o juízo.
 
 > [!warning] Divergência com Kardec
-> Kardec **não fixa** que o princípio inteligente animal ascenda ao estado humano. Em LE q. 613 ele expõe **dois sistemas concorrentes** e suspende o juízo ("Tudo isso são mistérios que seria inútil querer devassar"), inclinando-se ao que afasta o homem da fieira animal ("mais conforme à dignidade do homem") e afirmando "solução de continuidade" moral entre animal e homem. A tese da ascensão contínua é leitura de autores nível 3 (Léon Denis, André Luiz), não doutrina fixada por Kardec. Ver [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]].
+> Os Espíritos ensinam a elaboração do princípio inteligente nos seres inferiores (LE, q. 607, a; Gênese, cap. VI, item 19), mas Kardec, pessoalmente, **não fixa** que o princípio inteligente animal ascenda ao estado humano. Em LE q. 613 ele expõe **dois sistemas concorrentes** e suspende o juízo ("Tudo isso são mistérios que seria inútil querer devassar"): o primeiro "apresenta a vantagem de assinar um alvo ao futuro dos animais"; o segundo "é mais conforme à dignidade do homem". Autores de nível 3 (Léon Denis, André Luiz) tomam a ascensão contínua como assentada. Ver [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]].
 
 Isso permite conciliar:
-- A unidade do princípio inteligente na criação (Gênese, cap. III).
-- A descontinuidade nítida entre reinos (LE, q. 585).
+- A origem comum do princípio inteligente no "elemento inteligente universal" (LE, q. 606).
+- Os quatro graus que se distinguem do ponto de vista moral, "muito embora pareçam confundir-se nos seus limites extremos" (LE, q. 585).
 - A hierarquia de dignidade moral (LE, q. 604).
 
 ### A classificação pós-morte
@@ -78,21 +78,21 @@ O detalhe da q. 600 — "é classificado pelos Espíritos a quem incumbe essa ta
 
 O animal, após a morte, não perambula nem entra em relação com outras criaturas. É reinserido quase imediatamente no ciclo — sinal de que sua "alma" não tem, ainda, a autonomia que caracteriza o Espírito errante.
 
-Sobre o alcance dessa formulação para a pergunta "onde se opera o salto qualitativo princípio inteligente → Espírito?", ver [[wiki/questoes/transicao-do-principio-inteligente]] — questão-irmã ancorada em LE q. 600 e na reserva metodológica de RE mar/1864.
+Sobre o alcance dessa formulação para a pergunta *onde se opera o salto qualitativo princípio inteligente → Espírito?*, ver [[wiki/questoes/transicao-do-principio-inteligente]] — questão-irmã ancorada em LE q. 600 e na reserva metodológica de RE mar/1864.
 
 ### Aplicação prática
 
-1. **Contra o antropomorfismo sentimental** — afeto pelos animais é legítimo, mas confundi-los com Espíritos humanos desencarnados (pets reencarnando como outros pets etc.) é superstição contrária à doutrina.
+1. **Contra o antropomorfismo sentimental** — afeto pelos animais é legítimo, mas o animal que morre não fica como Espírito errante à volta do dono: é "utilizado quase imediatamente" (LE, q. 600).
 2. **Contra o reducionismo mecanicista** — os animais **não são** máquinas (q. 595). Têm princípio inteligente, certa liberdade de ação, meios de comunicação (q. 594). Têm individualidade que sobrevive ao corpo.
-3. **Respeito aos animais** — a ausência de livre-arbítrio não os retira do círculo moral do homem. A *Gênese* (cap. III, item 12 e ss.) lembra que todo princípio inteligente merece proteção; a crueldade contra animais ofende Deus (LE, q. 750, q. 752).
-4. **Chave hermenêutica para a escala** — a questão é um dos melhores textos para entender que a hierarquia dos seres em Kardec **não é linear** ("pior animal → melhor animal → homem bruto → homem santo → anjo"), mas estruturada por **saltos qualitativos**, notadamente o advento do livre-arbítrio.
+3. **Respeito aos animais** — a ausência de livre-arbítrio não os retira do círculo moral do homem. "Toda destruição que excede os limites da necessidade é uma violação da lei de Deus" (LE, q. 735).
+4. **Chave hermenêutica para a escala** — a questão é um dos melhores textos para entender que a hierarquia dos seres em Kardec **não é linear** (*pior animal → melhor animal → homem bruto → homem santo → anjo*), mas estruturada por **saltos qualitativos**, notadamente o advento do livre-arbítrio.
 
 ### Eco doutrinário
 
-- *A Gênese*, cap. III, itens 12–16; cap. X, itens 16–17 — unidade do princípio inteligente; hierarquia dos reinos.
+- *A Gênese*, cap. III, itens 11–24 — instinto, inteligência e destruição recíproca dos seres; cap. VI, item 19, e cap. XI, item 23 — a passagem do princípio inteligente pelos seres inferiores.
 - *O Livro dos Espíritos*, q. 585–596 — três reinos e o homem como ser à parte.
 - *O Livro dos Espíritos*, q. 601–604 — lei progressiva também para os animais; animais nos mundos superiores.
-- Léon Denis, *Depois da Morte*, cap. X — destino do princípio inteligente animal e sua elaboração progressiva.
+- Léon Denis, *Depois da Morte*, cap. XI — destino do princípio inteligente animal e sua elaboração progressiva.
 
 ## Conceitos relacionados
 

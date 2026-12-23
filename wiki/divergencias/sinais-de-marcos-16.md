@@ -26,9 +26,9 @@ Kardec enquadra todos os fenômenos mediúnicos — curas, exorcismos, glossolal
 
 3. **Expulsão de demônios = desobsessão.** Kardec substitui a demonologia medieval pela doutrina da obsessão: o "demônio" é Espírito inferior sofredor; a libertação depende da elevação moral do obsidiado e da ação fraternal do grupo, não de fórmulas rituais (LM, 2ª parte, cap. XXIII, itens 241–254). Jesus é o modelo porque é o Espírito mais elevado — mas a operação é natural, não mágica.
 
-4. **Novas línguas (xenoglossia/glossolalia).** São fenômenos mediúnicos reais, mas raríssimos e sujeitos a discernimento rigoroso (LM, 2ª parte, cap. XIX — psicografia e comunicações em línguas estranhas). Não são prova automática de conversão nem distintivo ordinário dos crentes.
+4. **Novas línguas (xenoglossia/glossolalia).** São fenômenos mediúnicos reais, mas raríssimos e sujeitos a discernimento rigoroso (LM, 2ª parte, cap. XVI, item 191: médiuns poliglotas, "Muito raros"; cap. XIX, item 224). Não são prova automática de conversão nem distintivo ordinário dos crentes.
 
-5. **Não há proteção mágica contra venenos ou serpentes.** Em nenhum ponto do Pentateuco Kardec admite que fé em Jesus ou crença na Doutrina confira imunidade física contra agentes químicos ou ataques animais. A lei natural segue inexorável; pretender desafiá-la por "fé" é **tentar a Deus** (cf. Mt 4:7; ESE, cap. XXIV). A sobrevivência a envenenamentos em episódios mediúnicos (quando ocorre) é ação fluídica específica, não garantia contratual.
+5. **Não há proteção mágica contra venenos ou serpentes.** Em nenhum ponto do Pentateuco Kardec admite que fé em Jesus ou crença na Doutrina confira imunidade física contra agentes químicos ou ataques animais. A lei natural segue inexorável; pretender desafiá-la por "fé" é **tentar a Deus** (cf. Mt 4:7). A sobrevivência a envenenamentos em episódios mediúnicos (quando ocorre) é ação fluídica específica, não garantia contratual.
 
 ## Posição tradicional / literalista
 

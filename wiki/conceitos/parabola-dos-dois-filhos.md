@@ -14,11 +14,11 @@ Parábola em Mateus 21:28–32. Um homem pede a dois filhos que trabalhem na vin
 
 ## Texto da parábola
 
-> "Mas que vos parece? Um homem tinha dois filhos, e, dirigindo-se ao primeiro, disse: Filho, vai trabalhar hoje na minha vinha. Ele, respondendo, disse: Não quero; mas depois, arrependendo-se, foi. E, dirigindo-se ao segundo, falou-lhe de igual modo; e, respondendo ele, disse: Eu vou, senhor; e não foi. Qual dos dois fez a vontade do pai? Disseram-lhe eles: O primeiro. [...] Em verdade vos digo que os publicanos e as meretrizes precedem-vos no reino de Deus." (S. Mateus, 21:28–31)
+> "Mas que vos parece? Um homem tinha dois filhos, e, dirigindo-se ao primeiro, disse: Filho, vai trabalhar hoje na minha vinha. Ele, porém, respondendo, disse: Não quero; mas depois, arrependendo-se, foi. E, dirigindo-se ao segundo, falou-lhe de igual modo; e, respondendo ele, disse: Eu vou, senhor; e não foi. Qual dos dois fez a vontade do pai? Disseram-lhe eles: O primeiro. [...] Em verdade vos digo que os publicanos e as meretrizes entram adiante de vos no reino de Deus." (S. Mateus, 21:28–31)
 
 ## Ensino de Kardec
 
-A parábola aparece como ilustração direta de um princípio recorrente no ESE: **o que importa é a prática, não a palavra** (ESE, cap. XVIII, item 10; cap. XVII, item 7). Jesus dirige a parábola aos sacerdotes e anciãos do templo — representantes do "sim" verbal sem obras — e a contrasta com publicanos e meretrizes, que disseram "não" pela vida, mas se arrependeram e voltaram.
+Kardec não comenta esta parábola no ESE. Por leitura do estudante, ela ilustra um princípio recorrente ali: **o que importa é a prática, não a palavra** (ESE, cap. XVIII, itens 6–9). Jesus dirige a parábola aos sacerdotes e anciãos do templo — representantes do "sim" verbal sem obras — e a contrasta com publicanos e meretrizes, que disseram "não" pela vida, mas se arrependeram e voltaram.
 
 Kardec sistematiza o princípio: "Reconhece-se o verdadeiro espírita pela sua transformação moral" (ESE, cap. XVII, item 4). Profissão de fé sem reforma íntima é exatamente o segundo filho; arrependimento que resulta em mudança é o primeiro.
 

@@ -18,8 +18,8 @@ Sofre intensamente, sem ter feito progresso desde a morte, pois o orgulho contin
 
 ## Lições principais
 
-1. **Arrependimento estéril versus produtivo.** "O arrependimento é estéril quando não é senão a consequência do sofrimento. O arrependimento produtivo é aquele que tem por base o pesar de ter ofendido a Deus, e o ardente desejo de reparar" (C&I, 2ª parte, cap. IV, "Lisbeth").
-2. **O orgulho como "hidra de cem cabeças".** Lisbeth descreve o orgulho como demônio múltiplo que se disfarça de música celeste, penetra nas veias e arrasta para "trevas de martírio eterno" (C&I, 2ª parte, cap. IV, "Lisbeth").
+1. **Arrependimento estéril versus produtivo.** "O arrependimento é estéril quando não é senão a consequência do sofrimento. O arrependimento produtivo é aquele que tem por base o pesar de ter ofendido Deus, e o ardente desejo de reparar" (C&I, 2ª parte, cap. IV, "Lisbeth").
+2. **O orgulho como "hidra de cem cabeças".** Lisbeth descreve o orgulho como demônio múltiplo que se disfarça de música celeste, penetra nas veias e arrasta para trevas de martírio eterno (C&I, 2ª parte, cap. IV, "Lisbeth").
 3. **A presença do guia como sinal de esperança.** A chegada do Espírito protetor coincide com o início do arrependimento, mostrando que Deus não abandona nenhuma criatura (C&I, 2ª parte, cap. IV, "Lisbeth").
 
 ## Páginas relacionadas
@@ -31,4 +31,4 @@ Sofre intensamente, sem ter feito progresso desde a morte, pois o orgulho contin
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Lisbeth". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Lisbeth". Trad. Maria Leonor Loureiro. IPEAK.

@@ -35,4 +35,4 @@ Embora bom de coração, não tinha fé em vida, o que lhe custou um período de
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sixdeniers". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sixdeniers". Trad. Maria Leonor Loureiro. IPEAK.

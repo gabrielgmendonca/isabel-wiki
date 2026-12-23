@@ -22,7 +22,7 @@ Lapommeray permaneceu muito tempo sem arrependimento, mas acabou por se emendar,
 
 ## Lições principais
 
-1. **Castigo pela luz.** Para Espíritos intelectualmente desenvolvidos mas moralmente atrasados, o suplício não são trevas, mas a claridade penetrante que expõe todos os seus pensamentos — "a ausência de ponderação entre o progresso moral e o progresso intelectual" (C&I, 2ª parte, cap. VII, "Lapommeray").
+1. **Castigo pela luz.** Para Espíritos intelectualmente desenvolvidos mas moralmente atrasados, o suplício não são trevas, mas a claridade penetrante que expõe todos os seus pensamentos — "a ausência de ponderação, de equilíbrio entre o progresso moral e o progresso intelectual" (C&I, 2ª parte, cap. VII, "Lapommeray").
 2. **Orgulho como obstáculo ao arrependimento.** Lapommeray exemplifica o Espírito que, "impelido pelo orgulho, se revolta contra Deus e persiste em desvarios" — a prece só age sobre quem sente uma centelha de arrependimento (C&I, 2ª parte, cap. VI, "O Espírito de Castelnaudary").
 3. **Progresso intelectual sem progresso moral.** O caso demonstra que inteligência elevada sem correspondente avanço moral produz anomalias perigosas, frequentes em "épocas de materialismo e de transição" (C&I, 2ª parte, cap. VII, "Lapommeray").
 
@@ -37,4 +37,4 @@ Lapommeray permaneceu muito tempo sem arrependimento, mas acabou por se emendar,
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Lapommeray". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Lapommeray". Trad. Maria Leonor Loureiro. IPEAK.

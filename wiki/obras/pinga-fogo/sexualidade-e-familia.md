@@ -28,9 +28,9 @@ O estudo sistemático das obras de Emmanuel e André Luiz sobre o assunto está 
 
 Chico abre dizendo que teve "alguns entendimentos" sobre o tema com os amigos espirituais e "notadamente com Emmanuel". Sustenta que a orientação afetiva não é espetáculo nem motivo de zombaria, e que quem a vive merece o mesmo respeito devido a quem tem uma sexualidade "dita normal". Fala em termos de 1971 ("homossexualismo"), vocabulário hoje superado, mas a substância pastoral é clara: dignidade e recusa do ridículo.
 
-**Nas obras de Chico Xavier.** É a mesma linha de *Vida e Sexo*, publicada um ano antes: "os conceitos de normalidade e de anormalidade deixam a desejar quando se trate simplesmente de sinais morfológicos" (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21; [[wiki/obras/vida-e-sexo]]). Antes disso, André Luiz já admitia que "homens e mulheres podem nascer homossexuais ou intersexos" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 5; [[wiki/obras/sexo-e-destino]]).
+**Nas obras de Chico Xavier.** É a mesma linha de *Vida e Sexo*, publicada um ano antes: "os conceitos de normalidade e de anormalidade deixam a desejar quando se trate simplesmente de sinais morfológicos" (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21; [[wiki/obras/vida-e-sexo]]). Antes disso, André Luiz já admitia que "homens e mulheres podem nascer homossexuais ou intersexos" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 9; [[wiki/obras/sexo-e-destino]]).
 
-**No Pentateuco.** Kardec não trata da homossexualidade, mas fixa o fundamento que permite entendê-la: "os sexos dependem do organismo" e o Espírito não os tem "como entendeis" (LE, q. 200). Ver o desdobramento em [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
+**No Pentateuco.** Kardec não trata da homossexualidade, mas fixa o fundamento que permite entendê-la: "os sexos dependem do organismo" e o Espírito não os tem "como o entendeis" (LE, q. 200). Ver o desdobramento em [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
 
 ### Fecundidade espiritual e condição "em prova ou em tarefa"
 
@@ -43,7 +43,7 @@ Chico abre dizendo que teve "alguns entendimentos" sobre o tema com os amigos es
 
 Chico distingue a condição do que seria desequilíbrio ou "viciação" nas relações. Antes (1:39:39), diz que a criatura humana não é só chamada "à fecundidade física, mas também à fecundidade espiritual", e que quem gera filhos deve transmitir-lhes "os valores do espírito". Prevê que o comportamento sexual sofrerá "revisões muito grandes" quando a ciência catalogar quem pode cooperar na procriação e quem está em condição de esterilidade, e diz que o assunto "merecerá muito estudo".
 
-**Nas obras de Chico Xavier.** A dupla chave "prova ou tarefa" aparece em André Luiz: a alma reencarna nessa condição por expiação ou por tarefa que exige "duras disciplinas" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 5). Emmanuel acrescenta a tese da escolha missionária e da reparativa (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21).
+**Nas obras de Chico Xavier.** A dupla chave "prova ou tarefa" aparece em André Luiz: a alma reencarna nessa condição por expiação ou por tarefa que exige "duras disciplinas" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 9). Emmanuel acrescenta a tese da escolha missionária e da reparativa (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21).
 
 **No Pentateuco.** O que Chico chama de "alma em prova" encontra apoio na ideia de que a escolha do sexo é guiada pelas provas a cumprir: "O que o guia na escolha são as provas por que haja de passar" (LE, q. 202).
 
@@ -58,7 +58,7 @@ Chico distingue a condição do que seria desequilíbrio ou "viciação" nas rel
 
 Chico enumera visão, audição, paladar, tato, o cérebro e as mãos como potências dadas "para o rendimento no bem" e termina com uma pergunta retórica. Convida a tratar o sexo "com bastante segurança e respeito recíproco", sem tabu e sem banalização.
 
-**Nas obras de Chico Xavier.** Emmanuel define o sexo como "atributo não apenas respeitável mas profundamente santo da Natureza, exigindo educação e controle" (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 1). André Luiz diz que "quanto mais se eleva a criatura, mais se capacita de que o uso do sexo demanda discernimento pelas responsabilidades que acarreta" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 5).
+**Nas obras de Chico Xavier.** Emmanuel define o sexo como "atributo não apenas respeitável mas profundamente santo da Natureza, exigindo educação e controle" (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 1). André Luiz diz que "quanto mais se eleva a criatura, mais se capacita de que o uso do sexo demanda discernimento pelas responsabilidades que acarreta" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 9).
 
 **No Pentateuco.** Kardec reconhece na reprodução uma lei da natureza: "Sem a reprodução o mundo corporal pereceria" (LE, q. 686). A lei de reprodução, portanto, não condena o sexo; condena o abuso (LE, q. 694). Ver [[wiki/conceitos/leis-morais/lei-de-reproducao|Lei de Reprodução]].
 
@@ -91,7 +91,7 @@ Hernani cita as pesquisas de Ian Stevenson e propõe o nome "transexualidade" pa
 
 Chico trata os irmãos "em condições inversivas do ponto de vista de sexo", que realizam "tarefas muito edificantes" ou estão "em caminho de redenção", com muito respeito, e espera que a legislação do futuro os acolha na família sem abalar as bases dela. Compara a frustração afetiva a uma fome capaz de "superlotar os nossos sanatórios e engendrar os mais obscuros processos de obsessão" (2:49:14), e conclui que "o caráter impere acima dos sinais morfológicos".
 
-**Nas obras de Chico Xavier.** A expressão "sinais morfológicos" é de Emmanuel (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21). André Luiz profetiza que, no mundo futuro, quem renasce em condições "normais" ou "julgadas anormais" será, no mundo futuro, tratado "em pé de igualdade, no mesmo nível de dignidade humana" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 5).
+**Nas obras de Chico Xavier.** A expressão "sinais morfológicos" é de Emmanuel (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21). André Luiz profetiza que, no mundo futuro, quem renasce em condições "normais" ou "julgadas anormais" será, no mundo futuro, tratado "em pé de igualdade, no mesmo nível de dignidade humana" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 9).
 
 **No Pentateuco.** Kardec não trata do reconhecimento civil dessas uniões. A família, para ele, repousa na união permanente, que é "um progresso na marcha da humanidade" (LE, q. 695), e o amor entre os que se unem é o que a sanciona "aos olhos de Deus" (ESE, cap. XXII, item 3). A ligação entre frustração afetiva e obsessão vem da prática mediúnica de Chico, não do Pentateuco. Ver [[wiki/conceitos/obsessao]].
 
@@ -168,14 +168,14 @@ Chico atribui a Emmanuel a distinção entre o amor, que é livre e divino, e o 
 
 ![Pinga-Fogo II, 1:36:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5782s)
 
-Chico diz que quer "traduzir o pensamento do codificador" e remete a *O Livro dos Espíritos* sem indicar a questão. Admite o planejamento por razões sociais (assistência, instrução, manutenção, orientação no lar) e o põe como alternativa preferível ao aborto. Fecha a resposta (1:41:48) dizendo que, "se podemos ser pais e mães", devemos emprestar as nossas possibilidades "aos nossos amigos que precisam e desejam voltar à Terra", subordinando isso ao critério de administração da família.
+Chico diz que quer traduzir o pensamento do codificador e remete a *O Livro dos Espíritos* sem indicar a questão. Admite o planejamento por razões sociais (assistência, instrução, manutenção, orientação no lar) e o põe como alternativa preferível ao aborto. Fecha a resposta (1:41:48) dizendo que, "se podemos ser pais e mães", devemos emprestar as nossas possibilidades "aos nossos amigos que precisam e desejam voltar à Terra", subordinando isso ao critério de administração da família.
 
-**Nas obras de Chico Xavier.** Emmanuel diz que "habitualmente" somos nós mesmos que planejamos a formação da família antes do renascimento (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 17); a fala de Chico, de que o casal pode receber quem "deseja voltar à Terra", vai na mesma linha. Ver [[wiki/conceitos/planejamento-reencarnatorio]].
+**Nas obras de Chico Xavier.** Emmanuel diz que "habitualmente" somos nós mesmos que planejamos a formação da família antes do renascimento (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 17); a fala de Chico, de que o casal pode receber quem deseja voltar à Terra, vai na mesma linha. Ver [[wiki/conceitos/planejamento-reencarnatorio]].
 
 **No Pentateuco.** O trecho de Kardec que Chico parece ter em mente é a q. 693: "Tudo o que embaraça a natureza em sua marcha é contrário à lei geral." A resposta seguinte diz que o homem "pode, pois, regular a reprodução, de acordo com as necessidades; não deve, porém, opor-lhe obstáculos desnecessariamente" (LE, q. 693a). Nota: essa resposta trata, no contexto da pergunta, de espécies de animais e plantas cuja multiplicação seria nociva; a aplicação ao casal é extensão de Chico. A q. 694 vê nos "usos" que impedem a reprodução "para satisfação da sensualidade" a "predominância do corpo sobre a alma".
 
 > [!warning] Divergência com Kardec
-> Kardec não trata do planejamento familiar entre humanos. A q. 693a é sobre outras espécies, e a q. 694 condena obstar à reprodução "para satisfação da sensualidade". Chico estende o princípio de "regular, sem obstáculos desnecessários" ao casal que pondera suas condições, e o contrapõe ao aborto, que Kardec chama de crime (LE, q. 358). Extensão pastoral, não contradição; sem página de divergência própria.
+> Kardec não trata do planejamento familiar entre humanos. A q. 693a é sobre outras espécies, e a q. 694 condena obstar à reprodução "para satisfação da sensualidade". Chico estende ao casal que pondera suas condições o princípio de regular sem criar obstáculos desnecessários, e o contrapõe ao aborto, que Kardec chama de crime (LE, q. 358). Extensão pastoral, não contradição; sem página de divergência própria.
 
 ### O caso de 1936
 
@@ -251,7 +251,7 @@ Chico cita a questão 385 e tira dela a consequência prática: respeito e diál
 
 - **Dignidade antes de classificação.** Chico fala da homossexualidade, bissexualidade e assexualidade como "condições da alma", dignas de respeito e sem ridículo, em linha com *Vida e Sexo* e *Sexo e Destino*. Usa o vocabulário de 1971, que a wiki não adota como próprio.
 - **Mudança de sexo.** A ligação entre homossexualidade e alternância reencarnatória é extensão compatível com LE, q. 200-202, mas não vem de Kardec; ele afirma apenas a alternância. Ver [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
-- **Divórcio e amor responsável.** O divórcio, como lei humana e não "contrária à lei de Deus" (ESE, cap. XXII, item 5), tem apoio direto em Kardec. As "represas" do amor no sexo correspondem à lei de amor e à solidez da união.
+- **Divórcio e amor responsável.** O divórcio, como lei humana e não contrária à lei de Deus (ESE, cap. XXII, item 5), tem apoio direto em Kardec. As "represas" do amor no sexo correspondem à lei de amor e à solidez da união.
 - **Planejamento e aborto.** Chico admite planejar a família como preferível ao aborto. A q. 693a de Kardec, que ele provavelmente evoca, não trata de casais; a extensão é dele. Sobre o aborto, a base é LE, q. 358, e o caso de 1936 é ilustração de nível 3.
 - **Família.** Jovens e pais se devem respeito e diálogo; o amor possessivo e a opressão adoecem. A q. 385 de Kardec é citada com exatidão.
 - **Ressalvas.** Falas orais, improvisadas e, em alguns pontos, cortadas por troca de fita ou interrupção; vale conferir o vídeo antes de citar.
@@ -276,7 +276,7 @@ Chico cita a questão 385 e tira dela a consequência prática: respeito e diál
 - Chico Xavier, *Pinga-Fogo I* (TV Tupi, 28/07/1971), transcrição do áudio: [[raw/mediuns/chico-xavier/emmanuel/pinga-fogo-1]].
 - Chico Xavier, *Pinga-Fogo II* (TV Tupi, 21/12/1971), transcrição do áudio: [[raw/mediuns/chico-xavier/emmanuel/pinga-fogo-2]].
 - Emmanuel / Chico Xavier, *Vida e Sexo*, caps. 1, 8, 14, 17, 18, 21 e 22: [[raw/mediuns/chico-xavier/emmanuel/vida-e-sexo]]; página da obra em [[wiki/obras/vida-e-sexo]].
-- André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 5: [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]]; página da obra em [[wiki/obras/sexo-e-destino]].
+- André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 9: [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]]; página da obra em [[wiki/obras/sexo-e-destino]].
 - André Luiz / Chico Xavier, *Evolução em Dois Mundos*, 2ª parte, cap. XIV: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]]; página da obra em [[wiki/obras/evolucao-em-dois-mundos]].
 - Allan Kardec, *O Livro dos Espíritos*: q. 200, 201, 202, 344, 358, 359, 385, 686, 687, 693, 693a, 694, 695, 696, 697 ([[wiki/obras/livro-dos-espiritos]]).
 - Allan Kardec, *O Evangelho segundo o Espiritismo*, cap. XXII, itens 3, 4 e 5 ([[wiki/obras/evangelho-segundo-o-espiritismo]]).

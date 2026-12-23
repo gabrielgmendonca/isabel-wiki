@@ -8,23 +8,23 @@ status: ativo
 
 # O pai e o recruta
 
-## Identificacao
+## Identificação
 
-Negociante de Paris, pai de familia, estimado pelos vizinhos. Suicidou-se no inicio da guerra da Italia (1859) para isentar o filho do servico militar, tornando-o filho unico de viuva. Evocado na Sociedade de Paris um ano apos a morte.
+Negociante de Paris, pai de família, estimado pelos vizinhos. Suicidou-se no início da guerra da Itália (1859) para isentar o filho do serviço militar, tornando-o filho único de viúva. Evocado na Sociedade de Paris um ano após a morte.
 
-## Situacao no mundo espiritual
+## Situação no mundo espiritual
 
-Sofre duplamente: na alma e num corpo que ja nao possui, comparando a sensacao a de um amputado que sente dor no membro ausente. Nao conseguiu, a principio, escrever o nome de Deus — so o fez apos grande esforco de arrependimento, em caracteres tremidos e muito grandes (C&I, 2a parte, cap. V, "O pai e o recruta").
+Sofre duplamente: na alma e num corpo que já não possui, comparando a sensação à de um amputado que sente dor no membro ausente. Não conseguiu, a princípio, escrever o nome de Deus — só o fez após grande esforço de arrependimento, em caracteres tremidos e muito grandes (C&I, 2ª parte, cap. V, "O pai e o recruta").
 
-Reconhece que a pena sera menos longa em razao do motivo paternal, mas afirma que "a acao praticada nao e menos ma" (C&I, 2a parte, cap. V, "O pai e o recruta", q. 3).
+Reconhece que a pena será menos longa em razão do motivo paternal, mas afirma que "a ação praticada não é menos má" (C&I, 2ª parte, cap. V, "O pai e o recruta", q. 3).
 
-## Licoes principais
+## Lições principais
 
-1. **Boa intencao nao anula a falta** — O amor paterno atenuou a pena, mas nao a eliminou. Sao Luis esclareceu que faltou a esse homem confianca em Deus, falta "sempre punivel" (C&I, 2a parte, cap. V, "O pai e o recruta", q. 10).
-2. **Interferencia no destino alheio** — Ao tentar poupar o filho, pode ter impedido que o destino deste se cumprisse, privando-o de provas necessarias ao seu avanco.
-3. **Ninguem tem o direito de dispor da propria vida** — A vida foi dada em vista de deveres a realizar na Terra, e nao deve ser abreviada voluntariamente sob nenhum pretexto (C&I, 2a parte, cap. V, "O pai e o recruta", Observacoes).
+1. **Boa intenção não anula a falta** — O amor paterno atenuou a pena, mas não a eliminou. São Luís esclareceu que faltou a esse homem confiança em Deus, falta "sempre punível" (C&I, 2ª parte, cap. V, "O pai e o recruta", q. 10).
+2. **Interferência no destino alheio** — Ao tentar poupar o filho, pode ter impedido que o destino deste se cumprisse, privando-o de provas necessárias ao seu avanço.
+3. **Ninguém tem o direito de dispor da própria vida** — A vida foi dada em vista de deveres a realizar na Terra, e não deve ser abreviada voluntariamente sob nenhum pretexto (C&I, 2ª parte, cap. V, "O pai e o recruta", Observações).
 
-## Paginas relacionadas
+## Páginas relacionadas
 
 - [[wiki/obras/ceu-e-inferno]]
 - [[wiki/conceitos/suicidio]]
@@ -33,4 +33,4 @@ Reconhece que a pena sera menos longa em razao do motivo paternal, mas afirma qu
 
 ## Fontes
 
-- Kardec, Allan. *O Ceu e o Inferno*. 2a parte, cap. V, "O pai e o recruta". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V, "O pai e o recruta". Trad. Maria Leonor Loureiro. IPEAK.

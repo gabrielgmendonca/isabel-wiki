@@ -30,7 +30,7 @@ A mente, como sede do Espírito encarnado, é o ponto de ressonância dessa infl
 
 ### Cura pelo amor
 
-ESE cap. V, item 12, explicita o princípio terapêutico no exemplo de Jesus: *"Sempre que Jesus curava, envolvia o paciente em sucessivas ondas de amor."* O médico interno é a contraparte fisiológica desta verdade: o amor é causa eficiente de equilíbrio, não apenas seu sintoma.
+Joanna de Ângelis explicita o princípio terapêutico no exemplo de Jesus: *"Sempre que Jesus curava, envolvia o paciente em sucessivas ondas de amor."* (*Desperte e Seja Feliz*) O médico interno é a contraparte fisiológica desta verdade: o amor é causa eficiente de equilíbrio, não apenas seu sintoma.
 
 ### Tripé Espírito-perispírito-corpo
 
@@ -60,7 +60,7 @@ A formulação tem corolário doutrinário decisivo. Joanna abre o cap. 20 com u
 
 > "O conceito sobre essa Divindade, punitiva e cruel, encontra-se defasado diante da nova compreensão do amor… Jamais a Consciência Cósmica se imiscuiria mediante atos de perversidade, aplicados contra as frágeis criaturas humanas."
 
-Nem toda enfermidade é processo cármico — muitas são **consequências da invigilância, da irresponsabilidade, do desamor**. Essa distinção está alinhada à doutrina de Kardec das penas pedagógicas (LE q. 1009-1010; C&I 1ª parte caps. VI-VII) e à tipologia tríplice da [[wiki/conceitos/dor]] (dor-evolução, dor-expiação, dor-auxílio, em André Luiz; dor-elevação, dor-conquista, dor-resgate, em Joanna): nem toda dor é "está pagando alguma coisa".
+Nem toda enfermidade é processo cármico — muitas são **consequências da invigilância, da irresponsabilidade, do desamor**. Essa distinção está alinhada à doutrina de Kardec das penas pedagógicas (LE q. 1006–1009; C&I 1ª parte caps. VI-VII) e à tipologia tríplice da [[wiki/conceitos/dor]] (dor-evolução, dor-expiação, dor-auxílio, em André Luiz; dor-elevação, dor-conquista, dor-resgate, em Joanna): nem toda dor é *está pagando alguma coisa*.
 
 ## Aplicação prática
 
@@ -89,7 +89,7 @@ Inversamente, "quando o indivíduo tem propensão para o pessimismo, o ressentim
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 459-465 (influência dos Espíritos), q. 1009-1010 (penas pedagógicas).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 459-465 (influência dos Espíritos), q. 1006–1009 (penas pedagógicas).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. V, item 12 (cura pelo amor); cap. XV (Fora da caridade não há salvação).
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *[[wiki/obras/desperte-e-seja-feliz|Desperte e Seja Feliz]]*, caps. 20 (O médico interno) e 23 (Curas). Salvador: LEAL, 1996.
 - Franco, Divaldo Pereira. *A conquista da saúde psicológica*. Palestra oral, ~2009. Cf. [[wiki/obras/conquista-da-saude-psicologica]].

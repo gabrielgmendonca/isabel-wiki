@@ -20,9 +20,9 @@ status: ativo
 
 Médium curadora de notoriedade pública na Bretanha em 1860. Caso paradigmático da [[wiki/conceitos/mediunidade-de-cura]] na codificação espírita: faculdade exercida desinteressadamente, com controle clínico independente, sem cobrança ou exploração.
 
-A *Revista Espírita* dedica-lhe três artigos sucessivos em [[wiki/obras/revista-espirita-1860]]:
+A *Revista Espírita* trata dela em vários números de [[wiki/obras/revista-espirita-1860]]:
 
-1. **"Médiuns especiais"** (RE, fev/1860) — primeira menção, dentro do ensaio doutrinário sobre as variedades da mediunidade.
+1. **"Médiuns especiais"** (RE, fev/1860) — menção dentro do ensaio doutrinário sobre as variedades da mediunidade.
 2. **"Um médium curador"** (RE, mar/1860) — dossiê detalhado a partir de carta do Sr. Pierre, professor em Lorient.
 3. **"Cartas do Dr. Morhéry sobre a Srta. Désirée Godu"** (RE, abr/1860) — relatório clínico do [[wiki/personalidades/dr-morhery|Dr. Morhéry]], membro correspondente da SPEE, que a recebeu em sua casa em Plessis-Bloudet (Côtes-du-Nord) e fichou **152 casos** entre 25/02 e 20/03/1860.
 
@@ -38,11 +38,11 @@ A função doutrinária é tripla:
 
 Sobre a faculdade:
 
-> *"O Espírito que a guia lhe propôs a [missão] de curar toda sorte de moléstias, o que ela aceitou. Para se comunicar, ele agora se serve de seus órgãos, e muitas vezes contra a vontade dela, em vez das batidas nas mesas. Quando é o Espírito que fala, o timbre da voz já não é o mesmo, e os seus lábios não se movem."* (RE, fev/1860, "Um médium curador", relato do Sr. Pierre)
+> *"O Espírito que a guia lhe propôs a [missão] de curar toda sorte de moléstias, o que ela aceitou. Para se comunicar, ele agora se serve de seus órgãos, e muitas vezes contra a vontade dela, em vez das batidas nas mesas. Quando é o Espírito que fala, o timbre da voz já não é o mesmo, e os seus lábios não se movem."* (RE, mar/1860, "Um médium curador", relato do Sr. Pierre)
 
 Sobre a abnegação:
 
-> *"Para ela, trabalhar é orar, e o faz com consciência. Antes de ter que tratar de doentes, passava o dia inteiro costurando roupas para os pobres e enxovais para os recém-nascidos, empregando os mais engenhosos meios para que os presentes chegassem ao destino anonimamente, de sorte que a mão esquerda sempre ignorasse o que dava a direita."* (RE, fev/1860)
+> *"Para ela, trabalhar é orar, e o faz com consciência. Antes de ter que tratar de doentes, passava o dia inteiro costurando roupas para os pobres e enxovais para os recém-nascidos, empregando os mais engenhosos meios para que os presentes chegassem ao destino anonimamente, de sorte que a mão esquerda sempre ignorasse o que dava a direita."* (RE, mar/1860)
 
 Observação programática de Kardec sobre o **orgulho como escolho** dos médiuns curadores:
 
@@ -54,7 +54,7 @@ Relato clínico de Morhéry:
 
 ## Obras associadas
 
-- [[wiki/obras/revista-espirita-1860]] — três artigos em série (fev, mar, abr/1860).
+- [[wiki/obras/revista-espirita-1860]] — fev, mar e abr/1860, com novas cartas do Dr. Morhéry em mai e jun/1860.
 
 ## Páginas relacionadas
 

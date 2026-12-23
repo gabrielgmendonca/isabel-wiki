@@ -10,36 +10,29 @@ status: rascunho
 
 ## Definição curta
 
-Tese de Kardec segundo a qual o pensamento, sendo uma vibração fluídica que age sobre o **fluido cósmico universal**, deixa nele uma **impressão** análoga à imagem fotográfica — em princípio captável por instrumentos sensíveis. Articula a doutrina dos fluidos do cap. XIV de [[wiki/obras/genese|*A Gênese*]] com a observação experimental dos primeiros casos de fotografia espírita do final do século XIX.
+Tese de Kardec segundo a qual o pensamento, agindo sobre os fluidos espirituais, cria **imagens fluídicas** que se refletem no perispírito "como num espelho": aí o pensamento "toma um corpo e de certo modo se fotografa" (RE jun/1868). Quem lê essas imagens é outra alma, encarnada ou desencarnada, pela visão psíquica; não se trata de imagem captada por aparelho.
 
 ## Ensino de Kardec
 
 A primeira menção sistemática do tema na *Revue Spirite* aparece em **junho de 1868** sob o título "Fotografia do Pensamento" ([[wiki/obras/revista-espirita-1868|RE jun/1868]]) — material que será desenvolvido como **ensaio dedicado em [[wiki/obras/obras-postumas|*Obras Póstumas*]]** (1ª parte, ensaio "Fotografia e telegrafia do pensamento", precedido por "Introdução ao estudo da fotografia e da telegrafia do pensamento"). É continuação direta da frente fluídica iniciada em RE 1866 ("Introdução ao estudo dos fluidos espirituais", mar/1866) e sistematizada em [[wiki/obras/genese|*Gênese*]] cap. XIV.
 
-O argumento articula três passos:
+O argumento articula três passos (RE jun/1868, retomando *Gênese* cap. XIV):
 
-1. **O pensamento é uma vibração do perispírito** que age sobre o fluido ambiente — princípio já estabelecido em [[wiki/conceitos/comunhao-de-pensamentos]] (RE dez/1868) e em *Gênese* cap. XIV.
-2. **Toda vibração no fluido cósmico deixa impressão** — analogia com a fotografia química (sensibilização da placa pela luz) e com a fonografia (registro do som no cilindro).
-3. **A impressão fluídica do pensamento é, em princípio, recuperável** — por mediunidade (fotografia espírita) ou, hipoteticamente, por instrumento físico futuro.
+1. **O pensamento age sobre os fluidos espirituais** e lhes dá forma: "Basta ao Espírito pensar em uma coisa para que essa coisa se produza".
+2. **As imagens assim criadas se refletem no perispírito.** Quem tem a ideia de matar outro executa fluidicamente o gesto, e "a cena inteira se pinta, como num quadro, tal qual está em seu espírito".
+3. **Outra alma pode lê-las** "como num livro". O vidente percebe a intenção e pode pressentir o ato, mas não afirmar que ele se realizará, porque a vontade pode mudar.
 
-Kardec mantém o tom **hipotético e prudente**: a tese não é dogma, é hipótese de trabalho compatível com a doutrina dos fluidos. Coerência metodológica permanente com a regra fixada em RE jul/1868 ("Concordância dos números e a fatalidade"): *"o Espiritismo, que assimila todas as verdades, quando são constatadas, não irá repelir essa. Mas como, até o presente, essa lei não é atestada nem por um número suficiente de fatos nem por uma demonstração categórica, com ela devemos preocupar-nos muito pouco"*.
+Kardec considera a teoria "adquirida em princípio, salvo as aplicações de detalhe, que são resultado da observação" (RE jun/1868).
 
 ## Desdobramentos
 
 ### 1. Articulação com a doutrina dos fluidos
 
-A fotografia do pensamento é um **caso particular** da doutrina geral dos fluidos espirituais (cap. XIV de [[wiki/obras/genese|*Gênese*]]). O fluido cósmico universal é a substância elementar que, modificada pelo pensamento e pela vontade, torna-se fluido **animalizado** ou **espiritualizado**. Cada pensamento é uma assinatura vibracional impressa no fluido — princípio que justifica também:
-
-- **A leitura mediúnica de pensamentos** (telepatia espírita).
-- **A psicometria** (leitura por contato com objetos).
-- **As aparições e materializações** (condensação fluídica).
-- **A criação fluídica de imagens** (formas-pensamento).
+A fotografia do pensamento é um **caso particular** da doutrina geral dos fluidos espirituais (cap. XIV de [[wiki/obras/genese|*Gênese*]]). O fluido cósmico universal é a substância elementar que, modificada pelo pensamento e pela vontade, torna-se fluido **animalizado** ou **espiritualizado**. No artigo, Kardec aplica o princípio às aparências e aos objetos com que os Espíritos se mostram, às "visões fantásticas", a certos sonhos e, por hipótese, à mediunidade pelo copo d'água.
 
 ### 2. Fotografia espírita histórica
 
-A *Revista Espírita* acompanhou desde os primeiros experimentos os casos americanos e europeus de fotografia espírita (especialmente **William H. Mumler**, Boston, 1862 em diante). Em 1868 a tese de Kardec é **anterior** à difusão massiva desses casos na Europa — é elaboração doutrinária que antecipa fundamento teórico para fenômenos que se multiplicarão nos anos 1870–1900.
-
-Posição cautelosa de Kardec: **distinguir** a fotografia mediúnica autêntica (impressão fluídica real captada pelo aparelho) de fraudes (dupla exposição, manipulação química). O critério final é o **controle universal** dos Espíritos — princípio reaplicado aqui como em todos os fenômenos novos.
+É assunto distinto. Em "Fotografia dos Espíritos" (RE mar/1863), Kardec comenta a notícia de que **William Mumler**, de Boston, fotografava defuntos, e recomenda reserva: cita um caso em que a imagem tinha causa material despercebida, para "nos guardarmos contra os julgamentos precipitados". O artigo de 1868 não trata de chapas fotográficas.
 
 ### 3. "Telegrafia do pensamento"
 
@@ -47,7 +40,7 @@ O ensaio de [[wiki/obras/obras-postumas|*Obras Póstumas*]] articula fotografia 
 
 ### 4. Limites e cautelas
 
-A página de [[wiki/conceitos/maravilhoso-e-sobrenatural]] determina o tratamento: nenhum desses fenômenos é milagroso; todos são manifestações de leis da natureza ainda parcialmente desconhecidas. *"O Espiritismo não reconhece nos fenômenos psíquicos um caráter sobrenatural; ele os explica pelas faculdades e atributos da alma"* (RE ago/1865). Daí a paciência metodológica: não afirmar prematuramente, mas registrar e estudar.
+A página de [[wiki/conceitos/maravilhoso-e-sobrenatural]] determina o tratamento: nenhum desses fenômenos é milagroso; todos são manifestações de leis da natureza ainda parcialmente desconhecidas. *"O Espiritismo não reconhece nos fenômenos psíquicos um caráter sobrenatural; ele os explica pelas faculdades e atributos da alma"* (RE jan/1868). Daí a paciência metodológica: não afirmar prematuramente, mas registrar e estudar.
 
 ## Aplicação prática
 

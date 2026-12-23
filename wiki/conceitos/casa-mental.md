@@ -10,7 +10,7 @@ status: rascunho
 
 ## Definição
 
-Modelo doutrinário do **cérebro em três andares funcionais** — subconsciente, consciente e superconsciente — articulado por André Luiz na voz do Assistente Calderaro em [[wiki/obras/no-mundo-maior]] (1947), caps. 3–4. O cérebro é único, mas o seu funcionamento divide-se em três regiões hierarquizadas que correspondem ao passado evolutivo, ao presente do esforço e ao futuro de ascensão. A loucura, neste modelo, é "rolar do terceiro andar para o primeiro"; a saúde mental é manter a residência da mente nas zonas mais altas do ser.
+Modelo doutrinário do **cérebro em três andares funcionais** — subconsciente, consciente e superconsciente — articulado por André Luiz na voz do Assistente Calderaro em [[wiki/obras/no-mundo-maior]] (1947), caps. 3–4. O cérebro é único, mas o seu funcionamento divide-se em três regiões hierarquizadas que correspondem ao passado evolutivo, ao presente do esforço e ao futuro de ascensão. A loucura, neste modelo, é a queda do terceiro andar para o primeiro; a saúde mental é manter a residência da mente nas zonas mais altas do ser.
 
 > "Não podemos dizer que possuímos três cérebros simultaneamente. Temos apenas um que, porém, se divide em três regiões distintas. Tomemo-lo como se fora um castelo de três andares: no primeiro situamos a 'residência de nossos impulsos automáticos', simbolizando o sumário vivo dos serviços realizados; no segundo localizamos o 'domicílio das conquistas atuais', onde se erguem e se consolidam as qualidades nobres que estamos edificando; no terceiro, temos a 'casa das noções superiores', indicando as eminências que nos cumpre atingir." (Calderaro, *No Mundo Maior*, cap. 3)
 
@@ -18,7 +18,7 @@ Modelo doutrinário do **cérebro em três andares funcionais** — subconscient
 
 ### 1º andar — Subconsciente
 
-**Sede física:** gânglios basais, medula espinhal e cerebelo.
+**Sede física:** gânglios basais e medula espinhal (cap. 3).
 
 **Conteúdo:** "porão da individualidade, onde arquivamos todas as experiências e registamos os menores fatos da vida"; sumário das experiências da animalidade pretérita conquistada na evolução planetária. Reside aqui o **hábito** e o **automatismo** — as ações reflexas e os impulsos instintivos.
 
@@ -60,11 +60,11 @@ A casa mental não é teoria abstrata — é mapa operacional para o socorro esp
 
 ### Marcelo (cap. 8)
 
-O jovem epileptóide cura-se "refugiando-se na 'residência dos princípios nobres', isto é, na região mais alta da personalidade, pelo hábito da oração, pelo entendimento fraterno, pela prática do bem e pela espiritualidade superior". O hipnótico, a insulinoterapia e o metrazol — recursos da psiquiatria do anos 1940 — não são contraindicados, mas são paliativos: "deslocam os males sem combater nas origens". O remédio de fundo é a **subida** ao 3º andar.
+O jovem epileptóide cura-se "refugiando-se na 'residência dos princípios nobres', isto é, na região mais alta da personalidade, pelo hábito da oração, pelo entendimento fraterno, pela prática do bem e pela espiritualidade superior". O hipnótico, a insulinoterapia e o metrazol — recursos da psiquiatria do anos 1940 — não são contraindicados, mas são paliativos: deslocam "os males sem os combater nas origens". O remédio de fundo é a **subida** ao 3º andar.
 
 ### Sexualidade (cap. 11)
 
-A preleção sobre sexo articula uma **tipologia tripartite** que mapeia diretamente sobre os três andares: maioria fixada nos impulsos sexuais (1º andar), grande parte na cobiça de poder (2º andar vaidoso), pequeno grupo na superconsciência (3º andar) candidato à angelitude. Cada uma das três escolas psicanalíticas (Freud, Adler, Jung) descreve corretamente um andar da casa mental sem reconhecer o todo. Ver [[wiki/conceitos/energia-sexual]].
+A preleção sobre sexo articula uma **tipologia tripartite** que mapeia diretamente sobre os três andares: maioria fixada nos impulsos sexuais (1º andar), grande parte na cobiça de poder (2º andar vaidoso), pequeno grupo na superconsciência (3º andar) candidato à angelitude. Cada uma das três escolas (a de Freud, nomeada, e duas correntes dissidentes não nomeadas, reconhecíveis como as de Adler e Jung) descreve corretamente um andar da casa mental sem reconhecer o todo. Ver [[wiki/conceitos/energia-sexual]].
 
 ### Alienação mental (cap. 16)
 
@@ -75,19 +75,18 @@ Calderaro define a loucura como "autoeliminação da harmonia mental" — descid
 Não há antecedente direto da casa mental no Pentateuco, mas o modelo é desenvolvimento coerente com:
 
 - **LE q. 134–137** (a alma une-se ao corpo pelo perispírito; "atributos do Espírito") — a hierarquia funcional do cérebro corresponde à hierarquia das faculdades anímicas.
-- **LE q. 459–471** (obsessão, subjugação, fascinação) — a fixação no 1º andar é a base perispiritual da subjugação que Kardec descreve em chave moral.
-- **LM, 2ª parte, cap. VIII** (perispírito como instrumento da alma) — a doutrina dos três andares ocupa o espaço deixado por Kardec sobre a anatomia funcional do perispírito.
+- **LE q. 459–480** (influência oculta e subjugação) e **LM, 2ª parte, cap. XXIII** (obsessão, fascinação, subjugação) — a fixação no 1º andar é a base perispiritual da subjugação que Kardec descreve em chave moral.
+- **LM, 2ª parte, cap. I** (o perispírito, laço entre a alma e o corpo) — a doutrina dos três andares ocupa o espaço deixado por Kardec sobre a anatomia funcional do perispírito.
 - **ESE cap. V** (sofrimentos voluntários e impostos) — a queda do 3º ao 1º andar é fenômeno *moral* antes de ser *patológico*; o sofrimento da loucura é sequela retificadora.
 
 ## Articulação com André Luiz
 
-A casa mental antecede em **onze anos** os [[wiki/conceitos/centros-vitais|centros vitais]] de *Evolução em Dois Mundos* (1958) e estabelece a moldura conceitual em que estes serão depois inseridos:
+A casa mental antecede em **doze anos** os [[wiki/conceitos/centros-vitais|centros vitais]] de *Evolução em Dois Mundos* (1959). As duas descrições são distintas: *No Mundo Maior* divide o cérebro em três regiões; *Evolução em Dois Mundos* descreve sete centros do corpo espiritual e não os associa aos três andares. O que se pode comparar é a localização:
 
-- A **sede do superconsciente** (lobos frontais) será especificada em 1958 como sede do **centro coronário**.
-- A **sede do consciente** (córtex motor) será relacionada ao **centro cerebral**.
-- A **sede do subconsciente** (gânglios basais e medula) inclui a região onde André Luiz situará o **centro genésico** como guardião dos automatismos da reprodução.
+- O andar superior corresponde aos **lobos frontais**; o [[wiki/conceitos/centros-vitais|centro coronário]] fica "na região central do cérebro", como "sede da mente" (*Evolução em Dois Mundos*, 1ª parte, cap. 2).
+- O andar médio corresponde ao **córtex motor**; o centro cerebral governa "o córtice encefálico na sustentação dos sentidos" (*idem*).
 
-A doutrina dos reflexos condicionados perispirituais (cap. 8) e a tipologia sexual freudo-adlero-jungiana (cap. 11), articuladas em *No Mundo Maior*, encontram em *Evolução em Dois Mundos* a explicação anatômica detalhada via centros vitais.
+A doutrina dos reflexos condicionados perispirituais (cap. 8) e a tipologia sexual freudo-adlero-jungiana (cap. 11), articuladas em *No Mundo Maior* são retomadas, com outro vocabulário, em *Evolução em Dois Mundos*.
 
 ## Páginas relacionadas
 
@@ -95,7 +94,7 @@ A doutrina dos reflexos condicionados perispirituais (cap. 8) e a tipologia sexu
 - [[wiki/personalidades/calderaro]] — Assistente que formula a doutrina
 - [[wiki/personalidades/andre-luiz]] — narrador-aprendiz
 - [[wiki/conceitos/perispirito]] — substrato corporal da casa mental
-- [[wiki/conceitos/centros-vitais]] — desenvolvimento posterior em *Evolução em Dois Mundos* (1958)
+- [[wiki/conceitos/centros-vitais]] — desenvolvimento posterior em *Evolução em Dois Mundos* (1959)
 - [[wiki/conceitos/obsessao]] — fixação no 1º andar como base perispiritual
 - [[wiki/conceitos/energia-sexual]] — tipologia tripartite mapeada sobre os três andares
 - [[wiki/conceitos/suicidio]] — alienação mental como "suicídio dissimulado" pela descida ao 1º andar
@@ -104,5 +103,5 @@ A doutrina dos reflexos condicionados perispirituais (cap. 8) e a tipologia sexu
 ## Fontes
 
 - XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Caps. 3–4 (exposição sistemática); cap. 8 (Marcelo); cap. 11 (sexo); cap. 16 (alienação mental). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1958. Parte I, cap. 2 (centros vitais como desenvolvimento posterior). Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1959. Parte I, cap. 2 (centros vitais como desenvolvimento posterior). Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
 - Kardec, Allan. *O Livro dos Espíritos*, q. 134–137 e q. 459–471. Trad. Guillon Ribeiro. FEB.

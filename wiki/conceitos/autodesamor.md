@@ -34,7 +34,7 @@ Forma mais aguda. O paciente torna-se **crítico perverso de si mesmo**, trabalh
 
 **Etiologia reencarnatória** (Joanna): existência anterior de "ociosidade dourada" e exploração de outros gera, na encarnação atual, conflito de culpa que se instala como **punição inconsciente** — o espírito sente-se *necessitado* de punição, quando o que o reabilitaria seria o recurso reeducativo de valores.
 
-**Manifestações somáticas**: trato digestivo, função hepática, aparelho respiratório — *"a intoxicação emocional transforma-se em enfermidades aparentes ou reais, em face das infecções que se instalam no organismo em decorrência da perda imunológica sob o bombardeio contínuo da mente enfermiça"* (cap. 3).
+**Manifestações somáticas**: trato digestivo, função hepática, aparelho respiratório — *"a intoxicação emocional transforme-se em enfermidades aparentes ou reais, em face das infecções que se instalam no organismo em decorrência da perda imunológica sob o bombardeio contínuo da mente enfermiça"* (cap. 3).
 
 **Sadismo conjugal**: quando o autocondenado se afeiçoa a outrem, transfere a insegurança para o parceiro, tornando-se crítico pertinaz, acusador inclemente — *"verdadeiro sádico, assim auto-afligindo-se nas contínuas pugnas em que sempre deseja ser o triunfador"*.
 

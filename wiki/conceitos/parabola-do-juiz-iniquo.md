@@ -18,13 +18,13 @@ Parábola narrada em Lucas 18:1–8, também conhecida como parábola da viúva 
 
 ## Ensino de Kardec
 
-Kardec trata do tema no ESE, cap. XXVII ("Pedi e obtereis"), itens 1–10, e no cap. XXVIII ("Coletânea de preces espíritas"). A parábola é construída por **contraste** — raciocínio *a fortiori*: se até um magistrado injusto, movido apenas pelo incômodo, termina por fazer justiça à viúva, quanto mais Deus, que é soberanamente justo e bom, atenderá o clamor perseverante dos seus filhos (ESE, cap. XXVII, itens 1–2).
+Kardec não comenta esta parábola; trata do tema, a eficácia da prece, no ESE, cap. XXVII ("Pedi e obtereis"), itens 1–10, e no cap. XXVIII ("Coletânea de preces espíritas"). A parábola é construída por **contraste** — raciocínio *a fortiori*: se até um magistrado injusto, movido apenas pelo incômodo, termina por fazer justiça à viúva, quanto mais Deus, que é soberanamente justo e bom, atenderá o clamor perseverante dos seus filhos (cf. ESE, cap. XXVII, item 7).
 
-O ponto decisivo, porém, é que a perseverança na prece **não é pressão sobre Deus**, nem recurso mágico para dobrar-lhe a vontade. Como Kardec formula de modo lapidar: pedir não é mudar a vontade de Deus, mas dispor a nossa (ESE, cap. XXVII, item 7). A oração repetida não altera os desígnios divinos; altera o orante. É meio de educação moral: purifica a intenção, depura o desejo, fortalece a resignação ativa e prepara o Espírito para receber o que pede — ou para aceitar que o que pede não lhe convém.
+O ponto decisivo, porém, é que a perseverança na prece **não é pressão sobre Deus**, nem recurso mágico para dobrar-lhe a vontade. Kardec lembra que não basta pedir para obter: o que Deus concede sempre, a quem pede com confiança, "são a coragem, a paciência e a resignação" (ESE, cap. XXVII, item 7). A oração repetida não altera os desígnios divinos; altera o orante. É meio de educação moral: purifica a intenção, depura o desejo, fortalece a resignação ativa e prepara o Espírito para receber o que pede — ou para aceitar que o que pede não lhe convém.
 
-Assim, a viúva da parábola é figura do orante perseverante, não do importuno. A demora aparente de Deus, "ainda que tardio para com eles" (Lc 18:7), é pedagógica: o tempo entre o pedido e a resposta é o tempo em que o Espírito amadurece para merecer e compreender o bem que solicita (ESE, cap. XXVII, itens 6, 8–9).
+Assim, a viúva da parábola é figura do orante perseverante, não do importuno. A demora aparente de Deus, "ainda que tardio para com eles" (Lc 18:7), é pedagógica: o tempo entre o pedido e a resposta é o tempo em que o Espírito amadurece para merecer e compreender o bem que solicita (cf. ESE, cap. XXVII, item 7).
 
-A pergunta final de Jesus — "quando vier o Filho do homem, porventura achará fé na terra?" (Lc 18:8) — liga a perseverança na prece à fé viva, aquela que, segundo Kardec, "transporta montanhas" não por milagre, mas por dispor o Espírito à ação reta e confiante (ESE, cap. XIX).
+A pergunta final de Jesus — quando "vier o Filho do homem, porventura achará fé na terra?" (Lc 18:8) — liga a perseverança na prece à fé viva, aquela que, segundo Kardec, "transporta montanhas" não por milagre, mas por dispor o Espírito à ação reta e confiante (ESE, cap. XIX).
 
 ## Aplicação prática
 

@@ -7,7 +7,7 @@ aliases:
 direitos:
   detentor: dominio-publico
   url_aquisicao: https://www.febeditora.com.br/urania
-  observacao: "Obra original em domínio público desde 1996 no Brasil (70 anos após o desencarne de Flammarion, em 1925). A tradução brasileira de Almir Ribeiro Guimarães publicada pela FEB também é antiga; a edição comercial atual é mantida pela FEB Editora."
+  observacao: "Obra original em domínio público desde 1996 no Brasil (70 anos após o desencarne de Flammarion, em 1925). A tradução brasileira publicada pela FEB também é antiga; a edição comercial atual é mantida pela FEB Editora."
 atualizado_em: 2026-05-13
 status: ativo
 ---
@@ -22,8 +22,8 @@ status: ativo
 - **Autor:** [[wiki/personalidades/camille-flammarion]] (1842–1925)
 - **Título original:** *Uranie*
 - **Primeira edição francesa:** Paris: Marpon & Flammarion, 1889
-- **Tradução brasileira:** Almir Ribeiro Guimarães, FEB (Federação Espírita Brasileira)
-- **Nível:** 3 — Complementar aprovado (autor consagrado, médium e amigo pessoal de Allan Kardec)
+- **Tradução brasileira:** FEB; tradutor não identificado na edição transcrita
+- **Nível:** pesquisa psíquica, sem autoridade doutrinária (autor consagrado, médium e amigo pessoal de Allan Kardec)
 - **Gênero:** romance filosófico-científico (ensaio em forma narrativa)
 - **Texto integral:** [[raw/autores/camille-flammarion/urania/urania]]
 
@@ -34,7 +34,7 @@ status: ativo
 Em [[wiki/personalidades/camille-flammarion]], esta página complementa o lado das **obras** do autor — até então a wiki tinha apenas a personalidade e suas participações na *Revista Espírita* (médium das *Estudos Uranográficos* em RE set/1862; resenha de 1863; artigo "O homem antes da história" em RE dez/1867).
 
 > [!note] Gênero romance-ensaio
-> *Urânia* mistura ficção narrativa e exposição doutrinária. As descrições detalhadas de mundos extraterrestres, em particular do planeta Marte, são especulação literária — não comunicações mediúnicas submetidas ao crivo plural característico do método kardecista. Kardec, ao publicar a comunicação espontânea "O planeta Vênus" em [[wiki/obras/revista-espirita-1862|RE ago/1862]], aplicou cláusula condicional explícita (*"essa comunicação sobre Vênus não tem os caracteres de autenticidade absoluta"*). Flammarion, no gênero ensaio-romance, dispensa esse crivo. A obra deve ser lida como **exercício imaginativo a serviço da divulgação doutrinária**, não como revelação experimental.
+> *Urânia* mistura ficção narrativa e exposição doutrinária. As descrições detalhadas de mundos extraterrestres, em particular do planeta Marte, são especulação literária — não comunicações mediúnicas submetidas ao crivo plural característico do método de Kardec. Kardec, ao publicar a comunicação espontânea "O planeta Vênus" em [[wiki/obras/revista-espirita-1862|RE ago/1862]], aplicou cláusula condicional explícita (*"essa comunicação sobre Vênus não tem os caracteres de autenticidade absoluta"*). Flammarion, no gênero ensaio-romance, dispensa esse crivo. A obra deve ser lida como **exercício imaginativo a serviço da divulgação doutrinária**, não como revelação experimental.
 
 ## Estrutura
 
@@ -64,7 +64,7 @@ O narrador (alter-ego de Flammarion) é aluno-calculador do Observatório de Par
 | V | A Aurora Boreal — Ascensão aerostática — Em pleno Céu — Catástrofe |
 | VI | O progresso eterno — Ciência magnética |
 
-Spero, amigo e secretário particular de Le Verrier, é apresentado como **Espírito eminente** dedicado à investigação dos limites entre matéria e espírito. Apaixona-se por Icleia, jovem norueguesa de família de astrônomos. Ambos morrem em queda de aeróstato durante observação de aurora boreal no lago Tyrifjorden — Icleia atira-se antes para salvar Spero, que se atira em seguida ao perceber-se preso à corda da válvula. Vinte anos depois, em sessão de hipnotismo em Nancy, um paciente revela que Spero e Icleia reencarnaram em Marte, com **trocas dos sexos**: *"Ele se tornou ela, a mulher. Ela é agora ele, o homem. E se amam ainda mais do que se amavam outrora"* (Parte II, cap. VI).
+Spero, amigo e secretário particular de Le Verrier, é apresentado como **Espírito eminente** dedicado à investigação dos limites entre matéria e espírito. Apaixona-se por Icleia, jovem norueguesa de família de astrônomos. Ambos morrem em queda de aeróstato durante observação de aurora boreal no lago Tyrifjorden — Icleia atira-se antes para salvar Spero, que tenta descer pela corda da válvula, não consegue e se atira em seguida. Mais de vinte anos depois, em sessão de hipnotismo em Nancy, um paciente revela que Spero e Icleia reencarnaram em Marte, com **trocas dos sexos**: *"Ele se tornou ela, a mulher. Ela é agora ele, o homem. E se amam ainda mais do que se amavam outrora"* (Parte II, cap. VI).
 
 ### Terceira Parte — *Céu e Terra* (caps. I–VI)
 
@@ -89,7 +89,7 @@ Ver [[wiki/conceitos/pluralidade-dos-mundos-habitados]].
 
 ### 2. Reencarnação em outros mundos (Parte II, cap. VI; Parte III, cap. III)
 
-A trajetória de Spero e Icleia — morte na Terra → erraticidade → reencarnação em Marte — encarna em forma narrativa o ensinamento de que o Espírito pode viver muitas vezes no mesmo globo ou passar a um mundo superior (LE, q. 173). A escolha de Marte como destino é coerente com a doutrina de que *"a vida terrestre não é o tipo da vida extraterrestre"* (testamento, aforismo 16) — alinhada com (LE, q. 188; q. 222).
+A trajetória de Spero e Icleia — morte na Terra → erraticidade → reencarnação em Marte — encarna em forma narrativa o ensinamento de que o Espírito pode viver muitas vezes no mesmo globo ou passar a um mundo superior (LE, q. 173). A escolha de Marte como destino é coerente com a doutrina de que *"a vida terrestre de modo algum o tipo da vida extraterrestre"* (testamento, aforismo 16) — alinhada com (LE, q. 56–58).
 
 ### 3. Almas sem sexo (Parte III, cap. III)
 
@@ -132,10 +132,10 @@ A síntese filosófica final é apresentada como manuscrito do amigo desencarnad
 ## Divergências com Kardec
 
 > [!warning] Diluição da dimensão religiosa do Espiritismo
-> Flammarion propõe (aforismo 19) que *"a Astronomia deve ser a base de toda a crença filosófica e religiosa"*, e na Parte I (cap. IV) afirma — pela boca de Urânia — que *"a filosofia astronômica será a religião dos espíritos superiores"*. Kardec define o Espiritismo simultaneamente como **ciência, filosofia e religião** ([[wiki/obras/genese|*A Gênese*]], cap. I; ESE, Introdução, item I), e a moral evangélica como núcleo permanente — não substituível por nenhuma ciência exterior. A ênfase astronômica de Flammarion não é substituição formal, mas há **deslocamento de centro de gravidade**: a moral aparece como subproduto da contemplação do Universo, não como mandato evangélico autônomo. Conformidade parcial é dada pelo próprio aforismo 21, que reafirma valor das qualidades morais lado a lado com as intelectuais.
+> Flammarion propõe (aforismo 19) que *"a Astronomia deve, pois, ser a base de toda a crença filosófica e religiosa"*, e na Parte I (cap. IV) afirma — pela boca de Urânia — que *"a filosofia astronômica será a religião dos espíritos superiores"*. Kardec define o Espiritismo como, "ao mesmo tempo, uma ciência de observação e uma doutrina filosófica", com consequências morais (OQE, Preâmbulo), e a moral evangélica como núcleo permanente — não substituível por nenhuma ciência exterior. A ênfase astronômica de Flammarion não é substituição formal, mas há **deslocamento de centro de gravidade**: a moral aparece como subproduto da contemplação do Universo, não como mandato evangélico autônomo. Conformidade parcial é dada pelo próprio aforismo 21, que reafirma valor das qualidades morais lado a lado com as intelectuais.
 
 > [!warning] Tom anti-bíblico em Parte III, cap. III
-> Na fala de Spero ao narrador desde Marte, Flammarion escreve: *"O menor animal, em Marte, é melhor, mais belo, mais meigo, mais inteligente e mais grandioso do que o deus dos exércitos de David, de Constantino, de Carlos Magno e de todos os assassinos coroados."* A formulação **identifica o Deus do Pentateuco/Evangelhos com seus desvios institucionais históricos** — uma confusão que Kardec evita cuidadosamente. Kardec separa Jesus dos abusos eclesiásticos (ESE, cap. I, itens 3–5) e mantém o Antigo Testamento dentro do quadro da revelação progressiva (Gênese, cap. I, item 9). A linha de Flammarion, lida com discernimento, fala contra a **instrumentalização política da religião** (Constantino, Carlos Magno) — mas o atalho retórico que mete "David" no mesmo conjunto desmerece a hierarquia primordial (ver [[wiki/sinteses/hierarquia-de-autoridade]]). Recomendação: leitor que aceita o testamento científico deve descartar essa identificação polêmica.
+> Na fala de Spero ao narrador desde Marte, Flammarion escreve: *"O menor animal, em Marte, é melhor, mais belo, mais meigo, mais inteligente e mais grandioso do que o deus dos exércitos de David, de Constantino, de Carlos Magno e de todos os assassinos coroados."* A formulação **identifica o Deus do Pentateuco/Evangelhos com seus desvios institucionais históricos** — uma confusão que Kardec evita cuidadosamente. Kardec separa o ensino moral do Cristo, "inatacável", das controvérsias dos cultos (ESE, Introdução, item I) e mantém o Antigo Testamento dentro do quadro da revelação progressiva (Gênese, cap. I, item 21). A linha de Flammarion, lida com discernimento, fala contra a **instrumentalização política da religião** (Constantino, Carlos Magno) — mas o atalho retórico que mete "David" no mesmo conjunto desmerece a hierarquia primordial (ver [[wiki/sinteses/hierarquia-de-autoridade]]). Recomendação: leitor que aceita o testamento científico deve descartar essa identificação polêmica.
 
 Nenhuma divergência é estrutural a ponto de justificar página própria em [[wiki/divergencias]] — ambas são pontuais de tom e ênfase, não doutrinárias no sentido forte.
 
@@ -159,7 +159,7 @@ Personagens **históricos tangenciais** (não geram página): Urbain Le Verrier 
 ## Como ler
 
 - **Para palestras kardecistas**: aproveitar a Parte I (caps. II–IV) como narrativa de divulgação da pluralidade dos mundos — texto ainda eficaz para abrir o tema da diversidade da Criação a um público leigo, com o lirismo do séc. XIX que prepara o ouvinte para o argumento espírita.
-- **Para estudo doutrinário**: ler o testamento científico (Parte III, cap. VI) lado a lado com [[wiki/obras/livro-dos-espiritos|LE]] q. 55–58 e ESE cap. III. Os 25 aforismos são uma síntese kardecista personalizada por Flammarion.
+- **Para estudo doutrinário**: ler o testamento científico (Parte III, cap. VI) lado a lado com [[wiki/obras/livro-dos-espiritos|LE]] q. 55–58 e ESE cap. III. Os 25 aforismos são uma síntese pessoal de Flammarion, próxima de Kardec.
 - **Para apresentação ao estudante iniciante**: a obra é mais acessível que [[wiki/obras/depois-da-morte|*Depois da Morte*]] de [[wiki/personalidades/leon-denis|Léon Denis]], embora doutrinariamente menos sistemática. Funciona como porta de entrada literária.
 - **Cuidado com**: as duas divergências flaggadas acima, e a tendência de Flammarion a apresentar especulações marcianas (asas, museu telefotográfico, comunicação por sinais geométricos) como se fossem dados — são metáfora literária a serviço da tese, não revelação verificada.
 
@@ -175,7 +175,7 @@ Personagens **históricos tangenciais** (não geram página): Urbain Le Verrier 
 
 ## Fontes
 
-- Flammarion, Camille. *Urânia* (*Uranie*, Paris: Marpon & Flammarion, 1889). Trad. Almir Ribeiro Guimarães. Rio de Janeiro: FEB. Edição: [[raw/autores/camille-flammarion/urania/urania]].
+- Flammarion, Camille. *Urânia* (*Uranie*, Paris: Marpon & Flammarion, 1889). Tradução brasileira. Rio de Janeiro: FEB. Edição: [[raw/autores/camille-flammarion/urania/urania]].
 - Kardec, Allan. *O Livro dos Espíritos*, q. 55–58, q. 173, q. 188, q. 200–202, q. 222, q. 776–800. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. III. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, caps. XIII–XV. Trad. Guillon Ribeiro. FEB.

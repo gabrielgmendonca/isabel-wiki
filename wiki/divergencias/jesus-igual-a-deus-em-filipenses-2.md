@@ -19,9 +19,9 @@ Quatro pontos que a tradição absolutizou:
 1. **"Sendo em forma de Deus"** (gr. *en morphē Theou hyparchōn*, 2:6) — leitura literalista: pré-existência divina ontológica.
 2. **"Não teve por usurpação ser igual a Deus"** (gr. *ouch harpagmon hēgēsato to einai isa Theō*, 2:6) — leitura literalista: igualdade com Deus como condição natural, não usurpada.
 3. **"Lhe deu um nome que é sobre todo o nome [...] toda a língua confesse que Jesus Cristo é o Senhor"** (2:9, 11) — gr. *Kyrios* traduz YHWH na Septuaginta; a confissão "Jesus é Senhor" foi lida como aplicação a Cristo do nome divino.
-4. **"Ao nome de Jesus se dobre todo o joelho"** (2:10) — eco direto de Is 45:23 ("a mim se dobrará todo o joelho"), que no profeta é dirigido a YHWH; aplicado a Jesus em Fp 2:10.
+4. **"Ao nome de Jesus se dobre todo o joelho"** (2:10) — eco direto de Is 45:23 (a "mim se dobrará todo o joelho"), que no profeta é dirigido a YHWH; aplicado a Jesus em Fp 2:10.
 
-A combinação dos quatro elementos sustentou a cristologia do Concílio de Niceia (325) — Cristo "consubstancial ao Pai" (gr. *homoousios tō Patri*) — e do Concílio de Calcedônia (451) — "perfeito em divindade e perfeito em humanidade [...] consubstancial ao Pai segundo a divindade [...] sem confusão, sem mudança, sem divisão, sem separação". A teologia luterana e calvinista da Reforma manteve esse núcleo; a teologia da kenose dos sécs. XIX–XX (Thomasius, Forsyth) intensificou o motivo, postulando que o Filho **abriu mão temporariamente** de atributos como onisciência e onipotência durante a encarnação, sem deixar de ser Deus em essência.
+A combinação dos quatro elementos sustentou a cristologia do Concílio de Niceia (325) — Cristo "consubstancial ao Pai" (gr. *homoousios tō Patri*) — e do Concílio de Calcedônia (451) — em tradução livre: "perfeito em divindade e perfeito em humanidade [...] consubstancial ao Pai segundo a divindade [...] sem confusão, sem mudança, sem divisão, sem separação". A teologia luterana e calvinista da Reforma manteve esse núcleo; a teologia da kenose dos sécs. XIX–XX (Thomasius, Forsyth) intensificou o motivo, postulando que o Filho **abriu mão temporariamente** de atributos como onisciência e onipotência durante a encarnação, sem deixar de ser Deus em essência.
 
 ## Posição de Kardec
 
@@ -29,17 +29,17 @@ O Espiritismo recusa frontalmente a leitura calcedoniana. Jesus é **Espírito p
 
 ### 1. Jesus como tipo, não como Deus
 
-> "Qual o tipo mais perfeito que Deus tem oferecido ao homem, para lhe servir de guia e modelo? — Jesus." (LE, q. 625)
+> "Qual o tipo mais perfeito que Deus já ofereceu ao homem para lhe servir de guia e modelo? — Jesus." (LE, q. 625)
 >
-> "Para o homem, Jesus constitui o tipo da perfeição moral a que a Humanidade pode aspirar na Terra. Deus no-lo oferece como o mais perfeito modelo, e a doutrina que ensinou é a expressão mais pura da sua lei. **Podemos até dizer que era um Deus pelas suas virtudes, mas não o Deus por excelência**, conforme o consideram alguns que admitem nele uma divindade igual à do Pai." (LE q. 625, comentário)
+Para o homem, Jesus constitui o tipo da perfeição moral a que a Humanidade pode aspirar na Terra. Deus no-lo oferece como o mais perfeito modelo, e a doutrina que ensinou é a expressão mais pura da sua lei. **Podemos até dizer que era um Deus pelas suas virtudes, mas não o Deus por excelência**, conforme o consideram alguns que admitem nele uma divindade igual à do Pai. (LE q. 625, comentário)
 
 A formulação de Kardec é precisa: pode-se chamar Jesus de "Deus" em sentido **moral** (tipo da perfeição), mas não em sentido **ontológico** (consubstancialidade). A distinção é decisiva.
 
 ### 2. Jesus subordina-se ao Pai
 
-Em OPE, "Estudo sobre a natureza do Cristo", §III, Kardec compila as **palavras do próprio Jesus** que afirmam subordinação:
+Em OPE, "Estudo sobre a natureza do Cristo", §III, §IV e §VIII, Kardec compila as **palavras do próprio Jesus** que afirmam subordinação. Entre as que vão no mesmo sentido:
 
-- "Não tenho falado por mim mesmo; aquele que me enviou foi quem me prescreveu o que tenho de dizer" (Jo 12:49).
+- "Não tenho falado por mim mesmo; aquele que me enviou foi quem me prescreveu, por seu mandamento, o que tenho de dizer" (Jo 12:49).
 - "A doutrina que prego não é minha, mas daquele que me enviou" (Jo 7:16).
 - "Meu Pai é maior do que eu" (Jo 14:28).
 - "A ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue **claramente** entre "único Deus verdadeiro" (o Pai) e si mesmo ("Jesus Cristo, a quem enviaste").
@@ -49,7 +49,7 @@ Aplicado a Fp 2:11 ("Jesus Cristo é o Senhor, **para glória de Deus Pai**"), a
 
 ### 3. Os apóstolos tratam Jesus como enviado, não como Deus
 
-OPE §VI compila as referências apostólicas:
+OPE §VI compila referências apostólicas (as de Rm 5:15 e 1 Co 15:28; a de 1 Tm 2:5 é acréscimo nosso):
 
 - Paulo o chama "**um só homem**, que é Jesus Cristo" (Rm 5:15).
 - "O Filho estará, ele mesmo, submetido àquele que lhe terá submetido todas as coisas, a fim de que Deus seja tudo em todos" (1 Co 15:28) — texto definitivo: o Filho **será submetido** ao Pai no fim. Não há consubstancialidade aqui; há **subordinação escatológica**.
@@ -61,25 +61,25 @@ A conclusão de Kardec: "**A ideia exclusiva que ressalta desses textos é a da 
 
 OPE §IX trata especificamente do título "Filho de Deus":
 
-> "Jesus é 'Filho bem-amado de Deus' por ter alcançado a perfeição; chama-se 'Filho único' não por ser o único perfeito, mas por ser o único predestinado àquela missão na Terra. A qualificação 'Filho do homem', usada com insistência por Jesus, lembra que ele pertence à Humanidade." (OPE §IX, paráfrase)
+Jesus é 'Filho bem-amado de Deus' por ter alcançado a perfeição; chama-se 'Filho único' não por ser o único perfeito, mas por ser o único predestinado àquela missão na Terra. A qualificação 'Filho do homem', usada com insistência por Jesus, lembra que ele pertence à Humanidade. (OPE §IX, paráfrase)
 
-O próprio Jesus, em Jo 10:34–36, cita o Salmo 82 ("Eu disse: Sois deuses, e filhos do Altíssimo, todos vós") para mostrar que a **filiação divina é questão de grau**, não de natureza exclusiva. Após a ressurreição, declara: "Eu subo para meu Pai e vosso Pai, meu Deus e vosso Deus" (Jo 20:17). A filiação divina é **compartilhada**.
+O próprio Jesus, em Jo 10:34–36, cita o Salmo 82 ("Eu disse: Vós Sois deuses, e todos vós filhos do Altíssimo", todos vós) para mostrar que a **filiação divina é questão de grau**, não de natureza exclusiva. Após a ressurreição, declara: "Eu subo para meu Pai e vosso Pai, meu Deus e vosso Deus" (Jo 20:17). A filiação divina é **compartilhada**.
 
 ### 5. O dogma da divindade é construção histórica, não revelação
 
-> "O dogma da divindade [de Jesus] surgiu gradualmente; foi adotado no Concílio de Niceia (séc. IV) sob pressão política de Constantino. Semelhante dogma resultou, pois, de decisão dos homens e não de uma revelação divina." (OPE §VIII, paráfrase)
+O dogma da divindade [de Jesus] surgiu gradualmente; foi adotado no Concílio de Niceia (séc. IV) sob pressão política de Constantino. Semelhante dogma resultou, pois, de decisão dos homens e não de uma revelação divina. (OPE §VIII, paráfrase)
 
-A historiografia moderna confirma: a fórmula homoousios não está no NT, foi cunhada por bispos do séc. IV em meio a controvérsias arianas, e impôs-se por maioria conciliar com forte intervenção imperial. A divindade essencial de Cristo não é dado escritural — é construção dogmática posterior.
+A historiografia moderna confirma: a fórmula homoousios não está no NT, foi adotada como fórmula de fé por bispos do séc. IV em meio a controvérsias arianas, e impôs-se por maioria conciliar com forte intervenção imperial. A divindade essencial de Cristo não é dado escritural — é construção dogmática posterior.
 
 ### 6. Os "milagres" não provam divindade
 
-> "Os milagres não provam a divindade. São fenômenos naturais explicáveis pelo magnetismo, fluidos e faculdades psíquicas — presentes em muitos indivíduos, inclusive 'heréticos e idólatras'. A própria Igreja, ao atribuir milagres ao demônio, retira deles o caráter exclusivamente divino." (OPE §II, paráfrase)
+Os milagres não provam a divindade. São fenômenos naturais explicáveis pelo magnetismo, fluidos e faculdades psíquicas — presentes em muitos indivíduos, inclusive 'heréticos e idólatras'. A própria Igreja, ao atribuir milagres ao demônio, retira deles o caráter exclusivamente divino. (OPE §II, paráfrase)
 
 [[wiki/obras/genese|*A Gênese*]] cap. XV ("Os milagres do Evangelho") sistematiza: as curas, possessos, transfiguração e desaparecimento do corpo são **fenômenos fluídicos**, atribuíveis à elevadíssima ordem espiritual de Jesus, mas **explicáveis por leis naturais**, não por suspensão miraculosa delas. A "superioridade da natureza de Jesus" (cap. XV) é **superioridade de Espírito**, não consubstancialidade ontológica com Deus.
 
 ### 7. Jesus governador espiritual da Terra (Emmanuel)
 
-[[wiki/personalidades/emmanuel|Emmanuel]], em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]], situa Jesus como **membro da "Comunidade de Espíritos Puros e Eleitos"** que dirigiu a formação da Terra desde a separação da nebulosa solar (cap. 1) e que, na encarnação palestinense, atuou como o "Sublime Missionário" (caps. 10–12). É leitura coerente com Kardec: Jesus é **Espírito puro de ordem altíssima**, governador planetário, mas **não** o Deus único e absoluto. A Comunidade dos Puros e Eleitos é coletivo de Espíritos do alto; Jesus é seu membro privilegiado para a Terra, não terceira pessoa de Trindade ontológica.
+[[wiki/personalidades/emmanuel|Emmanuel]], em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]], situa Jesus como **membro da "Comunidade de Espíritos Puros e Eleitos"** que dirigiu a formação da Terra desde a separação da nebulosa solar (cap. 1) e que, na encarnação palestinense, trouxe a "lição salvadora" iniciada na manjedoura (cap. 12). É leitura coerente com Kardec: Jesus é **Espírito puro de ordem altíssima**, governador planetário, mas **não** o Deus único e absoluto. A Comunidade dos Puros e Eleitos é coletivo de Espíritos do alto; Jesus é seu membro privilegiado para a Terra, não terceira pessoa de Trindade ontológica.
 
 ## Análise
 
@@ -92,13 +92,13 @@ A frase-chave "**não teve por usurpação ser igual a Deus**" (gr. *ouch harpag
 - **Leitura A (tradicional / calcedoniana):** Cristo, sendo igual a Deus por natureza, **não considerou usurpação aferrar-se a essa igualdade** — mas voluntariamente abriu mão. Pressupõe igualdade prévia.
 - **Leitura B (alternativa / espírita-compatível):** Cristo, embora em "forma de Deus" (status superior), **não considerou ser-igual-a-Deus algo a se agarrar como saque** (gr. *harpagmos*, "rapina", "presa") — não pretendeu reivindicar igualdade ontológica. Pressupõe **distância ontológica**, recusada pelo próprio Cristo.
 
-A exegese histórico-crítica moderna (J. D. G. Dunn, N. T. Wright) tem reconhecido que B é gramatical e contextualmente plausível — possivelmente até **preferível**. Lida em B, a passagem **não afirma** consubstancialidade; afirma **humildade voluntária** de Espírito superior que recusa pretender o que não lhe cabe. É exatamente a leitura espírita.
+A exegese histórico-crítica moderna não é unânime: J. D. G. Dunn, por exemplo, lê o hino sem pressupor a igualdade prévia; N. T. Wright a pressupõe. B é, portanto, leitura defendida, mas discutida. Lida em B, a passagem **não afirma** consubstancialidade; afirma **humildade voluntária** de Espírito superior que recusa pretender o que não lhe cabe. É exatamente a leitura espírita.
 
-A "forma de Deus" (gr. *morphē Theou*) é também ambígua: pode significar "natureza divina" (Calcedônia) ou "aparência/condição superior, gloriosa" (sem implicação ontológica forte). Lida em segundo sentido, descreve Espírito puro de ordem elevadíssima — coerente com LE q. 625 e Gênese cap. XV.
+A "forma de Deus" (gr. *morphē Theou*) é também ambígua: pode significar "natureza divina" (Calcedônia) ou aparência, condição superior e gloriosa (sem implicação ontológica forte). Lida em segundo sentido, descreve Espírito puro de ordem elevadíssima — coerente com LE q. 625 e Gênese cap. XV.
 
 ### 2. A aclamação "Kyrios" não exige divindade ontológica
 
-"Toda língua confesse que Jesus Cristo é **Kyrios**" (2:11) é eco do credo cristão primitivo *Kyrios Iēsous* (cf. Rm 10:9; 1 Co 12:3). O termo *Kyrios* tem três usos no grego do I século:
+Toda "língua confesse que Jesus Cristo é" **Kyrios** (2:11) é eco do credo cristão primitivo *Kyrios Iēsous* (cf. Rm 10:9; 1 Co 12:3). O termo *Kyrios* tem três usos no grego do I século:
 
 - **(a)** Tradução da Septuaginta para YHWH — uso teológico forte.
 - **(b)** Título imperial — Augusto, Nero também eram chamados *Kyrios*.
@@ -113,10 +113,10 @@ Se a leitura calcedoniana for sustentada, a divergência é **frontal**:
 | Calcedônia (leitura literalista de Fp 2:5–11) | Kardec |
 |---|---|
 | Cristo é Deus em essência, consubstancial ao Pai | Jesus é Espírito puro, **tipo** da perfeição moral (LE q. 625) |
-| Trindade ontológica: Pai, Filho, Espírito Santo são uma única substância em três pessoas | **Não há Trindade ontológica** (OPE §VIII); Espírito Santo é todos os Espíritos do Senhor (Gênese cap. XVII) |
+| Trindade ontológica: Pai, Filho, Espírito Santo são uma única substância em três pessoas | **Não há Trindade ontológica (OPE §VIII); o Espírito Santo, no Pentecostes, inspira os apóstolos e desenvolve neles aptidões mediúnicas (Gênese cap. XVII, item 42)** |
 | Encarnação é Deus se fazendo homem | Encarnação é Espírito puro aceitando missão na Terra |
 | Adoração devida a Cristo como Deus | Reconhecimento, gratidão, imitação devidas a Jesus como modelo (LE q. 625); **adoração reservada a Deus** (LE q. 649–657 — Lei de Adoração) |
-| Salvação por união ontológica entre Deus e humanidade em Cristo | Salvação por progresso moral universal (LE q. 115; q. 1009–1012) — todos chegam à perfeição |
+| Salvação por união ontológica entre Deus e humanidade em Cristo | Salvação por progresso moral universal (LE q. 115; q. 116) — todos chegam à perfeição |
 | "Esvaziamento" como suspensão temporária de atributos divinos | "Esvaziamento" como **humildade voluntária** de Espírito superior em missão |
 
 A leitura espírita preserva o **núcleo ético-pedagógico** do hino (humildade voluntária, serviço, modelo de descenso pelo bem) e **dissolve** a metafísica trinitária. O ganho é duplo: (a) coerência com a estrita unidade de Deus afirmada pelo monoteísmo de Jesus e dos apóstolos; (b) abertura à possibilidade de **outros Espíritos** missionários da humanidade, sem rebaixar Jesus do ápice da escala terrena.
@@ -125,15 +125,15 @@ A leitura espírita preserva o **núcleo ético-pedagógico** do hino (humildade
 
 A mesma cristologia "alta" reaparece em:
 
-- **Cl 1:15–20** — "imagem do Deus invisível, o primogênito de toda a criação [...] todas as coisas foram criadas por ele e para ele [...] nele subsistem". Hino possivelmente parente de Fp 2:5–11. Leitura espírita análoga: descreve a posição de Espírito puro **de ordem altíssima**, agente da formação planetária (cf. Emmanuel, *A Caminho da Luz*), não consubstancialidade ontológica.
+- **Cl 1:15–20** — imagem do Deus invisível, o primogênito de toda a criação [...] todas as coisas foram criadas por ele e para ele [...] nele subsistem. Hino possivelmente parente de Fp 2:5–11. Leitura espírita análoga: descreve a posição de Espírito puro **de ordem altíssima**, agente da formação planetária (cf. Emmanuel, *A Caminho da Luz*), não consubstancialidade ontológica.
 - **Hb 1:1–4** — "resplendor da sua glória, e a expressa imagem da sua pessoa". Hebreus é texto de autoria paulina **discutida** ([[wiki/personalidades/paulo-de-tarso]]) — e não há registro explícito da divindade essencial; o vocabulário é de **representação** ("imagem", "resplendor"), compatível com leitura espírita.
-- **Tt 2:13** — "do grande Deus e nosso Salvador Jesus Cristo" — frase ambígua (a "grande Deus" pode ser o Pai, "nosso Salvador" o Filho — leitura granville-sharpiana ou não). Não decisiva.
+- **Tt 2:13** — "do grande Deus e nosso Senhor Jesus Cristo" — frase ambígua (a "grande Deus" pode ser o Pai, "nosso Salvador" o Filho — leitura granville-sharpiana ou não). Não decisiva.
 
 A Epístola aos Filipenses concentra a passagem **mais forte** sobre o tema. As demais reverberam com graus menores de força.
 
 ## Status
 
-**Aberta.** A divergência é **estrutural** contra a leitura calcedoniana absoluta; **modulada** se a leitura paulina for histórico-crítica (Dunn, Wright — leitura B de *harpagmon*). Em todos os casos, Kardec prevalece: Jesus como **tipo da perfeição moral** e **modelo** (LE q. 625), Espírito puro de ordem altíssima (Gênese cap. XV), enviado e subordinado ao Pai (OPE, "Estudo sobre a natureza do Cristo", 9 seções) — não Deus em essência nem segunda pessoa de Trindade ontológica.
+**Aberta.** A divergência é **estrutural** contra a leitura calcedoniana absoluta; **modulada** se a leitura paulina for histórico-crítica (Dunn — leitura B de *harpagmon*). Em todos os casos, Kardec prevalece: Jesus como **tipo da perfeição moral** e **modelo** (LE q. 625), Espírito puro de ordem altíssima (Gênese cap. XV), enviado e subordinado ao Pai (OPE, "Estudo sobre a natureza do Cristo", 9 seções) — não Deus em essência nem segunda pessoa de Trindade ontológica.
 
 A leitura espírita preserva integralmente o **eixo ético** do hino (humildade voluntária, serviço, descenso pelo bem) e dissolve a metafísica trinitária. Ver [[wiki/conceitos/kenose-de-cristo]] para tratamento conceitual completo.
 
@@ -143,7 +143,7 @@ A leitura espírita preserva integralmente o **eixo ético** do hino (humildade 
 - [[wiki/obras/obras-postumas]] — "Estudo sobre a natureza do Cristo" (9 seções)
 - [[wiki/obras/genese]] — cap. XV (superioridade da natureza de Jesus)
 - [[wiki/obras/livro-dos-espiritos]] — q. 625 (Jesus como tipo mais perfeito)
-- [[wiki/obras/a-caminho-da-luz]] — Jesus como Sublime Missionário e governador espiritual da Terra
+- [[wiki/obras/a-caminho-da-luz]] — Jesus como Sublime Emissário e governador espiritual da Terra
 - [[wiki/personalidades/jesus]] — análise sistemática da natureza
 - [[wiki/personalidades/paulo-de-tarso]]
 - [[wiki/personalidades/emmanuel]]
@@ -158,4 +158,4 @@ A leitura espírita preserva integralmente o **eixo ético** do hino (humildade 
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 625. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *Obras Póstumas*. "Estudo sobre a natureza do Cristo" (9 seções: I — Posição da questão; II — Os milagres; III — As palavras de Jesus; IV — A qualidade de Messias; V — A natureza do Verbo; VI — A opinião dos apóstolos; VII — As predições dos profetas; VIII — Como surgiu o dogma da divindade; IX — Sentido de "Filho de Deus"). Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *A Gênese*. Cap. XV ("Os milagres do Evangelho — Superioridade da natureza de Jesus"); cap. XVII (Anunciação do Consolador). Trad. Guillon Ribeiro. FEB.
-- XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. Esp. caps. 1–3, 10–12 (Jesus como Sublime Missionário e governador espiritual da Terra).
+- XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. Esp. caps. 1–3 e 12 (Jesus na direção da Terra e em sua vinda).

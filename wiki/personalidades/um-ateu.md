@@ -8,21 +8,21 @@ status: ativo
 
 # Um ateu
 
-## Identificacao
+## Identificação
 
-Sr. J.-B. D..., homem instruido, materialista convicto, que nao acreditava em Deus nem na alma. Suicidou-se por afogamento, movido pelo tedio de uma vida sem esperanca. Evocado na Sociedade de Paris dois anos apos a morte, a pedido de um parente. Seu irmao, que professava as mesmas ideias mas nao se suicidou, tambem foi evocado na mesma sessao.
+Sr. J.-B. D..., homem instruído, materialista convicto, que não acreditava em Deus nem na alma. Suicidou-se por afogamento, movido pelo tédio de uma vida sem esperança. Evocado na Sociedade de Paris dois anos após a morte, a pedido de um parente. Seu irmão, que professava as mesmas ideias mas não se suicidou, também foi evocado na mesma sessão.
 
-## Situacao no mundo espiritual
+## Situação no mundo espiritual
 
-Escreve com extrema dificuldade — letra grande, irregular, convulsiva. Demonstrou colera inicial, quebrando o lapis e rasgando o papel. Declara-se "condenado" e sofre por ser obrigado a crer em tudo que negava: "Minha alma esta como num braseiro; e atormentada horrivelmente" (C&I, 2a parte, cap. V, "Um ateu", q. 7). Evita o irmao por vergonha e pela dor compartilhada: "Exilamo-nos na desgraca; reunimo-nos na felicidade!" (C&I, 2a parte, cap. V, "Um ateu", q. 12).
+Escreve com extrema dificuldade — letra grande, irregular, convulsiva. Demonstrou cólera inicial, quebrando o lápis e rasgando o papel. Declara-se "condenado" e sofre por ser obrigado a crer em tudo que negava: "Minha alma está como num braseiro; é atormentada horrivelmente" (C&I, 2ª parte, cap. V, "Um ateu", q. 7). Evita o irmão por vergonha e pela dor compartilhada: "Exilamo-nos na desgraça; ah, reunimo-nos na felicidade!" (C&I, 2ª parte, cap. V, "Um ateu", q. 12).
 
-## Licoes principais
+## Lições principais
 
-1. **Materialismo como prova** — Revelou que numa existencia anterior fora malvado, e seu Espirito foi "condenado a sofrer os tormentos da duvida" durante a vida seguinte, culminando no suicidio (C&I, 2a parte, cap. V, "Um ateu", q. 8).
-2. **Humilhacao do orgulho** — O irmao descreveu o tormento de quem se persuadiu, por toda uma existencia, de que nada existe alem de si, e se ve subitamente diante da "deslumbrante verdade". O orgulho envolve o Espirito "como uma roupa fatal" da qual leva muito tempo para se libertar (C&I, 2a parte, cap. V, "Um ateu", q. 20).
-3. **Esperanca pelo Espiritismo** — Kardec observa que com o Espiritismo "o futuro se desenrola e a esperanca se legitima", tornando o suicidio sem objeto (C&I, 2a parte, cap. V, "Um ateu", Observacao apos q. 5).
+1. **Materialismo como prova** — Revelou que numa existência anterior fora malvado, e seu Espírito foi "condenado a sofrer os tormentos da dúvida" durante a vida seguinte, culminando no suicídio (C&I, 2ª parte, cap. V, "Um ateu", q. 8).
+2. **Humilhação do orgulho** — O irmão descreveu o tormento de quem se persuadiu, por toda uma existência, de que nada existe além de si, e se vê subitamente diante da "deslumbrante verdade". O orgulho envolve o Espírito como uma roupa fatal da qual leva muito tempo para se libertar (C&I, 2ª parte, cap. V, "Um ateu", q. 20).
+3. **Esperança pelo Espiritismo** — Kardec observa que com o Espiritismo "o futuro se desenrola e a esperança se legitima", tornando o suicídio sem objeto (C&I, 2ª parte, cap. V, "Um ateu", Observação após q. 5).
 
-## Paginas relacionadas
+## Páginas relacionadas
 
 - [[wiki/obras/ceu-e-inferno]]
 - [[wiki/conceitos/suicidio]]
@@ -31,4 +31,4 @@ Escreve com extrema dificuldade — letra grande, irregular, convulsiva. Demonst
 
 ## Fontes
 
-- Kardec, Allan. *O Ceu e o Inferno*. 2a parte, cap. V, "Um ateu". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V, "Um ateu". Trad. Maria Leonor Loureiro. IPEAK.

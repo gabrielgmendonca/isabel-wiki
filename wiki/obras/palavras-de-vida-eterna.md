@@ -6,7 +6,7 @@ direitos:
   detentor: FEB
   url_aquisicao: https://www.febeditora.com.br/palavras-de-vida-eterna--brochura-
   ano_dp_estimado: 2073
-url: https://bibliadocaminho.com/ocaminho/TX/Pve/PvePref.htm
+url: https://bibliadocaminho.com/ocaminho/TX/Pve/PvePref.html
 atualizado_em: 2026-05-05
 status: ativo
 ---
@@ -17,19 +17,19 @@ status: ativo
 
 - **Autor espiritual:** Emmanuel
 - **Médium:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier)
-- **Primeira edição:** 1964 (proêmio datado de Uberaba, 14/09/1964)
-- **Editora:** FEB
+- **Primeira edição:** 1965 (proêmio datado de Uberaba, 14/09/1964)
+- **Editora:** CEC (Comunhão Espírita Cristã, Uberaba) na primeira edição
 - **Gênero:** coletânea evangélica em forma de epígrafe + comentário pastoral
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pve/PvePref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pve/PvePref.html)
 
 ## Estrutura
 
-**180 capítulos curtos numerados** (1–3 parágrafos cada), precedidos do proêmio "Ante o Divino Mestre" (Uberaba, 14/09/1964). Cada capítulo segue a forma do Pentateuco de Kardec (versículo + comentário): epígrafe extraída majoritariamente do Evangelho ou de uma epístola — com **forte primazia paulina** (Romanos, 1–2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1–2 Tessalonicenses, 1–2 Timóteo, Tito, Hebreus) — seguida de meditação aplicada ao cotidiano do discípulo.
+**180 capítulos curtos numerados** (cerca de 250 palavras cada), precedidos do proêmio "Ante o Divino Mestre" (Uberaba, 14/09/1964). Cada capítulo segue forma próxima à do ESE (versículo + comentário): epígrafe extraída majoritariamente do Evangelho ou de uma epístola — com **forte primazia paulina** (Romanos, 1–2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1–2 Tessalonicenses, 1–2 Timóteo, Tito, Hebreus) — seguida de meditação aplicada ao cotidiano do discípulo.
 
-O título vem de João 6.68, na resposta de Pedro a Jesus diante da deserção da multidão de Cafarnaum: *"Senhor, a quem iremos? Tu tens as palavras de vida eterna."* O proêmio, datado e explicitamente kardecista, invoca o Pentecostes (Atos 2.4 e 2.6) e declara: *"Estamos agrupados nestas páginas (…) procurando o sentido de teus ensinamentos com as chaves da Doutrina Espírita, que nos legaste pelas mãos de Allan Kardec."* Não há subdivisão temática explícita — os 180 capítulos avançam por associação livre, mas a leitura cumulativa faz emergir seis eixos doutrinários recorrentes.
+O título vem de João 6.68, na resposta de Pedro a Jesus diante da deserção da multidão de Cafarnaum: *"Senhor, para quem iremos? Tu tens as palavras de vida eterna."* O proêmio, datado e explicitamente kardecista, invoca o Pentecostes (Atos 2.4 e 2.6) e declara: *"Estamos agrupados nestas páginas (…) procurando o sentido de teus ensinamentos com as chaves da Doutrina Espírita, que nos legaste pelas mãos de Allan Kardec."* Não há subdivisão temática explícita — os 180 capítulos avançam por associação livre, mas a leitura cumulativa faz emergir seis eixos doutrinários recorrentes.
 
-Posição na bibliografia de Emmanuel/Chico: continuação madura do gênero das coletâneas evangélicas inaugurado em [[wiki/obras/caminho-verdade-e-vida]] (1948) e desdobrado em [[wiki/obras/pao-nosso]] (1950), [[wiki/obras/vinha-de-luz]] (1952) e [[wiki/obras/fonte-viva]] (1956). *Palavras de Vida Eterna* aparece **dezesseis anos após** o ciclo evangélico inicial e duas décadas depois de [[wiki/obras/o-consolador]] (1940), em registro pastoral já decantado pela longa convivência do par mediúnico com o gênero.
+Posição na bibliografia de Emmanuel/Chico: continuação madura do gênero das coletâneas evangélicas inaugurado em [[wiki/obras/caminho-verdade-e-vida]] (1949) e desdobrado em [[wiki/obras/pao-nosso]] (1950), [[wiki/obras/vinha-de-luz]] (1952) e [[wiki/obras/fonte-viva]] (1956). *Palavras de Vida Eterna* aparece **dezesseis anos após** a primeira coletânea do gênero, *Caminho, Verdade e Vida* (1949), e mais de duas décadas depois de [[wiki/obras/o-consolador]] (1941), em registro pastoral já decantado pela longa convivência do par mediúnico com o gênero.
 
 ## Resumo por eixos
 
@@ -47,11 +47,11 @@ Eixo central da pastoral cristã da obra: caps. 30 ("Para vencer o mal", sobre R
 
 > "O aviso evangélico (…) não nos pede rebelião e gritaria. Não nos aconselha azedume e discussão. A palavra da Boa Nova solicita-nos simplesmente a nossa transformação. Não nos cabe, a pretexto de seguir o Mestre, sair de azorrague em punho." (cap. 31)
 
-O cap. 178 introduz uma distinção pastoral importante: **harmonia com o adversário não dispensa "dar conta da mordomia" diante do delinquente** — Emmanuel cruza Mt 5.25 (*"reconcilia-te depressa com o teu adversário"*) com Lc 16.2 (*"dá conta da tua mordomia"*), recusando que humildade vire indiferença ante a destruição em curso. Articula-se com [[wiki/conceitos/bem-aventuranca-dos-misericordiosos]] e com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XII]] (*"Amai os vossos inimigos"*).
+O cap. 178 introduz uma distinção pastoral importante: **harmonia com o adversário não dispensa dar conta da mordomia diante do delinquente** — Emmanuel cruza Mt 5.25 (*"reconcilia-te depressa com o teu adversário"*) com Lc 16.2 (*"dá conta da tua mordomia"*), recusando que humildade vire indiferença ante a destruição em curso. Articula-se com [[wiki/conceitos/bem-aventuranca-dos-misericordiosos]] e com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XII]] (*"Amai os vossos inimigos"*).
 
 ### 3. Vigilância no verbo
 
-Caps. 62 ("No campo do verbo", sobre Tt 2.1), 80/109 ("Bendigamos", sobre 1Pd 3.10 — *"refreie a sua língua contra o mal"*), 87 ("Alimento verbal", sobre Tg 3.17), 65 ("Defesa", sobre Mc 13.11). Tese: a maior parte do bem e do mal humanos transita pela palavra; refrear a língua é prática moral central.
+Caps. 62 ("No campo do verbo", sobre Tt 2.1), 80 ("Bendigamos") e 109 ("Na esfera da língua"), sobre 1Pd 3.10 (*"refreie a sua língua contra o mal"*), 87 ("Alimento verbal", sobre Tg 3.17), 65 ("Defesa", sobre Mc 13.11). Tese: a maior parte do bem e do mal humanos transita pela palavra; refrear a língua é prática moral central.
 
 > "Não olvides (…) que de sentimento a sentimento chegamos à ideia. De ideia em ideia, alcançamos a palavra. De frase a frase, atingimos a ação. E de ato em ato, acendemos a luz ou estendemos a treva dentro de nós." (cap. 62)
 
@@ -86,7 +86,7 @@ Ressoa diretamente o cap. 10 de [[wiki/obras/caminho-verdade-e-vida]] (Pentecost
 Além dos seis eixos acima, recorrências menores:
 
 - **Discernimento amoroso ao julgar** — caps. 35 ("Observemos amando", sobre Mt 7.3) e 179 ("Discernir e corrigir", sobre Mt 7.2). O olhar do Cristo sobre Madalena, Zaqueu, Pedro e Saulo é tomado como norma do julgamento fraterno: *"de modo geral, descobrimos nos outros somente aquilo que somos"*.
-- **Liberdade contra falsos sistemas** — cap. 58 ("Em honra da liberdade", sobre Cl 2.8). Paralelo direto da postura de Kardec do **livre exame** (1Ts 5.21) frente aos *"sofistas da Religião, falsários da Filosofia, paranoicos da Ciência"*.
+- **Liberdade contra falsos sistemas** — cap. 58 ("Em honra da liberdade", sobre Cl 2.8). Paralelo direto da postura de Kardec do **livre exame** (1Ts 5.21) frente aos *"sofistas da Religião, pelos falsários da Filosofia, pelos paranoicos da Ciência"*.
 - **Gratidão ante o sofrimento** — caps. 113 ("Agradeçamos sempre", sobre Ef 5.20), 117 ("Espera por Deus"). A provação relida como economia divina, sem masoquismo nem resignação inerte.
 - **Imitatio Christi diante da provação** — caps. 29 ("No estudo da salvação", sobre At 2.47 — *"salvar é (…) regenerar, instruir, educar e aperfeiçoar para a Vida Eterna"*), 36 ("Coração puro", sobre Jo 14.1), 64 ("Êxito", sobre Jo 15.7).
 - **Recomeço diante do mundo como bênção** — cap. 60 ("Terra, bênção divina", sobre Jo 3.16). Recusa da maledicência cósmica: o mundo é *"escola regenerativa e abrigo santo"*, não exílio nem prisão.
@@ -94,9 +94,9 @@ Além dos seis eixos acima, recorrências menores:
 ## Conceitos tratados
 
 - [[wiki/conceitos/reencarnacao]] — cap. 177 (reajuste de erros e reencontro com credores do passado).
-- [[wiki/conceitos/bem-aventuranca-dos-misericordiosos]] — cap. 61 ("Perdão, remédio santo para a euforia da mente").
-- [[wiki/conceitos/prece]] — caps. 3, 33, 86, 117 (prece como serviço, não isolamento).
-- [[wiki/conceitos/caridade]] — eixo difuso, mais aplicado que tematizado; especialmente caps. 4, 110.
+- [[wiki/conceitos/bem-aventuranca-dos-misericordiosos]] — cap. 61 (Perdão, "remédio santo para a euforia da mente").
+- [[wiki/conceitos/prece]] — cap. 3 (vigilância e oração como serviço, não fuga à luta).
+- [[wiki/conceitos/caridade]] — eixo difuso, mais aplicado que tematizado; especialmente cap. 93; o amor que se dá sem exigir, caps. 4 e 110.
 - [[wiki/conceitos/livre-arbitrio]] — cap. 58 (liberdade contra falsos sistemas) e 84 ("Divinos dons", sobre 2Tm 1.7).
 - [[wiki/conceitos/mediunidade]] — proêmio (Pentecostes como matriz histórica).
 
@@ -105,7 +105,7 @@ Além dos seis eixos acima, recorrências menores:
 - [[wiki/personalidades/jesus]] — figura organizadora da obra; epígrafes diretas em pelo menos um terço dos capítulos.
 - [[wiki/personalidades/paulo-de-tarso]] — fonte da maioria das epígrafes apostólicas (Romanos, 1–2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1–2 Tessalonicenses, 1–2 Timóteo, Tito, Hebreus); citado nominalmente como exemplo nos caps. 34 ("Prossigamos", sobre Fp 3.13) e 85 ("Se aspiras a servir", sobre Fp 4.11 — Paulo no cárcere romano).
 - [[wiki/personalidades/pedro-apostolo]] — título da obra (Jo 6.68); referido nos caps. 35 (figura paradigmática do olhar de Cristo sobre o discípulo).
-- [[wiki/personalidades/joao-apostolo]] — fonte da maioria das epígrafes evangélicas.
+- [[wiki/personalidades/joao-apostolo]] — epígrafe de 23 capítulos; o evangelista mais usado é Mateus (27).
 - **Maria de Magdala** — cap. 35.
 - **Zaqueu** — cap. 35 (relido como *"amigo do trabalho"*).
 - **Saulo de Tarso** — cap. 35.
@@ -117,5 +117,5 @@ Além dos seis eixos acima, recorrências menores:
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*. Rio de Janeiro: FEB, 1964. Edição: [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]].
-- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pve/PvePref.htm) (transcrição online não-oficial).
+- XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*. Uberaba: CEC, 1965. Edição: [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]].
+- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pve/PvePref.html) (transcrição online não-oficial).

@@ -1,7 +1,7 @@
 ---
 tipo: conceito
-fontes: [LM, ESE, RE]
-tags: [obsessao, fascinacao, subjugacao, possessao-partilhada, espiritos-inferiores, mediunidade, vampirismo, animismo, onda-mental, obra/lm, obra/ese, obra/re, andre-luiz, autor/andre-luiz, autor/kardec, grau/intermediario, tema/mediunidade, lei/liberdade]
+fontes: [LM, LE, ESE, Gênese, RE]
+tags: [obsessao, fascinacao, subjugacao, possessao-partilhada, espiritos-inferiores, mediunidade, vampirismo, animismo, onda-mental, obra/lm, obra/le, obra/ese, obra/genese, obra/re, andre-luiz, autor/andre-luiz, autor/kardec, grau/intermediario, tema/mediunidade, lei/liberdade]
 atualizado_em: 2026-05-19
 status: ativo
 ---
@@ -21,20 +21,22 @@ Domínio que Espíritos inferiores exercem sobre certas pessoas, impondo-se cont
 | Grau | Descrição | Consequência |
 |------|-----------|-------------|
 | **Obsessão simples** | Espírito se impõe ao médium, impede comunicação com outros; o médium reconhece a felonia | Desagradável, raramente engana (LM, 2ª parte, cap. XXIII, item 238) |
-| **Fascinação** | Ilusão direta no pensamento do médium — paralisa o raciocínio, inspira confiança cega | Gravíssima: "nem os homens de mais espírito estão isentos" (LM, 2ª parte, cap. XXIII, item 239) |
+| **Fascinação** | Ilusão direta no pensamento do médium — paralisa o raciocínio, inspira confiança cega | Gravíssima: "nem os homens de mais espírito" estão isentos (LM, 2ª parte, cap. XXIII, item 239) |
 | **Subjugação** | Constrição moral ou corporal que paralisa a vontade — o paciente "fica sob um verdadeiro jugo" | Perda de autonomia; pode levar a atos involuntários e comprometedores (LM, 2ª parte, cap. XXIII, item 240) |
 
 ### Fascinação: o perigo maior
 
-O fascinador "tem a arte de lhe inspirar confiança cega" ao médium e "o que mais teme são as pessoas que veem claro" (LM, 2ª parte, cap. XXIII, item 239). Usa grandes termos — caridade, humildade, amor de Deus — "como que de carta de crédito" enquanto deixa passar sinais de inferioridade que só o fascinado é incapaz de perceber (LM, 2ª parte, cap. XXIII, item 239).
+O fascinador "tem a arte de lhe inspirar confiança cega" ao médium e "o que o fascinador mais teme são as pessoas que veem claro" (LM, 2ª parte, cap. XXIII, item 239). Usa grandes termos — caridade, humildade, amor de Deus — "como que de carta de crédito" enquanto deixa passar sinais de inferioridade que só o fascinado é incapaz de perceber (LM, 2ª parte, cap. XXIII, item 239).
 
 ### Possessão redefinida
 
-Kardec substitui o termo "possessão" por **subjugação**: (1) porque "possessão" implica seres criados para o mal eterno, quando na verdade "não há senão seres mais ou menos imperfeitos, os quais todos podem melhorar-se"; (2) porque implica coabitação, quando o que há é "apenas constrangimento" (LM, 2ª parte, cap. XXIII, item 241).
+Kardec substitui o termo "possessão" por **subjugação**: (1) porque "possessão" implica seres criados para o mal eterno, quando na verdade "não há senão seres mais ou menos imperfeitos, os quais todos podem melhorar-se"; (2) porque implica coabitação, quando o que há é "apenas constrangimento" (LM, 2ª parte, cap. XXIII, item 241; no mesmo sentido, LE, q. 473–474).
+
+**Kardec reviu depois essa posição.** Em dezembro de 1863, a propósito da Srta. Júlia, escreve: *"Mudamos de opinião sobre essa afirmativa absoluta, porque agora nos é demonstrado que pode haver verdadeira possessão, isto é, substituição, posto que parcial, de um Espírito encarnado por um Espírito errante"* (RE, dez/1863). Em *A Gênese*, a distinção é firmada: na obsessão, "o Espírito atua exteriormente"; na possessão, "se substitui, por assim dizer, ao Espírito encarnado", sempre de modo temporário e intermitente, e pode até tratar-se "de um Espírito bom que queira falar" (Gênese, cap. XIV, itens 47–48). Permanece a recusa dos demônios como seres criados para o mal.
 
 ### Configuração adicional: possessão partilhada (André Luiz, 1963)
 
-[[wiki/personalidades/andre-luiz|André Luiz]] cunha em [[wiki/obras/sexo-e-destino|*Sexo e Destino*]] (Parte 1, cap. 8) a categoria de **[[wiki/conceitos/possessao-partilhada|possessão partilhada]]** — qualitativamente distinta dos três graus de Kardec por seu **vetor recíproco**: obsessor desencarnado e encarnado se sintonizam por afinidade total (especialmente sexual) ao ponto de "dois seres num corpo só", compartilhando sensações, impulsos e responsabilidade. Não substitui as três configurações de Kardec — soma-se a elas como categoria fenomenológica observada no plano espiritual, em que o consentimento do encarnado ("deixava-se prazerosamente senhorear") inverte o quadro habitual da vítima passiva.
+[[wiki/personalidades/andre-luiz|André Luiz]] cunha em [[wiki/obras/sexo-e-destino|*Sexo e Destino*]] (Parte 1, cap. 8) a categoria de **[[wiki/conceitos/possessao-partilhada|possessão partilhada]]** — qualitativamente distinta dos três graus de Kardec por seu **vetor recíproco**: obsessor desencarnado e encarnado se sintonizam por afinidade total (especialmente sexual) ao ponto de "dois seres num corpo só", compartilhando sensações, impulsos e responsabilidade. Não substitui as três configurações de Kardec — soma-se a elas como categoria fenomenológica observada no plano espiritual, em que o consentimento do encarnado ("se deixava prazerosamente senhorear") inverte o quadro habitual da vítima passiva.
 
 ### Sinais de obsessão (item 243)
 
@@ -89,7 +91,7 @@ O Evangelho de Marcos é o texto neotestamentário mais denso em casos de obsess
 
 3. **Siro-fenícia (Mc 7:24–30).** Obsessão da filha aliviada a distância, pela fé humilde e insistente da mãe. Ilustra que a **elevação moral do próximo** que intercede conta na desobsessão — prece e sintonia fluídica não exigem copresença física.
 
-4. **Menino epiléptico-obsidiado (Mc 9:14–29).** Caso crônico desde a infância, com convulsões que lançavam o menino "no fogo e na água". Os discípulos não conseguem libertá-lo; Jesus diagnostica: "esta casta não pode sair com coisa alguma, a não ser com oração e jejum" (Mc 9:29). Leitura de Kardec: a desobsessão severa exige **elevação moral prolongada** do grupo que assiste — não rito, mas reforma íntima. Coerente com LM, 2ª parte, cap. XXIII, item 244: "A mediunidade permite se veja o inimigo face a face [...] e combatê-lo com suas próprias armas" — mas o combate é moral.
+4. **Menino epiléptico-obsidiado (Mc 9:14–29).** Caso crônico desde a infância, com convulsões que lançavam o menino "no fogo e na água". Os discípulos não conseguem libertá-lo; Jesus diagnostica: "esta casta não pode sair com coisa alguma, a não ser com oração e jejum" (Mc 9:29). Leitura espírita: a desobsessão severa exige **elevação moral prolongada** do grupo que assiste — não rito, mas reforma íntima. Coerente com LM, 2ª parte, cap. XXIII, item 244: "A mediunidade permite se veja o inimigo face a face [...] e combatê-lo com suas próprias armas" — mas o combate é moral.
 
 > **Lição de conjunto:** Marcos mostra que (i) obsessão atravessa todos os graus — simples (siro-fenícia), subjugação (gadareno), crônica (epiléptico); (ii) a desobsessão é operação natural, regida por lei, não ato mágico — coerente com a recusa de Kardec ao "milagre" como quebra de lei (Gênese, cap. XIV–XV); (iii) a resistência à libertação mede-se pela obstinação do obsessor *e* pelo preparo moral do grupo assistente.
 
@@ -97,39 +99,39 @@ O Evangelho de Marcos é o texto neotestamentário mais denso em casos de obsess
 
 Em Atos, a prática da desobsessão migra de Jesus para os apóstolos, confirmando que a operação é **lei natural reproduzível**, não prerrogativa exclusiva do Cristo.
 
-1. **Pitonisa de Filipos (At 16:16–18).** Jovem "com espírito de adivinhação" que seguia Paulo e Silas proclamando — com acerto — "estes homens são servos do Deus Altíssimo". Paulo, **perturbado por muitos dias**, ordena em nome de Jesus a saída do Espírito, que se retira imediatamente. Caso mostra que (i) a comunicação **verdadeira** no conteúdo pode vir de Espírito obsessor (critério de Kardec: avaliar pela totalidade, não pelo acerto pontual — LM, 2ª parte, cap. XXIV); (ii) a mediunidade explorada comercialmente ("dava grande lucro aos seus senhores") está doutrinariamente corrompida (LM, cap. XXIX).
+1. **Pitonisa de Filipos (At 16:16–18).** Jovem com "espírito de adivinhação" que seguia Paulo e Silas proclamando — com acerto — "estes homens são servos do Deus Altíssimo". Paulo, **perturbado por muitos dias**, ordena em nome de Jesus a saída do Espírito, que se retira imediatamente. Caso mostra que (i) a comunicação **verdadeira** no conteúdo pode vir de Espírito obsessor (critério de Kardec: avaliar pela totalidade, não pelo acerto pontual — LM, 2ª parte, cap. XXIV); (ii) a mediunidade explorada comercialmente ("dava grande lucro aos seus senhores") está doutrinariamente corrompida (LM, 2ª parte, cap. XXVIII).
 
-2. **Sete filhos de Ceva (At 19:13–16).** Exorcistas judeus ambulantes invocam "Jesus a quem Paulo prega" como fórmula mágica. O Espírito responde: "Conheço a Jesus, e bem sei quem é Paulo; mas vós quem sois?" — e os agride. Lição-chave: **a fórmula verbal não libera nada**; o que libera é a **sintonia moral** do operador com o Cristo (cf. ESE, cap. X). Invocação sem autoridade moral é pretensão vazia.
+2. **Sete filhos de Ceva (At 19:13–16).** Exorcistas judeus ambulantes invocam "Jesus a quem Paulo prega" como fórmula mágica. O Espírito responde: "Conheço a Jesus, e bem sei quem é Paulo; mas vós quem sois?" — e os agride. Lição-chave: **a fórmula verbal não libera nada**; o que libera é a **autoridade moral** do operador: "Ninguém exerce ascendentes sobre os Espíritos inferiores, senão pela superioridade moral" (LM, 2ª parte, cap. XXV, item 279). Invocação sem autoridade moral é pretensão vazia.
 
 Ver [[wiki/obras/atos-dos-apostolos]] e a análise no cap. 16 e 19.
 
 ### Os obsidiados de Alexandre — possessão e cooperação (André Luiz, *Missionários da Luz*, 1945, cap. 18)
 
-Em sessão noturna dedicada a obsessão, o Instrutor Alexandre apresenta a André cinco casos com quadros clínicos diferentes — um modelo de **tipologia operativa** que precede a sistematização anatômica de *Evolução em Dois Mundos* (1958) em treze anos.
+Em sessão noturna dedicada a obsessão, o Instrutor Alexandre apresenta a André cinco casos com quadros clínicos diferentes — um modelo de **tipologia operativa** que precede a sistematização anatômica de *Evolução em Dois Mundos* (1959) em catorze anos.
 
-Definição preliminar: "O obsidiado, acima de médium de energias perturbadas, é quase sempre um enfermo, representando uma legião de doentes invisíveis ao olhar humano. Por isto mesmo, constitui, em todas as circunstâncias, um caso especial, exigindo muita atenção, prudência e carinho" (cap. 18). A formulação articula obsessão a [[wiki/conceitos/mediunidade|mediunidade]] passiva: todo obsidiado é médium de uma "legião" — não de um único Espírito.
+Definição preliminar: "O obsidiado, porém, acima de médium de energias perturbadas, é quase sempre um enfermo, representando uma legião de doentes invisíveis ao olhar humano. Por isto mesmo, constitui, em todas as circunstâncias, um caso especial, exigindo muita atenção, prudência e carinho" (cap. 18). A formulação articula obsessão a [[wiki/conceitos/mediunidade|mediunidade]] passiva: todo obsidiado é médium de uma "legião" — não de um único Espírito.
 
 **Quatro princípios doutrinários do capítulo**:
 
 1. **Obsidiado e obsessor são velhos conhecidos.** "Não ponderam que obsidiado e obsessor são duas almas a chegarem de muito longe, extremamente ligadas nas perturbações que lhes são peculiares." Não há vítima e algoz puros; há **drama multissecular** em ambos os lados.
-2. **Possessão = capitulação voluntária.** "Se a vítima capitula sem condições, ante o adversário, entrega-se-lhe totalmente e torna-se possessa, após transformar-se em autômato à mercê do perseguidor." A possessa do cap. 18, "obsessor lhe ocupa o organismo desde o crânio até os pés", grita "Salvem-me do demônio!" sem reagir. Sua cura é improvável a curto prazo.
-3. **A jovem que reage como contraste.** Único caso com prognóstico positivo no grupo: "tem lutado incessantemente contra as investidas, mobilizando todos os recursos de que dispõe no campo da prece, do autodomínio, da meditação. Não está esperando o milagre da cura sem esforço" (cap. 18). Princípio síntese: "Apenas o doente convertido voluntariamente em médico de si mesmo atinge a cura positiva". Coerente com LM, 2ª parte, cap. XXIII, item 244 — combate moral pelas próprias armas.
+2. **Possessão = capitulação voluntária.** "Se a vítima capitula sem condições, ante o adversário, entrega-se-lhe totalmente e torna-se possessa, após transformar-se em autômato à mercê do perseguidor." A possessa do cap. 18, obsessor lhe ocupa o organismo desde o crânio até os pés, grita "Salvem-me do demônio!" sem reagir. Sua cura é improvável a curto prazo.
+3. **A jovem que reage como contraste.** Único caso com prognóstico positivo no grupo: "tem lutado incessantemente contra as investidas de entidades malignas, mobilizando todos os recursos de que dispõe no campo da prece, do autodomínio, da meditação. Não está esperando o milagre da cura sem esforço" (cap. 18). Princípio síntese: "Apenas o doente convertido voluntariamente em médico de si mesmo atinge a cura positiva". Coerente com LM, 2ª parte, cap. XXIII, item 244 — combate moral pelas próprias armas.
 4. **Sequelas orgânicas das obsessões.** Mesmo cessando a influência, "na maioria dos casos, as vítimas não mais restabelecem o equilíbrio do corpo" (cap. 18). A obsessão prolongada deixa lesão; a remoção do obsessor não restaura automaticamente o instrumento. Princípio que articula obsessão a [[wiki/conceitos/centros-vitais]] e [[wiki/conceitos/vampirismo-espiritual]].
 
-A doutrinação — feita por médium humano sob inspiração intuitiva de Alexandre — é descrita como "semeadura na terra abandonada dos corações desiludidos". Não há cura imediata como regra; há "lavradores que ganham muitos valores se procuram conhecer as lições e pô-las em prática".
+A doutrinação — feita por médium humano sob inspiração intuitiva de Alexandre — é descrita como semeadura "na terra abandonada dos corações desiludidos". Não há cura imediata como regra; há lavradores que ganham muitos valores se procuram conhecer as lições e pô-las em prática.
 
 Ver [[wiki/obras/missionarios-da-luz]].
 
 ### Padre Domênico — obsessão por remorso revelada por leitura mental (André Luiz, *Obreiros da Vida Eterna*, 1946, cap. 7)
 
-Caso paradigmático da **leitura mental retrospectiva como técnica desobsessiva**. Domênico, sacerdote envenenado em vingança por marido traído, permanece quase dez anos no abismo em revolta contra Deus e contra a Igreja "que o enganou". A enfermeira Luciana, dotada de clarividência exercitada em anos de prática, lhe expõe — em voz pausada, mantendo-o magneticamente acolhido por Zenóbia — quatro crimes da existência terrena: sedução de mulher casada (origem do envenenamento), sedução de jovem que se suicida com formicida ao pedir casamento honrado, apropriação fraudulenta de testamento paterno, remoção compulsória de pároco doente, e recusa de auxílio a filho ilegítimo tuberculoso.
+Caso paradigmático da **leitura mental retrospectiva como técnica desobsessiva**. Domênico, sacerdote envenenado em vingança por marido traído, permanece no abismo em revolta contra Deus e contra a Igreja "que o enganou". Já no cap. 4, Zenóbia prevê para ele uma "reencarnação expiatória, com auxílio divino". A enfermeira Luciana, dotada de clarividência exercitada em anos de prática, lhe expõe — em voz pausada, mantendo-o magneticamente acolhido por Zenóbia — cinco faltas da existência terrena: sedução de mulher casada (origem do envenenamento), sedução de jovem que se suicida com formicida ao pedir casamento honrado, apropriação fraudulenta de testamento paterno, remoção compulsória de pároco doente, e recusa de auxílio a filho ilegítimo tuberculoso.
 
 A doutrina operativa do capítulo:
 
 1. **A "tela mental" do obsidiado é o melhor evangelho.** Não há sermão eficaz contra Domênico revoltado; o que o quebra é o reconhecimento dos próprios atos lidos por outro. O remorso, antes recalcado, vira oração quando exposto.
-2. **A confissão sacramental sem sinceridade não absolve.** "Confiastes em semelhante medida? Vosso colega de sacerdócio poderia induzir-vos ao bom ânimo e à coragem necessária ao serviço de reparação futura, mas não conseguiria subtrair-vos à consciência os negros resíduos mentais dos atos praticados" (Luciana, cap. 7). Articula-se a LE q. 1009 (responsabilidade absoluta da consciência).
+2. **A confissão sacramental sem sinceridade não absolve.** "Confiastes em semelhante medida? Vosso colega de sacerdócio poderia induzir-vos ao bom ânimo e à coragem necessária ao serviço de reparação futura, mas não conseguiria subtrair-vos à consciência os negros resíduos mentais dos atos praticados" (Luciana, cap. 7). Articula-se a LE q. 621 (a lei de Deus está escrita "na consciência").
 3. **A reabertura do canal afetivo é o gatilho.** A mãe desencarnada **Ernestina**, convocada por Zenóbia, conduz o filho de volta à oração da infância. A redenção começa quando Domênico aceita repetir, frase por frase, a prece materna — desfazendo a vaidade ferida pelo amor mais antigo.
-4. **A reencarnação expiatória vem em seguida.** Aceito o socorro, Ernestina o conduz à Crosta para "internação em reencarnação expiatória, com auxílio divino" — coerente com C&I, 2ª parte sobre a sequência arrependimento → reparação → reencarnação.
+4. **A reencarnação expiatória vem em seguida.** Aceito o socorro, Ernestina o conduz à Crosta para internação "em reencarnação expiatória, com auxílio divino" — coerente com C&I, 2ª parte sobre a sequência arrependimento → reparação → reencarnação.
 
 Aplicação prática para grupos de desobsessão: a "leitura mental" do médium experiente que **descreve o sofrimento do obsessor como sofrimento próprio** opera mais que a doutrinação genérica.
 
@@ -149,17 +151,17 @@ Ver [[wiki/obras/no-mundo-maior]].
 
 ### Zulmira e Odila — obsessão por sintonia de culpa (André Luiz, *Entre a Terra e o Céu*, 1954)
 
-Caso-modelo do mecanismo pelo qual **o remorso abre a porta da obsessão**. Zulmira, segunda esposa de Amaro, desejou em ciumadas a morte do enteado Júlio e o negligenciou na praia onde ele se afogou. À frente da Lei, não era culpada — a criança trazia "morte prematura no quadro de provações" como suicida reencarnado. Mas, condenando a si mesma, desceu ao padrão vibratório de Odila (primeira esposa, desencarnada) e passou a ser vampirizada por ela pelo centro coronário, com fios cinzentos "à maneira de tentáculos de polvo".
+Caso-modelo do mecanismo pelo qual **o remorso abre a porta da obsessão**. Zulmira, segunda esposa de Amaro, desejou em ciumadas a morte do enteado Júlio e o negligenciou na praia onde ele se afogou. À frente da Lei, não era culpada — a criança trazia "morte prematura no quadro de provações" como suicida reencarnado. Mas, condenando a si mesma, desceu ao padrão vibratório de Odila (primeira esposa, desencarnada) e passou a ser vampirizada por ela pelo centro coronário, com fios cinzentos à maneira de tentáculos de polvo.
 
 > "Enquanto se mantinha com a paz de consciência, defendia-se naturalmente contra a perseguição invisível, como se morasse num castelo fortificado, mas, condenando a si mesma, resvalou em deplorável perturbação, à maneira de alguém que desertasse de uma casa iluminada, embrenhando-se numa floresta de sombra." (*Entre a Terra e o Céu*, cap. 4)
 
 Três lições operativas para a prática desobsessiva, articuladas pelo Ministro Clarêncio (cap. 3):
 
-1. **Não separar à força.** "As duas se encontram ligadas uma à outra. Separá-las à força seria a dilaceração de consequências imprevisíveis" — lipotimia, paralisia ou morte do obsidiado. Coerente com LM, 2ª parte, cap. XXVIII, que recusa exorcismo brusco.
+1. **Não separar à força.** "As duas se encontram ligadas uma à outra. Separá-las à força seria a dilaceração de consequências imprevisíveis" — lipotimia, paralisia ou morte do obsidiado. Coerente com LM, 2ª parte, cap. XXIII, item 251, para o qual o ascendente sobre o obsessor só pode ser moral.
 2. **Não doutrinar antes do tempo.** "Uma doutrinação pura e simples seria cabível, contudo, não podemos esquecer que a organização cerebral da vítima permanece excessivamente martelada." Preparo é indispensável.
 3. **Modificar o obsessor, não afastá-lo.** "É imprescindível dar outro rumo à vontade dela, deslocando-lhe o centro mental e conferindo-lhe outros interesses e diferentes aspirações."
 
-A conversão de Odila (cap. 23) se dá pelo apelo à **identidade materna** ("reencontrar o filho morto"), não pela recriminação — demonstração prática do princípio de LM, 2ª parte, cap. XXIII, item 244 ("combatê-lo com suas próprias armas"), em que as armas são morais e afetivas.
+A conversão de Odila (cap. 23) se dá pelo apelo à **identidade materna** (o reencontro com o filho morto), não pela recriminação — demonstração prática do princípio de LM, 2ª parte, cap. XXIII, item 244 ("combatê-lo com suas próprias armas"), em que as armas são morais e afetivas.
 
 Ver [[wiki/obras/entre-a-terra-e-o-ceu]] e [[wiki/personalidades/odila]].
 
@@ -171,7 +173,7 @@ Por volta de 1948, em Feira de Santana (BA), Baby — prima de Divaldo, professo
 
 Baby havia encerrado um noivado com o primo **Joaquim**, que faleceu de angústia. Desencarnado, Joaquim aproximava-se de Baby — que era **médium sem saber** — pela **ligação do perispírito** (cf. LE, q. 93–94; LM, 2ª parte, cap. XXIII, item 245), perturbando-a por paixão e vingança: impedia que se casasse com qualquer outro.
 
-Divaldo, adolescente católico na época, presenciou o fenômeno: sentado à porta de casa, viu Baby ir ficando rouca diante dele e percebeu **uma sombra envolvendo-a** — "uma mão escura, uma garra, estrangulando sua garganta." Ao colocar a mão sobre a garra invisível, recebeu uma bofetada violenta e caiu; Baby, nesse instante, recuperou a voz.
+Divaldo, jovem católico na época, presenciou o fenômeno: sentado à porta de casa, viu Baby ir ficando rouca diante dele e percebeu **uma sombra envolvendo-a** — uma mão escura, uma garra, estrangulando sua garganta. Ao colocar a mão sobre a garra invisível, recebeu uma bofetada violenta e caiu; Baby, nesse instante, recuperou a voz.
 
 Para confirmar a causa espiritual, fizeram um teste: enquanto Baby viajava a Salvador para exames médicos, evocaram o Espírito perturbador em sessão em Feira de Santana. Durante a evocação, Baby ficou completamente bem em Salvador. O Espírito comunicou-se agitado na sessão — Divaldo o chamava de "Mão Negra" — até que outra entidade esclareceu: "A entidade que tem vindo falar é o nosso irmão Joaquim, que tem paixão pela nossa menina."
 
@@ -181,7 +183,7 @@ A resolução veio com o auxílio de Teobaldo (irmão de Joaquim, também primo 
 
 ### Margarida — vampirismo psíquico tecnicamente organizado (André Luiz, *Libertação*, 1949)
 
-Caso paradigmático de **obsessão coletiva tecnicamente dirigida** — protótipo das modalidades sistematizadas em *Missionários da Luz* (cap. 18) e *Evolução em Dois Mundos* (1958). Margarida, jovem encarnada, é cercada por uma falange completa: Saldanha (chefe da operação), Leôncio, o hipnotizador Gaspar e dezenas de [[wiki/conceitos/ovoides]] plúmbeos pousados na cabeceira da enferma, ligados ao bulbo por fios sutis.
+Caso paradigmático de **obsessão coletiva tecnicamente dirigida** — na linha dos casos de *Missionários da Luz* (1945, cap. 18), antes da exposição de *Evolução em Dois Mundos* (1959). Margarida, jovem encarnada, é cercada por uma falange completa: Saldanha (chefe da operação), Leôncio, o hipnotizador Gaspar e dezenas de [[wiki/conceitos/ovoides]] plúmbeos pousados na cabeceira da enferma, ligados ao bulbo por fios sutis.
 
 > "A vampirização era incessante. As energias usuais do corpo pareciam transportadas às 'formas ovóides', que se alimentavam delas, automaticamente, num movimento indefinível de sucção." (*Libertação*, cap. 9)
 
@@ -205,26 +207,26 @@ Em vez de coagi-la, age sobre o esposo desencarnado-momentâneo (durante o sono 
 
 **Três lições para o trabalhador mediúnico**:
 
-1. **Obsessores adocicados são mais perigosos que obsessores furiosos.** A "fascinação" da LM cap. XXIII, item 239 — "tem a arte de inspirar confiança cega" — opera por elogio, não por agressão. Caso Isaura é o protótipo narrativo.
+1. **Obsessores adocicados são mais perigosos que obsessores furiosos.** A "fascinação" da LM cap. XXIII, item 239 — "tem a arte de lhe inspirar confiança cega" — opera por elogio, não por agressão. Caso Isaura é o protótipo narrativo.
 2. **O ciúme é porta de entrada do médium.** Como o remorso em Zulmira, o exclusivismo afetivo desloca o padrão vibratório para baixo e abre o canal a obsessores que disputam o mesmo modo.
 3. **O socorro espiritual não pode coagir.** Mesmo o bem só se realiza no consentimento. Coerente com LE q. 843 (livre-arbítrio como pilar da justiça divina) — e radicalmente afastado da lógica de exorcismo coercitivo.
 
 Ver [[wiki/obras/libertacao]].
 
-### Etiologia espírita das psicopatias — manicômios e penitenciárias como casos clínicos (André Luiz, *Mecanismos da Mediunidade*, 1959, cap. 24)
+### Etiologia espírita das psicopatias — manicômios e penitenciárias como casos clínicos (André Luiz, *Mecanismos da Mediunidade*, 1960, caps. 23 e 24)
 
-Quatro anos após NDM, *Mecanismos da Mediunidade* fecha o ciclo doutrinário com um capítulo programático sobre a articulação obsessão–enfermidade mental. A tese central é radical:
+Cinco anos após NDM, *Mecanismos da Mediunidade* fecha o ciclo doutrinário com um capítulo programático sobre a articulação obsessão–enfermidade mental. A tese central é radical:
 
-> "Os manicômios e as penitenciárias estão repletos de irmãos nossos obsidiados que, alcançando o ponto específico de suas recapitulações do pretérito culposo, à falta de providências reeducativas, nada mais puderam fazer que recair na loucura ou no crime, porque, em verdade, **a alienação e a delinquência, na maioria das vezes, expressam a queda mental do Espírito em reminiscências de lutas pregressas**." (*Mecanismos*, cap. 24)
+> "Os manicômios e as penitenciárias estão repletos de irmãos nossos obsidiados que, alcançando o ponto específico de suas recapitulações do pretérito culposo, à falta de providências reeducativas, nada mais puderam fazer que recair na loucura ou no crime, porque, em verdade, **a alienação e a delinquência, na maioria das vezes, expressam a queda mental do Espírito em reminiscências de lutas pregressas**." (*Mecanismos*, cap. 23)
 
 **Quatro princípios articulam o cap. 24**:
 
-1. **Ondas mentais viciadas pós-morte consolidam a obsessão.** O Espírito que, em vida, "ocultou no esconderijo da carne os resultados das paixões e abusos", arredado do corpo pela morte, "obriga-se a sofrer, em si própria, as consequências dos excessos e ultrajes" — torturado por suas próprias ondas desorientadas, condensa, no perispírito influenciável, "as inibições que, em futura existência, dominar-lhe-ão temporariamente a personalidade, sob a forma de fatores mórbidos".
+1. **Ondas mentais viciadas pós-morte consolidam a obsessão.** O Espírito que, em vida, ocultou "no esconderijo da carne os resultados das paixões e abusos", arredado do corpo pela morte, obriga-"se a sofrer, em si própria, as consequências dos excessos e ultrajes" — torturado por suas próprias ondas desorientadas, condensa, no perispírito influenciável, "as inibições que, em futura existência, dominar-lhe-ão temporariamente a personalidade, sob a forma de fatores mórbidos".
 2. **Zonas purgatoriais como prisão-manicômio.** As regiões de sofrimento pós-morte são "imensas penitenciárias do Espírito, a que se recolhem as feras conscientes que foram homens" — categoria geográfica e moral que articula o capítulo a [[wiki/obras/ceu-e-inferno|Céu e Inferno]] (Kardec, 2ª parte). Tiranos, suicidas, homicidas, libertinos, caluniadores, traidores agrupam-se "conforme o tipo de falta ou defecção a que se renderam".
 3. **Reencarnação como retorno medianímico das psicopatias.** Espíritos vindos do "abismo expiatório" reencarnam "espiritualmente jungidos às linhas inferiores de que são advindos, assimilando-lhes, facilmente, o influxo aviltante" — "perfeitamente classificáveis entre os psicopatas amorais, segundo o conceito da 'moral insanity'" inglesa, ou (em casos de regeneração intermediária) entre "psicopatas astênicos e abúlicos, fanáticos e hipertímicos, ou identificáveis como representantes de várias doenças e delírios psíquicos, inclusive aberrações sexuais diversas".
 4. **Médiuns enfermos devem ser acolhidos no Espiritismo.** Pergunta direta de André Luiz: "tais enfermos da alma, tantas vezes submetidos, sem resultado satisfatório, à insulina e à convulsoterapia, quando recomendados ao auxílio dos templos espíritas, poderão ser tidos como médiuns?" Resposta: "**Sem dúvida, são médiuns doentes**, afinizados com os fulcros de sentimento desequilibrado de onde ressurgiram para novo aprendizado entre os homens. Por certa quota de tempo, são intérpretes de forças degradadas, às quais é preciso opor a intervenção moral necessária, do mesmo modo que se prescreve medicação aos enfermos." Princípio operativo decisivo: a casa espírita é instituto terapêutico-doutrinário para os obsidiados pesados, não filtro de exclusão moral.
 
-A formulação articula obsessão a **vidas pregressas culposas**, à **etapa atual de sofrimento extra-físico**, e à **reencarnação como retorno medianímico** — três faixas de uma mesma curva. O cap. 24 é o tratamento mais sistemático dessa articulação na literatura espírita brasileira; serve de fundamento para a tipologia desenvolvida nas casas de assistência social-espiritual (lar de obsidiados, fraternidades terapêuticas, acolhimento de saúde mental).
+A formulação articula obsessão a **vidas pregressas culposas**, à **etapa atual de sofrimento extra-físico**, e à **reencarnação como retorno medianímico** — três faixas de uma mesma curva. O cap. 24 trata dessa articulação.
 
 Ver [[wiki/obras/mecanismos-da-mediunidade]] e [[wiki/conceitos/animismo]] (cap. 23, abordagem complementar).
 
@@ -232,7 +234,7 @@ Ver [[wiki/obras/mecanismos-da-mediunidade]] e [[wiki/conceitos/animismo]] (cap.
 
 NDM aprofunda a tipologia de Kardec com três casos que articulam **possessão completa, sonambulismo torturado e fascinação extrema** sob um mesmo princípio: toda obsessão tem alicerce na **reciprocidade do passado**.
 
-**Possessão completa = "epilepsia essencial" (cap. 9).** Pedro sofre ataques epilépticos clássicos com sintomatologia clínica completa (palidez, tetania, convulsões, esfíncteres relaxados). Áulus identifica como **possessão completa**, "transe mediúnico de baixo teor", entre dois desencarnados endividados desde o século passado: Pedro, médico libertino, seduzira a esposa do irmão e o levara à internação em hospício; o irmão atraiçoado, desencarnado primeiro, agora o vampiriza. Lição central:
+**Possessão completa = "epilepsia essencial" (cap. 9).** Pedro sofre ataques epilépticos clássicos com sintomatologia clínica completa (palidez, tetania, convulsões, esfíncteres relaxados). Áulus identifica como **possessão completa**, "transe mediúnico de baixo teor", entre dois Espíritos, um encarnado e outro desencarnado, endividados desde o século XIX: Pedro, médico libertino, seduzira a esposa do irmão e o levara à internação em hospício; o irmão atraiçoado, desencarnado primeiro, agora o vampiriza. Lição central:
 
 > "Penetramos forçosamente no inferno que criamos para os outros, a fim de experimentarmos, por nossa vez, o fogo com que afligimos o próximo. Ninguém ilude a justiça. As reparações podem ser transferidas no tempo, mas são sempre fatais." (Áulus, NDM, cap. 9)
 
@@ -248,10 +250,10 @@ Ver [[wiki/obras/nos-dominios-da-mediunidade]].
 
 ### Casos da *Revista Espírita 1866* — Cazères + Marmande
 
-Em [[wiki/obras/revista-espirita-1866|RE fev/1866]], dois casos longitudinais reforçam o tratamento sistemático da obsessão como **categoria distinta da loucura patológica**, tratável pela moralização do Espírito obsessor:
+Em [[wiki/obras/revista-espirita-1866|RE fev/1866]], dois casos reforçam o tratamento sistemático da obsessão como **categoria distinta da loucura patológica**, tratável pela moralização do Espírito obsessor:
 
-- **Caso de Cazères** (relato de 07/01/1866): jovem de 22 anos, saúde perfeita, acometida de acesso de loucura furiosa; tratamento médico convencional ineficaz; internada em hospício sem melhora. Pais não conheciam o Espiritismo. Os guias do grupo de Cazères diagnosticaram **Espírito obsessor rebelde**; após **oito dias de evocação e moralização** do obsessor (sem qualquer contato físico com a doente, a léguas de distância), a paciente é curada — **prova definitiva** de que a causa não era patológica. *"Eis uma jovem [...] que é curada a léguas de distância por pessoas que jamais a viram, sem nenhum medicamento ou tratamento médico, apenas pela moralização do Espírito obsessor."*
-- **Caso do grupo de Marmande** (mesma RE fev/1866): camponês J... tomado de loucura furiosa, atacando familiares com forcado e os animais do pátio; autorização para internamento em Cadilac obtida. Antes da internação, parente procura o **Sr. Dombre** (já citado em RE 1865 pelo caso Valentine Laurent — terceiro caso longitudinal do mesmo grupo); diagnóstico de obsessão grave; **oito dias de moralização** do Espírito obsessor reconduzem o camponês ao estado normal sem nenhum tratamento físico. Particularidade: o Espírito obsessor declarou *"não ter qualquer motivo de ódio contra aquele homem; que, atormentado pela necessidade de fazer o mal, havia se agarrado a ele como a qualquer outro"*.
+- **Caso de Cazères** (relato de 07/01/1866): jovem de 22 anos, saúde perfeita, acometida de acesso de loucura furiosa; tratamento médico convencional ineficaz; internada em hospício sem melhora. Pais não conheciam o Espiritismo. Os guias do grupo de Cazères diagnosticaram **Espírito obsessor rebelde**; após **oito dias de evocação e moralização** do obsessor (sem qualquer contato físico com a doente, a léguas de distância), a paciente é curada. Kardec vê no fato "uma nova prova da existência da *loucura obsessional*". *"Eis uma jovem [...] que é curada a léguas de distância por pessoas que jamais a viram, sem nenhum medicamento ou tratamento médico, apenas pela moralização do Espírito obsessor."*
+- **Caso do grupo de Marmande** (mesma RE fev/1866): camponês J... tomado de loucura furiosa, perseguindo as pessoas com forcado e os animais do pátio; autorização para internamento em Cadilac obtida. Antes da internação, parente procura o **Sr. Dombre** (já citado em RE 1864 e 1865 por outras curas do mesmo grupo); diagnóstico de obsessão grave; **oito dias de moralização** do Espírito obsessor reconduzem o camponês ao estado normal sem nenhum tratamento físico. Particularidade: o Espírito obsessor declarou *"não ter qualquer motivo de ódio contra aquele homem; que, atormentado pela necessidade de fazer o mal, havia se agarrado a ele como a qualquer outro"*.
 
 Conclusão metodológica de Kardec: *"Os casos de obsessão são tão frequentes que não é exagero dizer que nos hospícios de alienados mais da metade apenas têm a aparência de loucura e que, por isto mesmo, a medicação vulgar não faz efeito."* — tese reforçada poucos meses depois pelo artigo "Estatística da loucura" ([[wiki/obras/revista-espirita-1866|RE jul/1866]]) que **refuta documentalmente** a acusação anti-espírita de que o Espiritismo causa loucura (com dados oficiais do Ministério da Agricultura no *Moniteur* de 16/04/1866).
 
@@ -259,7 +261,7 @@ Conclusão metodológica de Kardec: *"Os casos de obsessão são tão frequentes
 
 Nas crônicas *Obsessão* e *Um estranho caso de obsessão* ([[wiki/obras/a-luz-do-consolador|*À Luz do Consolador*]]), [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] — meio século de atendimento a obsidiados — contesta a tese, então corrente, de que o trabalho de desobsessão "está superado e deve ser abolido das cogitações dos Centros Espíritas". Três ênfases pastorais, todas ancoradas em Kardec:
 
-1. **Trabalho atual e sagrado, exigindo preparo.** A desobsessão requer renovação íntima, amor à causa, qualidades morais que se imponham à rebeldia do obsessor e **conhecimento das instruções de LM, cap. XXIII** — capítulo que ela observa "alguns nunca leram, e outros leram sem entendê-lo".
+1. **Trabalho atual e sagrado, exigindo preparo.** A desobsessão requer renovação íntima, amor à causa, qualidades morais que se imponham à rebeldia do obsessor e **conhecimento das instruções de LM, cap. XXIII** — de uma obra que, observa ela, "alguns [...] nunca leram [...] e outros [...] leram sem entendê-lo".
 2. **O obsessor é irmão sofredor, não perverso.** "É erro supor que os obsessores sejam literalmente perversos; ao contrário, são, como nós, filhos de Deus" — grandes sofredores conquistáveis pelo amor e pela **prece** (inclusive a prece pelo próprio obsessor), na linha de ESE cap. XXVIII. Cita [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] em *Dramas da Obsessão*: "a obsessão nada mais é do que uma troca de vibrações afins".
 3. **O obsessor não "entra" no corpo.** Reafirma LE q. 473 (e LM, cap. XXIII): salvo o raro médium sonambúlico que empresta o aparelho, "o obsessor não entra no corpo do obsidiado" — envolve-o em vibrações nocivas, dominando-lhe a mente; e "quem se deixa assim obsidiar é cúmplice do próprio obsessor", por invigilância e baixa sintonia moral.
 
@@ -310,6 +312,9 @@ A obra traz ainda, ditada por Bezerra de Menezes, a distinção entre doenças m
 
 - Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Cap. XXIII (itens 237–254).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. XXVIII, item 83. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 473–474. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
+- Kardec, Allan. *A Gênese*, cap. XIV, itens 45–49. Edição: [[raw/kardec/pentateuco/genese]].
+- Kardec, Allan. *Revista Espírita*, dez/1863, "Um caso de possessão — Senhorita Júlia". Edição: [[raw/kardec/revista-espirita/1863/12-dezembro]].
 - Franco, Divaldo Pereira. *Quando o Invisível se Torna Inevitável*. Palestra oral, web TV Mansão do Caminho, ~2023.
 - EELDE. "Jesus Ensina em Cafarnaum". Disponível em: <https://youtu.be/tEPfQSIP9Dw?si=dN5YJK2f_h6CdovO>.
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Cap. 18. Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
@@ -318,6 +323,6 @@ A obra traz ainda, ditada por Bezerra de Menezes, a distinção entre doenças m
 - XAVIER, Francisco Cândido (André Luiz). *Libertação*. FEB, 1949. Caps. 9, 12, 15, 16. Edição: [[raw/mediuns/chico-xavier/andre-luiz/libertacao]].
 - XAVIER, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. FEB, 1954. Caps. 3–4, 22–23.
 - XAVIER, Francisco Cândido (André Luiz). *Nos Domínios da Mediunidade*. FEB, 1955. Caps. 9 (possessão), 10 (sonambulismo torturado), 23 (fascinação com xenoglossia), 24 (luta expiatória). Edição: [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]].
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. FEB, 1959. Cap. 24 (Obsessão — etiologia espírita das psicopatias, zonas purgatoriais, médiuns enfermos). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. FEB, 1960. Cap. 24 (Obsessão — etiologia espírita das psicopatias, zonas purgatoriais, médiuns enfermos). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Sexo e Destino*, Parte 1, cap. 8. Rio de Janeiro: FEB, 1963. Edição: [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]].
 - PEREIRA, Yvonne do Amaral ([[wiki/personalidades/yvonne-pereira|Frederico Francisco]]). *À Luz do Consolador*. Rio de Janeiro: FEB, 1997 (*Obsessão*; *Um estranho caso de obsessão*). Ver [[wiki/obras/a-luz-do-consolador]]. Ancoragem: LM, cap. XXIII; LE, q. 473; ESE, cap. XXVIII.

@@ -14,14 +14,13 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293870&avancada=true&tf
 ## Identificação
 
 - **Nome completo:** Richard Simonetti
-- **Nascimento:** 1935, Bauru, São Paulo, Brasil
-- **Desencarnação:** 2024, Bauru, São Paulo, Brasil
+- **Nascimento:** 10 de outubro de 1935, Bauru, São Paulo, Brasil
 - **Função:** Expositor e escritor espírita; divulgador de larga circulação popular
 - **Nível na hierarquia da wiki:** 3 — Consagrado (didática introdutória de grande alcance)
 
 ## Papel
 
-Um dos divulgadores espíritas mais lidos do Brasil, com linguagem clara e acessível voltada ao público iniciante. Suas obras tratam de temas centrais — obsessão, morte, comunicação espiritual — em registro didático e desmistificador. A série "Quem tem medo de…" responde a temores comuns à luz da Doutrina; *Conheça o Espiritismo* é introdução panorâmica.
+Divulgador espírita brasileiro, com linguagem clara e acessível voltada ao público iniciante. Suas obras tratam de temas centrais — obsessão, morte, comunicação espiritual — em registro didático e desmistificador. A série "Quem tem medo de…" responde a temores comuns à luz da Doutrina; *Conheça o Espiritismo* é introdução panorâmica.
 
 ## Obras associadas
 

@@ -14,21 +14,21 @@ Parábola narrada por Jesus sobre o dono da vinha que contrata trabalhadores em 
 
 ## Texto da parábola
 
-> "O reino dos céus é semelhante a um dono de casa que saiu de manhã cedo para contratar trabalhadores para a sua vinha. Ajustou com os trabalhadores um denário por dia e mandou-os para a vinha. Saindo pela terceira hora, viu outros que estavam desocupados na praça, e disse-lhes: Ide vós também para a vinha, e dar-vos-ei o que for justo. [...] Saindo pela undécima hora, encontrou outros e disse-lhes: Por que estais aqui desocupados o dia todo? Responderam-lhe: Porque ninguém nos contratou. Disse-lhes: Ide vós também para a vinha." (S. Mateus, 20:1–7)
+> "o reino dos céus é semelhante a um homem, pai de família, que saiu de madrugada a assalariar trabalhadores para a sua vinha. E, ajustando com os trabalhadores a um dinheiro por dia, mandou-os para a sua vinha. E, saindo perto da hora terceira, viu outros que estavam ociosos na praça, E disse-lhes: Ide vós também para a vinha, e dar-vos-ei o que for justo. E eles foram. [...] E, saindo perto da hora undécima, encontrou outros que estavam ociosos, e perguntou- lhes: Por que estais ociosos todo o dia? Disseram-lhe eles: Porque ninguém nos assalariou. Diz-lhes ele: Ide vós também para a vinha, e recebereis o que for justo." (S. Mateus, 20:1–7)
 
-> "Ao anoitecer, disse o senhor da vinha ao seu administrador: Chama os trabalhadores e paga-lhes o salário, começando pelos últimos até os primeiros. Vieram os da undécima hora e receberam cada um o seu denário. Vindo os primeiros, julgaram que haviam de receber mais; porém, também eles receberam um denário cada um." (S. Mateus, 20:8–10)
+> "E, aproximando-se a noite, diz o senhor da vinha ao seu mordomo: Chama os trabalhadores, e paga-lhes o jornal, começando pelos derradeiros, até aos primeiros. E, chegando os que tinham ido perto da hora undécima, receberam um dinheiro cada um Vindo, porém, os primeiros, cuidaram que haviam de receber mais; mas do mesmo modo receberam um dinheiro cada um." (S. Mateus, 20:8–10)
 
 E Jesus conclui: "Assim, os últimos serão primeiros e os primeiros serão últimos." (S. Mateus, 20:16)
 
 ## Ensino de Kardec
 
-Kardec interpreta a parábola com profundidade doutrinária (ESE, cap. XX, itens 1–4):
+Kardec transcreve a parábola (ESE, cap. XX, item 1) e deixa o comentário às instruções dos Espíritos (ESE, cap. XX, itens 2–5):
 
 - **Ninguém chega tarde demais para Deus.** O que importa não é a antiguidade na fé, mas a sinceridade do arrependimento e a firmeza da boa vontade. Aquele que se converte na última hora, mas o faz com coração sincero e disposição real para o bem, tem o mesmo direito à misericórdia divina.
 
-- Kardec explica que a parábola **não ensina que o mérito é igual** para todos, mas que Deus não rejeita nenhum trabalhador de boa vontade. A recompensa é proporcional à sinceridade e ao esforço, não ao tempo de serviço.
+- Deus não rejeita nenhum trabalhador de boa vontade, e o valor do serviço não se mede pelo tempo. Aos que por último vieram, a mensagem do ESE promete "a mesma recompensa. Que digo? recompensa maior", porque "aproveitam dos labores intelectuais dos seus predecessores" (ESE, cap. XX, item 3).
 
-- A parábola se conecta à **pluralidade das existências**: os "trabalhadores da última hora" podem ser Espíritos que, após muitas encarnações de atraso, finalmente despertam para o bem. O que conta, perante a justiça divina, é a transformação efetiva — não o momento em que ela se dá (LE, q. 166–222).
+- A parábola se conecta à **pluralidade das existências**: os "trabalhadores da última hora" podem ser Espíritos que, após muitas encarnações de atraso, finalmente despertam para o bem. O que conta, perante a justiça divina, é a transformação efetiva — não o momento em que ela se dá (ESE, cap. XX, item 2).
 
 - A murmuração dos primeiros trabalhadores representa o orgulho espiritual daqueles que, por crerem há mais tempo ou praticarem há mais anos, julgam-se superiores aos recém-convertidos. Jesus condena essa presunção: ninguém tem o direito de medir o merecimento alheio.
 

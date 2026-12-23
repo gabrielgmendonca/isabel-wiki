@@ -18,11 +18,11 @@ Na explicação espírita, a **raça adâmica** é uma colônia de Espíritos mi
 
 ### Antecedente na *Revista Espírita* (mar/1860)
 
-A doutrina é **fixada por Kardec oito anos antes** da publicação de *A Gênese* (1868), em resposta longa a leitor anônimo da [[wiki/obras/revista-espirita-1860]] (mar/1860, "Os pré-adamitas"). O artigo articula em três tempos a posição que a Gênese consagrará: (a) a Bíblia é texto figurado que admite interpretação, *"como já se admitiu no caso da rotação da Terra e dos seis dias da Criação"*; (b) a Geologia mostra o cataclismo geológico anterior ao aparecimento do homem, distinto do dilúvio de Noé; (c) a diversidade fisiológica das raças não permite tronco único, e a cronologia bíblica de 6.000 anos é insuficiente. Conclusão programática:
+A doutrina é **fixada por Kardec oito anos antes** da publicação de *A Gênese* (1868), em resposta longa a leitor anônimo da [[wiki/obras/revista-espirita-1860]] (mar/1860, "Os pré-adamitas"). O artigo articula em três tempos a posição que a Gênese consagrará: (a) a Bíblia é texto figurado que admite interpretação, como já se admitiu no caso da rotação da Terra e dos seis dias da Criação; (b) a Geologia mostra o cataclismo geológico anterior ao aparecimento do homem, distinto do dilúvio de Noé; (c) a diversidade fisiológica das raças não permite tronco único, e a cronologia bíblica de 6.000 anos é insuficiente. Conclusão programática:
 
-> *"Para nós é evidente que as raças primitivas da Terra provêm de origens diferentes. [...] Adão, que viveu há 6000 anos, como tendo povoado uma região ainda desabitada."* (RE, mar/1860, "Os pré-adamitas")
+> *"Adão, que viveu há 6000 anos, como tendo povoado uma região ainda desabitada."* (RE, mar/1860, "Os pré-adamitas")
 
-A versão do Pentateuco em [[wiki/obras/genese]] cap. XI item 38 substitui o argumento negativo (não-tronco-único) pelo argumento positivo (raça adâmica como **imigração de Espíritos vindos de outro mundo**) — material que LE q. 59 já indicava em 1860 e que Emmanuel sistematiza em *A Caminho da Luz* (1939).
+A versão do Pentateuco em [[wiki/obras/genese]] cap. XI item 38 substitui o argumento negativo (não-tronco-único) pelo argumento positivo (raça adâmica como **imigração de Espíritos vindos de outro mundo**) — passo que o comentário à q. 59 do LE ainda não dava, que aparece na *Revista* de janeiro de 1862 (abaixo) e que Emmanuel sistematiza em *A Caminho da Luz* (1939).
 
 ### "Ensaio de interpretação da doutrina dos anjos decaídos" (RE, jan/1862)
 
@@ -36,7 +36,7 @@ Em **janeiro de 1862**, na *Revista Espírita*, Kardec publica o artigo doutrin�
 
 **4. Pecado original como remanescente de imperfeição inicial.** *"Considerado como responsabilidade por uma falta cometida por outrem, o pecado original é uma insensatez e a negação da justiça de Deus. Ao contrário, considerado como consequência e remanescente de imperfeição inicial do indivíduo, [...] se considera de plena justiça a responsabilidade dela decorrente."* (RE, jan/1862)
 
-**5. Mateus 24:34 reinterpretado.** *"Esta geração não passará sem que se cumpram todas estas coisas"* — não a geração biológica do tempo do Cristo, mas a geração dos Espíritos que percorreram seus períodos de reencarnação na Terra e estão prestes a deixá-la. Tese da [[wiki/conceitos/transicao-planetaria|transição planetária]] articulada com [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]].
+**5. Mateus 24:34 reinterpretado.** *"Não passará esta geração sem que todas estas coisas aconteçam"* — não a geração biológica do tempo do Cristo, mas a geração dos Espíritos que percorreram seus períodos de reencarnação na Terra e estão prestes a deixá-la. Tese da [[wiki/conceitos/transicao-planetaria|transição planetária]] articulada com [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]].
 
 Material integralmente reaproveitado em *A Gênese*, cap. XI, itens 38–44 (1868) — seis anos depois.
 
@@ -54,7 +54,7 @@ Kardec argumenta que a diversidade fisiológica das raças humanas não permite 
 
 ### Paralelo com os "anjos decaídos"
 
-Os Espíritos que persistem no mal num mundo em progresso são excluídos e enviados a mundos menos adiantados — onde se tornam, para os habitantes locais, como "anjos ou Espíritos decaídos, ali vindos em expiação" (Gênese, cap. XI, item 43). A raça adâmica ilustra o mecanismo inverso: Espíritos mais adiantados vindos impulsionar o progresso.
+Os Espíritos que persistem no mal num mundo em progresso são excluídos e enviados a mundos menos adiantados — onde se tornam, para os habitantes locais, como "anjos ou Espíritos decaídos, ali vindos em expiação" (Gênese, cap. XI, item 43). É o caso da raça adâmica, que "apresenta todos os caracteres de uma raça proscrita": mais inteligente que a população da Terra primitiva, foi desterrada de um mundo que entrara em nova fase de progresso, com a missão de fazer progredir os homens que encontrou (Gênese, cap. XI, item 45).
 
 ## Desenvolvimento por Emmanuel
 
@@ -67,7 +67,10 @@ Esses Espíritos formaram quatro grandes grupos (Emmanuel/Chico Xavier, *A Camin
 3. **Israelitas** — povo de Israel
 4. **Hindus** — castas da Índia
 
-"Aqueles seres angustiados e aflitos [...] seriam degredados na face obscura do planeta terrestre; andariam desprezados na noite dos milênios da saudade e da amargura." (Emmanuel/Chico Xavier, *A Caminho da Luz*, cap. 3)
+"Aqueles seres desolados e aflitos [...] seriam degredados na face obscura do planeta terrestre; andariam desprezados na noite dos milênios da saudade e da amargura." (Emmanuel/Chico Xavier, *A Caminho da Luz*, cap. 3)
+
+> [!note] O que é de Emmanuel e o que é de Kardec
+> Kardec diz apenas que a raça adâmica proveio de "uma dessas colônias de Espíritos, vinda de outra esfera" (Gênese, cap. XI, item 38). A identificação do mundo de origem com Capela, a divisão em quatro grupos e a tese de que dali nasceram "os ascendentes das raças brancas" (*A Caminho da Luz*, cap. 3) são informações de nível 3, sem correspondente no Pentateuco; não devem ser apresentadas como ensino de Kardec.
 
 A tradição bíblica do "paraíso perdido" é interpretada por Emmanuel como reminiscência do mundo de origem: "As tradições do paraíso perdido passaram de gerações a gerações, até que ficassem arquivadas nas páginas da Bíblia" (cap. 3).
 
@@ -75,7 +78,7 @@ Ver [[wiki/obras/a-caminho-da-luz]].
 
 ## Aplicação prática
 
-O conceito de raça adâmica integra a cosmogonia espírita ao demonstrar que o progresso humano não é linear nem exclusivamente terrestre. A Terra é estação de passagem: recebe Espíritos vindos de mundos inferiores (para expiar) e de mundos superiores (para impulsionar), num fluxo contínuo de emigrações e imigrações.
+O conceito de raça adâmica integra a cosmogonia espírita ao demonstrar que o progresso humano não é linear nem exclusivamente terrestre. A Terra é estação de passagem: recebe Espíritos melhores, vindos por mérito de mundos menos adiantados, e Espíritos excluídos de mundos que progrediram, que aqui expiam e levam aos outros a sua inteligência (Gênese, cap. XI, itens 43–45), num fluxo contínuo de emigrações e imigrações.
 
 ## Páginas relacionadas
 

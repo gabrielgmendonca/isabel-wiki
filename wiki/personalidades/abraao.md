@@ -22,17 +22,17 @@ Originalmente chamado **Abrão** ("pai elevado"), recebe o nome **Abraão** ("pa
 
 > "Porventura o nosso pai Abraão não foi justificado pelas obras, quando ofereceu sobre o altar o seu filho Isaque? Bem vês que a fé cooperou com as suas obras, e que pelas obras a fé foi aperfeiçoada. E cumpriu-se a Escritura, que diz: E creu Abraão em Deus, e foi-lhe isso imputado como justiça, e foi chamado o amigo de Deus." (Tg 2:21–23, citando Gn 15:6)
 
-A oferta de Isaque (Gn 22) é, no NT, ato exemplar de obediência confiante. Tiago não está descrevendo cumprimento legalista — está descrevendo **fé que se mostra em ato**. A leitura espírita acompanha: a "fé verdadeira" é "a que pode encarar a razão face a face, em todas as épocas da humanidade" (ESE cap. XIX, item 7), e se caracteriza pela ação. Ver [[wiki/conceitos/fe]] · [[wiki/obras/epistola-de-tiago]].
+A oferta de Isaque (Gn 22) é, no NT, ato exemplar de obediência confiante. Tiago não está descrevendo cumprimento legalista — está descrevendo **fé que se mostra em ato**. A leitura espírita acompanha: a "fé verdadeira" é "a que pode encarar de frente a razão em todas as épocas da humanidade" (ESE cap. XIX, item 7), e se caracteriza pela ação. Ver [[wiki/conceitos/fe]] · [[wiki/obras/epistola-de-tiago]].
 
 ### Fé como confiança no invisível (Hb 11:8–19)
 
 [[wiki/obras/epistola-aos-hebreus|Hebreus]] expande Abraão na **galeria da fé** do cap. 11:
 
-> "Pela fé Abraão, sendo chamado, obedeceu, indo para um lugar que havia de receber por herança; e saiu, sem saber para onde ia. Pela fé habitou na terra da promessa, como em terra alheia, morando em cabanas [...] esperando a cidade que tem fundamentos, da qual o artífice e construtor é Deus." (Hb 11:8–10)
+> "Pela fé Abraão, sendo chamado, obedeceu, indo para um lugar que havia de receber por herança; e saiu, sem saber para onde ia. Pela fé habitou na terra da promessa, como em terra alheia, morando em cabanas [...] esperava a cidade que tem fundamentos, da qual o artífice e construtor é Deus." (Hb 11:8–10)
 
-> "Pela fé ofereceu Abraão a Isaque, quando foi provado; e aquele que recebera as promessas ofereceu o seu unigênito; do qual estava dito: Em Isaque será chamada a tua descendência. Considerando que Deus era poderoso para até dos mortos o ressuscitar." (Hb 11:17–19)
+> "Pela fé ofereceu Abraão a Isaque, quando foi provado; sim, aquele que recebera as promessas ofereceu o seu unigênito. Sendo-lhe dito: Em Isaque será chamada a tua descendência, considerou que Deus era poderoso para até dentre os mortos o ressuscitar." (Hb 11:17–19)
 
-A imagem de Abraão como **estrangeiro e peregrino** ("confessaram que eram estrangeiros e peregrinos na terra [...] desejam uma melhor, isto é, a celestial", Hb 11:13, 16) é leitura bíblica matriz da **encarnação como peregrinação** — coerente com a leitura espírita da Terra como [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] e da pátria verdadeira como vida do Espírito (LE q. 940).
+A imagem de Abraão como **estrangeiro e peregrino** ("confessaram que eram estrangeiros e peregrinos na terra [...] desejam uma melhor, isto é, a celestial", Hb 11:13, 16) é leitura bíblica matriz da **encarnação como peregrinação** — coerente com a leitura espírita da Terra como [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] e da pátria verdadeira como vida do Espírito (ESE cap. III, itens 13–15).
 
 ### Fé sem obras da Lei (Rm 4)
 
@@ -44,15 +44,15 @@ Ver [[wiki/personalidades/paulo-de-tarso]].
 
 Abraão paga **dízimos a Melquisedeque** (Gn 14:18–20), rei de Salém e sacerdote do Deus Altíssimo. [[wiki/personalidades/melquisedeque|Melquisedeque]] aparece em Hb 7 como **prefiguração do sacerdócio eterno do Cristo** — a tipologia que Hebreus desenvolve longamente. Para o estudo espírita, a passagem importa porque mostra que **antes de Israel já havia um sacerdócio fora de Israel** que Abraão reconhece como autoridade — sinal de que a [[wiki/conceitos/lei-natural|Lei Natural]] precede e excede qualquer revelação étnica particular (LE q. 614–648).
 
-## Como Kardec o lê
+## Leitura espírita
 
-Abraão não é figura central na codificação — Kardec se dirige sobretudo aos ensinamentos de [[wiki/personalidades/jesus|Jesus]] e à moral evangélica. Quando aparece, é via os ecos do NT (galeria da fé de Hb 11; exemplo de fé viva em Tg 2; pai dos crentes em Rm 4). O quadro **histórico-cosmológico** em que Kardec o situa é o da **[[wiki/conceitos/raca-adamica|raça adâmica]]** ([[wiki/obras/genese|Gênese]], cap. XI) — colônia de Espíritos relativamente adiantados migrados de outro mundo, da qual descendem os patriarcas hebraicos como linhagem moralmente ativa entre as nações.
+Abraão não é figura central na codificação — Kardec se dirige sobretudo aos ensinamentos de [[wiki/personalidades/jesus|Jesus]] e à moral evangélica. Ele o menciona de passagem, ao tratar dos sacrifícios (LE, q. 669) e na parábola do mau rico (ESE, cap. XVI). A aproximação com o quadro da **[[wiki/conceitos/raca-adamica|raça adâmica]]** ([[wiki/obras/genese|Gênese]], cap. XI) — colônia de Espíritos relativamente adiantados migrados de outro mundo, da qual descendem os patriarcas hebraicos como linhagem moralmente ativa entre as nações, é leitura desta wiki; Kardec não aplica o tema a Abraão nominalmente.
 
-Abraão é, na chave de Kardec, **Espírito da raça adâmica** que, **como missão**, inaugura a aliança que culminará em Moisés (1ª revelação) e em Jesus (2ª revelação). Ver [[wiki/conceitos/tres-revelacoes]].
+Nessa leitura, Abraão é **Espírito da raça adâmica** que, **como missão**, inaugura a aliança que culminará em Moisés (1ª revelação) e em Jesus (2ª revelação). Ver [[wiki/conceitos/tres-revelacoes]].
 
 ## Citações relevantes
 
-- "E creu Abraão a Deus, e isso lhe foi imputado como justiça" (Gn 15:6, citado em Rm 4:3, Gl 3:6, Tg 2:23) — fórmula matriz da fé como condição moral.
+- E "creu Abraão a Deus, e isso lhe foi imputado como justiça" (Gn 15:6, citado em Rm 4:3, Gl 3:6, Tg 2:23) — fórmula matriz da fé como condição moral.
 - "Pela fé Abraão, sendo chamado, obedeceu, indo para um lugar que havia de receber por herança; e saiu, sem saber para onde ia" (Hb 11:8) — a fé como confiança no invisível.
 - "Pela fé ofereceu Abraão a Isaque, quando foi provado" (Hb 11:17) — a obediência na prova.
 - "Bem vês que a fé cooperou com as suas obras, e que pelas obras a fé foi aperfeiçoada" (Tg 2:22) — a fé que se aperfeiçoa pelo ato.

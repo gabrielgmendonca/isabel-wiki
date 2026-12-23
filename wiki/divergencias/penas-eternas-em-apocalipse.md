@@ -26,7 +26,7 @@ A leitura literalista entende: punição **eterna**, **irreversível** e em **lu
 
 ## Posição de Kardec
 
-Kardec dedica os capítulos VI, VII e VIII da 1ª parte de [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] à refutação **sistemática e exaustiva** das penas eternas, sustentando cinco argumentos convergentes:
+Kardec dedica os capítulos IV, VI e VII da 1ª parte de [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] à refutação **sistemática e exaustiva** das penas eternas, sustentando cinco argumentos convergentes:
 
 1. **Incompatibilidade com a justiça divina.** *"Se Deus é perfeito, a condenação eterna não existe; se ela existe, Deus não é perfeito"* (C&I, 1ª parte, cap. VI, item 15). Punição infinita por falta finita não é justa — fere a proporcionalidade que Kardec extrai do conjunto do Evangelho.
 
@@ -34,9 +34,9 @@ Kardec dedica os capítulos VI, VII e VIII da 1ª parte de [[wiki/obras/ceu-e-in
 
 3. **Incompatibilidade com a presciência divina.** Se Deus sabia desde a eternidade que certos Espíritos cairiam em "danação eterna" e ainda assim os criou, **criou-os para a perda** — o que contradiz a bondade. Se não sabia, não é onisciente. Em ambos os casos, nega-se um atributo essencial (cf. C&I, 1ª parte, cap. IX, item 11).
 
-4. **Incompatibilidade com a finalidade pedagógica das penas.** Em Kardec, as penas são **medicinais**, não vingativas — visam a regeneração do Espírito (LE q. 1009; ESE cap. V; C&I 2ª parte). A pena perpétua **não regenera**, apenas perpetua o sofrimento — é fim em si mesma, contrária à lógica do progresso.
+4. **Incompatibilidade com a finalidade pedagógica das penas.** Em Kardec, as penas são **medicinais**, não vingativas — visam a regeneração do Espírito (LE q. 1009; C&I 1ª parte cap. VII). A pena perpétua **não regenera**, apenas perpetua o sofrimento — é fim em si mesma, contrária à lógica do progresso.
 
-5. **Incompatibilidade com a universalidade do progresso.** Os Espíritos *"ensinam também não haver faltas irremissíveis, que a expiação não possa apagar"* (LE, Introdução, item VI). A descrição da escala dos Espíritos (LE q. 100–113) não conhece **categoria fixa** de "irremediáveis": todos os Espíritos progridem, ainda que com velocidades diferentes (q. 1015–1019).
+5. **Incompatibilidade com a universalidade do progresso.** Os Espíritos *"ensinam também não haver faltas irremissíveis, que a expiação não possa apagar"* (LE, Introdução, item VI). A descrição da escala dos Espíritos (LE q. 100–113) não conhece **categoria fixa** de "irremediáveis": todos os Espíritos progridem, ainda que com velocidades diferentes (q. 116).
 
 A síntese de Kardec das características das penas futuras (C&I, 1ª parte, cap. VII):
 
@@ -48,11 +48,11 @@ A síntese de Kardec das características das penas futuras (C&I, 1ª parte, cap
 | Natureza | **Medicinais**, não vingativas |
 | Lugar | **Estado moral**, não lugar físico ([[wiki/conceitos/inferno]]) |
 
-Kardec é explícito quanto à terminologia bíblica: a palavra grega *aiōnios* (traduzida por "eterno") significa, em muitas passagens, **duração longa e indeterminada**, não perpétua em sentido absoluto (C&I, 1ª parte, cap. VII, item 15). A construção apocalíptica *"para todo o sempre"* (gr. *eis aiōnas aiōnōn*, "pelos séculos dos séculos") tem na linguagem judaico-cristã do I século o sentido de **duração extensa**, paralela ao "eternamente" hebraico (*'olam*) — não infinitude metafísica em sentido tomista posterior.
+Kardec observa que "eterno e perpétuo empregam-se portanto no sentido de indeterminado" (C&I, 1ª parte, cap. VII, item 15, nota); ele fala do uso comum das palavras, não do grego. O termo do texto grego, *aiōnios* (traduzido por "eterno"), também admite o sentido de **duração longa e indeterminada** — observação filológica, não de Kardec. A construção apocalíptica *"para todo o sempre"* (gr. *eis aiōnas aiōnōn*, "pelos séculos dos séculos") tem na linguagem judaico-cristã do I século o sentido de **duração extensa**, paralela ao "eternamente" hebraico (*'olam*) — não infinitude metafísica em sentido tomista posterior.
 
 ## Posição tradicional (leitura literal)
 
-A teologia católica medieval (Agostinho, Tomás de Aquino) e a ortodoxia protestante reformada (Calvino, *Institutio* III.25) absolutizaram as passagens apocalípticas de tormento perpétuo, codificando o **inferno eterno** como dogma. O Concílio de Lyon II (1274) e o Concílio de Florença (1439) fixaram doutrinariamente a perpetuidade das penas. O catecismo da Igreja Católica (§1035) afirma: *"As penas do inferno [...] o ensinamento da Igreja afirma a existência do inferno e a sua eternidade."*
+A teologia católica medieval (Agostinho, Tomás de Aquino) e a ortodoxia protestante reformada (Calvino, *Institutio* III.25) absolutizaram as passagens apocalípticas de tormento perpétuo, codificando o **inferno eterno** como dogma. O Concílio de Lyon II (1274) e o Concílio de Florença (1439) fixaram doutrinariamente a perpetuidade das penas. O catecismo da Igreja Católica (§1035) afirma: *"A doutrina da Igreja afirma a existência do Inferno e a sua eternidade."*
 
 Esta leitura sustenta-se também em outras passagens neotestamentárias — Mt 25:41, 46 (ver [[wiki/divergencias/fogo-eterno-em-mateus-25]]); Mc 9:43–48; Hb 6:4–6 (ver [[wiki/divergencias/recaida-sem-arrependimento-em-hebreus]]); 2 Ts 1:9 — formando uma **cadeia textual** que, lida literalmente, parece sólida; lida pela hermenêutica espírita (alegórica e moral), descreve estados temporários de afastamento de Deus, não condenação irreversível.
 
@@ -66,13 +66,13 @@ A divergência é, todavia, **com a tradição dogmática** que fixou a leitura 
 
 ### Leitura espírita das passagens
 
-1. **"Lago de fogo e enxofre"** (Ap 19:20; 20:10, 14–15; 21:8) — alegoria do **estado de sofrimento moral autoinfligido** pelos Espíritos que persistem no mal. O fogo simboliza a dor moral da consciência (cf. C&I 1ª parte cap. VII, item IX); o enxofre, a queima dos vícios e apegos. A imagem é precursora simbólica do que C&I 2ª parte chama de "Espíritos sofredores" (caps. III–VII): Espíritos que, após a desencarnação, padecem em **estado** que reflete sua moral — **não lugar físico** com chamas literais.
+1. **"Lago de fogo e enxofre"** (Ap 19:20; 20:10, 14–15; 21:8) — alegoria do **estado de sofrimento moral autoinfligido** pelos Espíritos que persistem no mal. O fogo simboliza a dor moral da consciência (cf. LE q. 974, comentário); o enxofre, a queima dos vícios e apegos. A imagem é precursora simbólica do que C&I 2ª parte chama de "Espíritos sofredores" (cap. IV): Espíritos que, após a desencarnação, padecem em **estado** que reflete sua moral — **não lugar físico** com chamas literais.
 
-2. **"Segunda morte"** (Ap 2:11; 20:6, 14; 21:8) — alegoria da [[wiki/conceitos/morte-espiritual|morte espiritual]] prolongada. Não é aniquilação ontológica nem condenação irreversível: é **estado** de atrofia moral grave em que o Espírito **demora muito** para retomar o caminho do progresso. A "primeira morte" = morte física (separação alma-corpo, LE q. 150–166); a "segunda morte" = afastamento moral prolongado da vida espiritual plena. Quem participa da "primeira ressurreição" (Ap 20:6 — moralmente desperto antes mesmo da desencarnação) "não recebe dano da segunda morte" — formulação que lida pela hermenêutica espírita é descrição direta da **adesão consciente à moral** que evita o estado de queda prolongada.
+2. **"Segunda morte"** (Ap 2:11; 20:6, 14; 21:8) — alegoria da [[wiki/conceitos/morte-espiritual|morte espiritual]] prolongada. Não é aniquilação ontológica nem condenação irreversível: é **estado** de atrofia moral grave em que o Espírito **demora muito** para retomar o caminho do progresso. A "primeira morte" = morte física (separação alma-corpo, LE q. 150–166); a "segunda morte" = afastamento moral prolongado da vida espiritual plena. Quem participa da "primeira ressurreição" (Ap 20:6 — moralmente desperto antes mesmo da desencarnação) não recebe dano da segunda morte — formulação que lida pela hermenêutica espírita é descrição direta da **adesão consciente à moral** que evita o estado de queda prolongada.
 
-3. **"Tormento para todo o sempre"** (Ap 14:11; 20:10) — gr. *eis aiōnas aiōnōn*. A construção idiomática hebraico-grega designa **duração extensa** dentro da percepção do narrador, não infinitude metafísica. O sofrimento é **real** e pode ser **muito longo**, mas é **interrompível pelo arrependimento e pela reforma íntima** (LE q. 1009; C&I 1ª parte cap. VII; ESE cap. XVII).
+3. **Tormento "para todo o sempre"** (Ap 14:11; 20:10) — gr. *eis aiōnas aiōnōn*. A construção idiomática hebraico-grega designa **duração extensa** dentro da percepção do narrador, não infinitude metafísica. O sofrimento é **real** e pode ser **muito longo**, mas é **interrompível pelo arrependimento e pela reforma íntima** (LE q. 1009; C&I 1ª parte cap. VII).
 
-4. **"O livro da vida"** (Ap 20:12, 15; 21:27) — alegoria do **registro moral** do Espírito, escrito pelas próprias obras (cf. Ap 20:12 — *"foram julgados pelas coisas que estavam escritas nos livros, segundo as suas obras"*). Convergência **direta** com a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] (LE q. 636–640). Não estar "escrito no livro da vida" = não ter colocado ainda os atos morais que abrem o caminho ao progresso — estado **reversível** pela reforma.
+4. **"O livro da vida"** (Ap 20:12, 15; 21:27) — alegoria do **registro moral** do Espírito, escrito pelas próprias obras (cf. Ap 20:12 — *"foram julgados pelas coisas que estavam escritas nos livros, segundo as suas obras"*). Convergência **direta** com a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] (LE q. 964). Não estar "escrito no livro da vida" = não ter colocado ainda os atos morais que abrem o caminho ao progresso — estado **reversível** pela reforma.
 
 5. **"Adoradores da besta"** (Ap 14:9–11) — alegoria dos Espíritos que aderem ao sistema corruptor (Mamon coletivo, ESE cap. XVI), submetendo a consciência ao poder material. O "tormento" descrito é o **sofrimento moral** consequente à adesão; "para todo o sempre" enquanto persistem na adesão — não independente do estado moral.
 
@@ -82,9 +82,9 @@ Três fatores históricos contribuem para a intensidade da linguagem das penas n
 
 1. **Função consoladora ante a perseguição.** Escrita c. 95 d.C. sob Domiciano, dirigida a comunidades que viam mártires sendo executados pelo Império, a carta usa imagens fortes da **derrota final dos perseguidores** para sustentar a fidelidade dos perseguidos. Apresentar Roma como Babilônia condenada ao "lago de fogo" é, em chave histórica, **conforto pastoral** — não receituário cosmológico.
 
-2. **Convenção do gênero apocalíptico judaico.** O gênero literário emprega imagens **hiperbólicas** de juízo (cf. *1 Enoque* 10:6; 18:11–16; 90:24–27, com vocabulário paralelo: "abismo de fogo", "vale de fogo eterno"). A audiência judaico-cristã do I século sabia decifrar a hipérbole como linguagem de **denúncia** moral, não cronograma cosmológico.
+2. **Convenção do gênero apocalíptico judaico.** O gênero literário emprega imagens **hiperbólicas** de juízo (cf. *1 Enoque* 10:13; 18:11–16; 54:1–2; 90:24–27, com vocabulário paralelo: abismo de fogo, vale de fogo). A audiência judaico-cristã do I século sabia decifrar a hipérbole como linguagem de **denúncia** moral, não cronograma cosmológico.
 
-3. **Limites da revelação no I século.** A doutrina detalhada das penas medicinais e do progresso indefinido só seria sistematizada quase dois milênios depois, na Codificação de Kardec. O Apocalipse usa o vocabulário disponível ("fogo", "enxofre", "tormento", "para todo o sempre") porque era o **imaginário escatológico** acessível à audiência, não porque descreve com precisão técnica o estado pós-morte. A revelação progressiva do Consolador (Jo 14:16; 16:13) traz, no XIX, o vocabulário mais preciso — Codificação de Kardec (LE q. 1009; C&I, 1ª parte, cap. VII; LM, 2ª parte, cap. XXIV).
+3. **Limites da revelação no I século.** A doutrina detalhada das penas medicinais e do progresso indefinido só seria sistematizada quase dois milênios depois, na Codificação de Kardec. O Apocalipse usa o vocabulário disponível ("fogo", "enxofre", "tormento", "para todo o sempre") porque era o **imaginário escatológico** acessível à audiência, não porque descreve com precisão técnica o estado pós-morte. A revelação progressiva do Consolador (Jo 14:16; 16:13) traz, no XIX, o vocabulário mais preciso — Codificação de Kardec (LE q. 1009; C&I, 1ª parte, caps. VI–VII).
 
 ## Status
 
@@ -110,7 +110,7 @@ A divergência companheira em cap. 12 e 20 sobre o **diabo nomeado como entidade
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Apocalipse 14:10–11; 19:20; 20:6, 10, 14–15; 21:8.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. **1ª parte caps. VI–VIII** (refutação das penas eternas; cessação das penas futuras; código penal da vida futura); 2ª parte caps. III–VII (relatos de Espíritos sofredores).
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 100–113 (escala espírita); q. 636–640 (lei de causa e efeito); **q. 1009** ("nenhuma falta é irremissível"); q. 1015–1019 (universalidade do progresso).
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. III, item 6 (uso bíblico da palavra "eterno"); cap. V (bem-aventurados os aflitos); cap. XVII (sede perfeitos).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte caps. VI–VIII** (refutação das penas eternas; cessação das penas futuras; código penal da vida futura); 2ª parte caps. IV–VII (relatos de Espíritos sofredores).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 100–113 (escala espírita); q. 964 (as leis de Deus regem todas as ações); **q. 1009**; q. 116 (universalidade do progresso).
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. V (bem-aventurados os aflitos); cap. XVII (sede perfeitos).
 - AUNE, David E. *Revelation 17–22*. Word Biblical Commentary 52C. Dallas: Word, 1998. (Análise da linguagem apocalíptica de juízo; *aiōnios*; tradição de Daniel e 1 Enoque.)

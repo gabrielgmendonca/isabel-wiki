@@ -16,15 +16,15 @@ Imputação consciente de fato falso desonroso a outrem. Forma severa de **maled
 
 Kardec não dedica capítulo próprio à calúnia, mas a doutrina cobre o tema em três frentes:
 
-**Como infração da Lei de Justiça, Amor e Caridade.** O preceito "não façais aos outros o que não quereríeis que vos fizessem" (LE, q. 822) é a régua: a calúnia rompe simultaneamente a justiça (atribui o que não é) e a caridade (fere sem necessidade). Está contemplada no item 4 da definição evangélica de caridade: caridade em pensamento, palavras e ações (ESE, cap. XV).
+**Como infração da Lei de Justiça, Amor e Caridade.** O preceito "não façais aos outros o que não quereríeis que vos fizessem" (LE, q. 822) é a régua: a calúnia rompe simultaneamente a justiça (atribui o que não é) e a caridade (fere sem necessidade). Fere também a caridade que se pratica "por pensamentos, por palavras e por ações" (ESE, cap. XIII, item 10).
 
-**Como dever de perdão e amor aos inimigos.** O ESE cap. X (Bem-aventurados os misericordiosos), item 6, ensina que "se vos reservais o direito de ver os defeitos dos outros, com que direito exigis que eles fechem os olhos sobre os vossos?" O ESE cap. XII (Amai os vossos inimigos) estende a regra à categoria-limite — a vítima da calúnia é convocada a perdoar, não a retribuir.
+**Como dever de perdão e amor aos inimigos.** O ESE cap. X (Bem-aventurados os misericordiosos), item 13, ensina que "não devemos julgar com mais severidade os outros, do que nos julgamos a nós mesmos?" O ESE cap. XII (Amai os vossos inimigos) estende a regra à categoria-limite — a vítima da calúnia é convocada a perdoar, não a retribuir.
 
-**Como infração à norma sobre a língua.** Kardec cita Tg 3 — "a língua é um pequeno membro [...] poderoso instrumento de bem ou de mal" — e remete o leitor à severidade do tema entre os primeiros cristãos. A calúnia é, no idioma de Tiago, manifestação grave do mal uso da palavra.
+**Como infração à norma sobre a língua.** A Epístola de Tiago trata da língua como pequeno membro capaz de grandes estragos (Tg 3:5–8). A calúnia é, no idioma de Tiago, manifestação grave do mal uso da palavra.
 
 **No paralelo bíblico**, At 5:1-11 (Ananias e Safira) e a história das pythonissas e exorcistas (At 16; 19) mostram como a falsidade pública é tratada com seriedade pelos apóstolos, ainda que sem o quadro doutrinário de Kardec da reparação. O caso de Ananias e Safira gera divergência aberta na wiki — ver [[wiki/divergencias/morte-de-ananias-e-safira]] (a morte fulminante por mentira é incompatível com a progressividade das penas em C&I 1ª parte).
 
-A consequência espiritual da calúnia, na chave do Pentateuco, segue a Lei de Causa e Efeito: o caluniador atrai a si o sofrimento moral correspondente — "carregaremos todos o nosso fardo" — e cria, para si, a obrigação de reparar (C&I, 1ª parte, cap. VII, item 16). Ver [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] e [[wiki/conceitos/expiacao-e-reparacao]].
+A consequência espiritual da calúnia, na chave do Pentateuco, segue a Lei de Causa e Efeito: o caluniador atrai a si o sofrimento moral correspondente — "cada qual levará a sua própria carga" — e cria, para si, a obrigação de reparar (Gl 6:5; C&I, 1ª parte, cap. VII, item 16). Ver [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] e [[wiki/conceitos/expiacao-e-reparacao]].
 
 ## A calúnia como "monstro invisível"
 
@@ -46,11 +46,11 @@ Hoje, Alfredo é administrador do Posto e — gesto-chave — **trouxe Paulo** s
 
 > "Há muitos anos conversa com Paulo, diariamente. Nos primeiros tempos, aproximava-se do enfermo, como necessitado de reconciliação; depois, como pessoa caridosa; mais tarde adquiriu entendimento, comparando situações; em seguida, sentiu piedade; logo após, experimentou simpatia e, presentemente, conquistou a verdadeira fraternidade, o amor sublime de irmão pelo ex-inimigo." (*Os Mensageiros*, cap. 27)
 
-A escala — reconciliação obrigatória → caridade → entendimento → piedade → simpatia → fraternidade → amor — é apresentada como **percurso operacional** do "amai os inimigos" (ESE, cap. XII), não como conversão súbita.
+A escala — reconciliação obrigatória → caridade → entendimento → piedade → simpatia → fraternidade → amor — é apresentada como **percurso operacional** do "Amai os vossos inimigos" (ESE, cap. XII), não como conversão súbita.
 
 ## Tutela inversa como mecanismo de reparação
 
-O fechamento do caso é a parte doutrinariamente mais densa. Paulo vai reencarnar em breve **como filho de uma das mulheres que caluniou** na vida anterior. Aniceto explica que Ismália intercedeu para que isso ocorresse com discrição — para que Paulo, "ao retomar a razão plena, não se sinta humilhado, com o benefício das próprias vítimas" (cap. 27).
+O fechamento do caso é a parte doutrinariamente mais densa. Paulo vai reencarnar em breve **como filho de uma das mulheres que caluniou** na vida anterior. Aniceto explica que Ismália intercedeu para que isso ocorresse com discrição — para que Paulo, "ao retomar a razão plena, se sinta humilhado, com o benefício das próprias vítimas" (cap. 27).
 
 A figura é a **tutela inversa**: a vítima reconciliada se torna o instrumento da cura do agressor. É o complemento operacional do mandamento evangélico — não basta perdoar, é preciso (quando possível) atrair o caluniador para o próprio raio de ação reparadora. Articula-se com [[wiki/conceitos/expiacao-e-reparacao]]: arrependimento + expiação + reparação ativa, com a reparação muitas vezes envolvendo o ex-prejudicado como agente.
 
@@ -74,8 +74,8 @@ A figura é a **tutela inversa**: a vítima reconciliada se torna o instrumento 
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. X (Bem-aventurados os misericordiosos), XII (Amai os vossos inimigos), XV (Fora da caridade não há salvação). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. X (Bem-aventurados os misericordiosos), XII (Amai os vossos inimigos), XIII (Não saiba a vossa mão esquerda o que dê a vossa mão direita). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*, q. 873-892 (Lei de Justiça, Amor e Caridade). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Manuel Justiniano Quintão. FEB.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
 - XAVIER, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944, caps. 17 e 27. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].
 - Bíblia ACF — Tiago 3 (Sobre a língua); Atos 5:1-11. Edição: [[wiki/biblia/tiago/3]].

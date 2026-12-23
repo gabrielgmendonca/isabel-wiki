@@ -30,7 +30,7 @@ A tradição cristã posterior absolutizou o argumento: Agostinho (séc. IV–V)
 
 ## Posição de Kardec
 
-Kardec rejeita a ideia de culpa herdada de Adão em três eixos articulados.
+Kardec rejeita a ideia de culpa herdada de Adão em quatro eixos articulados.
 
 ### 1. Lei moral na consciência de cada Espírito
 
@@ -39,10 +39,9 @@ A lei moral não é um pacto que uma falta ancestral possa revogar nem contamina
 > **Q. 621** — "Onde está escrita a lei de Deus?
 > — Na consciência." (LE, q. 621)
 
-Cada Espírito é responsável por suas próprias faltas, adquiridas em sua própria trajetória. Na leitura de LE q. 612, a "queda" é pessoal e histórica de cada alma, não evento ancestral coletivo:
+Cada Espírito é responsável por suas próprias faltas, adquiridas em sua própria trajetória. A "queda do homem" é, em LE q. 122 e 262, a escolha pessoal de cada Espírito, não evento ancestral coletivo:
 
-> **Q. 612** — "Conservam os Espíritos, uns para com os outros, as afeições que tiveram na Terra?
-> — Sem dúvida, os Espíritos elevados se amam com afeição pura; mas os Espíritos inferiores conservam muitas vezes as paixões que tinham na Terra."
+> **Q. 122** — "É o que se contém na grande figura emblemática da queda do homem e do pecado original: uns cederam à tentação, outros resistiram." (LE, q. 122)
 
 O mecanismo moral é individual e pedagógico, não hereditário.
 
@@ -62,13 +61,11 @@ O que Paulo descreve como consequência universal de uma falta ancestral, o Espi
 
 > "De duas espécies são as vicissitudes da vida, ou, se o preferirem, promanam de duas fontes bem diferentes, que importa distinguir. Umas têm sua causa na vida presente; outras, fora desta vida." (ESE, cap. V, item 4)
 
-A "morte que passou a todos" (Rm 5:12) é, na leitura espírita, a condição da encarnação em mundo de expiações e provas (C&I, 1ª parte, cap. III) — não marca de culpa ancestral, mas **passagem natural** num planeta em processo de progresso moral. Ver [[wiki/conceitos/provas-e-expiacoes]], [[wiki/conceitos/mundos-de-expiacao-e-provas]].
+A "morte passou a todos" (Rm 5:12) é, na leitura espírita, a condição da encarnação em mundo de expiações e provas (ESE, cap. III, itens 4 e 13–15) — não marca de culpa ancestral, mas **passagem natural** num planeta em processo de progresso moral. Ver [[wiki/conceitos/provas-e-expiacoes]], [[wiki/conceitos/mundos-de-expiacao-e-provas]].
 
 ### 4. Rejeição explícita do dogma
 
-Kardec, em *O Céu e o Inferno* (1ª parte, cap. VII), é explícito ao rejeitar a pena eterna que o dogma do pecado original fundamentava. A herança de culpa ancestral e a condenação irreversível dos não-batizados são absurdos morais diante de um Deus infinitamente justo:
-
-> "Que Deus seria esse que puniria eternamente a sua criatura pela falta de um só instante? [...] A noção de pena perpétua é incompatível com o Criador infinitamente bom e justo." (parafraseando C&I, 1ª parte, cap. VII; cf. [[wiki/conceitos/penas-eternas]])
+Em *O Céu e o Inferno*, o código penal da vida futura estabelece que cada um responde pelas próprias faltas e que ninguém sofre a pena das faltas de outrem, a menos que tenha dado lugar a elas (C&I, 1ª parte, cap. VII, item 21). A culpa herdada de Adão não cabe nesse princípio; a pena eterna que dela se deduz é refutada no capítulo anterior (C&I, 1ª parte, cap. VI; ver [[wiki/conceitos/penas-eternas]]).
 
 ## Análise
 
@@ -90,7 +87,7 @@ Três camadas de leitura espírita mitigam ou contextualizam o conflito, mas nã
 | Solução exterior e representativa (Cristo morre por nós) | Solução interior e ativa (cada um se redime pelo próprio esforço moral, com o exemplo de Jesus como guia — LE q. 625; ESE cap. XVII) |
 | Sofrimento como consequência universal da falta de Adão | Sofrimento como prova escolhida ou expiação de faltas próprias (ESE cap. V) |
 
-A **redenção pela morte vicária** (Cristo paga pela humanidade) é também ponto delicado: o Espiritismo reconhece Jesus como o mais elevado modelo oferecido à Terra (LE q. 625) e como aquele que "paga" com sua vida e ensino o preço da didática divina, **mas não** como substituto que quite culpas alheias. Cada um é autor de sua obra: "a fé sem obras é morta" (Tg 2:17), "o homem responde por todo mal que haja resultado de não haver praticado o bem" (LE q. 642).
+A **redenção pela morte vicária** (Cristo paga pela humanidade) é também ponto delicado: o Espiritismo reconhece Jesus como o mais elevado modelo oferecido à Terra (LE q. 625), mas não como substituto que quite culpas alheias. Cada um é autor de sua obra: "a fé sem obras é morta" (Tg 2:26), o homem "responderá por todo mal que haja resultado de não haver praticado o bem" (LE q. 642).
 
 ### Relação com outras divergências
 
@@ -107,7 +104,7 @@ Leituras tipológicas ou retóricas de Paulo atenuam o conflito, mas a tradiçã
 ## Páginas relacionadas
 
 - [[wiki/obras/epistola-aos-romanos]] — cap. 5
-- [[wiki/obras/livro-dos-espiritos]] — q. 612, 621, 642
+- [[wiki/obras/livro-dos-espiritos]] — q. 122, 262, 621, 642
 - [[wiki/obras/genese]] — cap. III (origem do mal); cap. XI (raça adâmica e anterioridade da presença humana)
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. V (bem-aventurados os aflitos)
 - [[wiki/conceitos/origem-do-mal]]
@@ -122,7 +119,7 @@ Leituras tipológicas ou retóricas de Paulo atenuam o conflito, mas a tradiçã
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Epístola aos Romanos, 5:12–19.
-- KARDEC, Allan. *O Livro dos Espíritos*. Q. 612, 617–621, 636–640, 642. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
+- KARDEC, Allan. *O Livro dos Espíritos*. Q. 122, 262, 617–621, 636–640, 642. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *A Gênese*. Cap. III (origem do mal), itens 1–12; cap. XI (raça adâmica), itens 38–44. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V — "Bem-aventurados os aflitos", esp. itens 3–12. Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII (penas temporárias e reparadoras; rejeição das penas eternas). Trad. Manuel Quintão. FEB.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII (penas temporárias e reparadoras; rejeição das penas eternas). Trad. Maria Leonor Loureiro. IPEAK.

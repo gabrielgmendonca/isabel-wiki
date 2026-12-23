@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição
 
-> "A alma é um Espírito encarnado." (LE, q. 134)
+> "Que é a alma? — Um Espírito encarnado." (LE, q. 134)
 
 As almas e os Espíritos são a **mesma coisa**: antes de unir-se ao corpo, a alma é um dos seres inteligentes do mundo invisível; temporariamente reveste um invólucro carnal para se purificar e esclarecer (LE, q. 134, letra b).
 

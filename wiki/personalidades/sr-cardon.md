@@ -31,4 +31,4 @@ Não goza ainda da felicidade que entreviu, pois se rebelou contra os pensamento
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sr. Cardon". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sr. Cardon". Trad. Maria Leonor Loureiro. IPEAK.

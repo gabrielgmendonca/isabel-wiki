@@ -26,9 +26,9 @@ A função doutrinária é tripla:
 
 2. **Identificação programática do ponto de partida materialista/ateísta.** Kardec faz o que considera obrigatório antes de discutir qualquer crítica ao Espiritismo: descer ao princípio. Para ele, Figuier parte da **negação da alma e de qualquer força fora da matéria** — *"Dizer que é por uma instintiva e injustificada desconfiança em suas próprias forças que o homem é levado a colocar acima de si forças invisíveis, [...] não é apenas materialismo, mas ateísmo"* (RE, set/1860). Esse ponto de partida invalida o crítico em matéria de Espiritismo: *"Quem não admite um Espírito em si não pode admiti-lo fora de si"*.
 
-3. **Refutação técnica da teoria hipnose-sugestão como causa única.** Em dez/1860 Kardec demole o quarto volume de Figuier ponto por ponto — anacronismo histórico (*"como ignora o Sr. Figuier que Tertuliano fala em termos explícitos das mesas girantes e falantes? Que os chineses conheciam esse fenômeno desde tempos imemoriais?"*); falta de observação direta; teoria dos *"sleep nervoso"* contraditada por fatos que Figuier *"passa em silêncio, por uma razão muito simples: é que não os conhece"*.
+3. **Refutação técnica da teoria hipnose-sugestão como causa única.** Em dez/1860 Kardec demole o quarto volume de Figuier ponto por ponto — anacronismo histórico (*"como ignora o Sr. Figuier que Tertuliano fala em termos explícitos das mesas girantes e falantes? Que os chineses conheciam esse fenômeno desde tempos imemoriais?"*); falta de observação direta; teoria do *"sono nervoso"* contraditada por fatos que Figuier *"passa em silêncio, por uma razão muito simples: é que não os conhece"*.
 
-A polêmica é matriz programática para o tratamento ulterior em [[wiki/obras/genese]] caps. XIII–XV ("Os fluidos / Os milagres / Os fluidos espíritas").
+O tema do maravilhoso volta em [[wiki/obras/genese]] caps. XIII–XV ("Caracteres dos milagres", "Os fluidos", "Os milagres do Evangelho").
 
 ## Citações relevantes
 
@@ -54,21 +54,21 @@ Sobre o anacronismo histórico de Figuier:
 
 Sobre o efeito propagandístico involuntário:
 
-> *"Não se poderia crer no número de adeptos que, sem o querer, fez o Sr. Louis Figuier com a sua *Histoire du merveilleux*, na qual pretende tudo explicar pela alucinação, quando, em definitivo, nada explica, porque seu ponto de partida é a negação de toda força fora da Humanidade e sua teoria material não pode resolver todos os casos."* (RE, nov/1860, "Bibliografia — Carta de um católico")
+> *"Não se poderia crer no número de adeptos que, sem o querer, fez o Sr. Louis Figuier com a sua *Histoire du merveilleux [...] na qual pretende tudo explicar pela alucinação, quando, em definitivo, nada explica, porque seu ponto de partida é a negação de toda força fora da Humanidade e sua teoria material não pode resolver todos os casos."* (RE, nov/1860, "Bibliografia — Carta de um católico")
 
 ## Obras associadas
 
 - ***Histoire du merveilleux dans les temps modernes*** (4 vols., 1860) — obra refutada na *Revista Espírita* de 1860. O 4º volume trata especificamente das mesas girantes e dos médiuns.
 - *La Terre avant le déluge* (1863) — popularização da geologia pré-histórica.
 - *Les Merveilles de la Science* (1867–1869) — divulgação científica em vários volumes.
-- *Le Lendemain de la mort, ou la vie future selon la science* (1871) — Figuier propõe, paradoxalmente, uma teoria da vida pós-morte em planetas de outros sistemas estelares; afastamento parcial de seu materialismo de 1860.
+- *Le Lendemain de la mort, ou la vie future selon la science* (1871) — Figuier propõe, paradoxalmente, uma teoria da vida pós-morte: a alma ainda imperfeita reencarna sem lembrança do passado, e a já purificada passa a "ser sobre-humano" no éter que envolve a Terra, até habitar o Sol; afastamento parcial de seu materialismo de 1860.
 
 ## Páginas relacionadas
 
 - [[wiki/conceitos/maravilhoso-e-sobrenatural]] — recusa programática das categorias por Kardec, formulada em refutação a Figuier.
 - [[wiki/conceitos/discernimento-dos-espiritos]] — método de Kardec de descer ao ponto de partida do crítico.
 - [[wiki/obras/revista-espirita-1860]] — três artigos de refutação (set, set, dez/1860).
-- [[wiki/personalidades/sao-luis]] — orientador da SPEE; controle universal aplicado.
+- [[wiki/personalidades/sao-luis]] — orientador da SPEE.
 
 ## Fontes
 

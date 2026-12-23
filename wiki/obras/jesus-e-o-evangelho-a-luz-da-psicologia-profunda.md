@@ -30,7 +30,7 @@ status: ativo
 
 ## Estrutura
 
-Volume comemorativo dos **dois mil anos do nascimento de Jesus**. Joanna de Ângelis comenta um item específico de cada um dos primeiros 27 capítulos do *Evangelho Segundo o Espiritismo*, totalizando **35 capítulos breves** + prefácio. O método é declarado já no prefácio: *"Firmada nas excelentes colocações expostas por Allan Kardec em O Evangelho Segundo o Espiritismo, comenta um item de cada capítulo desse Livro extraordinário da Doutrina Espírita, conclamando o indivíduo à mudança de comportamento e de atitudes perante a vida."*
+Volume comemorativo dos **dois mil anos do nascimento de Jesus**. Joanna de Ângelis comenta itens dos primeiros 27 capítulos do *Evangelho Segundo o Espiritismo* em **35 capítulos breves** + prefácio. O método é declarado já no prefácio: *"Firmada nas excelentes colocações expostas por Allan Kardec em O Evangelho Segundo o Espiritismo, comenta um item de cada capítulo desse Livro extraordinário da Doutrina Espírita, conclamando o indivíduo à mudança de comportamento e de atitudes perante a vida."*
 
 A novidade dentro da Série Psicológica de Joanna não é o eixo Jesus-psicoterapeuta — já consolidado em [[wiki/obras/jesus-e-atualidade]] (1989) — mas a **chave hermenêutica explicitamente junguiana**: sombra coletiva e sombra individual, Self/Eu profundo vs. ego, anima/animus, arquétipos. Onde [[wiki/obras/o-ser-consciente]] e [[wiki/obras/o-despertar-do-espirito]] adotam o vocabulário da Quarta Força (Psicologia Transpessoal), aqui Joanna recua até a fonte junguiana e a aplica diretamente à leitura de Kardec do Evangelho.
 
@@ -47,12 +47,12 @@ A novidade dentro da Série Psicológica de Joanna não é o eixo Jesus-psicoter
 | 7 | O jugo leve | VI, item 7 | Mt 11:28 |
 | 8 | O maior | VII, item 6 | Mt 18:4 |
 | 9 | Escândalos | VIII, item 12 | Mt 18:7 |
-| 10 | A paciência | IX, item 7 | — |
-| 11 | Reconciliação | X, item 6 | — |
+| 10 | A paciência | IX, item 7 | Mt 5:9 |
+| 11 | Reconciliação | X, item 6 | Mt 5:26 |
 | 12 | Julgamentos | X, item 10 | — |
-| 13 | Libertação pelo amor | XI, item 8 | — |
-| 14 | O egoísmo | XI, item 11 | — |
-| 15 | A vingança | XII, item 9 | — |
+| 13 | Libertação pelo amor | XI, item 8 | Mt 22:39 |
+| 14 | O egoísmo | XI, item 11 | Lc 6:31 |
+| 15 | A vingança | XII, item 9 | Mt 5:39 |
 | 16 | O ódio | XII, item 10 | Lc 6:36 |
 | 17 | Os infortúnios ocultos | XIII, item 4 | Mt 8:4 |
 | 18 | A beneficência | XIII, item 11 | Mt 6:1 |
@@ -84,8 +84,8 @@ A obra introduz, de forma articulada, a terminologia da [[wiki/conceitos/psicolo
 - **Sombra individual / lado escuro da personalidade** — instintos primários, ego autodefensor, "fixações do trânsito pelos instintos primários" (cap. 4). A "auto-iluminação" do cap. 5 é a diluição da sombra pelo amor.
 - **Self / Eu profundo / Si** — núcleo divino latente, "deus interno que se encontra adormecido" (cap. 24). O ensinamento de Jesus é descrito como "evolução do Self, iluminando a sombra e vencendo-a" (cap. 1).
 - **Anima/Animus** — Jesus como "Exemplo da perfeita identificação da anima com o animus" (prefácio). Releitura do Bom Samaritano (cap. 21) com a hospedaria como anima e o hospedeiro como animus; mesma grade aplicada à árvore-fruto da mediunidade (cap. 28).
-- **Arquétipos** — relidos não só como inconsciente coletivo da espécie, mas com **raiz reencarnacionista** ("Os Seus arquétipos procediam de outras imagens ancestrais representativas de patamares vibratórios superiores", cap. 23). Convergente com a discordância parcial nominal de Jung registrada em *[[wiki/obras/vida-desafios-e-solucoes|Vida: Desafios e Soluções]]* cap. 7.
-- **Selbst** — termo alemão usado uma única vez (cap. 16, sobre o ódio): "matar Jesus significava, no inconsciente coletivo de então, assassinar [...] o Selbst, interpretado como a imagem de Deus no homem". Não há identificação ontológica entre Self e Deus — Joanna mantém "Jesus e Deus são independentes".
+- **Arquétipos** — relidos não só como inconsciente coletivo da espécie, mas com **raiz reencarnacionista** ("Os Seus arquétipos procediam de outras imagens ancestrais representativas de Paramos vibratórios superiores", cap. 23). Convergente com a discordância parcial nominal de Jung registrada em *[[wiki/obras/vida-desafios-e-solucoes|Vida: Desafios e Soluções]]* cap. 7.
+- **Selbst** — termo alemão usado uma única vez (cap. 16, sobre o ódio): "matar Jesus significava, no inconsciente coletivo de então, assassinar [...] ao Selbst, interpretado como a imagem de Deus no homem". Não há identificação ontológica entre Self e Deus — Joanna mantém "Jesus e Deus são independentes".
 
 ### 2. Cristologia antitrinitária de Kardec
 
@@ -95,7 +95,7 @@ Tese reafirmada com vigor especialmente nos caps. 4, 16, 17 e 32:
 - *"Jesus e Deus são independentes: um é Ser criado, e outro é o Criador. A ultrapassada ortodoxia teológica responsável pela composição do Filho-Pai, tornando-O Incausado, atropela a lógica e a ética mais elementares"* (cap. 16).
 - Reafirmação da **unicidade da reencarnação de Jesus na Terra**: *"Jesus-Homem, que nunca se reencarnara antes na Terra, apresenta-se-nos como o Ser integrado, que houvera adquirido conhecimento e amor, e viera experimentar provações e ultrajes, a fim de conseguir êxito na tarefa que Lhe fora confiada por Deus"* (cap. 5). Alinhada com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. I, item 4.
 
-A obra rejeita explicitamente a leitura sacrificial-redentora: Joanna afirma que Deus *não* "ofereceu o sangue do Seu filho para aplacar a própria fúria, desse modo salvando a Humanidade" (cap. 23) — o assassinato de Jesus foi "um crime hediondo" e não um deicídio cósmico (cap. 6).
+A obra rejeita explicitamente a leitura sacrificial-redentora: Joanna afirma que Deus *não* ofereceu "o sangue do Seu filho para aplacar a própria fúria, desse modo salvando a Humanidade" (cap. 23) — o assassinato de Jesus foi "um crime hediondo" e não um deicídio cósmico (cap. 6).
 
 ### 3. Reencarnação como psicoterapia
 
@@ -116,10 +116,10 @@ Comenta ESE III, item 3 (Jo 14:2 — "Há muitas moradas na casa de meu Pai"). A
 ### 5. Aportes psicológicos específicos
 
 - **Bem-aventuranças (cap. 6)** — *"o canto das Bem-aventuranças é o poema de maior destaque na constelação dos discursos de Jesus"*. Distingue duas desgraças: a dos infortúnios externos (que podem ser bênçãos formativas) e a "desgraça real" do autor de injustiças contra outrem.
-- **Jesus-Terapeuta preventivo (cap. 7)** — não basta curar a manifestação; é preciso erradicar a causa antes que a sombra produza ação malévola. *"O médico é sacerdote do amor"* — crítica à frieza esculápica.
-- **Criança como modelo do Self (cap. 8)** — a inocência infantil é "fantástica conquista do Self" que escapa às disputas do ego. Lê o episódio dos discípulos disputando a primazia (Mt 18) como "encontro do ego doentio com o libertador".
+- **Jesus como médico das almas (caps. 6, 7 e 9)** — *"O médico é sacerdote do amor"*, contra a frieza no trato com o doente (cap. 6); Jesus oferece a terapia que recupera e a que evita novos comprometimentos (cap. 7); é preciso erradicar na origem a causa da futura ação malévola (cap. 9).
+- **Criança como modelo do Self (cap. 8)** — a criança serve de modelo de pureza e inocência porque ainda não entrou no uso da razão e do discernimento do Bem e do Mal, que Joanna chama de "fantástica conquista do Self". Lê o episódio dos discípulos disputando a primazia (Mt 18) como "encontro do ego doentio com o libertador".
 - **Bom Samaritano em chave anima/animus (cap. 21)** — articulação detalhada: hospedaria = anima maternal, hospedeiro = animus paternal, samaritano = consciência humanizada que reconhece o irmão. *"Há uma harmonia psicológica tão profunda na parábola que encanta e concede-lhe caráter de integração num conteúdo perfeito."*
-- **Avareza como instinto patriarcal (cap. 23)** — relê Lc 12:20 desconstruindo o "patriarcado da consciência" projetado em Deus. Jesus *"jamais veio para julgar e condenar"*; nunca foi "dominado por representações inconscientes arquetípicas" porque seus arquétipos eram de procedência espiritual superior.
+- **Avareza como instinto primário e "herança patriarcal" (cap. 23)** — relê Lc 12:20 desconstruindo o "patriarcado da consciência" que se quer imputar a Jesus na figura do juiz. Jesus *"jamais veio para julgar e condenar"*; nunca foi dominado por representações inconscientes arquetípicas porque seus arquétipos eram de procedência espiritual superior.
 - **Tabor / transfiguração (cap. 26)** — Moisés e Elias retornam "desvestidos de matéria" para confirmar o ministério de Jesus. Joanna lê o evento como **revogação implícita da proibição mosaica de comunicação com o mundo espiritual** (Lv 19:31; Dt 18:10-11): a interdição era pedagógica para o povo recém-saído da escravidão; agora, com Jesus, a [[wiki/conceitos/mediunidade|mediunidade]] é reaberta como faculdade legítima.
 - **Mediunidade como árvore-anima e fruto-animus (cap. 28)** — *"A árvore, representando a anima da mediunidade, oferece o fruto, seu animus, em perfeita identidade. [...] O profeta e as suas revelações, o animus e a anima da imagem elucidadora, compõem a unidade que, pela qualidade demonstrará se a sua é uma origem saudável."* Pela primeira vez na obra, Joanna nomeia explicitamente que neste capítulo a [[wiki/conceitos/psicologia-transpessoal|Psicologia Transpessoal]] toma o lugar da Psicologia Profunda.
 - **Jesus-Psicoterapeuta (cap. 32)** — capítulo-síntese do eixo terapêutico: *"O Homem-Jesus, totalmente livre da sombra individual como da coletiva, [...] penetrava com facilidade na problemática profunda do ser, direcionando-se às causas essenciais que modelam a existência terrena."*
@@ -177,7 +177,7 @@ Comenta ESE III, item 3 (Jo 14:2 — "Há muitas moradas na casa de meu Pai"). A
 **Nenhuma divergência estrutural com Kardec identificada.** A obra opera no registro de **aprofundamento psicológico** sobre leitura de Kardec do Evangelho. Pontos sensíveis investigados:
 
 - **Universalismo religioso** (cap. 4): consistente com ESE Introdução, item III — Kardec já reconhece superioridade moral de Jesus sem negar antecessores morais.
-- **"Selbst / imagem de Deus"** (cap. 16): Joanna não identifica Deus com o ego ou com qualquer estrutura psíquica humana; afirma "Jesus e Deus são independentes".
+- **Selbst / "imagem de Deus"** (cap. 16): Joanna não identifica Deus com o ego ou com qualquer estrutura psíquica humana; afirma "Jesus e Deus são independentes".
 - **Ressurreição** (cap. 5): explicitamente reencarnação, não retorno corporal milagroso — alinhada com [[wiki/obras/livro-dos-espiritos|LE]] q. 1010 e [[wiki/conceitos/reencarnacao|reencarnação]].
 - **"Filho-Pai" / Trindade** (cap. 4 e 16): rejeição explícita — alinhada com Kardec.
 

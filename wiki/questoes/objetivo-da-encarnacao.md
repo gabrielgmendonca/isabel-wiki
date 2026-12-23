@@ -40,7 +40,7 @@ A frase mais comentada da q. 132 é a que define expiação por inclusão, não 
 
 > "Mas, para alcançarem essa perfeição, têm que sofrer todas as vicissitudes da existência corporal: nisso é que está a expiação."
 
-O ponto é decisivo. Expiação aqui **não** é o castigo aplicado a quem caiu — é o conjunto das vicissitudes da vida corporal, que **todo** Espírito atravessa em busca da perfeição. A q. 133 confirma: "Todos são criados simples e ignorantes e se instruem nas lutas e tribulações da vida corporal. Deus, que é justo, não podia fazer felizes a uns, sem fadigas e trabalhos, conseguintemente sem mérito." Mesmo o Espírito que seguiu o caminho do bem desde o princípio passa pelo esforço da vida corporal — só "chega mais depressa ao fim".
+O ponto é decisivo. Expiação aqui **não** é o castigo aplicado a quem caiu — é o conjunto das vicissitudes da vida corporal, que **todo** Espírito atravessa em busca da perfeição. A q. 133 confirma: "Todos são criados simples e ignorantes e se instruem nas lutas e tribulações da vida corporal. Deus, que é justo, não podia fazer felizes a uns, sem fadigas e trabalhos, conseguintemente sem mérito." Mesmo o Espírito que seguiu o caminho do bem desde o princípio passa pelo esforço da vida corporal — só chega mais depressa ao fim.
 
 A distinção fina aparece na cláusula "para uns, é expiação; para outros, missão". Aqui sim, expiação tem o sentido reparador estrito: para o Espírito que precisa reparar faltas, a vida corporal toma a forma de [[wiki/conceitos/provas-e-expiacoes|provas e expiações]]; para o Espírito já elevado, toma a forma de missão. Mas ambos os caminhos se valem do mesmo material — as vicissitudes — e visam à mesma perfeição. É o mesmo aprendizado, conforme o aluno.
 
@@ -70,10 +70,10 @@ Esse princípio de solidariedade é o que liga a q. 132 às leis morais da Parte
 
 ### Co-criação em plano maior e em plano menor (André Luiz)
 
-A frase "a parte que lhe toca na obra da criação" recebe um desdobramento de longo alcance em [[wiki/obras/evolucao-em-dois-mundos|*Evolução em Dois Mundos*]] (André Luiz / Chico Xavier + Waldo Vieira, 1958, Parte I, cap. 1). André Luiz distingue **duas escalas** de participação dos Espíritos na obra da criação, ambas operando sobre o mesmo [[wiki/conceitos/fluido-cosmico-universal|fluido cósmico]]:
+A frase "a parte que lhe toca na obra da criação" recebe um desdobramento de longo alcance em [[wiki/obras/evolucao-em-dois-mundos|*Evolução em Dois Mundos*]] (André Luiz / Chico Xavier + Waldo Vieira, 1959, Parte I, cap. 1). André Luiz distingue **duas escalas** de participação dos Espíritos na obra da criação, ambas operando sobre o mesmo [[wiki/conceitos/fluido-cosmico-universal|fluido cósmico]]:
 
 1. **Co-criação em plano maior** — exercida pelas "Inteligências Divinas" agregadas ao Senhor Supremo (os Arcanjos da tradição cristã, os Devas da hindu), que extraem do fluido cósmico "os celeiros da energia com que constroem os sistemas da Imensidade" — galáxias, sóis, mundos. São "agentes orientadores da Criação Excelsa".
-2. **Co-criação em plano menor** — exercida pelas "Inteligências humanas que ombreiam conosco", que usam o mesmo fluido cósmico para "assimilar os corpúsculos da matéria com a energia espiritual", **formando o veículo fisiopsicossomático em que se exprimem ou cunhando as civilizações que abrangem no mundo a Humanidade Encarnada e a Humanidade Desencarnada**.
+2. **Co-criação em plano menor** — exercida pelas "Inteligências humanas que ombreiam conosco", que usam o mesmo fluido cósmico para assimilar "os corpúsculos da matéria com a energia espiritual", **formando o veículo fisiopsicossomático em que se exprimem ou cunhando as civilizações que abrangem no mundo a Humanidade Encarnada e a Humanidade Desencarnada**.
 
 O limite é explicitado sem ambiguidade — preserva a hierarquia de Kardec de Deus como causa primária absoluta (LE, q. 1):
 
@@ -82,7 +82,7 @@ O limite é explicitado sem ambiguidade — preserva a hierarquia de Kardec de D
 Três consequências que iluminam a q. 132:
 
 - **A "parte que lhe toca" é literal, não metafórica.** O Espírito plasma o próprio psicossoma e, em sociedade, plasma a civilização. Encarnação é o regime sob o qual essa co-criação se exerce em escala humana. O corpo carnal, o lar, a cidade, a obra cultural — todos são produto de co-criação no plano menor.
-- **O registro negativo também é co-criação.** André Luiz observa que "as mentes desequilibradas ou criminosas" plasmam, "nos Círculos inferiores e abismais", os "lugares entenebrecidos pela purgação infernal" — sob o mesmo princípio de comando mental, em registro decaído. A obra da criação não admite neutralidade: quem não constrói para o bem, constrói para o mal.
+- **O registro negativo também é co-criação.** André Luiz observa que as mentes desequilibradas ou criminosas plasmam, "nos Círculos inferiores e abismais", os "lugares entenebrecidos pela purgação infernal" — sob o mesmo princípio de comando mental, em registro decaído. A obra da criação não admite neutralidade: quem não constrói para o bem, constrói para o mal.
 - **O fluido é divino, o uso é livre.** "Toda a matéria é energia tornada visível e [...] toda a energia, originariamente, é força divina de que nos apropriamos para interpor os nossos propósitos aos propósitos da Criação." A liberdade do Espírito está em **alinhar** os próprios propósitos aos de Deus — ou opor-lhes resistência, ao custo do próprio progresso.
 
 Esse desdobramento não substitui Kardec — é leitura ampliada, na linguagem do século XX, da mesma "parte que lhe toca na obra da criação" que a q. 132 enuncia em três linhas. A escolha de palavra ("co-criação") é deliberadamente teológica e radica a dignidade do trabalho humano em fundamento metafísico: trabalhar, no Espiritismo, é participar da Criação.
@@ -122,6 +122,6 @@ Para o estudante, a q. 132 oferece três critérios para examinar a própria vid
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, Cap. II — "Da encarnação dos Espíritos", q. 132–148. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Kardec, Allan. *O Livro dos Espíritos*. Parte 2, Cap. II — "A alma" (q. 134–141), "Materialismo" (q. 145–148); Cap. VII — "Retorno do Espírito à vida corporal" (q. 330–399).
+- Kardec, Allan. *O Livro dos Espíritos*. Parte 2, Cap. II — "A alma" (q. 134–141), "Materialismo" (q. 145–148); Cap. VII — Retorno "do Espírito à vida corporal" (q. 330–399).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. IV — "Ninguém poderá ver o reino de Deus se não nascer de novo", itens 16–18 (necessidade da encarnação para o progresso). Trad. Guillon Ribeiro. FEB.
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Parte I, cap. 1 — "Fluido cósmico" (co-criação em plano maior e em plano menor). Rio de Janeiro: FEB, 1958. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Parte I, cap. 1 — "Fluido cósmico" (co-criação em plano maior e em plano menor). Rio de Janeiro: FEB, 1959. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].

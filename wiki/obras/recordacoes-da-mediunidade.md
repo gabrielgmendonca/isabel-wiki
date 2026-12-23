@@ -14,7 +14,7 @@ status: ativo
 
 # Recordações da Mediunidade
 
-**Autobiografia mediúnica** de [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] (FEB, 1ª ed. 1968), redigida por ordem dos seus orientadores espirituais e sob a supervisão do Espírito [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]]. Diferente dos romances que a médium psicografou (*Memórias de um Suicida*, *Devassando o Invisível*), aqui é a **própria autora encarnada** quem narra, em 1ª pessoa, os fenômenos mediúnicos de que foi paciente desde o berço — alternando com lições doutrinárias que atribui à inspiração de Bezerra de Menezes (expostas, por convenção da obra, na 1ª pessoa do plural).
+**Autobiografia mediúnica** de [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]] (FEB, 1ª ed. 1968), redigida por ordem dos seus orientadores espirituais e sob a supervisão do Espírito [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]]. Diferente das obras que a médium psicografou (*Memórias de um Suicida*, *Nas Voragens do Pecado*), aqui é a **própria autora encarnada** quem narra, em 1ª pessoa, os fenômenos mediúnicos de que foi paciente desde o berço — alternando com lições doutrinárias que atribui à inspiração de Bezerra de Menezes (expostas, por convenção da obra, na 1ª pessoa do plural).
 
 O fio que costura os dez capítulos é a **subordinação rigorosa de toda experiência mediúnica à Codificação de [[wiki/personalidades/allan-kardec|Allan Kardec]]**: cada capítulo abre com uma citação-âncora de [[wiki/obras/livro-dos-espiritos|O Livro dos Espíritos]], [[wiki/obras/evangelho-segundo-o-espiritismo|O Evangelho segundo o Espiritismo]], [[wiki/obras/ceu-e-inferno|O Céu e o Inferno]] ou do Evangelho, e a autora ancora cada relato no ensino dos Espíritos que revelaram a Doutrina a Kardec. O valor da obra é o de **testemunho**: experiência de primeira mão posta a serviço da verificação das teses espíritas, com a humildade declarada de quem reconhece que "a mediunidade ainda constitui mistério".
 
@@ -33,12 +33,12 @@ A obra tem **Introdução + 10 capítulos**, cada um com epígrafe(s) da Codific
 
 1. **Faculdades em estudo** — catalepsia e letargia `(LE, q. 423–424)`
 2. **Faculdade nativa** — mediunidade de berço; a morte aparente aos 29 dias de vida
-3. **Reminiscências de vidas passadas** `(LE, q. 395; ESE, cap. V, item 10)`
-4. **Os arquivos da alma** — o perispírito como repositório da memória `(LE, q. 399; ESE, cap. V, item 11)`
+3. **Reminiscências de vidas passadas** `(LE, q. 395; ESE, cap. V, item 11)`
+4. **Os arquivos da alma** — o perispírito como repositório da memória (tese da autora; sobre o esquecimento do passado, ESE, cap. V, item 11)
 5. **Materializações** (epígrafes em João 20:19 e I Coríntios 15)
 6. **Testemunho** — o suicida Guilherme, em Petrópolis `(O Céu e o Inferno, 2ª parte, cap. I e V)`
 7. **Amigo ignorado** — os protetores humildes `(ESE, cap. XXVIII, item 11)`
-8. **Complexos psíquicos** `(LE, q. 21)` — o caso de "Pedro"
+8. **Complexos psíquicos** `(Gênese, cap. XIV, item 14)` — o caso de "Pedro"
 9. **Premonições** `(LE, q. 402)` — sonhos premonitórios
 10. **O complexo obsessão** `(LE, q. 473 e seguintes)` — casos de Lavras e as condições de cura
 
@@ -63,13 +63,13 @@ Recorda fenômenos de materialização presenciados na cidade de Lavras (MG), pe
 
 ### Testemunho e complexos psíquicos: o socorro ao sofredor (caps. 6–8)
 
-Três casos longos ilustram o **socorro mediúnico a Espíritos sofredores** sem sessão organizada — apenas prece, leitura do Evangelho e doutrinação afetuosa. O suicida **Guilherme** (operário alemão que se matou no sótão de uma casa em Petrópolis): Yvonne explica, pela voz de Charles, que sendo ela mesma ex-suicida, a lei a obrigava a "retribuir a outrem o auxílio" outrora recebido `(O Céu e o Inferno, 2ª parte, cap. V — "O suicida da Samaritana")`. O caso de **"Pedro"** (cap. 8) é doutrinariamente notável: um Espírito que, fixado nas recordações da própria miséria, **cria mentalmente** ao redor de si o cenário da vida passada — ilustração da força criadora do pensamento sobre a matéria quintessenciada `(LE, q. 21)`. Aqui aparece a tese de que **romances mediúnicos são "similares das parábolas messiânicas"** — extraídos da vida real, não ficções.
+Três casos longos ilustram o **socorro mediúnico a Espíritos sofredores** sem sessão organizada — apenas prece, leitura do Evangelho e doutrinação afetuosa. O suicida **Guilherme** (operário alemão que se matou no sótão de uma casa em Petrópolis): Yvonne explica, pela voz de Charles, que sendo ela mesma ex-suicida, a lei a obrigava a retribuir a outrem o auxílio outrora recebido `(O Céu e o Inferno, 2ª parte, cap. V — "O suicida da Samaritaine")`. O caso de **"Pedro"** (cap. 8) é doutrinariamente notável: um Espírito que, fixado nas recordações da própria miséria, **cria mentalmente** ao redor de si o cenário da vida passada — ilustração da força criadora do pensamento sobre a matéria quintessenciada `(Gênese, cap. XIV, item 14)`. Aqui aparece a tese de que **romances mediúnicos são "similares das parábolas messiânicas"** — extraídos da vida real, não ficções.
 
 ### Amigos espirituais humildes (cap. 7)
 
-Contra a vaidade de supor que só nos assistem Espíritos célebres, o capítulo exalta os **protetores humildes** — ex-escravas, indígenas — coerente com `(ESE, cap. XXVIII, item 11)`, que distingue o anjo guardião dos Espíritos protetores "menos elevados, não menos bons". O Espírito do índio Goitacá "José" revela-se parente de sangue e antigo Espírito civilizado, "banido" à condição indígena por expiação do mau uso do livre-arbítrio.
+Contra a vaidade de supor que só nos assistem Espíritos célebres, o capítulo exalta os **protetores humildes** — ex-escravas, indígenas — coerente com `(ESE, cap. XXVIII, item 11)`, que distingue o anjo guardião dos Espíritos protetores "menos elevados, não são menos bons". O Espírito do índio Goitacá "José" revela-se parente de sangue e antigo Espírito civilizado, "banido" à condição indígena por expiação do mau uso do livre-arbítrio.
 
-> [!warning] Tensão pontual com Kardec — "banimento a mundo primitivo"
+> [!warning] Tensão pontual com Kardec — banimento a mundo primitivo
 > O Espírito José descreve sua condição indígena como "banimento espiritual para as matas […], equivalente ao banimento para planetas primitivos", punição por "detenção do livre arbítrio". A formulação tensiona o princípio de que o Espírito **não retrograda** na escala `(LE, q. 118–119)`. A leitura conciliadora de Kardec: Kardec admite a expiação em mundos ou condições inferiores sem perda do que o Espírito adquiriu — o "banimento" é moldura dramática do próprio comunicante para o rebaixamento de condição, não regressão real da inteligência. Registrada como tensão pontual, `status: aberta`; não constitui divergência estrutural.
 
 ### Premonições e obsessão (caps. 9–10)

@@ -10,7 +10,7 @@ status: rascunho
 
 ## Definição curta
 
-Esferas vivas pouco maiores que um crânio humano, de cor plúmbea ou cinzento-escuro, em que **se reduzem Espíritos que perderam o veículo perispiritual pela densidade mental** acumulada em paixões inferiores. Termo introduzido por André Luiz / Chico Xavier em *Libertação* (1949), que dedica o cap. 6 ao seu estudo. Não é categoria de Kardec clássica, mas desenvolvimento narrativo coerente com LM cap. XXIII (obsessão) e C&I 1ª parte cap. VII (penas e gozos da vida futura).
+Esferas vivas pouco maiores que um crânio humano, de cor plúmbea ou cinzento-escuro, em que **se reduzem Espíritos que perderam o veículo perispiritual pela densidade mental** acumulada em paixões inferiores. Termo introduzido por André Luiz / Chico Xavier em *Libertação* (1949), que dedica o cap. 6 ao seu estudo. Não é categoria de Kardec; é desenvolvimento narrativo que se aproxima de LM cap. XXIII (obsessão) e C&I 1ª parte cap. VII (penas e gozos da vida futura).
 
 ## Ensino de André Luiz
 
@@ -61,7 +61,12 @@ A operação sublinha que o desligamento não é violência — é **cirurgia ma
 
 > "O caminho de semelhantes companheiros é a reencarnação na Crosta da Terra ou em setores outros de vida congênere, qual ocorre à semente destinada à cova escura para trabalhos de produção, seleção e aprimoramento." (*Libertação*, cap. 6)
 
-A reencarnação refunde o veículo perispiritual a partir do molde mental que restou. É a aplicação extrema do princípio de Kardec de que **a reencarnação é misericórdia, não castigo** (LE q. 167) — mesmo o Espírito reduzido a feto mental tem o caminho de volta, pela cova da carne.
+A reencarnação refunde o veículo perispiritual a partir do molde mental que restou. É a aplicação extrema do princípio de Kardec de que **a porta do arrependimento fica sempre aberta** pela reencarnação (LE q. 171) — mesmo o Espírito reduzido a feto mental tem o caminho de volta, pela cova da carne.
+
+## Divergência com o Pentateuco
+
+> [!warning] Perda do perispírito
+> Para Kardec, "o Espírito está sempre revestido de um envoltório, ou perispírito", "qualquer que seja o grau em que se encontre", e o perispírito "faz, portanto, parte integrante do Espírito" (LM, 2ª parte, cap. I, item 55). A perda do perispírito, tanto na sublimação quanto na redução a ovóide, é afirmação de *Libertação* sem apoio no Pentateuco. Prevalece Kardec; a leitura conciliadora, de que o perispírito se deforma sem desaparecer, é do estudante.
 
 ## Distinções importantes
 

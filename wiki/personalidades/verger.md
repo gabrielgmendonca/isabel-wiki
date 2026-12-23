@@ -10,11 +10,11 @@ status: ativo
 
 ## Identificação
 
-Jovem padre que assassinou Monsenhor Sibour, arcebispo de Paris, em 3 de janeiro de 1857, na igreja de Saint-Étienne du Mont. Condenado à morte e executado em 30 de janeiro de 1857. Não manifestou arrependimento nem sensibilidade até o último momento. Evocado no próprio dia de sua execução pela Sociedade Espírita de Paris.
+Jovem padre que assassinou Monsenhor Sibour, arcebispo de Paris, em 3 de janeiro de 1857, na igreja de Saint-Étienne du Mont. Condenado à morte e executado em 30 de janeiro de 1857. Não manifestou arrependimento nem sensibilidade até o último momento. Evocado no próprio dia de sua execução.
 
 ## Situação no mundo espiritual
 
-No momento da evocação, Verger encontrava-se em estado de profunda perturbação, sem compreender que havia morrido. Via seu corpo de um lado e sua cabeça do outro, e ainda sentia "o frio de uma faca caindo sobre o pescoço". Temia encontrar sua vítima. Três dias depois, já reconhecia sua nova condição, lamentava o crime e pedia para reencarnar — desejando encontrar-se "constantemente ameaçado de ser morto e ter medo disso", como forma de reparação (C&I, 2ª parte, cap. VI, "Verger").
+No momento da evocação, Verger encontrava-se em estado de profunda perturbação, sem compreender que havia morrido. Via seu corpo de um lado e sua cabeça do outro, e ainda sentia "o frio de uma faca caindo sobre o" pescoço. Temia encontrar sua vítima. Três dias depois, já reconhecia sua nova condição, lamentava o crime e pedia para reencarnar — desejando encontrar-se "constantemente ameaçado de ser morto e ter medo disso", como forma de reparação (C&I, 2ª parte, cap. VI, "Verger").
 
 Monsenhor Sibour, evocado, declarou que perdoava seu assassino e orava pelo seu retorno ao bem; poupava-lhe sua visão para não aumentar o sofrimento.
 
@@ -34,4 +34,4 @@ Monsenhor Sibour, evocado, declarou que perdoava seu assassino e orava pelo seu 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Verger". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Verger". Trad. Maria Leonor Loureiro. IPEAK.

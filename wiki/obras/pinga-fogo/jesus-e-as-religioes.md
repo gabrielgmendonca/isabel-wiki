@@ -45,7 +45,7 @@ Chico abre dizendo que está ali "em caráter pessoal", sem representar nenhuma 
 
 Para Chico, o Natal não é só festa: é o momento de refazer, pessoal e coletivamente, o compromisso de viver o Evangelho. Ele descreve Jesus como Aquele que nos conserva "como tutelados no planeta terrestre", orientando-nos e tolerando-nos as fraquezas.
 
-**Nas obras de Chico Xavier.** Em *A Caminho da Luz*, Emmanuel afirma que o objetivo do livro foi "a demonstração da influência sagrada do Cristo na organização de todos os surtos da civilização do planeta" (Emmanuel / Chico Xavier, *A Caminho da Luz*, Conclusão, item 3).
+**Nas obras de Chico Xavier.** Em *A Caminho da Luz*, Emmanuel afirma que o objetivo do livro foi a "demonstração da influência sagrada do Cristo na organização de todos os surtos da civilização do planeta" (Emmanuel / Chico Xavier, *A Caminho da Luz*, Conclusão, item 3).
 
 **No Pentateuco.** Kardec propõe Jesus como "o tipo da perfeição moral a que a humanidade pode aspirar na Terra" (LE, q. 625). O Natal, como renovação dos votos, é aplicação desse ensino, não uma doutrina a mais.
 
@@ -173,7 +173,7 @@ Chico responde pelas "leis cármicas", e a dívida que aponta é dos brasileiros
 
 ![Pinga-Fogo II, 0:18:05](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1085s)
 
-A resposta é curta. Chico respeita os umbandistas pela caridade e pela mediunidade que alivia, e marca, sem polêmica, que ele próprio está "vinculado aos princípios codificados por Allan Kardec".
+A resposta é curta. Chico respeita os umbandistas pela caridade e pela mediunidade que alivia, e marca, sem polêmica, que ele próprio está vinculado "aos princípios codificados por Allan Kardec".
 
 **Nas obras de Chico Xavier.** Nenhuma obra psicografada trata a pergunta; é testemunho de Chico em nome próprio.
 
@@ -250,7 +250,7 @@ Chico lê o poema que acaba de psicografar, e Almir Guimarães anuncia a assinat
 - 0:46:40, Domingos Pimentel de Ulhoa: Receitas homeopáticas, caridade ou proselitismo? [▶ 0:46:40](https://www.youtube.com/watch?v=GNaG1qijyp0&t=2800s)
 - 1:18:49, Saulo Gomes: Pena de morte. [▶ 1:18:49](https://www.youtube.com/watch?v=GNaG1qijyp0&t=4729s)
 - 1:58:38, Ruth de Assis: Como conseguir uma morte suave? [▶ 1:58:38](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7118s)
-- 2:32:26, Freitas Nobre: "O que Deus uniu o homem não separe" e o divórcio. [▶ 2:32:26](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9146s)
+- 2:32:26, Freitas Nobre: "não deve o homem separar o que Deus uniu" e o divórcio. [▶ 2:32:26](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9146s)
 - 3:15:28, Voz não identificada: O homem como co-criador. [▶ 3:15:28](https://www.youtube.com/watch?v=GNaG1qijyp0&t=11728s)
 
 ## Conceitos relacionados

@@ -13,25 +13,23 @@ status: ativo
 
 ## Identificação
 
-Personagem-eixo de *[[wiki/obras/ave-cristo]]* (Emmanuel / Chico Xavier, 1953). Patrício romano, cristão convertido, pai biológico de [[wiki/personalidades/taciano|Taciano]]. Modelo do espírito que **renasce sucessivamente por amor a um filho**, percorrendo três encarnações entrelaçadas no séc. III para conduzi-lo da incredulidade pagã ao testemunho cristão.
+Personagem-eixo de *[[wiki/obras/ave-cristo]]* (Emmanuel / Chico Xavier, 1953). Patrício romano e cristão, pai de [[wiki/personalidades/taciano|Taciano]]. Modelo do Espírito que **volta à carne por amor a um filho**, para conduzi-lo do paganismo ao Cristo.
 
 ## Papel
 
-A trajetória de Varro estrutura a obra inteira em três renascimentos:
+1. **No plano espiritual** (parte I, cap. 1). Varro pede a [[wiki/personalidades/clodio|Clódio]] autorização para renascer junto de Taciano, seu filho de outra existência, também desencarnado. Recebe "vinte lustros", isto é, um século.
 
-1. **Quinto Varro, sob Sétimo Severo** (~195-202 d.C.). Casado com Cíntia, que ama secretamente Vetúrio Opílio. Nascido Taciano da união, Varro descobre a indignidade doméstica mas opta pela paternidade silenciosa, recolhendo-se à dignidade. É assassinado por encomenda de Vetúrio — executor: o gladiador **Flávio Súbrio** — sob pretexto de viagem marítima. Morre apunhalado nas águas, mas Súbrio (por gratidão a um favor passado) poupa o próprio Varro e mata em troca um apóstolo cristão que o acompanhava, deixando-lhe o nome.
+2. **Quinto Varro, depois Irmão Corvino** (217 até o governo de Maximino). Casado com Cíntia, que se inclina para Vetúrio Opílio, e pai do pequeno Taciano. Vetúrio encomenda sua morte a Flávio Súbrio, que por gratidão o poupa e apunhala no mar o velho pregador Ápio Corvino. Dado por morto, Varro assume o nome do amigo e serve em Lião como presbítero, protetor de crianças e jardineiro de casas patrícias. **É a mesma pessoa e a mesma vida**, não uma nova encarnação. Reencontra o filho adulto e o assiste numa enfermidade, sem se revelar. Condenado à decapitação, sobrevive a três golpes e morre no calabouço, já reconhecido por Taciano como pai. Não tenta convertê-lo: *"não seria agora, nos derradeiros instantes de meu corpo, que terçaria armas contigo, em disputa religiosa."*
 
-2. **Reencarnação como Corvino, presbítero de Lião sob Maximino** (~235-238). No plano espiritual, Varro suplica a [[wiki/personalidades/clodio|Clódio]] autorização para retornar à carne em missão redentora paternal. Recebe "vinte lustros" — um século — e renasce humilde, jardineiro do palácio onde o adulto Taciano vive. Reaproxima-se do filho como enfermeiro abnegado durante febre de Helena. Preso como cristão, decapitado em praça pública. Antes de expirar, em meio à crise hemorrágica final, reencontra Taciano (alertado por Súbrio em confissão de morte) e revela ser o pai. Não tenta convertê-lo: *"não seria agora, nos derradeiros instantes de meu corpo, que terçaria armas contigo, em disputa religiosa."* Promete velar invisivelmente.
-
-3. **Reencarnação como Quinto Celso, sob Décio** (250 d.C.). Após nova passagem espiritual, retorna à Terra como filho da viúva Hortênsia Vipsânia em Drépano (Sicília). Adotado, depois da morte de Hortênsia e da própria Lívia (cega) em Neápolis, pelo agora envelhecido Taciano e por Blandina. Em Roma, apanhado em casa de Ênio Pudens durante a perseguição, é levado ao **Anfiteatro Flaviano** com Taciano. Morre amarrado ao poste, fogo consumindo o corpo, recitando o **Pai Nosso** em voz alta, pedindo ao pai adotivo que o acompanhe na oração. No instante do trespasse, emerge do corpo carbonizado — não como filho adotivo, mas como o próprio Varro de outrora, recebendo Taciano, finalmente convertido, nos braços paternos.
+3. **Quinto Celso, nova encarnação** (meados do séc. III). Filho da viúva Hortênsia Vipsânia, em Drépano (Sicília); órfão, é acolhido por Lívia e, morta esta em Neápolis, adotado por Taciano. Anos depois, em Roma, os dois são presos por denúncia do tribuno Caio Perciliano. Celso morre amarrado a um poste no **Anfiteatro Flaviano**, entre as chamas, orando o **Pai Nosso** com o pai adotivo. Ao desencarnar, Taciano vê surgir do poste não o filho adotivo, mas o próprio pai, Quinto Varro.
 
 ## Doutrina dramatizada
 
 A figura encarna três princípios da escala de Kardec:
 
-- **Reencarnação por afinidade afetiva** com missão redentora pré-acordada (LE q. 320+).
-- **Apego post-mortem como obstáculo** — após desencarnar como Corvino, Varro chora abraçado ao corpo do filho, é repreendido pelo orientador: *"muitos companheiros encarceram-se, após a morte, nas teias escuras da afetividade menos construtiva, quais pássaros embaraçados em visco de mel, e transformam-se em algozes carinhosos e inconscientes dos próprios familiares."*
-- **Paciência paternal sem proselitismo** — em três encarnações Varro nunca tenta forçar Taciano à fé; oferece exemplo, presença, perdão. A conversão se dá no momento extremo, no poste do martírio, quando a coerência testemunhal dos cristãos é inegável (paralelo do bom ladrão, ESE cap. XII).
+- **Reencarnação por afinidade afetiva** com missão redentora pré-acordada (LE q. 386).
+- **Apego post-mortem como obstáculo** — após desencarnar como Corvino, Varro chora abraçado ao corpo do filho, é repreendido pelo velho Ápio Corvino, que o recebe: *"muitos companheiros encarceram-se, após a morte, nas teias escuras da afetividade menos construtiva, quais pássaros embaraçados em visco de mel, e transformam-se em algozes carinhosos e inconscientes dos próprios familiares."*
+- **Paciência paternal sem proselitismo** — nem como Corvino nem como Celso ele tenta forçar Taciano à fé; oferece exemplo, presença, perdão. A conversão se dá no momento extremo, no poste do martírio, quando a coerência testemunhal dos cristãos é inegável (paralelo do bom ladrão, Lc 23:43).
 
 ## Citações relevantes
 
@@ -44,7 +42,7 @@ A figura encarna três princípios da escala de Kardec:
 ## Páginas relacionadas
 
 - [[wiki/personalidades/taciano]] — filho biológico, depois adotivo, alvo da missão paterna
-- [[wiki/personalidades/clodio]] — mentor que autoriza as reencarnações
+- [[wiki/personalidades/clodio]] — mentor que autoriza a volta à carne
 - [[wiki/obras/ave-cristo]] — obra-fonte
 - [[wiki/conceitos/reencarnacao]] · [[wiki/conceitos/planejamento-reencarnatorio]]
 

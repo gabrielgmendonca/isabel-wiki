@@ -47,7 +47,7 @@ O LM vincula a emancipação da alma à mediunidade:
 - O **sonambulismo mediúnico** é estado de independência mais completo que o sonho comum e permite comunicações de alta qualidade (LM, 2ª parte, cap. XIV, item 172; cap. XVI, item 190).
 - A **evocação de pessoas vivas** é possível porque, durante o sono, o Espírito pode emancipar-se e comunicar-se (LM, 2ª parte, cap. XIX, item 223, 2ª; cap. XXV).
 - O Espírito do médium pode, durante o exercício mediúnico, entrar em estado análogo à emancipação: "A alma do médium pode comunicar-se, como a de qualquer outro" (LM, 2ª parte, cap. XIX, item 223, 2ª).
-- Os **médiuns extáticos** recebem revelações em estado de êxtase, mas "muitos são joguetes da própria imaginação e de Espíritos zombeteiros" — "são raríssimos os que mereçam inteira confiança" (LM, 2ª parte, cap. XVI, item 190).
+- Os **médiuns extáticos** recebem revelações em estado de êxtase, mas muitos "são joguetes da própria imaginação e de Espíritos zombeteiros" — "são raríssimos os que mereçam inteira confiança" (LM, 2ª parte, cap. XVI, item 190).
 
 ## Tipologia do sonho — Yvonne Pereira (*[[wiki/obras/a-luz-do-consolador|À Luz do Consolador]]*)
 
@@ -57,7 +57,7 @@ Na crônica *Sonhos...* de [[wiki/obras/a-luz-do-consolador|*À Luz do Consolado
 2. **Sonhos magnéticos** — transes provocados pela ação sugestiva dos instrutores espirituais (que operam pelo magnetismo), em que a emancipação é mais pronunciada; comuns nos médiuns, trazem instruções, avisos e planos por vezes confirmados depois.
 3. **Mediunidade pelo sonho** (mediunidade onírica) — revelação ou contemplação de fatos do Além durante a emancipação; a Medicina os reduz a "onirismo", mas trata-se de faculdade real, "sobre a qual a Bíblia tanto informa".
 
-Yvonne acrescenta a contrapartida moral: durante a mesma emancipação pode-se "resvalar para ambientes sórdidos", da Terra ou do Invisível, conforme o estado mental e vibratório — daí o convite a "orar e vigiar" antes do repouso, leitura prática de LE, q. 402 ("o sono é o recreio depois do trabalho").
+Yvonne acrescenta a contrapartida moral: durante a mesma emancipação pode-se "resvalar […] para ambientes sórdidos", da Terra ou do Invisível, conforme o estado mental e vibratório — daí o convite a "orar e vigiar" antes do repouso, leitura prática de LE, q. 402 ("o sono [...] é o recreio depois do trabalho").
 
 ## Catalepsia, letargia e morte aparente — testemunho de Yvonne Pereira (*[[wiki/obras/recordacoes-da-mediunidade|Recordações da Mediunidade]]*)
 

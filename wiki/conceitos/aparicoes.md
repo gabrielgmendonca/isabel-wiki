@@ -22,7 +22,7 @@ Manifestação **visual** de um Espírito — desencarnado ou de pessoa viva —
 
 ### A aparição é manifestação fluídica, não sobrenatural
 
-A aparição **não derroga lei alguma**: o Espírito torna-se visível por uma **modificação molecular do perispírito**, seu corpo fluídico semimaterial. *"As aparições propriamente ditas têm lugar no estado de vigília [...]. Consistem na visão de um Espírito que se nos apresenta como se fora um corpo sólido"* — mas esse corpo é o perispírito condensado pela vontade, em graus variáveis de **vaporosidade a tangibilidade** (LM, 2ª parte, cap. VI). O fenômeno escapa ao [[wiki/conceitos/maravilhoso-e-sobrenatural|maravilhoso]]: é fato natural ampliado.
+A aparição **não derroga lei alguma**: o Espírito torna-se visível por uma **modificação molecular do perispírito**, seu corpo fluídico semimaterial. *"As aparições propriamente ditas se dão quando o vidente se acha em estado de vigília e no gozo da plena e inteira liberdade das suas faculdades"* (LM, 2ª parte, cap. VI, item 102). O que o vidente percebe é o perispírito condensado pela vontade, em graus variáveis de **vaporosidade a tangibilidade** (LM, 2ª parte, cap. VI). O fenômeno escapa ao [[wiki/conceitos/maravilhoso-e-sobrenatural|maravilhoso]]: é fato natural ampliado.
 
 ### O mecanismo: perispírito e vista espiritual
 
@@ -34,7 +34,7 @@ As aparições são em geral **espontâneas**; as provocadas (em sessão) são r
 
 ### Finalidade e sobriedade
 
-Kardec subordina o fenômeno à finalidade moral e adverte contra a busca do prodígio: a aparição que instrui, consola ou desperta tem valor; a procurada por curiosidade, não. A leitura espírita reinterpreta nessa chave natural os relatos da hagiografia e dos "Livros Santos" (ESE; LM, 2ª parte, cap. VII).
+Kardec subordina o fenômeno à finalidade moral e adverte contra a busca do prodígio: a aparição que instrui, consola ou desperta tem valor; a procurada por curiosidade, não. A leitura espírita reinterpreta nessa chave natural os relatos da hagiografia e dos livros sagrados.
 
 ## Desdobramentos
 

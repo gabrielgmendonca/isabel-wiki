@@ -16,9 +16,9 @@ Estudo sistemático da formação do planeta Terra à luz da Doutrina Espírita,
 
 ### A Gênese como obra de fronteira
 
-*A Gênese, os Milagres e as Predições Segundo o Espiritismo* (1868) é a quinta e última obra do [[wiki/sinteses/hierarquia-de-autoridade|Pentateuco]] e tem por programa "estudar a Gênese, os milagres e as predições" sob a luz das leis naturais. Ver [[wiki/obras/genese]]. Kardec dedica a Parte I (caps. I a XII) ao tema da criação, distribuindo-o em três blocos: cosmogonia geral (cap. VI), história física da Terra (caps. VII–IX) e gênese orgânica e espiritual (caps. X–XII).
+*A Gênese, os Milagres e as Predições Segundo o Espiritismo* (1868) é a quinta e última obra do [[wiki/sinteses/hierarquia-de-autoridade|Pentateuco]] e tem por programa estudar "a Gênese, os milagres e as predições" sob a luz das leis naturais. Ver [[wiki/obras/genese]]. Kardec dedica a Parte I (caps. I a XII) ao tema da criação, distribuindo-o em três blocos: cosmogonia geral (cap. VI), história física da Terra (caps. VII–IX) e gênese orgânica e espiritual (caps. X–XII).
 
-A obra define seu método logo no cap. IV — *Papel da ciência na gênese*: a ciência é "chamada a constituir a Gênese de acordo com as leis da natureza" (Gênese, epígrafes). Não há, portanto, choque entre revelação e observação: a verdadeira Gênese se revela na convergência das duas. As "estruturas de fábulas" cedem lugar à leitura geológica da própria Terra (Gênese, cap. VII, item 1).
+A obra define seu método logo no cap. IV — *Papel da ciência na gênese*: a ciência é "chamada a constituir a Gênese de acordo com as leis da natureza" (Gênese, epígrafes). Não há, portanto, choque entre revelação e observação: a verdadeira Gênese se revela na convergência das duas. A "estrutura de fábulas" cede lugar à leitura geológica da própria Terra (Gênese, cap. VII, item 1).
 
 ### Hierarquia de fontes neste estudo
 
@@ -38,7 +38,7 @@ Antes de tratar da Terra em particular, Kardec estabelece a substância de que t
 
 Esse fluido é o ponto de partida físico da criação: dele derivam as forças (gravidade, coesão, afinidade, magnetismo, eletricidade) e os estados da matéria (sólido, líquido, gasoso, etéreo). É também o substrato do **princípio vital** (Gênese, cap. X, item 17) e do **perispírito** (Gênese, cap. XIV, item 7). A criação do planeta Terra é, em última análise, uma sequência particular de transformações dessa substância única — por isso a cosmogonia de Kardec parte da uranografia geral antes de descer ao globo terrestre.
 
-Décadas depois, André Luiz retoma o conceito em *Evolução em Dois Mundos* (1958) com vocabulário deliberadamente inclusivo de outras escolas:
+Décadas depois, André Luiz retoma o conceito em *Evolução em Dois Mundos* (1959) com vocabulário deliberadamente inclusivo de outras escolas:
 
 > "O fluido cósmico é o plasma divino, hausto do Criador ou força nervosa do Todo-Sábio. Nesse elemento primordial, vibram e vivem constelações e sóis, mundos e seres, como peixes no oceano." (André Luiz / Chico Xavier, *Evolução em Dois Mundos*, parte I, cap. 1)
 
@@ -96,11 +96,11 @@ Esse é o ponto de articulação com o aprofundamento mediúnico oferecido por E
 
 Para a vida, Kardec não invoca uma criação à parte, mas a apropriação de uma propriedade já contida no fluido cósmico:
 
-> "O princípio vital reside num fluido modificado, particularizado pela sua união com a matéria. [...] É uma das modificações do fluido cósmico, pela qual este se torne princípio de vida, como se torna luz, fogo, calor, eletricidade." (Gênese, cap. X, item 17)
+> "Será o princípio vital alguma coisa particular, que tenha existência própria? Ou, integrado no sistema da unidade do elemento gerador, apenas será um estado especial, uma das modificações do fluido cósmico, pela qual este se torne princípio de vida, como se torna luz, fogo, calor, eletricidade? É neste último sentido que as comunicações acima reproduzidas resolvem a questão." (Gênese, cap. X, item 17)
 
 Quando, no decorrer do resfriamento, "as condições de existência" se realizam, o princípio vital — universalmente difundido — dá origem à vida por geração espontânea (cap. X, "Geração espontânea"; cf. LE, q. 60–75). Ver [[wiki/conceitos/principio-vital]].
 
-A escala dos seres orgânicos sobe progressivamente: "Apenas pelos séculos de séculos pôde a humanidade subir do limo primitivo até a estatura do homem corpóreo" (paráfrase do conjunto cap. X). A inteligência (princípio espiritual, irredutível ao vital) só intervém quando o tipo orgânico está pronto — questão tratada no cap. XI.
+A escala dos seres orgânicos sobe progressivamente: Apenas pelos séculos de séculos pôde a humanidade subir do limo primitivo até a estatura do homem corpóreo (paráfrase do conjunto cap. X). A inteligência (princípio espiritual, irredutível ao vital) só intervém quando o tipo orgânico está pronto — questão tratada no cap. XI.
 
 ### 6. Aprofundamento de Emmanuel: Jesus e a Comunidade dos Espíritos Puros
 
@@ -114,7 +114,7 @@ A escala dos seres orgânicos sobe progressivamente: "Apenas pelos séculos de s
 
 **Vida organizada (cap. 2).** A passagem do mineral ao biológico recebe tratamento mais detalhado: "operários espirituais" manipulam fluidos para fixar as linhagens das espécies, antecipando a forma humana ao longo dos períodos geológicos. Onde Kardec invoca a geração espontânea como mecanismo natural (Gênese, cap. X), Emmanuel aprofunda detalhando intervenções deliberadas dos "trabalhadores do Cristo" sobre o protoplasma, os antropóides do Plioceno e a transição perispiritual que culmina nos primeiros selvagens de "compleição melhorada".
 
-Esse aprofundamento **não contradiz a Gênese**, pois Kardec não exclui a inteligência por trás das leis naturais — ao contrário, "as operações da natureza [são] a expressão da vontade divina" (Gênese, cap. VI, item 18). Emmanuel detalha *quem* opera. A questão pendente — não resolvida pela leitura de complementares — é se a leitura literal de "experiências fluídicas sobre os antropóides" deve ser tomada como descrição operacional ou como linguagem analógica. Em caso de dúvida, prevalece a moldura de Kardec: leis naturais imutáveis, orientadas por inteligências superiores.
+Esse aprofundamento **não contradiz a Gênese**, pois Kardec não exclui a inteligência por trás das leis naturais — ao contrário, "as operações da natureza [são] a expressão da vontade divina" (Gênese, cap. VI, item 18). Emmanuel detalha *quem* opera. A questão pendente — não resolvida pela leitura de complementares — é se a leitura literal de experiências fluídicas sobre os antropóides deve ser tomada como descrição operacional ou como linguagem analógica. Em caso de dúvida, prevalece a moldura de Kardec: leis naturais imutáveis, orientadas por inteligências superiores.
 
 ---
 
@@ -136,7 +136,7 @@ A criação do planeta Terra é, assim, o primeiro capítulo de uma narrativa qu
 ## Aprofundamento
 
 - **A formação da Lua** — Gênese, cap. VI, itens 24–27. Detalha o processo astral e a hipótese sobre a face oculta da Lua. Ponto interessante para palestras sobre a unidade dos processos de formação planetária.
-- **Refutação da incrustação** — Gênese, cap. VIII, itens 4–6. Modelo de aplicação do critério geológico ("uniformidade das camadas") contra cosmogonias místicas que pretendiam reconciliar Bíblia e ciência.
+- **Refutação da incrustação** — Gênese, cap. VIII, itens 4–6. Modelo de aplicação do critério geológico (uniformidade das camadas) contra cosmogonias místicas que pretendiam reconciliar Bíblia e ciência.
 - **Os "seis dias" da Gênese mosaica** — Gênese, cap. XII (Gênese moisaica). Leitura espírita da narrativa de Moisés como alegoria progressiva, compatível com os períodos geológicos.
 - **Origem do homem corpóreo** — Gênese, cap. X, "O homem corpóreo"; cap. XI, "União do princípio espiritual à matéria". Para o vínculo entre formação biológica e encarnação dos Espíritos, ver [[wiki/conceitos/raca-adamica]] e [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]].
 - **A Capela e o exílio** — *A Caminho da Luz*, cap. 3. Tema separado da formação do planeta em si, mas que dá continuidade narrativa à cosmogonia.
@@ -167,5 +167,5 @@ A criação do planeta Terra é, assim, o primeiro capítulo de uma narrativa qu
 
 - Kardec, Allan. *A Gênese, os Milagres e as Predições Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. VI ("Uranografia geral"), itens 7–23; cap. VII ("Esboço geológico da Terra"), itens 1–48; cap. VIII ("Teorias sobre a formação da Terra"), itens 1–7; cap. IX ("Revoluções do globo"), itens 1–15; cap. X ("Gênese orgânica"), itens 16–19; cap. XII ("Gênese moisaica"). Edição: [[raw/kardec/pentateuco/genese]].
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. q. 27–29 (matéria e elementos gerais), q. 60–75 (princípio vital). Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Xavier, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. Cap. 1 ("A Gênese Planetária"); cap. 2 ("A Vida Organizada"). Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]]. Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.htm>.
-- Xavier, Francisco Cândido (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1958. Parte I, cap. 1 ("Fluido cósmico"). Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
+- Xavier, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. Cap. 1 ("A Gênese Planetária"); cap. 2 ("A Vida Organizada"). Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]]. Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.html>.
+- Xavier, Francisco Cândido (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1959. Parte I, cap. 1 ("Fluido cósmico"). Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].

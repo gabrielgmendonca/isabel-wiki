@@ -19,7 +19,7 @@ Ainda sob a impressão da morte trágica, revelou que, dois séculos antes, fora
 ## Lições principais
 
 1. **O esquecimento do passado é benefício divino.** Letil reconheceu: "se ele vos tivesse deixado a lembrança, não haveria para vós nenhum repouso na terra. Incessantemente perseguidos pelo remorso e pela vergonha" (C&I, 2ª parte, cap. VIII, "Sr. Letil").
-2. **O Espiritismo fortalece a resignação nas provas.** Kardec observa que sua fé sincera no futuro contribuiu para que não sucumbisse durante os doze horas de agonia.
+2. **O Espiritismo fortalece a resignação nas provas.** Kardec observa que sua fé sincera no futuro contribuiu para que não sucumbisse durante as doze horas de agonia.
 3. **A expiação proporcional à falta.** Quem mandou queimar uma inocente na fogueira morreu queimado — a lei de causa e efeito operando pela escolha prévia do próprio Espírito.
 
 ## Páginas relacionadas
@@ -32,4 +32,4 @@ Ainda sob a impressão da morte trágica, revelou que, dois séculos antes, fora
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Sr. Letil". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Sr. Letil". Trad. Maria Leonor Loureiro. IPEAK.

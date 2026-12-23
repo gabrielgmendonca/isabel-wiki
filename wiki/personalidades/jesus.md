@@ -14,15 +14,15 @@ Jesus de Nazaré, o Cristo. No Espiritismo, é apresentado como **o tipo mais pe
 
 ## Papel doutrinário no LE
 
-> "Qual o tipo mais perfeito que Deus tem oferecido ao homem, para lhe servir de guia e modelo? — Jesus." (LE, q. 625)
+> "Qual o tipo mais perfeito que Deus já ofereceu ao homem para lhe servir de guia e modelo? — Jesus." (LE, q. 625)
 
-"Para o homem, Jesus constitui o tipo da perfeição moral a que a Humanidade pode aspirar na Terra. Deus no-lo oferece como o mais perfeito modelo, e a doutrina que ensinou é a expressão mais pura da sua lei." (LE, q. 625, comentário)
+"Para o homem, Jesus constitui o tipo da perfeição moral a que a Humanidade pode aspirar na Terra. Deus no-lo oferece como o mais perfeito modelo, e a doutrina que ensinou é a expressão mais pura da lei." (LE, q. 625, comentário)
 
 ## Papel no ESE
 
-Jesus e o foco central de *O Evangelho Segundo o Espiritismo*. Kardec reafirma que ele e "o tipo da perfeicao moral" e guia para a Humanidade, dedicando os 28 capitulos da obra ao comentario sistematico de suas maximas e parabolas, a luz da Doutrina Espirita.
+Jesus é o foco central de *O Evangelho Segundo o Espiritismo*. Na folha de rosto, Kardec apresenta a obra como "a explicação das máximas morais do Cristo, sua concordância com o Espiritismo e sua aplicação às diversas circunstâncias da vida"; o último dos 28 capítulos é uma coletânea de preces.
 
-O ESE organiza-se inteiramente em torno dos ensinamentos morais de Jesus, extraidos dos Evangelhos canonicos e comentados por Kardec com o auxilio de comunicacoes de Espiritos superiores. Cada capitulo parte de uma maxima ou parabola evangelica e a desdobra em aplicacao pratica para a vida moral do ser humano.
+O ESE organiza-se inteiramente em torno dos ensinamentos morais de Jesus, extraídos dos Evangelhos canônicos e comentados por Kardec com o auxílio de comunicações de Espíritos superiores. Em geral, cada capítulo parte de uma máxima ou parábola evangélica e a desdobra em aplicação prática para a vida moral do ser humano.
 
 ## Caridade segundo Jesus
 
@@ -42,7 +42,7 @@ Em *Obras Póstumas*, Kardec dedica um extenso estudo em 9 seções à questão 
 
 1. **Os milagres não provam a divindade.** São fenômenos naturais explicáveis pelo magnetismo, fluidos e faculdades psíquicas — presentes em muitos indivíduos, inclusive "heréticos e idólatras". A própria Igreja, ao atribuir milagres ao demônio, retira deles o caráter exclusivamente divino (OPE, "Estudo sobre a natureza do Cristo", §II).
 
-2. **As palavras de Jesus afirmam subordinação ao Pai.** Jesus declara repetidamente: "Não tenho falado por mim mesmo; aquele que me enviou foi quem me prescreveu o que tenho de dizer"; "A doutrina que prego não é minha, mas daquele que me enviou." A qualidade de "Messias" ou "enviado" implica posição subordinada (OPE, §III).
+2. **As palavras de Jesus afirmam subordinação ao Pai.** Jesus declara repetidamente: "Não tenho falado por mim mesmo; aquele que me enviou foi quem me prescreveu [...] o que tenho de dizer"; "A doutrina que prego não é minha, mas daquele que me enviou." A qualidade de "Messias" ou "enviado" implica posição subordinada (OPE, §III, §IV e §VIII).
 
 3. **Os apóstolos o tratam como enviado de Deus, não como Deus.** Paulo o chama "um só homem, que é Jesus-Cristo" e afirma que "o Filho estará, ele mesmo, submetido àquele que lhe terá submetido todas as coisas" (I Cor, 15:28). "A idéia exclusiva que ressalta desses textos é a da sua subordinação a Deus" (OPE, §VI).
 
@@ -60,7 +60,7 @@ Esta análise é coerente com a posição do LE (q. 625: Jesus como tipo da perf
 
 O quarto Evangelho é a principal fonte sobre os discursos longos de Jesus e suas declarações "Eu sou". João registra passagens capitais para a doutrina espírita:
 
-- **Subordinação ao Pai:** "O Filho por si mesmo não pode fazer coisa alguma" (Jo 5:19); "Meu Pai é maior do que eu" (Jo 14:28); "A ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre si e Deus, confirmando a posição de Kardec (OPE, §III).
+- **Subordinação ao Pai:** "O Filho por si mesmo não pode fazer coisa alguma" (Jo 5:19); "Meu Pai é maior do que eu" (Jo 14:28); "A ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre si e Deus, confirmando a posição de Kardec (OPE, §IV).
 - **Unidade moral, não ontológica:** "Eu e o Pai somos um" (Jo 10:30) — mas pede a mesma unidade para todos os discípulos: "Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti" (Jo 17:21).
 - **"Sois deuses":** Jesus cita o Salmo 82 para mostrar que a filiação divina é questão de grau, não de natureza exclusiva (Jo 10:34-36).
 - **"Meu Pai e vosso Pai":** Após a ressurreição, Jesus declara: "eu subo para meu Pai e vosso Pai, meu Deus e vosso Deus" (Jo 20:17) — a filiação divina é compartilhada.
@@ -74,13 +74,13 @@ Ver [[wiki/obras/evangelho-segundo-joao]].
 Primeiro Evangelho canônico e o mais citado por Kardec no ESE. Preserva os cinco grandes discursos pedagógicos de Jesus e é fonte primária de passagens capitais para o Espiritismo:
 
 - **Sermão da Montanha (Mt 5–7):** bem-aventuranças, amor aos inimigos, Pai Nosso, regra de ouro — base dos caps. V–X e XXVIII do ESE.
-- **Missão apostólica e distinção corpo/alma:** "Não temais os que matam o corpo e não podem matar a alma" (Mt 10:28) — fundamento evangélico da imortalidade do Espírito (ESE, cap. II).
+- **Missão apostólica e distinção corpo/alma:** "Não temais os que matam o corpo e não podem matar a alma" (Mt 10:28) — fundamento evangélico da imortalidade do Espírito (citado no ESE, cap. XXVIII).
 - **Reencarnação reconhecida por Jesus:** "Elias já veio, e não o conheceram" (Mt 17:12; cf. Mt 11:14) — João Batista identificado como reencarnação de Elias (ESE, cap. IV).
 - **Reuniões mediúnicas:** "Onde estiverem dois ou três reunidos em meu nome, aí estou eu no meio deles" (Mt 18:20).
 - **Maior mandamento:** amar a Deus e ao próximo (Mt 22:37–40) — síntese da Lei (ESE, cap. XI).
-- **Caridade prática como critério do juízo:** "O que fizestes a um destes meus pequeninos irmãos, a mim o fizestes" (Mt 25:40).
+- **Caridade prática como critério do juízo:** "O fizestes a um destes meus pequeninos irmãos, a mim o fizestes" (Mt 25:40).
 - **Entrega consciente na paixão:** "Não seja como eu quero, mas como tu queres" (Mt 26:39); "mais de doze legiões de anjos" disponíveis recusadas (Mt 26:53) — a paixão é escolha, não fatalidade.
-- **Grande Comissão:** "Ide, ensinai todas as nações... eu estou convosco todos os dias, até a consumação dos séculos" (Mt 28:19–20).
+- **Grande Comissão:** "ide, fazei discípulos de todas as nações [...]; Ensinando-os a guardar todas as coisas que eu vos tenho mandado; e eis que eu estou convosco todos os dias, até a consumação dos séculos" (Mt 28:19–20).
 
 Ver [[wiki/obras/evangelho-segundo-mateus]].
 
@@ -91,11 +91,11 @@ O Apocalipse traz a galeria mais densa de **imagens cristológicas alegóricas**
 - **Filho do Homem** com cabelos brancos, olhos como chama de fogo, voz como muitas águas, espada de dois fios saindo da boca (Ap 1:13–16) — eco direto de Daniel 7:9, 13. Os cabelos brancos = sabedoria atemporal; os olhos = capacidade de ver com plena luz; a espada = palavra moral. **Não divinização ontológica** — alegoria da soberania moral plena de Jesus como Espírito puro (LE q. 625).
 - **Cordeiro como havendo sido morto** (Ap 5:6) com sete pontas e sete olhos = **os sete Espíritos de Deus enviados a toda a terra**. O Cordeiro é digno de abrir o livro selado (5:9 — "*porque foste morto, e com o teu sangue nos compraste para Deus*") porque completou a missão até a cruz; convergência com a kenose de Fp 2:5–11. Conceito próprio: [[wiki/conceitos/sete-espiritos-de-deus]].
 - **Alfa e Ômega, princípio e fim** (Ap 1:8; 21:6; 22:13) — leitura espírita: Jesus participa do "princípio e fim" do projeto criador **enquanto guia e modelo da humanidade terrestre** (LE q. 625; Emmanuel, *A Caminho da Luz*, caps. 1–3, sobre Jesus na gestação planetária), não como ontologicamente igual a Deus (cf. OPE, "Estudo sobre a natureza do Cristo").
-- **Cavaleiro Fiel e Verdadeiro, Rei dos reis e Senhor dos senhores** (Ap 19:11–16) — pico cristológico do livro. Soberania **moral**, não política; o "manto tinto em sangue" = referência alegórica ao sacrifício na cruz, não veste literal. A espada que sai da boca (19:15) retoma 1:16 — **palavra moral**, não arma.
-- **"Eis que estou à porta, e bato"** (Ap 3:20) — descrição da inspiração espiritual respeitosa do livre-arbítrio. Convergência com ESE Introdução (Cristo como guia que aguarda o consentimento da consciência).
-- **"Eu, Jesus, enviei o meu anjo"** (Ap 22:16) — Jesus atua **através de Espíritos intermediários**, não por contato direto com o médium humano. Estrutura mediúnica idêntica à da Codificação de Kardec (signatários do ESE; Espírito de Verdade dirigindo coletivamente a revelação).
-- **"Raiz e geração de Davi, a resplandecente estrela da manhã"** (Ap 22:16) — autoidentificação final: Jesus reivindica continuidade com a tradição messiânica do AT e ao mesmo tempo se apresenta como **luz** que orienta a humanidade na transição (cf. 2 Pe 1:19, "estrela da alva").
-- **"O testemunho de Jesus é o espírito de profecia"** (Ap 19:10) — formulação compacta do critério de Kardec de discernimento: a profecia autêntica é a que confirma e desenvolve a moral do Cristo. Convergência com ESE Prolegômenos (Espírito de Verdade) e com a tese das [[wiki/conceitos/tres-revelacoes|Três Revelações]].
+- **Cavaleiro Fiel e Verdadeiro, Rei dos reis e Senhor dos senhores** (Ap 19:11–16) — pico cristológico do livro. Soberania **moral**, não política; a "veste tingida em sangue" = referência alegórica ao sacrifício na cruz, não veste literal. A espada que sai da boca (19:15) retoma 1:16 — **palavra moral**, não arma.
+- **"Eis que estou à porta, e bato"** (Ap 3:20) — descrição da inspiração espiritual respeitosa do livre-arbítrio. Convergência com LE q. 501 (os Espíritos que protegem não agem de modo ostensivo).
+- **"Eu, Jesus, enviei o meu anjo"** (Ap 22:16) — Jesus atua **através de Espíritos intermediários**, não por contato direto com o médium humano. Estrutura comparável à da Codificação, ensino coletivo dos Espíritos "a que preside o Espírito de Verdade" (Gênese, cap. XVII, item 40).
+- **"Raiz e a geração de Davi, a resplandecente estrela da manhã"** (Ap 22:16) — autoidentificação final: Jesus reivindica continuidade com a tradição messiânica do AT e ao mesmo tempo se apresenta como **luz** que orienta a humanidade na transição (cf. 2 Pe 1:19, "estrela da alva").
+- **"O testemunho de Jesus é o espírito de profecia"** (Ap 19:10) — em chave espírita, formulação afim ao critério de Kardec de discernimento: a profecia autêntica é a que confirma e desenvolve a moral do Cristo. Convergência com ESE cap. VI (Espírito de Verdade) e com a tese das [[wiki/conceitos/tres-revelacoes|Três Revelações]].
 
 A leitura espírita do conjunto: imagens **alegóricas** da soberania moral plena de Jesus, recebidas em comunicação mediúnica e formuladas no vocabulário apocalíptico judaico do I século — não material para a doutrina trinitária ontológica, fixada séculos depois. Ver [[wiki/obras/apocalipse]].
 
@@ -114,7 +114,7 @@ Em *A Caminho da Luz*, Emmanuel apresenta Jesus como o responsável direto pela 
 - Membro da "Comunidade de Espíritos Puros e Eleitos", dirigiu a separação da Terra da nebulosa solar, a formação da Lua, da atmosfera e dos oceanos (Emmanuel/Chico Xavier, *A Caminho da Luz*, cap. 1).
 - Comandou os "operários espirituais" que conduziram a evolução biológica, do protoplasma aos antropóides, fixando as linhagens definitivas das espécies (cap. 2).
 - Recebeu os Espíritos degredados de Capela "à luz do seu reino de amor e de justiça", exortando-os à edificação pelo cumprimento dos deveres de solidariedade (cap. 3).
-- Enviou missionários a todas as civilizações e encarnou na Palestina como o "Sublime Missionário" (caps. 10–12).
+- Enviou missionários a todas as civilizações e encarnou na Palestina (caps. 3 e 12).
 
 "Em tudo e sobre todos, irradia-se a luz desse fio de espiritualidade que diviniza a matéria [...] vemos a fonte de extraordinária luz, de onde parte o primeiro ponto geométrico desse fio de vida e de harmonia." (Emmanuel/Chico Xavier, *A Caminho da Luz*, Introdução)
 
@@ -122,13 +122,13 @@ Ver [[wiki/obras/a-caminho-da-luz]].
 
 ## O encontro com Públio Lêntulus em Cafarnaum (Há Dois Mil Anos…)
 
-Em [[wiki/obras/ha-dois-mil-anos]] (1939), Emmanuel narra em primeira pessoa, na encarnação como o senador romano [[wiki/personalidades/publio-lentulus|Públio Lêntulus]], um diálogo direto com Jesus à margem do lago de Genesaré em ano 33 d.C. Cena que articula doutrinariamente a **soteriologia do livre-arbítrio na hora da Graça**:
+Em [[wiki/obras/ha-dois-mil-anos]] (1940), Emmanuel narra em primeira pessoa, na encarnação como o senador romano [[wiki/personalidades/publio-lentulus|Públio Lêntulus]], um diálogo direto com Jesus à margem do lago de Genesaré em ano 33 d.C. Cena que articula doutrinariamente a **soteriologia do livre-arbítrio na hora da Graça**:
 
 > "Senador, porque me procuras? […] Pastor das almas humanas, desde a formação deste planeta, há muitos milênios venho procurando reunir as ovelhas tresmalhadas, tentando trazer-lhes ao coração as alegrias eternas do reinado de Deus e de sua justiça!" (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "O Messias de Nazaret")
 
 Doutrina central: **o "minuto glorioso"** — a Graça é oferecida, mas a escolha permanece com a criatura.
 
-> "Soa para teu espírito, neste momento, um minuto glorioso, se conseguires utilizar tua liberdade para que seja ele, em teu coração, doravante, um cântico de amor, de humildade e de fé, na hora indeterminável da redenção, dentro da eternidade… Mas, ninguém poderá agir contra a tua própria consciência, se quiseres desprezar indefinidamente este minuto ditoso!" (idem)
+> "Soa para teu espírito, neste momento, um minuto glorioso, se conseguires utilizar a tua liberdade para que seja ele, em teu coração, doravante, um cântico de amor, de humildade e de fé, na hora indeterminável da redenção, dentro da eternidade… Mas, ninguém poderá agir contra a tua própria consciência, se quiseres desprezar indefinidamente este minuto ditoso!" (idem)
 
 A cura simultânea da filha leprosa Flávia opera não pelo merecimento do pai, mas pela fé da mãe — *"é, sim, a fé e o amor de tua mulher, porque a fé é divina… Basta um raio só de suas energias poderosas para que se pulverizem todos os monumentos das vaidades da Terra"*. Articula a doutrina de ESE cap. XIX (a fé que opera maravilhas) com a ação fluídica de Gênese cap. XIV.
 
@@ -158,7 +158,7 @@ A cura simultânea da filha leprosa Flávia opera não pelo merecimento do pai, 
 ## Obras associadas
 
 - [[wiki/obras/livro-dos-espiritos]] — modelo e guia da Humanidade (LE, q. 625).
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — foco central da obra; suas maximas e parabolas sao comentadas ao longo dos 28 capitulos.
+- [[wiki/obras/evangelho-segundo-o-espiritismo]] — foco central da obra; suas máximas e parábolas são comentadas ao longo dos 28 capítulos.
 - [[wiki/obras/genese]] — milagres de Jesus explicados (cap. XV); Consolador (cap. XVII).
 - [[wiki/obras/obras-postumas]] — estudo sobre a natureza do Cristo (9 seções).
 - [[wiki/obras/a-caminho-da-luz]] — governador espiritual da Terra, da gênese planetária à transição (Emmanuel/Chico Xavier).
@@ -184,4 +184,4 @@ A cura simultânea da filha leprosa Flávia opera não pelo merecimento do pai, 
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Tradução de Guillon Ribeiro. FEB.
 - KARDEC, Allan. *Obras Póstumas*, "Estudo sobre a natureza do Cristo". Tradução de Guillon Ribeiro. FEB.
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939.
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

@@ -21,7 +21,7 @@ O instinto foi posto em todos os seres vivos porque "todos têm que concorrer pa
 
 A Terra produziria sempre o necessário se o homem soubesse contentar-se com ele: "ingrato, o homem a despreza! Ela, no entanto, é excelente mãe." A escassez resulta de imprevidência e imperícia humanas, não de avareza da natureza (LE, q. 705). E quando, ainda assim, faltam os meios, é "uma prova, muitas vezes cruel, que [ao homem] compete sofrer" (LE, q. 708) — não autorização para violar a vida do semelhante: "há homicídio e crime de lesa-natureza, falta que é duplamente punida" (LE, q. 709).
 
-Sobre a carne, Chico Xavier segue LE q. 723: a maioria "ainda necessita da carne", e a transição ao vegetarianismo deve ser gradual e com orientação médica, sem "regimes vegetarianos de um dia para outro" (Chico Xavier, *Pinga-Fogo II*, 1:30:35). Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
+Sobre a carne, Chico Xavier converge com LE q. 723: para ele, a maioria "ainda necessita da carne", e a transição ao vegetarianismo deve ser gradual e com orientação médica, sem "regimes vegetarianos de um dia para outro" (Chico Xavier, *Pinga-Fogo II*, 1:30:35). Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
 
 ## Direito aos bens terrenos
 
@@ -39,7 +39,7 @@ Quem busca nos excessos o requinte do gozo "coloca-se abaixo do animal, pois que
 
 O homem ponderado conhece o limite do necessário **por intuição**; muitos só o descobrem por experiência e à própria custa (LE, q. 715). A natureza traçou esse limite pela própria organização física, "porém os vícios lhe alteraram a constituição e lhe criaram necessidades que não são reais" (LE, q. 716).
 
-Os que açambarcam os bens da Terra para se proporcionarem o supérfluo, com prejuízo dos que carecem do necessário, "desprezam a lei de Deus e terão que responder pelas privações que houverem causado aos outros" (LE, q. 717). O limite entre necessário e supérfluo não é absoluto — varia com a civilização — mas a regra é fixa: cabe à razão regrar as coisas, e os que vivem à custa das privações alheias "têm apenas o verniz da civilização, como muitos há que da religião só têm a máscara" (LE, q. 717, comentário).
+Os que açambarcam os bens da Terra para se proporcionarem o supérfluo, com prejuízo dos que carecem do necessário, "desprezam a lei de Deus e terão que responder pela privações que houverem causado aos outros" (LE, q. 717). O limite entre necessário e supérfluo não é absoluto — varia com a civilização — mas a regra é fixa: cabe à razão regrar as coisas, e os que vivem à custa das privações alheias "têm apenas o verniz, como muitos há que da religião só têm a máscara" (LE, q. 717, comentário).
 
 ## Privações voluntárias e mortificações
 
@@ -51,7 +51,7 @@ A vida de mortificações ascéticas, porém, só é virtude quando aproveita a 
 
 ## Suicídio como infração extrema
 
-O instinto de conservação foi dado precisamente "contra os perigos e os sofrimentos" (LE, q. 727). Atentar contra a própria vida é a transgressão mais direta desta lei — Kardec dedicará à questão capítulo próprio na Parte 4 do LE e retomará o tema em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] (2ª parte). Ver [[wiki/conceitos/suicidio]].
+O instinto de conservação foi dado precisamente "contra os perigos e os sofrimentos" (LE, q. 727). Atentar contra a própria vida é a transgressão mais direta desta lei — Kardec dedicará à questão uma seção própria na Parte 4 do LE (q. 943–957) e retomará o tema em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] (2ª parte). Ver [[wiki/conceitos/suicidio]].
 
 ## Aplicação prática
 

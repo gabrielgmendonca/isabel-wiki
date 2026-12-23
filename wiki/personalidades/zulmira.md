@@ -22,7 +22,7 @@ Já restaurada, acolhe Júlio como filho na reencarnação (cap. 28), fechando o
 
 ## Citações relevantes
 
-> "Amaro! Como te agradeço a alegria desta hora! Entretanto, a imagem de Júlio não me sai da lembrança… Sinto que o remorso me persegue. Não fiz tudo o que eu devia para salvar o filhinho que me confiaste!" (cap. 25)
+Amaro! Como te agradeço a alegria desta hora! Entretanto, a imagem de Júlio não me sai da lembrança… Sinto que o remorso me persegue. Não fiz tudo o que eu devia para salvar o filhinho que me confiaste! (cap. 25)
 
 > "Estou pronta! Devo a Júlio cuidados que lhe neguei… Louvo reconhecidamente a Deus por esta graça!" (cap. 27, ao aceitar ser mãe)
 

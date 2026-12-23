@@ -31,7 +31,7 @@ Kardec divide as vicissitudes em duas ordens (ESE, cap. V, itens 4 e seguintes):
 
 "Por estas palavras: *Bem-aventurados os aflitos, pois que serão consolados*, Jesus aponta a compensação que hão de ter os que sofrem e a resignação que leva o padecente a bendizer do sofrimento, como prelúdio da cura" (ESE, cap. V, item 12). A aflição bem suportada apaga dívidas; a aflição revoltada contrai outras: "se murmurarmos nas aflições, se não as aceitarmos com resignação (...), se acusarmos a Deus de ser injusto, nova dívida contraímos, que nos faz perder o fruto que devíamos colher do sofrimento" (ESE, cap. V, item 12).
 
-Daí a tradução que Kardec oferece da bem-aventurança: "Bem-aventurados os que têm ocasião de provar sua fé, sua firmeza, sua perseverança e sua submissão à vontade de Deus, porque terão centuplicada a alegria que lhes falta na Terra, porque depois do labor virá o repouso" (ESE, cap. V, item 18).
+Daí a tradução que Lacordaire (Espírito) oferece da bem-aventurança: "Bem-aventurados os que têm ocasião de provar sua fé, sua firmeza, sua perseverança e sua submissão à vontade de Deus, porque terão centuplicada a alegria que lhes falta na Terra, porque depois do labor virá o repouso" (ESE, cap. V, item 18).
 
 ### Contrapeso: "Ai de vós, ricos!"
 
@@ -41,7 +41,7 @@ A versão de Lucas traz a contrapartida: "*Ai de vós, ricos! que tendes no mund
 
 ### Contra a mística do sofrimento pelo sofrimento
 
-Jesus não diz que todo sofrimento é bom; diz que o sofrimento **bem suportado** é fecundo. Daí a resposta de Kardec à pergunta sobre mortificações voluntárias: "há grande mérito quando os sofrimentos e as privações objetivam o bem do próximo (...); não, quando os sofrimentos e as privações somente objetivam o bem daquele que a si mesmo as inflige, porque aí só há egoísmo por fanatismo" (ESE, cap. V, item 26). A bem-aventurança legitima a aceitação da dor imposta pela vida, não a busca deliberada do padecimento.
+Jesus não diz que todo sofrimento é bom; diz que o sofrimento **bem suportado** é fecundo. Daí a resposta de um Anjo guardião à pergunta sobre mortificações voluntárias: "há grande mérito quando os sofrimentos e as privações objetivam o bem do próximo (...); não, quando os sofrimentos e as privações somente objetivam o bem daquele que a si mesmo as inflige, porque aí só há egoísmo por fanatismo" (ESE, cap. V, item 26). A bem-aventurança legitima a aceitação da dor imposta pela vida, não a busca deliberada do padecimento.
 
 ### "Aflitos" não significa todos os que choram
 
@@ -59,7 +59,7 @@ Paulo, em Romanos 5:3–5 e 8:18, oferece a formulação paulina direta da mesma
 >
 > "Porque para mim tenho por certo que as aflições deste tempo presente não são para comparar com a glória que em nós há de ser revelada." (Rm 8:18)
 
-A cadeia paulina — tribulação → paciência → experiência → esperança — ecoa ponto a ponto o item 12 do ESE cap. V: "Jesus aponta a compensação que hão de ter os que sofrem e a resignação que leva o padecente a bendizer do sofrimento, como prelúdio da cura". E Rm 8:18 ("aflições não são para comparar com a glória") é formulação direta do que Kardec retoma como **consolação maior**: a breveza do sofrimento presente posta em perspectiva com a eternidade do Espírito. Ver [[wiki/obras/epistola-aos-romanos]].
+A cadeia paulina — tribulação → paciência → experiência → esperança — ecoa ponto a ponto o item 12 do ESE cap. V: "Jesus aponta a compensação que hão de ter os que sofrem e a resignação que leva o padecente a bendizer do sofrimento, como prelúdio da cura". E Rm 8:18 (aflições "não são para comparar com a glória") é formulação direta do que Kardec retoma como **consolação maior**: a breveza do sofrimento presente posta em perspectiva com a eternidade do Espírito. Ver [[wiki/obras/epistola-aos-romanos]].
 
 ### Ressonância em Paulo: 2 Coríntios 1 e 4
 
@@ -96,6 +96,6 @@ Esta bem-aventurança sustenta a fala do expositor diante de lutos, doenças e i
 ## Fontes
 
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. V ("Bem-aventurados os aflitos"), itens 1–27.
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 258–261 (escolha das provas); q. 919–921 (sofrimentos como meio de progresso).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 258–261 (escolha das provas); q. 920–921 (a vida como prova ou expiação; felicidade relativa).
 - *Novo Testamento*. S. Mateus 5:4, 6, 10; S. Lucas 6:20–25; Epístola aos Romanos 5:3–5 e 8:18; Segunda Epístola aos Coríntios 1:3–7 e 4:17–18.
 - Ver também [[wiki/obras/epistola-aos-romanos]] (caps. 5 e 8) e [[wiki/obras/segunda-epistola-aos-corintios]] (caps. 1 e 4).

@@ -18,7 +18,7 @@ Não confundir com **Epafrodito**, cooperador filipense (cf. [[wiki/personalidad
 
 **Fundador presumível da igreja em Colossos.** Paulo escreve aos colossenses uma carta a uma comunidade que **não fundou pessoalmente** (Cl 2:1 — "quantos não viram o meu rosto em carne"). O fundador foi Epafras — Paulo o reconhece em Cl 1:7 como "nosso amado conservo, que para vós é um fiel ministro de Cristo, o qual nos declarou também o vosso amor no Espírito" (Cl 1:7–8). Provavelmente convertido por Paulo durante os três anos de Éfeso (At 19:8–10) e enviado ao próprio vale natal para evangelizar Colossos, Laodicéia e Hierápolis — as três cidades vizinhas no vale do Lico que aparecem juntas em sua atividade pastoral (Cl 4:13).
 
-**Companheiro de cativeiro.** Em Filemom 1:23 Paulo o chama "meu companheiro de prisão em Cristo Jesus" (*synaichmalōtos*) — Epafras está com Paulo no cativeiro romano (c. 60–62 d.C.), tendo viajado de Colossos a Roma para reportar a situação da comunidade.
+**Companheiro de cativeiro.** Em Filemom 1:23 Paulo o chama "meu companheiro de prisão por Cristo Jesus" (*synaichmalōtos*) — Epafras está com Paulo no cativeiro romano (c. 60–62 d.C.), tendo viajado de Colossos a Roma para reportar a situação da comunidade.
 
 **Pastor que ora.** O traço espiritual mais marcante é a **prece como instrumento pastoral**:
 
@@ -31,7 +31,7 @@ O verbo "combatendo" (*agōnizomenos*) é o mesmo da imagem paulina do "bom comb
 - "Como aprendestes de Epafras, nosso amado conservo, que para vós é um fiel ministro de Cristo" (Cl 1:7) — Paulo o legitima como mestre autorizado.
 - "O qual nos declarou também o vosso amor no Espírito" (Cl 1:8) — Epafras é o **canal de informação** entre Paulo no cativeiro e a comunidade colossense.
 - "Combatendo sempre por vós em orações" (Cl 4:12) — prece como combate.
-- "Saúda-te Epafras, meu companheiro de prisão em Cristo Jesus" (Fm 1:23) — companheiro de cativeiro.
+- Saúda-"te Epafras, meu companheiro de prisão por Cristo Jesus" (Fm 1:23) — companheiro de cativeiro.
 
 ## Páginas relacionadas
 

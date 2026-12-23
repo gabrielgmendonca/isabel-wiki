@@ -18,8 +18,8 @@ Os bens materiais não pertencem ao homem: são depósitos de que Deus lhe confi
 
 ### Parábolas sobre a avareza
 
-Jesus ilustra os perigos da avareza em parábolas comentadas no ESE:
-- O **rico insensato** acumula celeiros cheios sem pensar na morte que o surpreenderá naquela mesma noite — "Insensato! esta noite te pedirão a tua alma" (Lucas 12:20; ver [[wiki/conceitos/parabola-do-rico-insensato]]).
+Jesus ilustra os perigos da avareza em parábolas transcritas no ESE:
+- O **rico insensato** acumula celeiros cheios sem pensar na morte que o surpreenderá naquela mesma noite — Insensato! "esta noite te pedirão a tua alma" (Lucas 12:20; ver [[wiki/conceitos/parabola-do-rico-insensato]]).
 - O **mau rico** e Lázaro — a inversão de posições na vida futura demonstra que a riqueza egoísta não acompanha o Espírito (ESE, cap. XVI; ver [[wiki/conceitos/parabola-do-mau-rico]]).
 
 ### Desapego, não miséria
@@ -28,7 +28,7 @@ Kardec distingue desapego de renúncia: o Espiritismo não condena a riqueza em 
 
 ## Aplicação prática
 
-Em palestras sobre desapego, convém mostrar que a avareza não é apenas o acúmulo de dinheiro — é toda forma de retenção egoísta: do tempo, do saber, do afeto. A pergunta espírita é sempre: "O que fiz com o que recebi?"
+Em palestras sobre desapego, convém mostrar que a avareza não é apenas o acúmulo de dinheiro — é toda forma de retenção egoísta: do tempo, do saber, do afeto. A pergunta espírita é sempre: *O que fiz com o que recebi?*
 
 ## Páginas relacionadas
 

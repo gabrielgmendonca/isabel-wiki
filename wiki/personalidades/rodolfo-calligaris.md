@@ -14,14 +14,12 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293873&avancada=true&tf
 ## Identificação
 
 - **Nome completo:** Rodolfo Calligaris
-- **Nascimento:** 1907, Brasil
-- **Desencarnação:** 1987, Brasil
 - **Função:** Escritor espírita e colaborador da Federação Espírita Brasileira (FEB)
 - **Nível na hierarquia da wiki:** 3 — Consagrado (estudo das leis morais e do Evangelho)
 
 ## Papel
 
-Autor espírita dedicado à exposição das leis morais e do ensino evangélico. *As Leis Morais* sistematiza, em chave didática, as dez leis morais da terceira parte de *[[wiki/personalidades/allan-kardec|O Livro dos Espíritos]]*; *O Sermão da Montanha* e *Parábolas Evangélicas* comentam o Evangelho à luz da Doutrina; *Páginas de Espiritismo Cristão* reúne crônicas doutrinárias.
+Autor espírita dedicado à exposição das leis morais e do ensino evangélico. *As Leis Morais* sistematiza, em chave didática, as dez leis morais da terceira parte de *[[wiki/obras/livro-dos-espiritos|O Livro dos Espíritos]]*; *O Sermão da Montanha* e *Parábolas Evangélicas* comentam o Evangelho à luz da Doutrina; *Páginas de Espiritismo Cristão* reúne crônicas doutrinárias.
 
 ## Obras associadas
 

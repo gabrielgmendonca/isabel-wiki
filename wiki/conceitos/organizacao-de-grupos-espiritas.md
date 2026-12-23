@@ -18,9 +18,9 @@ Conjunto de princípios e orientações práticas para a formação, condução 
 
 O LM dedica a 2ª parte, capítulos XXIX ("Das reuniões e das sociedades espíritas") e XXX ("Regulamento da Sociedade Parisiense de Estudos Espíritas") às instruções detalhadas sobre grupos. Pontos fundamentais:
 
-- Distinção entre **reuniões íntimas** (poucos assistentes), **grupos propriamente ditos** (número restrito, membros regulares) e **sociedades** (organização formal, regulamento escrito) (LM, 2ª parte, cap. XXIX, itens 323–334).
-- Condições de sucesso: **seriedade**, **homogeneidade dos sentimentos**, **recolhimento**, admissão criteriosa e presença de médiuns confiáveis (LM, 2ª parte, cap. XXIX, item 331).
-- A ordem e a disciplina são indispensáveis; questões fúteis e de curiosidade devem ser proibidas (LM, 2ª parte, cap. XXIX, item 332).
+- Distinção entre reuniões **frívolas**, **experimentais** e **instrutivas** (LM, 2ª parte, cap. XXIX, itens 324–327), com seção à parte para as **sociedades propriamente ditas**, regularmente constituídas (itens 334 e seguintes).
+- Condições de sucesso: **seriedade**, **homogeneidade dos sentimentos**, **recolhimento**, admissão criteriosa e presença de médiuns confiáveis (LM, 2ª parte, cap. XXIX, itens 331 e 341).
+- A ordem e a disciplina são indispensáveis; as reuniões instrutivas devem ser "sérias, na integral acepção da palavra" (LM, 2ª parte, cap. XXIX, item 327).
 
 ### Em "Organização do Espiritismo" (RE dez/1861)
 
@@ -55,7 +55,7 @@ A imagem orgânica é deliberadamente biológica:
 **7. Independência da SPEE.** Antecipando perseguições futuras (e ressonando o Auto-de-fé de Barcelona de out/1861), Kardec defende que a doutrina não pode depender de uma única instituição:
 > *"A Sociedade de Paris não se gaba de estar, mais que as outras, ao abrigo das vicissitudes. Se [...] cessasse de existir, a falta de um ponto de apoio resultaria em perturbação. Os grupos ou Sociedades devem buscar um ponto de apoio mais sólido que numa instituição humana, necessariamente frágil. Eles devem adquirir sua vitalidade nos princípios da doutrina, que são os mesmos para todas e que a todas sobrevivem."* (RE, dez/1861, item 22)
 
-A passagem seria literalmente verificada após a morte de Kardec (1869): a SPEE entrou em declínio, mas a doutrina sobreviveu pela rede multiplicada que ele havia descrito sete anos antes.
+A passagem se verificou, em linhas gerais, após a morte de Kardec (1869): a doutrina não dependeu da SPEE para continuar.
 
 ### Na *Viagem Espírita em 1862*
 

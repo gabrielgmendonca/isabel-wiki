@@ -24,7 +24,7 @@ Doutrinariamente, todas as suas obras se alinham com ESE (sobretudo caps. V, XV,
 
 - [[wiki/obras/jesus-no-lar]] — Neio Lúcio / Chico Xavier (FEB, 1950). Cinquenta apólogos de Jesus na casa de Pedro em Cafarnaum. Instituição narrativa do [[wiki/conceitos/culto-do-evangelho-no-lar|Evangelho no Lar]]; pedagogia do convívio doméstico como "escola das almas"; aporte original do conceito de "delitos de esquecimento" no cap. 50. Sem divergências com o Pentateuco.
 
-Outras obras atribuídas à entidade — *Alvorada Cristã*, *Caminho, Verdade e Vida* (psicografada por Neio Lúcio, distinta da obra homônima de Emmanuel), entre outras — não estão ingeridas até a data desta página.
+Outras obras atribuídas à entidade — *Alvorada Cristã*, entre outras — não estão ingeridas até a data desta página.
 
 ## Citações relevantes
 
@@ -39,7 +39,7 @@ Outras obras atribuídas à entidade — *Alvorada Cristã*, *Caminho, Verdade e
 - [[wiki/personalidades/chico-xavier]] — médium psicógrafo da obra
 - [[wiki/personalidades/emmanuel]] — companheiro espiritual da casa mediúnica de Pedro Leopoldo
 - [[wiki/personalidades/andre-luiz]] — autor da série paralela que articula o culto doméstico em chave pós-morte (*Os Mensageiros*, caps. 33–39)
-- [[wiki/conceitos/culto-do-evangelho-no-lar]] — prática espírita cuja âncora literária mais antiga é *Jesus no Lar*
+- [[wiki/conceitos/culto-do-evangelho-no-lar]] — prática espírita que *Jesus no Lar* encena
 - [[wiki/sinteses/hierarquia-de-autoridade]] — posição dos médiuns e autores espirituais nível 3 frente ao Pentateuco
 
 ## Fontes

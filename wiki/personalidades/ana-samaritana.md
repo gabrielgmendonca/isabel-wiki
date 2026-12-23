@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Serva samaritana da casa de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Sobrinha de [[wiki/personalidades/simeao-da-samaria|Simeão da Samaria]], entra ao serviço de [[wiki/personalidades/livia|Lívia]] na Galileia, "recomendada por vários amigos do pretor" (1ª parte, cap. IV). Ouve Jesus às margens do lago de Genesaré, acompanha a Paixão e torna-se a companheira de fé de Lívia por toda a vida. Sobrevive à senhora, cuida de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]] e do senador cego e morre com eles na destruição de Pompeia, em 79.
+Serva samaritana da casa de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Sobrinha de [[wiki/personalidades/simeao-da-samaria|Simeão da Samaria]], entra ao serviço de [[wiki/personalidades/livia|Lívia]] na Galileia, recomendada "por vários amigos do pretor" (1ª parte, cap. IV). Ouve Jesus às margens do lago de Genesaré, acompanha a Paixão e torna-se a companheira de fé de Lívia por toda a vida. Sobrevive à senhora, cuida de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]] e do senador cego e morre com eles na destruição de Pompeia, em 79.
 
 ## Papel
 
@@ -46,5 +46,5 @@ Ana encarna a bem-aventurança dos pobres de espírito: não lhe falta inteligê
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. IV, V, IX e X; 2ª parte, caps. III, V, VII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. IV, V, IX e X; 2ª parte, caps. III, V, VII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. VII, item 2; cap. X, item 11. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

@@ -13,7 +13,7 @@ status: ativo
 - **Nome:** François Pâris (1690–1727), conhecido como "**diácono Pâris**" ou simplesmente "**M. Pâris**"
 - **Origem:** Paris, França. Filho mais velho de um conselheiro do Parlamento; renunciou à carreira jurídica e à herança em favor do irmão para abraçar a carreira eclesiástica
 - **Vida:** ordenado diácono; recusou ordenação sacerdotal por humildade. Aderiu ao **apelo da bula *Unigenitus*** (1713) — recurso interposto pelos quatro bispos jansenistas contra a constituição papal que condenara 101 proposições do oratoriano Pasquier Quesnel. Renovou o apelo em 1720. Retirou-se à casa do bairro de São Marcelo, dedicando-se à prece, à penitência e à confecção de meias para os pobres. Morreu aos 37 anos no asilo
-- **Obras:** explicações da Epístola de São Paulo aos Romanos, da Epístola aos Gálatas, e análise da Epístola aos Hebreus — *"livros muito medíocres"* segundo Kardec, citando o relato
+- **Obras:** explicações da Epístola de São Paulo aos Romanos, da Epístola aos Gálatas, e análise da Epístola aos Hebreus — *"livros muito medíocres"*, segundo a notícia de Pauline Roland
 
 ## Os Convulsionários de Saint-Médard
 
@@ -32,7 +32,7 @@ A autoridade civil ordenou o **fechamento do cemitério em 27 de janeiro de 1732
 
 ## Papel
 
-Espírito **evocado e desautorizado** quanto ao próprio culto formado em torno de seu túmulo, em **outubro de 1859** da *Revista Espírita* ("Os convulsionários de Saint-Médard"). A evocação é assinada por **Pauline Roland** (responsável pela notícia biográfica antecedente) e produz uma das interpretações de Kardec mais econômicas e cortantes da história espírita.
+Espírito **evocado e desautorizado** quanto ao próprio culto formado em torno de seu túmulo, em **novembro de 1859** da *Revista Espírita* ("Os convulsionários de Saint-Médard"). Precede-a uma notícia biográfica assinada por **Pauline Roland**; a evocação produz uma das interpretações de Kardec mais econômicas e cortantes da história espírita.
 
 A função doutrinária é tripla:
 
@@ -45,7 +45,7 @@ A função doutrinária é tripla:
 A evocação consiste em apenas dez perguntas. As respostas decisivas:
 
 > *"— Qual foi a causa dos estranhos fenômenos que se passavam com os visitantes do vosso túmulo?  
-> — Intriga e magnetismo."* (RE, out/1859)
+> — Intriga e magnetismo."* (RE, nov/1859)
 
 Sobre a participação direta:
 
@@ -54,29 +54,29 @@ Sobre a participação direta:
 > — Outros Espíritos participaram?  
 > — Muitos.  
 > — Em geral, de que natureza eram?  
-> — Pouco elevada."* (RE, out/1859)
+> — Pouco elevada."* (RE, nov/1859)
 
 Sobre o fechamento do cemitério pela autoridade civil:
 
 > *"— Por que essas curas e esses fenômenos cessaram quando a autoridade se opôs, fechando o cemitério? A autoridade tinha, então, mais poder que os Espíritos?  
-> — Deus quis fazer cessar a coisa porque havia degenerado em abuso e escândalo. Foi preciso um meio, e ele empregou a autoridade dos homens."* (RE, out/1859)
+> — Deus quis fazer cessar a coisa porque havia degenerado em abuso e escândalo. Foi preciso um meio, e ele empregou a autoridade dos homens."* (RE, nov/1859)
 
 Sobre o estado atual:
 
 > *"— Qual é o vosso estado atual como Espírito?  
-> — Errante e feliz."* (RE, out/1859)
+> — Errante e feliz."* (RE, nov/1859)
 
 ## Observação metodológica de Kardec
 
-> *"Entre as faculdades de que eram dotados os convulsionários se reconhecem, sem dificuldade, algumas das quais o sonambulismo e o magnetismo oferecem numerosos exemplos. [...] Assim não se pode duvidar de que os crisíacos estivessem numa espécie de estado de sonambulismo acordado, provocado pela influência que exerciam uns sobre os outros, inadvertidamente. Eles eram, ao mesmo tempo, magnetizadores e magnetizados."* (RE, out/1859)
+> *"Entre as faculdades de que eram dotados os convulsionários se reconhecem, sem dificuldade, algumas das quais o sonambulismo e o magnetismo oferecem numerosos exemplos. [...] Assim não se pode duvidar de que os crisíacos estivessem numa espécie de estado de sonambulismo acordado, provocado pela influência que exerciam uns sobre os outros, inadvertidamente. Eles eram, ao mesmo tempo, magnetizadores e magnetizados."* (RE, nov/1859)
 
 ## Continuação em 1860 — a "grande Françoise" se retrata
 
-Em sessão da SPEE de **01/06/1860** (publicada em [[wiki/obras/revista-espirita-1860]], mai/1860, "Correspondência" e ago/1860 "Boletim"), uma das principais convulsionárias de Saint-Médard — a **"grande Françoise"**, evocada pela primeira vez em mai/1860 — pede para ser chamada de novo para **retratar-se da opinião emitida sobre o diácono Pâris**:
+Em sessão da SPEE de **01/06/1860** (publicada em [[wiki/obras/revista-espirita-1860]], jul/1860, "Boletim"), uma das principais convulsionárias de Saint-Médard — a **"grande Françoise"**, evocada pela primeira vez em mai/1860 — pede para ser chamada de novo para **retratar-se da opinião emitida sobre o diácono Pâris**:
 
 > *"Acusa-se de o haver caluniado, desnaturando suas intenções e pensa que a retratação feita espontaneamente poupar-lhe-á a punição que por isso merecia."* (RE, jul/1860, "Boletim" da sessão de 01/06/1860)
 
-[[wiki/personalidades/sao-luis|São Luís]] complementa a comunicação com informes sobre os mundos destinados ao castigo dos Espíritos culpados. O episódio mostra que a abordagem de Kardec ao caso continuou ativa em 1860, com revisão e aprofundamento dos pareceres formulados em out–dez/1859.
+[[wiki/personalidades/sao-luis|São Luís]] complementa a comunicação com informes sobre os mundos destinados ao castigo dos Espíritos culpados. O episódio mostra que a abordagem de Kardec ao caso continuou ativa em 1860, com revisão e aprofundamento dos pareceres formulados em nov–dez/1859.
 
 ## Obras associadas
 
@@ -84,14 +84,14 @@ Os comentários bíblicos do diácono Pâris (sobre Romanos, Gálatas e Hebreus)
 
 ## Páginas relacionadas
 
-- [[wiki/obras/revista-espirita-1859]] — fascículo de outubro.
+- [[wiki/obras/revista-espirita-1859]] — fascículos de novembro e dezembro.
 - [[wiki/obras/revista-espirita-1860]] — sessão de 01/06/1860 com retratação da "grande Françoise".
 - [[wiki/conceitos/manifestacoes-espiritas]] — releitura espírita do caso.
 - [[wiki/conceitos/mediunidade]] — conceito de "sonambulismo acordado mútuo" aplicado.
-- [[wiki/conceitos/escala-espirita]] — Espíritos "de natureza pouco elevada" como agentes do fenômeno.
+- [[wiki/conceitos/escala-espirita]] — Espíritos de natureza pouco elevada como agentes do fenômeno.
 
 ## Fontes
 
-- KARDEC, Allan. *Revista Espírita*, out/1859, "Os convulsionários de Saint-Médard" (notícia biográfica de Pauline Roland + evocação do diácono Pâris). Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
+- KARDEC, Allan. *Revista Espírita*, nov/1859, "Os convulsionários de Saint-Médard" (notícia biográfica de Pauline Roland + evocação do diácono Pâris). Edição local: [[raw/kardec/revista-espirita/1859/11-novembro]].
 - KARDEC, Allan. *Revista Espírita*, dez/1859, "Os convulsionários de Saint-Médard" (continuação do estudo).
-- KARDEC, Allan. *Revista Espírita*, mai/1860 e jul/1860 (sessão de 01/06/1860; retratação da "grande Françoise"). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- KARDEC, Allan. *Revista Espírita*, mai/1860 (primeira evocação) e jul/1860 (sessão de 01/06/1860; retratação da "grande Françoise"). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].

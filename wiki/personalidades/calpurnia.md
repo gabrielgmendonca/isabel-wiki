@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Matrona romana, esposa do senador [[wiki/personalidades/flaminio-severus|Flamínio Severus]] e mãe de [[wiki/personalidades/agripa-severus|Agripa]] e de [[wiki/personalidades/plinio-severus|Plínio Severus]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Amiga de juventude de [[wiki/personalidades/livia|Lívia]], que a considera irmã; sogra de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]]. Morre em Roma no início de 58, depois de longa enfermidade.
+Matrona romana, esposa do senador [[wiki/personalidades/flaminio-severus|Flamínio Severus]] e mãe de [[wiki/personalidades/agripa-severus|Agripa]] e de [[wiki/personalidades/plinio-severus|Plínio Severus]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Amiga de juventude de [[wiki/personalidades/livia|Lívia]], que a considera irmã; sogra de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]]. Morre em Roma no início de 58, depois de longa enfermidade.
 
 ## Papel
 
@@ -41,5 +41,5 @@ Calpúrnia é o caso do chamado atendido pelo exemplo. Não foi a pregação de 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, cap. II; 2ª parte, caps. I, II, IV e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, cap. II; 2ª parte, caps. I, II, IV e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. X, item 15; cap. XVII, item 4. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

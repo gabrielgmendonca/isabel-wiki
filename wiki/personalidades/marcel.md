@@ -14,7 +14,7 @@ Criança de oito a dez anos internada num hospital de província, designada apen
 
 ## Situação no mundo espiritual
 
-Marcel declarou que, em existência anterior, fora "belo, grande, rico e adulado", tendo sido vaidoso, orgulhoso e chegando a renegar Deus e prejudicar o próximo (C&I, 2ª parte, cap. VIII, "Marcel"). Expiou primeiro no mundo dos Espíritos e depois na Terra. Afirmou que a última encarnação, embora curtíssima e terrivelmente dolorosa, foi uma missão que ele próprio solicitou para completar seu aperfeiçoamento. Santo Agostinho, comentando o caso, descreveu a morte de Marcel como a libertação de "uma alma tão bela" de "um corpo informe", ressaltando que a agonia terrestre prepara as alegrias do céu.
+Marcel declarou que, em existência anterior, fora "belo, grande, rico e adulado", tendo sido vaidoso, orgulhoso e chegando a renegar Deus e prejudicar o próximo (C&I, 2ª parte, cap. VIII, "Marcel"). Expiou primeiro no mundo dos Espíritos e depois na Terra. Afirmou que a última encarnação, embora curtíssima e terrivelmente dolorosa, foi uma missão que ele próprio solicitou para completar seu aperfeiçoamento. Santo Agostinho, comentando o caso, descreveu a morte de Marcel como a libertação de "essa alma tão bela" de um "corpo informe", ressaltando que a agonia terrestre prepara as alegrias do céu.
 
 ## Lições principais
 
@@ -32,4 +32,4 @@ Marcel declarou que, em existência anterior, fora "belo, grande, rico e adulado
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Marcel". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Marcel". Trad. Maria Leonor Loureiro. IPEAK.

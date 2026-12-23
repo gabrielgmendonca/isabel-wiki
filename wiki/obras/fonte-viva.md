@@ -20,17 +20,17 @@ status: ativo
 - **Editora:** FEB
 - **Gênero:** coletânea evangélica em forma de epígrafe + comentário pastoral
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/fonte-viva]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Fv/FvPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Fv/FvPref.html)
 
 ## Estrutura
 
-**180 capítulos curtos** (1–3 parágrafos cada) no padrão Pentateuco de Kardec de epígrafe + comentário: cada capítulo abre com versículo evangélico ou apostólico e desdobra meditação aplicada ao discípulo. O título evoca **Jo 4.14** (*"a água que eu te der será nele uma fonte de água viva, que salte para a vida eterna"*) e **Jo 7.38** (*"rios de água viva correrão do seu interior"*) — a fonte que Cristo abre no íntimo do aprendiz como princípio de renovação contínua.
+**180 capítulos curtos** (cerca de 280 palavras cada) em forma próxima à do ESE, epígrafe + comentário: cada capítulo abre com versículo evangélico ou apostólico e desdobra meditação aplicada ao discípulo. O título evoca **Jo 4.14** (*"a água que eu lhe der se fará nele uma fonte de água que salte para a vida eterna"*) e **Jo 7.38** (*"rios de água viva correrão do seu" interior*) — a fonte que Cristo abre no íntimo do aprendiz como princípio de renovação contínua.
 
 É a **quarta e última de quatro coletâneas evangélicas** psicografadas por Chico nos moldes de comentário ao Evangelho:
 
 | Obra | Ano |
 |------|-----|
-| [[wiki/obras/caminho-verdade-e-vida|Caminho, Verdade e Vida]] | 1948 |
+| [[wiki/obras/caminho-verdade-e-vida|Caminho, Verdade e Vida]] | 1949 |
 | [[wiki/obras/pao-nosso|Pão Nosso]] | 1950 |
 | [[wiki/obras/vinha-de-luz|Vinha de Luz]] | 1952 |
 | **Fonte Viva** | 1956 |
@@ -62,7 +62,7 @@ Caps. 76 *Fermento espiritual* (Mt 13.33), 108 *Um pouco de fermento* (1 Co 5.6)
 
 > "Achamo-nos magneticamente associados uns aos outros. Ações e reações caracterizam-nos a marcha. (…) Cada dia, emitimos sugestões para o bem ou para o mal." (cap. 108)
 
-Desdobramento direto do eixo de [[wiki/obras/vinha-de-luz|Vinha de Luz]] (caps. 97 *O verbo é criador*, 179 *Palavras*) — agora em chave de **responsabilidade coletiva e influência mental**, antecipando em três anos a fenomenologia da onda mental e da ideoplastia de [[wiki/obras/mecanismos-da-mediunidade]] (1959). Aqui, o princípio moral está fixado em chave evangélica; a formulação técnica via vocabulário da microfísica virá depois.
+Desdobramento direto do eixo de [[wiki/obras/vinha-de-luz|Vinha de Luz]] (caps. 97 *O verbo é criador*, 179 *Palavras*) — agora em chave de **responsabilidade coletiva e influência mental**, antecipando em quatro anos a fenomenologia da onda mental e da ideoplastia de [[wiki/obras/mecanismos-da-mediunidade]] (1960). Aqui, o princípio moral está fixado em chave evangélica; a formulação técnica via vocabulário da microfísica virá depois.
 
 ### 3. Cruz como caminho de ressurreição — Cireneu como tipo do discípulo
 
@@ -80,7 +80,7 @@ Caps. 42 *Por um pouco* (Hb 11.25 sobre Moisés) e 10 *Certamente* (Ap 22.20) co
 
 > "'Por um pouco', o administrador dirige os interesses do povo. 'Por um pouco', o servidor obedece na subalternidade. (…) Tudo favorece ou aflige a criatura terrestre, simplesmente por um pouco de tempo. Muita gente, contudo, vale-se dessa pequenina fração de horas para complicar-se por muitos anos." (cap. 42)
 
-A encarnação é "pequenina fração de horas" diante da eternidade do Espírito — leitura plenamente compatível com a doutrina de Kardec da reencarnação como ciclo de provas curtas (LE q. 166-222). O contraponto pastoral é o cap. 10: *"vale-te do tempo e não te faças tardio na preparação."*
+A encarnação é "pequenina fração de horas" diante da eternidade do Espírito — leitura plenamente compatível com a doutrina de Kardec da reencarnação como ciclo de provas curtas (LE q. 166-222). O contraponto pastoral é o cap. 10: *"vale-te, pois, do tempo e não te faças tardio na preparação."*
 
 ### 5. Tipologia do "morto vivo"
 
@@ -90,7 +90,7 @@ Caps. 51 *Sepulcros abertos*, 101 *A cortina do "eu"* (Fp 2.21) e 143 *Acorda e 
 
 > "A antiga lenda de Narciso permanece viva, em nossos mínimos gestos, em maior ou menor porção. Em tudo e em toda parte, apaixonamo-nos pela nossa própria imagem." (cap. 101)
 
-A leitura desloca o "morto" da categoria física para a categoria moral — o egoísmo é forma de morte espiritual em vida —, em paralelo com o tratamento de [[wiki/conceitos/homem-velho-homem-novo]] e com a recusa de Kardec do egoísmo como "praga da humanidade" ([[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XI]]).
+A leitura desloca o "morto" da categoria física para a categoria moral — o egoísmo é forma de morte espiritual em vida —, em paralelo com o tratamento de [[wiki/conceitos/homem-velho-homem-novo]] e com a recusa de Kardec do egoísmo como "chaga da humanidade" ([[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XI]]).
 
 ### 6. Vigilância + oração
 
@@ -98,7 +98,7 @@ Caps. 110 *Vigiemos e oremos* (Mt 26.41), 149 *No culto à prece* (At 4.31), 150
 
 > "As mais terríveis tentações decorrem do fundo sombrio de nossa individualidade, assim como o lodo mais intenso, capaz de tisnar o lago, procede do seu próprio seio. (…) Não te proponhas, desse modo, atravessar o mundo, sem tentações. Elas nascem contigo, assomam de ti mesmo e alimentam-se de ti, quando não as combates." (cap. 110)
 
-Cap. 150 acrescenta a tese cosmológica de que **toda necessidade vital é forma de oração**: *"se o desejo do homem bom é uma prece, o propósito do homem mau ou desequilibrado é também uma rogativa"* — articulando-se com [[wiki/conceitos/prece]] e com o tratamento de Kardec da prece como força que *"chama a si os bons Espíritos"* ([[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XXVII]]).
+Cap. 150 acrescenta a tese cosmológica de que **toda necessidade vital é forma de oração**: *"se o desejo do homem bom é uma prece, o propósito do homem mau ou desequilibrado é também uma rogativa"* — articulando-se com [[wiki/conceitos/prece]] e com o tratamento de Kardec da prece como força que obtém "o concurso dos bons Espíritos" ([[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XXVII]]).
 
 ### 7. Crítica ao messianismo político — culto ao Pai como herdeiro
 
@@ -120,7 +120,8 @@ A formulação "o criminoso passaria à condição de doente" é nuclear da past
 
 Além dos oito eixos acima, a obra trabalha de modo recorrente:
 
-- **Caridade discreta vs. caridade exibida** — caps. 9 *Estejamos contentes* (1 Tm 6.8), 11 *Glorifiquemos* (Fp 4.20), 178 *Reverência e piedade* (Hb 12.28): *"reverência para com o Senhor e piedade para com o próximo"*. *"A caridade não depende da bolsa. É fonte nascida no coração."*
+- **Caridade ao alcance de todos** — cap. 9 *Estejamos contentes* (1 Tm 6.8): *"A caridade não depende da bolsa. É fonte nascida no coração."*; cap. 178 *Reverência e piedade* (Hb 12.28): *"Reverência para com o Senhor e piedade para com o próximo"*.
+- **Gratidão pela dor que aperfeiçoa** — cap. 11 *Glorifiquemos* (Fp 4.20): o vaso agradece ao fogo, o arado ao malho, o enfermo curado à dor.
 - **Galeria das conversões evangélicas** — cap. 109 *A exemplo do Cristo* (Jo 2.25): Zaqueu (sovinice → benemerência), Madalena (mal → amor puro), Nicodemos (vaidade intelectual → grandeza), Pedro (fraqueza → fortaleza), Tomé (dúvida sem desamparo), Judas (sombra com afeição preservada). Mapeamento pastoral do método de Jesus de não condenar pela inferioridade.
 - **Aprendiz ausente do dever** — cap. 100 *Ausentes* (Jo 20.24): Tomé como tipo do aluno matriculado sem assiduidade. *"Quem desejar a bênção divina, trabalhe pela merecer."*
 - **União fraternal sem imposição** — cap. 49 *União fraternal* (Ef 4.3): *"Une-te aos outros, sem exigir que os outros se unam a ti. (…) Não admitas que os outros estejam enxergando a vida através de teus olhos. A evolução é escada infinita."* Articula-se com a recusa de Kardec de qualquer pretensão hegemônica entre escolas religiosas.
@@ -130,13 +131,13 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 - **"Vinde a mim" — dificuldade de ir** — cap. 5 *Consegues ir?* (Mt 11.28): *"se é fácil ouvir e repetir o 'vinde a mim' do Senhor, quão difícil é 'ir para Ele'!"*
 - **Lavoura da palavra** — cap. 43 *Linguagem* (Tt 2.8): *"Linguagem, a nosso entender, se constitui de três elementos essenciais — expressão, maneira e voz."* Regulação do dizer como exercício moral.
 - **Saber esperar** — cap. 103 *Esperar e alcançar* (Hb 6.15): *"Esperança não é inação. E paciência traduz obstinação pacífica na obra que nos propomos realizar."*
-- **Cooperação com o Mestre em todas as tarefas** — cap. 146 *Saibamos cooperar* (Jo 15.5): o Cristo está presente "não tão somente no serviço daqueles que ensinam a Revelação Divina (…). Acompanha os que administram os bens do mundo e os que obedecem às ordenanças do caminho." Recusa do clericalismo, em paralelo direto com a Lei do Trabalho universal (LE q. 674-685).
+- **Cooperação com o Mestre em todas as tarefas** — cap. 146 *Saibamos cooperar* (Jo 15.5): o Mestre "não se encontra tão somente no serviço daqueles que ensinam a Revelação Divina (…). Acompanha os que administram os bens do mundo e os que obedecem às ordenanças do caminho." Recusa do clericalismo, em paralelo direto com a Lei do Trabalho universal (LE q. 674-685).
 
 ## Conceitos tratados
 
-- [[wiki/conceitos/homem-velho-homem-novo]] — eixo central da renovação interior contínua (caps. 107, 141, 113); tipologia do morto vivo (caps. 51, 101, 143)
+- [[wiki/conceitos/homem-velho-homem-novo]] — eixo central da renovação interior contínua (caps. 107, 141); os "mortos" que enterram mortos (cap. 143)
 - [[wiki/conceitos/prece]] — culto à prece como marcha decisiva (cap. 149); oração do justo (cap. 150); toda necessidade vital como forma de oração
-- [[wiki/conceitos/caridade]] — caridade discreta vs. exibida (caps. 9, 11, 178); union fraternal sem imposição (cap. 49); caridade como "fonte nascida no coração" (cap. 9)
+- [[wiki/conceitos/caridade]] — respeito e caridade como trilhos do trabalho (cap. 178); união fraternal sem imposição (cap. 49); caridade como "fonte nascida no coração" (cap. 9)
 - [[wiki/conceitos/livre-arbitrio]] — autolibertação (cap. 47); enxertia divina e liberdade da "árvore consciente" (cap. 78)
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — fluxo e refluxo das forças mentais (cap. 108); fermento que leveda a massa (caps. 76, 108)
 - [[wiki/conceitos/fe-raciocinada]] — indagação oportuna (cap. 14); fé inoperante (cap. 39); critério da fé pela ação (cap. 26)
@@ -146,9 +147,9 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 ## Personalidades citadas
 
 - [[wiki/personalidades/jesus]] — figura organizadora; epígrafes evangélicas distribuídas por toda a obra, com peso significativo dos sinópticos e de João
-- [[wiki/personalidades/paulo-de-tarso]] — autor de cerca de metade das epígrafes apostólicas (Romanos, 1-2 Coríntios, Efésios, Filipenses, Colossenses, 1-2 Tessalonicenses, 1-2 Timóteo, Tito, Hebreus); modelo de conversão amadurecida (cap. 109)
+- [[wiki/personalidades/paulo-de-tarso]] — epígrafe de 85 dos 180 capítulos (Romanos, 1-2 Coríntios, Efésios, Filipenses, Colossenses, 1-2 Tessalonicenses, 1-2 Timóteo, Tito, Hebreus)
 - [[wiki/personalidades/joao-apostolo]] — fonte das principais epígrafes joaninas (Jo 4, Jo 14, Jo 15, Jo 18, Jo 20)
-- [[wiki/personalidades/pedro-apostolo]] — fonte de epígrafes (1 Pe); modelo de fortaleza pós-Pentecostes (cap. 109)
+- [[wiki/personalidades/pedro-apostolo]] — fonte de epígrafes (1 Pe); exemplo da fraqueza que Jesus transforma em fortaleza (cap. 109)
 - [[wiki/personalidades/tiago-irmao-do-senhor]] — fonte de epígrafes (Tg 5.5 sobre corações cevados; Tg 5.16 sobre oração do justo)
 - [[wiki/personalidades/emmanuel]] — autor espiritual
 - [[wiki/personalidades/chico-xavier]] — médium psicógrafo
@@ -157,7 +158,7 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 - **Filho pródigo** — cap. 13 *Ergamo-nos* (Lc 15.18); decisão íntima de levantar-se
 - **Tomé** — caps. 100 *Ausentes* (Jo 20.24), 109 *A exemplo do Cristo* (Jo 2.25); aprendiz suspeitoso ausente do dever, dúvida sem desamparo
 - **Madalena, Zaqueu, Nicodemos, Judas** — cap. 109; galeria das conversões e dos compromissos pastorais de Jesus
-- **Simão Cireneu** — cap. 140 *Após Jesus* (Lc 23.26); tipo do discípulo que aceita a cruz alheia e encontra na aceitação a ressurreição própria
+- **Simão Cireneu** — cap. 140 *Após Jesus* (Lc 23.26); tipo do discípulo que aceita a cruz, embora constrangido, e a carrega após Jesus
 - **Ananias** — cap. 17 *Cristo e nós* (At 9.10); colaborador humano que o Mestre não dispensa, mesmo em conversão direta de Paulo
 
 ## Divergências
@@ -165,7 +166,7 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 **Nenhuma divergência identificada com o Pentateuco.** A obra mantém-se em registro pastoral plenamente compatível com ESE/Gênese/LE. Pontos potencialmente sensíveis foram avaliados:
 
 - **Cap. 145 *Guardai-vos dos cães*** (Fp 3.2) — Paulo não se refere a animais, mas a perseguidores ferozes do Evangelho; Emmanuel deixa explícito (*"Reportava-se aos cães selvagens, impulsivos e ferozes. No rebanho humano, encontraremos sempre criaturas que os personificam"*), respeitando a leitura de Kardec sobre adversários sistemáticos do bem.
-- **Cap. 148 *O herdeiro do Pai*** — recusa do messianismo político alinha-se ao [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XII]] (não absolutizar instituições humanas) e à recusa de Kardec do sacerdócio profissional.
+- **Cap. 148 *O herdeiro do Pai*** — recusa do messianismo político alinha-se ao [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. II]] ("Meu reino não é deste mundo") e à recusa de Kardec do sacerdócio profissional.
 - **Cap. 41 *Na senda escabrosa*** — pastoral sobre obstáculos como instrumentos de progresso; plenamente convergente com a doutrina das provas (LE q. 258-273).
 
 A relação com [[wiki/obras/vinha-de-luz|Vinha de Luz]] (1952) é de **complementaridade**: deslocamento do eixo hermenêutica-vigilância para o eixo renovação-interior, sem mudança de quadro doutrinário.
@@ -173,4 +174,4 @@ A relação com [[wiki/obras/vinha-de-luz|Vinha de Luz]] (1952) é de **compleme
 ## Fontes
 
 - XAVIER, Francisco Cândido (Emmanuel). *Fonte Viva*. Rio de Janeiro: FEB, 1956. Edição: [[raw/mediuns/chico-xavier/emmanuel/fonte-viva]].
-- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Fv/FvPref.htm) (transcrição online não-oficial; cap. 77 *Pai Nosso* duplicado por artefato).
+- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Fv/FvPref.html) (transcrição online não-oficial; cap. 77 *Pai Nosso* duplicado por artefato).

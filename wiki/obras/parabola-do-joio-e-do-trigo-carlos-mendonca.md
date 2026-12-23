@@ -50,9 +50,9 @@ A palestra organiza-se em quatro eixos:
 
 O eixo mais distintivo da leitura espírita está na justificativa do **crescimento simultâneo**:
 
-> "Quando Jesus recomendou o crescimento simultâneo do joio e do trigo, não quis senão demonstrar a sublime tolerância terrestre no quadro das experiências da vida." (síntese de Carlos Mendonça, *Parábola do Joio e do Trigo*, EELDE)
+> "Quando Jesus recomendou o crescimento simultâneo do joio e do trigo, não quis senão demonstrar a sublime tolerância celeste, no quadro das experiências da vida." (Emmanuel / Chico Xavier, *Vinha de Luz*, cap. 107; lido na palestra sem o crédito)
 
-Não se trata de indiferença ao mal — trata-se de reconhecer que **arrancar o joio antes da hora arrancaria o trigo junto**. À luz de Kardec: julgamento e separação prematuros violam a Lei de Justiça (LE q. 873-919) e supõem onisciência que o juiz humano não possui.
+Não se trata de indiferença ao mal — trata-se de reconhecer que **arrancar o joio antes da hora arrancaria o trigo junto**. À luz de Kardec: julgamento e separação prematuros violam a Lei de Justiça (LE q. 873-892) e supõem onisciência que o juiz humano não possui.
 
 ### Por que o mal coexiste com o bem
 
@@ -76,6 +76,6 @@ A colheita da parábola **não é literal**. É o resultado encontrado ao fim do
 
 ## Fontes
 
-- Mendonça, Carlos. "Parábola do Joio e do Trigo — EELDE". Centro Espírita Bezerra de Menezes de Estácio. Disponível em: <https://www.youtube.com/watch?v=D4qalFYK-qc>.
+- Mendonça, Carlos. "Parábola do Joio e do Trigo" — EELDE. Centro Espírita Bezerra de Menezes de Estácio. Disponível em: <https://www.youtube.com/watch?v=D4qalFYK-qc>.
 - *Novo Testamento*. S. Mateus, 13:24-30, 36-43.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XVIII. Trad. Guillon Ribeiro. FEB.

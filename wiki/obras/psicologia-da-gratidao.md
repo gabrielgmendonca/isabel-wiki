@@ -32,15 +32,15 @@ status: ativo
 
 ## Tese central
 
-Volume monográfico dedicado ao **tratamento sistemático da gratidão como instrumento psicoterapêutico** — único da Série Psicológica voltado integralmente a uma única virtude moral. A tese, anunciada literalmente na contracapa e repetida no fecho do prefácio, é precisa:
+Volume monográfico dedicado ao **tratamento sistemático da gratidão como instrumento psicoterapêutico**. A tese, anunciada literalmente na contracapa e repetida no fecho do prefácio, é precisa:
 
 > *"A psicologia da gratidão torna-se um instrumento hábil no eixo ego/Self, devendo ser vivenciada em todos os momentos da existência corporal como roteiro de segurança para a conquista da sua realidade. Filha do amadurecimento psicológico, enriquece de paz e de alegria todo aquele que a cultiva."* (prefácio)
 
-A obra rompe com a leitura ingênua da gratidão como retribuição mercadológica ("devolução pelo recebido") e a relê como **estado interior maduro do Self** — psicoterapia em si, não apenas virtude. O grato não espera resposta, não negocia, e por isso "nunca experimenta nenhum tipo de decepção ou queixa" (cap. 1). A ingratidão é diagnosticada como "filha inditosa da soberba", "síndrome de atraso moral e de perturbação emocional" (cap. 9), e o ingrato como "alguém que perdeu o endereço da felicidade" (cap. 3).
+A obra rompe com a leitura ingênua da gratidão como retribuição mercadológica ("devolução pelo recebido") e a relê como **estado interior maduro do Self** — psicoterapia em si, não apenas virtude. O grato não espera resposta, não negocia, e por isso nunca "experimenta nenhum tipo de decepção ou queixa" (cap. 1). A ingratidão é diagnosticada como "filha inditosa da soberba", "síndrome de atraso moral e de perturbação emocional" (cap. 9), e o ingrato como "alguém que perdeu o endereço da felicidade" (cap. 3).
 
 A continuidade com a Série é nítida: o aparato junguiano sombra/eixo ego-Self/anima-animus/persona/individuação/numinoso, consolidado em vols. 11 (*[[wiki/obras/jesus-e-o-evangelho-a-luz-da-psicologia-profunda|Jesus e o Evangelho à Luz da Psicologia Profunda]]*) e 15 (*[[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]]*), é **reaplicado especificamente à gratidão**. **Aporte distintivo deste vol. 16:** a gratidão é tratada como o **caminho privilegiado** para a [[wiki/conceitos/individuacao|individuação]] (cap. 11) — *"a gratidão é, portanto, um momento de individuação, quando o ser humano recorda o passado com alegria, considerando os trechos do caminho mais difíceis que foram vencidos"*.
 
-A ancoragem evangélica é direta: **Jesus como "Homem-luz, único ser que não tinha o lado sombra, maior exemplo de maturidade psicológica"** (cap. 3) — vida dedicada à gratidão pelo amor, perdão, misericórdia e compaixão. A ancoragem de Kardec opera por três vias: (a) citação literal de **Santo Agostinho via [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XIV, item 9** (mensagem de 1862, sobre as provas como bênção — cap. 2); (b) reconhecimento de [[wiki/personalidades/allan-kardec|Allan Kardec]] como sistematizador das **dez leis morais que estabelecem "a psicologia da dignidade humana"** (cap. 9), comparando o esquema de Kardec à individuação junguiana; (c) homenagem explícita a *O Livro dos Médiuns* no cap. 11 (sesquicentenário 1861-2011), com Kardec descrito como o "preclaro estudioso dos fenômenos da vida e da imortalidade".
+A ancoragem evangélica é direta: **Jesus como "Homem-luz, único ser que não tinha o lado sombra, maior exemplo de maturidade psicológica"** (cap. 2) — vida dedicada à gratidão pelo amor, perdão, misericórdia e compaixão. A ancoragem de Kardec opera por três vias: (a) citação literal de **Santo Agostinho via [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XIV, item 9** (mensagem de 1862, sobre as provas como bênção — cap. 2); (b) reconhecimento de [[wiki/personalidades/allan-kardec|Allan Kardec]] como sistematizador das **dez leis morais que estabelecem "a psicologia da dignidade" humana** (cap. 9), comparando o esquema de Kardec à individuação junguiana; (c) homenagem explícita a *O Livro dos Médiuns* no cap. 11 (sesquicentenário 1861-2011), com Kardec descrito como o "preclaro estudioso dos fenômenos da vida e da imortalidade".
 
 ## Estrutura por capítulo
 
@@ -58,7 +58,7 @@ Abertura com o **mito de Perseu** — modelo padrão da Série de iniciar pela n
 
 ### 3 — Compromissos da gratidão
 
-*Gratidão na família · Gratidão na convivência social · Gratidão pela vida.* Capítulo central. Abre com **Mt 5:44-45** (Sermão da Montanha — *"Amai aos vossos inimigos e orai pelos que vos perseguem"*) lido como "maneira psicológica saudável da gratidão". Família como "praça de guerra reencarnatória" — *"o renascimento dá-se ao lado dos Espíritos que se necessitam uns aos outros para o mister da evolução"*. **Confúcio**: *"Aja com bondade, mas não espere gratidão"* — renúncia à expectativa retributiva. **Tese-aporte sobre Jesus**: *"Jesus, o Homem-luz, único ser que não tinha o lado sombra, maior exemplo de maturidade psicológica, fez da Sua uma vida dedicada à gratidão, pelo amor com que enriqueceu a Terra desde então, vivendo exclusivamente para o amor e o perdão, a misericórdia e a compaixão."*
+*Gratidão na família · Gratidão na convivência social · Gratidão pela vida.* Capítulo central. Abre com **Mt 5:44-45** (Sermão da Montanha — *"Amai aos vossos inimigos e orai pelos que vos perseguem"*) lido como "maneira psicológica saudável da gratidão". Família como núcleo que pode virar "praça de guerra" — *"o renascimento dá-se ao lado dos Espíritos que se necessitam uns aos outros para o mister da evolução"*. **Confúcio**: *"Aja com bondade, mas não espere gratidão"* — renúncia à expectativa retributiva. **Tese-aporte sobre Jesus**: *"Jesus, o Homem-luz, único ser que não tinha o lado sombra, maior exemplo de maturidade psicológica, fez da Sua uma vida dedicada à gratidão, pelo amor com que enriqueceu a Terra desde então, vivendo exclusivamente para o amor e o perdão, a misericórdia e a compaixão."*
 
 ### 4 — A conquista da plenitude pela gratidão
 
@@ -66,11 +66,11 @@ Abertura com o **mito de Perseu** — modelo padrão da Série de iniciar pela n
 
 ### 5 — A gratidão como roteiro de vida
 
-*O ser humano perante a sua consciência · A busca do Self coletivo · A gratidão e a plenitude.* Crítica ao "conceito machista e primário de que a gratidão é um sentimento feminino". Tradição do **Bhagavad Gita** (Krishna instruindo Arjuna). Crítica ao Concílio de Niceia (325 d.C.) por excluir o **Livro de Enoque** do cânon. Lê o **mito bíblico de Jó** como modelo de gratidão a Deus mesmo na perda total. Encerra com o diálogo de **Sólon e Creso** (via Heródoto): a transitoriedade dos valores materiais, e a humildade como porta da gratidão.
+*O ser humano perante a sua consciência · A busca do Self coletivo · A gratidão e a plenitude.* Crítica ao "conceito machista e primário de que a gratidão é um sentimento feminino". Tradição do **Bhagavad Gita** (Krishna instruindo Arjuna). Valoriza o **Livro de Enoque**, tido por herético, segundo a autora, desde o Concílio de Niceia (325 d.C.). Lê o **mito bíblico de Jó** como modelo de gratidão a Deus mesmo na perda total. Encerra com o diálogo de **Sólon e Creso** (via Heródoto): a transitoriedade dos valores materiais, e a humildade como porta da gratidão.
 
 ### 6 — A gratidão como recurso para a aquisição da paz
 
-*Heranças afligentes · Conflitos existenciais e fugas psicológicas · Autorrealização e paz.* Crítica ao desporto radical e às competições que confundem coragem com desamor à existência. **[[wiki/personalidades/paulo-de-tarso|Paulo]]** retorna explicitamente: *"se comportava da mesma forma, quer estivesse coroado de alegrias, quer experimentasse o cárcere e a provação"* — sentido psicológico da existência como serviço a Jesus. Articulação direta com a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]]: *"somente lhe acontece o que é de melhor para o seu processo de evolução"*. Conexão temática direta com [[wiki/obras/conflitos-existenciais|Conflitos Existenciais]] (vol. 13).
+*Heranças afligentes · Conflitos existenciais e fugas psicológicas · Autorrealização e paz.* Crítica ao desporto radical e às competições que confundem coragem com desamor à existência. **[[wiki/personalidades/paulo-de-tarso|Paulo]]** retorna explicitamente: *"se comportava da mesma forma, quer estivesse coroado de alegrias, quer experimentasse o cárcere e a provação"* — sentido psicológico da existência como serviço a Jesus. Articulação direta com a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]]: *"somente lhes acontece o que é de melhor para o seu processo de evolução"*. Conexão temática direta com [[wiki/obras/conflitos-existenciais|Conflitos Existenciais]] (vol. 13).
 
 ### 7 — A gratidão: meta essencial da existência humana
 
@@ -78,11 +78,11 @@ Abertura com o **mito de Perseu** — modelo padrão da Série de iniciar pela n
 
 ### 8 — A gratidão como terapêutica eficaz
 
-*A neurose coletiva · A tradição e a perda do sentido existencial · A gratidão como sentido motivador da existência.* Diagnóstico da **neurose coletiva** contemporânea (Erich Fromm em fundo, sem nomeação direta). Crítica à tradição como pretexto para submissão irracional, ao temor a Deus como pedagogia e ao respeito imposto pela hierarquia geracional. **[[wiki/personalidades/paulo-de-tarso|Paulo]] explicitamente citado**: *"na sua epístola aos Colossenses, no capítulo 3, versículo 16, exorta os discípulos, convidando-os a louvar Deus com gratidão em seus corações"* (Cl 3:16) — referência também à gratidão pelos sofrimentos em 2 Coríntios.
+*A neurose coletiva · A tradição e a perda do sentido existencial · A gratidão como sentido motivador da existência.* Diagnóstico da **neurose coletiva** contemporânea. Crítica à tradição como pretexto para submissão irracional, ao temor a Deus como pedagogia e ao respeito imposto pela hierarquia geracional. **[[wiki/personalidades/paulo-de-tarso|Paulo]] explicitamente citado**: *"na sua epístola aos Colossenses, no capítulo 3, versículo 16, exorta os discípulos, convidando-os a louvar Deus com gratidão em seus corações"* (Cl 3:16) — referência também à gratidão pelos sofrimentos em 2 Coríntios.
 
 ### 9 — A psicologia da dignidade
 
-*Aquisição da dignidade humana · Heranças perturbadoras · Dignidade e gratidão.* Capítulo-articulador entre Psicologia e Doutrina. Crítica ao fatalismo genético em favor do Self responsável (procedência espiritual). Cita **C.S. Lewis** (Oxford, séc. XIX) que detectou a **lei moral** *"evitando a designação de Deus, que desagradava os cientistas de então"*. **Aporte explícito sobre Kardec**: *"Allan Kardec, o preclaro estudioso dos fenômenos da vida e da imortalidade, por sua vez detectou a lei natural, que é a lei de amor, defluente de Deus, e apresentou um complexo e completo esquema sobre as dez leis morais que dela se derivam, abarcando tudo quanto se faz necessário para o estabelecimento da psicologia da dignidade humana, do comportamento correto. O esquema de Kardec inicia-se com a análise Da lei divina ou natural e termina no capítulo Da lei de justiça, de amor e de caridade, para deter-se num estudo pleno a respeito Da perfeição moral, que antecede os valiosos esforços da Psicologia junguiana, estabelecendo como o instante pleno da vida aquele que diz respeito à individuação, ao estado numinoso."* **Pirâmide de Maslow** + **Frankl** (significado existencial) integrados ao esquema. Inclui a parábola contemporânea do **motorista de táxi e a maleta esquecida** — diagnóstico clínico da ingratidão como ferida moral.
+*Aquisição da dignidade humana · Heranças perturbadoras · Dignidade e gratidão.* Capítulo-articulador entre Psicologia e Doutrina. Crítica ao fatalismo genético em favor do Self responsável (procedência espiritual). Cita **C.S. Lewis** (Oxford; a obra o situa no séc. XIX, mas ele viveu de 1898 a 1963), que detectou a **lei moral** *"evitando a designação de Deus, que desagradava os cientistas de então"*. **Aporte explícito sobre Kardec**: *"Allan Kardec, o preclaro estudioso dos fenômenos da vida e da imortalidade, por sua vez detectou a lei natural, que é a lei de amor, defluente de Deus, e apresentou um complexo e completo esquema sobre as dez leis morais que dela se derivam, abarcando tudo quanto se faz necessário para o estabelecimento da psicologia da dignidade humana, do comportamento correto. O esquema [de Kardec] inicia-se com a análise Da lei divina ou natural e termina no capítulo Da lei de justiça, de amor e de caridade, para deter-se num estudo pleno a respeito Da perfeição moral, que antecede os valiosos esforços da Psicologia junguiana, estabelecendo como o instante pleno da vida aquele que diz respeito à individuação, ao estado numinoso."* **Pirâmide de Maslow** + **Frankl** (significado existencial) integrados ao esquema. Inclui a parábola contemporânea do **motorista de táxi e a maleta esquecida** — diagnóstico clínico da ingratidão como ferida moral.
 
 ### 10 — Técnicas da gratidão
 
@@ -114,7 +114,7 @@ Encerra com a parábola moderna do **carneiro e o menino em Boston** — Eduardo
 - [[wiki/conceitos/individuacao]] — meta articulada no cap. 11 como destinação da gratidão.
 - [[wiki/conceitos/numinoso]] — estado pleno do Self gratulatório.
 - [[wiki/conceitos/contentamento]] — virtude irmã, articulada via Paulo (Fp 4:11-13).
-- [[wiki/conceitos/leis-morais/lei-de-adoracao]] — gratidão como dimensão da Lei de Adoração (LE q. 660-663).
+- [[wiki/conceitos/leis-morais/lei-de-adoracao]] — gratidão como dimensão da Lei de Adoração (LE q. 659).
 - [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — referenciada explicitamente no cap. 9 como ápice do esquema de Kardec.
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — ancoragem ética da gratidão pelas adversidades (cap. 6).
 - [[wiki/conceitos/leis-morais/lei-do-progresso]] — citada literalmente no cap. 9 e cap. 11 como impulsionadora do Espírito.
@@ -137,7 +137,7 @@ Encerra com a parábola moderna do **carneiro e o menino em Boston** — Eduardo
 - [[wiki/personalidades/paulo-de-tarso|Paulo]] — Cl 3:16 + 2Co; modelo de gratidão idêntica em alegria e sofrimento.
 - **São Francisco de Assis** ("seráfico de Assis", "irmão alegria") — protótipo do estado numinoso (caps. 1, 2).
 
-### Personalidades históricas, filosóficas e psicológicas citadas (sem página na wiki)
+### Personalidades históricas, filosóficas e psicológicas citadas
 
 - **Friedrich Dorsch** — tipologia tripartite da sombra (cap. 2).
 - **Pierre Janet** — automatismo psicológico (cap. 4).
@@ -148,18 +148,17 @@ Encerra com a parábola moderna do **carneiro e o menino em Boston** — Eduardo
 - **Stanislav Grof, Elisabeth Kübler-Ross, John Pierrakos** — Big Sur (cap. 4).
 - **Viktor Frankl** — significado existencial (cap. 9).
 - **C.S. Lewis** — lei moral (cap. 9).
-- **Charles Richet** — *Tratado de metapsíquica humana* / sexto sentido (cap. 11).
+- **[[wiki/personalidades/charles-richet|Charles Richet]]** — *Tratado de metapsíquica humana* / sexto sentido (cap. 11).
 - **Sigmund Freud** — episódio do rompimento com Jung em Viena (cap. 11).
 - **Jean-Martin Charcot** — hipnose em Paris (cap. 11).
-- **Robert Louis Stevenson** — implícito (referência junguiana à dualidade).
 - **Lucien Lévy-Bruhl** — *participation mystique* (cap. 11).
 - **Søren Kierkegaard, Friedrich Nietzsche** — citações no cap. 10.
-- **Confúcio** — *"Aja com bondade, mas não espere gratidão"* (cap. 3).
+- **Confúcio** — *"Aja com bondade, mas não espere gratidão"* (cap. 2).
 - **Krishna / Bhagavad Gita** — instrução a Arjuna (cap. 5).
 - **Heródoto / Sólon / Creso / Ciro** — diálogo da efemeridade (cap. 5).
 - **Jó** — modelo bíblico de gratidão na perda (cap. 5).
 - **Mahatma Gandhi** — parábola do indiano e da criança paquistanesa (cap. 10).
-- **Santa Tereza d'Ávila, São João da Cruz, Michelangelo, Santo Agostinho (citado via ESE)** — momentos de individuação (cap. 11).
+- **Santa Tereza d'Ávila, São João da Cruz, Michelangelo, [[wiki/personalidades/santo-agostinho|Santo Agostinho]] (citado via ESE)** — momentos de individuação (cap. 11).
 - **Rudyard Kipling** — Bozo o elefante (cap. 1).
 - **Eduardo Baer / Dr. Carlos Mors** — parábola do carneiro em Boston (cap. 11).
 - **Paul Tillich, Rollo May** — Psicologia Existencial (cap. 7).
@@ -168,9 +167,9 @@ Encerra com a parábola moderna do **carneiro e o menino em Boston** — Eduardo
 
 **Nenhuma divergência estrutural com Kardec identificada.** A obra opera no registro de **aprofundamento psicológico** sobre temas já fixados pelo Pentateuco. Pontos sensíveis investigados:
 
-- **Confúcio "Aja com bondade, mas não espere gratidão"** (cap. 3) — convergente com a renúncia à expectativa retributiva ensinada por Jesus em Mt 6:1-4 e [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XIII.
-- **Crítica ao Concílio de Niceia (325) por excluir o Livro de Enoque** (cap. 5) — não-doutrinal; alinha com a posição de Kardec de que cânones eclesiásticos posteriores não fixam autoridade sobre a Doutrina dos Espíritos.
-- **Reencarnação como psicoterapia divina** (caps. 6, 11) — alinhada com [[wiki/obras/livro-dos-espiritos|LE]] q. 132+ e [[wiki/conceitos/reencarnacao]].
+- **Confúcio "Aja com bondade, mas não espere gratidão"** (cap. 2) — convergente com a renúncia à expectativa retributiva ensinada por Jesus em Mt 6:1-4 e [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XIII.
+- **Livro de Enoque tido por herético a partir do Concílio de Niceia (325)** (cap. 5) — não-doutrinal; alinha com a posição de Kardec de que cânones eclesiásticos posteriores não fixam autoridade sobre a Doutrina dos Espíritos.
+- **Reencarnação como psicoterapia divina** (caps. 6, 11) — alinhada com [[wiki/obras/livro-dos-espiritos|LE]] q. 132 e q. 166–170, e [[wiki/conceitos/reencarnacao]].
 - **Equivalência operacional Self ≈ princípio inteligente** (cap. 11) — mesma posição já fixada em *[[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]]* via citação literal de LE q. 540; não há identificação ontológica entre Self e Deus.
 - **Aparato junguiano** (sombra/anima-animus/persona/individuação) usado **operacionalmente**, sem trair o tripé Espírito-perispírito-corpo nem a hierarquia de Kardec.
 - **Citação direta de Santo Agostinho via ESE cap. XIV item 9** (cap. 2) — ancoragem de Kardec explícita.
@@ -179,6 +178,6 @@ Encerra com a parábola moderna do **carneiro e o menino em Boston** — Eduardo
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Psicologia da Gratidão*. 3. ed. Salvador: LEAL — Livraria Espírita Alvorada Editora, 2014. 240 p. (Série Psicológica – Especial, vol. 16). ISBN 978-85-8266-060-7. 1ª ed.: 2011 (assinatura final em 1° de janeiro de 2011). Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/psicologia-da-gratidao-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis/psicologia-da-gratidao-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XIV, item 9 (mensagem de Santo Agostinho de 1862, citada literalmente na obra).
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 540 (princípio inteligente), q. 660-663 (Lei de Adoração — gratidão como prece), q. 919 (vontade firme), q. 920-933 (felicidade e infelicidade).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 540 (princípio inteligente), q. 659 (Lei de Adoração — gratidão como prece), q. 911 (vontade firme), q. 920-933 (felicidade e infelicidade).
 - Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. (Obra homenageada pelo sesquicentenário 1861-2011, cap. 11.)
 - Bíblia. Mt 5:44-45 (cap. 3); Cl 3:16 (cap. 8); 2Co (cap. 8); referências a Jó (cap. 5).

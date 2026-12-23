@@ -31,9 +31,9 @@ status: ativo
 
 ### 1. Evolução histórica das práticas espíritas
 
-Divaldo abre relembrando que a doutrina apresentada por Kardec em 1857 dispunha de meios limitados de divulgação — livro, periódico, panfleto, jornal. Nas viagens que fez após publicar *O Livro dos Espíritos*, o tema principal de Kardec era sempre a **caridade**. Em Lyon, sua cidade natal, perguntou ao público o que gostariam que abordasse — e os lioneses, muito católicos, pediram orientação sobre sofrimento e relacionamentos.
+Divaldo abre relembrando que a doutrina apresentada por Kardec em 1857 dispunha de meios limitados de divulgação — livro, periódico, panfleto, jornal. Nas viagens que fez após publicar *O Livro dos Espíritos*, o tema principal de Kardec era sempre a **caridade**. Em Lyon, sua cidade natal, perguntou ao público, muito católico, o que gostaria que abordasse; observou os problemas locais e tratou da caridade.
 
-O Espiritismo praticado desde 1857 sofreu alterações práticas: não havia sessão mediúnica nos moldes atuais. As reuniões eram de estudo. Depois vieram as sessões de **desobsessão** — "uma das maiores caridades: a caridade aos que morreram e não sabem o que lhes aconteceu, aos perturbados do mundo espiritual, aos obsessores, aos Espíritos das trevas, aos insensatos" (Divaldo Franco, *Quando o Invisível se Torna Inevitável*).
+O Espiritismo praticado desde 1857 sofreu alterações práticas: não havia sessão mediúnica nos moldes atuais. As reuniões eram de estudo. Depois vieram as sessões de **desobsessão** — "uma das maiores caridades: a caridade aos que morreram e não sabem o que lhes aconteceu, aos perturbados do mundo espiritual, aos demônios, aos obsessores, aos Espíritos das trevas, aos insensatos" (Divaldo Franco, *Quando o Invisível se Torna Inevitável*).
 
 A [[wiki/personalidades/mansao-do-caminho]] está passando por modernização institucional, integrando tecnologia e ciência ao desenvolvimento intelectual e moral.
 
@@ -45,7 +45,7 @@ Por volta de 1948, em Feira de Santana (BA), Baby — prima de Divaldo, professo
 
 Baby havia encerrado um noivado com um primo, **Joaquim**, que ficou tão magoado que "morreu de angústia." Baby era **médium sem saber**, e Joaquim, desencarnado, aproximava-se dela pela **ligação do perispírito**, perturbando-a: "Não se casa com ela, nem com ninguém" — vingança afetiva do além-túmulo (cf. LM, 2ª parte, cap. XXIII, item 245 — vingança de existência presente).
 
-Divaldo, ainda adolescente católico (coroinha, devoto do Sagrado Coração de Jesus), presenciou o fenômeno: estando sentado à porta de casa, Baby parou para conversar e foi ficando rouca diante dele. Divaldo viu quando **uma sombra saiu da porta** e envolveu a prima — "uma mão escura, uma garra, estrangulando sua garganta." Ele pôs a mão sobre aquela mão invisível e sentiu **uma bofetada** tão forte que caiu. Baby, nesse instante, voltou a falar normalmente.
+Divaldo, ainda adolescente católico (coroinha, devoto do Sagrado Coração de Jesus), presenciou o fenômeno: estando sentado à porta de casa, Baby parou para conversar e foi ficando rouca diante dele. Divaldo viu quando **uma sombra saiu da porta** e envolveu a prima — uma mão escura, uma garra, estrangulando sua garganta. Ele pôs a mão sobre aquela mão invisível e sentiu **uma bofetada** tão forte que caiu. Baby, nesse instante, voltou a falar normalmente.
 
 Divaldo propôs um teste empírico: convocaram dona Nanã (senhora espírita local) e **evocaram a sombra** enquanto Baby viajava a Salvador para fazer exames. A lógica era simples: se Baby ficasse livre da rouquidão enquanto o Espírito estivesse retido na sessão em Feira de Santana, a causa era espiritual. Baby ficou completamente bem em Salvador durante a evocação.
 
@@ -61,43 +61,43 @@ Refletindo sobre a experiência, Divaldo conclui:
 
 > "O verdadeiro mal é ignorar o bem. [...] A doutrina espírita veio como a luz apagar essa ignorância medieval, clerical, doutrinária, inimiga de todas as religiões." (Divaldo Franco, *Quando o Invisível se Torna Inevitável*)
 
-Divaldo conta que foi **excomungado** pelo cardeal-arcebispo na catedral de Salvador. Duas beatas foram ao seu trabalho perguntar: "É verdade que o senhor é endemoniado?" Divaldo respondeu com humor: "Quando eu soube, fui olhar no dicionário o que era excomungado: pessoa que deixou de comungar. Eu deixei de comungar, sou um ex-comungado."
+Divaldo conta que foi **excomungado** pelo cardeal-arcebispo na catedral de Salvador. Duas beatas foram ao seu trabalho perguntar: "É verdade que o senhor é endemoniado?" Divaldo respondeu com humor: "Quando eu soube, eu fui olhar no dicionário que era excomungado: pessoa que deixou de comungar. Eu deixei de comungar, sou um ex-comungado."
 
 ### 4. Descoberta da mediunidade
 
 Uma senhora chamada **dona Nanã** identificou Divaldo como médium: "Meu filho, você é médium. [...] Uma pessoa que está no meio é o médium. Qual é o médium da lavoura? É o que pega a enxada e trabalha. A lavoura é o recurso, a enxada é o instrumento, e a dedicação é a vontade. E o dono da seara, o dono do chão, é Deus. É trabalhar no chão, semear luz. E Deus toma conta."
 
-Até então, Divaldo interpretava tudo pelo prisma católico — "Eu acreditava que era demônio. [...] Até o dia que eu briguei com Deus: 'Eu não entendo o Senhor. O Senhor não aguenta com o diabo e acha que eu aguento?'" O ateísmo de Divaldo "durou dois dias."
+Até então, Divaldo interpretava tudo pelo prisma católico — "Eu acreditava que era demônio. [...] Até o dia que eu briguei com Deus [...] Eu não entendo o Senhor. O Senhor não aguenta com o diabo e acha que eu aguento?'" O ateísmo de Divaldo "durou dois dias."
 
 ### 5. Psicografia com Victor Hugo
 
 Em abril de 1970, no Rio de Janeiro, Divaldo estava febril com gripe. No quarto, enquanto amigas faziam o Evangelho no lar na sala ao lado, o Espírito de **Victor Hugo** apareceu: vestido de negro, gola de veludo com arminho, barba longa.
 
-> "**Bonjour, Divaldo.** [...] Vamos escrever?" (Victor Hugo, via Divaldo Franco)
+> "Vamos escrever?" (Victor Hugo, via Divaldo Franco)
 
 Divaldo, sem papel, pediu à funcionária Honorata que improvisasse um caderno com **papel pardo de embrulhar pão**, cortado e costurado com linha. Victor Hugo avisou: "Você vai se arrepender de ter me convocado, porque nós vamos escrever de largar os dedos."
 
-Das 9h da noite às 3h da madrugada, Divaldo psicografou a história da morte do duque de Bit, da cidade de Siena, na Itália. O texto descrevia um pórtico com inscrição em latim: *"Siena é tão grandiosa que antes de receber-te já te tem no coração."* Mais tarde, Divaldo viajou a Siena e **confirmou a existência do pórtico**, fotografando-o.
+Das 9h da noite às 3h da madrugada, Divaldo psicografou a história da morte de um duque da cidade de Siena, na Itália. O texto descrevia um pórtico com inscrição em latim: *"Siena é tão grandiosa que antes de receber Verte já te tem no coração."* Mais tarde, Divaldo viajou a Siena e **confirmou a existência do pórtico**, fotografando-o.
 
-Victor Hugo exigiu que o livro fosse terminado em **20 dias — 408 páginas** em corpo 8. A obra narra três reencarnações do duque de Bit. Foi enviada à **Federação Espírita Brasileira (FEB)**, onde passou por revisão de historiadores (verificação de dados históricos), revisão ortográfica e avaliação editorial. Ultrapassou 100.000 exemplares.
+Victor Hugo exigiu que o livro fosse terminado em **20 dias — 408 páginas** em corpo 8. A obra narra três reencarnações desse duque. Foi enviada à **Federação Espírita Brasileira (FEB)**, onde passou por revisão de historiadores (verificação de dados históricos), revisão ortográfica e avaliação editorial. Ultrapassou 100.000 exemplares.
 
-Ao longo dos anos, **Victor Hugo psicografou 11 romances** através de Divaldo. Divaldo distingue o estilo dos Espíritos: "Victor Hugo era minudente — descrever esta mesa, gasta duas páginas. Joanna de Ângelis descreve esta sala em duas frases, sintética. Marco Prisco é ainda mais sintético." A distinção de estilo é um dos critérios de identificação dos Espíritos (cf. LM, 2ª parte, cap. XXIV).
+Ao longo dos anos, **Victor Hugo psicografou 11 romances** através de Divaldo. Divaldo distingue o estilo dos Espíritos: Victor Hugo era minudente — descrever esta mesa, gasta duas páginas. Joanna de Ângelis descreve esta sala em duas frases, sintética. Marco Prisco é ainda mais sintético. A distinção de estilo é um dos critérios de identificação dos Espíritos (cf. LM, 2ª parte, cap. XXIV).
 
 Divaldo visitou a **Place des Vosges** em Paris, onde Hugo viveu. Fotografou clandestinamente o retrato de Hugo no museu — com a cumplicidade do guarda — para usar como capa do livro. A foto saiu torta, e acabou comprando uma na loja do museu.
 
 ### 6. Chico Xavier e Meimei
 
-Divaldo narra a história de **Arnaldo Rocha** (Naldinho) e sua esposa **Meimei**. Em 1948, em Belo Horizonte, Meimei faleceu apenas um mês após o casamento — era cardíaca. Arnaldo, ateu, revoltou-se: "Se existe Deus, é um miserável. Como é que ele faz isto comigo?"
+Divaldo narra a história de **Arnaldo Rocha** (Naldinho) e sua esposa **Meimei**. Na palestra, Divaldo situa a morte dela em 1948, um mês após o casamento, por problema cardíaco; as biografias registram 1º/10/1946, após quatro anos de casamento, por edema pulmonar (ver [[wiki/personalidades/meimei]]). Arnaldo, ateu, revoltou-se: "Se existe Deus, é o miserável. Como é que ele faz isto comigo?"
 
-Certo dia, caminhando pela Rua da Bahia em BH, um homem baixinho, gordinho, de boina, atravessou a rua e chamou: "Naldinho! Meimei está me dizendo que quer falar com você." O homem era **Chico Xavier**, que convidou Arnaldo a ir a **Pedro Leopoldo** na sexta-feira.
+Certo dia, caminhando pela Rua da Bahia em BH, um homem baixinho, gordinho, de boina, atravessou a rua e chamou: Naldinho! Meimei "está me dizendo que quer falar com você." O homem era **Chico Xavier**, que convidou Arnaldo a ir a **Pedro Leopoldo** na sexta-feira.
 
-Arnaldo foi "armado de descrença e de cólera." Na mesa, Chico pegou o maço de papel e começou a escrever: **30 páginas, sem um erro de ortografia**, de olhos fechados, com a luz acesa. A carta começava: "Querido Naldinho... eu disse: eu vou, mas eu voltarei. Voltarei porque nosso amor é de ontem, não é de hoje." A mensagem narrava um fato histórico do Império Romano, remetendo a uma existência anterior compartilhada.
+Arnaldo foi armado de descrença e de cólera. Na mesa, Chico pegou o maço de papel e começou a escrever: **30 páginas, sem um erro de ortografia**, de olhos fechados, com a luz acesa. A carta começava: "Querido Naldinho... eu disse: eu vou, mas eu voltarei. Voltarei porque nosso amor é de ontem, não é de hoje." A mensagem narrava um fato histórico do Império Romano, remetendo a uma existência anterior compartilhada.
 
 ### 7. Resignação diante da dor — o erro médico
 
 Divaldo relata que há cerca de 3 anos sofreu uma lesão no nervo ciático por erro médico durante uma terapia para hérnia. O médico, sem consultar os exames, aplicou uma injeção que rompeu o ciático, causando **pé equino** (o dedo polegar esquerdo caiu, e Divaldo tropeça e cai). Já caiu 12 vezes.
 
-A reação de Divaldo foi de **resignação sem rancor**: telefonou ao médico e disse: "Estou aleijado, o senhor é responsável. Não vou denunciar o senhor. Eu só quero lhe pedir que aja com dignidade para atender sua vasta clientela. Não faça de qualquer jeito como fez comigo."
+A reação de Divaldo foi de **resignação sem rancor**: telefonou ao médico e disse: Estou aleijado, o senhor é responsável. Não vou denunciar o senhor. Eu só quero lhe pedir que aja com dignidade para atender sua vasta clientela. Não faça de qualquer jeito como fez comigo.
 
 > "Só nos acontece o que nós devemos a Deus. Se eu não devesse, não acontecia." (Divaldo Franco, *Quando o Invisível se Torna Inevitável*)
 
@@ -111,13 +111,13 @@ Divaldo descreve a estrutura do atendimento na [[wiki/personalidades/mansao-do-c
 - **Equipe:** psicólogos que entendem da psique humana + espíritas que entendem da psicologia do Espiritismo.
 - **Volume:** média de 90 a 110 atendimentos diários, com ônibus vindos de outros estados (30 a 40 pessoas).
 - **Reorganização para janeiro:** triagem por atendente fraterno preparado. Casos que exijam atendimento mediúnico ou desobsessão são encaminhados a Divaldo; os demais recebem diálogo e orientação com o atendente.
-- **Psicografia:** Divaldo psicografa de 3 a 4 horas diárias. Lê todas as cartas recebidas, mas não consegue responder individualmente.
+- **Psicografia:** Divaldo fala em psicografar "uma média de" três a quatro horas. Lê todas as cartas recebidas, mas não consegue responder individualmente.
 
-Divaldo enfatiza a **dignidade na mediunidade**: nunca aceitou remuneração. Contribui anualmente com a Mansão do Caminho uma importância maior do que uma cota mensal. "Não bebo, não fumo, não jogo, não vou a batucada, nem a balada. O que é que eu fazer com dinheiro?"
+Divaldo enfatiza a **dignidade na mediunidade**: nunca aceitou remuneração. Contribui anualmente com a Mansão do Caminho uma importância maior do que uma cota mensal. "Não bebo, não fumo, não jogo, não vou a batucada, nem a balada. [...] O que é que eu fazer com dinheiro?"
 
 ### 9. Caridade como finalidade do Espiritismo
 
-Encerra pedindo humildade e perdão: "Muita coisa é nossa visão errada. Tenhamos a humildade de reconhecer que nós também erramos — e que o outro reage. Só há o verbo reagir porque há o verbo agir."
+Encerra pedindo humildade e perdão: "Muita coisa é nossa visão errada. Tenhamos a humildade de reconhecer que nós também erramos — e que o outro reage. Só há o verbo reagir porque há o verbo" agir.
 
 ## Temas centrais
 
@@ -136,7 +136,7 @@ Encerra pedindo humildade e perdão: "Muita coisa é nossa visão errada. Tenham
 - [[wiki/conceitos/perispirito]] — mecanismo de ligação entre obsessor e médium
 - [[wiki/conceitos/mediunidade]] — descoberta, exercício, dignidade
 - [[wiki/conceitos/psicografia]] — Victor Hugo (11 romances), Chico Xavier (Meimei)
-- [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — "só nos acontece o que devemos a Deus"
+- [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — "só nos acontece o que nós devemos a Deus"
 - [[wiki/conceitos/caridade]] — finalidade precípua do Espiritismo
 - [[wiki/conceitos/resignacao]] — reação ao erro médico
 
@@ -148,9 +148,9 @@ Encerra pedindo humildade e perdão: "Muita coisa é nossa visão errada. Tenham
 - [[wiki/personalidades/meimei]] — Espírito comunicante via Chico Xavier
 - [[wiki/personalidades/mansao-do-caminho]] — instituição descrita em detalhe
 
-### Personalidades mencionadas (sem página na wiki)
+### Personalidades mencionadas
 
-- Chico Xavier (médium, Pedro Leopoldo), Arnaldo Rocha (Naldinho, marido de Meimei), Baby (prima de Divaldo), Joaquim e Teobaldo (primos de Divaldo), dona Nanã (espírita de Feira de Santana), Joanna de Ângelis, Marco Prisco, Honorata (funcionária)
+- [[wiki/personalidades/chico-xavier|Chico Xavier]] (médium, Pedro Leopoldo), Arnaldo Rocha (Naldinho, marido de [[wiki/personalidades/meimei|Meimei]]), Baby (prima de Divaldo), Joaquim e Teobaldo (primos de Divaldo), dona Nanã (espírita de Feira de Santana), [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]], Marco Prisco, Honorata (funcionária)
 
 ## Fontes
 

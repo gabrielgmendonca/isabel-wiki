@@ -14,13 +14,13 @@ Culminação das dez leis morais. Tratada na Parte 3, Cap. XII (q. 893–919). D
 
 ## A virtude mais meritória
 
-> "Toda virtude tem seu mérito próprio, porque todas indicam progresso na senda do bem. Há virtude sempre que há resistência voluntária ao arrastamento dos maus pendores. A sublimidade da virtude, porém, está no sacrifício do interesse pessoal, pelo bem do próximo, sem pensamento oculto." (LE, q. 893)
+> "Todas as virtudes têm seu mérito, porque todas indicam progresso na senda do bem. Há virtude sempre que há resistência voluntária ao arrastamento dos maus pendores. A sublimidade da virtude, porém, está no sacrifício do interesse pessoal pelo bem do próximo, sem pensamento oculto." (LE, q. 893)
 
 A mais meritória é a que assenta na **caridade mais desinteressada**.
 
 ## Discernimento no bem
 
-Pessoas desinteressadas mas sem discernimento, que prodigalizam seus haveres sem utilidade, **têm o mérito do desinteresse, mas não o do bem que poderiam fazer** (LE, q. 896). Acumular sem fazer o bem, ainda que para legar aos herdeiros, "é um compromisso com a consciência má" (LE, q. 900).
+Pessoas desinteressadas mas sem discernimento, que prodigalizam seus haveres sem utilidade, **têm o mérito do desinteresse, mas não o do bem que poderiam fazer** (LE, q. 896). Acumular sem fazer o bem, ainda que para legar aos herdeiros, "é um pacto com a consciência má" (LE, q. 900).
 
 ## Moral sem ação
 
@@ -30,7 +30,7 @@ Escrever belas obras morais sem praticá-las é semente estéril.
 
 ## Vencer as más inclinações
 
-> "Sim, e, frequentemente, fazendo esforços muito insignificantes. O que lhe falta é a vontade. Ah! quão poucos dentre vós fazem esforços!" (LE, q. 909)
+> "Sim, e por vezes fazendo esforços bem pequenos. O que lhe falta é a vontade. Ah! quão poucos dentre vós fazem esforços!" (LE, q. 909)
 
 ## O vício radical: egoísmo
 

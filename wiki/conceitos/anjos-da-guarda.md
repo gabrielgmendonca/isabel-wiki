@@ -88,7 +88,7 @@ Em Atos, Pedro escapa da prisão e bate à porta da casa onde os irmãos oram po
 
 O detalhe é doutrinariamente eloquente: a comunidade primitiva pressupunha, sem precisar demonstrá-lo, que **cada pessoa tem o seu anjo** — e um anjo cuja manifestação podia ser confundida com a da própria pessoa. Isso aproxima a noção da de Espírito individualizado, e afasta-a da de criatura de ordem inteiramente distinta da humana. Ver [[wiki/obras/atos-dos-apostolos]].
 
-A [[wiki/obras/epistola-aos-hebreus|Epístola aos Hebreus]] define a função com precisão quase kardecista:
+A [[wiki/obras/epistola-aos-hebreus|Epístola aos Hebreus]] define a função com precisão que lembra a do LE:
 
 > "Não são porventura todos eles espíritos ministradores, enviados para servir a favor daqueles que hão de herdar a salvação?" ([[wiki/biblia/hebreus/1#14|Hb 1:14]])
 
@@ -136,7 +136,7 @@ O mau Espírito não é *ligado* a nós: age por conta própria, e só predomina
 
 ### A hierarquia dos guias
 
-O mesmo item do ESE organiza os Espíritos benévolos numa hierarquia de assistência: o anjo guardião como guia principal e superior, e os Espíritos protetores e familiares como guias secundários. Quanto aos nomes ilustres que muitos protetores adotam, Kardec adverte que nem sempre são os Espíritos das personalidades assim nomeadas — frequentemente é um Espírito simpático que responde em seu lugar, tomando "um nome que vos inspire confiança" (LE, q. 505). Sobre os laços com quem já nos protegeu, mesmo a reencarnação do protetor não interrompe de todo o amparo, que pode ser delegado a um Espírito simpático (LE, q. 510).
+O mesmo item do ESE organiza os Espíritos benévolos numa hierarquia de assistência: o anjo guardião como guia principal e superior, e os Espíritos protetores e familiares como guias secundários. Quanto aos nomes ilustres que muitos protetores adotam, Kardec adverte que nem sempre são os Espíritos das personalidades assim nomeadas — frequentemente é um Espírito simpático que responde em seu lugar, tomando "um que vos inspire confiança" (LE, q. 505). Sobre os laços com quem já nos protegeu, mesmo a reencarnação do protetor não interrompe de todo o amparo, que pode ser delegado a um Espírito simpático (LE, q. 510).
 
 ### Na Revista Espírita: a prece ao protetor como higiene mediúnica
 
@@ -154,7 +154,7 @@ Ver [[wiki/obras/revista-espirita-1862]].
 
 ### Léon Denis — os "Gênios tutelares"
 
-[[wiki/personalidades/leon-denis|Léon Denis]], em [[wiki/obras/depois-da-morte|*Depois da Morte*]], reformula a q. 492 quase termo a termo: entre as tarefas dos Espíritos elevados figura a dos que se ligam a uma alma encarnada e a "conduzem do nascimento à morte, durante muitas vidas sucessivas, vindo acolhê-la no termo de cada uma delas". Daí generaliza sem exceção:
+[[wiki/personalidades/leon-denis|Léon Denis]], em [[wiki/obras/depois-da-morte|*Depois da Morte*]], reformula a q. 492 quase termo a termo: entre as tarefas dos Espíritos elevados figura a dos que se ligam a uma alma encarnada e a conduzem "do nascimento à morte, durante muitas vidas sucessivas, vindo acolhê-la no termo de cada uma delas". Daí generaliza sem exceção:
 
 > "Todos temos um desses Gênios tutelares que nos inspira nas horas difíceis e dirige-nos pelo bom caminho. Daí a poética tradição cristã do anjo da guarda." (Léon Denis, *Depois da Morte*)
 
@@ -177,7 +177,7 @@ E fecha com a formulação mais direta:
 Não há divergência com o Pentateuco: é a lei de LE, q. 500 (a tutela cessa quando o Espírito pode guiar-se) e da Gênese, cap. III, item 14 (o protetor recua à medida que o protegido amadurece), traduzida em advertência contra o comodismo devocional. A proteção é companhia e conselho — não substituição do esforço próprio nem suspensão das provas escolhidas.
 
 > [!note] Sobre o número das questões
-> A edição de *O Consolador* em [[raw/mediuns/chico-xavier/emmanuel/o-consolador]] perdeu, na transcrição, a numeração da maior parte das questões (restam ~37 marcadores para 418 questões). As três passagens acima caem, respectivamente, nas faixas q. 90-98, q. 185-196 e q. 362-371. A **terceira foi conferida na edição impressa (q. 364)** e já vai numerada; as duas primeiras seguem citadas **sem** número até conferência equivalente. Não inferir número a partir do marcador anterior.
+> A edição de *O Consolador* em [[raw/mediuns/chico-xavier/emmanuel/o-consolador]] perdeu, na transcrição, a numeração da maior parte das questões (restam ~37 marcadores para 411 questões). As três passagens acima caem, respectivamente, nas faixas q. 90-98, q. 185-196 e q. 362-371. A **terceira foi conferida na edição impressa (q. 364)** e já vai numerada; as duas primeiras seguem citadas **sem** número até conferência equivalente. Não inferir número a partir do marcador anterior.
 
 ### André Luiz — o amparo organizado
 
@@ -187,7 +187,7 @@ Na série psicografada por [[wiki/personalidades/chico-xavier|Chico Xavier]], [[
 
 ### Yvonne Pereira — os protetores humildes
 
-Contra a vaidade de supor que só nos assistem Espíritos célebres, [[wiki/personalidades/yvonne-pereira|Yvonne A. Pereira]] relata em [[wiki/obras/recordacoes-da-mediunidade|*Recordações da Mediunidade*]] a assistência que recebeu de protetores sem nome ilustre. Duas ex-escravas acolhidas na casa paterna, Delfina e Germana — a quem as crianças chamavam "titias" —, continuaram amigas depois de desencarnadas, "auxiliando-nos durante os momentos difíceis que mais tarde sobrevieram em nossas vidas"; e com elas vieram outros:
+Contra a vaidade de supor que só nos assistem Espíritos célebres, [[wiki/personalidades/yvonne-pereira|Yvonne A. Pereira]] relata em [[wiki/obras/recordacoes-da-mediunidade|*Recordações da Mediunidade*]] a assistência que recebeu de protetores sem nome ilustre. Duas ex-escravas acolhidas na casa paterna, Delfina e Germana — a quem as crianças chamavam "titias" —, continuaram amigas depois de desencarnadas, auxiliando-nos "durante os momentos difíceis que mais tarde sobrevieram em nossas vidas"; e com elas vieram outros:
 
 > "sempre me causou enternecida estranheza o fato de me ver frequentemente assistida por Espíritos de antigos escravos de raça africana e de índios naturais de antigas tribos brasileiras." (Yvonne A. Pereira, *Recordações da Mediunidade*)
 
@@ -330,7 +330,7 @@ Não há divergência interna à Doutrina: o tratamento do LE e do ESE é conver
 - Kardec, Allan. *O Livro dos Espíritos*. 2ª parte, cap. IX (q. 489–521; e q. 522–524, seção "Pressentimentos"). FEB. Ver [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - Kardec, Allan. *O Evangelho segundo o Espiritismo*. Cap. VIII, item 11 (Mt 18:6-11); cap. XXVIII, item 11. FEB. Ver [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - Kardec, Allan. *A Gênese*. Cap. III, item 14. FEB. Ver [[raw/kardec/pentateuco/genese]].
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VIII ("Os anjos"). FEB. Ver [[raw/kardec/pentateuco/ceu-e-inferno]].
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VIII ("Os anjos"). Trad. Maria Leonor Loureiro. IPEAK. Ver [[raw/kardec/pentateuco/ceu-e-inferno]].
 - *Bíblia Sagrada*, tradução Almeida Corrigida Fiel. Mt 18:10; At 12:15; Hb 1:14; Sl 34:7; Sl 91:11; Gn 48:16. Ver [[wiki/biblia/mateus/18]], [[wiki/biblia/atos/12]], [[wiki/biblia/hebreus/1]] e, para o Antigo Testamento, [[raw/biblia-acf/index]].
 
 **Nível 2 — Kardec complementar**

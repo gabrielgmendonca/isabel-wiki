@@ -20,7 +20,7 @@ A liberdade do Espírito no sono se julga "pelos sonhos. Quando o corpo repousa 
 
 ### O sono é "irmão da morte"
 
-Kardec usa a analogia explicitamente: "O sono liberta a alma parcialmente do corpo. Quando dorme, o homem se acha por algum tempo no estado em que fica permanentemente depois que morre" (LE, q. 402). Quem é elevado vai "para junto dos seres que lhes são superiores" e "trabalha mesmo em obras que se lhes deparam concluídas, quando volvem, morrendo na Terra, ao mundo espiritual" (LE, q. 402). Quem é inferior vai "a mundos inferiores à Terra, onde os chamam velhas afeições, ou em busca de gozos quiçá mais baixos do que os em que aqui tanto se deleitam" (LE, q. 402).
+Kardec usa a analogia explicitamente: "O sono liberta a alma parcialmente do corpo. Quando dorme, o homem se acha por algum tempo no estado em que fica permanentemente depois que morre" (LE, q. 402). Quem é elevado vai "para junto dos seres que lhes são superiores" e trabalha "mesmo em obras que se lhes deparam concluídas, quando volvem, morrendo na Terra, ao mundo espiritual" (LE, q. 402). Quem é inferior vai "a mundos inferiores à Terra, onde os chamam velhas afeições, ou em busca de gozos quiçá mais baixos do que os em que aqui tanto se deleitam" (LE, q. 402).
 
 Daí o sono ser, mais do que repouso fisiológico, o "recreio depois do trabalho", a "porta que Deus lhes abriu, para que possam ir ter com seus amigos do céu" (LE, q. 402) — para que o Espírito superior, encarnado em meio ao vício, possa "retemperar-se na fonte do bem".
 
@@ -36,7 +36,7 @@ A explicação fisiológica: "como é pesada e grosseira a matéria que o compõ
 
 ### Significações dos sonhos
 
-Contra a leitura supersticiosa: "Os sonhos não são verdadeiros como o entendem os ledores de sorte, pois é absurdo crer-se que sonhar com tal coisa anuncia tal outra" (LE, q. 404). Mas são verdadeiros num outro sentido — "apresentam imagens que para o Espírito têm realidade". Podem ser **recordação** de existência presente ou passada; podem ser **pressentimento** "se Deus o permitir"; podem ser **visão do que no momento ocorre em outro lugar a que a alma se transporta" (LE, q. 404).
+Contra a leitura supersticiosa: "Os sonhos não são verdadeiros como o entendem os ledores de sorte, pois é absurdo crer-se que sonhar com tal coisa anuncia tal outra" (LE, q. 404). Mas são verdadeiros num outro sentido — "apresentam imagens que para o Espírito têm realidade". Podem ser **recordação** de existência presente ou passada; podem ser **pressentimento** "se Deus o permitir"; podem ser **visão do que no momento ocorre em outro lugar a que a alma se transporta** (LE, q. 404).
 
 Quanto aos pressentimentos que não se confirmam, Kardec explica que "o Espírito vê aquilo que deseja porque vai ao seu encontro" — e que "durante o sono, a alma sempre está mais ou menos sob a influência da matéria" (LE, q. 405). É o ponto onde realmente "cabe chamar-se efeito da imaginação".
 
@@ -56,11 +56,11 @@ Há uma segunda espécie de sonhos — "recordações guardadas por almas que se
 
 ## Desenvolvimentos na Revista Espírita
 
-Ao longo de doze anos de *Revista Espírita* (1858-1869), Kardec retoma e amplia a doutrina dos sonhos do LE em diversos artigos — ora pelo método experimental (evocação de um encarnado adormecido), ora pelo registro de casos clínicos, ora pela explicação fluídica das visões fantásticas. Esse arco é a oficina viva de onde sai a categorização tripartite de 1865 e que adiciona dimensões fenomenológicas ausentes do livro fundador.
+Ao longo de doze anos de *Revista Espírita* (1858-1869), Kardec retoma e amplia a doutrina dos sonhos do LE em diversos artigos — ora pelo método experimental (evocação de um encarnado adormecido), ora pelo registro de casos clínicos, ora pela explicação fluídica das visões fantásticas. 
 
 ### Bicorporeidade em sonho — o desdobramento como caso-limite (RE, dez/1858)
 
-No artigo "Fenômeno de bicorporeidade" de dezembro de 1858, Kardec relata o caso de um médium adolescente que, durante o sono induzido magneticamente por seu pai, visita amigos em Londres — e que, dias depois, recebe carta confirmando minutiosamente a "visita". Santo Afonso de Liguori, evocado, dá a mecânica:
+O artigo "Fenômeno de bicorporeidade" (dezembro de 1858) traz a carta de um pai de Boulogne-sur-Mer: o filho, médium, cai em sono profundo na hora marcada por seu guia, visita em Espírito amigos em Londres e, dias depois, recebe deles carta que confirma a "visita". Santo Afonso de Liguori, evocado, dá a mecânica:
 
 > "Sentindo vir o sono, o Espírito encarnado pode pedir a Deus para se transportar a um lugar qualquer. Seu Espírito ou sua alma, como queirais chamar, então abandona o seu corpo, seguido de uma parte de seu perispírito e deixa a matéria imunda num estado vizinho ao da morte. Digo vizinho ao da morte porque fica no corpo um laço que liga o perispírito e a alma à matéria, e esse laço não pode ser definido." (RE, dez/1858)
 
@@ -74,7 +74,7 @@ Em janeiro de 1860 a Sociedade evoca o conde R... C..., membro presente acamado 
 
 A nota de Kardec é metodologicamente decisiva: "O sono, que não era completo no começo da evocação, estabeleceu-se pouco a pouco, por força do desprendimento do Espírito, que deixa o corpo em profundo repouso." A própria evocação aprofunda o desprendimento — o sono comum e o desdobramento mediúnico estão num continuum, não em natureza distinta. Quando perguntado se seu corpo sonha, o conde responde "Não. É justamente por isso que não se fatiga" — confirmando o ponto de q. 403: **quem sonha é o Espírito, não o corpo**; o corpo apenas registra (mal) o que pode da atividade espiritual.
 
-No dia seguinte, desperto, o conde contou ter "sonhado" estar entre os membros da Sociedade. Kardec comenta: "É provável, e mais provável, que sendo o sonho uma lembrança da atividade do Espírito, na verdade não é o corpo que sonha, pois o corpo não pensa" (RE, jan/1860).
+No dia seguinte, desperto, o conde contou ter "sonhado" estar entre os membros da Sociedade. Kardec comenta: "É provável [...] e mais provável, que sendo o sonho uma lembrança da atividade do Espírito, na verdade não é o corpo que sonha, pois o corpo não pensa" (RE, jan/1860).
 
 ### Sonhos como sintoma — o lado clínico (RE, jun/1866)
 
@@ -82,7 +82,7 @@ Em "Um sonho instrutivo" (junho de 1866), Kardec relata em primeira pessoa uma s
 
 > "Os numerosos sonhos que vos assediaram nestes últimos dias são o resultado do próprio sofrimento que experimentais. Todas as vezes que há enfraquecimento do corpo, há tendência para o desprendimento do Espírito; mas quando o corpo sofre, o desprendimento não se opera de maneira regular e normal; o Espírito é incessantemente chamado ao seu posto; daí uma espécie de luta, de conflito entre as necessidades materiais e as tendências espirituais; daí, também, interrupções e misturas que confundem as imagens e as transformam em conjuntos bizarros e desprovidos de sentido." (RE, jun/1866)
 
-O programa de pesquisa proposto é explícito: "Mais do que se pensa, o caráter dos sonhos se liga à natureza da doença. É um estudo a fazer, e os médicos aí encontrarão muitas vezes diagnósticos preciosos, quando reconhecerem a ação independente do Espírito e o papel importante que ele representa na economia" (RE, jun/1866). É a antecipação direta da medicina psicossomática espírita: **o tipo de sonho diagnostica o estado conjunto corpo-Espírito**.
+O programa de pesquisa proposto é explícito: "Mais do que se pensa, o caráter dos sonhos se liga à natureza da doença. É um estudo a fazer, e os médicos aí encontrarão muitas vezes diagnósticos preciosos, quando reconhecerem a ação independente do Espírito e o papel importante que ele representa na economia" (RE, jun/1866). 
 
 ### Conciliábulos noturnos de inventores (RE, jun/1866)
 
@@ -90,7 +90,7 @@ No mesmo artigo, a outra visão de Kardec — uma inscrição luminosa sobre uma
 
 > "Os que vistes são *encarnados* que se ocupam separadamente, e na maioria sem se conhecerem, com invenções tendentes a aperfeiçoar os meios de locomoção [...]. Ficai persuadido que isso ocorre muitas vezes, e que quando vários homens descobrem ao mesmo tempo uma nova lei ou um novo corpo, em diversos pontos do globo, seus Espíritos estudaram a questão em conjunto, durante o sono, e, ao despertar, cada um trabalhou por seu lado, colocando em prática o fruto de suas observações." (RE, jun/1866)
 
-O Dr. Demeure relê a história das descobertas científicas em chave espírita: as ideias "no ar" (ver abaixo) são frutos de seminários noturnos involuntários. A genialidade não é solitária — é mediúnica.
+O Dr. Demeure relê a história das descobertas científicas em chave espírita: as ideias "no ar" (ver abaixo) são frutos de seminários noturnos involuntários. 
 
 ### "Está no ar" — psicologia das massas pelo sono (RE, jun/1866)
 
@@ -118,7 +118,7 @@ Em "Comunicação com os seres que nos são caros" (agosto de 1866), Kardec resp
 
 > "As mesmas razões ocorrem no que concerne aos sonhos. Os sonhos são a lembrança do que a alma viu em estado de desprendimento durante o sono. Ora, essa lembrança pode ser interdita. Mas aquilo de que a gente não se lembra não está, por isto, perdido para a alma. As sensações experimentadas durante as excursões que ela faz no mundo invisível, deixam, ao despertar, impressões vagas, e a gente se lembra de pensamentos e ideias cuja origem muitas vezes não suspeita. Portanto, podemos ter visto, durante o sono, os seres aos quais temos afeição, termo-nos entretido com eles, mas não guardamos a lembrança. Então dizemos que não sonhamos." (RE, ago/1866)
 
-A interdição da lembrança é providencial — proteção para "naturezas muito impressionáveis" que padeceriam se a comunicação fosse contínua. A consolação real não está no sonho lembrado: está na certeza fenomenológica de que o ser amado "está junto aos que o atraem por seu pensamento simpático" e que dele "muitas vezes adivinha a sua presença por uma espécie de intuição, uma sensação íntima" (RE, ago/1866).
+A interdição da lembrança é providencial — proteção para "naturezas muito impressionáveis" que padeceriam se a comunicação fosse contínua. A consolação real não está no sonho lembrado: está na certeza fenomenológica de que o ser amado está "junto aos que o atraem por seu pensamento simpático" e que dele "muitas vezes adivinha a sua presença por uma espécie de intuição, uma sensação íntima" (RE, ago/1866).
 
 ### Criações fluídicas pelo pensamento — explicação dos pesadelos (RE, ago/1866)
 
@@ -130,13 +130,13 @@ A aplicação ao sonho é decisiva — a alma encarnada, em emancipação parcia
 
 > "Nos seus momentos de emancipação, gozando a alma encarnada parcialmente das faculdades de Espírito livre, pode produzir efeitos análogos. Aí pode estar a causa das visões ditas fantásticas. Quando o Espírito está fortemente imbuído de uma ideia, seu pensamento pode criar uma imagem fluídica correspondente, que para ele tem todas as aparências da realidade [...]. Preocupada com as descrições que tinha ouvido fazer do inferno, dos demônios e de suas tentações [...], seu pensamento criou um quadro fluídico que só tinha realidade para ela." (RE, ago/1866)
 
-Esta lei resolve em chave espírita o que a psicologia profunda chamaria, sessenta anos depois, de "projeção do inconsciente" — e antecipa o diagnóstico de André Luiz em *Evolução em Dois Mundos* sobre a mente que, no sono, "sacando da memória a essência de seus próprios desejos", plasma painéis no diencéfalo. O pesadelo religioso, o sonho erótico, a perseguição onírica recorrente — todos podem ser, antes de qualquer obsessão externa, criações fluídicas do próprio sonhador.
+Esta lei antecipa a descrição de André Luiz em *Evolução em Dois Mundos* sobre a mente que, no sono, sacando "da memória a essência de seus próprios desejos", plasma painéis no diencéfalo. O pesadelo religioso, o sonho erótico, a perseguição onírica recorrente — todos podem ser, antes de qualquer obsessão externa, criações fluídicas do próprio sonhador.
 
 A consequência prática é dura e libertadora: **o sonhador é, em parte, autor do seu sonho fluídico**. O que medita no dia, plasma na noite. O eixo moral do "antes de dormir" (já presente em LE q. 402 e desenvolvido por Joanna em *Autodescobrimento*) ganha aqui o seu fundamento fluídico exato.
 
 ### Categorização tripartite (RE, jul/1865)
 
-Em julho de 1865, Kardec publicou comunicação de um médium sonâmbulo organizando os sonhos em três categorias "caracterizadas pelo grau da lembrança que fica no estado de desprendimento no qual se acha o Espírito" (RE, jul/1865):
+Em julho de 1865, Kardec publicou, sem a dar por absoluta, uma teoria dada por um médium em sonambulismo lúcido, organizando os sonhos em três categorias "caracterizadas pelo grau da lembrança que fica no estado de desprendimento no qual se acha o Espírito" (RE, jul/1865):
 
 1. **Sonhos materiais** — "provocados pela ação da matéria e dos sentidos sobre o Espírito, isto é, aqueles em que o organismo representa um papel preponderante pela mais íntima união entre o corpo e o Espírito. A gente se lembra claramente e, por pouco desenvolvida que seja a memória, dele conserva uma impressão durável" (RE, jul/1865).
 2. **Sonhos mistos** — "Deles participam, ao mesmo tempo, a matéria e o Espírito. O desprendimento é mais completo. A gente se recorda, ao despertar, para esquecê-lo quase instantaneamente, a menos que uma particularidade venha despertar a lembrança" (RE, jul/1865).
@@ -154,7 +154,7 @@ Léon Denis explica que a incoerência dos sonhos comuns decorre da automatismo 
 
 Sobre os sonhos de **voo** e **atravessar paredes**, ele propõe leitura espírita: "Sonhar que subimos sem fadiga, com facilidade surpreendente, através do espaço, sem encontrar obstáculo algum [...] atravessar muralhas e outros obstáculos materiais, sem nos admirar de executar atos irrealizáveis durante a vigília, não é prova de que nos tornamos fluídicos com o desdobramento?" (*O Problema do Ser*, Parte I) — são as sensações do corpo fluídico, "exercitando-se para a vida superior".
 
-A nota mais útil para a vida prática diz respeito à **memória profunda**: ao lado da memória normal, "que só abarca o círculo estreito da vida presente", existe uma memória que "abrange toda a história do ser, desde sua origem, suas etapas sucessivas, seus modos de existência, planetários ou celestes. Lembranças e sensações, todo um passado esquecido, ignorado no estado de vigília, está gravado em nós; este passado só desperta na exteriorização, durante o sono comum ou provocado" (*O Problema do Ser*, Parte I).
+A nota mais útil para a vida prática diz respeito à **memória profunda**: ao lado da memória normal, que "só abarca o círculo estreito da vida presente", existe uma memória que "abrange toda a história do ser, desde sua origem, suas etapas sucessivas, seus modos de existência, planetários ou celestes. Lembranças e sensações, todo um passado esquecido, ignorado no estado de vigília, está gravado em nós; este passado só desperta na exteriorização, durante o sono comum ou provocado" (*O Problema do Ser*, Parte I).
 
 ## André Luiz — fenomenologia do sono
 
@@ -164,7 +164,7 @@ A série psicografada por Chico Xavier sob a autoria espiritual de [[wiki/person
 
 O capítulo 8 de *Missionários da Luz* leva o título "No Plano dos sonhos" e é dedicado inteiramente ao tema. Alexandre conduz André Luiz a uma aula noturna no salão onde se congregam espíritos desencarnados e **encarnados em desdobramento**:
 
-> "Era considerável o número de amigos encarnados, provisoriamente libertos do corpo físico através do sono, que se congregavam no vasto salão." (*Missionários da Luz*, cap. 8)
+> "Era considerável o número de amigos encarnados, provisoriamente libertos do corpo físico através do sono, que se congregavam no vasto salão." (*Missionários da Luz*, cap. 9)
 
 A advertência sobre o aproveitamento dessa franquia é direta:
 
@@ -202,7 +202,7 @@ André Luiz faz convergir a tradição magnética terrena (Puységur, hipnotismo
 
 A mesma porta que serve ao socorro serve ao parasitismo. Em *Os Mensageiros*, a advertência é taxativa:
 
-> "Através das correntes magnéticas suscetíveis de movimentação, quando se efetua o sono dos encarnados, são mantidas obsessões inferiores, perseguições permanentes, explorações psíquicas de baixa classe, vampirismo destruidor, tentações diversas. Ainda são poucos, relativamente, os irmãos encarnados que sabem dormir para o bem..." (*Os Mensageiros*, cap. 39)
+> "Através das correntes magnéticas suscetíveis de movimentação, quando se efetua o sono dos encarnados, são mantidas obsessões inferiores, perseguições permanentes, explorações psíquicas de baixa classe, vampirismo destruidor, tentações diversas. Ainda são poucos, relativamente, os irmãos encarnados que sabem dormir para o bem..." (*Os Mensageiros*, cap. 38)
 
 Em *Evolução em Dois Mundos*, o caráter bifrontal da exposição noturna fica explícito — o mesmo sono que atrai amparo atrai também [[wiki/conceitos/vampirismo-espiritual|vampirismo espiritual]]:
 
@@ -210,7 +210,7 @@ Em *Evolução em Dois Mundos*, o caráter bifrontal da exposição noturna fica
 
 ### Amnésia relativa, benefício real
 
-A explicação fisiológica de Kardec ("o cérebro só registra o que passa por sua via sensorial", LE q. 403) ressurge aqui sob outro ângulo: o **fruto espiritual permanece** mesmo quando o cérebro físico não recupera o conteúdo da aula noturna:
+A explicação fisiológica de Kardec ("o corpo tem dificuldade em conservar as impressões que o Espírito recebeu, porque a este não chegaram por intermédio dos órgãos corporais", LE q. 403) ressurge aqui sob outro ângulo: o **fruto espiritual permanece** mesmo quando o cérebro físico não recupera o conteúdo da aula noturna:
 
 > "O homem eterno guarda a lembrança completa e conservará consigo todos os ensinamentos, intensificando-os e valorizando-os, de acordo com o estado evolutivo que lhe é próprio. O homem físico, entretanto, escravo de limitações necessárias, não pode ir tão longe [...]. As aulas, no teor da que será por você assistida nesta noite, são mensageiras de inexprimíveis utilidades práticas. Em despertando, na Crosta, depois delas, os aprendizes experimentam alívio, repouso e esperança..." (*Missionários da Luz*, cap. 8)
 
@@ -218,13 +218,13 @@ Eco direto do que Kardec antecipara nos "sonhos etéreos" da Revista Espírita d
 
 ### Sono e reencarnação
 
-A doutrina se aplica ainda ao processo gestacional. Em *No Mundo Maior*, a criança em [[wiki/conceitos/reencarnacao|reencarnação]] encontra-se em estado de "sono brando", sob influência psíquica direta dos pais que a recebem:
+André Luiz usa ainda a imagem do sono para o Espírito em gestação. Em *No Mundo Maior*, na cena de um aborto provocado, ele ouve a súplica do reencarnante:
 
 > "A mente do filhinho, em processo de reencarnação, como se fora violentada num sono brando, suplicava, chorosa: — Poupa-me! Poupa-me! Quero acordar no trabalho! Quero viver e reajustar o destino..." (*No Mundo Maior*)
 
 ## Joanna de Ângelis — sonhos na psicologia profunda
 
-Na [[wiki/sinteses/serie-psicologica-joanna-de-angelis|Série Psicológica]] (1989-2011), [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] relê os sonhos a partir da ponte tripartite **Kardec ↔ Jung ↔ Quarta Força**. A leitura preserva integralmente a doutrina kardecista do desprendimento parcial no sono — *"sem dúvida, em muitos casos, o Eu superior, o Espírito, em se deslocando do corpo, realiza viagens e mantém contatos com outros, cujas impressões são registradas pelo cérebro e se reapresentam benéficas, gratificantes, no campo onírico"* (*Autodescobrimento*) — mas amplia o quadro com o vocabulário da psicologia profunda, articulando subconsciente individual (Freud), inconsciente coletivo e arquétipos (Jung) e técnicas operacionais (Quarta Força).
+Na [[wiki/sinteses/serie-psicologica-joanna-de-angelis|Série Psicológica]] (1989-2011), [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] relê os sonhos a partir da ponte tripartite **Kardec ↔ Jung ↔ Quarta Força**. A leitura preserva integralmente a doutrina de Kardec do desprendimento parcial no sono — *"sem dúvida, em muitos casos, o Eu superior, o Espírito, em se deslocando do corpo, realiza viagens e mantém contatos com outros, cujas impressões são registradas pelo cérebro e se reapresentam benéficas, gratificantes, no campo onírico"* (*Autodescobrimento*) — mas amplia o quadro com o vocabulário da psicologia profunda, articulando subconsciente individual (Freud), inconsciente coletivo e arquétipos (Jung) e técnicas operacionais (Quarta Força).
 
 ### Subconsciente e sonhos — arquivos do encarnado (Autodescobrimento, 1995)
 
@@ -246,15 +246,15 @@ Eco direto da advertência de Kardec em LE q. 402 sobre o estado moral com que s
 
 Em *[[wiki/obras/triunfo-pessoal|Triunfo Pessoal]]* (cap. 1, "Os Arquétipos Junguianos"), Joanna **traduz o sonho para o vocabulário junguiano** — e reescreve a ontologia dos arquétipos em chave reencarnacionista. Os três grandes arquétipos junguianos identificam-se pelo sexo da personificação no sonho:
 
-> "A *sombra*, que pode ser uma personificação não identificada ou teimosamente negada, que se apresenta nos sonhos com as mesmas características e idêntico sexo do paciente; a *anima* e o *animus*, que são conexões inconscientes vinculadas ao coletivo não identificado, expressando-se em sexo oposto ao do sonhador; e, por fim, o *Self* que pode ser entendido como a totalidade, a magnitude do Velho Sábio/Velha Sábia, alterando sua expressão conforme as circunstâncias e apresentando-se em extensa gama de formas humanas, animais e abstratas." (*Triunfo Pessoal*)
+> "A *sombra*, que pode ser uma personificação não identificada ou teimosamente negada, que se apresenta nos sonhos com as mesmas características e idêntico sexo do paciente; a *anima* e o *animus*, que são conexões inconscientes vinculadas ao coletivo não identificado, expressando-se em sexo oposto ao do sonhador; e, por fim, o *Self* que pode ser entendido como a totalidade, a magnitude do Velho Sábio/ Velho Sábia, alterando sua expressão conforme as circunstâncias e apresentando-se em extensa gama de formas humanas, animais e abstratas." (*Triunfo Pessoal*)
 
 O passo doutrinário decisivo é a leitura espírita do material arquetípico — arquétipos **não** são apenas heranças filogenéticas, são também **depósitos das próprias reencarnações**:
 
 > "[são] heranças das experiências vivenciadas em reencarnações transatas, quando o Espírito transferiu, mesmo sem dar-se conta, as lembranças para o inconsciente, nele arquivando todas as realizações, anseios, frustrações, conquistas e prejuízos, facultando o surgimento das futuras imagens primordiais." (*Triunfo Pessoal*)
 
-A sombra deixa de ser pura categoria psicológica para se tornar **"herança dos atos ignóbeis ou infelizes que o Espírito gostaria de esquecer ou negar, mas que prosseguem em mecanismo de punição"** — leitura da lei de causa e efeito aplicada ao material onírico. Anima e animus se explicam pela **polaridade sexual alternada** em encarnações sucessivas (o Espírito é assexuado, vivencia ora um, ora outro polo). O Self, "Velho Sábio/Velha Sábia", **é o próprio Espírito imortal, herdeiro de si mesmo**.
+A sombra deixa de ser pura categoria psicológica para se tornar **"herança dos atos ignóbeis ou infelizes que o Espírito gostaria de esquecer ou negar, mas que prosseguem em mecanismo de punição"** — leitura da lei de causa e efeito aplicada ao material onírico. Anima e animus se explicam pela **polaridade sexual alternada** em encarnações sucessivas (o Espírito é assexuado, vivencia ora um, ora outro polo). O Self, "Velho Sábio ou da Velha Sábia", **é o próprio Espírito imortal, herdeiro de si mesmo**.
 
-Conclusão da releitura — ao se apresentarem em sonho, os arquétipos são "exteriorizações dos arquivos pessoais e das experiências coletivas — reminiscências liberadas do períspirito, igualmente registradas no inconsciente universal" (*Triunfo Pessoal*). O perispírito kardecista converge funcionalmente com o inconsciente individual junguiano sem identidade ontológica entre os dois.
+Conclusão da releitura — ao se apresentarem em sonho, os arquétipos são exteriorizações dos arquivos pessoais e das experiências coletivas — reminiscências liberadas do períspirito, igualmente registradas no inconsciente universal (*Triunfo Pessoal*). O perispírito kardecista converge funcionalmente com o inconsciente individual junguiano sem identidade ontológica entre os dois.
 
 ### Sonhos repetitivos e a imaginação ativa (Em Busca da Verdade, 2009)
 
@@ -282,17 +282,17 @@ A distinção é doutrinariamente importante: o **silêncio onírico inferior** 
 
 - **Preparação moral para o repouso.** Se o sono é a porta para a vida espiritual, a disposição com que adormecemos importa: pensamentos elevados, prece e reconciliação com o dia atraem encontros benéficos; agitação, mágoa e indulgência atraem o oposto (LE, q. 402 — "antipatias invencíveis" e simpatias intuitivas têm origem nesses encontros noturnos).
 - **Discernimento dos sonhos.** Não atribuir significações deterministas (LE, q. 404); não pretender previsões automáticas; reconhecer que os sonhos podem ser **eco da vida material**, **mistura imaginativa**, **recordação real**, **pressentimento autorizado por Deus**, **visita a distância** ou **comunicação com Espíritos**. Categorias diferentes pedem leituras diferentes.
-- **Não confundir vontade com domínio.** A vontade da vigília não controla o Espírito desprendido (LE, q. 416). Técnicas que prometem "controle do sonho lúcido" para forçar encontros ou descobertas devem ser lidas com reserva — o Espírito vai onde sua condição moral o leva.
+- **Não confundir vontade com domínio.** A vontade da vigília não controla o Espírito desprendido (LE, q. 416). Técnicas que prometem controle do sonho lúcido para forçar encontros ou descobertas devem ser lidas com reserva — o Espírito vai onde sua condição moral o leva.
 - **Confiar nas intuições matinais.** "Ideias que vos vêm espontaneamente, sem que possais explicar como vos acudiram" (LE, q. 415) merecem atenção: podem ser aprendizado real trazido do desprendimento.
 - **Pressentimentos da própria morte.** A intuição pode ser autêntica (LE, q. 411), mas é prudência não tomar todo presságio como certeza — o filtro do desejo e do temor opera (LE, q. 405).
 - **Programa de sonhos bons (Joanna).** Antes de dormir, fixar imagens positivas, fazer breve leitura salutar, exame de consciência e prece — protocolo de autossugestão noturna que articula a recomendação moral de Kardec com a higiene psíquica da Quarta Força (*Autodescobrimento*).
 - **Imaginação ativa para sonhos repetitivos.** Sonhos simbólicos que retornam pedem decodificação — pelo registro do material onírico ao despertar, pelo diálogo consciente com as imagens, pelo cotejo com a hipótese reencarnatória (*Em Busca da Verdade*). Não substituir psicoterapia indicada; complementar.
 - **Diagnóstico clínico pelos sonhos (RE jun/1866).** Sonhos abundantes e confusos em paciente enfermo sinalizam desprendimento irregular pela dor — não devem ser tomados como mensagem nem como obsessão; primeiro tratar o corpo. Inversamente, o caráter dos sonhos pode ser índice do estado moral.
-- **Pesadelo recorrente como criação fluídica própria (RE ago/1866).** Antes de atribuir a obsessor externo, examinar se o conteúdo do pesadelo é eco de imagens fortemente mentalizadas em vigília (medo doutrinário, fantasia erótica reprimida, ressentimento). Mudar o regime de pensamento diurno muda o material plasmado à noite.
+- **Pesadelo recorrente como criação fluídica própria.** Aplicação, nossa, do que Kardec diz das "criações fantásticas da imaginação" (RE ago/1866): antes de atribuir a obsessor externo, examinar se o conteúdo do pesadelo é eco de imagens fortemente mentalizadas em vigília (medo doutrinário, fantasia erótica reprimida, ressentimento). Mudar o regime de pensamento diurno muda o material plasmado à noite.
 
 ## Sonhos como mediunidade
 
-O LM trata o sonho como **forma elementar de manifestação aparente**: "As manifestações aparentes mais ordinárias dão-se no sono, pelos sonhos: são as visões" (Kardec, *Instruções Práticas sobre as Manifestações Espíritas*). É a porta de entrada da mediunidade — todo médium vidente passa por algum grau de educação onírica antes de exteriorizar o fenômeno na vigília. Casos extremos: os **sonhos proféticos** das tradições religiosas (LE, q. 402 — "sonhos de Joana, ao de Jacó, aos dos profetas judeus").
+Kardec trata o sonho como **forma elementar de manifestação aparente**: "As manifestações aparentes mais ordinárias dão-se no sono, pelos sonhos: são as visões" (Kardec, *Instruções Práticas sobre as Manifestações Espíritas*). É a porta de entrada da mediunidade — todo médium vidente passa por algum grau de educação onírica antes de exteriorizar o fenômeno na vigília. Casos extremos: os **sonhos proféticos** das tradições religiosas (LE, q. 402 — "sonhos de Joana, ao de Jacob, aos dos profetas judeus").
 
 ## Páginas relacionadas
 
@@ -316,7 +316,7 @@ O LM trata o sonho como **forma elementar de manifestação aparente**: "As mani
 - [[wiki/obras/livro-dos-mediuns]] — manifestações aparentes; sonambulismo mediúnico
 - [[wiki/obras/o-problema-do-ser-e-do-destino]] — Parte I, sono, sonho e memória profunda
 - [[wiki/obras/missionarios-da-luz]] — cap. 8 "No Plano dos sonhos"; assistência espiritual a encarnados durante o sono
-- [[wiki/obras/os-mensageiros]] — colaboração com encarnados em desprendimento; cap. 39 sobre vampirismo noturno
+- [[wiki/obras/os-mensageiros]] — colaboração com encarnados em desprendimento; cap. 38 sobre vampirismo durante o sono
 - [[wiki/obras/no-mundo-maior]] — libertação pelo sono como recurso de socorro fraterno
 - [[wiki/obras/evolucao-em-dois-mundos]] — diencéfalo como núcleo da visão superior nos sonhos
 - [[wiki/obras/mecanismos-da-mediunidade]] — mente justaposta ao corpo e lei de afinidade noturna
@@ -339,8 +339,8 @@ O LM trata o sonho como **forma elementar de manifestação aparente**: "As mani
 - Xavier, Francisco Cândido (André Luiz). *Missionários da Luz*. Rio de Janeiro: FEB, 1945. Cap. 8 — "No Plano dos sonhos". Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - Xavier, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944. Cap. 39 — vampirismo e obsessão durante o sono. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].
 - Xavier, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. A libertação pelo sono como canal de socorro espiritual. Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
-- Xavier, Francisco Cândido; Vieira, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1958. Diencéfalo como núcleo da visão superior nos sonhos; influenciação noturna. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
-- Xavier, Francisco Cândido; Vieira, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. Mente justaposta ao corpo no sono; lei de afinidade noturna. Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- Xavier, Francisco Cândido; Vieira, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1959. Diencéfalo como núcleo da visão superior nos sonhos; influenciação noturna. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
+- Xavier, Francisco Cândido; Vieira, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. Mente justaposta ao corpo no sono; lei de afinidade noturna. Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Autodescobrimento — Uma Busca Interior*. Salvador: LEAL, 1995. Série Psicológica vol. 6. Capítulo "Subconsciente e Sonhos" — subconsciente, libido, Eu superior em desprendimento, "programa de sonhos bons". Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-autodescobrimento-uma-busca-interior/joanna-de-angelis-autodescobrimento-uma-busca-interior]].
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Triunfo Pessoal*. Salvador: LEAL, 2002. Série Psicológica vol. 12. Capítulo "Os Arquétipos Junguianos" — sombra, anima/animus, Self lidos em chave reencarnacionista; sonhos como exteriorização do perispírito. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/dpf-ja-13-triunfo-pessoal/dpf-ja-13-triunfo-pessoal]].
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Em Busca da Verdade*. Salvador: LEAL, 2009. Série Psicológica vol. 15. Sonhos repetitivos simbólicos, imaginação ativa, sonhos proféticos como evidência da continuidade do Self. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-em-busca-da-verdade/joanna-de-angelis-em-busca-da-verdade]].

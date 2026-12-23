@@ -117,7 +117,7 @@ O Evangelho de João é a principal fonte da promessa do Consolador (João 14:16
 
 #### Pedro e Tiago
 
-Pedro aparece no Pentateuco sobretudo como personagem das narrativas evangélicas, não como autor de epístolas comentadas por Kardec. A Epístola de Tiago não é citada no Pentateuco; sua tese de que a fé sem obras é morta (Tiago 2:17) converge com a primazia da caridade no ESE (cap. XV), mas é consultada como nível 3, não como texto que Kardec tenha interpretado.
+Pedro aparece no Pentateuco sobretudo como personagem das narrativas evangélicas, não como autor de epístolas comentadas por Kardec. A Epístola de Tiago não é citada no Pentateuco; sua tese de que a fé sem obras é morta (Tiago 2:26) converge com a primazia da caridade no ESE (cap. XV), mas é consultada como nível 3, não como texto que Kardec tenha interpretado.
 
 #### 6. A posição de Léon Denis sobre o Cristianismo primitivo
 
@@ -147,7 +147,7 @@ Marco fundador. 1.019 questões feitas aos Espíritos, com respostas ditadas por
 
 > "Os princípios da doutrina espírita sobre a imortalidade da alma, a natureza dos Espíritos e suas relações com os homens, as leis morais, a vida presente, a vida futura e o porvir da humanidade — segundo os ensinos dados por Espíritos superiores." (LE, subtítulo)
 
-É a obra que define Jesus como "o tipo mais perfeito que Deus tem oferecido ao homem" (LE, q. 625) e que estabelece Deus como "a inteligência suprema, causa primária de todas as coisas" (LE, q. 1).
+É a obra que define Jesus como "o tipo mais perfeito que Deus já ofereceu ao homem" (LE, q. 625) e que estabelece Deus como "a inteligência suprema, causa primária de todas as coisas" (LE, q. 1).
 
 Ver [[wiki/obras/livro-dos-espiritos]].
 
@@ -165,7 +165,7 @@ Ver [[wiki/obras/livro-dos-mediuns]].
 
 A moral evangélica à luz espírita. 28 capítulos, cada qual partindo de uma máxima ou parábola de Jesus comentada por Kardec com o auxílio de comunicações de Espíritos superiores. Trata exclusivamente da parte moral do Evangelho — não aborda fenômenos mediúnicos nem ciência.
 
-A Introdução classifica os ensinamentos do Cristo em cinco categorias e apresenta as três revelações progressivas: Moisés (lei do temor), Cristo (lei do amor), Espiritismo (lei da razão e da fé esclarecida). É a obra que mais diretamente incorpora os Evangelhos canônicos, servindo como **a leitura espírita autorizada dos ensinamentos morais de Jesus**.
+A Introdução divide em cinco partes as matérias contidas nos Evangelhos, das quais toma só o ensino moral, e o cap. I apresenta as três revelações progressivas: Moisés (lei do temor), Cristo (lei do amor), Espiritismo (lei da razão e da fé esclarecida). É a obra que mais diretamente incorpora os Evangelhos canônicos, servindo como **a leitura espírita autorizada dos ensinamentos morais de Jesus**.
 
 Ver [[wiki/obras/evangelho-segundo-o-espiritismo]].
 
@@ -247,8 +247,8 @@ Um autor ou Espírito comunicante entra neste nível quando:
 - **André Luiz** — autor espiritual da série aberta por *Nosso Lar* (1944), pela mediunidade de Chico Xavier (algumas obras com Waldo Vieira). Ver [[wiki/personalidades/andre-luiz]].
 - **Joanna de Ângelis** — autora espiritual da série psicológica recebida por Divaldo Franco. Ver [[wiki/personalidades/joanna-de-angelis]].
 - **Bezerra de Menezes** (1831–1900) — médico e dirigente da FEB; depois da desencarnação, comunicante por vários médiuns. Ver [[wiki/personalidades/bezerra-de-menezes]].
-- **Yvonne Pereira** (1900–1984) — médium de [[wiki/obras/memorias-de-um-suicida|*Memórias de um Suicida*]]. Ver [[wiki/personalidades/yvonne-pereira]].
-- **Martins Peralva** (1909–1992) — didata do estudo em grupo (*Estudando a Mediunidade*, *Estudando o Evangelho*) e sistematizador da obra de Emmanuel. Ver [[wiki/personalidades/martins-peralva]].
+- **Yvonne Pereira** (1906–1984) — médium de [[wiki/obras/memorias-de-um-suicida|*Memórias de um Suicida*]]. Ver [[wiki/personalidades/yvonne-pereira]].
+- **Martins Peralva** — didata do estudo em grupo (*Estudando a Mediunidade*, *Estudando o Evangelho*) e sistematizador da obra de Emmanuel. Ver [[wiki/personalidades/martins-peralva]].
 - **Gabriel Delanne**, **Cairbar Schutel** e **Eurípedes Barsanulfo** — e outros alinhados à codificação.
 
 > [!note] Waldo Vieira
@@ -357,7 +357,7 @@ A exclusão não implica juízo de valor sobre essas tradições — apenas deli
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução, itens I–XVII (método); q. 1 (Deus); q. 625 (Jesus como modelo); q. 886 (caridade segundo Jesus).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução; 1ª parte, cap. II (sobrenatural), cap. III (método); 2ª parte, cap. XXXI (Erasto).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução; cap. I, item 7 (três revelações; "não venho destruir a lei cristã"); cap. IV (reencarnação no Evangelho); cap. XV (caridade, Paulo); cap. XXI, item 6 (1 João 4:1); cap. XXIV, item 3 (por que Jesus fala por parábolas).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. 1ª parte, cap. VI (penas eternas); cap. VII (código penal da vida futura).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VI (penas eternas); cap. VII (código penal da vida futura).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Epígrafes; Introdução (concordância universal); cap. I, item 55 (caráter progressivo e científico); cap. VI (fluido cósmico); cap. XI (raça adâmica); cap. XV (natureza de Jesus); cap. XVII (Consolador).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. "Estudo sobre a natureza do Cristo", §I–IX (§I: autoridade dos escritos apostólicos; §VI: opinião dos apóstolos).
 - KARDEC, Allan. *O Que é o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Preâmbulo (definições do Espiritismo).

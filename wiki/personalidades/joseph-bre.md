@@ -18,9 +18,9 @@ Em vida, foi tido como homem honesto pela opinião pública; após desencarnar, 
 
 Joseph Bré é um dos exemplos kardecistas para a **condição intermediária** dos Espíritos: nem felizes consumados, nem sofredores em sentido estrito; estão em **expiação por omissão**, mais que por falta ativa. O caso é didático para três pontos doutrinários:
 
-1. **A insuficiência da honestidade legal.** A moral espírita não se contenta com o cumprimento das leis humanas. O homem que apenas "respeita as leis do país" e "não toma ostensivamente os bens do próximo" não cumpriu, por isso, a lei divina — pode tê-la transgredido pelo silêncio, pela maledicência ("palavras mordazes, veneno escondido sob flores"), pela omissão da caridade ativa.
+1. **A insuficiência da honestidade legal.** A moral espírita não se contenta com o cumprimento das leis humanas. O homem que apenas "respeita as leis de seu país" e não toma ostensivamente os bens do próximo não cumpriu, por isso, a lei divina — pode tê-la transgredido pelo silêncio, pela maledicência ("palavras mordazes, veneno escondido sob flores"), pela omissão da caridade ativa.
 2. **O critério positivo da honestidade diante de Deus.** Kardec deixa que o próprio comunicante o formule: ser ativo no trabalho, ativo nas boas obras, ativo no exemplo; cuidar do coração contra orgulho, inveja e ambição; perdoar sem ostentação; amar a Deus acima de todas as coisas e o próximo como a si mesmo. É a moral evangélica aplicada como **dever ativo**, não como moralidade civil.
-3. **A misericórdia divina como porta aberta.** A expiação descrita por Bré não é tortura sem saída: "a bondade de Deus é grande; ele leva em conta as circunstâncias". O sofrimento é arrependimento — função pedagógica, não punição vingativa. A mensagem termina com a promessa de que as boas obras "cobrem as faltas à força" e a "mão poderosa apagará as faltas".
+3. **A misericórdia divina como porta aberta.** A expiação descrita por Bré não é tortura sem saída: "a bondade de Deus é grande; ele leva em conta as circunstâncias". O sofrimento é arrependimento — função pedagógica, não punição vingativa. A mensagem termina com a promessa de que os homens "cubram suas faltas à força de boas obras" e a "mão poderosa apagará as faltas".
 
 ## Citações relevantes
 
@@ -50,4 +50,4 @@ Mensagem final, que Kardec preserva como regra prática:
 
 ## Fontes
 
-- KARDEC, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Joseph Bré". Trad. Manuel Justiniano Quintão. FEB. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Joseph Bré". Trad. Maria Leonor Loureiro. IPEAK. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].

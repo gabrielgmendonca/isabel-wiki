@@ -36,4 +36,4 @@ Sobre seu túmulo, dirigiu palavras tocantes à esposa e aos presentes, pedindo 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Antoine Costeau". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Antoine Costeau". Trad. Maria Leonor Loureiro. IPEAK.

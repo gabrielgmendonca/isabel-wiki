@@ -13,11 +13,11 @@ status: ativo
 - **Nome civil:** Joseph Ernest Renan
 - **Nascimento:** 28 de fevereiro de 1823, Tréguier (Bretanha), França
 - **Desencarnação:** 2 de outubro de 1892, Paris, França
-- **Formação:** Ex-seminarista de Saint-Sulpice (rompeu com o catolicismo em 1845); doutor em filosofia (1852); professor de hebraico, caldaico e siríaco no **Collège de France** (cátedra de 1862, suspensa em 1864 por escândalo causado pela *Vie de Jésus*, restituída em 1870).
+- **Formação:** Ex-seminarista de Saint-Sulpice (rompeu com o catolicismo em 1845); doutor em filosofia (1852); professor de hebraico, caldaico e siríaco no **Collège de France** (cátedra de 1862, com o curso suspenso logo após a aula inaugural e o cargo retirado em 1864; restituída em 1870).
 
 ## Papel (no Espiritismo)
 
-Adversário materialista de quem [[wiki/personalidades/allan-kardec]] extrai a polêmica anti-materialista mais sustentada de **1864**. Renan publica *La Vie de Jésus* em **junho de 1863** — primeiro volume da projetada *Histoire des origines du christianisme* (oito volumes, 1863–1883). O livro é sucesso editorial fulminante (60.000 exemplares no primeiro semestre, traduzido em 11 línguas em dois anos) e escândalo eclesiástico imediato — Renan apresenta Jesus como **homem extraordinário, sem natureza divina**, fundador moral mas não miraculoso, "o gênio religioso supremo".
+Adversário materialista de quem [[wiki/personalidades/allan-kardec]] extrai a polêmica anti-materialista mais sustentada de **1864**. Renan publica *La Vie de Jésus* em **junho de 1863** — primeiro volume da projetada *Histoire des origines du christianisme* (oito volumes, 1863–1883). O livro é sucesso editorial fulminante (60.000 exemplares no primeiro semestre, traduzido em 11 línguas em dois anos) e escândalo eclesiástico imediato — Renan apresenta Jesus como **homem extraordinário, sem natureza divina**, fundador moral mas não miraculoso.
 
 Para Kardec, o problema central de Renan **não é o anti-dogmatismo** (Kardec também recusa a divindade ontológica de Jesus, mantendo a ordem moral de [[wiki/personalidades/jesus|Jesus]] como Espírito superior puro encarnado — ver [[wiki/conceitos/tres-revelacoes]]) — **é o materialismo confessado** que torna impossível qualquer leitura adequada da obra espiritual de Jesus. Kardec dedica **dois artigos extensos** na *Revista Espírita* à refutação:
 
@@ -54,7 +54,7 @@ A crítica fundamental é **epistemológica**: o materialismo confessado de Rena
 
 > *"A obra do Cristo era toda espiritual. Ora, desde que o Sr. Renan não crê na espiritualização do ser, nem num mundo espiritual, naturalmente deveria tomar o avesso de suas palavras e julgá-lo do ponto de vista exclusivamente material. Julgando uma obra espiritual, um materialista ou um panteísta é como um surdo julgando uma peça de música."* (Kardec, RE jun/1864)
 
-A passagens em que Renan apresenta Jesus como "ambicioso vulgar" cercado de "garotos alegres" e "filhas do prazer" (Maria Madalena descrita como *"criatura muito exaltada [...] possessa de sete demônios, isto é, [...] afetada de doenças nervosas"* aplacada pela *"beleza pura e suave"* de Jesus, p. 151) — são todas reduções materialistas das passagens evangélicas, segundo Kardec.
+As passagens em que Renan mostra Jesus cercado de "garotos alegres" e "filhas do prazer" (Maria Madalena descrita como *"criatura muito exaltada [...] possessa de sete demônios, isto é, [...] afetada de doenças nervosas"* aplacada pela *"beleza pura e suave"* de Jesus, p. 151) — são todas reduções materialistas das passagens evangélicas, segundo Kardec.
 
 ## Posição doutrinária de Kardec
 

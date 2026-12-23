@@ -31,4 +31,4 @@ Sofreu terrivelmente. Seu Espírito permaneceu preso ao corpo e vagueou com ele 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Pascal Lavic". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Pascal Lavic". Trad. Maria Leonor Loureiro. IPEAK.

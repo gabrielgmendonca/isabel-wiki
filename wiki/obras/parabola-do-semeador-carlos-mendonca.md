@@ -40,7 +40,7 @@ A palestra se organiza em quatro eixos:
 
 ### O método pedagógico de Jesus
 
-As parábolas são apresentadas como recurso eminentemente prático e pedagógico, que supre as deficiências intelectuais do ouvinte quando se trata de assuntos transcendentes. Citando Vinícius (Pedro de Camargo): "Jesus como sábio educador costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os ouvintes" (Vinícius, *Em torno do Mestre*). Sem o campo parabólico, os ensinamentos de Jesus não teriam chegado até nós.
+As parábolas são apresentadas como recurso eminentemente prático e pedagógico, que supre as deficiências intelectuais do ouvinte quando se trata de assuntos transcendentes. Citando Vinícius (Pedro de Camargo): "Jesus, como sábio educador, costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os seus ouvintes" (Vinícius, *Em torno do Mestre*). Sem o campo parabólico, os ensinamentos de Jesus não teriam chegado até nós.
 
 ### A parábola não é pessimista
 
@@ -52,7 +52,7 @@ O palestrante indaga: em qual tipo de solo nos encontramos? Se nas primeiras cat
 
 ### Persistência de Jesus como exemplo
 
-Jesus conhecia o solo rochoso das mentes dos escribas e fariseus, o entusiasmo superficial da multidão, e ainda assim continuou ensinando até o fim. Essa persistência é modelo para todo cristão sincero, reforçada pela citação de João: "Tenho-vos dito estas coisas para em mim tenhais paz; mas tende bom ânimo, eu venci o mundo" (S. João, 16:33).
+Jesus conhecia o solo rochoso das mentes dos escribas e fariseus, o entusiasmo superficial da multidão, e ainda assim continuou ensinando até o fim. Essa persistência é modelo para todo cristão sincero, reforçada pela citação de João: "Tenho-vos dito isto, para que em mim tenhais paz [...] mas tende bom ânimo, eu venci o mundo" (S. João, 16:33).
 
 ## Conceitos tratados
 

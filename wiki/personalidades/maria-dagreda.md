@@ -15,21 +15,21 @@ status: ativo
 - **Vocação:** ingressou aos 16 anos no convento da Imaculada Conceição de Maria, fundado pela própria família. Tornou-se superiora ainda jovem
 - **Obra escrita:** *Mística Ciudad de Dios* — biografia mística da Virgem em três partes, redigida por mandato do confessor; obra polêmica, posta no Index pelo Santo Ofício em 1681 e depois liberada
 - **Correspondente real:** manteve correspondência espiritual durante 22 anos com o rei Felipe IV da Espanha (1643–1665), com mais de 600 cartas trocadas
-- **Morte:** 24/05/1665, em Ágreda. Beatificada — processo de canonização aberto e ainda em curso na Igreja Católica
+- **Morte:** 24/05/1665, em Ágreda. Declarada venerável; o processo de beatificação segue inconcluso
 
 ## Papel
 
 Caso histórico paradigmático de **[[wiki/conceitos/bicorporeidade]]** — fenômeno em que o Espírito de pessoa viva se manifesta em local diferente do corpo físico. Entre **1622 e 1630**, em mais de **500 êxtases**, María de Ágreda teria evangelizado os índios **Jumanos** do Novo México (atual fronteira EUA/México) sem deixar fisicamente o convento de Ágreda em Castela.
 
-O caso é apresentado por Kardec na *Revista Espírita* de **novembro de 1860** ("Maria d'Agreda — fenômeno de bicorporeidade"), citando resumo histórico recém-publicado da vida da freira. Trata-se de leitura de Kardec **explícita à luz de [[wiki/obras/livro-dos-mediuns]] cap. VII** (publicado em 1861, mas já completo em 1860): a fenomenologia da bicorporeidade católica e a fenomenologia espírita seriam manifestações da mesma lei natural — ação do Espírito sobre a matéria via perispírito.
+O caso é apresentado por Kardec na *Revista Espírita* de **novembro de 1860** ("Maria d'Agreda — fenômeno de bicorporeidade"), citando resumo histórico recém-publicado da vida da freira. É o mesmo fenômeno que Kardec trataria meses depois em [[wiki/obras/livro-dos-mediuns]] cap. VII** (publicado em 1861): a fenomenologia da bicorporeidade católica e a fenomenologia espírita seriam manifestações da mesma lei natural — ação do Espírito sobre a matéria via perispírito.
 
 A função doutrinária é tripla:
 
 1. **Ponte explícita entre fenomenologia espírita e hagiografia católica.** Kardec não apenas aceita o fenômeno como cita-o como **prova de que crenças religiosas tradicionais já testemunhavam a bicorporeidade** — apenas faltava a explicação racional pela teoria do perispírito.
 
-2. **Caso-prova da extensão da doutrina.** A bicorporeidade não é fenômeno raro nem exclusivo da era espírita: ocorre na hagiografia católica, na ascese mística, em casos espontâneos contemporâneos (Sr. V… do oficial de marinha em jul/1860, Lecomte em Brix em jan/1860 — ver [[wiki/obras/revista-espirita-1860]]).
+2. **Caso-prova da extensão da doutrina.** A bicorporeidade não é fenômeno raro nem exclusivo da era espírita: ocorre na hagiografia católica, na ascese mística, em casos espontâneos contemporâneos (o oficial de marinha Sr. V… em jul/1860, o Conde de R… C… em jan/1860 — ver [[wiki/obras/revista-espirita-1860]]).
 
-3. **Caso de testemunho cruzado independente.** A confirmação dos missionários franciscanos do **Pe. Alonzo de Benavides** — que entre 1626 e 1629 era custódio em Santa Fé (Novo México) e encontrou tribos Jumanas já cristianizadas relatando "uma mulher de hábitos religiosos azuis" pregadora — ocorre **antes** que ele tomasse conhecimento da existência de Maria d'Agreda. Em 1630 Benavides volta à Espanha, é encaminhado pelo Geral da Ordem ao convento de Ágreda, e identifica pessoalmente Maria d'Agreda como a mulher-apóstolo. A correspondência cruza testemunhos de duas fontes geograficamente independentes.
+3. **Caso de testemunho cruzado independente.** A confirmação dos missionários franciscanos do **Pe. Alonzo de Benavides** — que entre 1626 e 1629 era custódio em Santa Fé (Novo México) e encontrou tribos Jumanas já cristianizadas relatando uma mulher de hábitos religiosos azuis pregadora — ocorre **antes** que ele tomasse conhecimento da existência de Maria d'Agreda. Em 1630 Benavides volta à Espanha, é encaminhado pelo Geral da Ordem ao convento de Ágreda, e identifica pessoalmente Maria d'Agreda como a mulher-apóstolo. A correspondência cruza testemunhos de duas fontes geograficamente independentes.
 
 ## Citações relevantes
 

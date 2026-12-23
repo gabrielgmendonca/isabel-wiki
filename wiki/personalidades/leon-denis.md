@@ -63,11 +63,11 @@ Segundo a autobiografia de [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]]
 
 ## Recepção contemporânea — 180 anos (1846–2026)
 
-O sesquicentenário-e-meio do nascimento de Denis foi marcado pela **28ª Conferência Estadual Espírita do Paraná** (Curitiba, Teatro Positivo, mar/2026), com conferências dedicadas à articulação entre a obra de Denis e os desafios do movimento espírita atual. Entre os palestrantes, [[wiki/personalidades/alessandro-viana|Alessandro Viana]] reconstituiu o **encontro Denis × Kardec em Tours (1867)** — Denis aos 21 anos, em noite estrelada num jardim de amigo espírita, ouvindo Kardec discursar a 200–300 pessoas sobre obsessão, e no dia seguinte vendo o codificador em cena doméstica colhendo cerejas e jogando-as para a esposa, imagem que marcou a vocação missionária do jovem.
+Os 180 anos do nascimento de Denis foram marcados pela **28ª Conferência Estadual Espírita do Paraná** (Curitiba, Teatro Positivo, mar/2026), com conferências dedicadas à articulação entre a obra de Denis e os desafios do movimento espírita atual. Entre os palestrantes, [[wiki/personalidades/alessandro-viana|Alessandro Viana]] reconstituiu o **encontro Denis × Kardec em Tours (1867)** — Denis aos 21 anos, em noite estrelada num jardim de amigo espírita, ouvindo Kardec discursar a 200–300 pessoas sobre obsessão, e no dia seguinte vendo o codificador em cena doméstica colhendo cerejas e jogando-as para a esposa, imagem que marcou a vocação missionária do jovem.
 
 A tese de Viana — desenvolvida em [[wiki/personalidades/alessandro-viana]] — articula três pontos sobre Denis:
 
-1. **O "problema do ser"** identificado por Denis — *"o espírito humano imobilizado"* em *"inércia e rotinas seculares"* (introdução de *O Problema do Ser*) — permanece atual: padrões morais equivocados, neuroses, medos e agressividades trazidos de encarnação a encarnação.
+1. **O "problema do ser"** identificado por Denis — o espírito humano "imobilizado durante muito tempo", a arrancar "da inércia, das rotinas seculares" (introdução de *O Problema do Ser*) — permanece atual: padrões morais equivocados, neuroses, medos e agressividades trazidos de encarnação a encarnação.
 2. **Contraste com Freud** (*O Mal-Estar na Civilização*, 1930): onde Freud diagnostica pulsões semelhantes mas conclui pela impossibilidade da felicidade e pela função meramente anestésica da arte/religião/autoconhecimento, Denis e a Doutrina Espírita lêem essas mesmas atividades como vias reais de **sublimação e cristianização**, não mecanismos de adaptação trágica.
 3. **A "grande psicoterapia do Cristo"** — eixo terapêutico de Denis ("melhor viver, melhor agir e melhor morrer") como resposta integral às demandas da alma, em chave de "vida em abundância" (Jo 10:10).
 

@@ -26,17 +26,17 @@ Kardec não comenta diretamente a parábola, mas todo o capítulo XVI do ESE ("N
 
 - **O elogio é à prudência, não à fraude.** O senhor louva o mordomo por ter cuidado com diligência do próprio futuro — não pela manipulação das dívidas em si, que permanece moralmente reprovável. Jesus extrai do caso uma lição *a fortiori*: se o homem mundano emprega tanta habilidade em garantir-se neste mundo, quanto mais deveria o discípulo empregar em garantir-se no porvir pela prática do bem.
 
-- **As "riquezas da injustiça" são os bens materiais** — chamados injustos por serem transitórios, frequentemente mal adquiridos ou mal distribuídos, e por não constituírem a verdadeira riqueza do Espírito. Kardec ensina que esses bens são um depósito confiado por Deus, do qual o homem é mero administrador e prestará contas (ESE, cap. XVI, item 7). A parábola reforça a imagem: somos todos mordomos, não proprietários.
+- **As "riquezas da injustiça" são os bens materiais** — chamados injustos por serem transitórios, frequentemente mal adquiridos ou mal distribuídos, e por não constituírem a verdadeira riqueza do Espírito. O ESE ensina que esses bens pertencem a Deus e que o homem, "o usufrutuário, o administrador", prestará contas deles (ESE, cap. XVI, item 10). A parábola reforça a imagem: somos todos mordomos, não proprietários.
 
 - **"Granjear amigos" é converter bens em caridade.** No plano espiritual, os "amigos" que recebem o Espírito nos "tabernáculos eternos" são as obras de bem praticadas com esses recursos e os Espíritos auxiliados. Conecta-se diretamente ao ensino de que a caridade material bem empregada prepara o próprio futuro do benfeitor (ESE, cap. XIII; cap. XVI, itens 8–10).
 
-- **"Fiel no pouco, fiel no muito" (Lc 16:10)** fornece a régua moral da provação pelos bens. Quem administra o pouco que lhe foi confiado com honestidade e desapego demonstra-se digno de receber mais; quem se deixa corromper pela riqueza terrena não receberá as "riquezas verdadeiras" do Espírito (cf. LE, q. 814, sobre a riqueza como prova).
+- **Fiel no pouco, fiel no muito (Lc 16:10)** fornece a régua moral da provação pelos bens. Quem administra o pouco que lhe foi confiado com honestidade e desapego demonstra-se digno de receber mais; quem se deixa corromper pela riqueza terrena não receberá as "riquezas verdadeiras" do Espírito (cf. LE, q. 814, sobre a riqueza como prova).
 
 - **"Não podeis servir a Deus e a Mamom" (Lc 16:13)** é o título e o eixo do capítulo XVI do ESE. Mamom — o deus das riquezas — simboliza o apego aos bens como senhor da alma. A parábola do mordomo e a do mau rico, que lhe segue no mesmo capítulo evangélico, formam um díptico: a primeira ensina o uso prudente e caridoso dos bens; a segunda mostra o destino de quem falhou nessa prova.
 
 ## Aplicação prática
 
-- **Administrar, não possuir.** O espírita consciente encara seus recursos — dinheiro, tempo, saúde, talentos, influência — como mordomia. A pergunta central não é "o que é meu?", mas "como estou administrando o que me foi confiado?".
+- **Administrar, não possuir.** O espírita consciente encara seus recursos — dinheiro, tempo, saúde, talentos, influência — como mordomia. A pergunta central não é "o que é meu?", mas *como estou administrando o que me foi confiado?*.
 
 - **Prudência espiritual.** A diligência com que o mundo cuida de aposentadoria, investimentos e segurança material deve ter correspondente — e superior — no cuidado com a vida futura: pela prática do bem, estudo, oração e reforma íntima.
 

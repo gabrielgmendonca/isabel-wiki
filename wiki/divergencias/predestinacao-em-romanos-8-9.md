@@ -40,15 +40,16 @@ O Espiritismo, pela voz dos Espíritos Superiores e pela sistematização de Kar
 
 ### 1. Livre-arbítrio como fundamento da responsabilidade moral
 
-> **Q. 843** — "Tem o homem livre-arbítrio de seus atos?
+> **Q. 843** — "Tem o homem o livre-arbítrio de seus atos?
 > — Pois que tem a liberdade de pensar, tem igualmente a de obrar. Sem o livre-arbítrio, o homem seria máquina." (LE, q. 843)
 
-A formulação é categórica: **sem livre-arbítrio, não há homem moral**. Um ser predestinado à salvação ou à perdição seria máquina executora, não agente responsável. Deus, que é justo (LE q. 564), não pode instituir julgamento sobre ato que o ser não escolheu.
+A formulação é categórica: **sem livre-arbítrio, não há homem moral**. Um ser predestinado à salvação ou à perdição seria máquina executora, não agente responsável. Deus, que é justo (LE q. 13), não pode instituir julgamento sobre ato que o ser não escolheu.
 
 ### 2. A única "fatalidade" admissível — e seu alcance limitado
 
-> **Q. 851** — "Há uma fatalidade, portanto, nos acontecimentos da vida, tal qual a entendemos? Isto é: serão todos os acontecimentos predestinados e, nesse caso, que vem a ser do nosso livre-arbítrio?
-> — A fatalidade existe unicamente pela escolha que o Espírito fez, ao encarnar, desta ou daquela prova para sofrer. Escolhendo-a, institui para si uma espécie de destino, que é a consequência mesma da posição em que se acha colocado. Refiro-me às provas físicas, pois, quanto às provas morais e às tentações, o Espírito, conservando seu livre-arbítrio sobre o bem e sobre o mal, sempre é senhor de ceder ou de resistir." (LE, q. 851)
+> **Q. 851** — "Haverá fatalidade nos acontecimentos da vida, conforme ao sentido que se dá a este vocábulo? Quer dizer: todos os acontecimentos são predeterminados? E, neste caso, que vem a ser do livre-arbítrio?"
+>
+> "A fatalidade existe unicamente pela escolha que o Espírito fez, ao encarnar, desta ou daquela prova para sofrer. Escolhendo-a, instituiu para si uma espécie de destino, que é a consequência mesma da posição em que vem a achar-se colocado. Falo das provas físicas, pois, pelo que toca às provas morais e às tentações, o Espírito, conservando o livre-arbítrio quanto ao bem e ao mal, é sempre senhor de ceder ou de resistir." (LE, q. 851)
 
 Esta distinção é crucial. Há, sim, uma "predestinação" espírita — mas:
 
@@ -58,16 +59,17 @@ Esta distinção é crucial. Há, sim, uma "predestinação" espírita — mas:
 
 ### 3. Presciência ≠ predestinação
 
-Deus conhece o Espírito antes da encarnação (LE q. 258 — "no estado errante, o Espírito escolhe o gênero de provas"). Mas **conhecer** não é **decretar**. A presciência divina é compatível com o livre-arbítrio: Deus sabe qual caminho cada alma escolherá, porque vê tudo — mas a escolha segue sendo do Espírito.
+Quem escolhe as provas é o próprio Espírito (LE q. 258 — "Ele próprio escolhe o gênero de provas por que há de passar"). Deus conhece essa escolha, mas conhecer não é decretar. A presciência divina é compatível com o livre-arbítrio: Deus sabe qual caminho cada alma escolherá, porque vê tudo — mas a escolha segue sendo do Espírito.
 
-A cadeia paulina "predestinou → chamou → justificou → glorificou" pode ser lida pelo Espiritismo como **descrição da trajetória de todo Espírito que persevera no bem**: Deus, conhecendo-o, prevê sua glorificação; a sequência é lógica, não cronológica-decretativa. Essa leitura preserva o sentido de esperança sem absolutizar o dogma da eleição irreversível.
+A cadeia paulina *predestinou → chamou → justificou → glorificou* pode ser lida pelo Espiritismo como **descrição da trajetória de todo Espírito que persevera no bem**: Deus, conhecendo-o, prevê sua glorificação; a sequência é lógica, não cronológica-decretativa. Essa leitura preserva o sentido de esperança sem absolutizar o dogma da eleição irreversível.
 
 ### 4. Salvação universal, não restrita a eleitos
 
-> **Q. 1009** — "A sorte do homem no mundo onde ele se encontra está irrevogavelmente fixa?
-> — Não." (paráfrase; contexto LE q. 1009–1012)
+> **Q. 116** — "Haverá Espíritos que se conservem eternamente nas ordens inferiores?"
+>
+> "Não; todos se tornarão perfeitos." (LE, q. 116)
 
-Kardec ensina a **progressividade universal**: todos os Espíritos progridem, nenhum é irredimivelmente perdido. "O progresso é uma condição da natureza humana" (LE, q. 781); chegarão todos os Espíritos à perfeição? Sim, por mais penoso que lhes seja o caminho (LE q. 115, q. 121). A doutrina das penas eternas é incompatível com a justiça infinita de Deus ([[wiki/conceitos/penas-eternas]]; C&I 1ª parte cap. VII).
+Kardec ensina a **progressividade universal**: todos os Espíritos progridem, nenhum é irredimivelmente perdido. o progresso é "uma condição da natureza humana" (LE, q. 781); todos chegarão à perfeição, mais ou menos demoradamente (LE q. 115–117). A doutrina das penas eternas é incompatível com a justiça infinita de Deus ([[wiki/conceitos/penas-eternas]]; C&I 1ª parte cap. VII).
 
 Se todos são salvos ao fim, a "eleição" paulina — lida à letra como exclusão dos não-eleitos — perde sentido. Só faz sentido se lida como **chamamento a um tempo determinado** (Israel chamado primeiro, os gentios enxertados depois — Rm 11), não como decreto absoluto e definitivo.
 
@@ -83,7 +85,7 @@ Dois Espíritos gêmeos podem chegar à encarnação com trajetórias anteriores
 
 **Agostiniana (séc. IV–V):** A partir da controvérsia com Pelágio, Agostinho formulou a tese da massa damnata — a humanidade, caída em Adão ([[wiki/divergencias/pecado-original-em-romanos-5]]), merece integralmente a condenação; Deus, em pura misericórdia, elege alguns para a salvação; os demais recebem apenas o que lhes é devido pela justiça. O livre-arbítrio sobrevive, mas enfraquecido — só pode escolher o bem se a graça preveniente o habilita.
 
-**Calvinista (séc. XVI):** Calvino radicaliza para a **dupla predestinação** — Deus decreta eternamente tanto a eleição dos salvos quanto a reprovação dos perdidos. *Institutas* III, 21: "chamamos predestinação o decreto eterno de Deus pelo qual decidiu em si mesmo o que quer que aconteça a cada homem. Pois não são todos criados em condição igual; a alguns se predestina a vida eterna, a outros a eterna condenação." Rm 9 é seu texto fundante.
+**Calvinista (séc. XVI):** Calvino radicaliza para a **dupla predestinação** — Deus decreta eternamente tanto a eleição dos salvos quanto a reprovação dos perdidos. *Institutas* III, 21 (em tradução livre): "chamamos predestinação o decreto eterno de Deus pelo qual decidiu em si mesmo o que quer que aconteça a cada homem. Pois não são todos criados em condição igual; a alguns se predestina a vida eterna, a outros a eterna condenação." Rm 9 é seu texto fundante.
 
 **Arminiana / wesleyana (séc. XVII–XVIII):** Reage contra Calvino afirmando a presciência condicional — Deus predestina porque pré-conhece a resposta do homem, não independente dela. A leitura preserva o livre-arbítrio, mas paga o preço de atenuar o peso da soberania divina.
 
@@ -104,7 +106,7 @@ Três camadas:
 | Calvino (leitura literalista de Rm 8–9) | Kardec |
 |---|---|
 | Decreto eterno, independente da vontade humana | Livre-arbítrio como fundamento do homem moral (LE q. 843) |
-| Eleitos ao céu, reprovados à perdição eterna | Progresso universal — todos chegam à perfeição (LE q. 115, 1009–1012) |
+| Eleitos ao céu, reprovados à perdição eterna | Progresso universal — todos chegam à perfeição (LE q. 115, 116) |
 | Graça irresistível | Graça como auxílio; resposta livre do Espírito |
 | Deus "endurece a quem quer" como soberania pura | Endurecimento é consequência da recusa livre do próprio Espírito |
 | Jacó e Esaú: decreto | Jacó e Esaú: bagagem de vidas anteriores (ESE cap. V) |
@@ -121,7 +123,7 @@ A mesma cadeia de eleição reaparece em **Efésios 1**, em vocabulário ainda m
 
 A formulação de Efésios é **a mais rotunda** do corpus paulino sobre o tema: eleição "antes da fundação do mundo" (1:4) + predestinação para filiação adotiva (1:5) + predestinação herdada "conforme o propósito daquele que faz todas as coisas" (1:11). A tradição calvinista a leu como confirmação da dupla predestinação; a tradição luterana, como base da *sola gratia* incondicional.
 
-A leitura espírita aplica a mesma chave de Romanos 8: **presciência divina + escolha do Espírito antes da encarnação**. "Antes da fundação do mundo" não é decreto que cria almas predestinadas à salvação ou perdição; descreve a **anterioridade ontológica do plano divino** sobre o tempo material — coerente com LE q. 76–80 (criação dos Espíritos, todos com a mesma potencialidade de progresso) e LE q. 132–148 (encarnação como instrumento do progresso). A "predestinação" de Ef 1:5 é a vocação universal à filiação espiritual, que cada Espírito **realiza pela própria liberdade** ao longo de sucessivas existências.
+A leitura espírita aplica a mesma chave de Romanos 8: **presciência divina + escolha do Espírito antes da encarnação**. "Antes da fundação do mundo" não é decreto que cria almas predestinadas à salvação ou perdição; descreve a **anterioridade ontológica do plano divino** sobre o tempo material — coerente com LE q. 115 (Espíritos criados todos simples e ignorantes, com a mesma potencialidade de progresso) e LE q. 132–148 (encarnação como instrumento do progresso). A "predestinação" de Ef 1:5 é a vocação universal à filiação espiritual, que cada Espírito **realiza pela própria liberdade** ao longo de sucessivas existências.
 
 O contexto doxológico de Efésios atenua ainda mais a leitura predestinacionista absoluta: Paulo está louvando o plano divino, não construindo sistema de quem está dentro e quem está fora. A linguagem é de inclusão, não exclusão — "nos elegeu", "nos predestinou", "fomos feitos herança". Os destinatários são chamados a viver à altura da vocação (cap. 4 — "andeis como é digno da vocação com que fostes chamados"), não a contemplar passivamente decreto inalterável.
 
@@ -142,7 +144,7 @@ Kardec prevalece: livre-arbítrio como fundamento da responsabilidade moral (LE 
 
 - [[wiki/obras/epistola-aos-romanos]] — caps. 8–9
 - [[wiki/obras/epistola-aos-efesios]] — cap. 1 (eleição "antes da fundação do mundo"; predestinação para filiação adotiva)
-- [[wiki/obras/livro-dos-espiritos]] — q. 258, 843, 851, 1009–1012
+- [[wiki/obras/livro-dos-espiritos]] — q. 258, 843, 851, 1006–1009
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. V (bem-aventurados os aflitos — provas escolhidas pelo Espírito)
 - [[wiki/conceitos/livre-arbitrio]]
 - [[wiki/conceitos/provas-e-expiacoes]]
@@ -155,6 +157,6 @@ Kardec prevalece: livre-arbítrio como fundamento da responsabilidade moral (LE 
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Epístola aos Romanos, 8:28–30; 9:1–33; 11:1–36; Epístola aos Efésios, 1:3–14.
-- KARDEC, Allan. *O Livro dos Espíritos*. Q. 115, 121, 258–262, 780, 843–872 (esp. q. 843, 851, 861), 1009–1012. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
+- KARDEC, Allan. *O Livro dos Espíritos*. Q. 115, 121, 258–262, 780, 843–872 (esp. q. 843, 851, 861), 1006–1009. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V — "Bem-aventurados os aflitos", itens 4–9 (causas atuais e anteriores das aflições). Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII (penas eternas — refutação). Trad. Manuel Quintão. FEB.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII (penas eternas — refutação). Trad. Maria Leonor Loureiro. IPEAK.

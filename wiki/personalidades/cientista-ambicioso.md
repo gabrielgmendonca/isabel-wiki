@@ -31,4 +31,4 @@ O guia explicou que a Sra. B... fora outrora um médico renomado, ambicioso de g
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Um cientista ambicioso". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Um cientista ambicioso". Trad. Maria Leonor Loureiro. IPEAK.

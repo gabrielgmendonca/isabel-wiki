@@ -23,7 +23,7 @@ Cada passo abaixo aponta para uma ou duas páginas da wiki. Leia na ordem. Em ca
 ## Sequência recomendada
 
 ### 1. O que é Espiritismo
-Antes de qualquer conceito, entender o que a Doutrina se propõe a ser — ciência, filosofia e religião, não seita nem culto.
+Antes de qualquer conceito, entender o que a Doutrina se propõe a ser — ciência de observação e doutrina filosófica de consequências morais (OQE, Preâmbulo), não seita nem culto.
 - [[wiki/obras/o-que-e-o-espiritismo]] — livro-introdução de Kardec em formato de diálogos (1859).
 
 ### 2. Deus e os atributos divinos

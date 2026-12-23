@@ -11,7 +11,7 @@ status: rascunho
 
 # Pinga-Fogo (1971)
 
-Os dois programas *Pinga-Fogo* da TV Tupi (Canal 4, São Paulo) em que [[wiki/personalidades/chico-xavier|Chico Xavier]] respondeu, ao vivo, a jornalistas, professores, um pastor evangélico e telespectadores. Somaram mais de seis horas de entrevista, em julho e dezembro de 1971, e são o registro mais extenso de Chico expondo a Doutrina Espírita de viva voz. Chico declarou responder assistido por [[wiki/personalidades/emmanuel|Emmanuel]], "que prometeu assistir-nos pessoalmente" (Chico Xavier, *Pinga-Fogo I*, 0:05:47).
+Os dois programas *Pinga-Fogo* da TV Tupi (Canal 4, São Paulo) em que [[wiki/personalidades/chico-xavier|Chico Xavier]] respondeu, ao vivo, a jornalistas, professores, um pastor evangélico e telespectadores. Somaram mais de seis horas de entrevista, em julho e dezembro de 1971, e são um registro extenso de Chico expondo a Doutrina Espírita de viva voz. Chico declarou responder assistido por [[wiki/personalidades/emmanuel|Emmanuel]], "que prometeu assistir-nos pessoalmente" (Chico Xavier, *Pinga-Fogo I*, 0:05:47).
 
 > [!note] Natureza da fonte
 > Não é psicografia. É fala oral de Chico, que ora responde em nome próprio (episódios da sua vida, a família, o avião), ora transmite expressamente o que "diz o nosso Emmanuel, que está presente". Por isso a wiki cita **Chico Xavier** como autor da fala e nomeia Emmanuel só onde Chico lhe atribui a resposta. O peso é de autor consagrado (nível 3), com a ressalva de ser improviso diante das câmeras, não texto revisto. Exceções são os dois poemas psicografados ao vivo, no fim de cada programa.
@@ -74,7 +74,7 @@ A distinção entre a alma do médium e o Espírito estranho é a mesma que Kard
 
 **Mediunidade não dá privilégio.** Arigó morreu de forma violenta e Ana Prado num incêndio. Chico responde que "a mediunidade não nos isenta, com privilégios especiais, com respeito à desencarnação" (0:20:38). E faz para si mesmo uma prece: "que os bons espíritos me livrem de mim mesmo" (0:24:08).
 
-**Sexualidade.** Homossexualidade, bissexualidade e assexualidade "são condições da alma humana" e merecem "o nosso maior respeito". O sexo não pode ser "sentenciado às trevas" quando todas as demais potências humanas foram dadas "para o rendimento no bem" (1:38:16). Ver [[wiki/aprofundamentos/sexualidade-em-emmanuel]].
+**Sexualidade.** Homossexualidade, bissexualidade e assexualidade "são condições da alma humana" e merecem "nosso maior respeito". O sexo não pode ser "sentenciado às trevas" quando todas as demais potências humanas foram dadas "para o rendimento no bem" (1:38:16). Ver [[wiki/aprofundamentos/sexualidade-em-emmanuel]].
 
 **Outros pontos.**
 
@@ -90,7 +90,7 @@ A distinção entre a alma do médium e o Espírito estranho é a mesma que Kard
 
 **Natal e cristianismo.** Chico abre lendo Tito 3:1-2 a pedido de Emmanuel. Afirma que "sem Jesus Cristo em nossas vidas (...) não estaremos muito longe de uma regressão para as selvas" (0:24:01). Diante da automação, lembra que os cristãos venceram "300 anos de martírio"; resta saber se saberão "vencer o nosso próprio excesso de conforto" (0:36:01).
 
-**Reencarnação e ciência.** Hernani Guimarães Andrade menciona as pesquisas de Ian Stevenson. Segundo Chico, Emmanuel e André Luiz pedem que a ciência acrescente "o lado moral da reencarnação", ligando o fenômeno biológico à lei evangélica "a cada um por suas obras" (0:28:49). Sobre a efluviografia Kirlian e o "corpo bioplásmico", Chico afirma que só o perispírito, "o mediador da vida", explica fenômenos orgânicos como o equilíbrio entre adrenalina e acetilcolina. Para ele, a mente diante do cérebro lesado é como o artista diante de "um violino desafinado" (1:03:36). Ver [[wiki/conceitos/perispirito]].
+**Reencarnação e ciência.** Hernani Guimarães Andrade menciona as pesquisas de Ian Stevenson. Segundo Chico, Emmanuel e André Luiz pedem que a ciência acrescente "o lado moral da reencarnação", ligando o fenômeno biológico à lei evangélica "a cada um por suas obras" (0:28:49). Sobre a efluviografia Kirlian e o "corpo bioplásmico", Chico afirma que só o perispírito, "mediador da vida", explica fenômenos orgânicos como o equilíbrio entre adrenalina e acetilcolina. Para ele, a mente diante do cérebro lesado é como o artista diante de "um violino desafinado" (1:03:36). Ver [[wiki/conceitos/perispirito]].
 
 **Juventude.** Chico cita expressamente LE, q. 385: os filhos "são espíritos que vieram de outras condições diferentes das nossas" (1:07:52). Os pais não devem "escravizá-los aos nossos pontos de vista": "diálogo nunca foi pancadaria verbal" (1:12:01). A citação confere com o texto, que fala de "crianças cujos Espíritos vêm de mundos onde contraíram hábitos diferentes dos vossos" e da infância como a fase em que "se lhes pode reformar os caracteres" (LE, q. 385).
 

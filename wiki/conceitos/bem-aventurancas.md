@@ -52,7 +52,7 @@ Lidas à luz do Pentateuco, as bem-aventuranças deixam de ser promessas consola
 - *Os famintos de justiça serão saciados* — na vida futura e na Terra regenerada (ESE, caps. V e IX).
 - *Os perseguidos pela justiça terão o Reino dos céus* — porque "a perseguição é o batismo de toda ideia nova, grande e justa" (ESE, cap. XXVIII, item 51).
 
-### Síntese de Kardec no capítulo XVII
+### Síntese de Kardec no capítulo XV
 
 "Toda a moral de Jesus se resume na caridade e na humildade, isto é, nas duas virtudes contrárias ao egoísmo e ao orgulho. Em todos os seus ensinos, ele aponta essas duas virtudes como sendo as que conduzem à eterna felicidade: *Bem-aventurados*, disse, *os pobres de espírito*, isto é, os humildes, porque deles é o reino dos céus; *bem-aventurados os que têm puro o coração; bem-aventurados os que são brandos e pacíficos; bem-aventurados os que são misericordiosos* (...). Humildade e caridade, eis o que não cessa de recomendar e o de que dá, ele próprio, o exemplo" (ESE, cap. XV, item 3).
 
@@ -60,7 +60,7 @@ Lidas à luz do Pentateuco, as bem-aventuranças deixam de ser promessas consola
 
 ### Eixo moral: humildade + caridade
 
-As oito bem-aventuranças orbitam dois centros. **Humildade** (pobres de espírito, brandos, puros de coração) e **caridade** em sentido amplo (misericordiosos, pacificadores, famintos de justiça), articulados pelas duas bem-aventuranças que descrevem a condição do espírita no mundo atual (aflitos, perseguidos). A leitura de Kardec no cap. XVII do ESE confirma: toda a moral de Jesus se resume nessas duas virtudes contrárias ao orgulho e ao egoísmo.
+As oito bem-aventuranças orbitam dois centros. **Humildade** (pobres de espírito, brandos, puros de coração) e **caridade** em sentido amplo (misericordiosos, pacificadores, famintos de justiça), articulados pelas duas bem-aventuranças que descrevem a condição do espírita no mundo atual (aflitos, perseguidos). A leitura de Kardec no ESE (cap. XV, item 3) confirma: toda a moral de Jesus se resume nessas duas virtudes contrárias ao orgulho e ao egoísmo.
 
 ### Progressão lógica
 
@@ -68,7 +68,7 @@ Há uma escada implícita. Quem se reconhece pobre de espírito (1) aceita as af
 
 ### Relação com a Terra regenerada
 
-Duas bem-aventuranças (brandos e famintos de justiça) têm dimensão explicitamente profética: descrevem também o estado futuro da humanidade, quando a Terra se tornar mundo regenerador. Esse horizonte é desenvolvido em *A Gênese*, cap. XVIII ("Os tempos chegados"). Quem vive hoje as bem-aventuranças antecipa, na escala pessoal, a civilização por vir.
+Duas bem-aventuranças (brandos e famintos de justiça) têm dimensão explicitamente profética: descrevem também o estado futuro da humanidade, quando a Terra se tornar mundo regenerador. Esse horizonte é desenvolvido em *A Gênese*, cap. XVIII ("São chegados os tempos"). Quem vive hoje as bem-aventuranças antecipa, na escala pessoal, a civilização por vir.
 
 ### Fora do "Sermão da Planície"
 
@@ -94,5 +94,5 @@ No plano pessoal, cada bem-aventurança é um espelho: serve para exame diário.
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. V ("Bem-aventurados os aflitos"), cap. VII ("Bem-aventurados os pobres de espírito"), cap. VIII ("Bem-aventurados os que têm puro o coração"), cap. IX ("Bem-aventurados os que são brandos e pacíficos"), cap. X ("Bem-aventurados os que são misericordiosos"), cap. XVII ("Sede perfeitos"), cap. XXVIII (Oração dos Espíritas, itens 51–52).
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. V ("Bem-aventurados os aflitos"), cap. VII ("Bem-aventurados os pobres de espírito"), cap. VIII ("Bem-aventurados os que têm coração puro"), cap. IX ("Bem-aventurados os que são brandos e pacíficos"), cap. X ("Bem-aventurados os que são misericordiosos"), cap. XVII ("Sede perfeitos"), cap. XXVIII (Oração dos Espíritas, itens 51–52).
 - *Novo Testamento*. S. Mateus 5:3–12; S. Lucas 6:20–26.

@@ -16,37 +16,37 @@ Transmissão de **fluidos benéficos** do passista (e, indiretamente, do Espíri
 
 A base doutrinária está em três lugares principais.
 
-**LM, 2ª parte, cap. XIV — Os médiuns curadores.** Kardec define o médium curador como aquele que "tem o dom de curar pelo simples toque, pelo olhar, pelo gesto, sem o concurso de medicamento algum" (LM, cap. XIV, item 175). A faculdade não é exclusiva nem rara: deriva do magnetismo natural, mas é "duplicada de uma faculdade mediúnica devida à influência dos Espíritos". Não há dom mágico — há transmissão fluídica regida por leis.
+**LM, 2ª parte, cap. XIV — Os médiuns curadores.** Kardec define o médium curador como aquele que "curar pelo simples toque, pelo olhar, mesmo por um gesto, sem o concurso de qualquer medicação" (LM, cap. XIV, item 175). A faculdade de curar pela influência fluídica "é muito comum" e "pode desenvolver-se por meio do exercício" (Gênese, cap. XIV, item 34): deriva do magnetismo natural, mas recebe o concurso dos Espíritos: a força magnética "é aumentada pela ação dos Espíritos que ele chama em seu auxílio" (LM, cap. XIV, item 176). Não há dom mágico — há transmissão fluídica regida por leis.
 
-A condição operatória é dupla: **vontade firme** do passista de fazer o bem, e **fé sincera**. "Fora desses casos, eles não passam de magnetizadores." A intenção é parte da técnica.
+A condição operatória é dupla: **vontade firme** do passista de fazer o bem, e **fé sincera**. A intenção é parte da técnica.
 
 **Gênese, cap. XIV — Os fluidos.** Kardec sistematiza o fundamento físico: o universo é constituído de uma matéria-mãe (fluido cósmico universal) que se modifica em fluidos espirituais, vitais e magnéticos. Os Espíritos, encarnados ou não, atuam sobre essa matéria pelo pensamento e pela vontade — os fluidos espirituais [...] tomam a impressão de seu pensamento (Gênese, cap. XIV, item 14). O passe é, no idioma da Gênese, **emissão fluídica modulada pela qualidade moral do emissor**.
 
-**ESE, cap. XXVIII — Coletânea de preces.** Inclui prece para a saúde dos doentes ("O homem foi colocado pela natureza em condições próprias para a conservação do corpo") e remete o tratamento dos enfermos à articulação entre prece, fé e auxílio espiritual.
+**ESE, cap. XXVIII — Coletânea de preces.** Inclui prece pelos doentes, cujo prefácio lembra que "as doenças fazem parte das provas e das vicissitudes da vida terrena" (item 77), e remete o tratamento dos enfermos à articulação entre prece, fé e auxílio espiritual.
 
-A síntese de Kardec: o passe não é técnica externa que se aplica ao paciente; é **prolongamento da disposição moral do passista**, mediada pelos fluidos. Por isso a regra de Kardec sobre o caráter do médium curador (LM, cap. XX) — sem boa moral, a transmissão se degrada.
+Kardec não emprega a palavra "passe" no sentido que o movimento espírita brasileiro lhe deu. Em síntese do estudante, a partir dessas passagens: o passe não é técnica externa que se aplica ao paciente; é **prolongamento da disposição moral do passista**, mediada pelos fluidos. Por isso a regra de Kardec sobre o caráter do médium curador (LM, cap. XX) — sem boa moral, a transmissão se degrada.
 
 ## Paralelo bíblico
 
 A imposição de mãos é prática regular nos Evangelhos e nos Atos:
 
-- Jesus toca os doentes para curá-los (Mc 6:5; Mt 8:3; Lc 4:40 — "punha as mãos sobre cada um deles e os curava");
+- Jesus toca os doentes para curá-los (Mc 6:5; Mt 8:3; Lc 4:40 — punha "as mãos sobre cada um deles, os curava");
 - Ananias impõe as mãos sobre Saulo cego em Damasco e ele recobra a vista (At 9:17);
 - Paulo, em Malta, impõe as mãos sobre o pai de Públio e o cura (At 28:8);
 - A imposição de mãos faz parte da consagração de obreiros (At 6:6; 13:3).
 
-A continuidade entre o gesto evangélico-apostólico e o passe espírita é explícita em Kardec — a diferença está apenas no enquadramento doutrinário: a Igreja institucionalizou o gesto como sacramento; o Espiritismo o devolveu à condição de **lei natural dos fluidos** acessível a qualquer pessoa de boa vontade e moralidade. Ver [[wiki/divergencias/sinais-de-marcos-16]] sobre a leitura de Kardec dos sinais prometidos aos crentes.
+Kardec explica as curas de Jesus pela ação dos fluidos (Gênese, cap. XV, itens 1–2 e 10–11) e estende aos médiuns curadores a regra da gratuidade dada aos apóstolos (ESE, cap. XXVI, itens 1–2 e 10). A aproximação com o passe é leitura do estudante: o Espiritismo entende o gesto como **lei natural dos fluidos** acessível a qualquer pessoa de boa vontade e moralidade. Ver [[wiki/divergencias/sinais-de-marcos-16]] sobre a leitura de Kardec dos sinais prometidos aos crentes.
 
 ## Modalidades em *Os Mensageiros*
 
 A obra descreve, no Posto de Socorro Campo da Paz (caps. 16-32), uma **arquitetura tripla** de auxílio fluídico, distribuída conforme a capacidade de recepção do paciente. Aniceto explica a André no cap. 25:
 
-> "Reparem que, nestes pavilhões, temos mil e novecentos e oitenta abrigados que dormem. Todos recebem diariamente alimento e medicação comuns, mas só quatrocentos são atendidos com alimento e medicação especializados, por se mostrarem mais suscetíveis de justa melhora. Desses quatrocentos, apenas dois terços se revelaram aptos à recepção de **passes magnéticos**. Muitos não podem receber, por enquanto, a **água efluviada**. Poucos foram contemplados com o **sopro curativo** e somente dois se levantaram, ainda assim, profundamente perturbados." (*Os Mensageiros*, cap. 25)
+> "Reparem que, nestes pavilhões, temos mil e novecentos e oitenta abrigados que dormem. Todos recebem diariamente alimento e medicação comuns, mas só quatrocentos são atendidos com alimento e medicação especializados, por se mostrarem mais suscetíveis de justa melhora. Desses quatrocentos, apenas dois terços se revelaram aptos à recepção de passes magnéticos. Muitos não podem receber, por enquanto, a água fluidificada. Poucos foram contemplados com o sopro curativo e somente dois se levantaram, ainda assim, profundamente perturbados." (*Os Mensageiros*, cap. 25)
 
 A escala revela três tópicos:
 
 1. **Não há automatismo** — o recurso aplicado é função do paciente, não da boa vontade do agente. O ato fluídico é regido por leis de afinidade e capacidade.
-2. **Há gradação fluídica** — passe, água fluidificada e sopro curativo formam série crescente em densidade/diretividade. Cap. 19 dedica-se especificamente ao sopro curativo (a boca do passista funciona como aparelho de transmissão direta, exigindo "estômago são, boca habituada ao bem, mente reta").
+2. **Há gradação fluídica** — passe, água fluidificada e sopro curativo formam série crescente em densidade/diretividade. Cap. 19 dedica-se especificamente ao sopro curativo (a boca do passista funciona como aparelho de transmissão direta, exigindo estômago são, boca habituada ao bem, mente reta).
 3. **A maioria absoluta dos pacientes não recebe nada além do "alimento e medicação comuns"** — o passe seletivo é exceção, não regra. Articula-se com o ESE cap. V (Bem-aventurados os aflitos): a dor segue a economia da Providência, não a vontade do passista.
 
 A formulação operacional vem na sequência (cap. 25), na voz de Aniceto:
@@ -63,7 +63,7 @@ NDM dedica capítulo inteiro ao serviço de passes, dirigido pelo Espírito Conr
 
 **A condição decisiva da eficácia é a fé do receptor**, formulada como "tensão favorável":
 
-> "É imprescindível que o candidato apresente uma certa 'tensão favorável'. Essa tensão decorre da fé. Certo, não nos reportamos ao fanatismo religioso ou à cegueira da ignorância, mas sim à atitude de segurança íntima, com reverência e submissão, diante das Leis Divinas. (...) Em fotografia precisamos da chapa impressionável para deter a imagem, tanto quanto em eletricidade carecemos do fio sensível para a transmissão da luz." (cap. 17)
+> "É imprescindível que o candidato apresente uma certa 'tensão favorável'. Essa tensão decorre da fé. Certo, não nos reportamos ao fanatismo religioso ou à cegueira da ignorância, mas sim à atitude de segurança íntima, com reverência e submissão, diante das Leis Divinas." — e, antes, "Em fotografia precisamos da chapa impressionável para deter a imagem, tanto quanto em eletricidade carecemos do fio sensível para a transmissão da luz." (cap. 17)
 
 Pacientes "impermeáveis" — descrentes, escarnecedores, "duros de coração" — não recebem o efluxo magnético: "o escárnio e a dureza de coração podem ser comparados a espessas camadas de gelo sobre o templo da alma" (cap. 17).
 
@@ -84,7 +84,7 @@ Sintetizando Kardec, Gênese e a fenomenologia descrita por André Luiz:
 - **Saúde do passista** — fluidos densos ou viciados (excesso, doença ativa, estado emocional turvo) contaminam a transmissão. Cap. 19 detalha para o sopro: estômago são, boca habituada ao bem, mente reta.
 - **Boa intenção** — sem desejo sincero de servir, o gesto é mecânico e a transmissão fica reduzida ao magnetismo animal puro. Não há "passe técnico" sem disposição moral.
 - **Sintonia do paciente** — a recepção depende da capacidade vibratória; o passe não força transformações que o paciente não comporte. Por isso, na narrativa do Posto, "muitos não podem receber, por enquanto".
-- **Prece como envoltório** — a prece (do passista, dos auxiliares, do paciente) "constitui o mais poderoso influxo magnético que conhecemos" (Aniceto, cap. 25). O passe sem prece tende ao magnetismo; com prece, ao Espiritismo.
+- **Prece como envoltório** — a prece (do passista, dos auxiliares, do paciente) constitui "o mais poderoso influxo magnético que conhecemos" (Aniceto, cap. 25). O passe sem prece tende ao magnetismo; com prece, ao Espiritismo.
 - **Ambiente fluídico do local** — casa espírita ordenada, prece coletiva, ausência de murmuração. A reunião evangélica que precede o passe não é decoração — é parte da preparação fluídica do espaço.
 
 ## Disciplina do passe em *Conduta Espírita* (André Luiz / Waldo Vieira, 1960)

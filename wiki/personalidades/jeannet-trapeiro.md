@@ -28,9 +28,9 @@ A função doutrinária é tripla:
 
 1. **Caso-modelo da fenomenologia das manifestações físicas espontâneas.** Espírito perturbador + médium auxiliar inconsciente + transporte/criação de matéria pelo perispírito. Material direto para [[wiki/obras/livro-dos-mediuns]] cap. V.
 
-2. **Identificação do médium auxiliar como pessoa da casa.** Na evocação, Jeannet revela que sua "instrumento" foi *"uma criada, coitada! Ela era a mais apavorada"*. Princípio doutrinário fixado: as manifestações físicas espontâneas requerem médium fisicamente presente, mesmo inconsciente — a "natureza elétrica" da pessoa, *"adicionada à minha [do Espírito], menos material"*, permite o transporte de matéria.
+2. **Identificação do médium auxiliar como pessoa da casa.** Na evocação, Jeannet revela que sua "instrumento" foi *"uma criada [...], coitada! Ela era a mais apavorada"*. Princípio doutrinário fixado: as manifestações físicas espontâneas requerem médium fisicamente presente, mesmo inconsciente — a "natureza elétrica" da pessoa, *"adicionada à minha [do Espírito], menos material"*, permite o transporte de matéria.
 
-3. **Caso de redenção pela prece evocatória.** Após a sessão, Kardec encerra a evocação com o procedimento padrão: *"Pois bem! Nós oraremos por ti."* Jeannet — antes apresentado pelas notícias como Espírito malévolo — confessa estar *"errante e sem ajuda"* e agradece: *"Antes prazer, porque sois boa gente, alegres, embora um pouco austeros. [...] Vós me ouvistes e estou contente"*. Modelo da abordagem doutrinária aos Espíritos perturbadores: identificação, instrução, prece, não-exorcismo.
+3. **Espírito que pede prece.** Kardec promete ao fim da evocação: *"Pois bem! Nós oraremos por ti."* Jeannet diz andar errante e sem ajuda, porque *"ninguém ora por mim"*, e agradece: *"Antes prazer, porque sois boa gente, alegres, embora um pouco austeros. [...] Vós me ouvistes e estou contente"*. Modelo da abordagem doutrinária aos Espíritos perturbadores: identificação, instrução, prece, não-exorcismo.
 
 ## Citações relevantes
 
@@ -77,7 +77,7 @@ Despedida:
 
 ## Observação metodológica
 
-Kardec nota que algumas respostas de Jeannet ultrapassam o alcance de um Espírito de classe popular. Interrogado, Jeannet confessa: *"Eu tinha um orientador. — Quem é este orientador? — O vosso bom rei Luís"* — referência a [[wiki/personalidades/sao-luis|São Luís]]. A particularidade observada é que **a influência do orientador se faz sentir até na escrita**: as respostas onde São Luís intervém têm letra *"mais regular e corrente"*; as do próprio Jeannet são *"angulosas, grossas, irregulares, por vezes pouco legíveis"*. Caso de **dois Espíritos cooperando** num único médium — Jeannet expressa-se em si mesmo, São Luís complementa quando o teor doutrinário ultrapassa o alcance do comunicante principal.
+Kardec nota que algumas respostas de Jeannet ultrapassam o alcance de um Espírito de classe popular. Interrogado, Jeannet confessa: *"Eu tinha um orientador. — Quem é este orientador? — O vosso bom rei Luís"* — referência a [[wiki/personalidades/sao-luis|São Luís]]. A particularidade observada é que **a influência do orientador se faz sentir até na escrita**: as respostas onde São Luís intervém têm letra *"mais regular e corrente"*; as do próprio Jeannet são angulosas, grossas, irregulares, por vezes pouco legíveis. Caso de **dois Espíritos cooperando** num único médium — Jeannet expressa-se em si mesmo, São Luís complementa quando o teor doutrinário ultrapassa o alcance do comunicante principal.
 
 ## Obras associadas
 

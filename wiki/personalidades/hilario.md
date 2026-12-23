@@ -10,27 +10,27 @@ status: ativo
 
 ## Identificação
 
-Espírito jovem, **companheiro de aprendizado de André Luiz** em três volumes da série psicografada por Chico Xavier: *Libertação* (1949), *Entre a Terra e o Céu* (1954) e *Nos Domínios da Mediunidade* (1955). Não tem identidade terrena revelada — sua função é literária e pedagógica: encarna a curiosidade do estudante, dispara as perguntas que o leitor faria e permite ao orientador (Gúbio em *Libertação*; Clarêncio em *Entre a Terra e o Céu*; Áulus em *Nos Domínios*) explicar.
+Espírito **companheiro de aprendizado de André Luiz** em três volumes da série psicografada por Chico Xavier: *Entre a Terra e o Céu* (1954), *Nos Domínios da Mediunidade* (1955) e *Ação e Reação* (1957). Foi "igualmente médico no mundo" (*Entre a Terra e o Céu*), sem outro dado de identidade terrena. Sua função é literária e pedagógica: encarna a curiosidade do estudante, dispara as perguntas que o leitor faria e permite ao orientador (Clarêncio em *Entre a Terra e o Céu*; Áulus em *Nos Domínios*; Druso em *Ação e Reação*) explicar.
 
-Áulus o trata em NDM como aprendiz "de temperamento juvenil"; Clarêncio em ETeC já o descrevia como "contraponto questionador". Sua espontaneidade interrompe a narração com indagações repetidas — "*Por quê?*", "*Mas como compreender…?*" — típicas do leitor não iniciado.
+André Luiz menciona as perguntas que lhe "caracterizavam o temperamento juvenil" (*Nos Domínios da Mediunidade*). Sua espontaneidade interrompe a narração com indagações repetidas — "*Por quê?*", "*Mas como compreender…?*" — típicas do leitor não iniciado.
 
 ## Papel
 
 ### Como dispositivo narrativo
 
-Hilário sustenta o **diálogo socrático** que estrutura a série didática de André Luiz. Sem ele, os romances seriam exposição doutrinária pura; com ele, a doutrina aparece em resposta a uma dúvida concreta. Diferente de André Luiz — médico desencarnado, narrador maduro — Hilário não tem expertise técnica e por isso pode perguntar o óbvio.
-
-### Em *Libertação* (1949)
-
-Aparece como discípulo de Gúbio na missão a regiões inferiores. Já estabelece o padrão: pergunta sem cerimônia, recebe a lição, registra para o leitor.
+Hilário sustenta o **diálogo socrático** que estrutura a série didática de André Luiz. Sem ele, os romances seriam exposição doutrinária pura; com ele, a doutrina aparece em resposta a uma dúvida concreta. Médico no mundo, como André Luiz, é ainda assim quem mais pergunta.
 
 ### Em *Entre a Terra e o Céu* (1954)
 
-Acompanha André Luiz e Clarêncio na missão de desobsessão à família de Amaro. Função: "contraponto questionador" — sustenta a inquirição quando André Luiz, mais experiente, hesitaria.
+Acompanha André Luiz e Clarêncio na missão de desobsessão à família de Amaro. Sustenta boa parte das perguntas ao Ministro.
 
 ### Em *Nos Domínios da Mediunidade* (1955)
 
 Faz dupla com André Luiz no curso de mediunidade ministrado por Áulus. Suas perguntas conduzem a tipologia — "o amigo permanece frequentemente aqui?", "será suficiente o concurso verbalista?", "podemos concluir, então, que…?". O Assistente confirma: "Hilário, que nunca sopitava a própria espontaneidade, começou, como de hábito, a inquirição".
+
+### Em *Ação e Reação* (1957)
+
+Visita com André Luiz a Mansão Paz, dirigida por Druso, e acompanha os casos de reajuste ali atendidos.
 
 ## Citações relevantes
 
@@ -40,9 +40,9 @@ Faz dupla com André Luiz no curso de mediunidade ministrado por Áulus. Suas pe
 
 ## Obras associadas
 
-- [[wiki/obras/libertacao]] — primeiro volume em que aparece como aprendiz
 - [[wiki/obras/entre-a-terra-e-o-ceu]] — companheiro de André Luiz na missão de desobsessão
 - [[wiki/obras/nos-dominios-da-mediunidade]] — interlocutor central no curso técnico de mediunidade
+- [[wiki/obras/acao-e-reacao]] — companheiro de André Luiz na Mansão Paz
 
 ## Páginas relacionadas
 
@@ -50,6 +50,6 @@ Faz dupla com André Luiz no curso de mediunidade ministrado por Áulus. Suas pe
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (André Luiz). *Libertação*. Rio de Janeiro: FEB, 1949.
+- XAVIER, Francisco Cândido (André Luiz). *Ação e Reação*. Rio de Janeiro: FEB, 1957.
 - XAVIER, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. Rio de Janeiro: FEB, 1954.
 - XAVIER, Francisco Cândido (André Luiz). *Nos Domínios da Mediunidade*. Rio de Janeiro: FEB, 1955. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]].

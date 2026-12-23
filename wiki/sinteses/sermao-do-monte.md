@@ -16,9 +16,9 @@ Onde está, na wiki, o discurso programático de Jesus em Mt 5–7 — e como el
 
 ## O texto e seu enquadramento
 
-O **Sermão do Monte** é o primeiro grande discurso de Jesus em S. Mateus — três capítulos (Mt 5–7) proferidos "vendo Jesus a multidão, subiu a um monte; e, sentando-se, aproximaram-se dele os seus discípulos" (Mt 5:1). S. Lucas preserva versão paralela mais curta, conhecida como **Sermão da Planície** (S. Lucas, 6:17–49), com quatro bem-aventuranças e quatro "ais" simétricos.
+O **Sermão do Monte** é o primeiro grande discurso de Jesus em S. Mateus — três capítulos (Mt 5–7) proferidos "vendo a multidão, subiu a um monte, e, assentando-se, aproximaram-se dele os seus discípulos" (Mt 5:1). S. Lucas preserva versão paralela mais curta, conhecida como **Sermão da Planície** (S. Lucas, 6:17–49), com quatro bem-aventuranças e quatro "ais" simétricos.
 
-Funciona como **carta-magna moral do Reino**: Jesus não traz uma religião nova, mas a leitura interior da Lei de Moisés ("não vim destruir a Lei, mas cumpri-la" — Mt 5:17). É o discurso de inauguração do ministério público, o "manifesto" da nova humanidade que ele vem inaugurar.
+Funciona como **carta-magna moral do Reino**: Jesus não traz uma religião nova, mas a leitura interior da Lei de Moisés ("não vim destruir a Lei [...] mas cumpri"-la — Mt 5:17). É o discurso de inauguração do ministério público, o "manifesto" da nova humanidade que ele vem inaugurar.
 
 Kardec não trata o Sermão do Monte como bloco unitário: distribui suas partes pelos capítulos do ESE conforme o tema doutrinário de cada perícope. Isso é deliberado — o método do Codificador é **temático**, não exegético. Mas a costura inversa (recompor o Sermão a partir dos capítulos dispersos) revela a coerência do discurso original e ajuda a preparar palestras que tomem o texto evangélico inteiro como ponto de partida.
 
@@ -34,26 +34,26 @@ Kardec não trata o Sermão do Monte como bloco unitário: distribui suas partes
 | 5:3–12 | **Bem-aventuranças** | Oito máximas e suas promessas | **V** (aflitos, famintos, perseguidos), **VII** (pobres de espírito), **VIII** (puros de coração), **IX** (brandos e pacíficos), **X** (misericordiosos) |
 | 5:13–16 | **Sal da terra, luz do mundo** | Vocação testemunhal dos discípulos | **XXIV** ("Não ponhais a candeia debaixo do alqueire") |
 | 5:17–20 | **Não vim destruir a Lei** | Continuidade com Moisés e os profetas | **I** ("Não vim destruir a Lei") |
-| 5:21–26 | Antítese 1 — não matarás | Da letra ao motivo; reconciliação antes do altar | **XII** ("Amai os vossos inimigos") |
-| 5:27–32 | Antíteses 2–3 — adultério, divórcio | Pureza interior; indissolubilidade do que Deus uniu | **VIII** (pureza de coração); **XXII** ("Não separareis o que Deus juntou") |
-| 5:33–37 | Antítese 4 — juramentos | Sim seja sim, não seja não | **XXVII** (veracidade na prece e na palavra; cf. **XVII** sobre perfeição) |
+| 5:21–26 | Antítese 1 — não matarás | Da letra ao motivo; reconciliação antes do altar | **IX**, item 3 (injúrias e violências); **X**, itens 5 e 7 (reconciliação com o adversário e antes do altar) |
+| 5:27–32 | Antíteses 2–3 — adultério, divórcio | Pureza interior; indissolubilidade do que Deus uniu | **VIII**, item 5 (adultério no coração); sobre o divórcio, **XXII** comenta a passagem paralela de Mt 19 |
+| 5:33–37 | Antítese 4 — juramentos | Sim seja sim, não seja não | — (não transcrita no ESE) |
 | 5:38–42 | Antítese 5 — lei de talião | "Olho por olho" abolido pela não-resistência | **XII** ("Amai os vossos inimigos") |
 | 5:43–48 | Antítese 6 — amor aos inimigos | Perfeição do Pai celeste como medida | **XII** (amor aos inimigos); **XVII** ("Sede perfeitos") |
 | 6:1–4 | Esmola em segredo | Prática moral sem ostentação | **XIII** ("Não saiba a vossa mão esquerda o que dê a vossa mão direita") |
 | 6:5–8 | Prece em segredo | Crítica da prece ostentatória | **XXVII** ("Pedi e obtereis") |
 | 6:9–15 | **Pai-Nosso** | Oração-modelo do Senhor | **XXVIII** (Coletânea de preces espíritas — comentário do Pai-Nosso em sete itens) |
-| 6:16–18 | Jejum em segredo | Mesmo princípio: do exterior ao interior | **XIII** |
+| 6:16–18 | Jejum em segredo | Mesmo princípio: do exterior ao interior | — (não transcrita no ESE; tema afim ao **XIII**) |
 | 6:19–24 | Tesouros no céu, Deus ou Mamon | Desapego dos bens; um senhor só | **XVI** ("Não se pode servir a Deus e a Mamon") |
 | 6:25–34 | Ansiedade e Providência | "Buscai primeiro o Reino" | **XXV** ("Buscai e achareis"); cf. **XVI** |
 | 7:1–5 | Não julgueis | Trave no próprio olho, cisco no do outro | **X** (misericórdia); cf. [[wiki/conceitos/nao-julgar]] |
-| 7:6 | Pérolas aos porcos | Discernimento na difusão da verdade | **XXIV** (responsabilidade de quem ensina) |
+| 7:6 | Pérolas aos porcos | Discernimento na difusão da verdade | — (não transcrita no ESE; tema afim ao **XXIV**) |
 | 7:7–11 | Pedi, buscai, batei | Eficácia e disposição da prece | **XXV** ("Buscai e achareis"); **XXVII** ("Pedi e obtereis") |
-| 7:12 | **Regra de ouro** | "Tudo o que quereis que os homens vos façam, fazei-o vós também a eles" | **XI** ("Amar o próximo como a si mesmo") |
+| 7:12 | **Regra de ouro** | "tudo o que vós quereis que os homens vos façam, fazei-lho também vós" | **XI** ("Amar o próximo como a si mesmo") |
 | 7:13–14 | Porta estreita | Os dois caminhos | **XVIII** ("Muitos os chamados, poucos os escolhidos") |
 | 7:15–20 | Frutos | Pelos frutos se conhece a árvore | **XXI** ("Haverá falsos cristos e falsos profetas") |
-| 7:21–23 | "Senhor, Senhor" não basta | Prática acima da declaração | **XVII** ("Sede perfeitos"); **XVIII** (dois filhos, festim de bodas) |
+| 7:21–23 | "Senhor, Senhor" não basta | Prática acima da declaração | **XVIII**, itens 6–9 ("Nem todos os que dizem: Senhor! Senhor! entrarão no reino dos céus") |
 | 7:24–27 | **Casa sobre a rocha** | Ouvir e praticar vs. ouvir e não praticar | **XVIII**; ver [[wiki/conceitos/parabola-da-casa-sobre-a-rocha]] |
-| 7:28–29 | Reação da multidão | "Ele os ensinava como tendo autoridade" | (enquadramento) |
+| 7:28–29 | Reação da multidão | "os ensinava como tendo autoridade" | (enquadramento) |
 
 ---
 
@@ -69,13 +69,13 @@ Centro doutrinário na wiki: [[wiki/conceitos/bem-aventurancas]] + [[wiki/concei
 
 ### 2. A Lei interiorizada (Mt 5:17–48)
 
-Jesus reafirma o Pentateuco e em seguida o **aprofunda** por seis antíteses no formato "ouvistes que foi dito... eu, porém, vos digo". Cada uma desloca o critério do ato para o motivo: não basta não matar — não odiar; não basta não adulterar — não desejar; não basta amar amigos — amar inimigos. O fecho é programático: "Sede vós perfeitos como vosso Pai celeste é perfeito" (Mt 5:48), título do cap. XVII do ESE.
+Jesus reafirma o Pentateuco e em seguida o **aprofunda** por seis antíteses no formato "ouvistes que foi dito... eu, porém, vos digo". Cada uma desloca o critério do ato para o motivo: não basta não matar — não odiar; não basta não adulterar — não desejar; não basta amar amigos — amar inimigos. O fecho é programático: "Sede vós pois perfeitos, como é perfeito o vosso Pai que está nos céus" (Mt 5:48), título do cap. XVII do ESE.
 
 Centro doutrinário na wiki: [[wiki/conceitos/perfeicao-moral]] + [[wiki/conceitos/homem-de-bem]] + [[wiki/conceitos/caridade]].
 
 ### 3. A prática moral em segredo (Mt 6:1–18)
 
-Triplo díptico de **religiosidade interior**: esmola, prece e jejum praticados sem testemunhas humanas. No centro do bloco, o **Pai-Nosso** como oração-modelo. Princípio único: "vosso Pai, que vê o que está oculto, vos dará a recompensa" (Mt 6:4,6,18) — o reconhecimento humano dispensa o divino.
+Triplo díptico de **religiosidade interior**: esmola, prece e jejum praticados sem testemunhas humanas. No centro do bloco, o **Pai-Nosso** como oração-modelo. Princípio único: "vosso Pai, que vê o que se passa em secreto, vos dará a recompensa" (Mt 6:4,6,18) — quem busca o reconhecimento humano já recebeu a sua recompensa.
 
 Centro doutrinário na wiki: leitura espírita do Pai-Nosso em [[wiki/obras/evangelho-segundo-o-espiritismo]] cap. XXVIII (sete itens); [[wiki/conceitos/humildade]].
 
@@ -95,12 +95,12 @@ Centro doutrinário na wiki: [[wiki/conceitos/nao-julgar]] + [[wiki/conceitos/pa
 
 ## Síntese — humildade e caridade como eixos
 
-Kardec resume toda a moral de Jesus em duas virtudes: **humildade e caridade** (ESE, cap. XVII, item 3). O Sermão do Monte é a primeira e mais densa demonstração disso:
+Kardec resume toda a moral de Jesus em duas virtudes: **humildade e caridade** (ESE, cap. XV, item 3). O Sermão do Monte é a primeira e mais densa demonstração disso:
 
 - **Humildade** estrutura a abertura (pobres de espírito, brandos, puros de coração), a prática em segredo (esmola, prece e jejum sem ostentação) e o fecho (quem diz "Senhor, Senhor" sem praticar é insensato).
 - **Caridade** estrutura a Lei interiorizada (amor aos inimigos), o desapego (Mamon vs. Deus), o não julgar e a regra de ouro.
 
-Essas duas virtudes são contrárias aos dois vícios-mãe do egoísmo e do orgulho ([[wiki/conceitos/orgulho]]). O Sermão é, em outra leitura, o **antídoto pedagógico** do orgulho e do egoísmo, ministrado em três capítulos. Daí Kardec ter erigido a primeira bem-aventurança ("Bem-aventurados os pobres de espírito") como porta de entrada da moral espírita: a humildade é a condição de tudo o mais.
+Essas duas virtudes são contrárias aos dois vícios-mãe do egoísmo e do orgulho ([[wiki/conceitos/orgulho]]). O Sermão é, em outra leitura, o **antídoto pedagógico** do orgulho e do egoísmo, ministrado em três capítulos. A humildade, tema da primeira bem-aventurança (ESE, cap. VII), aparece assim como condição de tudo o mais.
 
 ---
 
@@ -112,7 +112,7 @@ Três eixos atravessam o Sermão e o conectam aos pilares da codificação:
 
 2. **Interioridade como critério.** O Sermão desloca, ponto a ponto, o critério moral da **ação** para a **intenção**. Pureza não é ritual; prece não é fórmula; jejum não é demonstração; caridade não é esmola pública; obediência não é discurso. A lei moral espírita ("[[wiki/aprofundamentos/fora-da-caridade-nao-ha-salvacao|fora da caridade não há salvação]]") só faz sentido nessa moldura — a caridade que salva é a do coração, não a do gesto.
 
-3. **Prática como prova.** O Sermão fecha em duas imagens: a árvore pelos frutos (Mt 7:16–20) e a casa sobre a rocha (Mt 7:24–27). Ambas dizem o mesmo: a fé sem obras é morta (cf. [[wiki/conceitos/parabola-da-figueira-seca]], cap. XIX do ESE). É a leitura espírita da máxima: "Os bons espíritas se reconhecem pela transformação moral e pelos esforços que envidam para domar suas más inclinações" (ESE, cap. XVII, item 4).
+3. **Prática como prova.** O Sermão fecha em duas imagens: a árvore pelos frutos (Mt 7:16–20) e a casa sobre a rocha (Mt 7:24–27). Ambas dizem o mesmo: a fé sem obras é morta (cf. [[wiki/conceitos/parabola-da-figueira-seca]], cap. XIX do ESE). É a leitura espírita da máxima: "Reconhece-se o verdadeiro espírita pela sua transformação moral e pelos esforços que emprega para domar suas inclinações más" (ESE, cap. XVII, item 4).
 
 ---
 

@@ -34,7 +34,7 @@ Kardec demonstra a contradição lógica: se todas as almas fossem tiradas de um
 
 O panteísmo propriamente dito vai além da absorção: identifica Deus com o conjunto de todos os seres. "Deus é ao mesmo tempo espírito e matéria; todos os seres, todos os corpos da natureza compõem a divindade da qual são as moléculas e os elementos constitutivos" (C&I, 1ª parte, cap. I, item 7).
 
-Kardec levanta objeções incisivas: como um todo perfeito pode ser formado de partes tão imperfeitas? Se Deus progride porque suas partes progridem, era imperfeito na origem — e como um ser imperfeito teria concebido leis tão harmoniosas? (C&I, 1ª parte, cap. I, item 8). Do ponto de vista moral, se cada alma é parte integrante da divindade e não é dominada por poder superior, "ela não incorre em nenhuma responsabilidade por seus atos bons ou maus; ela não tem nenhum interesse em fazer o bem e pode fazer o mal impunemente" (C&I, 1ª parte, cap. I, item 9).
+Kardec levanta objeções incisivas: como um todo perfeito pode ser formado de partes tão imperfeitas? Se Deus progride porque suas partes progridem, era imperfeito na origem — e como um ser imperfeito teria concebido leis tão harmoniosas? (C&I, 1ª parte, cap. I, item 8). Do ponto de vista moral, se cada alma é parte integrante da divindade e não é dominada por poder superior, "ela não incorre, por conseguinte, em nenhuma responsabilidade por seus atos bons ou maus; ela não tem nenhum interesse em fazer o bem e pode fazer o mal impunemente" (C&I, 1ª parte, cap. I, item 9).
 
 ### As três alternativas e a conclusão lógica
 
@@ -59,4 +59,4 @@ A estrutura argumentativa do capítulo (niilismo → absorção → panteísmo �
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. I. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. I. Trad. Maria Leonor Loureiro. IPEAK.

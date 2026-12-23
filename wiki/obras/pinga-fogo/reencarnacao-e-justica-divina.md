@@ -57,7 +57,7 @@ Chico pede ao pastor que pense nas crianças e não nos adultos. Cita casos de s
 
 ![Pinga-Fogo I, 0:57:13](https://www.youtube.com/watch?v=v5waIS1qedA&t=3433s)
 
-Chico sustenta que o sofrimento das crianças é "incompatível com a misericórdia de Deus" e que "Deus não quer a dor" (0:57:02). Se a dor vem das nossas escolhas, o renascimento com a consequência é ato de justiça, não de castigo, e a alma pede o corpo para reparar. Termina convidando o pastor, a quem reverencia, a pensar o problema em conjunto.
+Chico sustenta que o sofrimento das crianças é incompatível "com a misericórdia de Deus" e que "Deus não quer a dor" (0:57:02). Se a dor vem das nossas escolhas, o renascimento com a consequência é ato de justiça, não de castigo, e a alma pede o corpo para reparar. Termina convidando o pastor, a quem reverencia, a pensar o problema em conjunto.
 
 **Nas obras de Chico Xavier.** André Luiz classifica essas enfermidades como "doenças secundárias, porquanto a etiologia que lhes é própria reside na estrutura complexa da própria alma" (André Luiz / Chico Xavier, *Evolução em Dois Mundos*, 2ª parte, cap. 17).
 
@@ -115,7 +115,7 @@ Chico explica as mortes coletivas como resgate de culpas contraídas em grupo, �
 
 ### O banco da providência divina
 
-**Pergunta** (Freitas Nobre, *Pinga-Fogo II*, 2:26:49): como os mentores interpretam "o que Deus uniu o homem não separe", e o divórcio?
+**Pergunta** (Freitas Nobre, *Pinga-Fogo II*, 2:26:49): como os mentores interpretam o texto evangélico de que "não deve o homem separar o que Deus uniu", diante do divórcio?
 
 > [!quote] Chico Xavier, *Pinga-Fogo II*, 2:37:43
 > "Muito bem, mas os nossos bancos fornecem moratórias, fornecem reformas. Será que o banco da providência divina está em penúria tal que não nos possa dar tempo para depois resgatarmos as nossas dívidas com determinados companheiros ou companheiras, para que nós não venhamos a cair muitas vezes em delinquência, para salvaguardar os nossos interesses, a nossa integridade mental mesmo?"

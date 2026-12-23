@@ -30,17 +30,17 @@ Na leitura espírita, João é lido à luz do Pentateuco de Kardec. As passagens
 
 **Cap. 1 — O Verbo e os primeiros discípulos.** O prólogo ("No princípio era o Verbo") apresenta Jesus como portador direto da palavra de Deus. Kardec interpreta "o Verbo se fez carne" não como identidade ontológica com Deus, mas como a assimilação perfeita da palavra divina: "Como um embaixador transmite as palavras do seu soberano, sem ser o soberano" (OPE, "Estudo sobre a natureza do Cristo", §VIII). João Batista é apresentado como precursor — Kardec identifica-o como reencarnação de Elias (ESE, cap. IV).
 
-**Cap. 2 — Bodas de Caná e purificação do templo.** Primeiro "sinal" de Jesus. Kardec explica os milagres do Evangelho pela teoria dos fluidos e das leis naturais (Gênese, cap. XV). A expulsão dos vendilhões do templo ilustra o zelo moral e a rejeição do culto exterior materialista.
+**Cap. 2 — Bodas de Caná e purificação do templo.** Primeiro "sinal" de Jesus. Kardec dá pouca importância ao fato: admite, a rigor, uma ação fluídica sobre a água, mas julga a hipótese pouco provável (Gênese, cap. XV, item 47). A expulsão dos vendilhões do templo ilustra o zelo moral e a rejeição do culto exterior materialista.
 
 ### Diálogos doutrinários (caps. 3–5)
 
 **Cap. 3 — Nicodemos e o novo nascimento.** Passagem central para o Espiritismo. "Aquele que não nascer de novo não pode ver o reino de Deus" (Jo 3:3). Kardec dedica o cap. IV do ESE à análise deste diálogo, demonstrando que "nascer de novo" significa renascer em novo corpo — a reencarnação (ESE, cap. IV, itens 4–7). "O que é nascido da carne é carne, e o que é nascido do Espírito é espírito" (Jo 3:6) — distinção entre corpo material e Espírito imortal.
 - **Conceito:** [[wiki/conceitos/reencarnacao]]
 
-**Cap. 4 — A samaritana e a adoração em espírito.** "Deus é Espírito, e importa que os que o adoram o adorem em espírito e em verdade" (Jo 4:24). Kardec cita esta passagem ao tratar da lei de adoração: a adoração verdadeira é interior, não ritual (LE, q. 653–654). O diálogo com a samaritana também demonstra a universalidade da mensagem de Jesus — sem distinção de raça ou povo.
+**Cap. 4 — A samaritana e a adoração em espírito.** "Deus é Espírito, e importa que os que o adoram o adorem em espírito e em verdade" (Jo 4:24). Converge com a lei de adoração: a adoração verdadeira é interior, não ritual (LE, q. 653–654). O diálogo com a samaritana também demonstra a universalidade da mensagem de Jesus — sem distinção de raça ou povo.
 - **Conceito:** [[wiki/conceitos/leis-morais/lei-de-adoracao]]
 
-**Cap. 5 — Cura no tanque de Betesda.** "Não peques mais, para que não te suceda alguma coisa pior" (Jo 5:14) — relação entre falta moral e sofrimento, coerente com a lei de causa e efeito (LE, q. 920–921). Jesus declara sua subordinação ao Pai: "O Filho por si mesmo não pode fazer coisa alguma, se o não vir fazer o Pai" (Jo 5:19) — trecho citado por Kardec como prova de que Jesus não se fez igual a Deus (OPE, §III).
+**Cap. 5 — Cura no tanque de Betesda.** "Não peques mais, para que não te suceda alguma coisa pior" (Jo 5:14) — relação entre falta moral e sofrimento, coerente com o que Kardec diz das causas atuais e anteriores das aflições (ESE, cap. V, itens 4–8). Jesus declara sua subordinação ao Pai: "O Filho por si mesmo não pode fazer coisa alguma, se o não vir fazer o Pai" (Jo 5:19) — convergente com a leitura de Kardec de que Jesus não se fez igual a Deus (OPE, "Estudo sobre a natureza do Cristo").
 - **Conceito:** [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]]
 
 ### Sinais e discursos públicos (caps. 6–12)
@@ -52,15 +52,15 @@ Na leitura espírita, João é lido à luz do Pentateuco de Kardec. As passagens
 **Cap. 8 — A mulher adúltera e a verdade libertadora.** "Aquele que de entre vós está sem pecado seja o primeiro que atire pedra contra ela" (Jo 8:7) — passagem comentada no ESE, cap. X (item 12) ao tratar do perdão e da indulgência. "Conhecereis a verdade, e a verdade vos libertará" (Jo 8:32) — princípio da fé raciocinada. "Antes que Abraão existisse, eu sou" (Jo 8:58) — leitura espírita: preexistência do Espírito de Jesus, não identidade com Deus (OPE, §III).
 - **Conceitos:** [[wiki/conceitos/caridade]], [[wiki/conceitos/fe-raciocinada]]
 
-**Cap. 9 — O cego de nascença.** "Rabi, quem pecou, este ou seus pais, para que nascesse cego?" (Jo 9:2) — a pergunta dos discípulos pressupõe a possibilidade de pecado antes do nascimento, o que implica existência anterior. Jesus responde que neste caso o objetivo é manifestar as obras de Deus, mas a própria formulação da pergunta mostra que a ideia de vidas anteriores era familiar àquela cultura (ESE, cap. IV). "Se fôsseis cegos, não teríeis pecado; mas como agora dizeis: Vemos; por isso o vosso pecado permanece" (Jo 9:41) — responsabilidade proporcional ao conhecimento (ESE, cap. XVIII, item 10).
+**Cap. 9 — O cego de nascença.** "Rabi, quem pecou, este ou seus pais, para que nascesse cego?" (Jo 9:2) — a pergunta dos discípulos pressupõe a possibilidade de pecado antes do nascimento, o que implica existência anterior. Jesus responde que neste caso o objetivo é manifestar as obras de Deus, mas a própria formulação da pergunta mostra que a ideia de vidas anteriores era familiar àquela cultura (a cura do cego está em Gênese, cap. XV). "Se fôsseis cegos, não teríeis pecado; mas como agora dizeis: Vemos; por isso o vosso pecado permanece" (Jo 9:41) — responsabilidade proporcional ao conhecimento (ESE, cap. XVIII, item 10).
 - **Conceitos:** [[wiki/conceitos/reencarnacao]], [[wiki/conceitos/responsabilidade]]
 
-**Cap. 10 — O Bom Pastor.** "Eu sou o bom Pastor; o bom Pastor dá a sua vida pelas ovelhas" (Jo 10:11). Parábola desenvolvida em [[wiki/conceitos/parabola-do-bom-pastor]]: Jesus como porta das ovelhas, contraste pastor/mercenário, critério moral da liderança espiritual. "Ainda tenho outras ovelhas que não são deste aprisco" (Jo 10:16) — leitura espírita: universalidade da missão de Jesus, que abrange seres de outros mundos e outras épocas. "Eu e o Pai somos um" (Jo 10:30) — Kardec interpreta como unidade moral: "Jesus, que dizia: Eu e o Pai somos um, fazia distinção entre as duas pessoas, visto que não disse: Eu sou o Pai" (OPE, §VIII). "Não está escrito na vossa lei: Eu disse: Sois deuses?" (Jo 10:34) — Jesus cita o Salmo 82 para mostrar que a filiação divina é questão de grau, não de natureza exclusiva.
+**Cap. 10 — O Bom Pastor.** "Eu sou o bom Pastor; o bom Pastor dá a sua vida pelas ovelhas" (Jo 10:11). Parábola desenvolvida em [[wiki/conceitos/parabola-do-bom-pastor]]: Jesus como porta das ovelhas, contraste pastor/mercenário, critério moral da liderança espiritual. "Ainda tenho outras ovelhas que não são deste aprisco" (Jo 10:16) — leitura espírita: universalidade da missão de Jesus, que abrange seres de outros mundos e outras épocas. "Eu e o Pai somos um" (Jo 10:30) — Kardec interpreta como unidade moral: "Quer isto dizer que seu Pai e ele são um pelo pensamento" (OPE, "Estudo sobre a natureza do Cristo", §III). "Não está escrito na vossa lei: Eu disse: Sois deuses?" (Jo 10:34) — Jesus cita o Salmo 82 para mostrar que a filiação divina é questão de grau, não de natureza exclusiva.
 - **Conceitos:** [[wiki/conceitos/parabola-do-bom-pastor]], [[wiki/conceitos/pluralidade-dos-mundos-habitados]]
 
-**Cap. 11 — Ressurreição de Lázaro.** "Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá" (Jo 11:25). Kardec explica os milagres de Jesus — incluindo a ressurreição de Lázaro — pela ação dos fluidos espirituais e pelo poder mediúnico de Jesus sobre as leis naturais (Gênese, cap. XV). A narrativa mostra Jesus chorando (Jo 11:35), o que para o Espiritismo confirma sua humanidade — Espírito de ordem elevadíssima encarnado, não Deus em essência.
+**Cap. 11 — Ressurreição de Lázaro.** "Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá" (Jo 11:25). Kardec não vê aí retorno de um morto à vida: lembra que "há letargias que duram oito dias e até mais" e que Lázaro podia não estar morto (Gênese, cap. XV, item 40). A narrativa mostra Jesus chorando (Jo 11:35), o que para o Espiritismo confirma sua humanidade — Espírito de ordem elevadíssima encarnado, não Deus em essência.
 
-**Cap. 12 — Entrada em Jerusalém, grão de trigo.** "Se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto" (Jo 12:24) — parábola analisada em [[wiki/conceitos/parabola-do-grao-de-trigo]]. "Quem ama a sua vida perdê-la-á, e quem neste mundo odeia a sua vida, guardá-la-á para a vida eterna" (Jo 12:25) — passagem citada no ESE, cap. XXIV (item 15): "carregar sua cruz" como desapego dos bens terrenos.
+**Cap. 12 — Entrada em Jerusalém, grão de trigo.** "Se o grão de trigo, caindo na terra, não morrer, fica ele só; mas se morrer, dá muito fruto" (Jo 12:24) — parábola analisada em [[wiki/conceitos/parabola-do-grao-de-trigo]]. "Quem ama a sua vida perdê-la-á, e quem neste mundo odeia a sua vida, guardá-la-á para a vida eterna" (Jo 12:25) — paralela às palavras de "carregar sua cruz" comentadas em ESE, cap. XXIV, itens 17–19.
 - **Conceitos:** [[wiki/conceitos/parabola-do-grao-de-trigo]], [[wiki/conceitos/desapego-dos-bens-terrenos]]
 
 ### Discursos de despedida (caps. 13–17)
@@ -78,25 +78,25 @@ Bloco exclusivo de João — os capítulos mais ricos para a leitura espírita.
 
 "Eu sou o caminho, e a verdade e a vida; ninguém vem ao Pai, senão por mim" (Jo 14:6) — leitura espírita: o caminho é a prática da moral do Cristo, não exclusivismo religioso.
 
-"Meu Pai é maior do que eu" (Jo 14:28) — Kardec cita como prova direta da subordinação de Jesus ao Pai (OPE, §III).
+"Meu Pai é maior do que eu" (Jo 14:28) — Kardec cita como prova direta da subordinação de Jesus ao Pai (OPE, §IV).
 - **Conceitos:** [[wiki/conceitos/pluralidade-dos-mundos-habitados]], [[wiki/conceitos/tres-revelacoes]]
 
 **Cap. 15 — A videira e os ramos.** "Eu sou a videira, vós as varas; quem está em mim, e eu nele, esse dá muito fruto" (Jo 15:5) — parábola desenvolvida em [[wiki/conceitos/parabola-da-videira-verdadeira]]: permanência vital na moral do Cristo, Pai como lavrador que poda, ramo seco vs. ramo frutífero. "Ninguém tem maior amor do que este, de dar alguém a sua vida pelos seus amigos" (Jo 15:13) — caridade suprema. "Isto vos mando: Que vos ameis uns aos outros" (Jo 15:17) — reiteração do mandamento novo. "Quando vier o Consolador [...] aquele Espírito de verdade, que procede do Pai, ele testificará de mim" (Jo 15:26) — segunda promessa do Consolador.
 - **Conceitos:** [[wiki/conceitos/parabola-da-videira-verdadeira]], [[wiki/conceitos/caridade]]
 
-**Cap. 16 — O Espírito de Verdade.** "Quando vier aquele Espírito de verdade, ele vos guiará em toda a verdade; porque não falará de si mesmo, mas dirá tudo o que tiver ouvido, e vos anunciará o que há de vir" (Jo 16:13) — terceira e mais detalhada promessa do Consolador. Kardec observa que o Espiritismo cumpre exatamente esta descrição: não fala de si mesmo (não é obra de um só homem), anuncia coisas futuras (vida após a morte, reencarnação), e guia em toda a verdade por meio da razão e dos fatos (ESE, cap. VI; Gênese, cap. XVII).
+**Cap. 16 — O Espírito de Verdade.** "Quando vier aquele Espírito de verdade, ele vos guiará em toda a verdade; porque não falará de si mesmo, mas dirá tudo o que tiver ouvido, e vos anunciará o que há de vir" (Jo 16:13) — terceira e mais detalhada promessa do Consolador. Kardec reconhece no Espiritismo "todas as condições do Consolador que Jesus prometeu": "não é uma doutrina individual, nem de concepção humana", e sim "fruto do ensino coletivo dos Espíritos, ensino a que preside o Espírito de Verdade" (Gênese, cap. XVII, item 40; cf. ESE, cap. VI, item 4).
 - **Conceito:** [[wiki/conceitos/tres-revelacoes]]
 
-**Cap. 17 — Oração sacerdotal.** "E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre Deus ("único Deus verdadeiro") e ele próprio ("a quem enviaste"), confirmando a posição espírita sobre a natureza do Cristo (OPE, §III). "Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti" (Jo 17:21) — a unidade pedida por Jesus para todos os discípulos é a mesma que declara ter com o Pai — portanto é unidade moral, não ontológica.
+**Cap. 17 — Oração sacerdotal.** "E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre Deus ("único Deus verdadeiro") e ele próprio ("a quem enviaste"), confirmando a posição espírita sobre a natureza do Cristo (OPE, §IV). "Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti" (Jo 17:21) — a unidade pedida por Jesus para todos os discípulos é a mesma que declara ter com o Pai — portanto é unidade moral, não ontológica.
 
 ### Paixão e ressurreição (caps. 18–21)
 
 **Caps. 18–19 — Prisão, julgamento e crucificação.** "Meu reino não é deste mundo" (Jo 18:36) — passagem que abre o cap. II do ESE. A paixão de Jesus é vista pelo Espiritismo como missão voluntária do Espírito mais perfeito, aceita por amor à Humanidade — não como sacrifício vicário ("cordeiro expiatório" no sentido dogmático), mas como exemplo sublime de entrega moral.
 
-**Cap. 20 — Aparições do Ressuscitado.** Jesus aparece com portas fechadas (Jo 20:19, 26), mostra as mãos e o lado, convida Tomé a tocá-lo. Leitura espírita: fenômeno de materialização/tangibilização do perispírito — Jesus, já desencarnado, se torna visível e tangível pela ação sobre os fluidos (C&I, 2ª parte; Gênese, cap. XV). "Bem-aventurados os que não viram e creram" (Jo 20:29) — a fé que não depende de provas materiais. "Não me detenhas, porque ainda não subi para meu Pai, mas vai para meus irmãos, e dize-lhes que eu subo para meu Pai e vosso Pai, meu Deus e vosso Deus" (Jo 20:17) — Kardec cita: Jesus não diz "meu Pai" apenas, mas "meu Pai e vosso Pai, meu Deus e vosso Deus", marcando que a relação de filiação divina é compartilhada por todos (OPE, §IX).
+**Cap. 20 — Aparições do Ressuscitado.** Jesus aparece com portas fechadas (Jo 20:19, 26), mostra as mãos e o lado, convida Tomé a tocá-lo. Leitura espírita: fenômeno de materialização/tangibilização do perispírito — Jesus, já desencarnado, se torna visível e tangível pela ação sobre os fluidos (C&I, 2ª parte; Gênese, cap. XV). "Bem-aventurados os que não viram e creram" (Jo 20:29) — a fé que não depende de provas materiais. "Não me detenhas, porque ainda não subi para meu Pai, mas vai para meus irmãos, e dize-lhes que eu subo para meu Pai e vosso Pai, meu Deus e vosso Deus" (Jo 20:17) — Kardec cita: Jesus não diz "meu Pai" apenas, mas "meu Pai e vosso Pai, meu Deus e vosso Deus", marcando que a relação de filiação divina é compartilhada por todos (OPE, §IV e §V).
 - **Conceito:** [[wiki/conceitos/fluidos]]
 
-**Cap. 21 — Aparição na Galiléia e missão de Pedro.** "Apascenta as minhas ovelhas" (Jo 21:15-17) — missão confiada a Pedro repetida três vezes, na medida do amor. O Evangelho encerra com a nota de que "há muitas outras coisas que Jesus fez" (Jo 21:25) — reconhecimento de que o texto registra apenas uma fração dos ensinamentos.
+**Cap. 21 — Aparição na Galiléia e missão de Pedro.** "Apascenta as minhas ovelhas" (Jo 21:15-17) — missão confiada a Pedro repetida três vezes, na medida do amor. O Evangelho encerra com a nota de que há "muitas outras coisas que Jesus fez" (Jo 21:25) — reconhecimento de que o texto registra apenas uma fração dos ensinamentos.
 
 ## Temas centrais para o estudo espírita
 
@@ -116,18 +116,18 @@ Bloco exclusivo de João — os capítulos mais ricos para a leitura espírita.
 | Jo 3:3 — "Nascer de novo" | ESE, cap. IV |
 | Jo 4:24 — "Deus é Espírito" | LE, q. 649–658 |
 | Jo 8:7 — "Sem pecado atire a primeira pedra" | ESE, cap. X, item 12 |
-| Jo 9:2 — "Quem pecou, este ou seus pais?" | ESE, cap. IV |
-| Jo 10:30 — "Eu e o Pai somos um" | OPE, §VIII |
-| Jo 12:25 — "Quem odeia a sua vida" | ESE, cap. XXIV, item 15 |
+| Jo 9:2 — "Quem pecou, este ou seus pais?" | Gênese, cap. XV (cego de nascença) |
+| Jo 10:30 — "Eu e o Pai somos um" | OPE, "Estudo sobre a natureza do Cristo" |
+| Jo 12:25 — Quem "odeia a sua vida" | ESE, cap. XXIV, itens 17–19 |
 | Jo 14:2 — "Muitas moradas" | ESE, cap. III |
-| Jo 14:6 — "Eu sou o caminho" | ESE, cap. VI |
+| Jo 14:6 — "Eu sou o caminho" | não comentada por Kardec; sobre a missão de Jesus, LE, q. 625 |
 | Jo 14:16-17, 26 — Consolador | ESE, cap. VI; Gênese, cap. XVII |
-| Jo 14:28 — "Meu Pai é maior do que eu" | OPE, §III |
-| Jo 15:26 — Espírito de Verdade | ESE, cap. VI |
-| Jo 16:13 — "Guiará em toda a verdade" | ESE, cap. VI; Gênese, cap. XVII |
-| Jo 17:3 — "Único Deus verdadeiro" | OPE, §III |
+| Jo 14:28 — "Meu Pai é maior do que eu" | OPE, "Estudo sobre a natureza do Cristo" |
+| Jo 15:26 — Espírito de Verdade | não comentada por Kardec (sobre o Consolador, ver Jo 14) |
+| Jo 16:13 — "Guiará em toda a verdade" | Gênese, cap. XVII |
+| Jo 17:3 — "Único Deus verdadeiro" | OPE, "Estudo sobre a natureza do Cristo" |
 | Jo 18:36 — "Meu reino não é deste mundo" | ESE, cap. II |
-| Jo 20:17 — "Meu Pai e vosso Pai" | OPE, §IX |
+| Jo 20:17 — "Meu Pai e vosso Pai" | OPE, "Estudo sobre a natureza do Cristo" |
 
 ## Personalidades citadas
 
@@ -146,5 +146,5 @@ Bloco exclusivo de João — os capítulos mais ricos para a leitura espírita.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB.

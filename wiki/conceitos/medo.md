@@ -18,20 +18,20 @@ Kardec dedica trato sistemático ao **medo da morte** — uma das formas mais ar
 
 > "O sentimento de uma existência melhor reside no foro íntimo de todos os homens e não é possível que Deus aí o tenha colocado em vão." (LE, q. 959, comentário)
 
-A repugnância à morte que muitos experimentam é, segundo a Doutrina, **proporcional à imperfeição moral e à atadura aos bens terrenos**: quanto mais ligado o homem aos bens da Terra, tanto mais teme deixá-los (cf. LE, q. 941). Em contraste, *"o homem de bem… vê-a chegar com a confiança com que se aguarda a libertação"* (cf. ESE cap. II, item 3).
+A repugnância à morte que muitos experimentam é, segundo a Doutrina, **proporcional à imperfeição moral e à atadura aos bens terrenos**: quanto mais ligado o homem aos bens da Terra, tanto mais teme deixá-los (cf. LE, q. 941). Para o espírita, em contraste, a certeza do futuro muda o olhar sobre a morte: *"vemo-la chegar com sangue frio, como uma libertação, como a porta da vida, e não como a porta do nada"* (C&I, 1ª parte, cap. II, item 10).
 
 ### Confiança em Deus como antídoto natural do medo
 
 A **confiança em Deus** estrutural ao programa de Kardec é apresentada como antídoto direto do medo:
 
-> "A confiança em Deus dá ao homem a força necessária para suportar as vicissitudes da vida, seja qual for a sua origem, com a paciência e a resignação que conduzem para a verdadeira fortaleza." (cf. ESE cap. XXV, item 7 e [[wiki/conceitos/confianca-em-deus]])
+> "A calma e a resignação hauridas da maneira de considerar a vida terrestre e da confiança no futuro dão ao espírito uma serenidade que é o melhor preservativo contra a loucura e o suicídio." (ESE, cap. V, item 14; ver [[wiki/conceitos/confianca-em-deus]])
 
 ### Tema evangélico: "Não temais"
 
 A literatura evangélica fixa repetidamente o imperativo de não temer:
 
-- *"Não temais os que matam o corpo e não podem matar a alma; temei antes Aquele que pode lançar a alma e o corpo no inferno"* (Mt 10:28) — relido por Kardec em chave de morte espiritual e penas futuras (cf. [[wiki/conceitos/morte-espiritual]] e [[wiki/conceitos/penas-e-gozos-futuros]]).
-- *"No amor não há medo; antes o perfeito amor lança fora o medo"* (1 João 4:18) — passagem do apóstolo João que fundamenta a tese amor×medo da Psicologia Profunda Joanna.
+- *"Não temais os que matam o corpo e não podem matar a alma; temei antes Aquele que pode fazer perecer no inferno a alma e o corpo"* (Mt 10:28) — relido por Kardec em chave de morte espiritual e penas futuras (cf. [[wiki/conceitos/morte-espiritual]] e [[wiki/conceitos/penas-e-gozos-futuros]]).
+- *"No amor não há temor, antes o perfeito amor lança fora o temor"* (1 João 4:18) — passagem do apóstolo João que fundamenta a tese amor×medo da Psicologia Profunda Joanna.
 - *"Não se turbe o vosso coração, nem se atemorize"* (Jo 14:27).
 
 ## Desdobramentos
@@ -42,7 +42,7 @@ Joanna de Ângelis opera, em vários volumes, a articulação **medo ↔ culpa �
 
 ### Catálogo dos medos derivados
 
-- **Medo da morte** — atavismo arcaico + receio do desnudamento da consciência + cultura materialista (Kardec, ESE cap. II; Conflitos cap. 20).
+- **Medo da morte** — atavismo arcaico + receio do desnudamento da consciência + cultura materialista (Kardec, C&I, 1ª parte, cap. II; Conflitos cap. 20).
 - **Medo do desconhecido, do escuro, de altura, de pessoas, de multidões, de animais e insetos** — quando se autonomiza, vira **fobia** patológica (ver [[wiki/obras/conflitos-existenciais|Conflitos]] cap. 17 e [[wiki/obras/triunfo-pessoal|Triunfo Pessoal]] cap. 8).
 - **Medo de amar** — receio do desprezo ou da indiferença; *"pior do que amar e não receber resposta idêntica é o prejuízo de nunca haver amado"* (Conflitos cap. 4).
 - **Medo de adoecer, de sofrer, de envelhecer** — derivam do apego ao corpo e da ignorância da imortalidade.
@@ -71,7 +71,7 @@ Joanna de Ângelis opera, em vários volumes, a articulação **medo ↔ culpa �
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Introdução; Parte 3, lei de conservação (q. 702–727); Parte 4, cap. III "Trânsito da vida corporal à vida espiritual" (q. 957–959).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Introdução; Parte 3, lei de conservação (q. 702–727); Parte 4, cap. III Trânsito "da vida corporal à vida espiritual" (q. 957–959).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. II "Meu reino não é deste mundo"; cap. V "Bem-aventurados os aflitos"; cap. XXV "Buscai e achareis" (confiança em Deus).
 - Bíblia. Mateus 10:28; 1 João 4:18; João 14:27.
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/conflitos-existenciais|Conflitos Existenciais]]*. LEAL, 2005. Cap. 4 (Medo); cap. 17 (Fobias); cap. 18 (Coragem); cap. 20 (Morte).

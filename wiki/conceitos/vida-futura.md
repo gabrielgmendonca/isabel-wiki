@@ -16,19 +16,19 @@ A vida além-túmulo como eixo do ensino do Cristo e realidade demonstrada pelo 
 
 ### Eixo central da doutrina do Cristo
 
-Kardec abre o ESE demonstrando que a vida futura é o **ponto culminante** do ensino de Jesus: A vida futura é a vida normal do Espírito; a vida corpórea é transitória e passageira (ESE, cap. II, item 2). Sem a crença fundamentada na vida futura, a moral cristã perde a base lógica e a justiça divina se torna incompreensível.
+Kardec mostra que a vida futura é o **ponto culminante** do ensino de Jesus: a vida espiritual "é a vida normal do Espírito, sendo-lhe transitória e passageira a existência terrestre" (ESE, cap. XXIII, item 8; cf. cap. II, item 2). Sem a crença fundamentada na vida futura, a moral cristã perde a base lógica e a justiça divina se torna incompreensível.
 
 ### A morte como libertação, não aniquilamento
 
-A morte não é destruição, mas **transformação**: o Espírito se liberta do corpo material e retorna à vida espírita, que é sua condição normal. A vida corporal é necessária ao aperfeiçoamento do Espírito, pelo trabalho a que aí se vê compelido; é, pois, do interesse de cada um que a encarnação se reproduza, até que se haja tornado apto para a vida espiritual (ESE, cap. II, item 5).
+A morte não é destruição, mas **transformação**: o Espírito se liberta do corpo material e retorna à vida espírita, que é sua condição normal (LE, q. 149). A encarnação se repete enquanto é necessária ao aperfeiçoamento do Espírito (LE, q. 132, 166–170).
 
 ### A crença na vida futura como fundamento moral
 
-A certeza da vida futura modifica profundamente a conduta: Aquele que se considera apenas viajante de passagem não liga a mesma importância a um lugar de repouso momentâneo que a uma residência fixa (ESE, cap. II, item 3). A aceitação das provações torna-se natural quando se compreende que são temporárias e educativas.
+A certeza da vida futura modifica profundamente a conduta: para quem se coloca pelo pensamento na vida espiritual, "a vida corpórea se torna simples passagem, breve estada num país ingrato" (ESE, cap. II, item 5). A aceitação das provações torna-se natural quando se compreende que são temporárias e educativas.
 
 ### O que o LE ensina sobre os estados da alma
 
-O Livro dos Espíritos trata da vida futura na Parte 4: A vida futura é a que se segue ao túmulo (LE, q. 149). A alma conserva sua individualidade após a morte (LE, q. 150), leva consigo a lembrança do que fez e o remorso das faltas (LE, q. 158–159). O estado do Espírito desencarnado depende do grau de purificação alcançado (LE, q. 960–962).
+O Livro dos Espíritos trata do tema na Parte 2 (retorno à vida espiritual) e na Parte 4 (penas e gozos futuros): no instante da morte, a alma "volta a ser Espírito" (LE, q. 149). A alma conserva sua individualidade após a morte (LE, q. 150), leva consigo a lembrança do que fez e o remorso das faltas (LE, q. 150, b; q. 159). O estado do Espírito desencarnado depende do grau de purificação alcançado (LE, q. 967, 970).
 
 ### Penas e gozos proporcionais
 

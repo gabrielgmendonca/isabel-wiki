@@ -17,8 +17,7 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=469243&avancada=true&tf
 ## Identificação
 
 - **Nome completo:** José Raul Teixeira
-- **Nascimento:** 1945, Brasil
-- **Função:** Professor (educador), orador espírita e médium psicógrafo; fundador do **Instituto de Divulgação Espírita (IDE)**, Niterói-RJ
+- **Função:** Professor (educador), orador espírita e médium psicógrafo, de Niterói-RJ
 - **Nível na hierarquia da wiki:** 3 — Consagrado contemporâneo (orador e médium)
 
 ## Papel

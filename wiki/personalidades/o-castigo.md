@@ -31,4 +31,4 @@ Descreve o percurso do Espírito mau após a morte: isolamento inicial, desesper
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "O castigo". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "O castigo". Trad. Maria Leonor Loureiro. IPEAK.

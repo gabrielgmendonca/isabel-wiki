@@ -10,11 +10,11 @@ status: ativo
 
 ## Identificação
 
-Espírito-cooperador associado à **Casa de Ismael** (Federação Espírita Brasileira, sede do Rio de Janeiro, então na Avenida Passos). Aparece em [[wiki/obras/cronicas-de-alem-tumulo]] (Humberto de Campos / Chico Xavier, FEB 1935) como **figura singela e simpática de velhinho** que recebe os necessitados às portas da instituição. A obra não fornece dados biográficos da existência encarnada; apresenta-o já como entidade-trabalhadora residente da Casa.
+Espírito-cooperador associado à **Casa de Ismael** (Federação Espírita Brasileira, sede do Rio de Janeiro, então na Avenida Passos). Aparece em [[wiki/obras/cronicas-de-alem-tumulo]] (Humberto de Campos / Chico Xavier, FEB, 1937) como **figura singela e simpática de velhinho** que recebe os necessitados às portas da instituição. A obra não fornece dados biográficos da existência encarnada; apresenta-o já como entidade-trabalhadora residente da Casa.
 
 ## Papel
 
-Em *Crônicas* cap. 18 ("A Casa de Ismael"), Pedro Richard aparece pela primeira vez como recepcionista espiritual dos infelizes que chegam à FEB. Abre seus braços paternais a um espírito perverso que se autodeclara "mau ladrão" e o consola com a fórmula evangélica: *"Jesus salvou o bom ladrão e Maria salvou o outro…"*. A cena fixa a doutrina espírita da **misericórdia ilimitada** alinhada com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XI (Lc 23:43, palavra de Jesus ao bom ladrão).
+Em *Crônicas* cap. 18 ("A Casa de Ismael"), Pedro Richard aparece pela primeira vez como recepcionista espiritual dos infelizes que chegam à FEB. Abre seus braços paternais a um espírito perverso que se autodeclara "mau ladrão" e o consola com a fórmula evangélica: *"Jesus salvou o bom ladrão e Maria salvou o outro…"*. A cena fixa a doutrina espírita da **misericórdia ilimitada** que o texto apoia na palavra de Jesus ao bom ladrão (Lc 23:43).
 
 Em *Crônicas* cap. 33 ("Uma venerável instituição"), reaparece como **anfitrião espiritual de Humberto** numa visita doutrinária detalhada às dependências da FEB. Conduz a narrativa expondo as três teses programáticas da Casa de Ismael:
 
@@ -38,7 +38,7 @@ Diálogo com um espírito sofredor à porta da FEB (cap. 18):
 
 Diretriz programática à visita doutrinária de Humberto (cap. 33):
 
-> "Onde se terá visto uma colheita sem o trabalho da semeadura? A missão dos espíritas não representa, portanto, uma tarefa artificiosa e nem lhes compete disseminar os laboratórios de ilusões. Suas responsabilidades são muito grandes no campo da educação evangélica das massas e no plano da caridade pura, assistindo os sofredores e os desesperados."
+> "Onde se terá visto uma colheita sem o trabalho da semeadura? A missão dos espíritas não representa, portanto, uma tarefa artificiosa e nem lhes compete disseminar os laboratórios de ilusão. Suas responsabilidades são muito grandes no campo da educação evangélica das massas e no plano da caridade pura, assistindo os sofredores e os desesperados."
 
 ## Páginas relacionadas
 
@@ -50,4 +50,4 @@ Diretriz programática à visita doutrinária de Humberto (cap. 33):
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/cronicas-de-alem-tumulo|Crônicas de Além-Túmulo]]*, caps. 18 ("A Casa de Ismael") e 33 ("Uma venerável instituição"). Rio de Janeiro: FEB, 1935. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/cronicas-de-alem-tumulo]].
+- XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/cronicas-de-alem-tumulo|Crônicas de Além-Túmulo]]*, caps. 18 ("A Casa de Ismael") e 33 ("Uma venerável instituição"). Rio de Janeiro: FEB, 1937. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/cronicas-de-alem-tumulo]].

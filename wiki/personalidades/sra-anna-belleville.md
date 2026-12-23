@@ -31,4 +31,4 @@ Perturbação breve apesar do apego à vida. Reconheceu-se feliz e curada logo a
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sra. Anna Belleville". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sra. Anna Belleville". Trad. Maria Leonor Loureiro. IPEAK.

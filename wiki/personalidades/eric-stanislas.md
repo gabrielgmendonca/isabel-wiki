@@ -12,7 +12,7 @@ status: ativo
 
 Espírito apresentado em *O Céu e o Inferno*, 2ª parte, cap. III ("Espíritos em uma condição média"). Comunicou-se **espontaneamente** — não por evocação — em uma sessão da **Sociedade Espírita de Paris em agosto de 1863**. Não há detalhes biográficos sobre sua vida terrestre; o caso é tratado por Kardec como **exemplo coletivo**, não como retrato individual. O guia do médium informa apenas que "foi muito infeliz, porque esteve perdido por muito tempo".
 
-A designação "Eric Stanislas" pode ser o nome real ou um nome assumido pelo comunicante; Kardec, fiel ao protocolo dos Prolegômenos do LE (item XII), não disputa: o que importa é a **linguagem** e o **caráter** da mensagem, não a verificação de identidade civil.
+A designação "Eric Stanislas" pode ser o nome real ou um nome assumido pelo comunicante; Kardec, fiel ao critério da Introdução do LE (item XII), não disputa: o que importa é a **linguagem** e o **caráter** da mensagem, não a verificação de identidade civil.
 
 ## Papel
 
@@ -20,7 +20,7 @@ A história é didática para três temas centrais da pedagogia espírita kardec
 
 1. **A reunião séria como santuário.** A intervenção espontânea de Eric Stanislas é a **prova interna**, dada por um Espírito sofredor, do valor das reuniões espíritas conduzidas com seriedade. Ele descreve a sessão como "um santuário que os malvados não podem transpor impunemente" — onde Espíritos perdidos podem dobrar-se sobre si mesmos, "atingidos por um choque terrível", reconhecer-se e iniciar o caminho de saída. É o complemento prático ao critério metodológico de Kardec sobre reuniões em LM, 2ª parte: o efeito espiritual é proporcional à gravidade moral dos participantes.
 2. **Arrependimento como porta para a missão.** A trajetória de Eric Stanislas é a curva pedagógica completa: sofrimento agudo sem entendimento → reconhecimento dos erros → arrependimento → missão de instruir Espíritos imperfeitos em esfera inferior. A expiação **vira serviço**. A saída do estado de queda não é absolvição passiva; é **reparação ativa** sob a forma do trabalho espiritual junto aos que ainda estão perdidos. Ver [[wiki/conceitos/expiacao-e-reparacao]].
-3. **A vontade como motor do progresso.** A última frase do guia do médium fixa a regra: "doravante ele conquistará a felicidade, **porque tem essa vontade**". O esquema kardecista da progressão moral é livre-arbítrio, não predestinação — Deus oferece a oportunidade (a presença na reunião, a escuta, o despertar); o avanço efetivo depende da decisão do Espírito. A felicidade não é dada, é **conquistada** com tempo e trabalho. Ver [[wiki/conceitos/livre-arbitrio]].
+3. **A vontade como motor do progresso.** A última frase do guia do médium fixa a regra: "doravante ele conquistará a felicidade, **porque tem essa vontade**". O esquema de Kardec da progressão moral é livre-arbítrio, não predestinação — Deus oferece a oportunidade (a presença na reunião, a escuta, o despertar); o avanço efetivo depende da decisão do Espírito. A felicidade não é dada, é **conquistada** com tempo e trabalho. Ver [[wiki/conceitos/livre-arbitrio]].
 
 A composição dos três pontos sustenta uma pedagogia espírita prática: as reuniões não são assistencialismo só do lado de cá — atendem também aos Espíritos sofredores que delas participam, frequentemente sem que os encarnados percebam.
 
@@ -49,4 +49,4 @@ Esclarecimento do guia do médium (anônimo no texto), que enquadra doutrinariam
 
 ## Fontes
 
-- KARDEC, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Eric Stanislas". Trad. Manuel Justiniano Quintão. FEB. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Eric Stanislas". Trad. Maria Leonor Loureiro. IPEAK. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].

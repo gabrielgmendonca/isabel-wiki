@@ -22,7 +22,7 @@ status: ativo
 
 Uma das maiores obras assistenciais do movimento espírita brasileiro. Fundada em 1952 por Divaldo Franco e Nilson de Souza Pereira, a Mansão do Caminho nasceu como obra de acolhimento a crianças órfãs e em situação de vulnerabilidade — até o final dos anos 1980, cerca de 700 crianças e adolescentes haviam residido na instituição. Ao longo das décadas, expandiu-se em educação, saúde, assistência social e atividades doutrinárias, tornando-se referência do assistencialismo espírita em Salvador e foi pioneira no parto humanizado na cidade (atividade encerrada em 2023 por baixa procura).
 
-A entidade combina, na linguagem da própria instituição, "um modelo único de caridade e aprimoramento espiritual e psicológico" — articulando ação social e atividade espírita doutrinária sob a mesma estrutura.
+A entidade combina, na linguagem da própria instituição, um modelo único de caridade e aprimoramento espiritual e psicológico — articulando ação social e atividade espírita doutrinária sob a mesma estrutura.
 
 ## Programas atuais
 
@@ -37,15 +37,17 @@ Dados publicados pela própria Mansão (~2025):
 ## Atividades doutrinárias descritas por Divaldo (~2023)
 
 - **Atendimento fraterno:** setor diário com psicólogos e espíritas preparados, das 8h às 19h (intervalos de 1 hora). Recebe pessoalmente média de 90 a 110 pessoas por dia, incluindo ônibus de outros estados.
-- **Atendimento mediúnico:** Divaldo atende às terças, quintas e sábados (7h–8h) casos de obsessão, desencarnação e natureza psiquiátrica. Leva casos graves para orientação dos Espíritos em casa.
-- **Psicografia:** Divaldo psicografa de 3 a 4 horas diárias.
+- **Atendimento mediúnico:** Divaldo atendia às terças, quintas e sábados (7h–8h) casos de obsessão, desencarnação e natureza psiquiátrica. Levava casos graves para orientação dos Espíritos em casa.
+- **Psicografia:** Divaldo psicografava de 3 a 4 horas diárias.
 - **Web TV Mansão do Caminho:** canal de transmissão de palestras e atividades.
-- **Caravana Auta de Souza:** trabalho de assistência a idosos e prevenção do suicídio (mais de 30 ex-preparadores de suicídio recuperados).
+- **Caravana Auta de Souza:** trabalho de assistência a idosos e prevenção do suicídio (Divaldo fala em mais de 30 pessoas que pensavam em suicidar-se e se recuperaram).
 - **Passes e Evangelho:** aplicação de passes após as reuniões.
+
+Divaldo desencarnou em 13 de maio de 2025; as atividades acima descrevem a rotina anterior.
 
 ### Reorganização institucional (janeiro ~2024)
 
-A Mansão está implementando triagem por atendente fraterno: a pessoa é recebida, ouvida e orientada; apenas os casos que exijam atendimento mediúnico específico são encaminhados a Divaldo, otimizando o acolhimento sem perder a qualidade.
+A Mansão implementava então triagem por atendente fraterno: a pessoa era recebida, ouvida e orientada; apenas os casos que exigissem atendimento mediúnico específico eram encaminhados a Divaldo, otimizando o acolhimento sem perder a qualidade.
 
 ## Obras editoriais e de comunicação associadas
 

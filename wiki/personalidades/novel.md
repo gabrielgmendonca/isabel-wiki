@@ -31,4 +31,4 @@ Sofreu intensamente após a morte. O desprendimento foi difícil por causa dos f
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Novel". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Novel". Trad. Maria Leonor Loureiro. IPEAK.

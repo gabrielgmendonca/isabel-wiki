@@ -14,13 +14,13 @@ Designação atribuída ao Brasil pela tradição espírita brasileira como **so
 
 ## Ensino de Kardec
 
-Kardec não usa a expressão "Pátria do Evangelho" nem nomeia o Brasil como tal — a obra do codificador foi produzida na Europa do séc. XIX e referencia o Brasil apenas em comentários esparsos da *Revista Espírita* (cf. RE, 1865-1869, em comentários sobre a recepção da doutrina nas plagas americanas). A doutrina propriamente dita sobre o Brasil como pátria do Evangelho é elaboração posterior, **nível 3** (consagrados), articulada pela geração FEB dos anos 30 a partir das psicografias de Humberto de Campos e Emmanuel via Chico Xavier.
+Kardec não usa a expressão "Pátria do Evangelho" nem nomeia o Brasil como tal — a obra do codificador foi produzida na Europa do séc. XIX e menciona o Brasil apenas em passagens esparsas da *Revista Espírita* (por exemplo, "O Espiritismo no Brasil", RE, nov/1865). A doutrina propriamente dita sobre o Brasil como pátria do Evangelho é elaboração posterior, **nível 3** (consagrados), articulada pela geração FEB dos anos 30 a partir das psicografias de Humberto de Campos e Emmanuel via Chico Xavier.
 
-Os fundamentos de Kardec que sustentam o conceito são:
+Os ensinos de Kardec com que o conceito dialoga são:
 
-- **(LE, q. 132-141)** — solidariedade entre os povos e missão das nações; **(LE, q. 776-800)** — lei de progresso aplicada coletivamente: cada povo cumpre missão própria no concerto das nações, sob lei de causa e efeito coletiva.
+- **(LE, q. 776-800)** — lei de progresso aplicada coletivamente: os povos progridem como os indivíduos. A ideia de missão própria de cada nação é leitura aplicada, não está nessas questões.
 - **(ESE, cap. III, item 4)** — pluralidade dos mundos habitados e progressão planetária; a Terra como [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] caminhando para [[wiki/conceitos/mundos-regeneradores|mundo regenerador]].
-- **(Gênese, cap. XI, item 13)** — transição planetária; geração nova como instrumento do progresso.
+- **(Gênese, cap. XVIII, itens 27–28)** — transição planetária; geração nova como instrumento do progresso.
 
 A tese da "Pátria do Evangelho" pode ser lida como aplicação particular dessas três bases ao caso brasileiro, sem contradizê-las.
 
@@ -28,15 +28,15 @@ A tese da "Pátria do Evangelho" pode ser lida como aplicação particular dessa
 
 ### A escolha por Jesus (séc. XIV)
 
-Conforme (Humberto de Campos / Chico Xavier, *Brasil, Coração do Mundo, Pátria do Evangelho*, cap. 1), no último quartel do séc. XIV Jesus, em visita à Terra, encontra a Europa medieval ensanguentada pelas Cruzadas e, vendo no continente sul-americano "espíritos jovens e simples", determina ali a futura instalação do "pensamento cristão, dentro das doutrinas do amor e da liberdade". A forma geográfica de coração que o território brasileiro viria a ter — fixada antes mesmo do Tratado de Tordesilhas — é apresentada como desenho prévio do Plano espiritual: *"o coração geográfico do orbe não se podia fracionar."*
+Conforme (Humberto de Campos / Chico Xavier, *Brasil, Coração do Mundo, Pátria do Evangelho*, cap. 1), no último quartel do séc. XIV Jesus, em visita à Terra, encontra a Europa medieval ensanguentada pelas Cruzadas e, vendo no continente sul-americano "espíritos jovens e simples", determina ali a futura instalação do "pensamento cristão, dentro das doutrinas do amor e da liberdade". A forma geográfica de coração que o território brasileiro viria a ter — fixada antes mesmo do Tratado de Tordesilhas — é apresentada como desenho prévio do Plano espiritual: *"O coração geográfico do orbe não se podia fracionar"* (cap. 2).
 
 ### O lema "Deus, Cristo e Caridade"
 
-Em 1500, com a chegada de Cabral, Jesus entrega a [[wiki/personalidades/ismael|Ismael]] um estandarte branco — descrito como fragmento luminoso da própria alma do Mestre — com a inscrição em tinta celeste: **"Deus, Cristo e Caridade"**. Esse lema atravessa toda a história espírita brasileira: aparece no lema dos médicos homeopatas-espíritas Bento Mure e Vicente Martins (~1840), nomeia a Sociedade de Estudos Espíritas fundada em 1876 e permanece como divisa operativa de toda a obra de Ismael.
+Em 1500, com a chegada de Cabral, Jesus entrega a [[wiki/personalidades/ismael|Ismael]] um estandarte branco — descrito como fragmento luminoso da própria alma do Mestre — com a inscrição em tinta celeste: **"Deus, Cristo e Caridade"**. Esse lema atravessa toda a história espírita brasileira: aparece no lema dos médicos homeopatas Bento Mure e Vicente Martins (~1840), nomeia a Sociedade de Estudos Espíritas fundada em 1876 e permanece como divisa operativa de toda a obra de Ismael.
 
 ### Articulação com a transição planetária
 
-A Pátria do Evangelho funciona como **operacionalização local da transição planetária**: enquanto a Terra como um todo migra da condição de mundo de expiação e provas para a de mundo regenerador (Gênese, cap. XI), o Brasil é o solo onde essa migração ganha forma cultural concreta — Cristianismo restaurado pela revelação espírita, vivência da caridade prática, fraternidade entre raças. O cap. 30 explicita (Humberto de Campos / Chico Xavier, *Brasil, Coração do Mundo, Pátria do Evangelho*, cap. 30): *"o Brasil terá a sua expressão imortal na vida do espírito, representando a fonte de um pensamento novo, sem as ideologias de separatividade, e inundando todos os campos das atividades humanas com uma nova luz."*
+A Pátria do Evangelho funciona como **operacionalização local da transição planetária**: enquanto a Terra como um todo migra da condição de mundo de expiação e provas para a de mundo regenerador (Gênese, cap. XVIII), o Brasil é o solo onde essa migração ganha forma cultural concreta — Cristianismo restaurado pela revelação espírita, vivência da caridade prática, fraternidade entre raças. O cap. 30 explicita (Humberto de Campos / Chico Xavier, *Brasil, Coração do Mundo, Pátria do Evangelho*, cap. 30): *"o Brasil terá a sua expressão imortal na vida do espírito, representando a fonte de um pensamento novo, sem as ideologias de separatividade, e inundando todos os campos das atividades humanas com uma nova luz."*
 
 ### Caráter brasileiro do Espiritismo
 
@@ -74,6 +74,6 @@ Nenhuma identificada. O conceito é aditivo a Kardec, opera nos eixos doutrinár
 
 - XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo]], Pátria do Evangelho*. Rio de Janeiro: FEB, 1938.
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. Rio de Janeiro: FEB, 1939 — caps. 24-25.
-- KARDEC, Allan. *O Livro dos Espíritos*, q. 132-141, 776-800 — lei de progresso e missão das nações.
+- KARDEC, Allan. *O Livro dos Espíritos*, q. 776-800 — lei do progresso.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. III — pluralidade dos mundos habitados.
-- KARDEC, Allan. *A Gênese*, cap. XI — transição planetária.
+- KARDEC, Allan. *A Gênese*, cap. XVIII — transição planetária.

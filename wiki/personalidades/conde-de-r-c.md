@@ -17,7 +17,7 @@ status: ativo
 
 ## Papel
 
-**Primeiro voluntário deliberado para evocação programada do Espírito de pessoa viva** na história documentada do Espiritismo. Em carta de **23/11/1859** ao presidente da SPEE (Allan Kardec), inspirado pelo precedente dos médicos que legavam o corpo às salas anatômicas, propôs:
+**Voluntário para a evocação do Espírito de pessoa viva** na SPEE. Em carta de **23/11/1859** ao presidente da SPEE (Allan Kardec), inspirado pelo precedente dos médicos que legavam o corpo às salas anatômicas, propôs:
 
 > *"Pensei que aquilo que os médicos fizeram pelo corpo, um membro da Sociedade poderia fazer pela alma, ainda em vida, pondo-se à vossa disposição para um ensaio desse gênero. Talvez pudésseis, preparando de antemão as perguntas que desta vez nada teriam de pessoal, obter novos esclarecimentos sobre o fato do isolamento da alma e do corpo. Aproveitando uma indisposição que me retém em casa, venho oferecer-me como paciente para estudo, se quiserdes."* (carta de 23/11/1859, citada em RE jan/1860)
 
@@ -25,11 +25,11 @@ Duas sessões foram realizadas em sua ausência física (corpo dormindo em casa)
 
 A função doutrinária é tripla:
 
-1. **Caso-modelo da emancipação da alma como fenômeno espontâneo no sono.** Durante o sono, o Espírito do encarnado pode desligar-se parcialmente do corpo e responder a evocações com plena consciência de si. Material que entra em LM, 2ª parte, cap. VIII (Da bicorporeidade e da transfiguração).
+1. **Caso-modelo da emancipação da alma como fenômeno espontâneo no sono.** Durante o sono, o Espírito do encarnado pode desligar-se parcialmente do corpo e responder a evocações com plena consciência de si. O tema é tratado em LM, 2ª parte, cap. XXV, item 284 ("Evocações das pessoas vivas").
 
-2. **Caso de continuidade do "Eu" no Espírito.** A frase do Conde *"Sou Eu que aqui estou"* (resposta à pergunta sobre como mantém consciência da própria individualidade enquanto o corpo dorme) é citação canônica que entra na doutrina espírita do *"Eu" como Espírito*: o corpo é acessório; a parte essencial é o Espírito.
+2. **Caso de continuidade do "Eu" no Espírito.** A frase do Conde *"Sou Eu que aqui estou"* (resposta à pergunta sobre como mantém consciência da própria individualidade enquanto o corpo dorme) ilustra que o corpo é acessório e que a parte essencial é o Espírito.
 
-3. **Antecedente direto do estudo do [[wiki/personalidades/doutor-vignal|Dr. Vignal]] em fev/1860.** A SPEE adota o método e o repete com Vignal em 03/02/1860, confirmação independente.
+3. **Antecedente direto do estudo do [[wiki/personalidades/doutor-vignal|Dr. Vignal]] em fev/1860.** A SPEE adota o método e o repete com Vignal em 03/02/1860.
 
 ## Citações relevantes
 
@@ -76,9 +76,9 @@ Sobre a doença que o reteve:
 - [[wiki/conceitos/desligamento-do-espirito]] — desligamento parcial durante o sono.
 - [[wiki/conceitos/evocacao]] — evocação aplicada a Espírito de pessoa viva.
 - [[wiki/personalidades/doutor-vignal]] — segundo voluntário, fev/1860.
-- [[wiki/conceitos/bicorporeidade]] — caso-limite do mesmo fenômeno (LM cap. VIII).
+- [[wiki/conceitos/bicorporeidade]] — caso-limite do mesmo fenômeno (LM, 2ª parte, cap. VII).
 
 ## Fontes
 
 - KARDEC, Allan. *Revista Espírita*, jan/1860, "Espírito de um lado, corpo do outro. Palestra com o Espírito de um vivo" (sessões de 25/11/1859 e 02/12/1859). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
-- KARDEC, Allan. *O Livro dos Médiuns*, 2ª parte, cap. VIII (Da bicorporeidade e da transfiguração). FEB.
+- KARDEC, Allan. *O Livro dos Médiuns*, 2ª parte, cap. VII (Da bicorporeidade e da transfiguração). FEB.

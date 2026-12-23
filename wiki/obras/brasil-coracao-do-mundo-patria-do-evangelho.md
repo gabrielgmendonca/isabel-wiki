@@ -23,7 +23,7 @@ status: ativo
 - **Editora:** FEB (Federação Espírita Brasileira)
 - **Gênero:** história espiritual do Brasil; narrativa providencial
 - **Texto integral:** [[raw/mediuns/chico-xavier/humberto-de-campos/brasil-coracao-do-mundo-patria-do-evangelho]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Bcm/BcmIntrod.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Bcm/BcmIntrod.html)
 
 ## Estrutura
 
@@ -33,28 +33,28 @@ Esclarecimento (assinado pelo autor espiritual) · Prefácio (assinado por Emman
 |------|--------|--------------|
 | — | Esclarecendo | Tese da obra: o Brasil espiritual além do Brasil material |
 | — | Prefácio | Emmanuel anuncia o trabalho de Humberto e sua razão de ser |
-| 1 | O Coração do Mundo | Jesus escolhe a região do Cruzeiro (séc. XIV); designa [[wiki/personalidades/ismael|Helil]]/Henrique de Sagres |
-| 2 | A "Pátria do Evangelho" | Cabral, 1500 — Ismael recebe o estandarte "Deus, Cristo e Caridade" |
-| 3 | Os Degredados | Afonso Ribeiro, o primeiro brasileiro de coração |
+| 1 | O Coração do Mundo | Jesus escolhe a região do Cruzeiro (séc. XIV); designa Helil/Henrique de Sagres |
+| 2 | A "Pátria do Evangelho" | Henrique de Sagres prossegue do Além; a viagem de Cabral, 1500; a unidade territorial do Brasil |
+| 3 | Os Degredados | Ismael recebe de Jesus o estandarte "Deus, Cristo e Caridade"; o degredado Afonso Ribeiro |
 | 4 | Os Missionários | Jesuítas, catequese, conflitos com colonos |
-| 5 | Os Escravos | Tráfico negro como expiação coletiva e missão de humildes |
-| 6 | A Civilização Brasileira | Capitanias hereditárias, Tomé de Souza, Nóbrega, Anchieta |
+| 5 | Os Escravos | Diálogo de Ismael com Jesus sobre o tráfico; a vinda das "raças humildes" da África; fim da Casa de Avis |
+| 6 | A Civilização Brasileira | Capitanias; Duarte da Costa e Mem de Sá; os franceses de Villegaignon; suplício de João de Bolés |
 | 7 | Os Negros do Brasil | Sofrimento expiatório e contribuição moral |
-| 8 | A Invasão Holandesa | Pernambuco; resistência como prova nacional |
+| 8 | A Invasão Holandesa | Escravização dos indígenas; Nassau em Pernambuco como lição de administração |
 | 9 | A Restauração de Portugal | Repercussão na colônia |
 | 10 | As Bandeiras | Expansão territorial sob inspiração espiritual |
 | 11 | Os Movimentos Nativistas | Beckman, Filipe dos Santos, gestação da consciência nacional |
-| 12 | No tempo dos Vice-Reis | Consolidação administrativa |
+| 12 | No tempo dos Vice-Reis | Tratado de Methuen e o ouro do Brasil; os mercados de escravos |
 | 13 | Pombal e os Jesuítas | Expulsão da Companhia; juízo da obra |
 | 14 | A Inconfidência Mineira | Tiradentes como sacrifício oblativo |
-| 15 | A Revolução Francesa | Repercussão atlântica; Napoleão e o nascimento de Kardec (1804) |
-| 16 | D. João VI no Brasil | Transferência da Corte; nascimento institucional |
+| 15 | A Revolução Francesa | Revolução, Terror e Napoleão; a corte portuguesa parte para o Brasil e chega em janeiro de 1808 |
+| 16 | D. João VI no Brasil | Abertura dos portos e fundação das instituições |
 | 17 | Primórdios da Emancipação | Movimento de 1817; Pernambuco republicano |
-| 18 | No Limiar da Independência | Cortes de Lisboa, Dia do Fico |
-| 19 | A Independência | 7 de setembro de 1822 |
-| 20 | D. Pedro II | Aclamação do jovem imperador como missionário |
+| 18 | No Limiar da Independência | Cortes de Lisboa; a frota enviada para repatriar D. Pedro |
+| 19 | A Independência | Dia do Fico (9/1/1822) e 7 de setembro de 1822 |
+| 20 | D. Pedro II | Constituição de 1824; Jesus confia a Longinus a missão de renascer como D. Pedro II (2/12/1825) |
 | 21 | Fim do Primeiro Reinado | Abdicação de D. Pedro I |
-| 22 | Bezerra de Menezes | Assembleia espiritual: Ismael designa Bezerra (n. 1831) |
+| 22 | Bezerra de Menezes | Nascimento de Kardec (1804) e seus auxiliares; assembleia espiritual: Ismael designa Bezerra (n. 1831) |
 | 23 | A Obra de Ismael | Bento Mure, Vicente Martins, Grupo Confúcius, Bittencourt Sampaio |
 | 24 | A Regência e o Segundo Reinado | Feijó, Caxias, pacificação |
 | 25 | A Guerra do Paraguai | Diálogo místico de D. Pedro II com Jesus; advertência |
@@ -66,7 +66,7 @@ Esclarecimento (assinado pelo autor espiritual) · Prefácio (assinado por Emman
 
 ## Resumo por eixos
 
-### Eixo 1 — Gestação espiritual do Brasil (caps. 1–2)
+### Eixo 1 — Gestação espiritual do Brasil (caps. 1–3)
 
 A tese fundadora abre a obra: no último quartel do séc. XIV, Jesus visita a Terra e, encontrando o continente europeu medieval ensanguentado pelas Cruzadas, decide transplantar "a árvore do seu Evangelho" para uma região nova. Acompanhado de Helil (mensageiro encarregado da sociologia terrestre), aporta nas matas virgens da futura América do Sul e abençoa a terra "que seria mais tarde o Brasil". A forma geográfica de coração que o território viria a ter — fixada antes mesmo do Tratado de Tordesilhas — é apresentada como desenho prévio do Plano espiritual. Helil reencarna em 1394 como D. Henrique de Sagres (filho de D. João I e D. Filipa de Lancastre), articulando portugueses ao destino. Em 1500, com a chegada de Cabral, Jesus entrega a [[wiki/personalidades/ismael|Ismael]] o estandarte com o lema **"Deus, Cristo e Caridade"** e o nomeia zelador permanente da "Terra do Cruzeiro".
 
@@ -76,13 +76,13 @@ O povo brasileiro é formado por três contribuições providenciais articuladas
 
 ### Eixo 3 — Ciclo monárquico sob Ismael (caps. 8–25)
 
-Os caps. 8 a 25 narram quatro séculos de história brasileira (1500–1865) como execução paciente dos planos de Ismael: invasão holandesa, restauração, bandeiras, movimentos nativistas, Inconfidência, vinda de D. João VI, Independência, aclamação de D. Pedro II — todos eventos sustentados pelas falanges do mensageiro de Jesus. **D. Pedro II** é apresentado como missionário direto, sustentado por inspiração superior. O cap. 25 traz um dos momentos místicos centrais da obra: após a intervenção brasileira no Prata (1849–1853), D. Pedro II é conduzido em sonho à presença de Jesus, que o adverte — *"Pedro, guarda a tua espada na bainha"* — antecipando a Guerra do Paraguai como provação coletiva por aquela exorbitância política.
+Os caps. 8 a 25 narram a história brasileira até a Guerra do Paraguai (1865) como execução paciente dos planos de Ismael: invasão holandesa, restauração, bandeiras, movimentos nativistas, Inconfidência, vinda de D. João VI, Independência, reinado de D. Pedro II — todos eventos sustentados pelas falanges do mensageiro de Jesus. **D. Pedro II** é apresentado como missionário direto, sustentado por inspiração superior. O cap. 25 traz um dos momentos místicos centrais da obra: após a intervenção brasileira no Prata (1849–1853), D. Pedro II é conduzido em sonho à presença de Jesus, que o adverte — *"Pedro, guarda a tua espada na bainha"* — antecipando a Guerra do Paraguai como provação coletiva por aquela exorbitância política.
 
 ### Eixo 4 — Instalação do Espiritismo brasileiro (caps. 22–23, 26–28)
 
 A genealogia espírita do Brasil é fixada com precisão histórica:
 - **1831, 29 de agosto** — nasce no Riacho do Sangue (CE) [[wiki/personalidades/bezerra-de-menezes|Adolfo Bezerra de Menezes]], "o grande discípulo de Ismael", designado pessoalmente na assembleia espiritual narrada no cap. 22.
-- **~1840** — chegam Bento Mure e Vicente Martins, médicos homeopatas-espíritas com o lema "Deus, Cristo e Caridade".
+- **~1840** — chegam Bento Mure e Vicente Martins, médicos homeopatas com o lema "Deus, Cristo e Caridade".
 - **1860** — primeiras publicações espíritas no Brasil.
 - **1863** — Dr. Luís Olímpio Teles de Menezes responde no *Diário da Bahia* à ironia contra o Espiritismo na *Gazeta Médica*.
 - **1869** — desencarnação de Allan Kardec; surge "O Eco de Além-Túmulo", primeiro mensário espírita brasileiro.
@@ -92,14 +92,14 @@ A genealogia espírita do Brasil é fixada com precisão histórica:
 - **1883** — Augusto Elias da Silva lança "Reformador".
 - **1884** — **Federação Espírita Brasileira (FEB)**.
 - **1885** — Grupo Ismael instalado na FEB com Sayão e Bittencourt; Bezerra chamado ao apostolado.
-- **1888 (13/05)** — assinatura da Lei Áurea pela Princesa Isabel, descrita como vitória direta de Ismael "sem maré incendiária de metralha e sangue".
+- **1888 (13/05)** — assinatura da Lei Áurea pela Princesa Isabel, descrita como vitória direta de Ismael sem maré incendiária de metralha e sangue.
 - **1889 (15/11)** — proclamação da República, igualmente sem derramamento de sangue, sob ordem do Mestre.
 - **1890** — fundada a Assistência aos Necessitados.
 - **1895** — Bezerra de Menezes assume a direção unificadora; consolida a FEB como sede da obra de Ismael.
 
 ### Eixo 5 — Maioridade republicana e missão futura (caps. 27, 29–30)
 
-Com a proclamação da República, o Brasil atinge sua "maioridade coletiva". Jesus determina a Ismael uma inflexão de método: o Plano espiritual recua das instituições políticas ("César esclareça o seu próprio coração") e concentra-se na evangelização permanente — *"os meus discípulos encarnados, com o programa da renúncia e do desprendimento dos bens humanos"*. O cap. 29 caracteriza o Espiritismo brasileiro como **Cristianismo redivivo** (em contraste com a vertente experimental/laboratorial europeia): cura mediúnica, água fluidificada, passes, assistência gratuita. O cap. 30 fecha a obra com uma exortação ao espírita brasileiro sobre a responsabilidade da herança — educação, prática evangélica e o reconhecimento de que "só o legítimo ideal cristão poderá espiritualizar o humano".
+Com a proclamação da República, o Brasil atinge sua "maioridade coletiva". Jesus determina a Ismael uma inflexão de método: o Plano espiritual recua das instituições políticas ("César esclareça o seu próprio coração") e concentra-se na evangelização permanente — *os "meus discípulos encarnados [...] com o programa da renúncia e do desprendimento dos bens humanos"*. O cap. 29 caracteriza o Espiritismo brasileiro como **Cristianismo redivivo** (em contraste com a vertente experimental/laboratorial europeia): cura mediúnica, água fluidificada, passes, assistência gratuita. O cap. 30 fecha a obra com uma exortação ao espírita brasileiro sobre a responsabilidade da herança — educação, prática evangélica e o reconhecimento de que "só o legítimo ideal cristão [...] poderá [...] espiritualizar o humano".
 
 ## Temas centrais
 
@@ -119,12 +119,12 @@ Com a proclamação da República, o Brasil atinge sua "maioridade coletiva". Je
 - [[wiki/conceitos/transicao-planetaria]] — pano de fundo macro-histórico da missão brasileira.
 - [[wiki/conceitos/tres-revelacoes]] — Kardec (cap. 22) como compilador do Consolador prometido.
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — aplicada às nações: o Brasil como expiação coletiva e oportunidade redentora.
-- [[wiki/conceitos/reencarnacao]] — [[wiki/personalidades/ismael|Helil]] reencarna em D. Henrique de Sagres; Bezerra como missionário designado.
+- [[wiki/conceitos/reencarnacao]] — Helil reencarna em D. Henrique de Sagres; Bezerra como missionário designado.
 
 ## Personalidades citadas
 
-- [[wiki/personalidades/jesus]] — Senhor e governador espiritual da Terra; presença nos caps. 1, 2, 22, 25, 27, 28.
-- [[wiki/personalidades/ismael]] — zelador do Brasil (alias Helil); figura central da obra.
+- [[wiki/personalidades/jesus]] — Senhor e governador espiritual da Terra; presença nos caps. 1, 3, 20, 22, 25, 27, 28.
+- [[wiki/personalidades/ismael]] — zelador do Brasil; figura central da obra.
 - [[wiki/personalidades/humberto-de-campos]] — autor espiritual.
 - [[wiki/personalidades/chico-xavier]] — médium psicógrafo.
 - [[wiki/personalidades/emmanuel]] — assina o Prefácio.
@@ -134,10 +134,10 @@ Com a proclamação da República, o Brasil atinge sua "maioridade coletiva". Je
 
 ## Divergências
 
-Nenhuma divergência estrutural com o Pentateuco identificada. A obra opera em registro narrativo-providencial, aditivo em relação a Kardec — figuras (Ismael), eventos (a escolha do Brasil) e relações (D. Pedro II como missionário) que Kardec não tematizou, mas que não contradizem suas formulações sobre lei de causa e efeito coletiva (LE q. 132-141), pluralidade dos mundos habitados (ESE cap. III) ou transição planetária (Gênese cap. XI).
+Nenhuma divergência estrutural com o Pentateuco identificada. A obra opera em registro narrativo-providencial, aditivo em relação a Kardec — figuras (Ismael), eventos (a escolha do Brasil) e relações (D. Pedro II como missionário) que Kardec não tematizou, mas que não contradizem suas formulações sobre progresso dos povos (LE q. 776-800), pluralidade dos mundos habitados (ESE cap. III) ou transição planetária (Gênese, cap. XVIII).
 
 ## Fontes
 
 - XAVIER, Francisco Cândido (Humberto de Campos). *Brasil, Coração do Mundo, Pátria do Evangelho*. Rio de Janeiro: FEB, 1938.
 - Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/brasil-coracao-do-mundo-patria-do-evangelho]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Bcm/BcmIntrod.htm>
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Bcm/BcmIntrod.html>

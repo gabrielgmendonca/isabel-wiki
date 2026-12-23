@@ -270,8 +270,8 @@ O chamado do Cristo é universal e se repete: vem de antes do Evangelho, pelos p
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. I, item 9; cap. V, itens 4, 5 e 12; cap. VII, itens 2 e 11; cap. X, itens 4, 11 e 15; cap. XVI, itens 1, 4 e 7; cap. XVII, item 4; cap. XVIII, itens 2 e 12; cap. XX, item 2. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 625, 785, 843, 851, 908, 909, 919, 1000 e 1007. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VI, item 25; cap. VII, itens 13, 16, 17, 19, 20 e 32. 2ª parte, cap. VII, "A rainha de Oude"; cap. VIII, "Szymel Slizgol" e "História de um empregado doméstico". Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. "Ao leitor"; 1ª parte, caps. I, II, V, VI, VIII, IX e X; 2ª parte, caps. II, III, IV, V, VII, VIII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1939. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. "Ao leitor"; 1ª parte, caps. I, II, V, VI, VIII, IX e X; 2ª parte, caps. II, III, IV, V, VII, VIII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. Rio de Janeiro: FEB, 1939. Caps. 7 e 8. Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]].
 - XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*. Rio de Janeiro: FEB, 1950. Cap. 166. Edição: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]].
 - XAVIER, Francisco Cândido (Emmanuel). *Vinha de Luz*. Rio de Janeiro: FEB, 1952. Cap. 100. Edição: [[raw/mediuns/chico-xavier/emmanuel/vinha-de-luz]].

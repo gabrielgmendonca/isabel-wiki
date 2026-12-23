@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Cega de nascença, filha de um meeiro das proximidades de Toulouse, morta em 1855 com quarenta e cinco anos. Dedicou-se ao ensino do catecismo às crianças pobres, sabendo-o de cor — inclusive após mudança do texto. Numa noite de inverno, guiou a tia através de uma floresta com caminhos lamacentos, declarando ver sobre seu ombro uma luz que a conduzia. Evocada na Sociedade de Paris em maio de 1865.
+Cega de nascença, filha de um meeiro das proximidades de Toulouse, morta em 1855 com quarenta e cinco anos. Dedicou-se ao ensino do catecismo às crianças pobres, sabendo-o de cor — inclusive após mudança do texto. Numa noite de inverno, guiou a tia através de uma floresta com caminhos lamacentos, declarando ver sobre seu ombro uma luz que a conduzia. Evocada em Paris em maio de 1865.
 
 ## Situação no mundo espiritual
 
@@ -31,4 +31,4 @@ Confirmou que a luz era seu anjo guardião. Reconheceu que a cegueira era justa 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Françoise Vernhes". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Françoise Vernhes". Trad. Maria Leonor Loureiro. IPEAK.

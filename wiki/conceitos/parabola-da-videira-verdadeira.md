@@ -18,11 +18,11 @@ Alegoria pronunciada por Jesus no discurso de despedida, durante a Última Ceia 
 
 ## Ensino de Kardec
 
-A parábola condensa, em linguagem agrária, o que Kardec desenvolve no cap. XVII do ESE ("Sede perfeitos"): **a única prova legítima de discipulado é o fruto moral**.
+Kardec não comenta esta parábola. A leitura abaixo é do estudante, por aproximação com o cap. XVII do ESE ("Sede perfeitos") e com a árvore que se conhece pelo fruto (ESE, cap. XXI): **a prova do discipulado é o fruto moral**.
 
 - **A videira e as varas** — Jesus não pede adesão intelectual à sua pessoa, mas **permanência vital** em seu ensino. "Estai em mim, e eu em vós" (Jo 15:4) significa assimilar a moral do Cristo a ponto de ela circular na vida do discípulo como a seiva circula no ramo. A [[wiki/conceitos/fe-raciocinada|fé raciocinada]] (ESE, cap. XIX) é precisamente essa assimilação interior, não uma crença exterior.
 
-- **O lavrador que poda** — "Toda a vara [...] que dá fruto, limpa, para que dê mais fruto" (Jo 15:2). A poda é figura das provas: o Pai retira o que é supérfluo no discípulo já frutífero, para que produza mais. É a mesma ideia de provas e expiações (LE, q. 258–273; ESE, cap. V) — o sofrimento, bem compreendido, aperfeiçoa quem já caminha.
+- **O lavrador que poda** — "limpa toda aquela que dá fruto, para que dê mais fruto" (Jo 15:2). A poda é figura das provas: o Pai retira o que é supérfluo no discípulo já frutífero, para que produza mais. É a mesma ideia de provas e expiações (LE, q. 258–273; ESE, cap. V) — o sofrimento, bem compreendido, aperfeiçoa quem já caminha.
 
 - **O ramo seco, lançado fora** — quem se separa do tronco da moral do Cristo perde a vitalidade espiritual. "Lançado no fogo" não é condenação eterna: Kardec recusa essa leitura em *O Céu e o Inferno* (1ª parte, caps. IV–VII). É figura da esterilidade moral e das consequências temporárias do afastamento, reversíveis pelo arrependimento e pela reforma íntima.
 
@@ -71,4 +71,4 @@ Nenhuma divergência registrada com o Pentateuco. A leitura dogmática tradicion
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Evangelho segundo João, cap. 15. Texto integral: [[wiki/biblia/joao/15]].
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Caps. VI, XI, XV, XVII, XIX.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Questões 258–273, 886.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Guillon Ribeiro. FEB. 1ª parte, caps. IV–VII.
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IV–VII.

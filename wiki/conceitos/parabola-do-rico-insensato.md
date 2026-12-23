@@ -14,7 +14,7 @@ Parábola contada por Jesus quando alguém na multidão lhe pediu que fizesse o 
 
 ## Texto da parábola
 
-> "Então, no meio da turba, um homem lhe disse: Mestre, dize a meu irmão que divida comigo a herança que nos tocou. Jesus lhe disse: Ó homem! quem me designou para vos julgar, ou para fazer as vossas partilhas? E acrescentou: Tende o cuidado de preservar-vos de toda a avareza, porquanto, seja qual for a abundância em que o homem se encontre, sua vida não depende dos bens que ele possua." (S. Lucas, 12:13–15)
+Então, no meio da turba, um homem lhe disse: Mestre, dize a meu irmão que divida comigo a herança que nos tocou. Jesus lhe disse: Ó homem! quem me designou para vos julgar, ou para fazer as vossas partilhas? E acrescentou: Tende o cuidado de preservar-vos de toda a avareza, porquanto, seja qual for a abundância em que o homem se encontre, sua vida não depende dos bens que ele possua. (S. Lucas, 12:13–15)
 
 > "Disse-lhes a seguir esta parábola: Havia um rico homem cujas terras tinham produzido extraordinariamente e que se entretinha a pensar consigo mesmo, assim: Que hei de fazer, pois já não tenho lugar onde possa encerrar tudo o que vou colher? Aqui está, disse, o que farei: Demolirei os meus celeiros e construirei outros maiores, onde porei toda a minha colheita e todos os meus bens. E direi a minha alma: Minha alma, tens de reserva muitos bens para longos anos; repousa, come, bebe, goza. Mas, Deus, ao mesmo tempo, disse ao homem: Que insensato és! Esta noite mesmo tomar-te-ão a alma; para que servirá o que acumulaste?" (S. Lucas, 12:16–20)
 
@@ -26,11 +26,11 @@ Kardec situa esta parábola no capítulo XVI do ESE ("Não se Pode Servir a Deus
 
 - A parábola ilustra a **futilidade de acumular sem partilhar**. O rico insensato planeja para "longos anos", esquecido de que sua vida não lhe pertence. Acumula tesouros na Terra, mas está vazio diante de Deus.
 
-- Kardec desenvolve este tema nos itens seguintes (ESE, cap. XVI, itens 7–14), mostrando que a riqueza em si não é condenada, mas o **apego exclusivo** a ela. O homem é depositário, não proprietário, dos bens que Deus lhe confia. A verdadeira riqueza é a que se leva ao deixar a Terra: "a inteligência, os conhecimentos, as qualidades morais" (ESE, cap. XVI, item 9).
+- O tema é desenvolvido nos itens seguintes, primeiro por Kardec (itens 7–8), depois pelos Espíritos (ESE, cap. XVI, itens 9–15), mostrando que a riqueza em si não é condenada, mas o **apego exclusivo** a ela. O homem é depositário, não proprietário, dos bens que Deus lhe confia. A verdadeira riqueza é a que se leva ao deixar a Terra: "a inteligência, os conhecimentos, as qualidades morais" (ESE, cap. XVI, item 9).
 
 - A parábola dos talentos (ESE, cap. XVI, item 6) complementa o ensino: ao rico insensato que enterra seus bens para si corresponde o servo que esconde o talento na terra. Ambos falham na missão de fazer frutificar o que receberam.
 
-- O ensino se conecta à máxima "Não acumuleis tesouros na Terra, onde a ferrugem e os vermes os comem" (S. Mateus, 6:19), citada por Kardec no capítulo XXV (ESE, cap. XXV, item 5).
+- O ensino se conecta à máxima "Não acumuleis tesouros na Terra, onde a ferrugem e os vermes os comem" (S. Mateus, 6:19), citada por Kardec no capítulo XXV (ESE, cap. XXV, item 6).
 
 ## Aplicação prática
 

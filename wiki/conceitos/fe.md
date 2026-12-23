@@ -14,19 +14,19 @@ Sentimento inato no homem, a consciência do próprio destino. A fé, no ensino 
 
 ### Fé natural e fé religiosa
 
-A fé, em sentido amplo, é a confiança que o homem deposita no cumprimento de uma coisa, a certeza moral que escapa à demonstração direta. "A fé verdadeira é a que pode encarar a razão face a face, em todas as épocas da humanidade" (ESE, cap. XIX, item 7).
+A fé, em sentido amplo, é a confiança que o homem deposita no cumprimento de uma coisa, a certeza moral que escapa à demonstração direta. "Fé inabalável só o é a que pode encarar de frente a razão em todas as épocas da humanidade" (ESE, cap. XIX, item 7).
 
-Kardec distingue a fé inata — pressentimento das faculdades e do destino futuro do Espírito — da fé religiosa, que se dirige a pontos particulares de doutrina. A primeira é natural a todo ser humano; a segunda depende de educação e pode ser cega ou raciocinada (ESE, cap. XIX, item 2).
+Kardec distingue a fé inata — pressentimento das faculdades e do destino futuro do Espírito — da fé religiosa, que se dirige a pontos particulares de doutrina. A primeira é natural a todo ser humano; a segunda depende de educação e pode ser cega ou raciocinada (ESE, cap. XIX, itens 6 e 12).
 
 ### Fé cega vs. fé raciocinada
 
-A fé cega não examina: aceita sem verificação tanto o verdadeiro quanto o falso, e se choca contra a razão ao primeiro embate. A fé raciocinada se apoia no raciocínio e nos fatos: a fé raciocinada, aquela que se baseia nos fatos e na lógica, não deixa nenhuma obscuridade; o homem crê porque tem certeza, e só se tem certeza quando se compreende (ESE, cap. XIX, item 6). É a fé que o Espiritismo propõe: inabalável porque compreende.
+A fé cega não examina: aceita sem verificação tanto o verdadeiro quanto o falso, e se choca contra a razão ao primeiro embate. A fé raciocinada se apoia no raciocínio e nos fatos: a fé raciocinada, aquela que se baseia nos fatos e na lógica, não deixa nenhuma obscuridade; o homem crê porque tem certeza, e só se tem certeza quando se compreende (ESE, cap. XIX, item 7). É a fé que o Espiritismo propõe: inabalável porque compreende.
 
 Ver [[wiki/conceitos/fe-raciocinada]] para desenvolvimento completo.
 
 ### Fé e obras
 
-A fé sem obras é morta — princípio reafirmado pelo Espiritismo. "Não basta crer, é preciso praticar" é ensinamento recorrente dos Espíritos superiores. A parábola da figueira seca ilustra essa relação: a árvore que não produz frutos é cortada (ESE, cap. XIX; ver [[wiki/conceitos/parabola-da-figueira-seca]]).
+A fé sem obras é morta — princípio reafirmado pelo Espiritismo. Não basta crer, é preciso praticar é ensinamento recorrente dos Espíritos superiores. A parábola da figueira seca ilustra essa relação: a árvore que só tem folhas e não dá frutos seca (ESE, cap. XIX; ver [[wiki/conceitos/parabola-da-figueira-seca]]).
 
 #### A leitura matriz: Tiago 2
 
@@ -40,15 +40,15 @@ A formulação **escritural matriz** do princípio "fé sem obras é morta" est�
 
 Três pontos para a leitura espírita:
 
-1. **A fé que os demônios também têm** (2:19) é a fé como mera crença em proposições sobre Deus — assentimento intelectual sem efeito moral. Tiago a rejeita explicitamente como salvífica. Convergência total com Kardec (ESE cap. XIX, item 7): "o que caracteriza a fé verdadeira é a ação".
+1. **A fé que os demônios também têm** (2:19) é a fé como mera crença em proposições sobre Deus — assentimento intelectual sem efeito moral. Tiago a rejeita explicitamente como salvífica. Convergência total com Kardec (ESE cap. XIX, item 11): "para ser proveitosa, a fé tem de ser ativa".
 2. **[[wiki/personalidades/abraao|Abraão]] como exemplo paradigmático** — o mesmo Abraão louvado por Paulo em Rm 4 como justificado pela fé. Tiago e Paulo não se contradizem; descrevem a mesma fé viva, em ângulos polêmicos opostos: Paulo contra o legalismo judaizante (que pretendia justificar pelas "obras da Lei"), Tiago contra o fideísmo desencarnado (que pretendia justificar por mera profissão verbal). A mesma fé, dois alvos polêmicos.
-3. **"A fé cooperou com as suas obras, e pelas obras a fé foi aperfeiçoada"** (2:22) — a relação fé/obra não é cronológica (primeiro fé, depois obra) nem competitiva (qual delas justifica?), mas **circular e construtiva**: a fé suscita o ato, e o ato confirma e aprofunda a fé. É a mesma chave da [[wiki/conceitos/parabola-da-figueira-seca|parábola da figueira seca]] (ESE cap. XIX) — a árvore *é* sua frutificação.
+3. **"A fé cooperou com as suas obras, e que pelas obras a fé foi aperfeiçoada"** (2:22) — a relação fé/obra não é cronológica (primeiro fé, depois obra) nem competitiva (qual delas justifica?), mas **circular e construtiva**: a fé suscita o ato, e o ato confirma e aprofunda a fé. É a mesma chave da [[wiki/conceitos/parabola-da-figueira-seca|parábola da figueira seca]] (ESE cap. XIX) — a árvore *é* sua frutificação.
 
 Ver [[wiki/obras/epistola-de-tiago]] para análise completa da carta e [[wiki/personalidades/tiago-irmao-do-senhor]] para o autor.
 
 ### Fé como motor do progresso
 
-O Espírito S. Luís ensina que a fé é o remédio para o sofrimento: Crê e caminha! A fé é o farol que dissipa as trevas (ESE, cap. XIX, item 12). A fé dá coragem para enfrentar as provas e resignação para aceitar as que não se podem evitar.
+A fé é, no ESE, remédio para o sofrimento: "Crede e esperai sem desfalecimento: os milagres são obras da fé" (ESE, cap. XIX, item 11). A fé dá coragem para enfrentar as provas e resignação para aceitar as que não se podem evitar.
 
 ### Definição escritural matriz: Hebreus 11
 
@@ -60,9 +60,9 @@ A formulação mais densa da fé no Novo Testamento está no início do cap. 11 
 
 Três convergências com a chave de Kardec:
 
-1. **Fé como fundamento**, não suspensão do juízo (11:1) — "a fé é o firme fundamento das coisas que se esperam". Coerente com ESE cap. XIX, item 6: "o homem crê porque tem certeza, e só se tem certeza quando se compreende". A fé espírita não é saída da razão — é plataforma sobre a qual a razão se move em direção às "coisas que se não vêem" (vida espírita, perispírito, progresso póstumo).
+1. **Fé como fundamento**, não suspensão do juízo (11:1) — "a fé é o firme fundamento das coisas que se esperam". Coerente com ESE cap. XIX, item 7: "A criatura então crê, porque tem certeza, e ninguém tem certeza senão porque compreendeu". A fé espírita não é saída da razão — é plataforma sobre a qual a razão se move em direção às "coisas que se não vêem" (vida espírita, perispírito, progresso póstumo).
 2. **Teísmo moral mínimo** (11:6) — basta crer que Deus **existe** e que é **galardoador dos que o buscam**. O Deus de Hebreus é justo (retribui segundo as obras, cf. LE q. 964) e acessível (quem o busca, o encontra). Formulação compatível com a [[wiki/conceitos/fe-raciocinada|fé raciocinada]] de qualquer pessoa séria em qualquer tradição.
-3. **Galeria dos patriarcas pela fé** (Hb 11:4–38) — Abel, Enoque, Noé, Abraão, Sara, Moisés, Raabe, os juízes, Davi, os profetas. A fé é mostrada em **atos**: deixar a terra natal (Abraão), resistir ao Egito (Moisés), morrer em confiança sem ver a promessa (os patriarcas). A mesma chave de ESE cap. XIX, item 7: "o que caracteriza a fé verdadeira é a ação".
+3. **Galeria dos patriarcas pela fé** (Hb 11:4–38) — Abel, Enoque, Noé, Abraão, Sara, Moisés, Raabe, os juízes, Davi, os profetas. A fé é mostrada em **atos**: deixar a terra natal (Abraão), resistir ao Egito (Moisés), morrer em confiança sem ver a promessa (os patriarcas). A mesma chave de ESE cap. XIX, item 11: "para ser proveitosa, a fé tem de ser ativa".
 
 O versículo-síntese da galeria — "confessaram que eram estrangeiros e peregrinos na terra [...] desejam uma melhor, isto é, a celestial" (Hb 11:13, 16) — é formulação bíblica da **encarnação como peregrinação**, coerente com a leitura espírita da Terra como [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] e da pátria verdadeira como a vida do Espírito.
 

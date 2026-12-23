@@ -18,9 +18,9 @@ Faculdade pela qual o pensamento — emitido em ondas mentais persistentes — *
 
 Kardec não cunha o termo "ideoplastia" — termo posterior, do espiritualismo do fim do séc. XIX — mas a coisa que ele descreve está fixada no Pentateuco e nas Obras Póstumas.
 
-### Imagens fluídicas (OPE)
+### Imagens fluídicas (Gênese e OPE)
 
-> "O pensamento [...] cria imagens fluídicas e se reflete no envoltório perispiritual como num espelho; nele toma corpo e ali, de algum modo, se fotografa." (OPE, "Manifestações dos Espíritos — Fotografia e telegrafia do pensamento")
+> "criando imagens fluídicas, o pensamento se reflete no envoltório perispirítico, como num espelho; toma nele corpo e aí de certo modo se fotografa." (Gênese, cap. XIV, item 15; cf. OPE, "Fotografia e telegrafia do pensamento")
 
 A doutrina de Kardec da **fotografia do pensamento** já contém o princípio: pensar é plasmar, e o plasmado tem realidade fluídica. Videntes e médiuns leem as imagens fluídicas como o aparelho fotográfico revela a chapa.
 
@@ -30,7 +30,7 @@ LM 2ª parte, caps. VI–VII trata as aparições como condensação fluídica: 
 
 ### Couraça moral (Gênese)
 
-> "O perispírito é uma couraça a que se deve dar a melhor têmpera possível. Ora, como as suas qualidades guardam relação com as da alma, importa se trabalhe por melhorá-la." (Gênese, cap. XIV, item 21)
+> "O perispírito, portanto, é uma couraça a que se deve dar a melhor têmpera possível. Ora, como as suas qualidades guardam relação com as da alma, importa se trabalhe por melhorá-la." (Gênese, cap. XIV, item 21)
 
 A qualidade moral do Espírito modula a sua plasticidade fluídica. Pensamentos elevados plasmam formas estáveis e luminosas; pensamentos viciosos plasmam formas-vampiros que retornam sobre o emissor. Princípio retomado, expandido e aplicado por André Luiz.
 
@@ -46,7 +46,7 @@ A analogia esclarece três pontos: (a) o pensamento é fluido real, não metáfo
 
 ### O caso paradigmático da pulseira (cap. 19)
 
-> "Mentalizemos o orientador desencarnado, numa sessão de ectoplasmia regularmente controlada, quando esteja constituindo a forma de um braço com os recursos exteriorizados do médium, a planejar maior desdobramento do trabalho em curso. Se, no mesmo instante, o experimentador terrestre, tocando a forma tangível, solicita: — 'uma pulseira, quero uma pulseira no braço' —, de imediato a mente do médium recolhe o impacto da determinação e, em vez de prosseguir sob o controle benevolente do operador desencarnado, passa a obedecer ao investigador humano, centralizando de modo inconveniente, a própria onda mental induzida sobre o braço já parcialmente materializado, aí plasmando a pulseira nas condições reclamadas." (*Mecanismos*, cap. 19)
+> "Mentalizemos o orientador desencarnado, numa sessão de ectoplasmia regularmente controlada, quando esteja constituindo a forma de um braço com os recursos exteriorizados do médium, a planejar maior desdobramento do trabalho em curso. Se, no mesmo instante, o experimentador terrestre, tocando a forma tangível, solicita, por exemplo: — “uma pulseira, quero uma pulseira no braço”, — de imediato a mente do médium recolhe o impacto da determinação e, em vez de prosseguir sob o controle benevolente do operador desencarnado, passa a obedecer ao investigador humano, centralizando de modo inconveniente, a própria onda mental induzida sobre o braço já parcialmente materializado, aí plasmando a pulseira nas condições reclamadas." (*Mecanismos*, cap. 19)
 
 O caso é decisivo para a prática mediúnica: pesquisador insistente **passa a hipnotizar o médium**, desviando o controle do orientador desencarnado e adulterando o programa da sessão. Não é fraude; é interferência ideoplástica involuntária.
 
@@ -73,12 +73,12 @@ A categoria mais ampla **forma-pensamento** (cf. *Mecanismos*, caps. 4, 11, 17) 
 ### Disciplina de sessões mediúnicas
 
 1. **Pesquisador silencioso é parte da sessão.** Pedidos, desafios e ordens dirigidos a formas em materialização **derrotam** a operação. A função do círculo encarnado é manter onda harmônica, não testar.
-2. **Médium não é cobaia.** Onde se "multiplicam instâncias, além da fiscalização compreensível e justa", os participantes "se transformam em hipnotizadores incômodos, ao invés de estudiosos equilibrados" (cap. 19).
+2. **Médium não é cobaia.** Onde se multiplicam "instâncias, além da fiscalização compreensível e justa", os participantes "se transformam em hipnotizadores incômodos, ao invés de estudiosos equilibrados" (cap. 19).
 3. **Higiene mental é técnica de sessão.** Pensamentos fúteis dos circunstantes são ingredientes ideoplásticos — entram no plasma, viciam o produto.
 
 ### Higiene cotidiana
 
-A ideoplastia opera fora de sessões: cada concentração mental persistente — ódio, ciúme, medo, paixão obsessiva — plasma forma que retorna sobre o emissor. Daí a regra moral espírita "nada plante em ódio, nada colha em remorso" (cf. ESE cap. XII).
+A ideoplastia opera fora de sessões: cada concentração mental persistente — ódio, ciúme, medo, paixão obsessiva — plasma forma que retorna sobre o emissor. Daí a regra moral espírita não plantar em ódio, para não colher em remorso.
 
 ### Diagnóstico de obsessões idolátricas
 
@@ -101,5 +101,5 @@ Pessoas presas a tabus religiosos ou a ritos mágicos aviltados precisam ser **c
 
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, caps. VI–VII (aparições e bicorporeidade). FEB.
 - Kardec, Allan. *A Gênese*, cap. XIV, itens 18, 21. FEB.
-- Kardec, Allan. *Obras Póstumas*, "Manifestações dos Espíritos — Fotografia e telegrafia do pensamento". FEB.
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. Caps. 4, 11, 19. Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- Kardec, Allan. *Obras Póstumas*, "Fotografia e telegrafia do pensamento". FEB.
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. Caps. 4, 11, 19. Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].

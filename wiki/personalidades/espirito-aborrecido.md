@@ -34,4 +34,4 @@ O guia do médium o definiu como "um desocupado do mundo dos Espíritos como o f
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Um Espírito aborrecido". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Um Espírito aborrecido". Trad. Maria Leonor Loureiro. IPEAK.

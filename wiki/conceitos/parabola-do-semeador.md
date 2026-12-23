@@ -14,13 +14,13 @@ Parábola narrada por Jesus para descrever as quatro maneiras pelas quais os hom
 
 ## Texto da parábola
 
-> "Tendo saído o semeador a semear, uma parte da semente caiu ao pé do caminho, e vieram as aves do céu e a comeram; outra parte caiu em terreno pedregoso, onde não havia terra bastante; e logo nasceu, porque a terra era pouca; mas tendo saído o sol, queimou-se e, como não tinha raízes, secou; outra caiu entre espinhos, e os espinhos, crescendo, a abafaram; outra, enfim, caiu em boa terra e deu fruto, rendendo um cem, outro sessenta, outro trinta por um." (S. Mateus, 13:3–8)
+> "Eis que o semeador saiu a semear. E, quando semeava, uma parte da semente caiu ao pé do caminho, e vieram as aves, e comeram-na; E outra parte caiu em pedregais, onde não havia terra bastante, e logo nasceu, porque não tinha terra funda; Mas, vindo o sol, queimou-se, e secou-se, porque não tinha raiz. E outra caiu entre espinhos, e os espinhos cresceram e sufocaram-na. E outra caiu em boa terra, e deu fruto: um a cem, outro a sessenta e outro a trinta." (S. Mateus, 13:3–8)
 
 Jesus mesmo explica a parábola aos discípulos (S. Mateus, 13:18–23).
 
 ## Ensino de Kardec
 
-Kardec interpreta as quatro categorias de terreno como quatro tipos de receptividade à Doutrina Espírita (ESE, cap. XVII, itens 5–6):
+Kardec transcreve a parábola (ESE, cap. XVII, item 5) e a aplica às "diferentes categorias espíritas": os que nos fenômenos "mais não veem do que fatos curiosos"; os que só se interessam pelo "lado brilhante das comunicações"; os que admiram os conselhos "para serem aplicados aos outros e não a si próprios"; e aqueles em quem a semente "cai em terra boa e dá frutos" (ESE, cap. XVII, item 6). A correspondência terreno a terreno, a seguir, é do estudante:
 
 1. **A semente à beira do caminho** — os que ouvem sem prestar atenção, que se aproximam do Espiritismo por mera curiosidade dos fenômenos, sem interesse pela reforma moral. A palavra não penetra.
 
@@ -30,11 +30,11 @@ Kardec interpreta as quatro categorias de terreno como quatro tipos de receptivi
 
 4. **A boa terra** — os que recebem a palavra com sinceridade, cultivam-na pela prática constante da caridade e da reforma íntima, e produzem frutos abundantes. São os que não se limitam a crer, mas vivem segundo o Evangelho.
 
-Kardec observa que essa parábola é a condenação do egoísmo, da indiferença, do amor das riquezas e da vaidade (ESE, cap. XVII, item 6).
+Para Kardec, a parábola "exprime perfeitamente os matizes existentes na maneira de serem utilizados os ensinos do Evangelho", e se aplica também às "diferentes categorias espíritas" (ESE, cap. XVII, item 6).
 
 ## Na palestra de Carlos Mendonça
 
-Carlos Mendonça, em estudo no Centro Espírita Bezerra de Menezes de Estácio, aborda a parábola a partir de Marcos 4:1–25 (complementando a versão de Mateus usada por Kardec). Destaca o valor pedagógico das parábolas como recurso que preservou os ensinamentos ao longo dos séculos, citando Vinícius (Pedro de Camargo): "Jesus como sábio educador costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os ouvintes" (*Em torno do Mestre*). Ressalta que a parábola não é pessimista — a produção do bom solo compensa toda semente perdida — e que a persistência de Jesus em ensinar, mesmo ciente da resistência, é modelo de perseverança para todo cristão (ver [[wiki/obras/parabola-do-semeador-carlos-mendonca]]).
+Carlos Mendonça, em estudo no Centro Espírita Bezerra de Menezes de Estácio, aborda a parábola a partir de Marcos 4:1–25 (complementando a versão de Mateus usada por Kardec). Destaca o valor pedagógico das parábolas como recurso que preservou os ensinamentos ao longo dos séculos, citando Vinícius (Pedro de Camargo): "Jesus, como sábio educador, costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os seus ouvintes" (*Em torno do Mestre*). Ressalta que a parábola não é pessimista — a produção do bom solo compensa toda semente perdida — e que a persistência de Jesus em ensinar, mesmo ciente da resistência, é modelo de perseverança para todo cristão (ver [[wiki/obras/parabola-do-semeador-carlos-mendonca]]).
 
 ## Aplicação prática
 

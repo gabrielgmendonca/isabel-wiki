@@ -38,7 +38,7 @@ Kardec articula, em poucas linhas, três componentes que estruturam a doutrina d
 
 O detalhe fisiológico — "organização física débil e delicada, que o torna propício a todas as impressões" — é doutrina, não observação biológica marginal. A infância é o período em que:
 
-- O Espírito encarnado está em estado de **relativa plasticidade** (LE, q. 379–385); as tendências viciosas trazidas de existências anteriores encontram-se temporariamente adormecidas.
+- O Espírito encarnado está em estado de **relativa plasticidade**: na infância é mais acessível às impressões que recebe (LE, q. 383), e só ao sair da adolescência retoma a natureza que lhe é própria (LE, q. 385).
 - A influência dos pais tem peso desproporcional porque se exerce antes das paixões se reafirmarem.
 - A educação moral pode corrigir propensões **antes** que elas se cristalizem em hábito.
 
@@ -50,7 +50,7 @@ A imagem das "árvores do jardim" é rara em Kardec pelo traço polêmico: há p
 
 - Denuncia a inversão de prioridades entre o efêmero (a colheita) e o eterno (a formação de um Espírito).
 - Reconhece implicitamente que *formar caráter é arte* — exige técnica, tempo, paciência, correção. Não vem espontaneamente.
-- Contra a ilusão da "criança que cresce sozinha": o jardim abandonado não produz árvore boa; o filho abandonado não forma caráter por acidente.
+- Contra a ilusão da *criança que cresce sozinha*: o jardim abandonado não produz árvore boa; o filho abandonado não forma caráter por acidente.
 
 ### Responsabilidade simétrica com o livre-arbítrio
 
@@ -67,8 +67,8 @@ Cada Espírito conserva seu livre-arbítrio; os pais respondem pelo que **fizera
 A expressão "partilharão dos sofrimentos do filho na vida futura" aponta para dois mecanismos conhecidos em outras partes do Pentateuco:
 
 - **Expiação correlativa** — quem descuidou da missão reencontra condições que exigem reparação (LE, q. 990–1002; C&I, 1ª parte, cap. VII, item 17).
-- **Reencontros reencarnatórios** — pais e filhos costumam reencontrar-se em existências posteriores (LE, q. 394, q. 769, q. 775), e a negligência de uma vida pode exigir tutela agravada na seguinte.
-- **Afeição que persiste** — o afeto verdadeiro não se extingue; o sofrimento do filho mal educado atinge o pai responsável ainda depois da morte (LE, q. 934, q. 935).
+- **Reencontros reencarnatórios** — o parentesco funda-se muitas vezes em afeições anteriores (LE, q. 205), e os que se estimaram podem sentir-se atraídos em outra existência (LE, q. 386).
+- **Afeição que persiste** — o Espírito é sensível à lembrança e às saudades dos que lhe eram caros na Terra (LE, q. 936).
 
 ### O que a missão paterna **não** exige
 
@@ -79,7 +79,7 @@ A expressão "partilharão dos sofrimentos do filho na vida futura" aponta para 
 ### Aplicação prática
 
 1. **Educação como eixo** — a missão paterna é fundamentalmente **formação moral**, não apenas provimento material. O filho bem alimentado e mal formado é missão descumprida.
-2. **Exemplo antes do discurso** — Kardec volta ao tema em ESE, cap. XIV: "A semente mais fecunda é o exemplo." A pedagogia ordinária dos bons costumes supera qualquer catequese formal.
+2. **Exemplo antes do discurso** — a máxima "Pregai pelo exemplo" (ESE, cap. XIX, item 11), dita ali da fé, aplica-se aos pais. A pedagogia ordinária dos bons costumes supera qualquer catequese formal.
 3. **Janela da infância** — urgência em aproveitar o período de plasticidade; a educação moral depois da adolescência enfrenta terreno já ocupado.
 4. **Pais como Espíritos em prova** — reconhecer que a paternidade é também prova do próprio pai, não só obra em favor do filho. O atrito educativo lapida ambos.
 5. **Para casais espíritas** — a doutrina rejeita a ideia de filho como "posse" ou "projeto narcísico". É Espírito confiado, com destino próprio, cuja direção se oferece, não se impõe.
@@ -87,9 +87,9 @@ A expressão "partilharão dos sofrimentos do filho na vida futura" aponta para 
 ### Eco doutrinário
 
 - *O Evangelho Segundo o Espiritismo*, cap. XIV — "Honrai vosso pai e vossa mãe": desenvolve a ligação recíproca, a piedade filial e a responsabilidade parental.
-- *O Livro dos Espíritos*, q. 379–385 — infância como período de plasticidade moral.
-- *O Livro dos Espíritos*, q. 685, q. 775 — [[wiki/conceitos/familia|família]] como escola de aperfeiçoamento; laços que transcendem a existência corporal.
-- Léon Denis, *O Problema do Ser e do Destino*, cap. XXI — paternidade e hereditariedade moral.
+- *O Livro dos Espíritos*, q. 383 e 385 — infância como período de plasticidade moral.
+- *O Livro dos Espíritos*, q. 205, q. 774–775 — [[wiki/conceitos/familia|família]] como escola de aperfeiçoamento; laços que transcendem a existência corporal.
+- Léon Denis, *O Problema do Ser e do Destino*, cap. 15 — as crianças-prodígio e a hereditariedade.
 
 ## Conceitos relacionados
 

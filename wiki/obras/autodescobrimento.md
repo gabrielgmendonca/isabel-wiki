@@ -50,7 +50,7 @@ A ancoragem em [[wiki/personalidades/allan-kardec]] aparece explicitamente no en
 
 ### Cap. 1 — O Ser Real
 
-Complexidades da energia, interação Espírito-matéria, problemas da evolução. Recupera Einstein ("conjunto eletrônico regido pela consciência") para defender o ser humano como "agrupamento de energias em diferentes níveis de vibrações". Doenças resultam do "uso inadequado das energias, da inconsciência do ser em relação à vida e à sua finalidade". Apresenta o modelo trino (Espírito → perispírito → corpo) como "condensação de moléculas" sob comando da consciência. Anuncia o programa: "É imprescindível um constante *renascer* do indivíduo, pelo renovar da sua consciência, aprofundando-se no autodescobrimento."
+Complexidades da energia, interação Espírito-matéria, problemas da evolução. Recupera Einstein (conjunto eletrônico regido pela consciência) para defender o ser humano como "agrupamento de energias em diferentes níveis de vibrações". Doenças resultam do "uso inadequado das energias, da inconsciência do ser em relação à vida e à sua finalidade". Apresenta o modelo trino (Espírito → perispírito → corpo) como "condensação de moléculas" sob comando da consciência. Anuncia o programa: "É imprescindível um constante *renascer* do indivíduo, pelo renovar da sua consciência, aprofundando-se no autodescobrimento."
 
 ### Cap. 2 — Equipamentos existenciais
 
@@ -98,7 +98,7 @@ Sobre **perda pela morte**: "o próprio verbo perder, nessa conceituação, enco
 
 O amor (do "queixo para baixo" — fisiológico, sensorial — ao "queixo para cima" — psicológico, idealístico), os sofrimentos (físicos, morais, emocionais, espirituais — com tipologia explícita), **estar e ser**, abnegação e humildade.
 
-A distinção **estar × ser** é chave terapêutica: "O que se *está,* deixa-se, passa; o que se *é,* permanece. Pode-se nascer enfermo ou sadio, o que significaria *ser*. Não obstante, através de uma boa programação mental, o ser doente pode transformar-se em apenas *estar* por um período". Crítica explícita ao masoquismo religioso (cilícios, jejuns injustificáveis, macerações) lido como "sadismo cruel" — Jesus jejuou para "preparar o organismo para bem suportar os testemunhos morais", "Ele encontrava beleza e prazer nos *lírios do campo*, nas *aves do céu*", "jamais se reportou à busca do sofrimento como recurso de salvação".
+A distinção **estar × ser** é chave terapêutica: "O que se *está,* deixa-se, passa; o que se *é,* permanece. Pode-se nascer enfermo ou sadio, o que significaria *ser*. Não obstante, através de uma boa programação mental, o ser doente pode transformar-se em apenas *estar* por um período". Crítica explícita ao masoquismo religioso (cilícios, jejuns injustificáveis, macerações) lido como "sadismo cruel" — Jesus jejuou para preparar "o organismo para bem suportar os testemunhos morais", "Ele encontrava beleza e prazer nos *lírios do campo*, nas *aves do céu*", "jamais se reportou à busca do sofrimento como recurso de salvação".
 
 ### Cap. 12 — Triunfo sobre o ego
 
@@ -119,7 +119,7 @@ A **libertação pessoal** é articulada via os **três olhos de São Boaventura
 5. **Conteúdos perturbadores** — raiva, ressentimento, lamentação, perda pela morte, amargura — tratados como reações normais a serem canalizadas, não reprimidas; releitura do perdão como diluição amorosa, não esquecimento culpabilizado.
 6. **Distinção estar × ser** — chave terapêutica para superação do conflito identitário e do medo da crítica.
 7. **Infância psicológica** — criança interior reativa que governa o adulto não amadurecido; reencontro consciente como passo decisivo do amadurecimento emocional.
-8. **Triunfo sobre o ego e conquista do Si** — culminância no "Espírito bem-aventurado; puro Espírito" (LE) com os três olhos de São Boaventura como modelo de visão integrada.
+8. **Triunfo sobre o ego e conquista do Si** — culminância no "Espírito bem-aventurado; Espírito puro" (LE, q. 170) com os três olhos de São Boaventura como modelo de visão integrada.
 
 ## Conceitos tratados
 
@@ -140,22 +140,22 @@ A **libertação pessoal** é articulada via os **três olhos de São Boaventura
 - [[wiki/personalidades/allan-kardec]] — interrogação ao final do cap. 12, retomada da questão fundadora sobre o Espírito após a última reencarnação.
 - [[wiki/personalidades/paulo-de-tarso]] — citado em 1Cor 15:33 ("As más companhias corrompem os bons costumes") na abertura do cap. 6.
 
-### Personalidades históricas mencionadas (sem página na wiki)
+### Personalidades históricas mencionadas
 
 - **Pioneiros da Psicologia Humanista/Transpessoal**: Abraham Maslow, Stanislav Grof, Elisabeth Kübler-Ross, Raymond Moody Jr., Viktor Frankl, Charles Tart, Daniel Coleman.
-- **Tradição psicológica clássica**: Sigmund Freud, Carl Gustav Jung, Alfred Adler, Pierre Janet, Jean-Martin Charcot, Liébault, Bernheim, Ivan Pavlov, Joseph Grasset, William James, Emilio Mira y Lopez.
+- **Tradição psicológica clássica**: Sigmund Freud, [[wiki/personalidades/carl-gustav-jung|Carl Gustav Jung]], Alfred Adler, Pierre Janet, Jean-Martin Charcot, Liébault, Bernheim, Ivan Pavlov, Joseph Grasset, William James, Emilio Mira y Lopez.
 - **Filosofia/ciência**: Albert Einstein, Gottfried Leibniz, Arthur Schopenhauer, São Boaventura ("Doutor Seráfico").
 - **Tradições orientais (referência conceitual)**: Buda (conceito *raga*), tradição taoísta (yin-yang), épico Mahabharata.
 - **Outros**: Santa Josefa Meléndez, São Francisco de Assis, [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]], Mahatma Gandhi.
 
 ## Divergências
 
-Nenhuma divergência estrutural com Kardec identificada. A obra opera dentro do kardequismo nível 3, com vocabulário transpessoal e oriental funcionando como ponte conceitual — mesmo padrão editorial de [[wiki/obras/o-ser-consciente]] (1993).
+Nenhuma divergência estrutural com Kardec identificada. A obra opera dentro do Espiritismo, no nível 3, com vocabulário transpessoal e oriental funcionando como ponte conceitual — mesmo padrão editorial de [[wiki/obras/o-ser-consciente]] (1993).
 
 Pontos sensíveis avaliados e categorizados como **desdobramentos**, não divergências:
 
 - **Chakras** (cap. 1) — referência pontual à transmutação energética dos núcleos abaixo do diafragma para a região superior; descrição psicossomática, não prescrição esotérica. Mesmo tratamento dado em *[[wiki/obras/plenitude|Plenitude]]* (cap. XI), já registrado como ponte com a Quarta Força.
-- **Releitura do perdão** (cap. 10) — "esquecimento como diluição na água lustral do amor". Não contradiz ESE cap. X (Bem-aventurados os que perdoam): Joanna explicita que a diluição é amorosa, não repressiva, e cita Jesus como modelo.
+- **Releitura do perdão** (cap. 10) — esquecimento como "diluição na água lustral do amor". Não contradiz ESE cap. X (Bem-aventurados os que perdoam): Joanna explicita que a diluição é amorosa, não repressiva, e cita Jesus como modelo.
 - **Defesa do psicofármaco** (cap. 9) — explicitação de que terapia psiquiátrica e transformação moral atuam em conjunto, não em oposição. Posicionamento alinhado a [[wiki/conceitos/obsessao]] e [[wiki/conceitos/depressao]] na bibliografia da wiki.
 
 ## Fontes

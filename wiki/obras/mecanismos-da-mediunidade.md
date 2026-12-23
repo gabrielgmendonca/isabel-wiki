@@ -16,14 +16,14 @@ status: rascunho
 
 - **Autor espiritual:** André Luiz
 - **Médiuns:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier) **e** Waldo Vieira
-- **Primeira edição:** 1959
+- **Primeira edição:** 1960 (prefácio de Emmanuel datado de 6/8/1959)
 - **Editora:** FEB
 - **Gênero:** tratado doutrinário sobre a fisiologia sutil da mediunidade
 - **Texto integral:** [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Mdm/MdmPref2.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Mdm/MdmPref2.html)
 
 > [!info] Coautoria mediúnica
-> *Mecanismos da Mediunidade* foi psicografado em parceria por Chico Xavier e Waldo Vieira no grupo da Comunhão Espírita Cristã, em Uberaba. Integra o ciclo de quatro obras coautoradas pela dupla na série André Luiz: *Evolução em Dois Mundos* (1958), *Mecanismos da Mediunidade* (1959), *Sexo e Destino* (1963) e *Desobsessão* (1964). Ver [[wiki/personalidades/waldo-vieira]] para o contexto da parceria.
+> *Mecanismos da Mediunidade* foi psicografado em parceria por Chico Xavier e Waldo Vieira no grupo da Comunhão Espírita Cristã, em Uberaba. Integra o ciclo de quatro obras coautoradas pela dupla na série André Luiz: *Evolução em Dois Mundos* (1959), *Mecanismos da Mediunidade* (1960), *Sexo e Destino* (1963) e *Desobsessão* (1964). Ver [[wiki/personalidades/waldo-vieira]] para o contexto da parceria.
 
 ## Programa do livro
 
@@ -75,11 +75,11 @@ O sistema hemático no corpo físico representa "o conjunto das energias circula
 
 ### 7. Animismo como gradiente, não dicotomia (cap. 23)
 
-Contra a redução cética que "todos os sucessos medianímicos se reduzem à influência de uma força nervosa que efetua, fora do corpo carnal, determinadas ações mecânicas e plásticas", André Luiz reconhece o animismo como fenômeno real, mas o reinscreve no quadro doutrinário: o Espírito encarnado já partilha das faculdades do desencarnado. Em obsessão profunda, o médium pode personificar "entidades outras, quando, na realidade, exprime a si mesmo, a emergir da subconsciência nos trajes mentais em que se externava noutras épocas, sob o fascínio constante dos desencarnados que o subjugam" — sem deixar, por isso, de ser ele mesmo. A implicação operacional é exigente: doutrinar e socorrer com paciência mesmo quando a manifestação é anímica, recusando a categorização dos sensitivos como "mistificadores inconscientes". Ver [[wiki/conceitos/animismo]].
+Contra a redução cética que "todos os sucessos medianímicos se reduzem à influência de uma força nervosa que efetua, fora do corpo carnal, determinadas ações mecânicas e plásticas", André Luiz reconhece o animismo como fenômeno real, mas o reinscreve no quadro doutrinário: o Espírito encarnado já partilha das faculdades do desencarnado. Em obsessão profunda, o médium pode personificar "entidades outras, quando, na realidade, exprimem a si mesmas, a emergirem da subconsciência nos trajes mentais em que se externavam noutras épocas, sob o fascínio constante dos desencarnados que as subjugam" — sem deixar, por isso, de ser ele mesmo. A implicação operacional é exigente: doutrinar e socorrer com paciência mesmo quando a manifestação é anímica, recusando a categorização dos sensitivos como "mistificadores inconscientes". Ver [[wiki/conceitos/animismo]].
 
-### 8. Etiologia espírita das psicopatias (cap. 24)
+### 8. Etiologia espírita das psicopatias (caps. 23 e 24)
 
-"Os manicômios e as penitenciárias estão repletos de irmãos nossos obsidiados". Espíritos vindos das "zonas purgatoriais" reencarnam jungidos às linhas inferiores, "perfeitamente classificáveis entre os psicopatas amorais, segundo o conceito da 'moral insanity'". Médiuns enfermos — sim, o livro chama-os assim — devem ser acolhidos no Espiritismo como pacientes, não como mistificadores. O parágrafo conclusivo enfatiza a Doutrina Espírita "como sendo o recurso mais sólido na assistência às vítimas do desequilíbrio espiritual de qualquer matiz". Cf. [[wiki/conceitos/obsessao]] e LM, 2ª parte, cap. XXIII.
+"Os manicômios e as penitenciárias estão repletos de irmãos nossos obsidiados" (cap. 23). No cap. 24, Espíritos vindos das "zonas purgatoriais" reencarnam jungidos às linhas inferiores, "perfeitamente classificáveis entre os psicopatas amorais, segundo o conceito da 'moral insanity'". Médiuns enfermos — sim, o livro chama-os assim — devem ser acolhidos no Espiritismo como pacientes, não como mistificadores. O parágrafo conclusivo enfatiza a Doutrina Espírita "como sendo o recurso mais sólido na assistência às vítimas do desequilíbrio espiritual de qualquer matiz". Cf. [[wiki/conceitos/obsessao]] e LM, 2ª parte, cap. XXIII.
 
 ### 9. Jesus, Médium de Deus (cap. 26)
 
@@ -95,7 +95,10 @@ Antes do ministério público, Maria, José, Zacarias, Isabel, Simeão e Ana sã
 
 A obra se posiciona explicitamente como **continuidade da codificação**, não revisão. O capítulo "Registros de Allan Kardec" funciona como dedicatória programática, indicando as páginas das edições FEB de LE, LM, ESE, C&I e Gênese a que cada bloco do livro responde. A linguagem técnica (matéria mental, ondas mentais, ectoplasma, "mento-eletromagnético") não vem de Kardec, mas serve de tradução vocabular para o pensamento espírita do meio do séc. XX — equivalente, no método, ao que Léon Denis fizera meio século antes em chave espiritualista.
 
-Sem divergências doutrinárias estruturais identificadas. Os pontos em que André Luiz parece avançar para além de Kardec (matéria mental como categoria, reflexo condicionado pavloviano aplicado à mediunidade, etiologia espírita das psicopatias) são desdobramentos no espírito da Doutrina, não rupturas.
+> [!warning] Divergência com Kardec — Jesus como médium
+> André Luiz descreve os feitos de Jesus como mediunidade de efeitos físicos, efeitos intelectuais e cura. Para Kardec, Jesus **não agia como médium** nas curas: "o médium é um intermediário [...] e o Cristo não precisava de assistência, pois que era ele quem assistia os outros. Agia por si mesmo, em virtude do seu poder pessoal"; se algum influxo recebia, só de Deus, e nesse sentido, "segundo definição dada por um Espírito, ele era médium de Deus" (Gênese, cap. XV, item 2). Quanto a Caná, Kardec julga pouco provável a transformação da água por ação fluídica (Gênese, cap. XV, item 47).
+
+Fora esse ponto, não identificamos divergência estrutural. Os pontos em que André Luiz parece avançar para além de Kardec (matéria mental como categoria, reflexo condicionado pavloviano aplicado à mediunidade, etiologia espírita das psicopatias) são desdobramentos no espírito da Doutrina, não rupturas.
 
 ## Conceitos tratados
 
@@ -121,5 +124,5 @@ Sem divergências doutrinárias estruturais identificadas. Os pontos em que Andr
 
 ## Fontes
 
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. 26 capítulos. Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Mdm/MdmPref2.htm>
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. 26 capítulos. Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Mdm/MdmPref2.html>

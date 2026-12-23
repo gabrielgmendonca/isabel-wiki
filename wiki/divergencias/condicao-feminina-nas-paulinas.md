@@ -8,7 +8,7 @@ status: aberta
 
 # Condição feminina nas paulinas — silêncio cúltico, véu e sujeição doméstica
 
-> **Escopo desta página:** restrições cúlticas e papel social da mulher segundo Paulo — silêncio na assembleia (1 Co 14), véu/cabeça (1 Co 11) e sujeição doméstica em forma sucinta (Cl 3:18). A versão **estendida** com fundamentação cristológica (Ef 5:22–24 — "o marido é a cabeça da mulher, como Cristo é a cabeça da igreja") fica em [[wiki/divergencias/sujeicao-conjugal-em-efesios-5]] — divergência irmã do mesmo eixo, mas com fundamentação distinta.
+> **Escopo desta página:** restrições cúlticas e papel social da mulher segundo Paulo — silêncio na assembleia (1 Co 14), véu/cabeça (1 Co 11) e sujeição doméstica em forma sucinta (Cl 3:18). A versão **estendida** com fundamentação cristológica (Ef 5:22–24 — "o marido é a cabeça da mulher, como também Cristo é a cabeça da igreja") fica em [[wiki/divergencias/sujeicao-conjugal-em-efesios-5]] — divergência irmã do mesmo eixo, mas com fundamentação distinta.
 
 ## Passagens em questão
 
@@ -69,11 +69,11 @@ Com comentário direto de Kardec:
 A doutrina de Kardec, portanto:
 
 1. **Afirma a igualdade ontológica** — ambos criados com inteligência do bem/mal e faculdade de progredir.
-2. **Denuncia a subordinação histórica** como "predomínio injusto e cruel" — "o abuso da força sobre a fraqueza".
+2. **Denuncia a subordinação histórica** como "predomínio injusto e cruel" — o "abuso da força sobre a fraqueza".
 3. **Reconhece diferenças funcionais** (força física, sensibilidade, função materna) sem hierarquizá-las como superioridade/inferioridade.
-4. **Exige igualdade jurídica** — "devem ser iguais perante as leis humanas".
+4. **Exige igualdade jurídica** — devem "ser iguais também perante as leis humanas".
 
-Não há, em Kardec, sombra de texto que prescreva silêncio, véu ou subordinação ritual às mulheres. Ao contrário: o espírito Erasto, um dos reveladores da codificação, trabalhou junto a médiuns mulheres; a codificação cresceu com médiuns de ambos os sexos em pé de igualdade.
+Não há, em Kardec, sombra de texto que prescreva silêncio, véu ou subordinação ritual às mulheres. Ao contrário: o Espírito Erasto comunicou-se também por médium mulher (Sra. Costel, RE jul/1862), e na *Viagem Espírita em 1862* Kardec escreve que "excluir as mulheres seria injuriar sua capacidade de julgamento".
 
 Há mais: em **Atos 2:17**, citando Joel no Pentecostes, Pedro anuncia:
 
@@ -92,7 +92,7 @@ A tradição cristã patrística e medieval absolutizou 1 Co 11 e 14:34–35 com
 
 Leituras mais moderadas (teologia feminista cristã, parte do protestantismo liberal, exegese histórico-crítica) argumentam:
 
-- **Contexto cultural**: Corinto era porto com alta presença de prostitutas sagradas de Afrodite que oravam de cabeça descoberta; o véu distinguia a mulher cristã da prostituta cultual.
+- **Contexto cultural**: no mundo greco-romano, a cabeça coberta era sinal de decoro da mulher casada; a instrução de Paulo responde a esse costume. (A explicação corrente pelas "prostitutas sagradas" de Corinto é contestada por historiadores.)
 - **Interpolação de 14:34–35**: a passagem aparece em posição diferente em alguns manuscritos e quebra o fluxo do argumento; vários exegetas (Fee, Payne) a consideram glosa posterior inserida no texto paulino.
 - **Contradição interna**: 1 Co 11:5 permite a mulher profetizar (= falar publicamente sob inspiração), o que torna 14:34 ("não lhes é permitido falar") internamente contraditório. Se 14:34 é paulino, deve ser lido com o limite hermenêutico de 11:5.
 

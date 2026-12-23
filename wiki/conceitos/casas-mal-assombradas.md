@@ -24,13 +24,13 @@ O Espírito perturbador [[wiki/personalidades/jeannet-trapeiro|"Jeannet"]] arrem
 
 ### Natureza dos agentes
 
-Os Espíritos responsáveis são, em regra, **atrasados, levianos ou turbulentos** ("Espíritos batedores e perturbadores"), não demônios nem entidades de outra ordem ontológica: *"Os Espíritos não são mais do que as almas dos homens"* (LM, 1ª parte, cap. I, item 2). Daí o tratamento ser o mesmo dado a qualquer Espírito sofredor: esclarecimento e prece, não exorcismo nem terror.
+Os Espíritos responsáveis são, em regra, **atrasados, levianos ou turbulentos** ("Espíritos batedores e perturbadores"), não demônios nem entidades de outra ordem ontológica: *"os Espíritos são simplesmente as almas e nada mais"* (LM, 1ª parte, cap. I, item 2). Daí o tratamento ser o mesmo dado a qualquer Espírito sofredor: esclarecimento e prece, não exorcismo nem terror.
 
 ## Desdobramentos
 
 ### O dossiê de Flammarion (1923)
 
-[[wiki/personalidades/camille-flammarion|Camille Flammarion]] dedica à assombração a obra [[wiki/obras/as-casas-mal-assombradas|*As Casas Mal-Assombradas*]], dossiê de mais de 10.000 casos. Aportes que enriquecem a categoria de Kardec:
+[[wiki/personalidades/camille-flammarion|Camille Flammarion]] dedica à assombração a obra [[wiki/obras/as-casas-mal-assombradas|*As Casas Mal-Assombradas*]], dossiê extraído de um acervo que ele estimava em mais de 10.000 fatos documentados. Aportes que enriquecem a categoria de Kardec:
 
 - **Reconhecimento jurídico** — contratos de locação rescindidos por sentença e o fenômeno reconhecido em foro, atestando objetividade social.
 - **Objetivos × subjetivos** (cap. X) — uns são materiais e exteriores (mármore que se fende, móvel arrastado); outros são percebidos pelo espírito (ruído sem causa material correspondente), telepáticos, *"tão reais quanto os primeiros"* — distinção operacionalmente útil ao dirigente que avalia um relato.
@@ -48,7 +48,7 @@ Os Espíritos responsáveis são, em regra, **atrasados, levianos ou turbulentos
 
 ## Divergências
 
-Sem divergência doutrinária no conceito em si. A obra-fonte (*As Casas Mal-Assombradas*) traz divergências de Flammarion tratadas inline na página da obra (a fórmula "Espiritismo é ciência, não religião"; o "quinto elemento"); a **nota 43 do tradutor** (elementais teosóficos) é interpolação editorial fora de escopo — ver acima e [[wiki/obras/as-casas-mal-assombradas#divergencias-com-kardec]].
+Sem divergência doutrinária no conceito em si. A obra-fonte (*As Casas Mal-Assombradas*) traz divergências de Flammarion tratadas inline na página da obra (o Espiritismo tratado como ciência, não como religião; o "quinto elemento"); a **nota 43 do tradutor** (elementais teosóficos) é interpolação editorial fora de escopo — ver acima e [[wiki/obras/as-casas-mal-assombradas#divergencias-com-kardec]].
 
 ## Páginas relacionadas
 
@@ -63,5 +63,5 @@ Sem divergência doutrinária no conceito em si. A obra-fonte (*As Casas Mal-Ass
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Médiuns*, 1ª parte, cap. I (item 2); 2ª parte, cap. V (manifestações físicas espontâneas). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *Revista Espírita*, ago/1860 ("O Espírito batedor da Rua des Noyers"). Edição: [[raw/kardec/revista-espirita/1860/08-agosto|raw/kardec/revista-espirita/1860/]].
+- Kardec, Allan. *Revista Espírita*, ago/1860 ("Evocação do Espírito perturbador da Rua des Noyers"). Edição: [[raw/kardec/revista-espirita/1860/08-agosto|raw/kardec/revista-espirita/1860/]].
 - Flammarion, Camille. *As Casas Mal-Assombradas* (*[[wiki/obras/as-casas-mal-assombradas|Les Maisons Hantées]]*, 1923). Trad. FEB. Edição: [[raw/autores/camille-flammarion/as-casas-mal-assombradas/as-casas-mal-assombradas]].

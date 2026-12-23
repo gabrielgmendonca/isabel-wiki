@@ -16,15 +16,15 @@ status: rascunho
 
 - **Autor espiritual:** André Luiz
 - **Médiuns:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier) **e** Waldo Vieira
-- **Primeira edição:** 1958
+- **Primeira edição:** 1959 (capítulos datados de 1958)
 - **Editora:** FEB
 - **Gênero:** tratado doutrinário sobre o corpo espiritual + Q&A sobre temas correlatos
 - **Local de psicografia:** Pedro Leopoldo (jan–jun/1958) e Uberaba (jan–jun/1958) — capítulos psicografados nas duas cidades antes da transferência oficial para Uberaba (1959)
 - **Texto integral:** [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Edm/EdmPref1.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Edm/EdmPref1.html)
 
 > [!info] Coautoria mediúnica
-> *Evolução em Dois Mundos* foi psicografado em parceria por Chico Xavier e Waldo Vieira no grupo da Comunhão Espírita Cristã, em Uberaba — **inaugurando** o ciclo de quatro obras coautoradas pela dupla na série André Luiz: *Evolução em Dois Mundos* (1958), *Mecanismos da Mediunidade* (1959), *Sexo e Destino* (1963) e *Desobsessão* (1964). Ver [[wiki/personalidades/waldo-vieira]] para o contexto da parceria.
+> *Evolução em Dois Mundos* foi psicografado em parceria por Chico Xavier e Waldo Vieira, com capítulos datados de Pedro Leopoldo e de Uberaba — **inaugurando** o ciclo de quatro obras coautoradas pela dupla na série André Luiz: *Evolução em Dois Mundos* (1959), *Mecanismos da Mediunidade* (1960), *Sexo e Destino* (1963) e *Desobsessão* (1964). Ver [[wiki/personalidades/waldo-vieira]] para o contexto da parceria.
 
 ## Estrutura
 
@@ -36,7 +36,7 @@ A obra divide-se em **duas partes paralelas** (Parte I doutrinária e Parte II e
 |------|--------|-------------|
 | 1 | Fluido cósmico | Plasma divino como matéria-prima da Criação |
 | 2 | Corpo espiritual | Definição do psicossoma e seus sete centros vitais |
-| 3 | Corpo espiritual e volitação | Locomoção do desencarnado pela mente |
+| 3 | Evolução e corpo espiritual | Primórdios da vida e formação gradual do corpo espiritual |
 | 4 | Automatismo e corpo espiritual | Funções inconscientes da alma |
 | 5 | Células e corpo espiritual | Microcosmo celular como expressão do Espírito |
 | 6 | Evolução e sexo | Origens do dimorfismo sexual nas linhas da Natureza |
@@ -75,7 +75,7 @@ A obra divide-se em **duas partes paralelas** (Parte I doutrinária e Parte II e
 | 14 | Aborto criminoso | Distonia do centro genésico e sequelas em vidas futuras |
 | 15 | Passe magnético | Vontade fortalecida pela prece como agente de cura |
 | 16 | Determinação de sexo | Crítica à intervenção científica no foro íntimo |
-| 17 | Desencarnação | Processos de desligamento gradual ou brusco |
+| 17 | Desencarnação | Desencarnação na infância e processos de desligamento |
 | 18 | Evolução e destino | Provas, mutilações e inibições como aprendizado |
 | 19 | Predisposições mórbidas | Doenças como consequências do passado |
 | 20 | Invasão microbiana | Doenças orgânicas, dívidas cármicas e imunologia moral |
@@ -84,7 +84,7 @@ A obra divide-se em **duas partes paralelas** (Parte I doutrinária e Parte II e
 
 André Luiz apresenta o **corpo espiritual** (psicossoma) como o veículo eletromagnético em que a alma se manifesta antes, durante e após a encarnação. A obra estende a doutrina de Kardec do perispírito ([[wiki/conceitos/perispirito]]) com uma anatomia detalhada — sete **centros vitais** ([[wiki/conceitos/centros-vitais]]) governando funções específicas — e correlaciona cada centro a estruturas fisiológicas reconhecíveis (glândula pineal, hipotálamo, plexos nervosos, glândulas endócrinas, gônadas).
 
-A Parte I, expositiva, percorre a evolução do princípio inteligente desde o fluido cósmico ([[wiki/conceitos/fluido-cosmico-universal]]) até o homem responsável; a Parte II, em Q&A nos moldes do Pentateuco, responde a perguntas práticas sobre vida no plano espiritual, sexualidade, mediunidade e patologias da alma. Os textos foram psicografados ao longo de 1958, em Pedro Leopoldo e Uberaba, no período de transição de Chico para a Comunhão Espírita Cristã.
+A Parte I, expositiva, percorre a evolução do princípio inteligente desde o fluido cósmico ([[wiki/conceitos/fluido-cosmico-universal]]) até o homem responsável; a Parte II, em Q&A nos moldes do Pentateuco, responde a perguntas práticas sobre vida no plano espiritual, sexualidade, mediunidade e patologias da alma. Os textos foram psicografados ao longo de 1958, em Pedro Leopoldo e Uberaba.
 
 ### O fluido cósmico como plasma divino (Parte I, cap. 1)
 
@@ -114,7 +114,7 @@ A obra desenvolve uma **mecânica fluídica da obsessão** análoga ao parasitis
 
 > "O obsessor passa a viver no clima pessoal da vítima, em perfeita simbiose mórbida, absorvendo-lhe as forças psíquicas." (parte I, cap. 15)
 
-A obra detalha o circuito anatômico: o vampirizador "senhoreia os neurônios do hipotálamo, acentuando a própria dominação sobre o feixe amielínico que o liga ao córtex frontal", controlando o centro coronário. Estende-se assim, com roupagem neurofisiológica, a doutrina de Kardec da obsessão (LM, 2ª parte, cap. XXIII). Ver [[wiki/conceitos/vampirismo-espiritual]] e [[wiki/conceitos/obsessao]].
+A obra detalha o circuito anatômico: o vampirizador senhoreia "os neurônios do hipotálamo, acentuando a própria dominação sobre o feixe amielínico que o liga ao córtex frontal", controlando o centro coronário. Estende-se assim, com roupagem neurofisiológica, a doutrina de Kardec da obsessão (LM, 2ª parte, cap. XXIII). Ver [[wiki/conceitos/vampirismo-espiritual]] e [[wiki/conceitos/obsessao]].
 
 ### Sexualidade, matrimônio e aborto (Parte II, caps. 6, 8, 13–16, 18)
 
@@ -156,7 +156,7 @@ O capítulo de fechamento apresenta a história das religiões como educação p
 - [[wiki/personalidades/chico-xavier]] — médium psicógrafo
 - [[wiki/personalidades/waldo-vieira]] — médium coautor
 - [[wiki/personalidades/jesus]] — princípio do amor inaugurado na Terra
-- [[wiki/personalidades/allan-kardec]] — referência terminológica ("perispírito da definição de Kardec", parte I, cap. 15)
+- [[wiki/personalidades/allan-kardec]] — referência terminológica (perispírito "da definição de Kardec", parte I, cap. 15)
 
 ## Aprofundamentos
 
@@ -164,5 +164,5 @@ O capítulo de fechamento apresenta a história das religiões como educação p
 
 ## Fontes
 
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1958. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Edm/EdmPref1.htm>
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1959. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Edm/EdmPref1.html>

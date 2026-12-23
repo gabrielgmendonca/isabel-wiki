@@ -16,20 +16,20 @@ Emancipação parcial do perispírito do corpo físico, com manutenção do **fi
 
 ## Ensino de Kardec
 
-### Emancipação da alma (LE, 2ª parte, cap. VII e VIII)
+### Emancipação da alma (LE, 2ª parte, cap. VIII)
 
-O Pentateuco trata o desdobramento sob o nome de **emancipação da alma** (LE, q. 400–418). Princípios centrais:
+O Pentateuco trata o desdobramento sob o nome de **emancipação da alma** (LE, q. 400–455). Princípios centrais:
 
-1. **Sono como desencarne parcial regular.** Durante o sono, o corpo só, repousa, mas o Espírito não dorme. Quereis prova disso? Reparai que, se o corpo dorme tranquilo, mil coisas o Espírito pensa; vós mesmos podeis verificá-lo, lembrando-vos do que fizestes durante o sono. Aí estão fenômenos que se devem ao desprendimento ainda mais completo do Espírito, ocasionado pelo sono mais profundo. (LE, q. 401)
+1. **Sono como desencarne parcial regular.** "Durante o sono, afrouxam-se os laços que o prendem ao corpo e, não precisando este então da sua presença, ele se lança pelo espaço e entra em relação mais direta com os outros Espíritos." (LE, q. 401)
 2. **O fio que liga.** "Durante a vida, o Espírito se acha preso ao corpo pelo seu envoltório semimaterial ou perispírito." (LE, q. 155). O fio fluídico é o que distingue desdobramento de morte propriamente dita.
-3. **Sonho como reflexo (parcial) das experiências do desdobramento.** "Os sonhos são produto da emancipação da alma, tornada mais independente pela suspensão da vida ativa de relação. [...] São lembranças, desfiguradas pelo despertar." (LE, q. 402–403)
-4. **Atividade efetiva no plano espiritual.** O Espírito desprendido visita lugares, pessoas, instrutores; a memória do que viu volta filtrada e fragmentada (LE, q. 404–405).
+3. **Sonho como reflexo (parcial) das experiências do desdobramento.** "Os sonhos são efeito da emancipação da alma, que mais independente se torna pela suspensão da vida ativa e de relação" (LE, q. 402, comentário); o corpo "tem dificuldade em conservar as impressões que o Espírito recebeu" (q. 403).
+4. **Atividade efetiva no plano espiritual.** O Espírito desprendido visita lugares, pessoas, instrutores; a memória do que viu volta filtrada e fragmentada (LE, q. 402–403).
 5. **Sonambulismo natural e provocado.** Estados em que a emancipação se aprofunda — o sonâmbulo natural fala e age conforme o que percebe fora do corpo; o sonambulismo provocado (magnético) explora artificialmente o mesmo fenômeno (LE, q. 425–426; LM, 2ª parte, cap. XIV).
 6. **Êxtase.** Forma extrema de emancipação: no êxtase, o despreendimento da alma do corpo é mais completo que durante o sonambulismo (LE, q. 439). Frequente em místicos (Teresa d'Ávila, José de Copertino, Swedenborg).
 
-### A "matéria mais sutil" do perispírito (Gênese cap. XIV)
+### A natureza fluídica do perispírito (Gênese, cap. XIV)
 
-A possibilidade do desdobramento depende da natureza fluídica do perispírito — capaz de dilatar-se "como uma atmosfera" e de afastar-se relativamente do corpo carnal sem rompê-lo. Em mundos superiores essa atividade é regra; na Terra, é exercício a desenvolver.
+A possibilidade do desdobramento depende da natureza fluídica do perispírito — que não fica circunscrito ao corpo, mas "irradia ao seu derredor e o envolve como que de uma atmosfera fluídica" (Gênese, cap. XIV, item 18), e pode afastar-se relativamente do corpo carnal sem rompê-lo.
 
 ### Bicorporeidade (LM cap. VII)
 
@@ -51,7 +51,7 @@ O sensitivo, sob comando do magnetizador, desliga-se do corpo, permanece ligado 
 
 A massa da humanidade desdobra-se sem se afastar — usa o sono como câmara de espelhos para revisitar desejos, abusos e remorsos. "Configura na onda mental que lhe é característica as imagens com que se acalenta, sacando da memória a visualização dos próprios desejos". Sonhos de evolução inferior são predominantemente reflexo das vísceras e do mundo afetivo recente.
 
-Em estágio intermediário, o Espírito desprende-se mais e **busca os objetos da própria concentração**: "o homem do campo, no repouso físico, supera os fenômenos hipnagógicos e volta à gleba que semeou contemplando aí, em Espírito, a plantação que lhe recolhe o carinho; o artista regressa à obra a que se consagra; o espírito maternal se aconchega ao pé dos filhinhos; e **o delinquente retorna ao lugar onde se encarcera a dor do seu arrependimento**" (cap. 21).
+Em estágio intermediário, o Espírito desprende-se mais e **busca os objetos da própria concentração**: "O homem do campo, no repouso físico, supera os fenômenos hipnagógicos e volta à gleba que semeou contemplando aí, em Espírito, a plantação que lhe recolhe o carinho; o artista regressa à obra a que se consagra, mentalizando-lhe o aprimoramento; o espírito maternal se aconchega ao pé dos filhinhos que a vida lhe confia, e o delinquente retorna ao lugar onde se encarcera a dor do seu arrependimento" (cap. 21).
 
 ### 3. Desdobramento voluntário e instruído
 
@@ -73,7 +73,7 @@ Toda mediunidade sonâmbula opera por desdobramento parcial; a [[wiki/conceitos/
 
 - **Místicos clássicos** — Teresa d'Ávila (êxtases registrados em *Castelo Interior*), José de Copertino (levitações documentadas, séc. XVII, observadas pelo papa Urbano VIII), Swedenborg (descrições extensas de Esferas espirituais filtradas por sua época). Citados por André Luiz no Prefácio "Mediunidade".
 - **Bicorporeidade de Alfonso de Liguori** — caso citado por Kardec em LM 2ª parte cap. VII.
-- **Casos socorristas em André Luiz** — Aniceto, Jerônimo, Calderaro, Druso conduzem aprendizes em desdobramento durante o sono físico, descritos em *Os Mensageiros* (1944), *Obreiros da Vida Eterna* (1946), *No Mundo Maior* (1947), *Ação e Reação* (1957).
+- **Casos socorristas em André Luiz** — encarnados que se desprendem do corpo, pelo sono ou sob passes, e são atendidos pelas equipes que André Luiz acompanha, em *Os Mensageiros* (1944), *Obreiros da Vida Eterna* (1946), *No Mundo Maior* (1947), *Ação e Reação* (1957).
 
 ## Aplicação prática
 
@@ -102,5 +102,5 @@ Toda mediunidade sonâmbula opera por desdobramento parcial; a [[wiki/conceitos/
 - Kardec, Allan. *O Livro dos Espíritos*, q. 400–418 (emancipação da alma), q. 425–439 (sonambulismo, êxtase). FEB.
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. VII (bicorporeidade), cap. XIV (médiuns sonâmbulos). FEB.
 - Kardec, Allan. *A Gênese*, cap. XIV. FEB.
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. Cap. 21 (Desdobramento). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. Cap. 21 (Desdobramento). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - XAVIER, Francisco Cândido (André Luiz). *Nos Domínios da Mediunidade*. Rio de Janeiro: FEB, 1955. Cap. 11 (desdobramento em serviço). Edição: [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]].

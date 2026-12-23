@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Espírito de elevada evolução moral, **Ministro do Auxílio** na colônia espiritual "Nosso Lar" — primeira aparição na série André Luiz, em 1944. Em *Entre a Terra e o Céu* (1954), dez anos de narrativa depois, reaparece como **Ministro do Templo do Socorro**, dirigindo missão externa de desobsessão. É descrito como "sacerdote" do sofrimento humano: paternal, paciente, preciso no diagnóstico fluídico, firme na aplicação da lei. Acolhe André Luiz em estado terminal nas zonas inferiores e o tutela até o final da formação na colônia.
+Espírito de elevada evolução moral, **Ministro do Auxílio** na colônia espiritual "Nosso Lar" — primeira aparição na série André Luiz, em 1944. Em *Entre a Terra e o Céu* (1954), dez anos de narrativa depois, reaparece como **Ministro do Templo do Socorro**, dirigindo missão externa de desobsessão. É descrito como "sacerdote" do sofrimento humano: paternal, paciente, preciso no diagnóstico fluídico, firme na aplicação da lei. Acolhe André Luiz, exausto, nas zonas inferiores e o tutela até o final da formação na colônia.
 
 ## Papel
 
@@ -18,7 +18,7 @@ Espírito de elevada evolução moral, **Ministro do Auxílio** na colônia espi
 
 Como Ministro do Auxílio, recebe André Luiz por intercessão da mãe e de ex-pacientes ainda lúcidos no plano espiritual. Sua atuação estabelece três princípios pedagógicos centrais para toda a série:
 
-- **Trabalho como única chave de auxílio** (cap. 13) — à mãe queixosa que pede para ajudar os filhos terrestres, mostra que ela só acumulou 304 bônus-hora em mais de seis anos e recusou cinco designações sucessivas. Lição: "**Os que não cooperam não recebem cooperação. Isso é da lei eterna.**"
+- **Trabalho como única chave de auxílio** (cap. 13) — à mãe queixosa que pede para ajudar os filhos terrestres, mostra que ela só acumulou 304 bônus-hora em mais de seis anos e abandonou quatro designações sucessivas. Lição: "**Os que não cooperam não recebem cooperação. Isso é da lei eterna.**"
 - **Recusa do título acadêmico como atalho** (cap. 14) — quando André pede serviço médico, Clarêncio responde: "**O título, para nós, é simplesmente uma ficha; mas, no mundo, costuma representar uma porta aberta a todos os disparates**". A vaidade profissional é desarmada antes de qualquer trabalho.
 - **Bondade que não é leniência** — não distribui consolo barato; expõe ao paciente o quadro fluídico do próprio passado e o convoca à humildade. Mas garante: "Não possuo apenas verdades amargas. Tenho igualmente a palavra de estímulo" (cap. 14).
 
@@ -33,7 +33,7 @@ Dirige o socorro à família de Amaro, obsidiada por Odila. Suas intervenções 
 - **Convocação escalonada** — quando o caso exige mais amor do que ele próprio detém, chama Irmã Clara (cap. 3).
 - **Ensino pela observação** — submete discípulos a cenas difíceis para extrair a lição.
 
-Reaparece na série em outros livros coordenando serviços do Templo do Socorro.
+Em *Nos Domínios da Mediunidade*, é a seu pedido que Áulus recebe André Luiz e Hilário para o curso (cap. 1).
 
 ## Citações relevantes
 
@@ -43,7 +43,7 @@ Reaparece na série em outros livros coordenando serviços do Templo do Socorro.
 
 > "Não possuo apenas verdades amargas. Tenho igualmente a palavra de estímulo." (Clarêncio a André Luiz, *Nosso Lar*, cap. 14)
 
-> "Abstenhamo-nos de empregar a palavra 'prece', quando se trate do desequilíbrio — digamos 'invocação'." (*Entre a Terra e o Céu*, cap. 1)
+> "Abstenhamo-nos de empregar a palavra 'prece', quando se trate do desequilíbrio [...] digamos 'invocação'." (*Entre a Terra e o Céu*, cap. 1)
 
 > "O sentimento de culpa é sempre um colapso da consciência e, através dele, sombrias forças se encontram." (*Entre a Terra e o Céu*, cap. 3)
 

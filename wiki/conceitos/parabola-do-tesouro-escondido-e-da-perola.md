@@ -15,11 +15,11 @@ Duas parábolas gêmeas em Mateus 13:44–46. O Reino dos céus é comparado (a)
 ## Texto das parábolas
 
 > "Também o reino dos céus é semelhante a um tesouro escondido num campo, que um homem achou e escondeu; e, pelo gozo dele, vai, vende tudo quanto tem, e compra aquele campo.
-> O reino dos céus é também semelhante ao homem, negociante, que busca boas pérolas; e, encontrando uma pérola de grande valor, foi, vendeu tudo quanto tinha, e comprou-a." (S. Mateus, 13:44–46)
+> Outrossim o reino dos céus é semelhante ao homem, negociante, que busca boas pérolas; e, encontrando uma pérola de grande valor, foi, vendeu tudo quanto tinha, e comprou-a." (S. Mateus, 13:44–46)
 
 ## Ensino de Kardec
 
-A moral das duas parábolas é tratada por Kardec no ESE, cap. XVI ("Não se pode servir a Deus e a Mamom"): o Reino dos céus — entendido como a conquista da vida eterna pela reforma íntima — vale mais que todos os bens da Terra. O verdadeiro discípulo está disposto a "vender tudo" para possuí-lo, isto é, a renunciar ao apego aos bens materiais e à vaidade quando eles se tornam obstáculo à vida espiritual (ESE, cap. XVI, itens 7 e 9).
+Kardec não comenta estas parábolas no ESE; sua moral, por leitura do estudante, é a do cap. XVI ("Não se pode servir a Deus e a Mamon"): o Reino dos céus — entendido como a conquista da vida eterna pela reforma íntima — vale mais que todos os bens da Terra. O verdadeiro discípulo está disposto a "vender tudo" para possuí-lo, isto é, a renunciar ao apego aos bens materiais e à vaidade quando eles se tornam obstáculo à vida espiritual (ESE, cap. XVI, itens 7 e 9).
 
 ## Leitura espírita
 

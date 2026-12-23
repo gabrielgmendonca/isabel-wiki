@@ -8,7 +8,7 @@ status: ativo
 
 # Jesus como tipo mais perfeito que Deus ofereceu ao homem
 
-Questão 625 do *Livro dos Espíritos*. Fecha o capítulo sobre a revelação da lei divina (LE, q. 617-627) e estabelece, em uma única palavra de resposta, a fonte primordial da moral espírita — razão pela qual todo o *O Evangelho Segundo o Espiritismo* é estruturado em torno dos ensinamentos de Jesus.
+Questão 625 do *Livro dos Espíritos*. Está na seção "Conhecimento da lei natural" (LE, q. 619-628) e estabelece, em uma única palavra de resposta, a fonte primordial da moral espírita — razão pela qual todo o *O Evangelho Segundo o Espiritismo* é estruturado em torno dos ensinamentos de Jesus.
 
 ## Pergunta
 
@@ -50,7 +50,7 @@ A resposta não é apresentada como crença dogmática, mas como conclusão do e
 | Foi o **ser mais puro** entre os que apareceram na Terra | Que a perfeição de Jesus seja inalcançável por outros Espíritos |
 | O **espírito divino o animava** | Natureza metafísica precisa do Cristo (desenvolvida em OPE) |
 
-Kardec aprofunda essa distinção em *[[wiki/obras/obras-postumas|Obras Póstumas]]*, no "Estudo sobre a natureza do Cristo": Jesus é apresentado como "um só homem" (1Cor 15:28), "enviado", "servidor" — em posição subordinada ao Pai, sem consubstancialidade (OPE, "Estudo sobre a natureza do Cristo", §III, §VI, §VII). A superioridade de Jesus é de **ordem espiritual elevadíssima**, não de identidade divina.
+Kardec aprofunda essa distinção em *[[wiki/obras/obras-postumas|Obras Póstumas]]*, no "Estudo sobre a natureza do Cristo": Jesus é apresentado como "um só homem" (Rm 5:15), "enviado", "servidor" — em posição subordinada ao Pai, sem consubstancialidade (OPE, "Estudo sobre a natureza do Cristo", §III, §VI, §VII). A superioridade de Jesus é de **ordem espiritual elevadíssima**, não de identidade divina.
 
 ### Relação com outras revelações
 
@@ -70,7 +70,7 @@ Na wiki, a hierarquia coloca o ensino moral de Jesus como **fonte primordial** �
 
 ### Valor prático
 
-Para o estudante e o palestrante, a q. 625 oferece um critério operativo. Diante de qualquer ensinamento espírita — comunicação mediúnica, livro complementar, síntese contemporânea — a pergunta legítima é: "isto aproxima o estudante do tipo de perfeição moral que Jesus representa?". Quando a resposta for não, há erro em algum ponto — mesmo se o texto alegar autoridade mediúnica.
+Para o estudante e o palestrante, a q. 625 oferece um critério operativo. Diante de qualquer ensinamento espírita — comunicação mediúnica, livro complementar, síntese contemporânea — a pergunta legítima é: isto aproxima o estudante do tipo de perfeição moral que Jesus representa?. Quando a resposta for não, há erro em algum ponto — mesmo se o texto alegar autoridade mediúnica.
 
 ## Conceitos relacionados
 

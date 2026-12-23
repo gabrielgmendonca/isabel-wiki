@@ -16,11 +16,11 @@ Categoria de mundos onde predomina o mal físico e moral, destinados à expiaç�
 
 ### Classificação dos mundos
 
-Kardec fixa a escala canônica em ESE, cap. III, item 4: **mundos primitivos**, **mundos de expiação e provas**, **mundos de regeneração**, **mundos felizes** e **mundos celestes ou divinos**. Os mundos de expiação e provas ocupam o **2º degrau** — acima dos primitivos (primeiras encarnações da alma humana) e abaixo dos regeneradores. São aqueles "onde domina o mal" (ESE, cap. III, item 4); o item 13 explicita: "a vida é um combate incessante".
+Kardec fixa a escala canônica em ESE, cap. III, item 4: **mundos primitivos**, **mundos de expiação e provas**, **mundos de regeneração**, **mundos felizes** e **mundos celestes ou divinos**. Os mundos de expiação e provas ocupam o **2º degrau** — acima dos primitivos (primeiras encarnações da alma humana) e abaixo dos regeneradores. São aqueles "onde domina o mal" (ESE, cap. III, item 4).
 
 ### Características da vida nesses mundos
 
-Nos mundos de expiação e provas, predominam o sofrimento físico, as paixões violentas, a injustiça social, as guerras e as doenças. A vida material é rude, penosa. A inteligência se desenvolve no meio das lutas e dos obstáculos (ESE, cap. III, item 13). As condições de vida são duras porque servem de instrumento educativo e expiatório.
+Nos mundos de expiação e provas, predominam o sofrimento físico, as paixões violentas, a injustiça social, as guerras e as doenças. A vida material é rude, penosa. A luta com a perversidade dos homens e a inclemência da natureza "simultaneamente desenvolve as qualidades do coração e as da inteligência" (ESE, cap. III, item 15). As condições de vida são duras porque servem de instrumento educativo e expiatório.
 
 ### A Terra como mundo de expiação
 
@@ -28,15 +28,15 @@ A Terra está nesta categoria, embora caminhe para tornar-se um mundo regenerado
 
 ### Habitantes: degredados e primitivos
 
-Os habitantes incluem dois tipos de Espíritos: **Espíritos em expiação**, degredados de mundos superiores por terem faltado às leis morais; e **Espíritos em curso de educação**, pertencentes às raças primitivas, que estão em suas primeiras encarnações humanas (ESE, cap. III, item 15). Ambos progridem pelo sofrimento e pelo trabalho moral.
+Os habitantes incluem dois tipos de Espíritos: **Espíritos em expiação**, degredados de mundos superiores por terem faltado às leis morais; e **Espíritos em curso de educação**, pertencentes às raças primitivas, que estão em suas primeiras encarnações humanas (ESE, cap. III, item 14). Ambos progridem pelo sofrimento e pelo trabalho moral.
 
 ### Dupla função do sofrimento
 
-O sofrimento tem dupla função: **expiar** faltas passadas (consequência natural da lei de causa e efeito) e **educar** o Espírito, fortalecendo-o moralmente. A dor é o aguilhão que leva o Espírito a avançar (ESE, cap. III, item 4).
+O sofrimento tem dupla função: **expiar** faltas passadas (consequência natural da lei de causa e efeito) e **educar** o Espírito, fortalecendo-o moralmente. Deus faz "que o próprio castigo redunde em proveito do progresso do Espírito" (ESE, cap. III, item 15).
 
 ### O que o LE ensina sobre os mundos
 
-O LE trata da pluralidade dos mundos habitados nas questões 55 a 58: Todos os globos que circulam no espaço são habitados (LE, q. 55). Os mundos diferem entre si quanto ao grau de adiantamento dos Espíritos que os habitam (LE, q. 57–58).
+O LE trata da pluralidade dos mundos habitados nas questões 55 a 58: Todos os globos que circulam no espaço são habitados (LE, q. 55). Os mundos diferem entre si na constituição física e na organização dos seres que os habitam (LE, q. 56–57), e também no grau de adiantamento de seus habitantes (ESE, cap. III, item 3).
 
 ## Desdobramentos
 

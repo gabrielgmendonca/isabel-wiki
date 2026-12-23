@@ -24,7 +24,7 @@ Na narrativa dos Evangelhos canônicos, Judas representa o **paradigma da traiç
 
 ## Trajetória pós-morte segundo Humberto de Campos (Crônicas, cap. 5)
 
-A peça doutrinal mais completa sobre Judas na literatura espírita brasileira está em [[wiki/obras/cronicas-de-alem-tumulo]] cap. 5 ("Judas Iscariotes"). [[wiki/personalidades/humberto-de-campos|Humberto de Campos]] narra entrevista nas margens do Jordão, onde encontra Judas em meditação retrospectiva nos dias da Paixão. O texto articula quatro pontos doutrinais:
+Peça doutrinal dedicada a Judas: [[wiki/obras/cronicas-de-alem-tumulo]] cap. 5 ("Judas Iscariotes"). [[wiki/personalidades/humberto-de-campos|Humberto de Campos]] narra entrevista nas margens do Jordão, onde encontra Judas em meditação retrospectiva nos dias da Paixão. O texto articula quatro pontos doutrinais:
 
 ### 1. Motivação política da traição
 
@@ -32,7 +32,7 @@ Judas explica o gesto como **engano estratégico**, não como malícia gratuita:
 
 ### 2. Remorso ≠ reparação
 
-Distinção doutrinária central: o suicídio por enforcamento foi consequência do remorso, **não** caminho de redenção. *"O remorso é uma força preliminar para os trabalhos reparadores."* Aplicação literal de [[wiki/obras/livro-dos-espiritos|LE]] q. 999-1008 sobre as etapas da reparação: arrependimento → reparação ativa → expiação. O suicídio interrompe a primeira etapa antes de iniciar a segunda — por isso *"não consegui [salvar-me pelo arrependimento]"*.
+Distinção doutrinária central: o suicídio por enforcamento foi consequência do remorso, **não** caminho de redenção. *"O remorso é uma força preliminar para os trabalhos reparadores."* Eco de [[wiki/obras/livro-dos-espiritos|LE]] q. 999-1008 sobre as etapas da reparação: arrependimento → expiação → reparação. O suicídio interrompe a primeira etapa antes de iniciar a segunda — por isso *"não consegui [salvar-me pelo arrependimento]"*.
 
 ### 3. Ciclo expiatório multi-secular
 
@@ -54,13 +54,13 @@ Judas é caso paradigmático da articulação espírita entre:
 - **Lei de causa e efeito** ([[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]]) aplicada a falta moral grave: a expiação é proporcional, não infinita.
 - **Distinção arrependimento × reparação** ([[wiki/obras/livro-dos-espiritos|LE]] q. 999-1008): o remorso é "força preliminar" que só redime quando convertido em reparação ativa.
 - **Reencarnação como pedagogia** ([[wiki/conceitos/reencarnacao]]; [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. V): ciclos sucessivos de inversão de papéis e reaprendizagem moral.
-- **Recusa da predestinação à perdição**: Judas não é "filho da perdição" no sentido literal de Jo 17:12, mas espírito comum sujeito ao mesmo regime de progresso indefinido (LE q. 776 ss.).
+- **Recusa da predestinação à perdição**: Judas não é "filho da perdição" no sentido literal de Jo 17:12, mas espírito comum sujeito ao mesmo regime de progresso indefinido (LE q. 116).
 
 ## Obras associadas
 
 - *Evangelhos canônicos*: Mt 26-27, Mc 14, Lc 22, Jo 13, 17-18 (papel de tesoureiro, traição, suicídio).
 - *Atos dos Apóstolos* cap. 1 (versão alternativa da morte; substituição por Matias).
-- [[wiki/obras/cronicas-de-alem-tumulo]] — Humberto de Campos / Chico Xavier (FEB, 1935), cap. 5: narrativa pós-morte completa.
+- [[wiki/obras/cronicas-de-alem-tumulo]] — Humberto de Campos / Chico Xavier (FEB, 1937), cap. 5: narrativa pós-morte completa.
 
 ## Citações relevantes
 
@@ -84,6 +84,6 @@ Réplica final de Humberto que fecha a crônica:
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Mt 26-27; Mc 14; Lc 22; Jo 6, 12, 13, 17, 18; At 1:18-19.
-- XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/cronicas-de-alem-tumulo|Crônicas de Além-Túmulo]]*, cap. 5 "Judas Iscariotes". Rio de Janeiro: FEB, 1935. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/cronicas-de-alem-tumulo]].
+- XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/cronicas-de-alem-tumulo|Crônicas de Além-Túmulo]]*, cap. 5 "Judas Iscariotes". Rio de Janeiro: FEB, 1937. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/cronicas-de-alem-tumulo]].
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 999-1008 (sobre arrependimento, expiação e reparação). Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. V (sobre provas voluntárias). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

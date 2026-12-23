@@ -54,7 +54,7 @@ Kardec comenta:
 
 A nuance é crucial: Kardec **distingue dois celibatos**.
 
-- **Celibato por egoísmo** — quem foge do casamento para evitar responsabilidades, cuidados, partilha — "desagrada a Deus e engana o mundo" (q. 698).
+- **Celibato por egoísmo** — quem foge do casamento para evitar responsabilidades, cuidados, partilha — "desagradam a Deus e enganam o mundo" (q. 698).
 - **Celibato por missão** — quem renuncia à família para servir mais completamente à humanidade — é meritório, "quanto maior o sacrifício, tanto maior o mérito" (q. 699).
 
 Em ambos os casos, o celibato **nunca é apresentado como estado superior ao casamento**. É sacrifício válido quando é efetivo sacrifício a favor do bem, não quando é recusa da responsabilidade conjugal e parental.
@@ -78,7 +78,7 @@ Três camadas de leitura espírita:
 
 **1. Contexto escatológico imediato.** Paulo em 1 Co 7:29 é explícito: "o tempo se abrevia" — ele cria que o fim estava próximo. Em expectativa de Parusia iminente, fazia sentido não investir em projetos familiares de longo prazo. Dezenove séculos depois, é evidente que essa expectativa era **equivocada quanto ao prazo**. A recomendação, lida no contexto, é conselho de emergência escatológica, não norma perene. A tradição posterior, perdendo esse contexto, absolutizou o conselho.
 
-**2. Traço pessoal paulino.** Paulo manifesta em 7:7 que "quereria que todos os homens fossem como eu mesmo", mas admite logo em seguida que "cada um tem de Deus o seu próprio dom, um de uma maneira e outro de outra". Há aqui **projeção da vocação pessoal como norma geral** — tendência que Kardec adverte repetidamente a evitar (LE, q. 872 — "a violência produz o mal"; ESE, cap. XXVII — "Pedi e obtereis" — a graça é proporcional ao chamado individual, não a modelos importados).
+**2. Traço pessoal paulino.** Paulo manifesta em 7:7 que "quereria que todos os homens fossem como eu mesmo", mas admite logo em seguida que "cada um tem de Deus o seu próprio dom, um de uma maneira e outro de outra". Há aqui **projeção da vocação pessoal como norma geral** — ao passo que, para os Espíritos, o celibato só tem mérito conforme a intenção (LE, q. 698–699).
 
 **3. Divergência doutrinária real.** Fora desses contextos, há divergência substantiva:
 

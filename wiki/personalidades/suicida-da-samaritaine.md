@@ -8,23 +8,23 @@ status: ativo
 
 # O suicida da Samaritaine
 
-## Identificacao
+## Identificação
 
-Homem de cerca de cinquenta anos, cuja identidade nao foi estabelecida. Cortou a garganta com uma navalha num banho do estabelecimento da Samaritaine, em Paris, em 7 de abril de 1858. Foi evocado na Sociedade de Paris seis dias apos a morte.
+Homem de cerca de cinquenta anos, cuja identidade não foi estabelecida. Cortou a garganta com uma navalha num banho do estabelecimento da Samaritaine, em Paris, em 7 de abril de 1858. Foi evocado na Sociedade de Paris seis dias após a morte.
 
-## Situacao no mundo espiritual
+## Situação no mundo espiritual
 
-Encontra-se em estado de profunda perturbacao: nao sabe que esta morto e acredita ainda habitar o corpo. Sente-se asfixiado dentro do caixao e percebe os vermes que lhe roem o cadaver. Declarou ter fugido do sofrimento terrestre apenas para encontrar a tortura (C&I, 2a parte, cap. V, "O suicida da Samaritaine").
+Encontra-se em estado de profunda perturbação: não sabe que está morto e acredita ainda habitar o corpo. Sente-se asfixiado dentro do caixão e percebe os vermes que lhe roem o cadáver. Declarou ter fugido do sofrimento terrestre apenas para encontrar a tortura (C&I, 2ª parte, cap. V, "O suicida da Samaritaine").
 
-O Espirito de Sao Luis esclareceu que o suicida permanece ligado ao corpo ate o fim natural da vida que interrompeu, e que a morte natural liberta, ao passo que o suicidio "quebra-a inteiramente" (C&I, 2a parte, cap. V, "O suicida da Samaritaine", q. 17).
+O Espírito de São Luís esclareceu que o suicida permanece ligado ao corpo até o fim natural da vida que interrompeu, e que a morte natural liberta, ao passo que o suicídio "quebra-a inteiramente" (C&I, 2ª parte, cap. V, "O suicida da Samaritaine", q. 17).
 
-## Licoes principais
+## Lições principais
 
-1. **Perturbacao pos-morte** — A ilusao de ainda estar vivo e comum nos recem-desencarnados, especialmente nos que viveram mais da vida material do que da espiritual. No suicida, essa ilusao se torna suplicio prolongado (C&I, 2a parte, cap. V, "O suicida da Samaritaine").
-2. **Ligacao ao corpo** — O Espirito do suicida permanece vinculado ao corpo fisico pelo tempo que restava de vida natural, experimentando as sensacoes da decomposicao.
-3. **Descrenca no futuro** — O suicida confessou: "Eu nao acreditava mais nisso; estava sem esperanca. O futuro e a esperanca" (C&I, 2a parte, cap. V, "O suicida da Samaritaine", q. 12). A falta de fe no porvir conduziu ao ato extremo.
+1. **Perturbação pós-morte** — A ilusão de ainda estar vivo é comum nos recém-desencarnados, especialmente nos que viveram mais da vida material do que da espiritual. No suicida, essa ilusão se torna suplício prolongado (C&I, 2ª parte, cap. V, "O suicida da Samaritaine").
+2. **Ligação ao corpo** — O Espírito do suicida permanece vinculado ao corpo físico pelo tempo que restava de vida natural, experimentando as sensações da decomposição.
+3. **Descrença no futuro** — O suicida confessou: "Eu não acreditava mais nisso; estava sem esperança. O futuro é a esperança" (C&I, 2ª parte, cap. V, "O suicida da Samaritaine", q. 12). A falta de fé no porvir conduziu ao ato extremo.
 
-## Paginas relacionadas
+## Páginas relacionadas
 
 - [[wiki/obras/ceu-e-inferno]]
 - [[wiki/conceitos/suicidio]]
@@ -33,4 +33,4 @@ O Espirito de Sao Luis esclareceu que o suicida permanece ligado ao corpo ate o 
 
 ## Fontes
 
-- Kardec, Allan. *O Ceu e o Inferno*. 2a parte, cap. V, "O suicida da Samaritaine". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V, "O suicida da Samaritaine". Trad. Maria Leonor Loureiro. IPEAK.

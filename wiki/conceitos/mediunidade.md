@@ -35,7 +35,7 @@ A mediunidade é **inerente ao homem** — "raras são as pessoas que dela não 
 
 **Médiuns escreventes (psicógrafos):** mecânicos, semimecânicos, intuitivos, inspirados, polígrafos, poliglotas, iletrados (LM, 2ª parte, cap. XVI, itens 191–196).
 
-O quadro sinótico foi elaborado com "particular cuidado" pelos Espíritos Erasto e Sócrates (LM, 2ª parte, cap. XVI, item 185).
+Os Espíritos reviram o quadro sinótico "com particular cuidado" e o completaram com observações e novas categorias, a ponto de Kardec dizer que ele é obra deles (LM, 2ª parte, cap. XVI, item 186).
 
 ### O médium como intérprete
 
@@ -53,7 +53,7 @@ Termo criado pelos Espíritos para designar a **missão providencial** dos médi
 
 ## Desdobramentos
 
-A qualidade das comunicações obtidas depende de **três fatores**: (1) o grau do Espírito comunicante; (2) as qualidades morais e aptidões do médium; (3) a intenção e seriedade do grupo ou evocador (LM, 2ª parte, cap. XVI, item 186).
+A qualidade das comunicações obtidas depende de **três fatores**: (1) o grau do Espírito comunicante; (2) as qualidades do médium como instrumento; (3) a intenção e o sentimento de quem interroga (LM, 2ª parte, cap. XVI, item 186).
 
 ## Aplicação prática
 
@@ -63,7 +63,7 @@ A mediunidade não é fim em si — é meio de comunicação e instrução. Kard
 
 Em *O Grande Enigma* (cap. VII, "A Ideia de Deus e a Experimentação Psíquica"), Denis alerta para os perigos da prática mediúnica desacompanhada de elevação moral. "Em torno do nosso planeta atrasado, uma vida poderosa flutua, invisível, onde dominam os espíritos levianos e zombeteiros, aos quais se misturam espíritos perversos e malfeitores" (cap. VII). Sem a prece e o pensamento dirigido a Deus, o experimentador fica exposto a "mistificações inumeráveis" e "manobras pérfidas" que podem conduzir o médium à obsessão.
 
-Denis defende que o Espiritismo não pode ser reduzido a ciência positiva — "sua missão real consiste, sobretudo, em desenvolver a vida moral nos homens" (cap. VII). A ideia de Deus, a prece e a intenção pura são condições indispensáveis para atrair Espíritos elevados e obter comunicações úteis. Posição alinhada com Kardec (LM, 2ª parte, caps. XXIII e XXIX).
+Denis defende que o Espiritismo não pode ser reduzido a ciência positiva — "a missão real [...] consiste, sobretudo, em desenvolver a vida moral [...] nos homens" (cap. VII). A ideia de Deus, a prece e a intenção pura são condições indispensáveis para atrair Espíritos elevados e obter comunicações úteis. Posição alinhada com Kardec (LM, 2ª parte, caps. XXIII e XXIX).
 
 Nas notas complementares 4–6, Denis passa em revista as provas experimentais do espiritualismo moderno (Crookes, Lombroso, Richet, Lodge, Bottazzi, Eusapia Palladino) e defende a identidade dos Espíritos comunicantes.
 
@@ -86,7 +86,7 @@ Ver [[wiki/obras/o-grande-enigma]].
 3. **Critérios de discernimento — positivos e negativos.** Atos estabelece contrastes que fundamentam LM, caps. XXIII (obsessão) e XXIX (desinteresse):
    - **Simão, o Mago** (At 8:18–24) tenta **comprar** o dom — origem do termo *simonia*. Pedro rejeita sem meias palavras: o dom não se vende.
    - **Sete filhos de Ceva** (At 19:13–16) tentam usar o nome de Jesus como fórmula mágica; o Espírito os agride. A eficácia mediúnica não vem da palavra, vem da **sintonia moral** do operador.
-   - **Pitonisa de Filipos** (At 16:16–18): mediunidade autêntica no fenômeno, corrompida pela **exploração comercial**. Paulo encerra a operação. Coerente com Viagem Espírita em 1862: "os médiuns interesseiros e profissionais são desconhecidos [...] seriam repelidos por todos os grupos".
+   - **Pitonisa de Filipos** (At 16:16–18): mediunidade autêntica no fenômeno, corrompida pela **exploração comercial**. Paulo encerra a operação. Coerente com Viagem Espírita em 1862: quem fizesse da faculdade profissão "seria repelido por todos os grupos" (Kardec, *Viagem Espírita em 1862*, Impressões gerais).
 
 Ver também [[wiki/personalidades/paulo-de-tarso]] e [[wiki/personalidades/pedro-apostolo]] para os repertórios individuais.
 
@@ -111,7 +111,7 @@ A lista paulina mapeia com notável precisão as **categorias do quadro sinótic
 | variedade de línguas | médiuns poliglotas, xenoglossia |
 | interpretação de línguas | médiuns intuitivos em chave linguística |
 
-A metáfora paulina do corpo único com muitos membros (12:12–27) articula, em chave espiritual, a **solidariedade dos médiuns** no seio de um grupo: cada dom é complementar, nenhum é desprezível, e a exclusão de um empobrece o todo. "Se um membro padece, todos os membros padecem com ele" (12:26) — formulação paulina da solidariedade universal (cf. LE q. 775).
+A metáfora paulina do corpo único com muitos membros (12:12–27) articula, em chave espiritual, a **solidariedade dos médiuns** no seio de um grupo: cada dom é complementar, nenhum é desprezível, e a exclusão de um empobrece o todo. "Se um membro padece, todos os membros padecem com ele" (12:26) — formulação paulina da solidariedade universal (cf. LE q. 767).
 
 ### Primazia da caridade (cap. 13)
 
@@ -125,9 +125,9 @@ A mediunidade sem caridade não santifica, não aproveita. É a mesma tese de Ka
 
 Quatro princípios operacionais são formulados com clareza rara no NT:
 
-1. **Sujeição do espírito ao médium.** "Os espíritos dos profetas estão sujeitos aos profetas" (14:32). O médium não é autômato; conserva ou deve conservar a **lucidez e o controle** (LM 2ª parte cap. XIX, item 223 — "o cérebro desempenha sempre um papel ativo"). Resistir à irrupção tumultuada é sinal de saúde mediúnica.
+1. **Sujeição do espírito ao médium.** "Os espíritos dos profetas estão sujeitos aos profetas" (14:32). O médium não é autômato; conserva ou deve conservar a **lucidez e o controle** (cf. LM, 2ª parte, cap. XIX, item 223, sobre o papel do Espírito do médium). Resistir à irrupção tumultuada é sinal de saúde mediúnica.
 2. **Critério da paz.** "**Deus não é Deus de confusão, senão de paz**" (14:33). Comunicações que deixam medo, confusão ou perturbação não procedem de Espíritos elevados. A **paz interior** é critério positivo de autenticidade (LM 2ª parte cap. XXIV).
-3. **Julgamento coletivo.** "Falem dois ou três profetas, **e os outros julguem**" (14:29). Ninguém tem acesso privilegiado à verdade; a comunicação se valida pelo exame conjunto dos pares (LM 2ª parte cap. XXVI, item 279 — concordância universal).
+3. **Julgamento coletivo.** "Falem dois ou três profetas, **e os outros julguem**" (14:29). Ninguém tem acesso privilegiado à verdade; a comunicação se valida pelo exame conjunto dos pares (ESE, Introdução, item II — controle universal do ensino dos Espíritos).
 4. **Edificação como finalidade.** "Faça-se tudo para edificação" (14:26); "faça-se tudo decentemente e com ordem" (14:40). A mediunidade serve à comunidade, não ao protagonismo individual.
 
 A tríade **controle + paz + julgamento coletivo** é síntese paulina do que hoje constituiria a boa prática da reunião mediúnica espírita. Ver [[wiki/conceitos/discernimento-dos-espiritos]] para o desdobramento específico do dom listado em 1 Co 12:10 e do critério de 14:29.
@@ -142,7 +142,7 @@ Em sessão noturna de instrução a aprendizes em sono físico, o Instrutor Alex
 
 Cinco eixos:
 
-1. **Subordinação ao Cristo como porta.** "Mediunidade constitui 'meio de comunicação', e o próprio Jesus nos afirma: 'eu sou a porta… se alguém entrar por mim será salvo' (Jo 10:9). [...] Sem o Cristo, a mediunidade é simples 'meio de comunicação' e nada mais, mera possibilidade de informação, como tantas outras, da qual poderão assenhorear-se também os interessados em perturbações" (cap. 9). A formulação retoma 1 Co 13 e ESE cap. XV: o fenômeno sem caridade é vazio.
+1. **Subordinação ao Cristo como porta.** Alexandre lembra que "o próprio Jesus nos afirma: 'eu sou a porta… se alguém entrar por mim será salvo e entrará, sairá e achará pastagens'" (cf. Jo 10:9) e conclui: "Sem o Cristo, a mediunidade é simples 'meio de comunicação' e nada mais, mera possibilidade de informação, como tantas outras, da qual poderão assenhorear-se também os interessados em perturbações" (cap. 9). A formulação retoma 1 Co 13 e ESE cap. XV: o fenômeno sem caridade é vazio.
 2. **Universalidade.** "O valor mediúnico não é dom de privilegiados, é qualidade comum a todos os homens, requisitando a boa vontade sincera no terreno da elevação" (cap. 9) — eco direto de LM, 2ª parte, cap. XIV, item 159.
 3. **Recusa do fenomenismo.** "Não provoqueis o desenvolvimento prematuro de vossas faculdades psíquicas! Ver sem compreender ou ouvir sem discernir pode ocasionar desastres vultosos ao coração" (cap. 9). Coerente com a passagem do "período da curiosidade" ao "período da filosofia" em *Viagem Espírita em 1862*.
 4. **Princípio de afinidade.** "Sem os valores da preparação, encontrareis irremediavelmente a companhia dos que fogem aos processos educativos do Senhor" (cap. 9). Aplicação direta da [[wiki/conceitos/escala-espirita|escala espírita]] como lei magnética: cada um atrai o seu nível.
@@ -166,7 +166,7 @@ Quatro pontos articulam a doutrina:
 
 3. **O médium como "ponte" e o aprendizado pela cessão.** "Para ser instrumento relativamente exato, é-lhe imprescindível haver aprendido a ceder, e nem todos os artífices da oficina mediúnica realizam, a breve trecho, tal aquisição, que reclama devoção à felicidade do próximo, elevada compreensão do bem coletivo, avançado espírito de concurso fraterno e de serena superioridade nos atritos com a opinião alheia."
 
-4. **Reflexos condicionados aplicados ao mediunismo.** Os princípios pavlovianos não explicam apenas a psicopatologia; explicam também porque "uma mente humana, cedendo, não a meros reflexos condicionados, mas a emissões de outra mente em sintonia com a dele" pode produzir comunicações genuínas — desde que o intermediário cresça em valor próprio.
+4. **Reflexos condicionados aplicados ao mediunismo.** Os princípios pavlovianos não explicam apenas a psicopatologia; explicam também porque uma mente humana, "cedendo, não a meros reflexos condicionados, mas a emissões de outra mente em sintonia com a dele" pode produzir comunicações genuínas — desde que o intermediário cresça em valor próprio.
 
 O caso prático ilustrativo é o da **médium Eulália** (cap. 9), em formação em pequeno grupo: dos onze presentes, oito captam a emissão mental de um médico desencarnado anônimo, cada qual em livre associação (uma rememora hospital, outro Vicente de Paulo, outra paisagem de enfermaria); três permanecem impermeáveis (duas se contristam por perder cinema, uma se distrai com tarefas domésticas). Demonstra empiricamente que a mistificação inconsciente é fenômeno real *e* que a comunicação genuína de Espíritos pode passar por canais imperfeitos quando há "boa vontade criadora".
 
@@ -174,9 +174,9 @@ A doutrina articula-se a 1 Co 14:32 ("os espíritos dos profetas estão sujeitos
 
 Ver [[wiki/obras/no-mundo-maior]].
 
-## A fisiologia sutil em *Mecanismos da Mediunidade* (André Luiz, 1959)
+## A fisiologia sutil em *Mecanismos da Mediunidade* (André Luiz, 1960)
 
-Quatro anos depois de *Nos Domínios da Mediunidade*, André Luiz fecha o ciclo doutrinário da série com um **tratado expositivo** dedicado integralmente à fisiologia da mediunidade. *Mecanismos da Mediunidade* é o livro em que cada faculdade isolada nos volumes anteriores recebe formulação sistemática pelo léxico da microfísica do séc. XX (eletromagnetismo, eletrônica, química, fisiologia), sob declarada subordinação à codificação — um capítulo inteiro, "Registros de Allan Kardec", funciona como dedicatória aos pontos de LE, LM, ESE, C&I e Gênese em que a doutrina já estava fixada.
+Cinco anos depois de *Nos Domínios da Mediunidade*, André Luiz fecha o ciclo doutrinário da série com um **tratado expositivo** dedicado integralmente à fisiologia da mediunidade. *Mecanismos da Mediunidade* é o livro em que cada faculdade isolada nos volumes anteriores recebe formulação sistemática pelo léxico da microfísica do séc. XX (eletromagnetismo, eletrônica, química, fisiologia), sob declarada subordinação à codificação — um capítulo inteiro, "Registros de Allan Kardec", funciona como dedicatória aos pontos de LE, LM, ESE, C&I e Gênese em que a doutrina já estava fixada.
 
 Cinco contribuições estruturam o livro e preenchem lacunas da wiki:
 
@@ -188,13 +188,13 @@ Cinco contribuições estruturam o livro e preenchem lacunas da wiki:
 
 Capítulos finais articulam **animismo como gradiente, não dicotomia** (cap. 23 — ver [[wiki/conceitos/animismo]]); **etiologia espírita das psicopatias** (cap. 24, expansão do tratamento de [[wiki/conceitos/obsessao]] por reencarnação a partir das zonas purgatoriais); **oração como reflexo condicionado positivo** (cap. 25, "comutador das correntes mentais"); e **Jesus como Médium de Deus** (cap. 26, exibindo todas as categorias mediúnicas — efeitos físicos, intelectuais, curativos), com Maria, José, Zacarias, Isabel, Simeão e Ana apresentados como "médiuns preparadores" do influxo crístico.
 
-A obra contém ainda a formulação canônica da **Lei do Campo Mental** (cap. 17): "a criatura consciente, seja onde for no Universo, apenas assimilará as influências a que se afeiçoe. Cada mente é como se fora um mundo, respirando nas ondas criativas que despede".
+A obra contém ainda a formulação canônica da **Lei do Campo Mental** (cap. 17): "a criatura consciente, seja onde for no Universo, apenas assimilará as influências a que se afeiçoe. Cada mente é como se fora um mundo [...] respirando nas ondas criativas que despede".
 
 Ver [[wiki/obras/mecanismos-da-mediunidade]].
 
 ## Mediunidade ontológica universal (André Luiz, *Nos Domínios da Mediunidade*, 1955)
 
-O 9º livro da série radicaliza a tese da universalidade até alcançar dimensão ontológica. Áulus, Assistente especializado em ciências mediúnicas, abre o curso (cap. 1) com o princípio que organiza a obra inteira: "**a mente permanece na base de todos os fenômenos mediúnicos**". A ideia é "um 'ser' organizado por nosso Espírito, a que o pensamento dá forma e ao qual a vontade imprime movimento e direção". Decorre o axioma da sintonia — "atraímos os Espíritos que se afinam conosco, tanto quanto somos por eles atraídos" — e o critério moral: "**não existe aperfeiçoamento mediúnico sem acrisolamento da individualidade**".
+O 8º livro da série radicaliza a tese da universalidade até alcançar dimensão ontológica. Áulus, Assistente especializado em ciências mediúnicas, abre o curso (cap. 1) com o princípio que organiza a obra inteira: "**a mente permanece na base de todos os fenômenos mediúnicos**". A ideia é "um 'ser' organizado por nosso Espírito, a que o pensamento dá forma e ao qual a vontade imprime movimento e direção". Decorre o axioma da sintonia — "atraímos os Espíritos que se afinam conosco, tanto quanto somos por eles atraídos" — e o critério moral: "**não existe aperfeiçoamento mediúnico sem acrisolamento da individualidade**".
 
 No fecho (cap. 30), Áulus amplia o conceito a categoria ontológica universal:
 
@@ -204,15 +204,15 @@ Toda atividade humana é mediunidade — o homem **filtra os recursos que o cerc
 
 NDM introduz ainda o **mandato mediúnico** como categoria distinta da mediunidade comum: delegação outorgada pelo Plano Superior por crédito moral acumulado, com mentor fixo, programa pré-encarnatório e responsabilidade ampliada. Ver [[wiki/conceitos/mandato-mediunico]] para o tratamento completo. O psicoscópio (cap. 2) — aparelho fluídico que ausculta a alma — funciona como instrumento auxiliar da pedagogia: ver [[wiki/conceitos/psicoscopio]].
 
-A obra é o tratado mais sistemático da série sobre tipologia mediúnica: psicofonia consciente (cap. 6) e sonambúlica (cap. 8), possessão completa (cap. 9), sonambulismo torturado (cap. 10), desdobramento em serviço (cap. 11), clarividência/clariaudiência (cap. 12), serviço de passes (cap. 17), dominação telepática (cap. 19), mediunidade no leito de morte (cap. 21), fascinação com xenoglossia (cap. 23), psicometria (cap. 26), efeitos físicos (cap. 28). Ver [[wiki/obras/nos-dominios-da-mediunidade]].
+A obra é um tratado sistemático de tipologia mediúnica: psicofonia consciente (cap. 6) e sonambúlica (cap. 8), possessão completa (cap. 9), sonambulismo torturado (cap. 10), desdobramento em serviço (cap. 11), clarividência/clariaudiência (cap. 12), serviço de passes (cap. 17), dominação telepática (cap. 19), mediunidade no leito de morte (cap. 21), fascinação com xenoglossia (cap. 23), psicometria (cap. 26), efeitos físicos (cap. 28). Ver [[wiki/obras/nos-dominios-da-mediunidade]].
 
 ## Na *Viagem Espírita em 1862*
 
 Kardec registra a multiplicação dos médiuns e o declínio dos de efeitos físicos em favor dos de comunicações inteligentes (moralistas) — confirmando a passagem do "período da curiosidade" ao "período da filosofia". Enfatiza o **desinteresse** como qualidade essencial:
 
-> "Os médiuns interesseiros e profissionais são desconhecidos nos lugares que visitamos [...]. Aquele que fizesse profissão de sua faculdade não inspiraria a menor confiança; muito ao contrário, seria repelido por todos os grupos." (Kardec, *Viagem Espírita em 1862*, Impressões gerais)
+> "Os médiuns interesseiros e profissionais são desconhecidos nos lugares que visitamos [...]. Aquele que [...] fizesse profissão de sua faculdade não inspiraria a menor confiança; muito ao contrário, seria repelido por todos os grupos." (Kardec, *Viagem Espírita em 1862*, Impressões gerais)
 
-Qualidades do bom médium: "modéstia, simpatia e devotamento". Deve oferecer seu concurso para tornar-se útil, nunca para satisfazer à vaidade; aceitar e solicitar a crítica; não tomar partido das comunicações recebidas.
+Qualidades do bom médium: modéstia, simpatia e devotamento. Deve oferecer seu concurso para tornar-se útil, nunca para satisfazer à vaidade; aceitar e solicitar a crítica; não tomar partido das comunicações recebidas.
 
 Ver [[wiki/obras/viagem-espirita-em-1862]], [[wiki/conceitos/organizacao-de-grupos-espiritas]].
 
@@ -245,7 +245,7 @@ Três diretrizes condensam os capítulos, coerentes com a universalidade de LM, 
 - [[wiki/conceitos/mediunidade-curativa]] — passe e fluidoterapia
 - [[wiki/obras/livro-dos-mediuns]]
 - [[wiki/obras/o-que-e-o-espiritismo]] — cap. II, introdução à mediunidade e seus tipos
-- [[wiki/obras/mecanismos-da-mediunidade]] — tratado expositivo da fisiologia mediúnica (1959)
+- [[wiki/obras/mecanismos-da-mediunidade]] — tratado expositivo da fisiologia mediúnica (1960)
 - [[wiki/obras/atos-dos-apostolos]] — Pentecostes e repertório fenomenológico apostólico
 
 ## Fontes
@@ -255,5 +255,5 @@ Três diretrizes condensam os capítulos, coerentes com a universalidade de LM, 
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. Rio de Janeiro: FEB, 1945. Caps. 1–2, 9, 16–19. Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 9 (crítica ao "Cérbero animista", contraste Moisés × Jesus, caso Eulália). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
 - XAVIER, Francisco Cândido (André Luiz). *Nos Domínios da Mediunidade*. Rio de Janeiro: FEB, 1955. Caps. 1, 2, 16, 30 (tese da mente, psicoscópio, mandato, mediunidade ontológica universal). Edição: [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]].
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. 26 capítulos (fisiologia sutil, onda mental, ideoplastia, psicometria, desdobramento, mediunidade curativa, animismo, Jesus e mediunidade). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. 26 capítulos (fisiologia sutil, onda mental, ideoplastia, psicometria, desdobramento, mediunidade curativa, animismo, Jesus e mediunidade). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - VIEIRA, Waldo (André Luiz). *Conduta Espírita*. Rio de Janeiro: FEB, 1960. Caps. "Do Médium", "Perante a Mediunidade" (ética do medianeiro). Edição: [[raw/mediuns/chico-xavier/andre-luiz/conduta-espirita]].

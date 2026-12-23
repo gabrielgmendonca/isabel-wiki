@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Rainha indiana, provavelmente nascida em Delhi, de "nobre sangue da Índia", professava a religião muçulmana. Morreu na França em 1858 e foi sepultada entre cristãos. Evocada pela Sociedade Espírita de Paris (C&I, 2ª parte, cap. VII, "A rainha de Oude").
+Rainha indiana, provavelmente nascida em Delhi, de "nobre sangue da Índia", professava a religião muçulmana. Morreu na França em 1858 e foi sepultada entre cristãos. Evocada no mesmo ano; a palestra saiu na *Revista Espírita* de março de 1858 (C&I, 2ª parte, cap. VII, "A rainha de Oude").
 
 ## Situação no mundo espiritual
 
@@ -35,4 +35,4 @@ São Luís pediu compaixão pela "pobre desorientada", alertando que seu orgulho
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "A rainha de Oude". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "A rainha de Oude". Trad. Maria Leonor Loureiro. IPEAK.

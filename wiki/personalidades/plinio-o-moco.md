@@ -17,11 +17,11 @@ status: ativo
 
 ## Papel
 
-Espírito **autor consciente** evocado em sessão de 28 de janeiro de 1859 da Sociedade Parisiense de Estudos Espíritas, e publicado em **março de 1859** da *Revista Espírita*. Primeira evocação documentada de uma grande figura clássica greco-romana na codificação espírita. Kardec dirige-lhe 13 perguntas sobre os **três casos de aparição** que o próprio Plínio relata na sua *Carta a Sura* (Liv. VII, carta 27):
+Espírito **autor consciente** evocado em sessão de 28 de janeiro de 1859 da Sociedade Parisiense de Estudos Espíritas, e publicado em **março de 1859** da *Revista Espírita*. Dois meses antes, em janeiro de 1859, a *Revista* publicara a evocação de outra figura da Antiguidade, Diógenes. Kardec dirige-lhe 13 perguntas sobre os **três casos de aparição** que o próprio Plínio relata na sua *Carta a Sura* (Liv. VII, carta 27):
 
 1. A senhora misteriosa que aparece a Curtius Rufus na África anunciando seu destino;
-2. O fantasma de velho com correntes na casa de Atenas, que conduz o filósofo **Atenodoro** ao lugar onde estavam enterrados ossos com ferros (cumprindo a função de "símbolo da escravidão; meio de convencer os homens e de lhes chamar a atenção", conforme Plínio responde);
-3. As apariço-s domésticas em sua própria casa, com cabelos cortados durante o sono.
+2. O fantasma de velho com correntes na casa de Atenas, que conduz o filósofo **Atenodoro** ao lugar onde estavam enterrados ossos com ferros (cumprindo a função de "símbolo da escravidão; manifestação; meio de convencer os homens e de lhes chamar a atenção", conforme Plínio responde);
+3. As aparições domésticas em sua própria casa, com cabelos cortados durante o sono.
 
 A função doutrinária é tripla:
 

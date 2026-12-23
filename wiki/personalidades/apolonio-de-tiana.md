@@ -30,8 +30,8 @@ A figura de Apolônio é mobilizada para **demolir o critério taumatúrgico**: 
 
 O estudo biográfico de RE out/1862 rejeita as duas leituras eclesiásticas tradicionais:
 
-- *"Louco e impostor"* (incrédulos cristãos).
-- *"Sequaz de Satã"* / sob *"a assistência do demônio"* (apologetas católicos).
+- *"Louco e impostor"* (cristãos que o negavam).
+- *"Sequaz de Satã"* / sob *"pela assistência do demônio"* (apologetas católicos).
 
 E propõe a leitura espírita: Apolônio era **médium dotado** de cura, dupla vista, presciência, comunicação à distância — *"para nós, era dotado da segunda vista, cuja explicação é dada pelo Espiritismo"* (RE, out/1862; remissão a LE q. 455 sobre sonambulismo e dupla vista) — **mais filósofo de hábitos sóbrios e moral elevada**.
 
@@ -39,7 +39,7 @@ A passagem decisiva sobre seu prodígio mais famoso (visão do assassinato de Do
 
 > *"Naquela época nada mais era preciso para fazê-lo passar por um homem divino. Em nossos dias os cientistas tratá-lo-iam como visionário. Para nós, era dotado da segunda vista, cuja explicação é dada pelo Espiritismo."* (Kardec, RE out/1862)
 
-A aparição pós-morte de Apolônio a um discípulo cético é tratada como **manifestação real**, com referência explícita a *O Livro dos Médiuns* cap. VI (manifestações visuais).
+A aparição pós-morte de Apolônio a um jovem cético é tratada como **manifestação real**, com referência explícita a *O Livro dos Médiuns* cap. VI (manifestações visuais).
 
 ### 3. Distinção decisiva entre Apolônio e o Cristo
 
@@ -78,13 +78,13 @@ Sua censura ao culto formalista pagão (*"o templo é um valhacouto de ladrões"
 
 Filóstrato e a tradição consignam a Apolônio:
 
-- **Cura pelo toque** — incluindo cegos, mudos e epilépticos.
+- **Cura pelo toque** — incluindo cegos e mudos (RE, fev/1862).
 - **Presciência** — anúncio de eventos futuros.
 - **Visão à distância** — caso paradigmático da visão do assassinato do imperador Domiciano em Roma, narrada em tempo real aos efésios em Éfeso (referido textualmente por Filóstrato e analisado por Kardec).
 - **Telepatia / leitura de pensamento**.
-- **Expulsão de demônios** (entendido por Kardec como ação sobre Espíritos obsessores).
+- **Expulsão de demônios**.
 - **Bilocação / transporte instantâneo** — fenômeno espírita análogo à [[wiki/conceitos/bicorporeidade]].
-- **Manifestação pós-morte** — aparição visível e tangível ao discípulo de Tiana, cinco dias após a morte; texto-chave para a teoria das manifestações visuais (LM cap. VI).
+- **Manifestação pós-morte** — aparição vista e ouvida só pelo jovem cético de Tiana, mais de dez meses após a morte de Apolônio; Kardec remete à teoria das manifestações visuais (LM, 2ª parte, cap. VI).
 
 ## Páginas relacionadas
 

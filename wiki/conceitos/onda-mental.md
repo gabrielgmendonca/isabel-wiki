@@ -10,7 +10,7 @@ status: rascunho
 
 ## Definição
 
-Radiação do pensamento — projeção fluídica que cada Espírito (encarnado ou desencarnado) emite continuamente, com frequência, intensidade e alcance correlatos ao seu padrão moral e à direção da vontade. É a categoria explicativa pela qual André Luiz, em *Mecanismos da Mediunidade* (1959), articula a fenomenologia mediúnica inteira: comunicação, obsessão, ideoplastia, psicometria, desdobramento, mediunidade curativa, prece e reflexo condicionado.
+Radiação do pensamento — projeção fluídica que cada Espírito (encarnado ou desencarnado) emite continuamente, com frequência, intensidade e alcance correlatos ao seu padrão moral e à direção da vontade. É a categoria explicativa pela qual André Luiz, em *Mecanismos da Mediunidade* (1960), articula a fenomenologia mediúnica inteira: comunicação, obsessão, ideoplastia, psicometria, desdobramento, mediunidade curativa, prece e reflexo condicionado.
 
 > "Toda alma é um ímã poderoso. Há uma extensa humanidade invisível, que se segue à humanidade visível." (Lísias a André Luiz, *Nosso Lar*, cap. 12)
 
@@ -22,25 +22,25 @@ Kardec não usa a expressão "onda mental" — termo que pertence ao vocabulári
 
 > "Os Espíritos atuam sobre os fluidos espirituais, não manipulando-os como os homens manipulam os gases, mas empregando o pensamento e a vontade. Para os Espíritos, o pensamento e a vontade são o que é a mão para o homem." (Gênese, cap. XIV, item 14)
 
-O pensamento é, portanto, **agente fluídico real** — não abstração mental. Pelo pensamento o Espírito atrai a si os Espíritos afins (LE, q. 459) e por ele se distancia dos contrários: a sintonia moral é a lei magnética da convivência espiritual.
+O pensamento é, portanto, **agente fluídico real** — não abstração mental. Pelo pensamento o Espírito atrai a si os Espíritos afins (LE, q. 467) e por ele se distancia dos contrários: a sintonia moral é a lei magnética da convivência espiritual.
 
 ### Irradiação do perispírito (Gênese)
 
-> "O perispírito não se acha rigorosamente circunscrito aos limites do corpo. Irradia ao seu derredor e o envolve como que de uma atmosfera fluídica." (Gênese, cap. XIV, item 18)
+> "não fica circunscrito pelo corpo, mas irradia ao seu derredor e o envolve como que de uma atmosfera fluídica." (Gênese, cap. XIV, item 18)
 
 Por essa expansão, o encarnado se relaciona com Espíritos livres e com outros encarnados — base fisiológica do que André Luiz descreverá depois como "campo mental" e "psicosfera".
 
-### Telegrafia do pensamento (OPE)
+### Telegrafia do pensamento (Gênese e OPE)
 
-> "O pensamento [...] cria imagens fluídicas e se reflete no envoltório perispiritual como num espelho; nele toma corpo e ali, de algum modo, se fotografa." (OPE, "Manifestações dos Espíritos — Fotografia e telegrafia do pensamento")
+> "criando imagens fluídicas, o pensamento se reflete no envoltório perispirítico, como num espelho; toma nele corpo e aí de certo modo se fotografa." (Gênese, cap. XIV, item 15; cf. OPE, "Fotografia e telegrafia do pensamento")
 
-Cada indivíduo possui "fluido próprio que o envolve como atmosfera"; essas atmosferas se entrecruzam sem se confundirem — o que explica simpatias, antipatias, comunicações a distância e, em outro extremo, a obsessão por sintonia.
+Cada indivíduo possui fluido próprio que o envolve como atmosfera; essas atmosferas se entrecruzam sem se confundirem — o que explica simpatias, antipatias, comunicações a distância e, em outro extremo, a obsessão por sintonia.
 
 ### Sede perfeitos (ESE)
 
 A pedagogia de [[wiki/personalidades/jesus]] no [[wiki/obras/evangelho-segundo-o-espiritismo]] cap. XVII converge para o mesmo ponto: a transformação moral atrai vibrações superiores, dispensando talismã e fórmula. "Sede perfeitos como vosso Pai celestial é perfeito" não é exortação devocional vazia — é prescrição de **reorientação da onda emitida**.
 
-## Desdobramento em André Luiz (*Mecanismos da Mediunidade*, 1959)
+## Desdobramento em André Luiz (*Mecanismos da Mediunidade*, 1960)
 
 André Luiz traduz a teoria fluídica de Kardec para o vocabulário da microfísica do séc. XX (eletromagnetismo, eletrônica, mecânica ondulatória), tratando-a com extensão sistemática nos caps. 4, 11, 17–18 e 25.
 
@@ -54,7 +54,7 @@ A analogia operativa é a televisão: cérebro–iconoscópio capta cenas mentai
 
 > "Cada Espírito, pelo poder vibratório de que seja dotado, imprimirá aos seus recursos mentais o tipo de onda ou fluxo energético que lhe define a personalidade." (*Mecanismos*, cap. 11)
 
-A onda mental é, portanto, **assinatura espiritual** — variável segundo as "grandezas morais, do ponto de vista de amor e sabedoria". Encontros, atrações e repulsões na vida psíquica obedecem ao princípio: "atraímos os Espíritos que se afinam conosco, tanto quanto somos por eles atraídos" (Áulus, *Nos Domínios da Mediunidade*, cap. 1).
+A onda mental é, portanto, **assinatura espiritual** — variável segundo as "grandezas morais, do ponto de vista de amor e sabedoria". Encontros, atrações e repulsões na vida psíquica obedecem ao princípio: "atraímos os Espíritos que se afinam conosco, tanto quanto somos por eles atraídos" (Instrutor Albério, *Nos Domínios da Mediunidade*, cap. 1).
 
 ### Vontade como cíclotron (cap. 11)
 
@@ -80,7 +80,7 @@ Há, portanto, uma escala fluídica do pensamento que reflete a [[wiki/conceitos
 
 > "Aliada à higiene do espírito, a prece representa o **comutador das correntes mentais**, arrojando-as à sublimação." (*Mecanismos*, cap. 25)
 
-A prece é o reflexo condicionado positivo: ela mobiliza a onda mental no rumo das Esferas Superiores, criando "circuito de forças estabelecido com a oração" pelo qual a alma "predispõe-se a regenerar o equilíbrio das células físicas viciadas ou exaustas". Aplicação operativa para grupos espíritas: reuniões abertas com prece vivida (não recitada) sintonizam o conjunto antes que se solicitem comunicações.
+A prece é o reflexo condicionado positivo: ela mobiliza a onda mental no rumo das Esferas Superiores, criando "circuito de forças estabelecido com a oração" pelo qual a alma se "predispõe a regenerar o equilíbrio das células físicas viciadas ou exaustas". Aplicação operativa para grupos espíritas: reuniões abertas com prece vivida (não recitada) sintonizam o conjunto antes que se solicitem comunicações.
 
 ### Vigilância da onda na vida cotidiana (cap. 12)
 
@@ -96,7 +96,7 @@ A mediunidade não é canal passivo — é **encontro de duas ondas**. Daí a re
 
 ### Lei do Campo Mental (cap. 17)
 
-> "A criatura consciente, seja onde for no Universo, apenas assimilará as influências a que se afeiçoe. **Cada mente é como se fora um mundo**, respirando nas ondas criativas que despede." (*Mecanismos*, cap. 17)
+> "A criatura consciente, seja onde for no Universo, apenas assimilará as influências a que se afeiçoe. Cada mente é como se fora um mundo [...] respirando nas ondas criativas que despede." (*Mecanismos*, cap. 17)
 
 A "Lei do Campo Mental" é o nome que André Luiz dá à articulação entre **liberdade de escolha** e **responsabilidade fluídica**: ninguém é absorvido por onda alheia sem sintonia prévia. Princípio operativo decisivo no trato da [[wiki/conceitos/obsessao]].
 
@@ -123,9 +123,9 @@ Décadas antes da sistematização de André Luiz, [[wiki/personalidades/camille
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*, q. 459 (comentário sobre o pensamento como fluido). FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 459 (influência dos Espíritos em nossos pensamentos). FEB.
 - Kardec, Allan. *A Gênese*, cap. XIV, item 18 (irradiação fluídica do perispírito). FEB.
-- Kardec, Allan. *Obras Póstumas*, "Manifestações dos Espíritos — Fotografia e telegrafia do pensamento". FEB.
+- Kardec, Allan. *Obras Póstumas*, "Fotografia e telegrafia do pensamento". FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XVII. FEB.
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1959. Caps. 4 (Matéria mental), 11 (Onda mental), 12 (Reflexo condicionado), 17 (Efeitos físicos — Lei do Campo Mental), 18 (Efeitos intelectuais), 25 (Oração). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. Caps. 4 (Matéria mental), 11 (Onda mental), 12 (Reflexo condicionado), 17 (Efeitos físicos — Lei do Campo Mental), 18 (Efeitos intelectuais), 25 (Oração). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - Flammarion, Camille. *As Casas Mal-Assombradas* (1923), cap. X (caso Riondel — "corrente psíquica"). Edição: [[raw/autores/camille-flammarion/as-casas-mal-assombradas/as-casas-mal-assombradas]].

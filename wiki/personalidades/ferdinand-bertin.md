@@ -31,4 +31,4 @@ Encontra-se em profundo sofrimento, revivendo continuamente as angústias do nau
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Ferdinand Bertin". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Ferdinand Bertin". Trad. Maria Leonor Loureiro. IPEAK.

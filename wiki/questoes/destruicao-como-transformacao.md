@@ -143,6 +143,6 @@ Na abertura de *Transição Planetária*, Manoel Philomeno de Miranda resume a l
 - Kardec, Allan. *Revista Espírita*, ago/1864, "Questões e problemas — Destruição dos aborígines do México" (o artigo que a Gênese, cap. III, item 22, cita como "Extinção das raças"). Edição: [[raw/kardec/revista-espirita/1864/08-agosto]].
 - *Novo Testamento*: Mt 10:28; Jo 12:24; 1Co 15:35-44, 50.
 - Denis, Léon. *O Grande Enigma*. 2ª parte ("O Livro da Natureza"), cap. XI ("A Floresta"). Edição: [[raw/autores/leon-denis/o-grande-enigma]].
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1958, 1ª parte, cap. 3, item 6 ("Elos desconhecidos da evolução"), e cap. 6, item 7 ("Genealogia do Espírito"). Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1959, 1ª parte, cap. 3, item 6 ("Elos desconhecidos da evolução"), e cap. 6, item 7 ("Genealogia do Espírito"). Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
 - Delanne, Gabriel. *A Evolução Anímica*. Cap. I ("A vida"), citando Claude Bernard. Edição: [[raw/autores/gabriel-delanne/a-evolucao-animica]].
 - FRANCO, Divaldo Pereira (Manoel Philomeno de Miranda). *Transição Planetária*. Salvador: LEAL, 2010, apresentação. Edição: [[raw/mediuns/divaldo-franco/manoel-philomeno-de-miranda/transicao-planetaria]].

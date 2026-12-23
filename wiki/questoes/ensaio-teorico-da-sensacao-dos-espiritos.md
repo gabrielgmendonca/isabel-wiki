@@ -8,21 +8,21 @@ status: ativo
 
 # Ensaio teórico da sensação dos Espíritos
 
-Questão 257 do *Livro dos Espíritos*. Não é uma Q&A com os Espíritos como as questões adjacentes (q. 253–256 levantam a dúvida — "Os Espíritos experimentam as nossas necessidades e sofrimentos físicos?", "Quando um Espírito diz que sofre, de que natureza é seu sofrimento?", "Como é então que alguns Espíritos se têm queixado de sofrer frio ou calor?"), mas o **ensaio expositivo** com que Kardec organiza, em seis parágrafos densos, o aparato teórico que responde a todas elas. Articula numa única exposição a função do [[wiki/conceitos/perispirito|perispírito]] como agente das sensações, a mecânica do sofrimento póstumo, o gradiente de eterização do envoltório fluídico e — no fechamento, decisivo — a afirmação de que o livre-arbítrio permite começar a libertação do jugo da matéria **desde a vida atual**.
+Questão 257 do *Livro dos Espíritos*. Não é uma Q&A com os Espíritos como as questões adjacentes (q. 253–256 levantam a dúvida — "Os Espíritos experimentam as nossas necessidades e sofrimentos físicos?", "Quando um Espírito diz que sofre, de que natureza é seu sofrimento?", "Como é então que alguns Espíritos se têm queixado de sofrer frio ou calor?"), mas o **ensaio expositivo** com que Kardec organiza, em oito parágrafos densos, o aparato teórico que responde a todas elas. Articula numa única exposição a função do [[wiki/conceitos/perispirito|perispírito]] como agente das sensações, a mecânica do sofrimento póstumo, o gradiente de eterização do envoltório fluídico e — no fechamento, decisivo — a afirmação de que o livre-arbítrio permite começar a libertação do jugo da matéria **desde a vida atual**.
 
 ## O texto
 
 Kardec abre o ensaio recolocando o problema: a dor é percebida pela alma, mas o **corpo** é o instrumento que a produz; a alma "não é suscetível de congelar-se, nem de queimar-se". A analogia do membro amputado — em que se sente dor onde já não há órgão — abre o caminho para a tese central.
 
-A primeira definição-síntese, frase a frase a mais citada do ensaio, fixa o perispírito como peça intermediária:
+A primeira definição-síntese do ensaio fixa o perispírito como peça intermediária:
 
 > "O perispírito é o laço que à matéria do corpo une o Espírito; é tirado do meio ambiente, do fluido universal. Participa ao mesmo tempo da eletricidade, do fluido magnético e, até certo ponto, da matéria inerte. Poder-se-ia dizer que é a quintessência da matéria. É o princípio da vida orgânica, porém, não o da vida intelectual, que reside no Espírito. É, além disso, o agente das sensações exteriores." (LE, q. 257)
 
-O caso do suicida — único exemplo nominal do ensaio — testa a teoria contra um relato concreto:
+O caso do suicida testa a teoria contra um relato concreto:
 
 > "Disse-nos, certa vez, um suicida: 'Não, não estou morto.' E acrescentava: No entanto, sinto os vermes a me roerem. Ora, indubitavelmente, os vermes não lhe roíam o perispírito e ainda menos o Espírito; roíam-lhe apenas o corpo. Como, porém, não era completa a separação do corpo e do perispírito, uma espécie de repercussão moral se produzia, transmitindo ao Espírito o que estava ocorrendo no corpo." (LE, q. 257)
 
-E o ensaio se fecha com a única exortação direta ao leitor que aparece em todo o capítulo VI da Parte 2:
+E o ensaio se fecha com uma exortação direta ao leitor:
 
 > "Dome suas paixões animais; não alimente ódio, nem inveja, nem ciúme, nem orgulho; não se deixe dominar pelo egoísmo; purifique-se, nutrindo bons sentimentos; pratique o bem; não ligue às coisas deste mundo importância que não merecem; e, então, embora revestido do envoltório corporal, já estará depurado, já estará liberto do jugo da matéria e, quando deixar esse envoltório, não mais lhe sofrerá a influência." (LE, q. 257)
 
@@ -44,7 +44,7 @@ O ensaio é, ao lado de Gênese cap. XIV e do parágrafo introdutório de LM 2ª
 
 - **Origem fluídica.** Tirado do [[wiki/conceitos/fluido-cosmico-universal|fluido universal]] do meio ambiente — não criado, mas condensado a partir de algo preexistente em todo o universo.
 - **Composição mista.** Participa da eletricidade, do fluido magnético, e até certo ponto da matéria inerte. Não é "espiritual" no sentido de imaterial: é "quintessência da matéria" — matéria sutilizada ao último grau, mas ainda matéria.
-- **Princípio da vida orgânica, não da intelectual.** A vida intelectual reside no [[wiki/conceitos/espirito|Espírito]] propriamente dito; o perispírito anima e conecta, não pensa. Distinção que separa Kardec do vitalismo do século XIX e do animismo mediúnico que viria depois.
+- **Princípio da vida orgânica, não da intelectual.** A vida intelectual reside no [[wiki/conceitos/espirito|Espírito]] propriamente dito; o perispírito anima e conecta, não pensa.
 - **Agente das sensações exteriores.** É essa função, e não a "vida orgânica" do tópico anterior, que carrega o argumento do ensaio. **No corpo, os órgãos** (olho, ouvido, pele) localizam essas sensações em pontos específicos. **Fora do corpo, o perispírito permanece** — e com ele, a capacidade de sentir.
 
 A página [[wiki/conceitos/perispirito]] cobre o panorama completo (origem, função, evolução, papel nas manifestações). Aqui basta reter o que o ensaio fixa: o perispírito é **o que permite ao Espírito continuar sentindo após a morte do corpo**, e é também o que explica por que aquilo que ele sente já não obedece à anatomia de antes.
@@ -70,7 +70,7 @@ O exemplo do suicida ("sinto os vermes a me roerem") é o caso paradigmático do
 
 > "Assim, pois, não haveria no caso uma reminiscência, porquanto ele não fora, em vida, roído pelos vermes: havia o sentimento de um fato da atualidade." (LE, q. 257)
 
-O cuidado é importante: o sofrimento dos suicidas — uma das observações empíricas mais marcantes que o espiritismo nascente coletava à época — não é castigo arbitrário nem invenção pedagógica, mas **consequência mecânica** da forma como deixaram o corpo. O desligamento abrupto, antes do termo natural, mantém o perispírito amarrado por mais tempo, e durante esse tempo o Espírito experimenta, por repercussão, o que o corpo padece. A doutrina de Kardec sobre o [[wiki/conceitos/suicidio|suicídio]] se ancora nessa mecânica, não em condenação moral.
+O cuidado é importante: o sofrimento dos suicidas — uma das observações empíricas mais marcantes que o espiritismo nascente coletava à época — não é castigo arbitrário nem invenção pedagógica, mas **consequência mecânica** da forma como deixaram o corpo. O desligamento abrupto, antes do termo natural, mantém o perispírito amarrado por mais tempo, e durante esse tempo o Espírito experimenta, por repercussão, o que o corpo padece. Essa mecânica completa o juízo moral, que é explícito em outro ponto: "O suicídio voluntário é uma transgressão da lei divina" (LE, q. 944).
 
 Kardec ressalva a palavra "repercussão" — "talvez não seja o termo próprio, porque pode induzir à suposição de um efeito muito material" — e sugere que se trata antes de **visão**: o perispírito ainda ligado **vê** o que se passa com o corpo, e o Espírito toma essa visão por sensação. Sutileza que importa: não é que o corpo "magnetize" dor ao Espírito; é que o Espírito, ainda preso ao corpo, percebe diretamente o que lhe acontece.
 
@@ -88,7 +88,7 @@ Daí a objeção que o próprio Kardec antecipa: se os Espíritos puros perdem o
 
 A analogia do cego de nascença é deliberada. Tentar imaginar essas sensações é como tentar descrever cor a quem nunca viu. Kardec, atipicamente, não preenche o vazio com especulação; reconhece o limite epistêmico e segue adiante. O ensaio não é um catálogo dos prazeres celestes — é uma análise mecânica do envoltório fluídico e suas consequências para o sentir.
 
-A consequência para o estudante é dupla: (a) progresso moral é também progresso material do envoltório — não há separação entre "se tornar melhor" e "ficar menos sujeito à dor"; e (b) Espíritos que se manifestam ao nosso mundo necessariamente revestem ainda um perispírito denso o bastante para serem percebidos — quem nos visita, mesmo elevado, "se reveste do perispírito terrestre" para a comunicação.
+A consequência para o estudante é dupla: (a) progresso moral é também progresso material do envoltório — não há separação entre "se tornar melhor" e *ficar menos sujeito à dor*; e (b) Espíritos que se manifestam ao nosso mundo necessariamente revestem ainda um perispírito denso o bastante para serem percebidos — quem nos visita, mesmo elevado, se reveste do perispírito terrestre para a comunicação.
 
 ### A visão da alma e o pós-morte imediato
 
@@ -106,7 +106,7 @@ Os dois parágrafos finais do ensaio respondem à objeção que o próprio Karde
 
 > "Os sofrimentos por que passa [o Espírito] são sempre a consequência da maneira por que viveu na Terra. Certo já não sofrerá mais de gota, nem de reumatismo; no entanto, experimentará outros sofrimentos que nada ficam a dever àqueles. Vimos que seu sofrer resulta dos laços que ainda o prendem à matéria; que quanto mais livre estiver da influência desta, ou, por outra, quanto mais desmaterializado se achar, menos sensações dolorosas experimentará. Ora, está nas suas mãos libertar-se de tal influência desde a vida atual." (LE, q. 257)
 
-A frase decisiva é a última: **desde a vida atual**. A libertação não espera o desencarne; começa agora. O ensaio se fecha então com a única lista operacional do capítulo — a única vez em todo o tratamento dos Espíritos que Kardec se dirige imperativamente ao leitor — articulando o [[wiki/conceitos/livre-arbitrio|livre-arbítrio]] como a alavanca concreta:
+A frase decisiva é a última: **desde a vida atual**. A libertação não espera o desencarne; começa agora. O ensaio se fecha então com a única lista operacional do capítulo, articulando o [[wiki/conceitos/livre-arbitrio|livre-arbítrio]] como a alavanca concreta:
 
 | Alavanca | Direção |
 |----------|---------|
@@ -144,6 +144,6 @@ Três critérios de exame pessoal que o ensaio sustenta:
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, Cap. VI — "Da vida espírita", q. 257 ("Ensaio teórico da sensação dos Espíritos"). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, Cap. VI — q. 253–256 (sensações dos Espíritos: imediato antecedente da exposição teórica) e q. 258–273 ("Escolha de provas" — articulação consecutiva entre a mecânica das sensações e a doutrina da escolha de existências).
-- Kardec, Allan. *A Gênese, os Milagres e as Predições segundo o Espiritismo*. Cap. XIV — "Os fluidos", em especial item 7 ("Perispírito e fluido cósmico"). FEB. Edição: [[raw/kardec/pentateuco/genese]].
+- Kardec, Allan. *A Gênese, os Milagres e as Predições segundo o Espiritismo*. Cap. XIV — "Os fluidos", em especial item 7 (perispírito e fluido cósmico). FEB. Edição: [[raw/kardec/pentateuco/genese]].
 - Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, cap. I — função do perispírito nos fenômenos espíritas. Edição: [[raw/kardec/pentateuco/livro-dos-mediuns]].
 - [[wiki/obras/depois-da-morte|DENIS, Léon. *Depois da Morte*]] — desenvolvimento do mesmo eixo em chave doutrinária ampliada, particularmente o perispírito como invólucro permanente e a desmaterialização pela vontade e pelas virtudes.

@@ -8,7 +8,7 @@ status: rascunho
 
 # Os Espíritos podem violar as leis da natureza para cumprir um destino?
 
-A questão 526 de *O Livro dos Espíritos* fixa um princípio central da doutrina: **os Espíritos atuam dentro das leis da natureza, nunca contra elas**. O exemplo pedagógico da "escada podre que se quebra" é um dos mais célebres do LE — resolve, de uma vez, o problema da articulação entre providência, livre-arbítrio, ordem natural e destino.
+A questão 526 de *O Livro dos Espíritos* fixa um princípio central da doutrina: **os Espíritos atuam dentro das leis da natureza, nunca contra elas**. O exemplo pedagógico da escada podre que se quebra é um dos mais célebres do LE — resolve, de uma vez, o problema da articulação entre providência, livre-arbítrio, ordem natural e destino.
 
 ## Pergunta
 
@@ -47,7 +47,7 @@ A questão 526 fecha três frentes de uma vez:
 
 O conceito de destino sobrevive à resposta, mas transformado. Na doutrina de Kardec:
 
-- A morte tem seu momento fixado antes da encarnação (LE, q. 851–854) — não a forma.
+- "Fatal, no verdadeiro sentido da palavra, só o instante da morte o é" (LE, q. 853); Deus "sabe de antemão de que gênero será a morte do homem" (LE, q. 853a), mas saber não é decretar cada pormenor.
 - A forma pode ser qualquer uma coerente com as leis naturais e com o livre-arbítrio do próprio Espírito e dos demais agentes (LE, q. 258–259, q. 528).
 - Os Espíritos protetores ajustam **caminhos**, nunca **átomos**: "lhe inspirariam a ideia de subir a escada".
 
@@ -56,15 +56,15 @@ A imagem é de um roteirista que dispõe o cenário e sugere movimentos, mas nã
 ### Aplicação prática
 
 1. **Contra o apelo ao sobrenatural** — quando se busca explicação para um acontecimento, procurar primeiro a causa natural. Os Espíritos operaram *por trás* dela, não *em lugar* dela.
-2. **[[wiki/conceitos/prece|Prece]] e providência** — orar não é pedir a Deus que derrogue a física, mas sintonizar-se com a inspiração que orienta nossos passos em meio às leis do mundo (ESE, cap. XXVII, item 10).
-3. **Acidentes e "acaso"** — não existe acaso puro (LE, q. 525, q. 872), mas também não existe intervenção mágica. O que há é a intersecção, num ponto determinado, de leis físicas em curso e de escolhas moralmente significativas.
+2. **[[wiki/conceitos/prece|Prece]] e providência** — orar não é pedir a Deus que derrogue a física, mas sintonizar-se com a inspiração que orienta nossos passos em meio às leis do mundo (ESE, cap. XXVII, itens 8 e 11).
+3. **Acidentes e "acaso"** — perguntados o que é o acaso, os Espíritos respondem: "Nada" (LE, q. 8), e encontros que supomos casuais podem ser provocados por eles (LE, q. 525), mas também não existe intervenção mágica. O que há é a intersecção, num ponto determinado, de leis físicas em curso e de escolhas moralmente significativas.
 4. **Palestra e estudo** — este é um dos textos mais úteis contra a caricatura de Espiritismo como "religião dos milagres". A doutrina é uma física moral, não uma magia consoladora.
 
 ### Eco doutrinário
 
 - *A Gênese*, caps. XIII–XV — desenvolvimento completo da teoria dos "milagres": o que a Igreja chamou milagre, ou é fenômeno natural ainda ignorado, ou é ação fluídica dos Espíritos dentro das leis naturais.
-- *O Livro dos Médiuns*, 2ª parte, cap. IV — contra a magia, a feitiçaria, os "pactos".
-- *O Que é o Espiritismo*, cap. II, item 17 — reafirmação de que "os fatos espíritas não têm nada de sobrenatural".
+- *O Livro dos Médiuns, 2ª parte, cap. XXV, item 282, 17ª — contra a virtude dos talismãs.
+- *O Que é o Espiritismo, cap. II, item 32 — reafirmação de que os fatos espíritas não têm nada de sobrenatural.
 
 ## Conceitos relacionados
 

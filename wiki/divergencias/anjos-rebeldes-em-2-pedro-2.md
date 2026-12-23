@@ -18,15 +18,15 @@ A formulação aparece em **2 Pedro 2:4** e tem paralelo literário direto em **
 
 A leitura literalista entende: **anjos foram criados perfeitos**, alguns **pecaram** (queda angélica primordial), foram **lançados no inferno** ("Tártaro" no grego de 2 Pe 2:4) em **cadeias de escuridão**, e ali permanecem aprisionados aguardando o juízo final. É um dos pilares textuais da **doutrina dos anjos caídos** — Lúcifer e seus seguidores — junto com Is 14:12 (lido alegoricamente sobre o rei da Babilônia, mas absolutizado como "queda de Lúcifer"), Lc 10:18 ("eu via Satanás, como raio, cair do céu"), Ap 12:7–9 (batalha de Miguel contra o dragão).
 
-A passagem em questão é **especialmente difícil** por três motivos: (i) a linguagem é categórica ("**anjos que pecaram**" — não "espíritos imperfeitos"); (ii) o destino é descrito como **prisão**, não como progresso lento; (iii) Judas 6 acrescenta o adjetivo **"prisões eternas"** (ainda que "até o juízo daquele grande dia" relativize a eternidade pelo terminus). É a fonte neotestamentária **mais explícita** da queda angélica como evento, ao lado de Ap 12:7–9 (já tratado em [[wiki/divergencias/diabo-ontologico-em-apocalipse]]).
+A passagem em questão é **especialmente difícil** por três motivos: (i) a linguagem é categórica ("**anjos que pecaram**" — não "espíritos imperfeitos"); (ii) o destino é descrito como **prisão**, não como progresso lento; (iii) Judas 6 acrescenta o adjetivo **"prisões eternas"** (ainda que "até ao juízo daquele grande dia" relativize a eternidade pelo terminus). É a fonte neotestamentária **mais explícita** da queda angélica como evento, ao lado de Ap 12:7–9 (já tratado em [[wiki/divergencias/diabo-ontologico-em-apocalipse]]).
 
 ### Fonte literária: 1 Enoque 6–10
 
-Tanto 2 Pe 2:4 quanto Jd 6 dependem do mito enoquita dos **Vigilantes** (*'iyrin*, "os que vigiam"; gr. *Egregoroi*) — anjos que descem à Terra atraídos pelas mulheres dos homens (eco de Gn 6:1–4), corrompem a humanidade ensinando artes proibidas (metalurgia para armas, magia, astrologia) e geram com elas os **Nephilim** (gigantes). Quando o pecado se generaliza, Deus envia os arcanjos Miguel, Gabriel, Rafael e Uriel para aprisionar os Vigilantes nas profundezas da terra, "em prisão", até o juízo final — onde serão definitivamente condenados ao fogo. Judas cita explicitamente 1 Enoque na passagem seguinte (Jd 14–15 — "Enoque, o sétimo depois de Adão, profetizou destes"), confirmando que o autor de Jd e o de 2 Pe trabalham com o **mesmo imaginário judaico apocalíptico** e o tomam como autoritativo para edificação moral da comunidade.
+Tanto 2 Pe 2:4 quanto Jd 6 dependem do mito enoquita dos **Vigilantes** (*'iyrin*, "os que vigiam"; gr. *Egregoroi*) — anjos que descem à Terra atraídos pelas mulheres dos homens (eco de Gn 6:1–4), corrompem a humanidade ensinando artes proibidas (metalurgia para armas, magia, astrologia) e geram com elas os **Nephilim** (gigantes). Quando o pecado se generaliza, Deus envia os arcanjos Miguel, Gabriel, Rafael e Uriel para aprisionar os Vigilantes nas profundezas da terra, "em prisão", até o juízo final — onde serão definitivamente condenados ao fogo. Judas cita explicitamente 1 Enoque na passagem seguinte (Jd 14–15 — "Enoque, o sétimo depois de Adão", profetizou destes), confirmando que o autor de Jd e o de 2 Pe trabalham com o **mesmo imaginário judaico apocalíptico** e o tomam como autoritativo para edificação moral da comunidade.
 
 ## Posição de Kardec
 
-Kardec **rejeita categoricamente** a doutrina dos anjos como criatura à parte, dos anjos criados perfeitos que decaíram, e do "inferno" como prisão eterna ou semi-eterna. A formulação programática está em [[wiki/obras/livro-dos-espiritos|*O Livro dos Espíritos*]] q. 128–132:
+Kardec **rejeita categoricamente** a doutrina dos anjos como criatura à parte, dos anjos criados perfeitos que decaíram, e do "inferno" como prisão eterna ou semi-eterna. A formulação programática está em [[wiki/obras/livro-dos-espiritos|*O Livro dos Espíritos*]] q. 115 e 128–131:
 
 > "**Dos Espíritos, uns terão sido criados bons e outros maus?**
 > — Deus criou todos os Espíritos simples e ignorantes, isto é, sem saber. A cada um deu determinada missão, com o fim de esclarecê-los e de os fazer chegar progressivamente à perfeição, pelo conhecimento da verdade, e para aproximá-los de si. Nesta perfeição é que eles encontram a pura e eterna felicidade." (LE q. 115)
@@ -34,21 +34,21 @@ Kardec **rejeita categoricamente** a doutrina dos anjos como criatura à parte, 
 > "**Há demônios, no sentido que se dá a esta palavra?**
 > — Se houvesse demônios, seriam obra de Deus. Mas, porventura, Deus seria justo e bom se houvera criado seres destinados eternamente ao mal e a permanecerem eternamente desgraçados?" (LE q. 131)
 
-A refutação detalhada está em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] **1ª parte cap. IX** ("Anjos e demônios"), que articula cinco argumentos sistemáticos contra a doutrina da queda angélica:
+A refutação detalhada está em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] **1ª parte cap. IX ("Os demônios")**, que articula cinco argumentos sistemáticos contra a doutrina da queda angélica:
 
 1. **Se anjos foram criados perfeitos e caíram, a queda é incompreensível** — perfeição infalível não cai; perfeição falível não é perfeição. A doutrina da queda angélica acusa a obra criadora de **defeito** (C&I 1ª parte cap. IX, item 9).
 
-2. **A presciência divina** torna o problema mais grave: Deus sabia que esses anjos cairiam, e os criou assim mesmo "para sua perda irremediável" — seria criar para condenar (C&I 1ª parte cap. IX, item 11).
+2. **A presciência divina** torna o problema mais grave: Deus sabia que esses anjos cairiam, e os criou assim mesmo "para sua perda" irremediável — seria criar para condenar (C&I 1ª parte cap. IX, item 11).
 
-3. **Se anjos rebelados são incriáveis e eternos**, são iguais a Deus em ontologia → **dualismo metafísico** que destrói o monoteísmo (LE q. 1, "Deus é único").
+3. **Se anjos rebelados são incriados e eternos, são iguais a Deus, e Deus já não é único (C&I 1ª parte cap. IX, itens 6–7; LE q. 13)**.
 
 4. **A inutilidade do arrependimento angélico** (Satanás e seus anjos não podem se arrepender, dizem) destrói o princípio evangélico universal do perdão e da regeneração: *"Em nome de Jesus Cristo, daquele que não pregou senão o amor, a caridade e o perdão, que se ensinam semelhantes doutrinas!"* (C&I 1ª parte cap. IX, item 15).
 
 5. **A criação dos seres inteligentes é una** (C&I 1ª parte cap. IX, itens 20–21):
 
-    > "Não há anjos nem demônios como seres à parte. [...] **Existem Espíritos em todos os graus de avanço**: nos mais inferiores, há os profundamente inclinados ao mal. Pode-se chamá-los demônios, se se quiser, pois são capazes das maldades atribuídas a estes. Mas o Espiritismo não lhes dá esse nome porque se vincula a ele a ideia de seres de natureza essencialmente perversa, devotados ao mal por toda a eternidade e incapazes de progredir. **Segundo o Espiritismo, são Espíritos imperfeitos, mas que se aperfeiçoarão**; ainda estão na parte inferior da escala, e subirão."
+    > "Segundo o Espiritismo, nem os anjos nem os demônios são seres à parte; **a criação dos seres inteligentes é una**. [...] existem Espíritos em todos os graus de avanço moral e intelectual [...]. Nas posições inferiores, há os que estão ainda profundamente inclinados ao mal, e nele se comprazem. Pode-se chamá-los demônios, se se quiser, pois são capazes de todas as maldades atribuídas a estes últimos. Se o Espiritismo não lhes dá esse nome, é que se vincula a ele a ideia de seres distintos da humanidade, de uma natureza essencialmente perversa, devotados ao mal por toda a eternidade e incapazes de progredir no bem. [...] **Segundo o Espiritismo, são Espíritos imperfeitos, mas que se aperfeiçoarão**; ainda estão na parte inferior da escala, e subirão."
 
-A doutrina da [[wiki/conceitos/escala-espirita|escala espírita]] (LE q. 100–113) substitui a dicotomia anjos/demônios pela **gradação contínua** dos Espíritos em terceiras ordens: Espíritos puros (3ª ordem em sua acepção mais alta), bons Espíritos e Espíritos imperfeitos — todos da **mesma origem**, apenas em diferentes graus de progresso.
+A doutrina da [[wiki/conceitos/escala-espirita|escala espírita]] (LE q. 100–113) substitui a dicotomia anjos/demônios pela **gradação contínua dos Espíritos em três ordens: Espíritos puros (1ª), bons Espíritos (2ª) e Espíritos imperfeitos (3ª)** — todos da **mesma origem**, apenas em diferentes graus de progresso.
 
 ## Análise
 
@@ -68,7 +68,7 @@ Cada um destes pontos colide frontalmente com a doutrina de Kardec:
 | Anjos como categoria ontológica fixa | Espíritos em escala contínua (LE q. 128–131) |
 | Queda primordial pré-histórica | Espíritos criados simples e ignorantes; "queda" é alegoria do desvio do livre-arbítrio em existência específica |
 | Cadeias / prisão estática | Estados morais de restrição **temporária** (zonas inferiores, [[wiki/conceitos/umbral|umbral]]); reabilitação sempre aberta |
-| "Reservados para o juízo" | Juízo é processo individual contínuo (lei de causa e efeito, LE q. 873–892), não tribunal único futuro |
+| "Reservados para o juízo" | Juízo é processo individual contínuo (lei de causa e efeito, LE q. 964), não tribunal único futuro |
 
 A divergência é **estrutural** porque toca a **ontologia** (natureza dos seres espirituais), a **antropologia** (origem e destino do mal moral), a **escatologia** (juízo) e a **soteriologia** (possibilidade universal de regeneração). É família próxima de [[wiki/divergencias/diabo-ontologico-em-apocalipse]] (Ap 12:7–9; 20:2–10) e [[wiki/divergencias/penas-eternas-em-apocalipse]] (Ap 14, 19, 20, 21).
 
@@ -78,13 +78,13 @@ A leitura espírita pode **conservar a passagem** como advertência moral pela s
 
 1. **"Anjos" como linguagem do I século para Espíritos em estado moral elevado**. No vocabulário judaico-cristão antigo, "anjo" (gr. *angelos*, "mensageiro") cobre o que o Espiritismo descreve como Espíritos das ordens superiores (LE q. 100–113). Não há, na semântica do I século, a distinção ontológica que a teologia medieval consolidou.
 
-2. **"Anjos que pecaram" como Espíritos elevados que abusaram do livre-arbítrio em existências pretéritas**. Em chave espírita, é possível ler 2 Pe 2:4 como referência a **Espíritos atrasados** que ocuparam funções relativamente elevadas (assim como Espíritos mais avançados podem ser instrumentos pedagógicos a humanidades atrasadas) e **falharam moralmente** — perdendo, ao final do ciclo, posição que ocupavam. Cf. [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] de Emmanuel/Chico Xavier sobre os **Espíritos exilados de Capela** (cap. III): seres que, num mundo mais adiantado, recusaram seguir a marcha evolutiva e foram redirigidos à Terra como **[[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]]**. Não é "queda angélica" no sentido medieval, mas **regressão moral** dentro do quadro normal de progresso/recuo do livre-arbítrio.
+2. **"Anjos que pecaram" como Espíritos ainda imperfeitos que persistiram no mal. Em chave espírita, é possível ler 2 Pe 2:4 como referência a Espíritos intelectualmente adiantados, mas moralmente atrasados, que perderam a morada que ocupavam. Não são Espíritos puros decaídos: o Espírito "pode permanecer estacionário, mas não retrograda" (LE, q. 118).** Cf. [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] de Emmanuel/Chico Xavier sobre os **Espíritos exilados de Capela** (cap. III): seres que, num mundo mais adiantado, recusaram seguir a marcha evolutiva e foram redirigidos à Terra como **[[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]]**. Não é "queda angélica" no sentido medieval, mas mudança de morada por atraso moral, sem perda do progresso já feito (LE, q. 118).
 
-3. **"Cadeias da escuridão" como descrição de estado moral de restrição**, não prisão física eterna. O vocabulário do umbral em [[wiki/obras/nosso-lar|*Nosso Lar*]] e da zona inferior em [[wiki/obras/missionarios-da-luz|*Missionários da Luz*]] / [[wiki/obras/obreiros-da-vida-eterna|*Obreiros da Vida Eterna*]] é exatamente isto: Espíritos endurecidos no mal vivem em **escuridão fluídica autoinduzida** (cf. [[wiki/conceitos/umbral|umbral]]), que se dissipa quando reorientam a vontade. C&I 2ª parte caps. III–VII descreve fenomenologicamente a "prisão" moral dos Espíritos sofredores — sempre temporária.
+3. **"Cadeias da escuridão" como descrição de estado moral de restrição**, não prisão física eterna. O vocabulário do umbral em [[wiki/obras/nosso-lar|*Nosso Lar*]] e da zona inferior em [[wiki/obras/missionarios-da-luz|*Missionários da Luz*]] / [[wiki/obras/obreiros-da-vida-eterna|*Obreiros da Vida Eterna*]] é exatamente isto: Espíritos endurecidos no mal vivem em **escuridão fluídica autoinduzida** (cf. [[wiki/conceitos/umbral|umbral]]), que se dissipa quando reorientam a vontade. C&I 2ª parte caps. IV–VII descreve fenomenologicamente a "prisão" moral dos Espíritos sofredores — sempre temporária.
 
-4. **"Reservados para o juízo"** — em chave espírita, **a lei de causa e efeito é o "juízo" permanente** ([[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]], LE q. 873–892). Não há tribunal dramático futuro; há a regulagem contínua que cada Espírito enfrenta ao confrontar-se com as consequências dos próprios atos.
+4. **"Reservados para o juízo"** — em chave espírita, **a lei de causa e efeito é o "juízo" permanente** ([[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]], LE q. 964). Não há tribunal dramático futuro; há a regulagem contínua que cada Espírito enfrenta ao confrontar-se com as consequências dos próprios atos.
 
-A releitura conserva o **valor moral da passagem** (advertência aos falsos doutores: nem mesmo Espíritos elevados estão imunes ao desvio do livre-arbítrio; o passado de elevação não garante o futuro) e **dissolve a doutrina ontológica da queda angélica** que a tradição construiu sobre o texto.
+A releitura conserva o **valor moral da passagem** (advertência aos falsos doutores: saber e posição não dispensam o progresso moral) e **dissolve a doutrina ontológica da queda angélica** que a tradição construiu sobre o texto.
 
 ### Por que então é divergência aberta?
 
@@ -108,14 +108,14 @@ Em chave histórica: a doutrina dos anjos caídos foi consolidada por **Agostinh
 - [[wiki/conceitos/origem-do-mal]] — mal como estado dos Espíritos imperfeitos, não substância oposta.
 - [[wiki/conceitos/umbral]] — descrição espírita das "zonas inferiores" (cf. "cadeias da escuridão" em chave releitora).
 - [[wiki/obras/ceu-e-inferno]] — refutação detalhada da doutrina dos anjos e demônios (1ª parte cap. IX).
-- [[wiki/obras/a-caminho-da-luz]] — exilados de Capela como caso histórico-pedagógico de Espíritos elevados que recusaram a marcha evolutiva.
+- [[wiki/obras/a-caminho-da-luz]] — exilados de Capela como caso de Espíritos rebeldes, "empedernidos na prática do mal", degredados na Terra (cap. 3).
 
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). 2 Pedro 2:4; Judas 6, 14–15.
 - *1 Enoque* 6–10 (texto judaico apocalíptico do II–I a.C.; fonte literária comum a 2 Pe 2:4 e Jd 6, citado explicitamente em Jd 14–15). Edição em português: NOGUEIRA, P. A. S. *Hermenêutica do livro de Enoque*. Estudos de Religião, 2002.
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. **Q. 115** (criação dos Espíritos simples e ignorantes); **q. 128–131** (igualdade de origem; existência do diabo); q. 100–113 (escala espírita).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. **1ª parte cap. IX** ("Anjos e demônios"), itens 4–21 — refutação sistemática da doutrina dos anjos caídos; 1ª parte caps. VI–VII (penas temporárias e medicinais).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. **Q. 115** (criação dos Espíritos simples e ignorantes); **q. 128–131** (anjos e demônios); q. 100–113 (escala espírita).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte cap. IX ("Os demônios")**, itens 4–21 — refutação sistemática da doutrina dos anjos caídos; 1ª parte caps. VI–VII (penas temporárias e medicinais).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo" (refutação do dualismo metafísico).
 - BAUCKHAM, Richard. *Jude, 2 Peter*. Word Biblical Commentary 50. Waco: Word, 1983. (Análise crítica clássica da relação 2 Pe 2 ≈ Jd e da dependência comum de 1 Enoque.)
-- XAVIER, Francisco Cândido (médium); EMMANUEL (espírito). *A Caminho da Luz*. FEB, 1939. Cap. III ("O exílio de Capela").
+- XAVIER, Francisco Cândido (médium); EMMANUEL (espírito). *A Caminho da Luz*. FEB, 1939. Cap. 3 (o exílio dos Espíritos de Capela).

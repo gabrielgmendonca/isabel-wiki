@@ -23,7 +23,7 @@ Kardec dedica artigo extenso ao caso em **RE dez/1866** (*"O trabalhador Thomas 
 - **15/01/1816, 14h30** — primeira aparição em campo isolado a três quartos de légua de Gallardon, enquanto Martin apagava uma queimada. Homem desconhecido, vestindo levita dourada e chapéu redondo de copa alta, transmite mensagem: *"É preciso que vá encontrar o rei e lhe dizer que sua pessoa está em perigo, bem como a dos príncipes [...] também é preciso que ele reabilite o dia do Senhor [...] sem todas estas coisas a França cairá em novas desgraças."* Desaparece **gradualmente**: *"Seus pés pareceram elevar-se do solo, a cabeça baixar e o corpo, se apequenando, acabou por desaparecer à altura da cintura, como se tivesse evaporado no ar"*. Martin, malgrado seu, permanece e termina a tarefa em 1h30 (em vez das 2h30 previstas).
 
 - **18/01/1816** — segunda aparição no porão da casa de Martin (à luz de vela).
-- **19/01/1816** — aparição à entrada de um lagar.
+- **18/01/1816** (o artigo repete a data) — aparição à entrada de um lagar.
 - **21/01/1816, ofício de vésperas** — aparição na **igreja**: o desconhecido toma água benta, segue Martin até o banco, permanece em recolhimento durante todo o ofício (sem chapéu na cabeça nem nas mãos); ao sair, segue Martin até sua casa, com chapéu na cabeça; ordena: *"Cumpra a sua missão e faça o que eu lhe disse; você não ficará tranquilo enquanto a sua missão não for cumprida"*.
 - **24/01/1816** — aparição no celeiro: *"Faça o que eu mando; já é tempo"*.
 - Várias aparições em fevereiro–março, com previsão antecipada de **eventos futuros** que se confirmam (visita ao prefeito, viagem a Paris, encontros, interrogatórios).
@@ -44,11 +44,11 @@ Kardec dedica artigo extenso ao caso em **RE dez/1866** (*"O trabalhador Thomas 
 
 ### Análise espírita de Kardec — refutação das hipóteses concorrentes
 
-**Hipótese 1: alucinação subjetiva** — descartada pelos próprios exames oficiais. Pinel reduz a *"possibilidade"* sem encontrar sintomas; Royer-Collard observa em Charenton sem detectar patologia. *"A despeito de todas as investigações, [não constataram] a menor aparência ou causa predeterminante de loucura."* Mais decisivamente: a hipótese da alucinação não explica as **revelações verificáveis** (conhecimento prévio de eventos que vão acontecer, identificação de pessoas que Martin não conhece, transcrição de conversa em inglês que Martin não falava).
+**Hipótese 1: alucinação subjetiva** — descartada pelos próprios exames oficiais. Pinel reduz a *"possibilidade"* sem encontrar sintomas; Royer-Collard observa em Charenton sem detectar patologia. *"malgrado todas as investigações, [não] tivessem constatado a menor aparência ou causa predeterminante de loucura."* Mais decisivamente: a hipótese da alucinação não explica as **revelações verificáveis** (conhecimento prévio de eventos que vão acontecer, identificação de pessoas que Martin não conhece, transcrição de conversa em inglês que Martin não falava).
 
 **Hipótese 2: efeitos ópticos** (explicação racionalista que Kardec já refutara na *Revista* de jul/1863) — Kardec a destrói pela impossibilidade material: como aparelhos ópticos complicados poderiam ter sido dispostos *"num campo isolado de qualquer habitação"*, em pleno sol, num porão escuro, na escada de um hotel, no interior de um celeiro, dentro de uma igreja durante o ofício, e também segui-lo até Charenton? *"Estas espécies de imagens artificiais são vistas por todos os espectadores. Como é que dentro da igreja e ao sair da igreja somente Martin viu o indivíduo?"*
 
-**Hipótese 3 (de Kardec): mediunidade vidente, auditiva e escrevente** — diagnóstico positivo. Martin é caso paradigmático de **médium triplo** (visão, audição, e — eventualmente — psicografia, quando o anjo lhe ditou parte de uma carta para o irmão). A prova de identidade do Espírito é **externa e múltipla**: previsão antecipada de fatos verificados, conhecimento de língua estrangeira (inglês) ignorada pelo médium, reconhecimento das advertências pelo próprio rei.
+**Hipótese 3 (de Kardec): mediunidade vidente, auditiva e escrevente** — diagnóstico positivo. Martin é caso paradigmático de **médium triplo** (visão, audição, e — eventualmente — psicografia, quando o anjo lhe ditou parte de uma carta para o irmão). A prova de identidade do Espírito é **externa e múltipla**: previsão antecipada de fatos verificados, relato exato de uma conversa em inglês, língua que o médium não entendia, reconhecimento das advertências pelo próprio rei.
 
 A pista metodológica está no **modo de desaparição**: na primeira aparição, o anjo desaparece *gradualmente* (pés se elevam, corpo apequena, evapora à altura da cintura). Kardec lê: *"sem dúvida tinha por objetivo provar que era um ser fluídico, estranho à humanidade material, circunstância que deveria ser ratificada 50 anos depois e explicada pelo Espiritismo"*.
 
@@ -58,9 +58,9 @@ Caso paralelo estruturalmente a:
 
 - **[[wiki/personalidades/maria-dagreda|Maria d'Agreda]]** (RE nov/1860) — caso histórico de [[wiki/conceitos/bicorporeidade]] em religiosa católica.
 - **Padre Dégenettes** (RE ago/1865) — cura francês de Notre-Dame des Victoires, mediunidade auditiva (3/12/1836) que fundou arquiconfraria do Coração de Maria.
-- **[[wiki/personalidades/francois-paris|François Pâris]]** (RE out/1859) — diácono jansenista evocado a propósito dos convulsionários de Saint-Médard.
+- **[[wiki/personalidades/francois-paris|François Pâris]]** (RE nov/1859) — diácono jansenista evocado a propósito dos convulsionários de Saint-Médard.
 
-Os quatro casos compõem a **série anti-eclesiástica** de Kardec: fenômenos mediúnicos autênticos ocorrem **dentro do próprio universo católico**, demolindo a tese do *"demônio único agente"* defendida por bispos contemporâneos (Bispo de Langres, Bispo de Argel) e pela ortodoxia católica em geral. Se Maria d'Agreda, padre Dégenettes, François Pâris e Thomas Martin foram médiuns autênticos, então a Igreja Católica **historicamente reconheceu fenômenos mediúnicos** sem saber identificá-los, e a divisão *"milagres santos / fenômenos demoníacos"* não se sustenta.
+Lidos em conjunto, os quatro casos mostram que fenômenos mediúnicos autênticos ocorrem **dentro do próprio universo católico**, argumento que Kardec usa, no caso do padre Dégenettes, contra a tese do *"demônio único agente"* defendida por bispos contemporâneos (Bispo de Langres, Bispo de Argel) e pela ortodoxia católica em geral. Se Maria d'Agreda, padre Dégenettes, François Pâris e Thomas Martin foram médiuns autênticos, então a Igreja Católica **historicamente reconheceu fenômenos mediúnicos** sem saber identificá-los, e a divisão *milagres santos / fenômenos demoníacos* não se sustenta.
 
 ## Páginas relacionadas
 

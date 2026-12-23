@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Benfeitora espiritual de elevada hierarquia, **mãe espiritual de Gregório** em vidas anteriores ambientadas na Toscana e na Lombardia da Idade Média. Aparece em *Libertação* (1949) como mensageira que comparece para o reencontro com o filho de outras eras — o sacerdote das sombras Gregório, dirigente de uma colônia purgatorial — e o desarma com o anúncio do amor que não cessou.
+Benfeitora espiritual de elevada hierarquia, **mãe espiritual de Gregório** em vidas anteriores ambientadas na Toscana e na Lombardia. Aparece em *Libertação* (1949) como mensageira que comparece para o reencontro com o filho de outras eras — o sacerdote das sombras Gregório, dirigente de uma colônia purgatorial — e o desarma com o anúncio do amor que não cessou.
 
 Símbolo da **caridade que opera além das eras**: a memória do afeto materno persiste através das encarnações e atravessa, intacta, séculos de degradação espiritual do filho.
 
@@ -25,13 +25,13 @@ Em *Libertação* — sobretudo no cap. 20 ("Reencontro") — Matilde encerra a 
 
 Sua intervenção exemplifica três princípios doutrinários:
 
-1. **O amor verdadeiro não se altera no curso do tempo** (ESE cap. XII, item 8 — afeição duradoura entre Espíritos que se amaram).
+1. **O amor verdadeiro não se altera no curso do tempo** (ESE cap. IV, item 18 — afeição duradoura entre Espíritos que se amaram).
 2. **A redenção do Espírito endurecido se faz pelo afeto, não pela coerção** (cf. C&I 1ª parte cap. VII, princípio do livre-arbítrio na reabilitação).
 3. **A materialização espírita é serviço, não espetáculo** — Matilde se materializa para servir, valendo-se de fluidos cedidos por outro Espírito que se faz "instrumento mediúnico" inverso.
 
 ## Citações relevantes
 
-> "Acreditas, porventura, que o amor pode alterar-se no curso do tempo? Supuseste, um dia, que eu te pudesse esquecer? Olvidaste a imantação de nossos destinos? Peregrine minhalma através de mil mundos, suspirarei sempre pela integração de nossos Espíritos." (cap. 20)
+> "Acreditas, porventura, [...] que o amor pode alterar-se no curso do tempo? Supuseste, um dia, que eu te pudesse esquecer? Olvidaste a imantação de nossos destinos? Peregrine minhalma através de mil mundos, suspirarei sempre pela integração de nossos Espíritos." (cap. 20)
 
 > "A luz sublime do amor que nos arde nos sentimentos mais profundos pode resplandecer nos precipícios infernais, atraindo para o Senhor aqueles que amamos." (cap. 20)
 

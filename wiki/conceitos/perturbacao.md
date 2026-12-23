@@ -71,6 +71,6 @@ Para palestras e estudos, o tema é particularmente útil para desfazer dois equ
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "A passagem". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "A passagem". Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Livro dos Espíritos*. q. 155, 163-165. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, cap. III. FEB.

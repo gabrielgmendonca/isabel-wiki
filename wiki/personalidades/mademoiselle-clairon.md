@@ -16,7 +16,7 @@ status: ativo
 
 ## Papel
 
-Protagonista de um dos **casos clássicos de aparição** registrados antes da codificação espírita e reanalisados por Kardec à luz dos princípios sistematizados a partir de 1857. Em 1743, um jovem bretão (designado nos *Memórias* apenas como Sr. de S…) apaixonou-se por ela; a paixão não correspondida levou-o a uma longa enfermidade fatal. Ao morrer, ele havia jurado: *"Eu a perseguirei, tanto depois de morto quanto a persegui em vida"* (RE, fev/1858).
+Protagonista de um dos **casos clássicos de aparição** registrados antes da codificação espírita e reanalisados por Kardec à luz dos princípios sistematizados a partir de 1857. Um jovem bretão (designado nas *Memórias* apenas como Sr. de S…) apaixonou-se por ela; rompidas as relações, a mágoa levou-o a uma longa enfermidade, de que morreu em 1743. Ao morrer, ele havia jurado: *"Eu a perseguirei, tanto depois de morto quanto a persegui em vida"* (RE, fev/1858).
 
 A "perseguição" durou **dois anos e meio** — exatamente o tempo das relações entre os dois antes da morte do Sr. de S… — e teve sequência fenomenológica observada com nitidez:
 
@@ -34,13 +34,13 @@ Para Kardec, o caso é "anedota singularíssima" cuja análise se torna possíve
 1. **Crítica à hipótese da ilusão.** "Que o tivesse sido uma vez, nada tem de extraordinário, mas que o tivesse sido durante dois anos e meio já se nos afigura mais difícil. Mais difícil ainda é supor que tal ilusão tenha sido partilhada por tantas pessoas, testemunhas auriculares e oculares dos fatos, inclusive pela própria polícia." (RE, fev/1858)
 2. **Identificação do agente espiritual** pela coincidência entre as últimas palavras do Sr. de S… e a duração exata do fenômeno.
 3. **Classificação do Espírito na escala** ([[wiki/conceitos/escala-espirita]]): "a ausência de maldade real o afasta naturalmente da última classe, a dos Espíritos impuros, mas evidentemente tinha muito das outras classes da mesma ordem". O Espírito é descrito como **Espírito imperfeito não-impuro** — paixão terrena ainda dominante, mas sem maldade ativa.
-4. **Leitura evolutiva da fenomenologia.** O caráter das manifestações muda: parte de gritos de raiva, passa por tiros (raiva impotente), depois aplausos (lembrança nostálgica) e termina em árias melodiosas (despedida) — narrativa de "evolução para ideias mais sãs" do próprio Espírito perseguidor.
+4. **Leitura evolutiva da fenomenologia.** O caráter das manifestações muda: parte de gritos de raiva, passa por tiros (raiva impotente), depois aplausos (lembrança nostálgica) e termina em árias melodiosas (despedida) — narrativa de evolução para ideias mais sãs do próprio Espírito perseguidor.
 
 ## Citações relevantes
 
 Auto-relato registrado nas *Memórias* e transcrito por Kardec:
 
-> "Ouvimos o mesmo grito, sempre à mesma hora, partindo sempre de sob as minhas janelas e como se viesse vagamente do ar... Toda Paris [...] sabia da história." (RE, fev/1858)
+> "ouviam o mesmo grito, sempre à mesma hora, partindo sempre de sob as minhas janelas e como se viesse vagamente do ar... Toda Paris [...] sabia da história." (RE, fev/1858)
 
 Comentário final de Kardec:
 

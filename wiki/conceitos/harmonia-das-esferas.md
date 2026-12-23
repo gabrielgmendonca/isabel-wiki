@@ -20,7 +20,7 @@ Tema desenvolvido por Léon Denis em *O Grande Enigma* (caps. IV–V e nota comp
 
 Denis argumenta que as distâncias dos planetas ao Sol seguem uma progressão harmônica — "as distâncias planetárias são reguladas segundo a ordem normal da progressão harmônica; elas exprimem a própria ordem das vibrações desses planetas e as harmonias planetárias, calculadas conforme essas regras, proporcionam um acorde perfeito" (Léon Denis, *O Grande Enigma*, cap. IV).
 
-O sistema solar seria como uma "harpa cósmica" de oito oitavas e 320 "degraus harmônicos". A lei que rege o som, a luz e o calor seria a mesma que rege o movimento, a formação e o equilíbrio das esferas: "Essa lei é ao mesmo tempo a dos números, das formas e das ideias. É a lei da harmonia por excelência: é o pensamento, é a ação divina entrevista!" (cap. IV).
+O sistema solar é comparado a "uma imensa harpa cujos planetas representam as cordas", com oito oitavas e "320 degraus ou ondas harmônicas". A lei que rege o som, a luz e o calor seria a mesma que rege o movimento, a formação e o equilíbrio das esferas: "Essa lei é ao mesmo tempo a dos números, das formas e das ideias. É a lei da harmonia por excelência: é o pensamento, é a ação divina entrevista!" (cap. IV).
 
 Denis sustenta que os grandes compositores (Bach, Beethoven, Mozart) percebiam intuitivamente essa harmonia superior: "Beethoven, enquanto compunha, estava fora de si, maravilhado, numa espécie de êxtase, e escrevia, febrilmente, tentando em vão reproduzir essa música celeste que o embriagava" (nota da tradutora acrescida da edição de 1921).
 
@@ -30,11 +30,11 @@ Para Denis, a harmonia das esferas é mais uma demonstração da existência de 
 
 ## Relação com o Pentateuco
 
-Kardec não aborda o tema da harmonia musical dos planetas. Porém, a visão de Denis é coerente com princípios de Kardec:
+Kardec não desenvolve o tema da harmonia musical dos planetas; a expressão aparece de passagem numa comunicação publicada por ele, sobre um mundo onde "a harmonia das esferas encanta os olhos e os ouvidos" (RE, out/1860). Ainda assim, a visão de Denis é coerente com princípios de Kardec:
 
 - A existência de leis universais como prova de Deus (LE, q. 1–4)
 - A harmonia do Universo como argumento da causa inteligente (LE, q. 8–9)
-- A correlação entre as leis físicas e morais (Gênese, cap. II)
+- As leis físicas e as leis morais são, umas e outras, leis divinas (LE, q. 617)
 
 Não se trata de divergência, mas de contribuição filosófico-estética original.
 

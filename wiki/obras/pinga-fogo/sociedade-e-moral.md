@@ -94,7 +94,7 @@ Chico não condena nem prescreve. Pede que não se adote o vegetarianismo "de um
 
 **Nas obras de Chico Xavier.** Não localizei passagem específica sobre a loteria.
 
-**No Pentateuco.** Kardec tem uma resposta sobre a boa sorte no jogo: a fortuna que favorece alguns é tentação, "prova para o orgulho e para a cupidez" de quem ganha (LE, q. 865). Não trata de loteria legalizada.
+**No Pentateuco.** Kardec tem uma resposta sobre a boa sorte no jogo: a fortuna que favorece alguns é tentação, "prova para o seu orgulho e para a" cupidez de quem ganha (LE, q. 865). Não trata de loteria legalizada.
 
 ### O jogo é imoral? Bezerra de Menezes
 
@@ -188,7 +188,7 @@ Chico considera a pergunta válida: "a automação nos faz viver hoje na presen�
 
 **Nas obras de Chico Xavier.** Não localizei passagem específica sobre automação.
 
-**No Pentateuco.** O repouso é lei da natureza e serve à reparação do corpo e à liberdade da inteligência para "elevar-se acima da matéria" (LE, q. 682). A educação moral, que forma os caracteres, é o elemento que a ciência econômica não pesa (LE, q. 685).
+**No Pentateuco.** O repouso é lei da natureza e serve à reparação do corpo e à liberdade da inteligência para que ela "se eleve acima da matéria" (LE, q. 682). A educação moral, que forma os caracteres, é o elemento que a ciência econômica não pesa (LE, q. 685).
 
 ### O excesso de conforto
 
@@ -203,7 +203,7 @@ Chico atribui a frase a Emmanuel (que "está presente"). Ela fecha a resposta so
 
 **Nas obras de Chico Xavier.** Não localizei paralelo específico.
 
-**No Pentateuco.** Os Espíritos veem na tentação dos gozos materiais um modo de experimentar o homem (LE, q. 712) e nos excessos, motivo de lástima (LE, q. 714). Sobre a riqueza como prova mais perigosa do que a miséria, ver LE, q. 815 e q. 816.
+**No Pentateuco.** Os Espíritos veem na tentação dos gozos materiais um modo de experimentar o homem (LE, q. 712) e nos excessos, motivo de lástima (LE, q. 714). Miséria e riqueza são provas igualmente terríveis (LE, q. 815), e o rico nem sempre faz o bem que seus meios permitem (LE, q. 816).
 
 ### Ciência na Lua, amor ainda por praticar
 
@@ -251,7 +251,7 @@ Chico associa oração e vigilância, pede união nas forças armadas e diz que 
 
 ## Síntese
 
-- **Respeito à pessoa antes do juízo.** Do preso ao hippie, Chico não condena ninguém: o preso é "doente", o jovem é "continuador", o hippie merece respeito "pelo trabalho que oferece".
+- **Respeito à pessoa antes do juízo.** Do preso ao hippie, Chico não condena ninguém: o preso é "doente", o jovem é "continuador", o hippie merece respeito pelo trabalho que oferece.
 - **Trabalho como remédio social.** A penúria e a ociosidade se tratam com instrução e trabalho, em linha com a lei do trabalho de Kardec (LE, q. 674-685).
 - **Gradualismo.** Na alimentação, na adaptação à automação e na era nova, Chico pede passos graduais e orientação (médica, estudo, diálogo), não rupturas.
 - **Prudência com as autoridades.** Em jogo, pena de morte e política, evita confrontar leis e tribunais; é cautela mais pessoal que doutrinária, e o Pentateuco não a exige.

@@ -18,7 +18,7 @@ A expressão é estranha à terminologia de Kardec — Kardec não usa "cartas v
 
 A metáfora vem de Paulo, 2 Cor 3:2-3:
 
-> "Vós sois a nossa carta, escrita em nossos corações, conhecida e lida por todos os homens; visto que sois manifestos como sendo a carta de Cristo, ministrada por nós, e escrita, não com tinta, mas com o Espírito do Deus vivo, não em tábuas de pedra, mas nas tábuas de carne do coração."
+> "Vós sois a nossa carta, escrita em nossos corações, conhecida e lida por todos os homens; Porque já é manifesto que vós sois a carta de Cristo, ministrada por nós, e escrita, não com tinta, mas com o Espírito do Deus vivo, não em tábuas de pedra, mas nas tábuas de carne do coração."
 
 Paulo escreve à comunidade de Corinto contestadora; o argumento é que ele não precisa de credenciais escritas porque os próprios coríntios convertidos são sua "carta de recomendação". A imagem é dupla: a carta tem **autor** (Cristo, via apóstolo) e **leitor** (a Humanidade); o que se lê não é tinta, é vida transformada.
 
@@ -28,10 +28,10 @@ André Luiz absorve a estrutura e a aplica especificamente ao trabalho mediúnic
 
 Kardec não usa a expressão, mas o conteúdo doutrinário é o mesmo eixo:
 
-- **Mediunidade é função, não privilégio** — o médium é "secretário" do Espírito que se comunica (LM, 2ª parte, cap. XX, item 226). A faculdade pertence à economia do trabalho espiritual, não ao ego do portador.
-- **Moralidade orienta o uso, não a faculdade** — a mediunidade "se radica no organismo; independe do moral", mas os Espíritos atraídos são, em geral, da mesma natureza moral do médium (LM, 2ª parte, cap. XIX, item 226). O caráter do médium não cria nem suprime a faculdade, mas determina a qualidade das comunicações e das influências que atrai.
-- **O médium imperfeito é instrumento imperfeito** — Kardec dedica o cap. XXVIII de LM aos "médiuns imperfeitos" (interesseiros, leves, mistificadores), com a tese de que sua influência sobre as comunicações é direta. O parágrafo 226 sustenta: "Aquele Espírito de Verdade, em vão revestido de poderes, ainda em vão se valeria de tal médium" — a falta moral compromete a mensagem.
-- **Não conhecer pelos efeitos espetaculares** — ESE cap. XXIV, item 18: "É pelos seus frutos que se conhece a árvore." A pergunta certa não é "esse médium psicografa bem?", é "que tipo de pessoa ele é, no dia a dia?"
+- **Mediunidade é função, não privilégio** — o médium é o "intérprete" do Espírito que se comunica (LM, 2ª parte, cap. XIX, item 223, 6ª). A faculdade pertence à economia do trabalho espiritual, não ao ego do portador.
+- **Moralidade orienta o uso, não a faculdade** — a mediunidade "se radica no organismo; independe do moral", mas os Espíritos atraídos são, em geral, da mesma natureza moral do médium (LM, 2ª parte, cap. XX, item 226). O caráter do médium não cria nem suprime a faculdade, mas determina a qualidade das comunicações e das influências que atrai.
+- **O médium imperfeito é instrumento imperfeito** — LM classifica os médiuns imperfeitos (2ª parte, cap. XVI) e trata da influência moral do médium no item 226. Quando pessoas de grandes faculdades "consentem em ser arrastadas para mau caminho", os Espíritos superiores "as deixam ir. Daí o servirem-se delas com repugnância, visto que a verdade não pode ser interpretada pela mentira" (LM, 2ª parte, cap. XX, item 226, 7ª).
+- **Não conhecer pelos efeitos espetaculares** — ESE, Introdução, item IV (resumo da doutrina de Sócrates e Platão, XIII): "É pelos frutos que se conhece a árvore." A pergunta certa não é *esse médium psicografa bem?*, é *que tipo de pessoa ele é, no dia a dia?*
 
 A formulação de Kardec converge: o médium é, antes de qualquer fenômeno, **um homem de bem em formação** — ou um falido moral disfarçado em fenomenologia. André Luiz dá à mesma tese a forma de imagem.
 
@@ -72,6 +72,6 @@ A metáfora reorganiza a hierarquia de prioridades na formação do médium:
 ## Fontes
 
 - XAVIER, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944, caps. 3, 5-6. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].
-- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XX (Influência moral do médium), itens 220-228; cap. XXVIII (Médiuns imperfeitos). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XX (Influência moral do médium), itens 226-228; cap. XVI (Médiuns imperfeitos). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XXIV. Trad. Guillon Ribeiro. FEB.
 - Bíblia ACF — 2 Coríntios 3:2-3.

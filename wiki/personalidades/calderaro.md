@@ -34,7 +34,7 @@ E acrescenta a fonte: "Estas definições, em verdade, não são minhas. Aprende
 
 ### O modelo da casa mental (caps. 3–4)
 
-Calderaro introduz a [[wiki/conceitos/casa-mental|casa mental]] como modelo operacional do cérebro em três andares — subconsciente (gânglios basais), consciente (córtex motor), superconsciente (lobos frontais). A loucura é "rolar do terceiro andar" para o primeiro; a saúde mental é manter a residência nas zonas mais altas. O modelo articula a antropologia perispiritual de André Luiz aos quadros clínicos do volume.
+Calderaro introduz a [[wiki/conceitos/casa-mental|casa mental]] como modelo operacional do cérebro em três andares — subconsciente (gânglios basais), consciente (córtex motor), superconsciente (lobos frontais). A loucura é a queda do terceiro andar para o primeiro; a saúde mental é manter a residência nas zonas mais altas. O modelo articula a antropologia perispiritual de André Luiz aos quadros clínicos do volume.
 
 ### A medida salvadora pelo agravamento controlado (cap. 14)
 

@@ -20,11 +20,11 @@ status: rascunho
 - **Editora:** FEB
 - **Gênero:** apólogos evangélicos em cenário fixo (parábolas, narrativas de Jesus para o lar de Pedro em Cafarnaum)
 - **Texto integral:** [[raw/mediuns/chico-xavier/neio-lucio/jesus-no-lar]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Jnl/JnlPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Jnl/JnlPref.html)
 
 ## Estrutura
 
-Cinquenta capítulos curtos (cerca de 20 a 30 linhas cada), em cenário único: a residência de Simão Pedro em Cafarnaum, "instalado provisoriamente" pelo Mestre como base das pregações na Galileia. A cada noite, depois das atividades públicas à beira do lago, Jesus reúne os familiares e os apóstolos para o que o cap. 1 chama de "o primeiro culto cristão do lar". Cada capítulo segue o mesmo padrão pedagógico: um apóstolo (Pedro, Mateus, João, Tiago, Filipe, André, Bartolomeu, Tadeu, Judas, Tiago de Alfeu) ou um familiar (sogra de Pedro, Sara esposa de Benjamim, Isabel esposa de Zebedeu, Raquel) formula uma dúvida prática; Jesus responde **por apólogo** — uma narrativa breve protagonizada por figuras anônimas (um devoto, um rei, um sábio, um filósofo, um ladrão) que ilustra a lição doutrinária; encerra com uma sentença sintética. O cenário fechado da casa de Pedro funciona como **protótipo narrativo do Evangelho no Lar**: o livro inteiro **encena** a prática que doutrina.
+Cinquenta capítulos curtos (cerca de 20 a 30 linhas cada), em cenário único: a residência de Simão Pedro em Cafarnaum, "instalado provisoriamente" pelo Mestre como base das pregações na Galileia. A cada noite, depois das atividades públicas à beira do lago, Jesus reúne os familiares e os apóstolos para o que o cap. 1 chama de "o primeiro culto cristão do lar". Os capítulos seguem, em geral, o mesmo padrão pedagógico: a conversa da noite, ou um apóstolo (Pedro, Mateus, João, Tiago, Filipe, André, Bartolomeu, Tadeu, Judas, Tiago de Alfeu) ou um familiar (sogra de Pedro, Sara esposa de Benjamim, Isabel esposa de Zebedeu) ou visitante (Raquel, Dalila), levanta uma questão prática; Jesus responde, quase sempre, **por apólogo** — uma narrativa breve protagonizada por figuras anônimas (um devoto, um rei, um sábio, um filósofo, um ladrão) que ilustra a lição doutrinária; encerra com uma sentença sintética. O cenário fechado da casa de Pedro funciona como **protótipo narrativo do Evangelho no Lar**: o livro inteiro **encena** a prática que doutrina.
 
 | Bloco | Capítulos | Eixo |
 |-------|-----------|------|
@@ -40,7 +40,7 @@ Cinquenta capítulos curtos (cerca de 20 a 30 linhas cada), em cenário único: 
 
 ### O culto cristão no lar — instituição (caps. 1–2)
 
-Na noite em que Jesus está hospedado em casa de Pedro, depois de "uma conversação que se fizera improdutiva e menos edificante", o Mestre toma "os Sagrados Escritos" e abre uma sequência de comparações que culmina na declaração-âncora da obra:
+Na noite em que Jesus está hospedado em casa de Pedro, depois de uma "conversação que se fizera improdutiva e menos edificante", o Mestre toma "os Sagrados Escritos" e abre uma sequência de comparações que culmina na declaração-âncora da obra:
 
 > "Assim, também, é o lar diante do mundo. O berço doméstico é a primeira escola e o primeiro templo da alma. A casa do homem é a legítima exportadora de caracteres para a vida comum. [...] A paz do mundo começa sob as telhas a que nos acolhemos." (cap. 1)
 
@@ -60,11 +60,11 @@ Um "venerado devoto" retira-se a uma gruta isolada "a pretexto de servir a Deus"
 
 > "Se não fora homicida vulgar na Terra, era ali identificado como **matador da coragem e da esperança em centenas de irmãos em humanidade**. [...] Nunca nos esqueçamos de que o ato de desanimar os outros, nas santas aventuras do bem, é um dos maiores pecados diante do Poderoso e Compassivo Senhor." (cap. 11)
 
-A parábola é a versão narrativa de Tg 2:17 ("a fé sem obras é morta") e do critério de Kardec de ESE cap. XV ("fora da caridade não há salvação"). Ver [[wiki/conceitos/fe-raciocinada]] e [[wiki/conceitos/caridade]].
+A parábola condena a devoção que paralisa o trabalho alheio; aproxima-se, por isso, de Tg 2:26 ("a fé sem obras é morta") e do critério de Kardec de ESE cap. XV ("fora da caridade não há salvação"). Ver [[wiki/conceitos/fe-raciocinada]] e [[wiki/conceitos/caridade]].
 
 ### Provas educadoras: Necessidade, Dinheiro, Poder, Cólera (cap. 12)
 
-Em Nínive existia um homem tão reputado por sua santidade que os Arcanjos pediram sua transferência ao Céu. O Pai envia "quatro rudes descobridores de homens santificados" — Necessidade, Dinheiro, Poder e Cólera — para verificar a maturidade. O devoto vence as três primeiras; cai na quarta, quando um servo "fraco e ignorante" lhe toca o amor próprio. A Cólera **revela** que o crente, "apesar de haver recebido todas as informações", ainda requer tempo "na experiência purificadora". A tipologia de provas é narrativa, não sistemática — convergente com LE q. 258 (escolha do gênero de prova) e q. 998 (sofrimento como prova e expiação).
+Em Nínive existia um homem tão reputado por sua santidade que os Arcanjos pediram sua transferência ao Céu. O Pai envia "quatro rudes descobridores de homens santificados" — Necessidade, Dinheiro, Poder e Cólera — para verificar a maturidade. O devoto vence as três primeiras; cai na quarta, quando um servo "fraco e ignorante" lhe toca o amor próprio. A Cólera **revela** que o crente, apesar de haver recebido todas as informações, ainda requer tempo "na experiência purificadora". A tipologia de provas é narrativa, não sistemática — convergente com LE q. 258 (escolha do gênero de prova) e q. 998 (sofrimento como prova e expiação).
 
 ### Caridade desconhecida (cap. 20)
 
@@ -72,7 +72,7 @@ Um devoto pobre, escravo do lar, não pode dar esmola. Reconhece que pode **guer
 
 > "Distribuamos o pão e a cobertura, acendamos luz para a ignorância e intensifiquemos a fraternidade aniquilando a discórdia, mas não nos esqueçamos do combate metódico e sereno contra o mal, em esforço diário." (cap. 20)
 
-O capítulo amplia o conceito de Kardec de **caridade moral** (ESE cap. XIII, item 4): para além da beneficência material, há uma caridade silenciosa e cotidiana — recusar a maledicência, suportar a injúria, desfazer a calúnia — que **só Deus vê**. Eixo paralelo ao cap. 9 ("O mensageiro do amor"), em que o servidor anônimo do Pai *"se faz o último de todos"*, e ao cap. 29 ("A parábola relembrada"), que reaplica a parábola do bom samaritano destacando que **a caridade direta supera a caridade por procuração**: *"o bem que praticamos em sentido direto, dando de nós mesmos, é sempre o maior e o mais seguro de todos"*.
+O capítulo amplia o conceito de **caridade moral** exposto no ESE pela Irmã Rosália (ESE cap. XIII, item 9): para além da beneficência material, há uma caridade silenciosa e cotidiana — recusar a maledicência, suportar a injúria, desfazer a calúnia — que **só Deus vê**. Eixo paralelo ao cap. 9 ("O mensageiro do amor"), em que o servidor anônimo do Pai *se faz o último de todos*, e ao cap. 29 ("A parábola relembrada"), que reaplica a parábola do bom samaritano destacando que **a caridade direta supera a caridade por procuração**: *"o bem que praticamos em sentido direto, dando de nós mesmos, é sempre o maior e o mais seguro de todos"*.
 
 ### O talismã divino (cap. 22)
 
@@ -88,7 +88,7 @@ Raquel pergunta por que a dor se converte em aflição. Jesus responde que **"a 
 
 > "Um Anjo Maior se aproximou dele e ordenou que o primeiro dissabor do tutelado endurecido por excesso de regalias se convertesse em aflição. Rolando, mentalmente, de aflição em aflição, o homem começou a recolher os valores da paciência, da humildade, do amor e da paz com todos, fazendo-se, então, precioso colaborador do Pai." (cap. 31)
 
-O capítulo é leitura paradigmática do papel **pedagógico-protetor** da dor — convergente com ESE cap. V ("Bem-aventurados os aflitos") e com Léon Denis ("a dor é uma ajudante, uma auxiliar, e seu papel é providencial", *O Problema do Ser*, cap. 27). Ver [[wiki/conceitos/dor]].
+O capítulo é leitura paradigmática do papel **pedagógico-protetor** da dor — convergente com ESE cap. V ("Bem-aventurados os aflitos") e com Léon Denis ("A dor [...] é uma ajudante, uma auxiliar, e seu papel é providencial", *O Problema do Ser*, cap. 27). Ver [[wiki/conceitos/dor]].
 
 ### A tristeza destrutiva — "O venenoso antagonista" (cap. 40)
 
@@ -100,12 +100,12 @@ O chefe se entristece, acredita-se "criminoso para sempre", recusa alimento e mo
 
 ### A regra de ajudar — manual prático (cap. 30)
 
-João pergunta a Jesus a "maneira mais digna de portar-se o aprendiz, diante do próximo". Jesus responde com decálogo operacional: amar o companheiro como deseja ser querido por ele; recordar que "a maioria dos enfermos conhece, de algum modo, a moléstia que lhe é própria, reclamando amizade e entendimento, acima da medicação"; aprender a cortesia fraternal; fixar os olhos em quem dirige a palavra; não levantar demasiadamente a voz; abster-se de conversações improfícuas; louvar quem trabalha; fugir ao pessimismo; usar "a chave luminosa do sorriso fraterno"; ser pontual; agradecer todos os benefícios. Fechamento socrático:
+João pergunta a Jesus a "maneira mais digna de se portar o aprendiz, diante do próximo". Jesus responde com decálogo operacional: amar o companheiro como deseja ser querido por ele; recordar que "a maioria dos enfermos conhece, de algum modo, a moléstia que lhes é própria, reclamando amizade e entendimento, acima da medicação"; aprender a cortesia fraternal; fixar os olhos em quem dirige a palavra; não levantar demasiadamente a voz; abster-se de conversações improfícuas; louvar quem trabalha; fugir ao pessimismo; usar "a chave luminosa do sorriso fraterno"; ser pontual; agradecer todos os benefícios. Fechamento socrático:
 
-> "— Senhor, como conseguirei executar tão expressivos ensinamentos?
-> — A boa vontade é nosso recurso de cada hora." (cap. 30)
+> "— Senhor, como conseguirei executar tão expressivos ensinamentos
+> [...] A boa vontade é nosso recurso de cada hora." (cap. 30)
 
-O capítulo é um dos mais citados isoladamente em casas espíritas, lido com frequência em sessões de evangelização e na preparação de trabalhadores voluntários — funciona como **regimento sintético** do trato fraterno.
+O capítulo funciona como **regimento sintético** do trato fraterno, útil na evangelização e na preparação de trabalhadores.
 
 ### O imperativo da ação (cap. 45)
 
@@ -121,7 +121,7 @@ Na véspera da partida do Senhor para Sídon, "o culto do Evangelho, na residên
 
 > "Eles todos, Pai, são delinquentes que escapam aos tribunais da Terra, mas estão assinalados por tua justiça soberana e perfeita, por **delitos de esquecimento**, perante o Infinito Bem." (cap. 50)
 
-A categoria *"delitos de esquecimento"* é o aporte original do capítulo final: a omissão é falta moral positiva, não ausência neutra — em alinhamento direto com [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] (LE q. 642 — "todo aquele que tendo o poder de impedir um mal, não o faz, torna-se cúmplice desse mal").
+A categoria *"delitos de esquecimento"* é o aporte original do capítulo final: a omissão é falta moral positiva, não ausência neutra — em alinhamento direto com [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] (LE q. 642 — "responderá por todo mal que haja resultado de não haver praticado o bem").
 
 ## Temas centrais
 
@@ -133,12 +133,12 @@ A categoria *"delitos de esquecimento"* é o aporte original do capítulo final:
 - O tempo como talismã divino — Lei do Trabalho em chave parabólica
 - A dor como proteção pedagógica do Pai
 - A tristeza-penitência como arma das trevas — recusa da culpa estagnante
-- O imperativo da ação — "amar, servindo; servir, amando"
+- O imperativo da ação — "Amar, servindo, é venerar o Pai [...]; e servir, amando, é amparar o próximo"
 - Delitos de esquecimento — a omissão como falta moral positiva
 
 ## Conceitos tratados
 
-- [[wiki/conceitos/culto-do-evangelho-no-lar]] — âncora literária mais antiga do conceito (caps. 1, 2, 50)
+- [[wiki/conceitos/culto-do-evangelho-no-lar]] — encenação do conceito (caps. 1, 2, 50)
 - [[wiki/conceitos/caridade]] — caridade desconhecida e caridade direta (caps. 9, 20, 29)
 - [[wiki/conceitos/fe-raciocinada]] — fé sem obras como "matar a coragem" (cap. 11)
 - [[wiki/conceitos/dor]] — razão pedagógica da dor (cap. 31)
@@ -152,18 +152,19 @@ A categoria *"delitos de esquecimento"* é o aporte original do capítulo final:
 - [[wiki/personalidades/jesus|Jesus]] — narrador-mestre em todos os 50 capítulos
 - [[wiki/personalidades/pedro-apostolo|Pedro (Simão)]] — anfitrião do culto doméstico
 - Sogra de Pedro — interlocutora do cap. 2
-- Mateus — caps. 10, 15, 50
-- [[wiki/personalidades/joao-apostolo|João]], filho de Zebedeu — caps. 11, 22, 30, 42
-- Tiago, filho de Zebedeu — caps. 21, 22, 42
-- [[wiki/personalidades/tiago-irmao-do-senhor|Tiago]], filho de Alfeu — cap. 43
-- Filipe — caps. 7, 26, 40, 45
-- André — caps. 10, 16, 45, 47
+- Mateus — caps. 10, 15, 16, 17, 50
+- [[wiki/personalidades/joao-apostolo|João]], filho de Zebedeu — caps. 11, 30, 42, 45
+- Tiago, filho de Zebedeu — caps. 21, 42, 45
+- [[wiki/personalidades/tiago-irmao-do-senhor|Tiago]], filho de Alfeu — caps. 38, 43, 45
+- Filipe — caps. 7, 16, 18, 26, 40, 45
+- André — caps. 10, 16, 18, 32, 38, 45, 47
 - Bartolomeu — caps. 28, 42, 45
-- Tadeu — caps. 29, 41, 42, 45
-- [[wiki/personalidades/judas-irmao-de-tiago|Judas]] (Tadeu, não [[wiki/personalidades/judas-iscariotes|Iscariotes]]) — caps. 17, 42, 45
-- Isabel — esposa de Zebedeu, mãe de João e Tiago, interlocutora do cap. 22
+- [[wiki/personalidades/judas-irmao-de-tiago|Tadeu]] — caps. 19, 29, 38, 41, 42, 45
+- [[wiki/personalidades/judas-iscariotes|Judas]] — caps. 13, 17, 42, 45 (o texto diz só "Judas"; no cap. 45 ele e Tadeu são interrogados separadamente)
+- Isabel — esposa de Zebedeu, mãe de João e Tiago, interlocutora dos caps. 22 e 49
 - Sara — esposa de Benjamim, criador de cabras, interlocutora do cap. 3
 - Raquel — antiga servidora de Cusa, interlocutora do cap. 31
+- Dalila — esposa de Azor, o tecelão, interlocutora do cap. 34
 - Zebedeu — velho galileu, interlocutor do cap. 46
 
 ## Divergências
@@ -175,5 +176,5 @@ A advertência do cap. 40 contra a "tristeza-penitência" (sugestão demoníaca 
 ## Fontes
 
 - XAVIER, Francisco Cândido (Neio Lúcio). *Jesus no Lar*. Rio de Janeiro: FEB, 1950. Edição: [[raw/mediuns/chico-xavier/neio-lucio/jesus-no-lar]].
-- Disponível em: [Bíblia do Caminho — Jesus no Lar](https://bibliadocaminho.com/ocaminho/TX/Jnl/JnlPref.htm).
+- Disponível em: [Bíblia do Caminho — Jesus no Lar](https://bibliadocaminho.com/ocaminho/TX/Jnl/JnlPref.html).
 - Convergências doutrinárias: KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, caps. V, XV, XVII, XIX, XXVII–XXVIII; *O Livro dos Espíritos*, q. 642, 654–673 (Adoração), 674–685 (Trabalho), 873–892 (Justiça, Amor e Caridade). FEB.

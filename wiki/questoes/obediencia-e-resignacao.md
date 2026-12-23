@@ -35,7 +35,7 @@ Lázaro entrega uma definição quase técnica:
 - **Obediência = consentimento da razão.** É o entendimento que adere à lei depois de tê-la pesado. Não é submissão cega — pressupõe que o intelecto reconheceu a justiça do mandamento.
 - **Resignação = consentimento do coração.** É a afetividade que aceita a prova, sem revolta nem desespero. Pressupõe fé raciocinada — compreensão da lei de causa e efeito e da pluralidade das existências.
 
-A divisão razão/coração corresponde, no vocabulário kardecista, às duas dimensões em que o Espírito é provado: o entendimento, que tem de aceitar a lei; e a afetividade, que tem de suportar o que a lei traz consigo.
+A divisão razão/coração corresponde, no vocabulário de Kardec, às duas dimensões em que o Espírito é provado: o entendimento, que tem de aceitar a lei; e a afetividade, que tem de suportar o que a lei traz consigo.
 
 ### "Forças ativas ambas"
 
@@ -58,7 +58,7 @@ A pusilanimidade renuncia por fraqueza; a resignação aceita por força. O orgu
 
 Lázaro recorre à história, não à abstração. A "antiguidade material" — Roma imperial em decadência — desprezava obediência e resignação como virtudes de escravos. Jesus encarna o oposto: aceita a prova até o fim sem renunciar à verdade, obedece ao Pai sem perder a soberania interior. *"Os triunfos do sacrifício e da renúncia carnal"* no centro do Império materialista são, em Lázaro, a inversão histórica que abre o cristianismo.
 
-A leitura espírita do sofrimento de Jesus é coerente com a tese: prova escolhida no estado errante, não imolação expiatória que aplaca a ira de Deus (LE q. 258, q. 851; ESE cap. XV; [[wiki/conceitos/kenose-de-cristo]]). Jesus obedece e se resigna **livremente** — daí o valor moral do exemplo.
+A leitura espírita do sofrimento de Jesus é coerente com a tese: missão aceita livremente, não imolação expiatória que aplaca a ira de Deus nem prova de que ele precisasse, pois os Espíritos puros "não têm mais que sofrer provas, nem expiações" (LE q. 113; [[wiki/conceitos/kenose-de-cristo]]). Jesus obedece e se resigna **livremente** — daí o valor moral do exemplo.
 
 ### Cada época, sua virtude e seu vício
 

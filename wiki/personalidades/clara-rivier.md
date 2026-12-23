@@ -20,7 +20,7 @@ Revelou que já fora médium em encarnação anterior — suas ideias elevadas s
 
 1. **O abuso dos dons recebidos gera expiação proporcional.** Quem abusou de saúde e beleza com orgulho foi submetida a enfermidade e humilhação.
 2. **A caridade vale mais que a prece dos lábios.** Clara ensinou aos pais: "Dar àqueles que sofrem é orar, é ser espírita" (C&I, 2ª parte, cap. VIII, "Clara Rivier").
-3. **"O vestido de burel toca de mais perto o vestido de brocado de ouro do que se pensa"** — as distâncias sociais entre existências são menores do que parecem.
+3. **"O vestido de burel toca de mais perto o vestido de brocado de ouro do que geralmente se pensa"** — as distâncias sociais entre existências são menores do que parecem.
 
 ## Páginas relacionadas
 
@@ -32,4 +32,4 @@ Revelou que já fora médium em encarnação anterior — suas ideias elevadas s
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Clara Rivier". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Clara Rivier". Trad. Maria Leonor Loureiro. IPEAK.

@@ -16,19 +16,19 @@ Reunião evangélica realizada no domicílio, em horário fixo, conduzida pela p
 
 A base doutrinária está dada na Lei de Adoração e nos capítulos sobre prece do ESE.
 
-A adoração íntima, "todas as ações da nossa vida", é a forma superior de culto, e dispensa templo (LE, q. 654-658). O culto exterior só tem valor quando "produzido pelo coração" (LE, q. 654); reduzido à fórmula é "questão de palavras" (LE, q. 660). Kardec admite "lugares particulares de reunião", mas observa que o lugar é indiferente para os Espíritos verdadeiramente bons (LE, q. 666).
+A adoração íntima, que acompanha todas as ações da vida, é a forma superior de culto, e dispensa templo (LE, q. 654-658). "A adoração verdadeira é do coração" (LE, q. 653); a exterior é útil "se não consistir num vão simulacro" (LE, q. 653, a), e "o essencial não é orar muito, mas orar bem" (LE, q. 660, a). Quanto à forma da prece, "Deus as aceita todas quando sinceras" (ESE, cap. XXVIII, item 1).
 
 A prece coletiva soma:
 
-> Se as preces, individualmente consideradas, têm uma virtude que decorre da intenção, no conjunto deve estar a virtude resultante da pluralidade das intenções. (ESE, cap. XXVII, item 9)
+> "A prece em comum tem ação mais poderosa, quando todos os que oram se associam de coração a um mesmo pensamento e colimam o mesmo objetivo, porquanto é como se muitos clamassem juntos e em uníssono." (ESE, cap. XXVII, item 15)
 
-A oração feita "em comum" tem efeito superior à individual quando todos os concorrentes pelo coração e pelo pensamento, se associam a um mesmo sentimento e tenham um mesmo objetivo (ESE, cap. XXVII, item 9). É exatamente a configuração do culto familiar: pequena reunião de pessoas em afinidade afetiva e doutrinária.
+É exatamente a configuração do culto familiar: pequena reunião de pessoas em afinidade afetiva e doutrinária.
 
-O ESE cap. XXVIII fornece o repertório de preces para uso doméstico e familiar — preces pelo lar, pelos filhos, pelos doentes da casa, pelos desencarnados da família. Não há dispositivo formal: o esquema é pedagogicamente aberto.
+O ESE cap. XXVIII oferece um repertório que se presta ao uso familiar: preces por uma criança que acaba de nascer, por alguém que esteja em aflição, pelos doentes, pelas pessoas a quem tivemos afeição. Não traz prece própria para o lar nem para o culto doméstico.
 
 ## Antecedente literário em *Jesus no Lar*
 
-[[wiki/obras/jesus-no-lar|*Jesus no Lar*]] (Neio Lúcio / Chico Xavier, FEB, 1950) é a **âncora literária mais antiga** da prática. Os 50 capítulos da obra encenam, na casa de Simão Pedro em Cafarnaum, o que o cap. 1 chama explicitamente de *"o primeiro culto cristão do lar"*: depois de uma conversação doméstica "improdutiva e menos edificante", Jesus toma "os Sagrados Escritos" e converte a refeição familiar em palestra evangélica — sem rito, sem clero, com a participação de toda a família de Pedro e dos discípulos presentes:
+[[wiki/obras/jesus-no-lar|*Jesus no Lar*]] (Neio Lúcio / Chico Xavier, FEB, 1950) é a encenação literária mais conhecida da prática (o "culto doméstico" já aparece em *Renúncia*, de Emmanuel). Os 50 capítulos da obra encenam, na casa de Simão Pedro em Cafarnaum, o que o cap. 1 chama explicitamente de *"o primeiro culto cristão do lar"*: depois de uma conversação doméstica "improdutiva e menos edificante", Jesus toma "os Sagrados Escritos" e converte a refeição familiar em palestra evangélica — sem rito, sem clero, com a participação de toda a família de Pedro e dos discípulos presentes:
 
 > "Pedro, acendamos aqui, em torno de quantos nos procuram a assistência fraterna, uma claridade nova. A mesa de tua casa é o lar de teu pão. Nela, recebes do Senhor o alimento para cada dia. Por que não instalar, ao redor dela, a sementeira da felicidade e da paz na conversação e no pensamento? [...] Em razão disso, o Evangelho não foi iniciado sobre a multidão, mas, sim, no singelo domicílio dos pastores e dos animais." (*Jesus no Lar*, cap. 1)
 
@@ -39,15 +39,15 @@ Duas teses da obra fixam o quadro **anterior** ao desenvolvimento técnico de An
 
 A obra encerra no cap. 50, na véspera da partida de Jesus para Sídon, com o culto na casa de Pedro envolto em melancolia — Mateus lê Isaías, ninguém formula indagação, e Jesus, "ao término da reunião", levanta uma **prece de intercessão pelos esquecidos** que sintetiza pastoralmente a função do culto: orar pelos delinquentes "que escapam aos tribunais da Terra, mas estão assinalados por tua justiça soberana e perfeita, por **delitos de esquecimento**". A categoria de *delito de esquecimento* — a omissão como falta moral positiva — é o aporte parabólico mais original de Neio Lúcio à compreensão espírita do culto doméstico: o que se ora **inclui** os ausentes do bem.
 
-A formulação de Neio Lúcio é **narrativa e arquetípica**; a de André Luiz, em *Os Mensageiros* (1944, mas com pedagogia técnica mais detalhada), é **operacional e fenomenológica**. As duas obras se complementam: *Jesus no Lar* responde "por que" e "com que tom"; *Os Mensageiros* responde "como" e "com que efeito fluídico".
+A formulação de Neio Lúcio é **narrativa e arquetípica**; a de André Luiz, em *Os Mensageiros* (1944, mas com pedagogia técnica mais detalhada), é **operacional e fenomenológica**. As duas obras se complementam: *Jesus no Lar* responde "por que" e "com que tom"; *Os Mensageiros* responde "como" e *com que efeito fluídico*.
 
 ## Desdobramentos em *Os Mensageiros*
 
-A obra dedica os caps. 33-39 ao culto doméstico no lar de **Isidoro** (desencarnado, marido orientador) e **Isabel** (encarnada, viúva, médium intuitiva), com quatro filhas — Joaninha (a primogênita, leitora), Neli (a caçula, faz a prece de abertura), Marieta e Noemi — e um enteado, Joãozinho, em vibração inferior à da família.
+A obra dedica os caps. 33-39 ao culto doméstico no lar de **Isidoro** (desencarnado, marido orientador) e **Isabel** (encarnada, viúva, médium intuitiva), com quatro filhas — Joaninha (a primogênita, leitora), Neli (nove anos, faz a prece de abertura), Marieta e Noemi (a caçula) — e um filho, Joãozinho, em vibração inferior à da família.
 
 A estrutura do culto na casa de Isabel é simples e replicável (cap. 35):
 
-1. **Prece de abertura** — feita pela criança mais nova (Neli, 9 anos): "Senhor, seja feita a vossa vontade [...] permiti, Senhor, tenhamos bastante compreensão no trabalho evangélico!"
+1. **Prece de abertura** — feita por uma das crianças (Neli, 9 anos): "Senhor, seja feita a vossa vontade [...] permiti, Senhor, tenhamos bastante compreensão no trabalho evangélico!"
 2. **Leitura instrutiva** — Joaninha lê uma "página instrutiva e consoladora" de livro doutrinário e, em seguida, um fato marcante do noticiário (na noite descrita, um suicídio relatado em jornal).
 3. **Abertura do Novo Testamento "ao acaso"** — Isabel abre o NT, parecendo escolher aleatoriamente; André observa que **Isidoro, do plano espiritual, focaliza a passagem** — [[wiki/biblia/mateus/13#31|Mt 13:31]], parábola do grão de mostarda.
 4. **Comentário evangélico mediúnico** — o Espírito **Fábio Aleto** pousa a destra sobre a fronte de Isabel; ela retransmite às crianças, no nível da própria capacidade de recepção, a interpretação que Fábio formula.
@@ -100,7 +100,7 @@ A regra é congruente com a interpretação fenomenológica desta página (cap. 
 
 Três deslocamentos lexicais articulam-se ao quadro doutrinário sem reescrevê-lo:
 
-1. **Reunião semanal como dispositivo terapêutico** — Joanna chama o encontro de **"verdadeiro recurso de psicoterapia de grupo"**, articulando-o à crítica clínica da TV durante as refeições e da fuga adolescente. A função pastoral kardecista do culto (LE q. 658-672; ESE caps. XXVII-XXVIII) é preservada; o vocabulário clínico é tradução para o leitor do séc. XX-XXI, no padrão geral da [[wiki/sinteses/serie-psicologica-joanna-de-angelis|Série Psicológica]].
+1. **Reunião semanal como dispositivo terapêutico** — Joanna chama o encontro de verdadeiro recurso de psicoterapia de grupo, articulando-o à crítica clínica da TV durante as refeições e da fuga adolescente. A função pastoral kardecista do culto (LE q. 658-672; ESE caps. XXVII-XXVIII) é preservada; o vocabulário clínico é tradução para o leitor do séc. XX-XXI, no padrão geral da [[wiki/sinteses/serie-psicologica-joanna-de-angelis|Série Psicológica]].
 2. **Jesus como "Educador por excelência"** — *"foi Jesus, o Educador por excelência, quem iniciou esse método, quando, na residência de Simão Pedro [...] reunia os amigos e com eles falava a respeito dos planos em torno do Reino dos Céus"*. Convergente direto com [[wiki/obras/jesus-no-lar]] (Neio Lúcio / Chico Xavier, FEB, 1950); a obra de Joanna não cita nominalmente Neio Lúcio, mas a tese é idêntica: o primeiro culto cristão do lar foi institucionalizado por Jesus em Cafarnaum.
 3. **Mágoas como "resíduos perigosos nas tecelagens delicadas do perispírito"** — Joanna integra a função preventiva do culto à tese psicossomática espírita (perispírito como matriz somática das enfermidades), articulando o cap. 21 ao quadro mais amplo da [[wiki/obras/encontro-com-a-paz-e-a-saude]] cap. 6 (releitura clínica das obsessões via LM cap. XXIII) — o culto disciplinado evita que conflitos não-elaborados se cristalizem em sintoma orgânico.
 
@@ -111,7 +111,7 @@ A estrutura operacional descrita por Joanna no cap. 21 é idêntica à de André
 - **Periodicidade** — semanal, em horário fixo (na casa de Isabel, à noite, por cerca de uma hora). A regularidade alimenta o campo defensivo.
 - **Membros** — toda a família, com participação rotativa (a criança mais nova abre, a primogênita lê e fecha). Não exige médium ostensivo — Isabel não psicografa; recebe e parafraseia.
 - **Material** — uma página doutrinária qualquer (de Kardec ou de complementar coerente) e o Novo Testamento. Não há liturgia.
-- **Disposição** — quem ora deve, antes de tudo, sentir o que diz (ESE, cap. XXVII, item 8). Verbalismo decora; sentimento sustenta.
+- **Disposição** — quem ora deve, antes de tudo, sentir o que diz (ESE, cap. XXVII, item 4; cap. XXVIII, item 1). Verbalismo decora; sentimento sustenta.
 - **Tolerância à resistência interna** — não excluir membros não-sintônicos; o culto se sustenta na diretriz dos que aderem e age por irradiação sobre os demais.
 
 > [!note] Preceito normativo em *Conduta Espírita*
@@ -129,7 +129,7 @@ A estrutura operacional descrita por Joanna no cap. 21 é idêntica à de André
 - [[wiki/conceitos/emancipacao-da-alma]] — sono físico no lar disciplinado abre a porta de intercâmbio
 - [[wiki/sinteses/lar-como-fortaleza]] — articulação entre culto, prece coletiva e sono físico
 - [[wiki/obras/os-mensageiros]] — caps. 33-39, casa de Isidoro e Isabel
-- [[wiki/obras/jesus-no-lar]] — Neio Lúcio / Chico Xavier (FEB, 1950), âncora literária mais antiga do conceito
+- [[wiki/obras/jesus-no-lar]] — Neio Lúcio / Chico Xavier (FEB, 1950), encenação literária do conceito
 - [[wiki/obras/evangelho-no-lar-e-no-coracao]] — FEB-CFN (2025), livreto institucional federativo atual; roteiro padrão + antologia de mensagens-âncora
 - [[wiki/obras/constelacao-familiar]] — Joanna de Ângelis / Divaldo Franco (LEAL, 2008), cap. 21: leitura clínica do culto como "psicoterapia de grupo" e Jesus como "Educador por excelência" que iniciou o método em Cafarnaum
 - [[wiki/obras/conduta-espirita]] — André Luiz / Waldo Vieira (FEB, 1960), cap. "No Lar": o culto semanal como dever normativo do espírita

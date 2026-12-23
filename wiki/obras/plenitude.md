@@ -20,13 +20,13 @@ status: ativo
 - **Local de psicografia:** Salvador-BA
 - **Data:** 17 de outubro de 1990 (data do prólogo da autora espiritual)
 - **Editora:** LEAL — Livraria Espírita Alvorada Editora
-- **Estrutura:** 14 capítulos (prólogo "Plenitude" + caps. I a XIV)
+- **Estrutura:** prólogo "Plenitude" + 14 capítulos (I a XIV)
 - **Nível:** 3 — Complementar consagrado
 - **Texto integral:** [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-03-plenitude/joanna-de-angelis-03-plenitude]]
 
 ## Tese central
 
-O sofrimento não é punição divina, mas **"doença da alma"** — desencadeada pelo mau uso do livre-arbítrio e curável pelo amor. A obra é tratado em diálogo tripartite **Buda–Jesus–Kardec**, organizado segundo as **Quatro Nobres Verdades** budistas (sofrimento, origens, cessação, caminhos), e tem como referência interna explícita o capítulo 8 de [[wiki/obras/o-homem-integral|O Homem Integral]] (1990, mesma autora/médium), onde o tema fora aberto de forma resumida.
+O sofrimento não é punição divina, mas **"doença da alma"** — desencadeada pelo mau uso do livre-arbítrio e curável pelo amor. A obra é tratado em diálogo tripartite **Buda–Jesus–Kardec**, organizado segundo as **Quatro Nobres Verdades** budistas (sofrimento, origens, cessação, caminhos), e tem como referência interna explícita o capítulo 8 de [[wiki/obras/o-homem-integral|O Homem Integral]] (1990, mesma autora/médium) — na numeração corrida desta wiki, caps. 33–34 —, onde o tema fora aberto de forma resumida.
 
 > "O sofrimento, portanto, pode e deve ser considerado uma *doença da alma*, que ainda se atém às sensações e opta pelas direções e ações que produzem desequilíbrio." (cap. I)
 
@@ -42,7 +42,7 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 **Cap. II — Análise dos Sofrimentos.** Apresenta as três formas budistas: *sofrimento do sofrimento* (físico/mental, doenças), *sofrimento da impermanência* (perdas, transitoriedade) e *sofrimento dos condicionamentos* (apegos, ilusões). Buda como "o jovem [[wiki/personalidades/buda|Gautama]]" que afastou-se do ascetismo cruel, meditou e formulou as Quatro Nobres Verdades.
 
-**Cap. III — Origens do Sofrimento.** Catálogo das raízes psicológicas: ambição desmedida, frustração, ilusão, ignorância, desamor, complexo de culpa. **Primeira citação a Jung**: carta de 1955 (*Letters*, Princeton, 1973, vol. I, p. 236) — *"o sofrimento precisa ser superado, e o único meio de superá-lo é suportando-o. Aprendemos isso somente com Ele [o Cristo Crucificado]"*. O amor é o "antídoto para todas as causas".
+**Cap. III — Origens do Sofrimento.** Catálogo das raízes psicológicas: ambição desmedida, frustração, ilusão, ignorância, desamor, complexo de culpa. **Primeira citação a Jung**: trecho das cartas (*Letters*, Princeton, 1973, vol. I, p. 236) — *"o sofrimento precisa ser superado, e o único meio de superá-lo é suportando-o. Aprendemos isso somente com Ele [o Cristo Crucificado]"*. O amor é o "antídoto para todas as causas".
 
 ### Arco II — Cessação e caminhos (cap. IV–VIII)
 
@@ -52,7 +52,7 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 **Cap. VI — Altruísmo.** O altruísmo como saída da estaca-zero do egoísmo; transcrito o "amai-vos uns aos outros" e ancorado na lição de Jesus.
 
-**Cap. VII — Motivos de Sofrimentos.** Vazio, tédio, frustração dos que possuem tudo e nada são. A questão não é externa, mas interna: "primeiro é necessário adquirir um estado de espírito de paz, para passar por tudo sem ater-se a nada". Cita Jesus (*"o Filho do Homem não tinha uma pedra para reclinar a cabeça"*) e o jovem rico que não O seguiu.
+**Cap. VII — Motivos de Sofrimentos.** Vazio, tédio, frustração dos que possuem tudo e nada são. A questão não é externa, mas interna: "primeiro é necessário adquirir um estado de espírito de paz, para passar por tudo sem ater-se a nada". Cita Jesus (*"o Filho do Homem não possuía uma pedra para reclinar a cabeça"*) e o jovem rico que não O seguiu.
 
 **Cap. VIII — Caminhos para a Saúde.** **Releitura espírita do Caminho Óctuplo budista**: crer, querer, falar, operar, viver, esforçar-se, pensar e meditar **retamente**. Cada um dos oito passos é cruzado com elementos cristãos ("a fé tudo pode") e com a caridade kardecista. Capítulo culmina em fórmula paulina: *"já não mais vive [a pessoa], sendo o Cristo quem vive nela"* — fim do ciclo do sofrimento.
 
@@ -62,10 +62,10 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 **Cap. X — Terapia Desobsessiva.** Alinhada e ancorada em LM cap. XXIII. Define obsessão como imantação mútua de débito moral entre encarnado e desencarnado; o amor é o primeiro medicamento; a mediunidade é a oportunidade de identificação e cura. Reforça Kardec como "primeiro investigador a penetrar-lhe as causas". Sem divergência substantiva.
 
-**Cap. XI — Terapias Alternativas.** Acupuntura (meridianos, pontos, tobiscópio), ioga (chakras, kundalini, "serpente de fogo"), cromoterapia, helioterapia, homeopatia (Hahnemann e o princípio *similia similibus curantur*) entram como recursos auxiliares — com **ressalva final** de que "é na transformação moral do indivíduo, na ação da caridade — como prescreve o Espiritismo — que a cura real se processa".
+**Cap. XI — Terapias Alternativas.** Acupuntura (meridianos, pontos, tobiscópio), ioga (chakras, kundalini, "serpente de fogo"), cromoterapia, helioterapia, homeopatia (Hahnemann e o princípio *similia similibus curantur*) entram como recursos auxiliares — com **ressalva final** de que "é na transformação moral do indivíduo para melhor, na ação da caridade — como prescreve o Espiritismo — [...] que a cura real se processa".
 
 > [!warning] Léxico fora de Kardec
-> O capítulo XI introduz vocabulário hindu/teosófico (chakras, kundalini, meridianos) e práticas terapêuticas (acupuntura, ioga, cromoterapia, homeopatia) que **não constam no Pentateuco** e que o Espiritismo codificado por Kardec não tematiza. Joanna os apresenta como recursos complementares, e a própria autora ressalva ao final que a cura real está na transformação moral via caridade. Ler o capítulo como diálogo cultural-terapêutico, não como ampliação doutrinária — a primazia do amor e da caridade kardecista é preservada explicitamente. Não constitui divergência estrutural com o Pentateuco.
+> O capítulo XI introduz vocabulário hindu/teosófico (chakras, kundalini, meridianos) e práticas terapêuticas (acupuntura, ioga, cromoterapia, homeopatia) que **não constam no Pentateuco** e que Kardec não adota como prática espírita (da homeopatia ele trata na *Revista*, negando que possa corrigir as imperfeições morais do Espírito: RE, mar/1867 e jun/1867). Joanna os apresenta como recursos complementares, e a própria autora ressalva ao final que a cura real está na transformação moral via caridade. Ler o capítulo como diálogo cultural-terapêutico, não como ampliação doutrinária — a primazia do amor e da caridade kardecista é preservada explicitamente. Não constitui divergência estrutural com o Pentateuco.
 
 ### Arco IV — Continuidade além-túmulo (cap. XII–XIV)
 
@@ -105,7 +105,7 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 ### Personalidades históricas mencionadas (sem página própria na wiki)
 
-- **Antiguidade**: Krishna, Nuda, Sócrates, Pitágoras, Gregório do Sinai (Mosteiro do Monte Athos, séc. XIV).
+- **Antiguidade**: Krishna, Sócrates, Gregório do Sinai (Mosteiro do Monte Athos, séc. XIV).
 - **Cristãos**: Paulo (mencionado pelo amor universal e pela vivência do *"ai de mim se não pregar o Evangelho"*); Tiago (epígrafe do cap. XIV).
 - **Modernos**: Copérnico, Cristóvão Colombo, Mahatma Gandhi, Samuel Hahnemann (homeopatia, 1796).
 
@@ -115,7 +115,7 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 ## Páginas relacionadas
 
-- [[wiki/obras/o-homem-integral]] — antecessora cronológica e temática (cap. 8); referência interna explícita no cap. I de Plenitude.
+- [[wiki/obras/o-homem-integral]] — antecessora cronológica e temática (cap. 8 na nota da autora; caps. 33–34 na numeração desta wiki); referência interna explícita no cap. I de Plenitude.
 - [[wiki/obras/o-ser-consciente]] — sucessora (1993); sistematiza a Quarta Força em Psicologia que Plenitude apenas aflora.
 - [[wiki/obras/as-dores-da-alma]] — irmã conceitual no tratamento da dor moral.
 - [[wiki/obras/conquista-da-saude-psicologica]] — desdobra a tese da autocura em chave psicossomática.

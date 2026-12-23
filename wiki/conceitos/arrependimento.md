@@ -51,4 +51,4 @@ O arrependimento sincero é sempre acolhido — ensino que deve permear as pales
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 4, cap. II, q. 990–1009. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, itens 16–17. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, itens 16–17. Trad. Maria Leonor Loureiro. IPEAK.

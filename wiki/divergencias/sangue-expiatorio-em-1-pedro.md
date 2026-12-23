@@ -14,7 +14,7 @@ Três passagens da [[wiki/obras/primeira-epistola-de-pedro|Primeira Epístola de
 
 > "Sabendo que não foi com coisas corruptíveis, como prata ou ouro, que fostes resgatados da vossa vã maneira de viver que por tradição recebestes dos vossos pais, mas com **o precioso sangue de Cristo, como de um cordeiro imaculado e incontaminado**" (1Pe 1:18–19, ACF).
 
-> "**O qual levou ele mesmo em seu corpo os nossos pecados sobre o madeiro**, para que, mortos para os pecados, pudéssemos viver para a justiça; **e pelas suas feridas fostes sarados**" (1Pe 2:24, ACF).
+> "**Levando ele mesmo em seu corpo os nossos pecados sobre o madeiro, para que, mortos para os pecados, pudéssemos viver para a justiça; e pelas suas feridas fostes sarados**" (1Pe 2:24, ACF).
 
 > "Porque também **Cristo padeceu uma vez pelos pecados, o justo pelos injustos, para levar-nos a Deus**; mortificado, na verdade, na carne, mas vivificado pelo Espírito" (1Pe 3:18, ACF).
 
@@ -23,7 +23,7 @@ A leitura literalista — sustentada pela **teologia clássica da satisfação**
 1. O pecado humano cria uma **dívida infinita** diante de Deus.
 2. Nenhum ser finito pode pagar essa dívida.
 3. Somente o Cristo, sendo Deus-Homem, pode oferecer **satisfação suficiente** ao Pai.
-4. O **sangue de Cristo** é o pagamento literal dessa dívida; "**resgate**" (1Pe 1:18) e "**levar nossos pecados sobre o madeiro**" (2:24) são lidos como **substituição vicária** — Cristo carrega no lugar dos pecadores a punição que lhes seria devida.
+4. O **sangue de Cristo** é o pagamento literal dessa dívida; "**resgate**" (1Pe 1:18) e **levar "nossos pecados sobre o madeiro**" (2:24) são lidos como **substituição vicária** — Cristo carrega no lugar dos pecadores a punição que lhes seria devida.
 5. A apropriação do benefício se dá pela **fé** que confessa Jesus como Cristo; quem assim crê é **justificado** sem precisar acrescentar reparação pessoal.
 
 A formulação petrina é particularmente cara a essa estrutura por três motivos:
@@ -40,15 +40,17 @@ A posição de Kardec é a mesma já desenvolvida em [[wiki/divergencias/sangue-
 
 ### 1. Cada Espírito é responsável pelos próprios atos
 
+> "Cada um é responsável apenas por suas faltas pessoais; ninguém carrega a pena das faltas de outrem, a menos que tenha dado lugar a tal, seja provocando-as por seu exemplo, seja não as impedindo quando tinha esse poder." (C&I, 1ª parte, cap. VII, item 21)
+
 > "O homem é quase sempre o obreiro da sua própria infelicidade. Pela prática da lei de Deus, a muitos males pode forrar-se, proporcionando a si mesmo felicidade tão grande quanto o comporte a sua existência grosseira." ([[wiki/obras/livro-dos-espiritos|LE]], q. 921)
 
-A figura do "advogado" e da "propiciação" admite-se em **sentido moral** — Cristo guia, intercede pedagogicamente, irradia auxílio fluídico — mas não substitui o réu no juízo (cf. ESE Introdução; OPE, "Estudo sobre a natureza do Cristo").
+A figura do "advogado" e da "propiciação" admite-se em **sentido moral** — Cristo guia, intercede pedagogicamente, irradia auxílio fluídico — mas não substitui o réu no juízo (cf. LE q. 625; OPE, "Estudo sobre a natureza do Cristo").
 
 ### 2. Nenhuma falta é irremissível, mas a remissão se dá pela reforma íntima
 
 > "Ensinam também não haver faltas irremissíveis, que a expiação não possa apagar." ([[wiki/obras/livro-dos-espiritos|LE]], Introdução, item VI)
 
-O perdão divino se opera por **três passos articulados**, todos do próprio Espírito: [[wiki/conceitos/arrependimento|arrependimento]] sincero, propósito firme de não reincidir, e [[wiki/conceitos/expiacao-e-reparacao|reparação]] efetiva (LE q. 1003–1009; cf. [[wiki/questoes/arrependimento-expiacao-e-reparacao|síntese da sequência]]). Nenhum dos três pode ser feito por outro pelo Espírito faltoso.
+O perdão divino se opera por **três passos articulados**, todos do próprio Espírito: [[wiki/conceitos/arrependimento|arrependimento]] sincero, expiação, e [[wiki/conceitos/expiacao-e-reparacao|reparação]] efetiva (LE q. 999–1002; cf. [[wiki/questoes/arrependimento-expiacao-e-reparacao|síntese da sequência]]). Nenhum dos três pode ser feito por outro pelo Espírito faltoso.
 
 ### 3. "Fora da caridade não há salvação"
 
@@ -60,13 +62,13 @@ A **omissão pessoal do bem** não pode ser suprida por mérito alheio. A salva�
 
 [[wiki/obras/ceu-e-inferno|C&I]] 1ª parte caps. VI–VII demonstra que as penas pós-morte são **temporárias e reparadoras**, terminando quando o Espírito se arrepende e repara. Não há "dívida infinita" exigindo "satisfação infinita"; há **falta proporcional** que requer **reparação proporcional**, indefinidamente disponível à misericórdia divina.
 
-A categoria de "dívida infinita ofendida a Deus" pressupõe um Deus passível de **ofensa pessoal** que precisa ser **aplacado** — categoria antropomórfica que Kardec recusa como projeção das paixões humanas sobre o divino (LE q. 11–13; OPE).
+A categoria de *dívida infinita ofendida a Deus* pressupõe um Deus passível de **ofensa pessoal** que precisa ser **aplacado** — categoria antropomórfica que Kardec recusa como projeção das paixões humanas sobre o divino (LE q. 11–13; OPE).
 
 ### 5. Cristo como modelo, guia e auxiliar fluídico, não substituto
 
 > "Para o homem, Jesus constitui o tipo da perfeição moral a que a humanidade pode aspirar na Terra. Deus no-lo oferece como o mais perfeito modelo" ([[wiki/obras/livro-dos-espiritos|LE]], q. 625, comentário)
 
-> "Em vez do **sacrifício sangrento**, abominável aos olhos do Senhor, ofereceis o **sacrifício do coração** e este lhe é agradável." (Espíritos comunicantes, em ESE cap. XXVII, item 14)
+> "Deus, entretanto, nunca exigiu sacrifícios, nem de homens, nem, sequer, de animais." (LE, q. 669, b)
 
 Para Kardec, o "sacrifício de Cristo" tem valor **moral e pedagógico** — exemplo do amor levado às últimas consequências (cf. 1 Jo 3:16, "ele deu a sua vida por nós, e nós devemos dar a vida pelos irmãos"; e 1Pe 4:10–11, dom como mordomia). Não tem valor jurídico-substitutivo.
 
@@ -79,8 +81,8 @@ Para Kardec, o "sacrifício de Cristo" tem valor **moral e pedagógico** — exe
 A epístola é escrita em ambiente cristão tardio do I século, dirigida a comunidades cristãs **dispersas e perseguidas** na Ásia Menor. O vocabulário sacrificial é, nesse contexto, **funcionalmente pastoral**:
 
 - O **"cordeiro imaculado"** (1:19) e o "cordeiro pascal" da tradição judaica (Êx 12) eram, no imaginário religioso comum, símbolos da **libertação por intervenção divina** (a páscoa libertou Israel do Egito; o sangue do cordeiro nos umbrais protegeu da morte). Pedro mobiliza essa tipologia para dizer aos cristãos perseguidos: **Cristo é vossa libertação**, vosso sentido, vossa proteção moral.
-- **"Resgatados de vossa vã maneira de viver que por tradição recebestes dos vossos pais"** (1:18) — o "resgate" é, em chave petrina, **resgate de uma vida moral vácua** (a dos antepassados pagãos), não pagamento jurídico de uma dívida ontológica diante de Deus. O foco semântico é a **transformação moral concreta**, não a economia da justificação.
-- O contexto de **comunidade perseguida** dá à figura do "Cristo modelo de sofrimento" (2:21–25) sua função primária: **conforto e exortação à perseverança**, não dogma jurídico. Pedro não está formulando uma doutrina anselmiana de satisfação — está dizendo aos seus leitores: "Cristo padeceu antes de vós; ele compreende; sigam suas pisadas".
+- **"resgatados da vossa vã maneira de viver que por tradição recebestes dos vossos pais"** (1:18) — o "resgate" é, em chave petrina, **resgate de uma vida moral vácua** (a dos antepassados pagãos), não pagamento jurídico de uma dívida ontológica diante de Deus. O foco semântico é a **transformação moral concreta**, não a economia da justificação.
+- O contexto de **comunidade perseguida** dá à figura do Cristo modelo de sofrimento (2:21–25) sua função primária: **conforto e exortação à perseverança**, não dogma jurídico. Pedro não está formulando uma doutrina anselmiana de satisfação — está dizendo aos seus leitores: Cristo padeceu antes de vós; ele compreende; sigam suas pisadas.
 
 A leitura jurídica-substitutiva é desenvolvimento medieval (Anselmo, séc. XI) e da reforma protestante (Calvino), não conteúdo do texto petrino.
 
@@ -94,49 +96,49 @@ A própria carta **subordina** a linguagem expiacionista ao critério da prátic
 
 > "**Levando ele mesmo em seu corpo os nossos pecados sobre o madeiro, para que, mortos para os pecados, pudéssemos viver para a justiça**" (2:24).
 
-**Decisivo**: 1Pe 1:17, **três versículos antes** da formulação clássica do "sangue resgatador" (1:19), Pedro afirma explicitamente que Deus "**julga segundo a obra de cada um**". Não há, no horizonte petrino, **justificação por fé que dispense o juízo pelas obras** — a "santificação" e o "resgate" pelo sangue (1:14–19) **terminam num juízo pelas obras** (1:17). Ler 1:18–19 como pagamento vicário que dispensa a reparação é **contradizer 1:17**.
+**Decisivo**: 1Pe 1:17, dois versículos antes da formulação clássica do "sangue resgatador" (1:19), Pedro afirma explicitamente que Deus "**julga segundo a obra de cada um**". Não há, no horizonte petrino, **justificação por fé que dispense o juízo pelas obras** — a "santificação" e o "resgate" pelo sangue (1:14–19) **terminam num juízo pelas obras** (1:17). Ler 1:18–19 como pagamento vicário que dispensa a reparação é **contradizer 1:17**.
 
-A formulação 2:24 — "**para que, mortos para os pecados, pudéssemos viver para a justiça**" — é **explícita** quanto à finalidade: o "levar os pecados sobre o madeiro" tem por **propósito moral** a **mudança de vida** ("viver para a justiça"), não a **substituição da mudança**. Sem a vida nova, o "sangue" nada opera no sujeito.
+A formulação 2:24 — "**para que, mortos para os pecados, pudéssemos viver para a justiça**" — é **explícita** quanto à finalidade: o levar os pecados sobre o madeiro tem por **propósito moral** a **mudança de vida** ("viver para a justiça"), não a **substituição da mudança**. Sem a vida nova, o "sangue" nada opera no sujeito.
 
 ### 3. Convergência da exegese crítica moderna
 
-A exegese crítica protestante e católica contemporânea (P. J. Achtemeier, *1 Peter: A Commentary*, Hermeneia, 1996; J. H. Elliott, *1 Peter*, Anchor Bible 37B, 2000) reconhece que:
+A exegese crítica contemporânea (P. J. Achtemeier, *1 Peter: A Commentary*, Hermeneia, 1996; J. H. Elliott, *1 Peter*, Anchor Bible 37B, 2000) reconhece que:
 
 - A linguagem expiacionista de 1 Pedro é **mais cultual e parenética que jurídica** — descreve eficácia espiritual e função pastoral, não transação penal mecânica.
 - O **propósito da carta é ético-comunitário** (perseverança no sofrimento, conduta entre os gentios, vida moral organizada), não dogmático-jurídico (mecânica da justificação).
 - A leitura penal-substitutiva radical (Cristo carregando "ira de Deus" no lugar dos pecadores, justificação imputativa por fé que dispensa obras) é **construção sistemática medieval e reformada**, ausente da carta — que insiste **continuamente** na conduta moral (1:14–17; 2:11–25; 3:8–17; 4:1–11; 5:5–9).
 
-A leitura espírita de Kardec **converge** com essa exegese crítica em recusar a literalização jurídica da metáfora sacrificial. **E vai além**: reposiciona a "salvação" como progresso moral indefinido por reparação pessoal (LE q. 1015–1019), e o Cristo como **guia, modelo e auxiliar fluídico**, não como substituto que dispensa o caminho.
+A leitura espírita de Kardec **converge** com essa exegese crítica em recusar a literalização jurídica da metáfora sacrificial. **E vai além**: reposiciona a "salvação" como progresso moral indefinido por reparação pessoal (LE q. 116), e o Cristo como **guia, modelo e auxiliar fluídico**, não como substituto que dispensa o caminho.
 
 ### 4. Comparação sintética
 
 | Leitura literalista (satisfação / penal substitutiva) | Kardec |
 |---|---|
 | Pecado cria **dívida infinita** diante de Deus | Pecado cria **falta proporcional** diante da [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]]; reparação proporcional sempre disponível (LE q. 1009) |
-| Cristo paga a dívida por **substituição vicária** ("preço do sangue", 1Pe 1:18–19) | Cristo é **modelo, guia e auxiliar fluídico**; cada Espírito repara as próprias faltas (LE q. 636; ESE cap. XV) |
-| "Levou nossos pecados sobre o madeiro" como **transferência** das faltas | "Levou em seu corpo os nossos pecados" como **demonstração moral suprema** que rompe o ciclo do mal mostrando o caminho contrário (cf. 2:24, "para que [...] vivessem para a justiça") |
+| Cristo paga a dívida por **substituição vicária** ("preço do sangue", 1Pe 1:18–19) | Cristo é **modelo, guia e auxiliar fluídico**; cada Espírito repara as próprias faltas (LE q. 999–1000; C&I, 1ª parte, cap. VII, item 21) |
+| Levou "nossos pecados sobre o madeiro" como **transferência** das faltas | Levou "em seu corpo os nossos pecados" como **demonstração moral suprema** que rompe o ciclo do mal mostrando o caminho contrário (cf. 2:24, para que [...] vivessem para a justiça) |
 | "O justo pelos injustos" como **substituição penal** | "O justo pelos injustos" como **disponibilidade radical** do Cristo a alcançar os Espíritos faltosos onde estão (cf. 3:18b–19, "no qual também foi e pregou aos espíritos em prisão" — ação contínua, não apaga reparação) |
-| Apropriação por **fé confessional** que recebe o mérito alheio | "Salvação" se opera pelo **arrependimento + propósito + reparação efetiva** (LE q. 1003–1009); fé é **adesão moral ativa** (cf. 1Pe 1:14–17) |
-| "Justificação" é evento jurídico instantâneo | Reabilitação moral é **processo gradual indefinido** (LE q. 1015–1019) |
+| Apropriação por **fé confessional** que recebe o mérito alheio | "Salvação" se opera pelo **arrependimento + expiação + reparação (C&I, 1ª parte, cap. VII, item 16; LE q. 999–1002)**; fé é **adesão moral ativa** (cf. 1Pe 1:14–17) |
+| "Justificação" é evento jurídico instantâneo | Reabilitação moral é **processo gradual indefinido** (LE q. 116) |
 
 ### 5. Especificidade petrina face a 1 João: a articulação com 3:18–22
 
 A grande diferença entre a linguagem expiacionista de 1 João e a de 1 Pedro é que **1 Pedro a articula** com a passagem dos "espíritos em prisão" (3:18–22). Em 1 Pedro, a sequência é a seguinte:
 
 1. **3:18a** — "Cristo padeceu uma vez pelos pecados, o justo pelos injustos, **para levar-nos a Deus**". Linguagem expiacionista clássica.
-2. **3:18b–19** — "**mortificado na carne, mas vivificado pelo Espírito; no qual também foi, e pregou aos espíritos em prisão**". Continuação imediata: o que Cristo **fez** após o sofrimento.
+2. **3:18b–19** — **mortificado "na carne, mas vivificado pelo Espírito; no qual também foi, e pregou aos espíritos em prisão**". Continuação imediata: o que Cristo **fez** após o sofrimento.
 3. **4:6** — "**foi pregado o evangelho também aos mortos, para que [...] vivessem segundo Deus em espírito**".
 
 A estrutura petrina é decisiva: o "padecer pelos injustos" **não é fim em si** — é **prelúdio** de uma ação contínua do Cristo sobre os Espíritos em sofrimento, **com finalidade explícita de transformação moral** ("vivessem segundo Deus em espírito"). A salvação petrina não é evento jurídico instantâneo na cruz; é **processo** que começa no exemplo da cruz e prossegue na pregação aos desencarnados.
 
-Esta estrutura é **particularmente convergente** com a leitura espírita: o sacrifício de Cristo **abre** um trabalho moral que **continua** depois — exatamente o que LE q. 1015–1019 descreve como universalismo do progresso, e o que ESE Introdução articula como ministério contínuo do Cristo como guia da humanidade. Para a leitura espírita, **1Pe 3:18–22 é o melhor antídoto interno** contra a leitura substitutiva isolada de 1:18–19 e 2:24: a economia petrina da salvação é processual, não transacional.
+Esta estrutura é **particularmente convergente** com a leitura espírita: o sacrifício de Cristo **abre** um trabalho moral que **continua** depois — em harmonia com o progresso de todos os Espíritos (LE q. 116) e com o Cristo como guia e modelo (LE q. 625). Para a leitura espírita, **1Pe 3:18–22 é o melhor antídoto interno** contra a leitura substitutiva isolada de 1:18–19 e 2:24: a economia petrina da salvação é processual, não transacional.
 
 ### 6. O que se preserva da linguagem petrina
 
 A leitura espírita **não descarta** a substância da exortação petrina; **relê** o vocabulário:
 
-- **"Resgatados pelo precioso sangue de Cristo" (1:18–19)** → *libertados, pelo exemplo e concurso espiritual do Cristo, da escravidão à "vã maneira de viver" herdada — alinhamento moral à sua doutrina, não pagamento jurídico*.
-- **"Levou ele mesmo em seu corpo os nossos pecados sobre o madeiro" (2:24)** → *demonstrou em sua paixão a moral até o fim — a doação radical de si que rompe o ciclo do mal mostrando o caminho oposto, e cuja eficácia espiritual sobre quem se alinha à sua mensagem é real*.
+- **Resgatados pelo precioso sangue de Cristo (1:18–19)** → *libertados, pelo exemplo e concurso espiritual do Cristo, da escravidão à "vã maneira de viver" herdada — alinhamento moral à sua doutrina, não pagamento jurídico*.
+- **Levou "ele mesmo em seu corpo os nossos pecados sobre o madeiro" (2:24)** → *demonstrou em sua paixão a moral até o fim — a doação radical de si que rompe o ciclo do mal mostrando o caminho oposto, e cuja eficácia espiritual sobre quem se alinha à sua mensagem é real*.
 - **"O justo pelos injustos, para levar-nos a Deus" (3:18)** → *o Cristo se faz disponível radicalmente, descendo onde os Espíritos faltosos estão (3:19 — "espíritos em prisão"), para os reconduzir a Deus pela mensagem de seu evangelho — sem dispensar a reparação devida pelo próprio*.
 - **"Pelas suas feridas fostes sarados" (2:24)** → *pelo seu exemplo radical de amor, a humanidade vê concretizada a possibilidade da reabilitação que é confiada a cada um percorrer*.
 
@@ -146,7 +148,7 @@ A divergência é com a **literalização jurídica** que substitui o caminho pr
 
 **Aberta.** A divergência é real e estrutural com a leitura literalista da satisfação / substituição penal — leitura amplamente difundida na cristandade ocidental e que mobiliza estas passagens de 1 Pedro como ancoragem textual. É **mitigada** por dois recursos internos da própria carta: (i) a articulação imediata com 3:18b–22 e 4:6 (pregação aos desencarnados, ministério contínuo, finalidade de transformação moral); (ii) a insistência paralela em juízo pelas obras (1:17), santidade pessoal (1:14–16; 2:11), conduta no sofrimento (2:18–25; 3:8–17), prática do amor (4:8) e mordomia dos dons (4:10–11) — que **subordinam a metáfora sacrificial à exigência ética**.
 
-A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia e modelo, e a eficácia espiritual de seu concurso fluídico no progresso humano (cf. ESE Introdução); (b) recusar firmemente a teologia da expiação vicária que dispensa, em qualquer grau, a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] e a reparação pessoal pelo Espírito faltoso.
+A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia e modelo, e a eficácia espiritual de seu concurso fluídico no progresso humano (cf. LE q. 625); (b) recusar firmemente a teologia da expiação vicária que dispensa, em qualquer grau, a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] e a reparação pessoal pelo Espírito faltoso.
 
 ### Relação com outras divergências
 
@@ -158,9 +160,9 @@ A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia e 
 ## Páginas relacionadas
 
 - [[wiki/obras/primeira-epistola-de-pedro]] — caps. 1, 2 e 3
-- [[wiki/obras/livro-dos-espiritos]] — q. 11–13 (atributos divinos); q. 625 (Jesus modelo); q. 636 (responsabilidade individual); q. 875 (trabalho próprio); q. 1003–1009 (arrependimento, reparação, irremissibilidade nula); q. 1015–1019 (universalismo do progresso)
+- [[wiki/obras/livro-dos-espiritos]] — q. 11–13 (atributos divinos); q. 625 (Jesus modelo); q. 636 (responsabilidade individual); q. 1000 (reparação pelo próprio esforço); q. 999–1002 (arrependimento e reparação), q. 1006–1009 (nenhuma pena eterna); q. 116 (universalismo do progresso)
 - [[wiki/obras/ceu-e-inferno]] — 1ª parte caps. VI–VII (penas temporárias e medicinais)
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XV ("Fora da caridade não há salvação"), itens 4–10; cap. XXVII (a prece), item 14 (sacrifício do coração)
+- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XV ("Fora da caridade não há salvação"), itens 4–10
 - [[wiki/obras/obras-postumas]] — "Estudo sobre a natureza do Cristo"
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]]
 - [[wiki/conceitos/arrependimento]]
@@ -178,9 +180,9 @@ A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia e 
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Primeira Epístola Universal de S. Pedro, 1:18–19; 2:24; 3:18. Êxodo 12; Levítico 16; Hebreus 9:11–14; Romanos 3:25; 1 João 1:7; 2:1–2; 4:10.
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 11–13 (atributos divinos), q. 625 (Jesus modelo), q. 636 (responsabilidade individual), q. 875 (trabalho próprio), q. 1003–1009 (arrependimento, reparação, irremissibilidade nula), q. 1015–1019 (universalismo da perfeição final).
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XV ("Fora da caridade não há salvação"), itens 4–10; cap. XXVII ("A prece"), item 14.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 11–13 (atributos divinos), q. 625 (Jesus modelo), q. 636 (responsabilidade individual), q. 1000 (reparação pelo próprio esforço), q. 999–1002 (arrependimento e reparação), q. 1006–1009 (nenhuma pena eterna), q. 116 (universalismo da perfeição final).
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XV ("Fora da caridade não há salvação"), itens 4–10; cap. XXVII ("Pedi e obtereis"), item 14.
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo".
 - ACHTEMEIER, Paul J. *1 Peter: A Commentary on First Peter*. Hermeneia. Minneapolis: Fortress Press, 1996. (sobre a função pastoral, não jurídica, da linguagem sacrificial)
 - ELLIOTT, John H. *1 Peter: A New Translation with Introduction and Commentary*. Anchor Bible 37B. New York: Doubleday, 2000.

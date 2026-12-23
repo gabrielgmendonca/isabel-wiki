@@ -59,14 +59,14 @@ Os 20 capítulos podem ser agrupados em seis eixos:
 
 **3. Querer e crer — dupla condição da cura** (cap. 18)
 
-- **18 — Jesus e Sofrimentos**: leitura sistemática do episódio do paralítico descido pelo telhado (Mc 2,1-12). Jesus pergunta sempre aos enfermos: *"querem ser curados?"* e *"creem que eu posso?"*. Joanna extrai a doutrina: **querer** é decisão de abandonar a acomodação parasitária, o medo, a autoflagelação; **crer** é decisão de maturidade emocional, distinta da crença automática herdada. Quando os dois se associam, *"a paisagem mental irisa-se de luz e os componentes da infelicidade se diluem sob os raios poderosos da vontade bem dirigida"*.
+- **18 — Jesus e Sofrimentos**: leitura sistemática do episódio do paralítico descido pelo telhado (Mc 2,1-12). Joanna lembra que Jesus perguntava aos enfermos se realmente desejavam a saúde, ou se criam que Ele os poderia curar. Joanna extrai a doutrina: **querer** é decisão de abandonar a acomodação parasitária, o medo, a autoflagelação; **crer** é decisão de maturidade emocional, distinta da crença automática herdada. Quando os dois se associam, *"a paisagem mental irisa-se de luz e os componentes da infelicidade se diluem sob os raios poderosos da vontade bem dirigida"*.
 
 **4. Honra, decisão, responsabilidade** (caps. 6, 8, 11, 12)
 
 - **6 — Jesus e Honra**: episódio de Mc 3,31-35 ("Quem é minha mãe e meus irmãos?"). *"Honra é a coragem de eleger o melhor."* Diálogo direto com a vocação espírita — romper laços conformistas para servir.
 - **8 — Jesus e Dever**: parábola dos dois filhos (Mt 21,28). *"A ação deve predominar porque é resultante do dever."* Anti-quietismo radical: *"diante dEle, estagnação é morte e esta é crime cometido contra o 'reino de Deus' que está dentro do próprio homem"*.
 - **11 — Jesus e Decisão**: o jovem que pediu para sepultar o pai antes de seguir Jesus (Lc 9,59-62). Joanna oferece **três hipóteses interpretativas** para a recusa: (a) interesse na herança disposta no testamento; (b) gozo da juventude que não queria renunciar; (c) medo do compromisso. Conclusão: *"Ele foi sepultar o progenitor e não voltou. Perdeu a oportunidade. Muitos ainda agem assim."*
-- **12 — Jesus e Responsabilidade**: a fuga inconsciente da responsabilidade (transferência para o outro, complexo de culpa, depressão como evasão infantil). Pastoreio de almas pela responsabilização: à adúltera, aos hansenianos, aos obsediados — sempre a advertência *"vai e não voltes a errar, para que não te aconteça nada pior"*.
+- **12 — Jesus e Responsabilidade**: a fuga inconsciente da responsabilidade (transferência para o outro, complexo de culpa, depressão como evasão infantil). Pastoreio de almas pela responsabilização: à adúltera, aos hansenianos, aos obsediados — sempre a advertência *"não peques mais, para que não te suceda alguma coisa pior"*.
 
 **5. Inimigos internos e catarse** (cap. 20, fechamento da obra)
 
@@ -74,7 +74,7 @@ Os 20 capítulos podem ser agrupados em seis eixos:
 
 **6. Repouso interior vs. férias-modismo** (cap. 16)
 
-- **16 — Jesus e Repouso**: capítulo notavelmente atual — diagnóstico cortante das viagens-de-status, dos hotéis abarrotados, da propaganda enganosa, do trabalho exaustivo para "pagar depois com juros escorchantes". *"Pouco repouso e muito incômodo."* Repouso real = "entrai no quarto, fechai a porta" (Mt 6,6) — meditação, oração, leitura, convivência com pessoas joviais, escuta de melodias de profundo conteúdo emocional. *"O quarto é o mundo íntimo e a porta é o acesso ao exterior."*
+- **16 — Jesus e Repouso**: capítulo notavelmente atual — diagnóstico cortante das viagens-de-status, dos hotéis abarrotados, da propaganda enganosa, do trabalho exaustivo para pagar depois com juros escorchantes. *"Pouco repouso e muito incômodo."* Repouso real = entrai no quarto, fechai a porta (Mt 6,6) — meditação, oração, leitura, convivência com pessoas joviais, escuta de melodias de profundo conteúdo emocional. *"O quarto é o mundo íntimo e a porta é o acesso ao exterior."*
 
 ### Capítulos não enumerados nos eixos acima
 
@@ -123,7 +123,7 @@ Os 20 capítulos podem ser agrupados em seis eixos:
 **Nenhuma divergência estrutural identificada com o Pentateuco.** A obra:
 
 - Reafirma a reencarnação alinhada com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. IV (releitura de Kardec de Jo 3,3 — "Ninguém pode ver o reino de Deus se não nascer de novo").
-- Atribui os tormentos à lei de causa-e-efeito, em harmonia com [[wiki/obras/livro-dos-espiritos|LE]] q. 132ss.
+- Atribui os tormentos à lei de causa-e-efeito, em harmonia com [[wiki/obras/livro-dos-espiritos|LE]] q. 964.
 - Lê Mt 19,16-22 (jovem rico) em harmonia com ESE cap. XVI (Não se pode servir a Deus e a Mamon).
 - Apresenta Jesus como pacificador, não como pacifista ingênuo (caps. 5, 7, 13) — bate com Kardec.
 - Atribui a tristeza obsessiva a contato hipnótico com Espíritos malévolos por sintonia (cap. 9), em consonância com [[wiki/obras/livro-dos-mediuns|LM]], 2ª parte, cap. XXIII (obsessão).
@@ -135,6 +135,6 @@ A obra opera inteiramente no nível 3 da hierarquia da wiki sem tensionar o nív
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Jesus e Atualidade*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 1989.
 - Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/jesus-e-atualidade/jesus-e-atualidade]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. IV (Ninguém pode ver o reino de Deus se não nascer de novo), cap. XVI (Não se pode servir a Deus e a Mamon), cap. XIX (A fé transporta montanhas), cap. XXVIII (Coleção de preces espíritas). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Livro dos Espíritos*, q. 132ss (lei de causa e efeito), q. 919 (conhece-te a ti mesmo). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 964 (as leis de Deus regem todas as ações), q. 919 (conhece-te a ti mesmo). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XXIII (obsessão). Trad. Guillon Ribeiro. FEB.
 - Bíblia. Mateus 6,6; 19,16-22; 21,28-32; 26,75. Marcos 2,1-12; 3,31-35; 13. Lucas 9,59-62; 17,11-19. João 3,3.

@@ -8,7 +8,7 @@ status: ativo
 
 # Materialismo
 
-Doutrina que reduz tudo à matéria, negando a existência da alma e a sobrevivência do Espírito após a morte. Kardec o considera uma "chaga da sociedade", fruto do orgulho intelectual, e demonstra sua refutação pelos fatos espíritas e pela lógica dos atributos de Deus.
+Doutrina que reduz tudo à matéria, negando a existência da alma e a sobrevivência do Espírito após a morte. Os Espíritos o chamam "uma das chagas da sociedade" (LE, q. 799) e o ligam ao orgulho intelectual (LE, q. 147); Kardec o refuta pelos fatos espíritas e pela lógica dos atributos de Deus.
 
 ## Ensino de Kardec
 
@@ -16,7 +16,7 @@ Doutrina que reduz tudo à matéria, negando a existência da alma e a sobreviv�
 
 O materialismo é consequência do orgulho: o homem que julga saber tudo não admite que haja algo acima de seu entendimento. O fisiologista, por estudar apenas o corpo, conclui que nada existe além dele:
 
-> "O fisiologista refere tudo ao que vê. Orgulho dos homens, que julgam saber tudo e não admitem que haja coisa alguma que lhes esteja acima do entendimento." (LE, q. 147)
+> "O fisiologista refere tudo ao que vê. Orgulho dos homens, que julgam saber tudo e não admitem haja coisa alguma que lhes esteja acima do entendimento." (LE, q. 147)
 
 ### Uma chaga da sociedade
 
@@ -46,7 +46,7 @@ Ver [[wiki/obras/viagem-espirita-em-1862]].
 
 Kardec dedica duas seções relevantes ao tema:
 
-1. **As cinco alternativas da Humanidade** — compara materialismo, panteísmo, deísmo, dogmatismo e espiritismo quanto às consequências morais de cada posição. A doutrina materialista leva a: "egoísmo como direito natural; suicídio como fim lógico; deveres sociais sem fundamento; por freio social unicamente a força material da lei civil" (OPE, "As cinco alternativas", §I).
+1. **As cinco alternativas da Humanidade** — compara materialismo, panteísmo, deísmo, dogmatismo e espiritismo quanto às consequências morais de cada posição. A doutrina materialista leva a: egoísmo como direito natural; suicídio como fim lógico; deveres sociais sem fundamento; por freio social unicamente a força material da lei civil (OPE, "As cinco alternativas", §I).
 
 2. **Influência perniciosa das ideias materialistas** — examina os efeitos do materialismo sobre as artes e a regeneração pelo Espiritismo.
 
@@ -58,13 +58,13 @@ Em palestras, o materialismo é ponto de partida frequente para o diálogo com i
 
 ## Em Flammarion — *Deus na Natureza*
 
-Em [[wiki/obras/deus-na-natureza|*Deus na Natureza*]] (1866), publicado **simultaneamente à redação de *A Gênese* de Kardec**, [[wiki/personalidades/camille-flammarion|Camille Flammarion]] organiza a **refutação espírita-científica clássica do materialismo alemão do séc. XIX** — Ludwig Büchner (*Força e Matéria*, 1855), Jacob Moleschott (*Circulação da Vida*, 1852), Karl Vogt (*Lições sobre o Homem*), Emil Dubois-Reymond. A estratégia é tomar os adversários *com as próprias armas da ciência experimental*: a obra é estruturada em cinco partes (Força e Matéria, Vida, Alma, Destino dos Seres, Deus) que examinam ponto por ponto os argumentos materialistas e os invertem.
+Em [[wiki/obras/deus-na-natureza|*Deus na Natureza*]] (1867), publicado **simultaneamente à redação de *A Gênese* de Kardec**, [[wiki/personalidades/camille-flammarion|Camille Flammarion]] organiza a **refutação espírita-científica clássica do materialismo alemão do séc. XIX** — Ludwig Büchner (*Força e Matéria*, 1855), Jacob Moleschott (*Circulação da Vida*, 1852), Karl Vogt (*Physiologische Briefe*), Emil Dubois-Reymond. A estratégia é tomar os adversários *com as próprias armas da ciência experimental*: a obra é estruturada em cinco partes (Força e Matéria, Vida, Alma, Destino dos Seres, Deus) que examinam ponto por ponto os argumentos materialistas e os invertem.
 
-Eixo metodológico: o axioma materialista *"a força é uma propriedade da matéria"* (Büchner) é desmascarado como petição de princípio — matéria e força sempre coexistem, mas isso não autoriza concluir que uma seja qualidade da outra. Flammarion sustenta o oposto: **a força rege a matéria**, e a inteligência manifesta nas leis naturais (mecânica celeste, química, fisiologia) aponta para uma força ordenadora distinta da matéria que ordena. A tese é meio século anterior a [[wiki/obras/o-grande-enigma|*O Grande Enigma*]] de Léon Denis (1911), que retomará o programa com argumentos atualizados pela radioatividade.
+Eixo metodológico: o axioma materialista *"a força é uma propriedade da matéria"* (Büchner) é desmascarado como petição de princípio — matéria e força sempre coexistem, mas isso não autoriza concluir que uma seja qualidade da outra. Flammarion sustenta o oposto: **a força rege a matéria**, e a inteligência manifesta nas leis naturais (mecânica celeste, química, fisiologia) aponta para uma força ordenadora distinta da matéria que ordena. A tese é mais de quatro décadas anterior a [[wiki/obras/o-grande-enigma|*O Grande Enigma*]] de Léon Denis (1911), que retomará o programa com argumentos atualizados pela radioatividade.
 
 ## Em Hammed — *As Dores da Alma*
 
-No tema 13 ("Baixa Estima", ancorado em LE q. 8 e q. 115), Hammed aborda o materialismo pelo ângulo psicológico da autoestima: "a criatura materialista precisa crer que é superior, para compensar sua crença na" inferioridade espiritual ontológica. O materialismo, nessa leitura, é sintoma de insegurança íntima — não apenas erro intelectual. Complementa, sem substituir, a análise de Kardec (que trata o materialismo sobretudo como fruto do orgulho intelectual): aqui, a base emocional reside na **baixa estima** que projeta compensações em posses e status.
+No tema 13 ("Baixa Estima", ancorado em LE q. 8 e q. 115), Hammed aborda o materialismo pelo ângulo psicológico da autoestima: "a criatura materialista precisa crer que é superior, para compensar sua crença na insignificância da existência ou na falta de sentido em que vive". O materialismo, nessa leitura, é sintoma de insegurança íntima — não apenas erro intelectual. Complementa, sem substituir, a análise de Kardec (que trata o materialismo sobretudo como fruto do orgulho intelectual): aqui, a base emocional reside na **baixa estima** que projeta compensações em posses e status.
 
 ## Páginas relacionadas
 

@@ -14,14 +14,14 @@ Parábola em Mateus 21:33–46 (paralelos em Mc 12:1–12 e Lc 20:9–19). Um se
 
 ## Texto da parábola (trecho)
 
-> "Houve um homem, pai de família, que plantou uma vinha, e circundou-a de um valado, e construiu nela um lagar, e edificou uma torre, e arrendou-a a uns lavradores, e partiu para longe. E, chegando o tempo dos frutos, enviou os seus servos aos lavradores, para receberem os seus frutos. E os lavradores, apoderando-se dos servos, feriram um, e mataram outro, e apedrejaram outro. [...] Por último, enviou-lhes seu filho, dizendo: Terão respeito a meu filho. Mas os lavradores, vendo o filho, disseram entre si: Este é o herdeiro; vinde, matemo-lo, e apoderemo-nos da sua herança. [...] Portanto, eu vos digo que o reino de Deus vos será tirado, e será dado a uma nação que dê os seus frutos." (S. Mateus, 21:33–43)
+> "Houve um homem, pai de família, que plantou uma vinha, e circundou-a de um valado, e construiu nela um lagar, e edificou uma torre, e arrendou-a a uns lavradores, e ausentou-se para longe. E, chegando o tempo dos frutos, enviou os seus servos aos lavradores, para receber os seus frutos. E os lavradores, apoderando-se dos servos, feriram um, mataram outro, e apedrejaram outro. Depois enviou outros servos, em maior número do que os primeiros; e eles fizeram-lhes o mesmo. E, por último, enviou-lhes seu filho, dizendo: Terão respeito a meu filho. Mas os lavradores, vendo o filho, disseram entre si: Este é o herdeiro; vinde, matemo-lo, e apoderemo-nos da sua herança. E, lançando mão dele, o arrastaram para fora da vinha, e o mataram. Quando, pois, vier o senhor da vinha, que fará àqueles lavradores? Dizem-lhe eles: Dará afrontosa morte aos maus, e arrendará a vinha a outros lavradores, que a seu tempo lhe dêem os frutos. [...] Portanto, eu vos digo que o reino de Deus vos será tirado, e será dado a uma nação que dê os seus frutos." (S. Mateus, 21:33–43)
 
 ## Ensino de Kardec
 
-Kardec lê a parábola dentro do princípio da **responsabilidade proporcional aos dons recebidos** (ESE, cap. XVIII; cf. também parábola dos talentos, cap. XVI). A vinha é a Humanidade; os lavradores, os guias religiosos e morais encarregados de fazê-la produzir frutos; os servos, os profetas e mensageiros; o filho, Jesus. A lição é dupla:
+Kardec transcreve e comenta a parábola em *A Gênese* (cap. XVII, itens 29–30, "Parábola dos vinhateiros homicidas"): "O pai de família é Deus; a vinha que ele plantou é a lei que estabeleceu; os vinhateiros a quem arrendou a vinha são os homens que devem ensinar e praticar a lei; os servos que enviou aos arrendatários são os profetas que estes últimos massacraram; seu filho, enviado por último, é Jesus, a quem eles igualmente eliminaram." Ele aplica a lição aos sacerdotes daquele tempo e aos que, ao longo de dezoito séculos, tiveram a seu cargo a educação religiosa da Humanidade. Dois ensinos se destacam:
 
-1. **Quem mais recebe, mais deve.** Os que foram constituídos guias espirituais serão julgados com maior rigor se trairem a confiança (ESE, cap. XVIII, item 10).
-2. **Missão não é propriedade.** A vinha pertence ao senhor; os lavradores são arrendatários. Transformar responsabilidade em domínio pessoal — apoderar-se de herança alheia — é a raiz da perversão religiosa que Jesus denuncia aos sacerdotes do templo.
+1. **Quem mais recebe, mais deve.** Os que foram constituídos guias espirituais respondem mais se traem a confiança: "Muito se pedirá àquele a quem muito se houver dado" (ESE, cap. XVIII, item 10).
+2. **Missão não é propriedade.** A vinha pertence ao senhor; os lavradores são arrendatários. Transformar responsabilidade em domínio pessoal — apoderar-se de herança alheia — é a perversão que Jesus denuncia aos sacerdotes do templo. O senhor "retirará toda a autoridade ao que dela houver abusado" (Gênese, cap. XVII, item 30).
 
 ## Leitura espírita
 
@@ -43,5 +43,6 @@ Advertência direta a quem exerce qualquer função de orientação espiritual �
 
 ## Fontes
 
+- Kardec, Allan. *A Gênese*, cap. XVII, itens 29–30. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. XVI, XVIII. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). S. Mateus, 21:33–46.

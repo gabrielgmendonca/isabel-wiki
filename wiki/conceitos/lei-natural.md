@@ -17,12 +17,12 @@ Tratada na Parte 3, Cap. I (q. 614–648). É a **lei guarda-chuva** sob a qual 
 ## Caracteres
 
 - **Eterna e imutável** — é a Lei de Deus; apenas suas Leis o são (LE, q. 806).
-- **Universal** — obriga toda a Humanidade; o progresso apenas a desvela (LE, q. 617).
+- **Universal** — obriga toda a Humanidade; o progresso apenas a desvela (LE, q. 619).
 - **Escrita na consciência** — "Na consciência" (LE, q. 621). Foi revelada porque o homem a "esquecera e desprezara".
 
 ## Leis da alma e leis da matéria
 
-Todas as leis da Natureza são leis divinas, pois Deus é autor de tudo. "O sábio estuda as leis da matéria, o homem de bem estuda e pratica as da alma." (LE, q. 617)
+Todas as leis da Natureza são leis divinas, pois Deus é autor de tudo. "O cientista estuda as leis da matéria, o homem de bem estuda e pratica as da alma." (LE, q. 617)
 
 ## Guia e modelo
 
@@ -44,11 +44,11 @@ A formulação de Kardec ("a lei está escrita na consciência") encontra corres
 
 Três convergências com o Pentateuco:
 
-1. **Universalidade** — Paulo alcança os gentios "que não têm lei [Torá]"; Kardec afirma a lei "eterna e imutável", "universal" (LE q. 617). Ambos rompem com a restrição da lei moral a uma linhagem histórica ou a um sistema religioso particular.
+1. **Universalidade** — Paulo alcança os gentios "que não têm lei [Torá]"; Kardec afirma a lei "Eterna e imutável como o próprio Deus" (LE q. 615). Ambos rompem com a restrição da lei moral a uma linhagem histórica ou a um sistema religioso particular.
 2. **Interioridade** — Paulo: "escrita em seus corações". Kardec: "na consciência" (LE q. 621). O fundamento moral não é exterior nem heterônomo; é inscrito no próprio ser.
-3. **Autotestemunho** — Paulo: "testificando juntamente a sua consciência, e os seus pensamentos, quer acusando-os, quer defendendo-os". Kardec: "não é possível que Deus se contradiga, nem que ache mau o que ele próprio fez" (LE q. 699, comentário) — a consciência é testemunha fiel da Lei inscrita.
+3. **Autotestemunho** — Paulo: "testificando juntamente a sua consciência, e os seus pensamentos, quer acusando-os, quer defendendo-os". No LE, o homem distingue por si mesmo o bem do mal "quando crê em Deus e o quer saber. Deus lhe deu a inteligência para distinguir um do outro" (LE q. 631).
 
-Mais: "Porque, para com Deus, não há acepção de pessoas" (Rm 2:11) — exatamente a máxima que Kardec cita em ESE cap. XI a partir de At 10:34, articulando universalismo moral e justiça imparcial. Ver [[wiki/obras/epistola-aos-romanos]].
+Mais: "Porque, para com Deus, não há acepção de pessoas" (Rm 2:11) — a mesma máxima de At 10:34, convergente com a igualdade de todos perante Deus (LE, q. 803). Ver [[wiki/obras/epistola-aos-romanos]].
 
 ## Base escritural: Hebreus 8 (nova aliança)
 
@@ -60,9 +60,9 @@ A mesma tese — a lei moral inscrita interiormente, e não código exterior —
 
 Três pontos de convergência com a formulação de Kardec:
 
-1. **A lei escrita no coração e no entendimento** é a mesma "lei escrita na consciência" de LE q. 621. A formulação neotestamentária é mais antiga (Paulo/Hebreus cita Jeremias, do séc. VI a.C.), mas converge ao mesmo axioma: a Lei divina não é imposta de fora — é **despertada por dentro**.
-2. **"Todos me conhecerão"** (8:11) é formulação matriz do **universalismo moral** que Kardec coroa em LE q. 1009–1016 (a perfeição é acessível a todos, por tempo mais ou menos longo).
-3. **Passagem do culto ritual exterior (antiga aliança) para a moral interior (nova aliança)** é a mesma trajetória que Kardec leva ao fim lógico em ESE cap. XVII ("adoração em espírito e verdade") e em ESE cap. XV ("fora da caridade não há salvação" — recusa de que sacerdócio, ritual ou linhagem substituam o bem feito e a consciência limpa).
+1. **A lei escrita no coração e no entendimento** é a mesma lei "escrita na consciência" de LE q. 621. A formulação neotestamentária é mais antiga (Paulo/Hebreus cita Jeremias, do séc. VI a.C.), mas converge ao mesmo axioma: a Lei divina não é imposta de fora — é **despertada por dentro**.
+2. **"Todos me conhecerão"** (8:11) é formulação matriz do **universalismo moral** que Kardec coroa em LE q. 116 (a perfeição é acessível a todos, por tempo mais ou menos longo).
+3. **Passagem do culto ritual exterior (antiga aliança) para a moral interior (nova aliança)** é a mesma trajetória que Kardec leva ao fim lógico em LE, q. 653–654 (a adoração do coração) e em ESE cap. XV ("fora da caridade não há salvação" — recusa de que sacerdócio, ritual ou linhagem substituam o bem feito e a consciência limpa).
 
 A Lei Natural de Kardec é, lida pela chave de Hb 8:10, **a nova aliança levada até o seu fim doutrinário**. Ver [[wiki/obras/epistola-aos-hebreus]].
 

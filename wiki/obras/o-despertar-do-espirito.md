@@ -37,7 +37,7 @@ A ferramenta operacional do volume é a **psicossíntese** de Roberto Assagioli 
 
 ### Prefácio — *O Despertar do Espírito*
 
-Diagnóstico do *homo tecnologicus*: globalização, INTERNET, "robotização", "desumanização dos sentimentos". Crítica à "fé religiosa que oferece cerimônias complexas de cunho meramente social, objetivando a promoção do ego em detrimento do *Eu* profundo". Apresentação da **psicologia espírita** como ponte entre Quarta Força e tripartição de Kardec.
+Diagnóstico do *homo tecnologicus*: globalização, INTERNET, "robotização", "desumanização dos sentimentos". Crítica à "fé religiosa que lhe oferece cerimônias complexas de cunho meramente social, objetivando a promoção do ego em detrimento do *Eu* profundo". Apresentação da **psicologia espírita** como ponte entre Quarta Força e tripartição de Kardec.
 
 ### 1 — A Busca
 
@@ -65,7 +65,7 @@ Encerra com Jesus como "Psicoterapeuta Incomum": *"Busca a verdade e a verdade t
 
 ### 6 — Encontro com a Harmonia
 
-*Conflitos do cotidiano · O ser humano perante si mesmo · Libertação do Ego.* O ego "narcisista, dominador e fátuo" é apresentado como obstáculo central; a libertação se opera pela "abertura ao *Eu superior*", em que "os conflitos cederão lugar aos sentimentos de beleza, de automisericórdia e autocompaixão, sem o pieguismo mórbido da autopiedade depressiva".
+*Conflitos do cotidiano · O ser humano perante si mesmo · Libertação do Ego.* O ego "arbitrário, dominador e fátuo" é apresentado como obstáculo central; a libertação se opera pela abertura ao *Eu superior*, em que "os conflitos cederão lugar aos sentimentos de beleza, de automisericórdia e autocompaixão, sem o pieguismo mórbido da autopiedade depressiva".
 
 ### 7 — Relacionamentos Humanos
 
@@ -77,22 +77,22 @@ Encerra com Jesus como "Psicoterapeuta Incomum": *"Busca a verdade e a verdade t
 
 ### 9 — Desafios Afligentes
 
-*Luta pela vida · Desespero · Medo da velhice.* A "arte de envelhecer, de ceder passo, de amparar as gerações novas" é apresentada como "valiosa conquista da maturidade psicológica". A anedota do cantor de ópera convidado a aposentar-se ("melhor que digam: 'mas já?'... que 'que pena, mas ainda não!'") funciona como parábola pedagógica.
+*Luta pela vida · Desespero · Medo da velhice.* A "arte de envelhecer, de ceder passo, de amparar as gerações novas" é apresentada como "valiosa conquista da maturidade psicológica". A anedota do cantor de ópera convidado a aposentar-se (melhor que os admiradores lamentem "mas já?" do que desdenhem "que pena, mas ainda não!") funciona como parábola pedagógica.
 
 ### 10 — Sem Conflitos nem Fobias
 
 *Vitória sobre a morte · Encontro com a saúde · Auto-realização e paz.* Cap. de fechamento. A **vitória sobre a morte** é apresentada não como ausência de fim, mas como ressignificação: "Pensando-se na morte, ao invés de supô-la como devastação e sombra, deve-se considerá-la como harmonia e luz". O **encontro com a saúde** é definido como esforço pessoal e intransferível — "trata-se de um esforço que o paciente tem o dever de empreender". A **auto-realização e paz** são apresentadas como degraus, não terminais: "a marcha da evolução, no entanto, não cessa na auto-realização e na paz, que são de momento um clímax, facultando abrirem-se novos painéis de progresso".
 
-A obra encerra com a parábola hindu do **pote rachado** que, ao perder água pelo caminho, revelava-se ter irrigado as flores que adornavam a casa do amo: "É sempre possível transformar limite em harmonia, falta em completude e ausência em esperança."
+O último capítulo traz a parábola hindu do **pote rachado** que, ao perder água pelo caminho, revelava-se ter irrigado as flores que adornavam a casa do amo: "É sempre possível transformar limite em harmonia, falta em completude e ausência em esperança."
 
 ## Aportes específicos frente à série
 
-1. **Subpersonalidades em chave dupla** — fragmentação egóica + interferência obsessiva. *[[wiki/obras/amor-imbativel-amor|Amor, Imbatível Amor]]* já havia introduzido o vocabulário "subpersonalidades × superpersonalidades" (cap. 61, com Assagioli + Robin Kasarjian); aqui a leitura espírita é mais explícita ao integrar o **animismo** da Psicologia Espírita.
+1. **Subpersonalidades em chave dupla** — fragmentação egóica + interferência obsessiva. *[[wiki/obras/amor-imbativel-amor|Amor, Imbatível Amor]]* já havia introduzido o vocabulário "subpersonalidades × superpersonalidades" (cap. 61, com Robin Kasarjian); aqui a leitura espírita é mais explícita ao integrar o **animismo** da Psicologia Espírita.
 2. **Distinção operacional culpa terapêutica × culpa punitiva** — sistematização inédita na série. Joanna substitui o eixo "pecado/perdão" pelo eixo "responsabilidade/autoperdão/reabilitação", em movimento alinhado com o tratamento de Kardec de [[wiki/conceitos/dores-da-alma]] e [[wiki/aprofundamentos/expiacao-e-arrependimento]].
 3. **Disciplina da vontade como tríade** desejo + persistência + objetivo — formulação distinta da tríade **paciência, perseverança, autoconfiança** apresentada em *[[wiki/obras/vida-desafios-e-solucoes|Vida: Desafios e Soluções]]* (cap. 8). Os dois quadros são complementares, não substitutos.
 4. **Sublimação sexual em diálogo crítico com Reich/Lowen** — reconhece a contribuição da bioenergética sem aderir ao vitalismo libidinal, em registro mais polêmico do que o de *[[wiki/aprofundamentos/sexualidade-em-andre-luiz]]*.
 5. **Diagnóstico de problemas contemporâneos como sintoma do *homo tecnologicus*** — capítulo 3 catalogado em três flagelos (violência urbana, alcoolismo/toxicomania, sexolatria) lidos como manifestações de **vazio existencial**, não como patologias isoladas. O quadro converge com a tese central de *[[wiki/obras/o-ser-consciente]]* (Quarta Força como redescoberta científica) mas leva-a ao diagnóstico social.
-6. **Vitória sobre a morte como degrau, não terminal** — alinhada com o "esquecimento providencial das vidas passadas" de *[[wiki/obras/desperte-e-seja-feliz]]* (cap. 19), mas com ênfase no enfrentamento existencial da finitude orgânica.
+6. **Vitória sobre a morte como degrau, não terminal** — alinhada com o esquecimento providencial das vidas passadas de *[[wiki/obras/desperte-e-seja-feliz]]* (cap. 19), mas com ênfase no enfrentamento existencial da finitude orgânica.
 
 ## Conceitos tratados
 
@@ -112,13 +112,13 @@ A obra encerra com a parábola hindu do **pote rachado** que, ao perder água pe
 - [[wiki/personalidades/allan-kardec]] — codificador, ancoragem da tripartição (introdução)
 - [[wiki/personalidades/jesus]] — apresentado como "Psicoterapeuta Incomum" (citação Jo 8:32)
 
-### Personalidades históricas mencionadas (sem página na wiki)
+### Personalidades históricas mencionadas
 
 - **Quarta Força e Psicologia Transpessoal**: Roberto Assagioli (psicossíntese — referência central da obra), Abraham Maslow, Kurt Goldstein
-- **Psicologia profunda clássica**: Sigmund Freud, Carl Gustav Jung, Alfred Adler, Erich Fromm, William James, Pierre Janet, Jean-Martin Charcot
+- **Psicologia profunda clássica**: Sigmund Freud, [[wiki/personalidades/carl-gustav-jung|Carl Gustav Jung]], Alfred Adler, Erich Fromm, William James, Pierre Janet, Jean-Martin Charcot
 - **Bioenergética**: Wilhelm Reich, Alexander Lowen
 - **Filosofia/inconsciente**: Gottfried Leibniz, Georg W. F. Hegel, Arthur Schopenhauer, Carl Gustav Carus, Friedrich Nietzsche
-- **Apóstolo citado**: Paulo de Tarso (Romanos 14:14, no cap. 3)
+- **Apóstolo citado**: [[wiki/personalidades/paulo-de-tarso|Paulo de Tarso]] (Romanos 14:14, no cap. 3)
 - **Exemplos morais ("Espíritos fortes")**: Sócrates, Epícteto, Abraham Lincoln, Mahatma Gandhi, Charles Steinmetz, Martin Luther King Jr.
 
 ## Divergências

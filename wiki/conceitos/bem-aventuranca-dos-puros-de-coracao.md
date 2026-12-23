@@ -36,25 +36,25 @@ Kardec antecipa a objeção espírita: sendo o Espírito da criança antigo, tra
 
 Jesus demole a pureza cerimonial contra os fariseus: "Não é o que entra na boca que macula o homem; o que sai da boca do homem é que o macula. (...) porquanto do coração é que partem os maus pensamentos, os assassínios, os adultérios (...). Essas são as coisas que tornam impuro o homem; o comer sem haver lavado as mãos não é o que o torna impuro" (S. Mateus, 15:11, 17–20; ESE, cap. VIII, itens 8–10).
 
-Kardec conclui: "A substância, muito simples, acabara por desaparecer debaixo da complicação da forma. Como fosse muito mais fácil praticar atos exteriores do que reformar-se intimamente, os homens se iludiam com a aparência" (ESE, cap. VIII, item 10).
+Kardec conclui: "A substância, muito simples, acabara por desaparecer debaixo da complicação da forma. Como fosse muito mais fácil praticar atos exteriores, do que se reformar moralmente, lavar as mãos do que expurgar o coração [...] iludiram-se a si próprios os homens" (ESE, cap. VIII, item 10).
 
 ### "Verão a Deus"
 
-Ver a Deus não é, evidentemente, visão corporal; é **compreender as coisas divinas**. O Espírito puro percebe a ordem divina nas coisas, reconhece a mão da Providência, acolhe a revelação. O impuro, ao contrário, tem a visão obstruída pelo orgulho e pelo egoísmo — "o orgulho é a catarata que lhe tolda a visão" (ESE, cap. VII, item 10). A bem-aventurança descreve, portanto, a condição que permite o conhecimento espiritual autêntico.
+Ver a Deus não é, evidentemente, visão corporal; é **compreender as coisas divinas**. O Espírito puro percebe a ordem divina nas coisas, reconhece a mão da Providência, acolhe a revelação. O impuro, ao contrário, tem a visão obstruída pelo orgulho e pelo egoísmo — "o orgulho é a catarata que lhes tolda a visão" (ESE, cap. VII, item 10). A bem-aventurança descreve, portanto, a condição que permite o conhecimento espiritual autêntico.
 
 ## Desdobramentos
 
 ### Responsabilidade pelos pensamentos
 
-A bem-aventurança é o fundamento da regra que Kardec repete no ESE: "sois responsáveis pelos vossos pensamentos, os quais todos Deus conhece" (cap. X, item 14). A pureza não exige ausência de tentação — "naquele a quem essa ideia acode, mas que a repele, há progresso em vias de realizar-se" —, mas exige **recusa ativa do deleite mental** no mal.
+A bem-aventurança combina com a advertência do Espírito Simeão: "sois responsáveis pelos vossos pensamentos, os quais todos Deus conhece" (ESE, cap. X, item 14). A pureza não exige ausência de tentação — "naquele a quem essa ideia acode, mas que a repele, há progresso em vias de realizar-se" —, mas exige **recusa ativa do deleite mental** no mal.
 
 ### Relação direta com a mediunidade
 
-A pureza de coração é pré-requisito para mediunidade saudável. Os Espíritos atraídos pelos médiuns são, em geral, da mesma natureza moral deles (LM, 2ª parte, cap. XIX, item 226). Coração impuro atrai comunicações impuras; pureza moral é a melhor proteção contra as obsessões. Cap. VIII do ESE é, por isso, leitura obrigatória em evangelhos-no-lar e reuniões mediúnicas.
+A pureza de coração é pré-requisito para mediunidade saudável. Os Espíritos atraídos pelos médiuns são, em geral, da mesma natureza moral deles (LM, 2ª parte, cap. XX, item 226). Coração impuro atrai comunicações impuras; pureza moral é a melhor proteção contra as obsessões. Cap. VIII do ESE é, por isso, leitura obrigatória em evangelhos-no-lar e reuniões mediúnicas.
 
 ### Pureza adulta e pureza infantil
 
-A criança é *emblema* da pureza porque ainda não manifestou o mal; o adulto é **responsável por construir** a pureza, renunciando às inclinações imperfeitas. A bem-aventurança não exige regressão à ingenuidade — exige inocência reconquistada, que Kardec chama em outro ponto de "caridade modesta, simples e indulgente" (ESE, cap. X, item 10).
+A criança é *emblema* da pureza porque ainda não manifestou o mal; o adulto é **responsável por construir** a pureza, renunciando às inclinações imperfeitas. A bem-aventurança não exige regressão à ingenuidade — exige inocência reconquistada. Kardec aproxima as mesmas qualidades ao dizer que "a verdadeira caridade é modesta, simples e indulgente" (ESE, cap. X, item 10).
 
 ## Aplicação prática
 

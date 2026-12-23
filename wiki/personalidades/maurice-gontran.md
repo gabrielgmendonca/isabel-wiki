@@ -16,7 +16,7 @@ Filho único, morto de tuberculose aos dezoito anos. Inteligência rara, razão 
 
 Feliz. Descreve a passagem como um sonho delicioso:
 
-> "Um dia, adormeci sem pensar na morte. Sonhei; oh! um sonho delicioso! [...] Era transportado através do espaço por uma força desconhecida; uma luz brilhante resplandecia à minha volta. Vi meu avô; ele não tinha mais a figura descarnada, mas sim um ar de frescor e de juventude." (C&I, 2ª parte, cap. II, "Maurice Gontran")
+Um dia, adormeci sem pensar na morte. Sonhei; oh! um sonho delicioso! [...] Era transportado através do espaço por uma força desconhecida; uma luz brilhante resplandecia à minha volta. Vi meu avô; ele não tinha mais a figura descarnada, mas sim um ar de frescor e de juventude. (C&I, 2ª parte, cap. II, "Maurice Gontran")
 
 Dirige-se aos pais para consolá-los: "Consolai-vos, portanto, pois não morri; estou mais vivo do que vós; só meu corpo morreu, mas meu Espírito vive sempre" (C&I, 2ª parte, cap. II, "Maurice Gontran").
 
@@ -37,4 +37,4 @@ Dirige-se aos pais para consolá-los: "Consolai-vos, portanto, pois não morri; 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Maurice Gontran". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Maurice Gontran". Trad. Maria Leonor Loureiro. IPEAK.

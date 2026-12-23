@@ -17,7 +17,7 @@ status: ativo
 
 ## Papel
 
-Espírito **evocado por causa do caso de Java**, em **dezembro de 1859** da *Revista Espírita* ("Palestras familiares de além-túmulo — Sra. Ida Pfeiffer, Célebre viajante"). Pfeiffer havia falecido um ano antes (1858) e Kardec a cita como *"uma senhora realmente superior, menos por sua instrução e por seu talento do que pela incrível energia de seu caráter"*, com fama de **rigor documental**: *"Tinha como lei só contar aquilo que ela mesma tivesse visto, ou captado em fonte insuspeita."*
+Espírito **evocado por causa do caso de Java**, em **dezembro de 1859** da *Revista Espírita* ("Palestras familiares de além-túmulo — Sra. Ida Pfeiffer, Célebre viajante"). Pfeiffer havia falecido um ano antes (1858) e Kardec a cita como *"uma senhora realmente superior, menos por sua instrução e por seu talento do que pela incrível energia de seu caráter"*, com fama de **rigor documental**: *"Tinha como lei só contar aquilo que ela mesma tivesse visto, ou captado em fonte insuspeita"*.
 
 A função doutrinária é dupla:
 
@@ -35,14 +35,11 @@ Sobre a transição instantânea ao chamado:
 
 Sobre o estado atual e a missão presente:
 
-> *"— Sois feliz como Espírito?  
-> — Sim. Não se pode ser mais feliz.  
-> — Onde estáveis quando do nosso chamado?  
-> — Junto a um Espírito que tenho a missão de guiar."* (RE, dez/1859)
+> *"— Onde estáveis quando do nosso chamado? — Junto a um Espírito que tenho a missão de guiar. [...] — Sois feliz como Espírito? — Sim. Não se pode ser mais feliz."* (RE, dez/1859)
 
 Sobre o gosto pelas viagens em existência anterior:
 
-> *"Eu havia sido marinheiro numa vida precedente. O gosto adquirido pelas viagens naquela existência refletiu-se nesta, a despeito do sexo que eu havia escolhido para me subtrair a isso. [...] As viagens contribuíram para o meu progresso como Espírito, porque eu as fiz com espírito de observação, que me faltou na existência anterior, em que não me ocupei senão do comércio e das coisas materiais. Eis por que supunha que pudesse progredir mais numa vida sedentária. Mas Deus, tão bom e tão sábio em seus desígnios para nós impenetráveis, permitiu que eu utilizasse as minhas inclinações em favor do progresso que eu solicitava."* (RE, dez/1859)
+> *"Eu havia sido marinheiro numa vida precedente. O gosto adquirido pelas viagens naquela existência refletiu-se nesta, a despeito do sexo que eu havia escolhido para me subtrair a isso. [...] As viagens contribuíram para o vosso progresso como Espírito? ─ Sim, porque eu as fiz com espírito de observação, que me faltou na existência anterior, em que não me ocupei senão do comércio e das coisas materiais. Eis por que supunha que pudesse progredir mais numa vida sedentária. Mas Deus, tão bom e tão sábio em seus desígnios para nós impenetráveis, permitiu que eu utilizasse as minhas inclinações em favor do progresso que eu solicitava."* (RE, dez/1859)
 
 Sobre os "selvagens" da Oceania (revisão de juízo):
 
@@ -60,7 +57,7 @@ Sobre o caso de Java:
 
 ## Doutrinas tocadas pela evocação
 
-- **Persistência de inclinações entre encarnações** — o gosto pelas viagens da existência marinheira "refletiu-se" na existência seguinte (LE q. 379, "as ideias adquiridas se conservam"; LE q. 369, "tendências instintivas").
+- **Persistência de inclinações entre encarnações** — o gosto pelas viagens da existência marinheira "refletiu-se" na existência seguinte (LE q. 218, a, "os conhecimentos adquiridos em cada existência não mais se perdem").
 - **Escolha de gênero como prova / atalho** — Pfeiffer escolheu o sexo feminino, em parte, para tentar atenuar o gosto pelas viagens, sem sucesso. Caso pontual em que a Doutrina trata da dimensão antropológica do gênero como instrumento de prova.
 - **Transporte de objetos por Espíritos** — Espíritos de baixa elevação podem **transportar** pedras (mais fácil) em vez de **aglomerar** matéria do elemento universal (modificação fluídica completa, como na pneumatografia).
 

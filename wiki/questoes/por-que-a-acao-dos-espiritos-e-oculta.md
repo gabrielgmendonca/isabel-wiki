@@ -34,12 +34,12 @@ A analogia da "criança a quem não consentem que ande sozinha" é o eixo: a pro
 
 ### Livre-arbítrio e responsabilidade como condição do progresso
 
-Kardec dá aqui uma formulação compacta do princípio que estrutura toda a Parte 4 do LE (leis morais) e a pedagogia de *O Evangelho Segundo o Espiritismo*: **só há progresso moral real onde há escolha livre e responsabilidade pelos próprios atos**. Uma ação visível e contínua dos Espíritos:
+Kardec dá aqui uma formulação compacta do princípio que estrutura toda a Parte 3 do LE (leis morais) e a pedagogia de *O Evangelho Segundo o Espiritismo*: **só há progresso moral real onde há escolha livre e responsabilidade pelos próprios atos**. Uma ação visível e contínua dos Espíritos:
 
 - suprimiria a experiência como caminho (q. 501);
 - anularia a responsabilidade (q. 501);
-- transformaria o mérito em sorte (q. 843 — "o mérito está na luta");
-- contradiria a própria razão de ser da encarnação como prova (LE, Parte 2, cap. V).
+- transformaria o mérito em sorte (q. 119 — "Onde estaria o merecimento sem a luta?");
+- contradiria a própria razão de ser da encarnação como prova (LE, q. 132).
 
 ### Não é ausência, é discrição
 
@@ -48,16 +48,14 @@ A última frase é central: "Sobre ele, entretanto, vela o seu guia e, de tempos
 ### Aplicação prática
 
 1. **Contra o fatalismo passivo** — esperar intervenção ostensiva é sinal de imaturidade espiritual; a maturidade reconhece o amparo discreto e age.
-2. **Contra a busca de sinais espetaculares** — prodígios e fenômenos não são o canal ordinário da proteção espiritual; a voz da consciência é. Conecta-se à advertência de Kardec sobre a superstição (LE, q. 553-554; LM, 2ª parte, cap. IV).
+2. **Contra a busca de sinais espetaculares** — prodígios e fenômenos não são o canal ordinário da proteção espiritual; a voz da consciência é. Conecta-se à advertência de Kardec sobre a superstição (LE, q. 553-554).
 3. **Para a prece** — orar não é pedir que o Espírito "apareça" ou "resolva", mas sintonizar-se com a influência discreta já presente (ESE, cap. XXVII).
 4. **Pedagogia do sofrimento** — as provas "à própria custa" não são castigo arbitrário, mas condição do exercício que fortalece.
 
 ### Eco nas obras posteriores
 
 A mesma doutrina reaparece em:
-- *O Céu e o Inferno*, 1ª parte, cap. II — a justiça divina não anula o mérito da escolha livre.
-- *A Gênese*, cap. I, item 55 — os Espíritos protetores "deixam-nos aproveitar da experiência que adquirimos em nossas faltas".
-- Léon Denis, *Depois da Morte*, cap. XXX — a presença dos invisíveis é "uma mão estendida, não um colo que carrega".
+- *A Gênese*, cap. I, item 55 — caráter "essencialmente progressiv[o]" da revelação espírita, apoiada nos fatos.
 
 ## Conceitos relacionados
 

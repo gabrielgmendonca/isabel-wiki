@@ -14,7 +14,7 @@ Assassino condenado pelo tribunal de Foix, executado em setembro de 1864. Manife
 
 ## Situação no mundo espiritual
 
-Latour encontrava-se em estado de desespero atroz. Perseguido incessantemente pela visão de suas vítimas, pelo cheiro e pela poça de sangue, descreveu suas torturas em termos lancinantes: "Este fogo que me devora é pior, é uma morte contínua." Havia renegado Deus em vida e enfrentado o suplício da guilhotina com indiferença, mas ao despertar no além descobriu que "tudo não estava acabado".
+Latour encontrava-se em estado de desespero atroz. Perseguido incessantemente pela visão de suas vítimas, pelo cheiro e pela poça de sangue, descreveu suas torturas em termos lancinantes: "Este fogo que me devora é pior, é uma morte contínua." Havia renegado Deus em vida e enfrentado o suplício da guilhotina com indiferença, mas no além descobriu que a vida continuava.
 
 Ao longo de várias comunicações, evoluiu do desespero ao arrependimento sincero. Pediu perdão a Deus, recebeu alívio progressivo pelas preces e foi finalmente liberto da visão das vítimas. Declarou o desejo de reencarnar como "missionário de paz e de caridade" para ensinar crianças a amar a Deus e socorrer os desvalidos (C&I, 2ª parte, cap. VI, "Jacques Latour").
 
@@ -35,4 +35,4 @@ Ao longo de várias comunicações, evoluiu do desespero ao arrependimento since
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Jacques Latour". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Jacques Latour". Trad. Maria Leonor Loureiro. IPEAK.

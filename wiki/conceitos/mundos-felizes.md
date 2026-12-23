@@ -28,7 +28,7 @@ A fraternidade e o amor unem todos os seres: Um laço de amor e de fraternidade 
 
 ### Beleza e serenidade
 
-Kardec descreve uma existência de beleza e serenidade incomparáveis: Aí, não há lutas, dissensões, partidos, guerras, assassínios. As artes, as ciências, a indústria são cultivadas, porém para o bem geral, não em proveito de poucos (ESE, cap. III, item 11).
+Kardec descreve uma existência de beleza e serenidade incomparáveis: "as relações, sempre amistosas entre os povos, jamais são perturbadas pela ambição", e "o mal, nesses mundos, não existe" (ESE, cap. III, item 10).
 
 ### Acesso pelo mérito
 

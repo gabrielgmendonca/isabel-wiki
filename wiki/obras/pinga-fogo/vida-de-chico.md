@@ -41,7 +41,7 @@ Chico abre o programa pelo avesso do que a apresentação lhe atribuiu: diz que 
 
 A resposta é de uma frase e fecha a conversa de protocolo com Leporace: "de mineiro para mineiro" (0:17:08). Mais adiante no mesmo programa, Leporace desiste de pedir um autógrafo "por humildade" de Chico, e este responde só com agradecimento (2:53:28). A recusa de títulos acompanha a recusa de ser tratado como figura à parte.
 
-**Nas obras de Chico Xavier.** Em *Entrevistas*, Chico se descreve como "o animal desconhecido que sempre fui", que Emmanuel vai transformando "numa criatura mais ou menos humana" (Emmanuel / Chico Xavier, *Entrevistas*). O tom autodepreciativo é recorrente e deve ser lido como forma de gratidão a Emmanuel, não como descrição de si.
+**Nas obras de Chico Xavier.** Em *Entrevistas*, Chico se descreve como o "animal desconhecido que sempre fui", que Emmanuel vai transformando "numa criatura mais ou menos humana" (Emmanuel / Chico Xavier, *Entrevistas*). O tom autodepreciativo é recorrente e deve ser lido como forma de gratidão a Emmanuel, não como descrição de si.
 
 **No Pentateuco.** O Espírito que assina ESE, cap. VII, item 11 diz que a humildade é "virtude muito esquecida" e que, sem ela, a caridade se reduz a adorno de "virtudes que não possuís". Aqui o ponto é moral: a simplicidade no trato sustenta a fraternidade.
 
@@ -214,7 +214,7 @@ Chico não marca o volante; responde com uma confissão de brasileiro. Declina d
 
 ![Pinga-Fogo II, 2:45:02](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9902s)
 
-O mediador pergunta, em tom de brincadeira, se os vinte anos de jejum de títulos "contribuem para o aperfeiçoamento do espírito". Chico confessa torcer pelo Corinthians e responde na mesma chave: a "provação" continua enquanto for o caminho. Sobre Pelé, diz que gostaria que ele continuasse na seleção, só deixando por impossibilidade externa e não por "uma consideração íntima em que ele subestima os valores dele mesmo" (2:46:01).
+O mediador pergunta, em tom de brincadeira, se os vinte anos de jejum de títulos contribuem para o aperfeiçoamento do espírito. Chico confessa torcer pelo Corinthians e responde na mesma chave: a "provação" continua enquanto for o caminho. Sobre Pelé, diz que gostaria que ele continuasse na seleção, só deixando por impossibilidade externa e não por "uma consideração íntima em que ele subestima os valores dele mesmo" (2:46:01).
 
 **Nas obras de Chico Xavier.** Sem paralelo localizado em *Entrevistas*.
 

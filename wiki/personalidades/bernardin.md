@@ -33,4 +33,4 @@ Feliz, em paz. Após ter suportado em vida todas as injustiças — a mulher ult
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Bernardin". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Bernardin". Trad. Maria Leonor Loureiro. IPEAK.

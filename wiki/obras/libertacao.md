@@ -19,7 +19,7 @@ status: rascunho
 - **Editora:** FEB
 - **Gênero:** romance-relatório do plano espiritual (6º livro da série André Luiz, entre *No Mundo Maior* 1947 e *Entre a Terra e o Céu* 1954)
 - **Texto integral:** [[raw/mediuns/chico-xavier/andre-luiz/libertacao]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Lib/LibPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Lib/LibPref.html)
 
 ## Estrutura
 
@@ -44,29 +44,29 @@ A obra contém 20 capítulos narrados em primeira pessoa por André Luiz, agora 
 - **Gabriel** — esposo de Margarida.
 - **Saldanha** — chefe da falange perseguidora; converte-se ao longo da missão.
 - **Leôncio** — segundo perseguidor que se redime junto com Saldanha.
-- **Gaspar** — hipnotizador-obsessor petrificado por entidades superiores às suas.
-- **Gregório** — sacerdote das sombras, dirigente da colônia purgatorial; em vida pretérita, prelado/aristocrata da Toscana medieval.
-- **Matilde** — benfeitora superior; mãe espiritual de Gregório nas cruzes da Toscana e da Lombardia.
+- **Gaspar** — hipnotizador-obsessor, ele próprio hipnotizado por "senhores da desordem" mais fortes.
+- **Gregório** — sacerdote das sombras, dirigente da colônia purgatorial; em vida pretérita, chefe religioso que cingiu a "tiara passageira", ligado a Matilde na Toscana e na Lombardia.
+- **Matilde** — benfeitora superior; mãe espiritual de Gregório desde a existência na Toscana e na Lombardia.
 - **Sidônio** — diretor espiritual do centro doméstico do senhor Silva.
 - **Dona Isaura Silva** — médium de incorporação do centro; alvo do segundo arco didático sobre obsessão.
 
 ### Bloco I — A doutrina (caps. 1–3)
 
-A obra abre com uma preleção magistral do Ministro **Flácus** sobre a natureza do inferno. A tese-síntese:
+Depois do prefácio, com a lenda do peixinho vermelho, o cap. 1 abre com uma preleção do Ministro **Flácus** sobre a natureza do inferno. A tese-síntese:
 
 > "Não temos Círculos infernais, de acordo com os figurinos da antiga teologia... e, sim, Esferas obscuras em que se agregam consciências embotadas na ignorância." (cap. 1)
 
 > "O inferno, por isto mesmo, é um problema de direção espiritual. Satã é a inteligência perversa. O mal é o desperdício do tempo." (cap. 1)
 
-A definição **alinha-se a C&I 1ª parte caps. III–VI** (inferno desmaterializado, refutação das penas eternas, demônios como Espíritos imperfeitos) e **a LE q. 234** (esferas dos Espíritos imperfeitos), sem qualquer divergência. O que André Luiz acrescenta é a **dimensão narrativa**: descreve as colônias como cidades organizadas, com governo, hierarquia e tecnologia psíquica — um desenvolvimento literário do princípio de Kardec.
+A definição **alinha-se a C&I 1ª parte caps. III–VI** (inferno desmaterializado, refutação das penas eternas, demônios como Espíritos imperfeitos) e **a LE q. 101–106** (esferas dos Espíritos imperfeitos), sem qualquer divergência. O que André Luiz acrescenta é a **dimensão narrativa**: descreve as colônias como cidades organizadas, com governo, hierarquia e tecnologia psíquica — um desenvolvimento literário do princípio de Kardec.
 
 Gúbio então explica que a missão exigirá descida ao umbral e socorro a uma jovem obsidiada. O cap. 3 ("Entendimento") fixa o princípio operacional: socorro espiritual é trabalho de imparcialidade — "todos os casos de desarmonia espiritual na Terra movem... extensa rede de servidores que passam a tratá-los, sem inclinações pessoais, em bases do amor que Jesus exemplificou".
 
 ### Bloco II — A expedição ao umbral (caps. 4–9)
 
-A travessia exige um **escafandro fluídico voluntário**: o perispírito é deixado integrar-se com os elementos pesados do plano umbralino, sem reagir. André Luiz, Elói e Gúbio adentram a cidade dirigida pelo sacerdote **Gregório** disfarçados como desencarnados ignorantes. O cap. 5 ("Operações seletivas") apresenta o tribunal paródico das trevas — lictores, sédia gestatória, juízes brutalizados — em que os Espíritos sofredores são triados pelas cores do halo vibratório. A cena lembra Dante e o "Código penal da vida futura" de C&I (1ª parte, cap. VII), com Gúbio explicando que aquela autoridade é concedida "a título precário" pelos Poderes Superiores para fins educativos: "se o diamante é lapidado pelo diamante, o mau só pode ser corrigido pelo mau".
+A travessia exige um **escafandro fluídico voluntário**: o perispírito é deixado integrar-se com os elementos pesados do plano umbralino, sem reagir. André Luiz, Elói e Gúbio adentram a cidade dirigida pelo sacerdote **Gregório** disfarçados como desencarnados ignorantes. O cap. 5 ("Operações seletivas") apresenta o tribunal paródico das trevas — lictores, sédia gestatória, juízes brutalizados — em que os Espíritos sofredores são triados pelas cores do halo vibratório. A cena lembra Dante e o "Código penal da vida futura" de C&I (1ª parte, cap. VII), com Gúbio explicando que aquela autoridade é concedida "a título precário" pelos Poderes Superiores para fins educativos. No cap. 1, Flácus já dera a razão: "se o diamante é lapidado pelo diamante, o mau só pode ser corrigido pelo mau".
 
-Os caps. 6–7 introduzem o conceito-chave do livro — os **[[wiki/conceitos/ovoides]]**. Gúbio convida André Luiz: "Vejamos se poderemos aproveitar alguns minutos, estudando os ovóides". São Espíritos que, pela densidade mental saturada de paixões inferiores, **perderam o veículo perispiritual** — contraparte degradante da "segunda morte" por sublimação. O caso da fazendeira-escravocrata atormentada por três ovóides (a escrava-mãe e dois filhos perseguidos) ilustra a mecânica.
+Os caps. 6–7 introduzem o conceito-chave do livro — os **[[wiki/conceitos/ovoides]]**. Gúbio convida André Luiz: Vejamos "se poderemos aproveitar alguns minutos, estudando os ovóides". São Espíritos que, pela densidade mental saturada de paixões inferiores, **perderam o veículo perispiritual** — contraparte degradante da "segunda morte" por sublimação. O caso da fazendeira-escravocrata atormentada por três ovóides (a escrava-mãe e dois filhos perseguidos) ilustra a mecânica.
 
 O cap. 9 abre sobre Margarida: cerco tecnicamente organizado, dezenas de ovóides plúmbeos ligados ao bulbo da paciente, vampirização contínua. Acompanhamos os cônjuges a uma missa católica: os altares emitem luz acumulada por séculos de prece, mas a maioria dos crentes sai sem proveito por sintonizarem-se com obsessores que os assediam no recinto.
 
@@ -90,8 +90,7 @@ Gregório, vendo seus colaboradores migrarem para o bem, vem cobrar Gúbio. O In
 
 Gregório saca a espada para combater. Matilde, materializada, caminha desarmada:
 
-> "— Tua espada?! — trovejou Gregório.
-> — Vê-la-ás dentro em breve... Eu não tenho outra espada, senão a do amor com que sempre te amei." (cap. 20)
+> "— Tua espada?! — Trovejou Gregório, arquejante. — Vê-la-ás dentro em breve... [...] Eu não tenho outra espada, senão a do amor com que sempre te amei." (cap. 20)
 
 Gregório se prostra: *"Mãe! Minha mãe!"* É a libertação que dá título ao livro — não só de Margarida, mas do próprio dirigente das trevas.
 
@@ -101,9 +100,9 @@ Gregório se prostra: *"Mãe! Minha mãe!"* É a libertação que dá título ao
 - **Ovóides — a "segunda morte" às avessas.** Espíritos que, em vez de ascenderem perdendo o perispírito por sublimação, **regridem perdendo-o pela densidade mental**. Estado de feto/ameba mental, instrumento passivo de hipnotizadores. Caminho de retorno: reencarnação. Tratado no cap. 6.
 - **Vampirismo psíquico tecnicamente organizado.** O caso Margarida (cap. 9) mostra obsessão coletiva controlada por dois hipnotizadores — Gaspar e Leôncio — que dispõem ovóides como sanguessugas no cérebro da vítima. A operação requer extração coordenada de força nêurica de assistentes encarnados (cap. 15).
 - **Conversão do obsessor pelo amor ao perseguidor.** Gúbio não combate Saldanha — ele o acompanha à própria dor (filho enlouquecido) e o salva. Variante operacional do "amai os vossos inimigos" (ESE cap. XII).
-- **Limites do livre-arbítrio no socorro.** Sidônio recusa coagir Isaura mesmo em nome do bem; Matilde aceita esperar Gregório pelo "imenso tédio do mal" e a "profunda solidão interior". O socorro respeita o tempo da alma.
-- **A força do reencontro afetivo entre eras.** Toscana e Lombardia da Idade Média irrompem no cap. 20 desarmando o sacerdote das sombras — a memória do amor materno é o único antídoto que penetra a couraça da rebeldia.
-- **Mediunidade exige preparo moral contínuo, não dom espetacular.** Fala de Sidônio (cap. 15): a maioria dos médiuns "exige a mediunidade espetacular", esquecendo que "todos somos médiuns de alguma força boa ou má" e que a faculdade se sublima pelo serviço metódico — não pela "varinha de condão".
+- **Limites do livre-arbítrio no socorro.** Sidônio recusa coagir Isaura mesmo em nome do bem; Matilde não força Gregório: apela ao "imenso tédio do mal" e à "profunda solidão interior" que já falam por ele. O socorro respeita o tempo da alma.
+- **A força do reencontro afetivo entre eras.** As lembranças da vida em comum na Toscana e na Lombardia irrompem no cap. 20 desarmando o sacerdote das sombras — a memória do amor materno é o único antídoto que penetra a couraça da rebeldia.
+- **Mediunidade exige preparo moral contínuo, não dom espetacular.** Fala de Sidônio (cap. 15): a maioria dos médiuns exige "a mediunidade espetacular", esquecendo que "todos somos médiuns de alguma força boa ou má" e que a faculdade se sublima pelo serviço metódico — não pela "varinha de condão".
 
 ## Conceitos tratados
 
@@ -127,10 +126,10 @@ Gregório se prostra: *"Mãe! Minha mãe!"* É a libertação que dá título ao
 
 ## Divergências
 
-Nenhuma identificada. A descrição narrativa do umbral é desenvolvimento coerente com C&I 1ª parte caps. III–VII, LE q. 234 e ESE cap. V.
+Nenhuma identificada. A descrição narrativa do umbral é desenvolvimento coerente com C&I 2ª parte caps. IV–VII, LE q. 101–106 e ESE cap. V.
 
 ## Fontes
 
 - XAVIER, Francisco Cândido (André Luiz). *Libertação*. Rio de Janeiro: FEB, 1949. 20 capítulos.
 - Edição: [[raw/mediuns/chico-xavier/andre-luiz/libertacao]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Lib/LibPref.htm>
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Lib/LibPref.html>

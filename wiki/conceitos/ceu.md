@@ -48,7 +48,7 @@ A felicidade não é pessoal no sentido egoísta: ela está também na comunhão
 
 A concepção espírita do céu é libertadora para quem sofre com a ideia de que a salvação depende de fórmulas externas ou do pertencimento a determinado culto. Ao ensinar que a felicidade é proporcional ao progresso moral e intelectual, e que está acessível "em toda parte", o Espiritismo transforma o céu de destino geográfico em meta de autoaperfeiçoamento.
 
-A analogia do concerto (C&I, 1ª parte, cap. III, item 6) é recurso didático valioso em palestras e grupos de estudo: mostra de maneira simples que não basta "estar no lugar certo" — é preciso ter desenvolvido a capacidade de sentir e compreender os gozos espirituais. Isso reforça a importância do estudo, da reforma íntima e do trabalho constante como caminho para a felicidade real.
+A analogia do concerto (C&I, 1ª parte, cap. III, item 6) é recurso didático valioso em palestras e grupos de estudo: mostra de maneira simples que não basta *estar no lugar certo* — é preciso ter desenvolvido a capacidade de sentir e compreender os gozos espirituais. Isso reforça a importância do estudo, da reforma íntima e do trabalho constante como caminho para a felicidade real.
 
 ## Páginas relacionadas
 
@@ -61,4 +61,4 @@ A analogia do concerto (C&I, 1ª parte, cap. III, item 6) é recurso didático v
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. III. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. III. Trad. Maria Leonor Loureiro. IPEAK.

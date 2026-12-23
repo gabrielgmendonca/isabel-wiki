@@ -22,25 +22,25 @@ Imagem paulina recorrente que articula a **reforma íntima** como passagem do es
 
 ## Ensino de Kardec
 
-A imagem paulina não é citada literalmente, mas a operação que ela descreve — **destruir o velho, edificar o novo** — é exatamente o trabalho moral que a codificação articula em três níveis.
+A imagem paulina aparece numa instrução do Espírito cardeal Morlot: "que cada um de vós se despoje do homem velho" (ESE, cap. V, item 20). A operação que ela descreve — **destruir o velho, edificar o novo** — é o trabalho moral da codificação, aqui lido em três níveis.
 
 ### 1. A vontade como motor
 
 > "Poderia sempre o homem, pelos seus esforços, vencer as suas más inclinações? — Sim, e por vezes fazendo esforços bem pequenos. O que lhe falta é a vontade. Ah! Quão poucos dentre vós fazem esforços!" (LE q. 909)
 
-O "despojar-se do velho homem" paulino é, em vocabulário de Kardec, **trabalho da vontade contra os maus pendores**. Não é evento único nem milagre exterior — é decisão renovada todos os dias.
+O despojar-se do velho homem paulino é, em vocabulário de Kardec, **trabalho da vontade contra os maus pendores**. Não é evento único nem milagre exterior — é decisão renovada todos os dias.
 
 ### 2. O esforço cotidiano do homem de bem
 
 > "Reconhece-se o verdadeiro espírita pela sua transformação moral e pelos esforços que emprega para domar suas inclinações más." (ESE cap. XVII, item 4)
 
-A "renovação no espírito da mente" (Ef 4:23) descrita por Paulo é **conformação progressiva** do caráter à moral evangélica — exatamente o que Kardec descreve no retrato do [[wiki/conceitos/homem-de-bem|homem de bem]] (ESE cap. XVII, item 3).
+A renovação "no espírito da vossa mente" (Ef 4:23) descrita por Paulo é **conformação progressiva** do caráter à moral evangélica — exatamente o que Kardec descreve no retrato do [[wiki/conceitos/homem-de-bem|homem de bem]] (ESE cap. XVII, item 3).
 
 ### 3. A reforma íntima como condição da regeneração
 
-> "O verdadeiro homem de bem é o que cumpre a lei de justiça, de amor e de caridade, na sua maior pureza." (LE q. 918)
+> "O verdadeiro homem de bem é o que cumpre a lei de justiça, de amor e de caridade, na sua maior pureza." (ESE, cap. XVII, item 3; cf. LE q. 918)
 
-O "novo homem [...] criado em verdadeira justiça e santidade" (Ef 4:24) é, à luz de Kardec, o Espírito que internalizou a Lei de Justiça, Amor e Caridade até o ponto em que a virtude flui sem esforço consciente. Não é estado adquirido em uma única encarnação — é **trajetória de progresso indefinido** (LE q. 115, q. 1009–1016) que articula vidas sucessivas em direção à perfeição.
+O "novo homem [...] criado em verdadeira justiça e santidade" (Ef 4:24) é, à luz de Kardec, o Espírito que internalizou a Lei de Justiça, Amor e Caridade até o ponto em que a virtude flui sem esforço consciente. Não é estado adquirido em uma única encarnação — é **trajetória de progresso indefinido** (LE q. 115, q. 1006–1009) que articula vidas sucessivas em direção à perfeição.
 
 ## Desdobramentos
 
@@ -49,11 +49,11 @@ O "novo homem [...] criado em verdadeira justiça e santidade" (Ef 4:24) é, à 
 A tríplice ocorrência (Rm 6:6; Ef 4:22–24; Cl 3:9–10) mostra que a imagem é **vocabulário fixo** do evangelho paulino, não recurso retórico ocasional. Dois aspectos:
 
 - **Imagem batismal** (Rm 6:3–6) — Paulo associa o "homem velho crucificado" ao batismo: imersão como sepultamento simbólico das inclinações antigas, emersão como caminhada "em novidade de vida". Para o Espiritismo, o batismo ritual é dispensável (LE q. 654 — adoração em espírito e verdade); o que permanece é a operação moral interior.
-- **Imagem do vestir** (Ef 4:24; Cl 3:10) — "revestir-se do novo homem" é metáfora da **assunção consciente** de virtudes. Não é dom passivo; é decisão renovada. A roupa simboliza o caráter visível: como o servo se reconhece pela libré, o homem novo se reconhece pelas obras.
+- **Imagem do vestir** (Ef 4:24; Cl 3:10) — revestir-se do novo homem é metáfora da **assunção consciente** de virtudes. Não é dom passivo; é decisão renovada. A roupa simboliza o caráter visível: como o servo se reconhece pela libré, o homem novo se reconhece pelas obras.
 
 ### Não é dualismo metafísico
 
-Importante: o "homem velho" não é uma **entidade separada** do "homem novo" — não há duas substâncias coexistindo. Há **um só Espírito** em duas fases morais. A linguagem paulina pode sugerir dualismo (sobretudo Rm 7:15–25, "o mal que não quero, esse faço"), mas a chave de Kardec lê a tensão como **inércia das faculdades inferiores não ainda depuradas** — não substância do mal, mas hábito acumulado que a vontade trabalha lentamente (LE q. 905–910).
+Importante: o "homem velho" não é uma **entidade separada** do "homem novo" — não há duas substâncias coexistindo. Há **um só Espírito** em duas fases morais. A linguagem paulina pode sugerir dualismo (sobretudo Rm 7:15–25, "o mal que não quero, esse faço"), mas a chave de Kardec lê a tensão como **inércia das faculdades inferiores não ainda depuradas** — não substância do mal, mas hábito acumulado que a vontade trabalha lentamente (LE q. 907–911).
 
 Ver [[wiki/obras/epistola-aos-romanos]] cap. 7 (luta moral interior).
 
@@ -64,7 +64,7 @@ O "novo homem" paulino aproxima-se do **homem perfeito** de Kardec, mas não se 
 - **Homem velho** → vive segundo as concupiscências; predomina o egoísmo, raiz de todos os vícios (LE q. 913).
 - **Homem de bem** → faz esforço cotidiano de domínio das paixões; reconhece imperfeições e trabalha para vencê-las (ESE cap. XVII, item 3).
 - **Homem novo** → revestido de virtude internalizada; vive da prática espontânea da caridade (Ef 4:24).
-- **Homem perfeito** → atingiu a perfeição moral; estado dos Espíritos puros da primeira ordem da escala (LE q. 113; ESE cap. XVII, item 6 — Jesus como tipo).
+- **Homem perfeito** → atingiu a perfeição moral; estado dos Espíritos puros da primeira ordem da escala (LE q. 113; q. 625 — Jesus como tipo).
 
 A sequência é trajetória — não etapas estanques, mas crescimento contínuo. A reforma íntima é o **trabalho** que move o Espírito ao longo da escala.
 
@@ -76,9 +76,9 @@ A reforma íntima é **pressuposto** da armadura. O homem velho não tem armadur
 
 Três usos típicos do conceito em estudos espíritas:
 
-1. **Auto-exame matinal.** Pergunta cotidiana: "Que peça do homem velho ainda visto? Que peça do homem novo ainda não revesti?" — adaptado de ESE cap. XVII, item 4. Eficácia depende de **especificidade** (não basta querer "ser melhor"; é preciso identificar pendor concreto e estabelecer postura concreta).
-2. **Roteiro de palestra.** Estudo conjugado de Rm 6, Ef 4 e Cl 3 dá material para palestra de reforma íntima com paralelo direto a ESE cap. XVII e LE q. 909, 919. Padrão socrático: "O que é o homem velho? O que é o homem novo? Como se faz a passagem?"
-3. **Apoio em casos de obsessão.** Em desobsessão, a reforma íntima do obsidiado é condição da libertação (LM 2ª parte cap. XXIII, item 244). A imagem paulina dá vocabulário acessível para quem ainda se assusta com termos técnicos — "trocar o homem velho pelo homem novo" comunica antes de "elevar a sintonia vibratória".
+1. **Auto-exame matinal.** Pergunta cotidiana: Que peça do homem velho ainda visto? Que peça do homem novo ainda não revesti? — adaptado de ESE cap. XVII, item 4. Eficácia depende de **especificidade** (não basta querer "ser melhor"; é preciso identificar pendor concreto e estabelecer postura concreta).
+2. **Roteiro de palestra.** Estudo conjugado de Rm 6, Ef 4 e Cl 3 dá material para palestra de reforma íntima com paralelo direto a ESE cap. XVII e LE q. 909, 919. Padrão socrático: *O que é o homem velho? O que é o homem novo? Como se faz a passagem?*
+3. **Apoio em casos de obsessão.** Em desobsessão, a reforma íntima do obsidiado é condição da libertação (LM 2ª parte cap. XXIII, item 252). A imagem paulina dá vocabulário acessível para quem ainda se assusta com termos técnicos — *trocar o homem velho pelo homem novo* comunica antes de *elevar a sintonia vibratória*.
 
 ## Páginas relacionadas
 

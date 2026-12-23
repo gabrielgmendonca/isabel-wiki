@@ -20,13 +20,13 @@ O sofrimento existe porque a Terra é mundo de expiações e provas (LE, q. 920)
 
 > "As vicissitudes da vida corpórea constituem expiação das faltas do passado e, simultaneamente, provas com relação ao futuro." (LE, q. 399, comentário)
 
-O Espírito escolhe o gênero de prova (LE, q. 258), mas nem todo sofrimento é expiação — há provas educativas, escolhidas livremente para adiantamento (LE, q. 259).
+O Espírito escolhe o gênero de prova (LE, q. 258), mas nem todo sofrimento é expiação — há provas educativas, escolhidas livremente para adiantamento (ESE, cap. V, item 9).
 
-A dor é necessária enquanto o Espírito não atingiu a perfeição: A felicidade perfeita pertence somente ao Espírito que alcançou a perfeição absoluta (LE, q. 920). Nos mundos superiores, a dor diminui progressivamente até cessar.
+A dor é necessária enquanto o Espírito não atingiu a perfeição: o homem não goza de completa felicidade na Terra, "pois a vida lhe foi dada como prova ou expiação" (LE, q. 920). Nos mundos superiores, a dor diminui progressivamente até cessar.
 
 ### No Evangelho Segundo o Espiritismo
 
-O ESE consagra vários capítulos ao sofrimento: "Bem-aventurados os aflitos" (cap. V), "Bem-aventurados os que choram" (cap. V). A resignação cristã ganha sentido novo à luz da pluralidade das existências: quem sofre hoje colhe frutos de vidas anteriores ou se prepara para mundos melhores (ESE, cap. V, item 18).
+O ESE consagra vários capítulos ao sofrimento: "Bem-aventurados os aflitos" (cap. V), "Bem-aventurados os que choram" (cap. V). A resignação cristã ganha sentido novo à luz da pluralidade das existências: quem sofre hoje colhe frutos de vidas anteriores ou se prepara para mundos melhores (ESE, cap. V, itens 6–9).
 
 ### Em O Céu e o Inferno
 
@@ -42,7 +42,7 @@ Em *O Problema do Ser e do Destino* (caps. 26–27), Denis dedica duas longas an
 
 > "Tudo o que vive, cá embaixo, sofre: a Natureza, o animal, o homem." (Léon Denis, *O Problema do Ser*, cap. 26)
 
-Denis argumenta que a dor e o prazer são "as duas formas extremas da sensação" — inseparáveis, ambos necessários à educação do ser. O sofrimento é "condição do progresso" e "preço da virtude": sem a sombra, não se aprecia a luz; sem a privação, não se saboreia o bem adquirido.
+Denis argumenta que a dor e o prazer são as duas formas extremas da sensação — inseparáveis, ambos necessários à educação do ser. O sofrimento é "condição do progresso" e "preço da virtude": sem a sombra, não se aprecia a luz; sem a privação, não se saboreia o bem adquirido.
 
 A dor produz o gênio — "De Homero a Dante, a Camões, a Tasso, a Milton, e, além deles, todos os grandes homens têm sofrido" — e forja heróis e mártires: "A história do mundo não é outra coisa senão a sagração do espírito pela dor."
 
@@ -50,7 +50,7 @@ A dor produz o gênio — "De Homero a Dante, a Camões, a Tasso, a Milton, e, a
 
 Denis usa a dor como critério para avaliar doutrinas: "A melhor [doutrina] será, evidentemente, aquela que nos reconfortar, aquela que disser por que as lágrimas são o quinhão da Humanidade e fornecer os meios de estancá-las."
 
-O materialismo não oferece consolação ao sofrimento. As religiões "exageraram e distorceram o sentido" da dor (glorificação da cruz levada ao extremo). O Espiritismo, ao revelar a justiça das leis e a continuidade da vida, dá à dor seu verdadeiro papel:
+O materialismo não oferece consolação ao sofrimento. As religiões exageraram e distorceram o sentido da dor (glorificação da cruz levada ao extremo). O Espiritismo, ao revelar a justiça das leis e a continuidade da vida, dá à dor seu verdadeiro papel:
 
 > "A dor perde seu caráter assustador; não é mais um inimigo, um monstro temível; é uma ajudante, uma auxiliar, e seu papel é providencial." (Léon Denis, *O Problema do Ser*, cap. 27)
 
@@ -62,7 +62,7 @@ Em [[wiki/obras/acao-e-reacao]] (1957), o Instrutor [[wiki/personalidades/druso]
 - **Dor-expiação** — vem de dentro para fora, "marcando a criatura no caminho dos séculos, detendo-a em complicados labirintos de aflição, para regenerá-la perante a Justiça". É a dor que [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|a Lei]] devolve ao Espírito por faltas conscientes; reflete-se na carne através do desequilíbrio dos centros perispirituais (cf. [[wiki/conceitos/perispirito]]).
 - **Dor-auxílio** — enfermidades prolongadas (enfarte, trombose, hemiplegia, câncer, senilidade prematura) intercedidas por amigos espirituais "para evitar-nos a queda no abismo da criminalidade, seja, mais frequentemente, para o serviço preparatório da desencarnação". É auxílio direto: a dor que **previne** queda maior, ou **prepara** a transição serena.
 
-A distinção é útil pastoralmente: nem toda dor é expiação. Diante do sofrimento alheio, a leitura de Kardec evita o juízo apressado de "está pagando alguma coisa" — pode ser evolução natural, ou auxílio amigo de cima.
+A distinção é útil pastoralmente: nem toda dor é expiação. Diante do sofrimento alheio, a leitura de Kardec evita o juízo apressado de *está pagando alguma coisa* — pode ser evolução natural, ou auxílio amigo de cima.
 
 ## Formulação pastoral em Joanna de Ângelis (*Momentos de Felicidade*, cap. 4)
 
@@ -70,7 +70,7 @@ Em [[wiki/obras/momentos-de-felicidade]] (1990, cap. 4 — "Benfeitora"), [[wiki
 
 > "Essa flor abençoada, que surge nos terrenos de todas as vidas, é a dor. […] É instrumento da Lei, que o próprio homem vitaliza e necessita."
 
-A síntese ressoa com Denis ("a dor é uma ajudante, uma auxiliar, e seu papel é providencial", *O Problema do Ser*, cap. 27) sem acrescentar tese nova — confirma o quadro de Kardec em vocabulário direto, com finalidade pastoral. A diretriz prática é a mesma de ESE cap. V: *"transforma-o em oportunidade iluminativa, porque estás, na Terra, para crescer e evoluir, adquirindo experiências de profundidade"*.
+A síntese ressoa com Denis ("A dor [...] é uma ajudante, uma auxiliar, e seu papel é providencial", *O Problema do Ser*, cap. 27) sem acrescentar tese nova — confirma o quadro de Kardec em vocabulário direto, com finalidade pastoral. A diretriz prática de Joanna concorda com ESE, cap. V: *"transforma-o em oportunidade iluminativa, porque estás, na Terra, para crescer e evoluir, adquirindo experiências de profundidade"*.
 
 ## Tipologia funcional-pedagógica em *[[wiki/obras/desperte-e-seja-feliz|Desperte e Seja Feliz]]* (1996)
 
@@ -86,7 +86,7 @@ A tipologia é **convergente, porém não idêntica**, à de André Luiz em *Aç
 
 A diretriz pastoral é a mesma das duas tipologias anteriores: **diante da própria dor, não saltar ao juízo apressado de "estou pagando"**. Pode ser elevação, pode ser conquista, pode ser resgate — e a leitura amorosa vence as três muito antes da hipótese punitiva.
 
-## Sofrimento como "doença da alma" em *[[wiki/obras/plenitude|Plenitude]]* (1990)
+## Sofrimento como "doença da alma" em *[[wiki/obras/plenitude|Plenitude]]* (1991)
 
 [[wiki/obras/plenitude|Plenitude]] (Joanna/Divaldo, prefácio out/1990, LEAL 1991) avança o tratamento técnico ao inscrever a dor num diálogo Buda–Jesus–Kardec organizado pelas Quatro Nobres Verdades budistas. A categoria-chave é **"doença da alma"** (cap. I):
 
@@ -106,7 +106,7 @@ A parábola que se segue narra um homem cercado de dádivas pelo seu anjo guardi
 
 > "Rolando, mentalmente, de aflição em aflição, o homem começou a recolher os valores da paciência, da humildade, do amor e da paz com todos, fazendo-se, então, precioso colaborador do Pai, na Criação." (*Jesus no Lar*, cap. 31)
 
-A formulação é convergente com ESE cap. V e com Léon Denis ("a dor é uma ajudante, uma auxiliar, e seu papel é providencial", *O Problema do Ser*, cap. 27), mas acrescenta um aporte pastoral próprio: **a conversão deliberada do dissabor em aflição é ato divino positivo de socorro**, não acidente nem castigo. O Anjo Maior **ordena** a aflição como técnica pedagógica quando o tutelado endurecido não responde aos meios suaves. Articula-se com a dor-auxílio de André Luiz em *Ação e Reação* (cap. 19): há sofrimentos que **previnem queda maior** — e a dor convertida do dissabor em aflição é exatamente isso, intervenção espiritual amorosa que toma o resgate do passado em mãos para evitar o desastre do futuro.
+A formulação é convergente com ESE cap. V e com Léon Denis ("A dor [...] é uma ajudante, uma auxiliar, e seu papel é providencial", *O Problema do Ser*, cap. 27), mas acrescenta um aporte pastoral próprio: **a conversão deliberada do dissabor em aflição é ato divino positivo de socorro**, não acidente nem castigo. O Anjo Maior **ordena** a aflição como técnica pedagógica quando o tutelado endurecido não responde aos meios suaves. Articula-se com a dor-auxílio de André Luiz em *Ação e Reação* (cap. 19): há sofrimentos que **previnem queda maior** — e a dor convertida do dissabor em aflição é exatamente isso, intervenção espiritual amorosa que toma o resgate do passado em mãos para evitar o desastre do futuro.
 
 ## Aplicação prática
 
@@ -127,7 +127,7 @@ Ver [[wiki/conceitos/potencias-da-alma]].
 - [[wiki/obras/o-problema-do-ser-e-do-destino]] — obra-fonte para o desenvolvimento de Denis
 - [[wiki/obras/acao-e-reacao]] — tipologia tríplice da dor (cap. 19)
 - [[wiki/obras/momentos-de-felicidade]] — formulação pastoral: a dor como "benfeitora anônima" (cap. 4)
-- [[wiki/obras/plenitude]] — sofrimento como "doença da alma" em diálogo Buda–Jesus–Kardec (1990, 14 caps.)
+- [[wiki/obras/plenitude]] — sofrimento como "doença da alma" em diálogo Buda–Jesus–Kardec (1991, 14 caps.)
 - [[wiki/obras/desperte-e-seja-feliz]] — tipologia funcional-pedagógica: dor-elevação, dor-conquista, dor-resgate (cap. 21)
 - [[wiki/conceitos/autocura]] — técnica de cura interior em 4 passos ([[wiki/obras/plenitude|Plenitude]] cap. IX)
 - [[wiki/conceitos/plenitude]] — estado-alvo: saúde integral pós-libertação do sofrimento
@@ -137,7 +137,7 @@ Ver [[wiki/conceitos/potencias-da-alma]].
 
 - Kardec, Allan. *O Livro dos Espíritos*, q. 258–259, 920, 998. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V — "Bem-aventurados os aflitos". Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII — "Código penal da vida futura". Trad. Manuel Quintão. FEB.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII — "Código penal da vida futura". Trad. Maria Leonor Loureiro. IPEAK.
 - Denis, Léon. *O Problema do Ser e do Destino*, caps. 26–27. Trad. Homero Dias de Carvalho. CELD, 2011.
 - XAVIER, Francisco Cândido (André Luiz). *Ação e Reação*, cap. 19. Rio de Janeiro: FEB, 1957.
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Momentos de Felicidade*, cap. 4 — "Benfeitora". Salvador: LEAL, 1990.

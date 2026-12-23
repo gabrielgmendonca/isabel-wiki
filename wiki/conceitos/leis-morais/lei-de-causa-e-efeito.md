@@ -31,11 +31,11 @@ A lei de causa e efeito não é fatalismo. O livre-arbítrio do Espírito é pre
 
 ### As leis de Deus são imutáveis
 
-As leis divinas, sendo perfeitas e eternas, regulam tanto o universo físico quanto o moral. A lei de causa e efeito é expressão dessa imutabilidade: nenhuma prece ou ritual substitui a necessidade de reformar-se interiormente (Gênese, cap. I, item 16; LE, q. 617).
+As leis divinas, sendo perfeitas e eternas, regulam tanto o universo físico quanto o moral. A lei de causa e efeito é expressão dessa imutabilidade: nenhuma prece ou ritual substitui a necessidade de reformar-se interiormente (LE, q. 615, 661).
 
 ### Formulações apostólicas convergentes
 
-A lei de causa e efeito tem **formulações apostólicas explícitas** no NT, que Kardec não deixou de aproveitar:
+A lei de causa e efeito tem **formulações apostólicas explícitas** no NT:
 
 - **"Tudo o que o homem semear, isso também ceifará. Porque o que semeia na sua carne, da carne ceifará a corrupção; mas o que semeia no Espírito, do Espírito ceifará a vida eterna"** (Gl 6:7–8) — formulação **paulina** mais limpa, articulada com a recusa da auto-justificação cerimonial (ver [[wiki/obras/epistola-aos-galatas|Epístola aos Gálatas]]). "**Deus não se deixa escarnecer**" (Gl 6:7) é declaração apostólica direta da imutabilidade da lei.
 - **"Sem acepção de pessoas, julga segundo a obra de cada um"** (1Pe 1:17) — fórmula **petrina** paralela, eco direto de At 10:34 (ver [[wiki/obras/primeira-epistola-de-pedro|Primeira Epístola de Pedro]]).
@@ -50,7 +50,7 @@ A compreensão da lei de causa e efeito é libertadora: transforma o sofrimento 
 
 ## Tratamentos sistemáticos posteriores
 
-[[wiki/obras/acao-e-reacao]] (André Luiz / Chico Xavier, FEB, 1957) é o tratado romanesco mais sistemático sobre a Lei de Causa e Efeito na literatura espírita complementar. Ambientado na Mansão Paz, instituição assistencial no Umbral, o livro desenvolve em 20 capítulos: a dinâmica do remorso e da memória nas zonas inferiores; o **regime de sanções** (deficiências congeniais que o próprio Espírito suplica para evitar recidiva); os **resgates coletivos** (cúmplices de delitos pretéritos reunidos em tragédia comum); e a **tipologia tríplice da dor** — dor-evolução, dor-expiação, dor-auxílio (cap. 19, ver [[wiki/conceitos/dor]]). A tese central permanece de Kardec: **o bem novo neutraliza o mal antigo** ("ondas sonoras de campos opostos resultam em silêncio", cap. 18) — não há fatalismo, há economia moral aberta à reforma.
+[[wiki/obras/acao-e-reacao]] (André Luiz / Chico Xavier, FEB, 1957) é um romance dedicado à Lei de Causa e Efeito. Ambientado na Mansão Paz, instituição assistencial no Umbral, o livro desenvolve em 20 capítulos: a dinâmica do remorso e da memória nas zonas inferiores; o **regime de sanções** (deficiências congeniais que o próprio Espírito suplica para evitar recidiva); os **resgates coletivos** (cúmplices de delitos pretéritos reunidos em tragédia comum); e a **tipologia tríplice da dor** — dor-evolução, dor-expiação, dor-auxílio (cap. 19, ver [[wiki/conceitos/dor]]). A tese central permanece de Kardec: **o bem novo neutraliza o mal antigo** (ondas sonoras de campos opostos resultam em silêncio, cap. 18) — não há fatalismo, há economia moral aberta à reforma.
 
 ## Divergências
 
@@ -75,6 +75,6 @@ A compreensão da lei de causa e efeito é libertadora: transforma o sofrimento 
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. I (Introdução); Parte 3, cap. I, q. 614–618; Parte 4, cap. II, q. 984–986. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *A Gênese*. Cap. I, itens 14–16. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). Gálatas 6:7–8; 1 Pedro 1:17; Romanos 14:12; Atos 10:34.

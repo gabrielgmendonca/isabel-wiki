@@ -42,7 +42,7 @@ A palestra se organiza em seis eixos:
 
 ### O lugar da Terra na escala dos mundos habitados
 
-O ponto de partida é a classificação dos mundos em cinco categorias (ESE cap. III, item 4): primitivos, de expiação e provas, de regeneração, felizes, e celestes ou divinos. A Terra ainda está no segundo estágio, onde a maioria dos habitantes "enfrenta dificuldades para acertar as contas com a lei divina e desenvolver a inteligência e a capacidade criativa básica". Compreender o "final dos tempos" sem essa cosmologia é impossível — porque o que termina não é o mundo, mas a categoria evolutiva.
+O ponto de partida é a classificação dos mundos em cinco categorias (ESE cap. III, item 4): primitivos, de expiação e provas, de regeneração, felizes, e celestes ou divinos. A Terra ainda está no segundo estágio, onde a maioria dos habitantes ainda tem dificuldade para acertar as contas com a lei divina e desenvolver a inteligência. Compreender o "final dos tempos" sem essa cosmologia é impossível — porque o que termina não é o mundo, mas a categoria evolutiva.
 
 ### O Sermão Profético — texto subutilizado
 
@@ -60,7 +60,7 @@ A diferença mais nítida entre a expectativa espírita e a leitura literal das 
 
 Kardec aborda o tema em profundidade nos capítulos 17 e 18 de [[wiki/obras/genese|*A Gênese*]]. O capítulo 18 trata especificamente dos **sinais dos tempos** — os grandes acontecimentos que sucederão para a regeneração da humanidade. A resposta dos Espíritos a Kardec é categórica: a Terra **não** será transformada por nenhum cataclismo que aniquile subitamente uma geração inteira; a geração atual desaparecerá gradativamente, como todas as outras, sucedida por novas gerações sem que a ordem natural das coisas seja alterada.
 
-A pandemia é citada como ilustração contemporânea desse padrão: "dominou o mundo sem destruir uma geração de forma súbita" — exatamente o tipo de transformação gradual descrita por Kardec.
+A pandemia é citada como ilustração contemporânea desse padrão: dominou o mundo sem aniquilar subitamente uma geração — exatamente o tipo de transformação gradual descrita por Kardec.
 
 ### "Estamos no final desse longo período"
 
@@ -68,7 +68,7 @@ A afirmação central da palestra é que **estamos, neste momento, no final do l
 
 ### A nova geração — Espíritos mais adiantados
 
-As novas gerações são compostas por Espíritos mais adiantados, alguns vindos de mundos muito mais evoluídos, que pedem como missão estar entre nós para auxiliar a transição. Crianças e jovens de hoje trariam uma "visão cósmica muito mais ampliada do que as gerações anteriores" — sinal concreto da renovação espiritual em andamento. A tese articula-se diretamente com [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos|emigrações e imigrações de Espíritos]] descritas em Gênese cap. XVIII, item 27.
+As novas gerações são compostas por Espíritos mais adiantados, alguns vindos de mundos muito mais evoluídos, que pedem como missão estar entre nós para auxiliar a transição. Crianças e jovens de hoje trariam uma "visão cósmica muito ampliada" — sinal concreto da renovação espiritual em andamento. A tese articula-se diretamente com [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos|emigrações e imigrações de Espíritos]] descritas em Gênese cap. XVIII, item 27.
 
 ## Conceitos tratados
 

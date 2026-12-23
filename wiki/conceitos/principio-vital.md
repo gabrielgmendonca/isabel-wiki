@@ -59,7 +59,7 @@ O conceito de princípio vital fundamenta a compreensão espírita da saúde e d
 - [[wiki/conceitos/principio-inteligente]] — elemento espiritual do universo; o lado inteligente, distinto do vital
 - [[wiki/conceitos/espirito]] — princípio inteligente individualizado, distinto do vital
 - [[wiki/conceitos/perispirito]] — envoltório semimaterial, também ligado ao fluido universal
-- [[wiki/conceitos/alma]] — Espírito encarnado, que reúne princípio vital e inteligente
+- [[wiki/conceitos/alma]] — Espírito encarnado; independe do princípio vital (LE, q. 136)
 - [[wiki/conceitos/morte]] — cessação do princípio vital
 - [[wiki/obras/livro-dos-espiritos]] — cap. IV da Parte 1
 - [[wiki/obras/genese]] — cap. X, itens 16–19; cap. XI, item 6

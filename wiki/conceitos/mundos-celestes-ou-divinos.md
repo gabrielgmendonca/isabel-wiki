@@ -16,11 +16,11 @@ Quinta e última categoria da escala canônica dos mundos habitados (ESE, cap. I
 
 ### Posição na escala dos mundos
 
-Os mundos celestes ou divinos ocupam o **5º degrau** — o mais elevado — da escala fixada em ESE, cap. III, item 4: *"mundos primitivos, destinados às primeiras encarnações da alma humana; mundos de expiação e provas, onde domina o mal; mundos de regeneração; mundos felizes, onde o bem sobrepuja o mal; mundos celestes ou divinos, habitações de Espíritos depurados, onde exclusivamente reina o bem."* A diferença em relação aos [[wiki/conceitos/mundos-felizes|mundos felizes]] é qualitativa: nos felizes, o bem **sobrepuja** o mal; nos celestes ou divinos, o mal **não existe**.
+Os mundos celestes ou divinos ocupam o **5º degrau** — o mais elevado — da escala fixada em ESE, cap. III, item 4: *"mundos primitivos, destinados às primeiras encarnações da alma humana; mundos de expiação e provas, onde domina o mal; mundos de regeneração [...]; mundos felizes, onde o bem sobrepuja o mal; mundos celestes ou divinos, habitações de Espíritos depurados, onde exclusivamente reina o bem."* A diferença em relação aos [[wiki/conceitos/mundos-felizes|mundos felizes]] é qualitativa: nos felizes, o bem **sobrepuja** o mal; nos celestes ou divinos, o mal **não existe**.
 
 ### Habitantes: Espíritos puros
 
-Do lado dos Espíritos, os mundos celestes ou divinos correspondem à **1ª ordem da [[wiki/conceitos/escala-espirita|escala espírita]]** — os "Espíritos puros" de LE q. 113: *"caracteres: nenhuma influência da matéria; superioridade intelectual e moral absoluta, em relação aos Espíritos das outras ordens."* A correspondência mundo ↔ ordem é apontada pela síntese de ESE, cap. III, item 4 ("habitações de Espíritos depurados") e por LE q. 113 (Espíritos puros como termo final da escala).
+Do lado dos Espíritos, os mundos celestes ou divinos correspondem à **1ª ordem da [[wiki/conceitos/escala-espirita|escala espírita]]** — os "Espíritos puros" de LE q. 112–113: *caracteres: "nenhuma influência da matéria; superioridade intelectual e moral absoluta, com relação aos Espíritos das outras ordens."* A correspondência mundo ↔ ordem é apontada pela síntese de ESE, cap. III, item 4 ("habitações de Espíritos depurados") e por LE q. 113 (Espíritos puros como termo final da escala).
 
 ### "Celestes" e "divinos" — duas faces da mesma forma canônica
 
@@ -38,7 +38,7 @@ Kardec se afasta tanto do céu como **lugar único e estático** quanto do céu 
 
 ## Desdobramentos
 
-A categoria dos mundos celestes ou divinos cumpre função doutrinária central: **fixa o télos da progressão** sem cair em dois erros simétricos — o panteísmo (que dissolve o Espírito individual em Deus) e o eternalismo do céu/inferno (que congela posição moral em destino imutável). O Espírito chega aos mundos divinos pelo trabalho próprio, mantém a individualidade, e continua exercendo função na economia universal — *"as transmissões fluídicas e magnéticas"* de que fala Léon Denis em *O Grande Enigma* (Parte IV, seção III), apoiando o desenvolvimento dos mundos inferiores.
+A categoria dos mundos celestes ou divinos cumpre função doutrinária central: **fixa o télos da progressão** sem cair em dois erros simétricos — o panteísmo (que dissolve o Espírito individual em Deus) e o eternalismo do céu/inferno (que congela posição moral em destino imutável). O Espírito chega aos mundos divinos pelo trabalho próprio, mantém a individualidade, e continua exercendo função na economia universal — as transmissões fluídicas e magnéticas de que fala Léon Denis em *O Grande Enigma* (Parte IV, seção III), apoiando o desenvolvimento dos mundos inferiores.
 
 ## Aplicação prática
 

@@ -51,8 +51,8 @@ Resposta evasiva à exortação de Voltaire para abdicar:
 
 Frederico ilustra um padrão recorrente em 1859 — Espíritos que carregam o orgulho da condição mundana após a morte. Comparar com:
 
-- **"Palestras familiares de além-túmulo"** (set/1859) — outra evocação anônima de "Espírito de soberano" que recusa colaborar: *"Credes que eu viria voluntariamente a esta casa de negociantes, que talvez um dos meus criados não quisesse habitar?"*
-- **"O Espírito de uma rainha"** (RE, set/1859) — *"Se ainda tivesse o poder que tinha na Terra, eu vos faria arrepender-se muito."*
+- **"Confissão de Voltaire"** (RE, set/1859), observação final — o "Espírito de um soberano", evocado por um correspondente na África, recusa-se a colaborar: *"Credes que eu viria voluntariamente a esta casa de negociantes, que talvez um dos meus criados não quisesse habitar?"*
+- **O Espírito de uma rainha**, no mesmo grupo (mesma observação) — *"Se ainda tivesse o poder que tinha na Terra, eu vos faria arrepender-se muito."*
 
 Kardec comenta: *"Não temos aqui um curioso estudo dos costumes espíritas?"* — o orgulho persiste como entrave no plano espiritual proporcionalmente à fixação que teve em vida.
 

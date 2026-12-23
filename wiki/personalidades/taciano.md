@@ -10,22 +10,20 @@ status: ativo
 
 ## Identificação
 
-Protagonista de *[[wiki/obras/ave-cristo]]* (Emmanuel / Chico Xavier, 1953). Patrício romano, filho biológico de [[wiki/personalidades/quinto-varro|Quinto Varro]] e de Cíntia, criado como filho adotivo de **Vetúrio Opílio** (padrasto e amante de Cíntia, mandante da morte de Varro). Vive em Lião (Gália Lugdunense) entre o reinado de Sétimo Severo e o de Décio. Casado com Helena (filha de Vetúrio), pai de Lucila e Blandina. Arquétipo da **conversão tardia** — atravessa toda a vida adulta como pagão devoto às divindades olímpicas, hostil ao Cristianismo nascente, e converte-se apenas no poste de martírio do Anfiteatro Flaviano em 250 d.C.
+Protagonista de *[[wiki/obras/ave-cristo]]* (Emmanuel / Chico Xavier, 1953). Patrício romano, filho de [[wiki/personalidades/quinto-varro|Quinto Varro]] e de Cíntia, criado por **Vetúrio Opílio**, padrasto e mandante do atentado contra Varro. Vive em Lião (Gália Lugdunense). Casado com Helena, filha de Vetúrio, e pai de Lucila e Blandina. Arquétipo da **conversão tardia**: devoto dos deuses olímpicos e hostil ao Cristianismo, só se declara cristão no Anfiteatro Flaviano, já sob Galieno.
 
 ## Papel
 
-A trajetória de Taciano cobre setenta anos e é o eixo dramático da obra:
-
-- **Juventude em Lião**. Cria-se ignorando a verdade sobre a morte do pai biológico. Casa-se com Helena por arranjo familiar, sem descobrir antes do casamento o adultério da esposa com o intendente Teódulo. Detesta os "galileus" — promove arruaças contra cristãos em Roma e festejos no Templo de Vesta.
-- **Encontro com Basílio e Lívia**. Numa travessia do Ródano com a filha pequena Blandina, conhece o velho afinador grego e a filha cantora — ambos cristãos. Sem saber, recebe deles o aceno de uma fraternidade real que jamais experimentara em casa. Lívia torna-se preceptora de Blandina; Basílio é-lhe pai espiritual de modo silencioso.
-- **Reencontro com o pai sob Maximino**. Em Lião, o presbítero [[wiki/personalidades/quinto-varro|Corvino]] — reencarnação do próprio Quinto Varro — aparece como humilde jardineiro e enfermeiro do palácio. Sem reconhecê-lo, Taciano sente afeto inexplicável. Quando [[wiki/personalidades/quinto-varro|Corvino]] é decapitado em praça pública, o velho gladiador Flávio Súbrio confessa a verdade: aquele homem era seu pai. Súbrio enforca-se. No leito da agonia, [[wiki/personalidades/quinto-varro|Corvino]] revela tudo, não condena Vetúrio, recomenda paciência. Taciano sai abalado mas ainda preso ao paganismo: *"não admito uma fé que anula o brio e o valor!"*
-- **Devastação familiar sob Décio e Valeriano**. Helena conspira para que Basílio e Lívia sejam denunciados; Basílio morre no cavalete junto de Lucano Vestino; Lívia, cegada por Clímene, foge. Anos depois, em viagem para tratar Blandina (que definha sem causa aparente), Taciano cruza por acaso com Lívia agonizando em Neápolis. Junto dela está **[[wiki/personalidades/quinto-varro|Quinto Celso]]**, menino órfão que ela adotara — terceira encarnação de Varro. Lívia morre. Taciano e Blandina trazem Celso para Lião como filho adotivo.
-- **Conversão no Anfiteatro Flaviano**. Em Roma, durante a perseguição, Celso é apanhado em casa de Ênio Pudens. Taciano voluntariamente acompanha o filho adotivo à prisão. No anfiteatro, vendo o testemunho coletivo dos cristãos, *"intimamente renovado, Taciano sorria"*. Amarrados ao mesmo poste, recitam juntos o Pai Nosso enquanto as chamas tomam o corpo de Celso. No instante do trespasse, identifica no espírito que se ergue do poste o próprio pai biológico — Quinto Varro — que finalmente o recebe nos braços, confirmando a missão paternal cumprida ao longo de três encarnações.
+- **Antes de renascer** (parte I, cap. 1). Desencarnado, vagueia por festins, circos e pelo Templo de Vesta; o Espírito de Varro anuncia-lhe que voltarão juntos à carne.
+- **Reencontro com o pai**. Já adulto em Lião, afeiçoa-se ao jardineiro que o assiste numa doença, o Irmão [[wiki/personalidades/quinto-varro|Corvino]], sem saber que é Quinto Varro, dado por morto. Ao descobri-lo cristão, manda soltar o cão de guarda, que mata o menino Silvano. No dia da execução de Corvino, Flávio Súbrio revela a verdade e enforca-se. Taciano ouve o pai moribundo, mas segue pagão: *"Não admito uma fé que anula o brio e o valor!"*
+- **Encontro com Basílio e Lívia**. Anos depois, passeando de barco com a filha Blandina, conhece o velho afinador, liberto e cristão, e a filha cantora. Lívia torna-se preceptora de Blandina.
+- **Ruína da família**. Helena conspira contra os dois; Basílio morre no cavalete e Lívia, cegada, foge. Em viagem a Baias, Taciano encontra Lívia agonizante em Neápolis, com o órfão **[[wiki/personalidades/quinto-varro|Quinto Celso]]**, nova encarnação de Varro, e o adota. Helena suicida-se. Mais tarde Taciano perde os bens, a visão e Blandina, que pede para morrer na fé cristã.
+- **Conversão**. Em Roma, a filha Lucila finge não o reconhecer, e o amante dela o denuncia com Celso como cristãos. No anfiteatro, *"intimamente renovado, Taciano sorria"*. Junto ao poste em que Celso é queimado, declara-se cristão e ora com ele o Pai Nosso. Morto pelas feras, reencontra no filho adotivo o próprio pai.
 
 ## Doutrina dramatizada
 
-- **Conversão tardia (paralelo do bom ladrão, ESE cap. XII)** — o Cristo aceita o coração no último instante, quando a vida testemunhal alheia se torna inegável.
-- **Paternidade espiritual atravessando reencarnações sucessivas** — Taciano não é resgatado por uma intervenção isolada; é cercado por décadas pelo mesmo espírito (Varro → [[wiki/personalidades/quinto-varro|Corvino]] → Celso) que insiste, espera, ama.
+- **Conversão tardia (paralelo do bom ladrão, Lc 23:43)** — o Cristo aceita o coração no último instante, quando a vida testemunhal alheia se torna inegável.
+- **Paternidade espiritual além de uma vida** — Taciano não é resgatado por uma intervenção isolada; é cercado por décadas pelo mesmo Espírito (Varro, chamado Corvino, e depois Celso), que insiste, espera, ama.
 - **Endurecimento do orgulho como prisão moral** — *"o teu coração, embora generoso, é uma pérola encarcerada numa caixa de bronze… O excesso de inteligência eclipsou-te a visão"* (Lívia agonizante a Taciano, cap. 5).
 
 ## Citações relevantes
@@ -36,7 +34,7 @@ A trajetória de Taciano cobre setenta anos e é o eixo dramático da obra:
 
 ## Páginas relacionadas
 
-- [[wiki/personalidades/quinto-varro]] — pai biológico que reencarna sucessivamente para resgatá-lo
+- [[wiki/personalidades/quinto-varro]] — pai que volta à carne para resgatá-lo
 - [[wiki/personalidades/clodio]] — mentor que autoriza a missão
 - [[wiki/obras/ave-cristo]] — obra-fonte
 - [[wiki/conceitos/reencarnacao]] · [[wiki/conceitos/livre-arbitrio]]

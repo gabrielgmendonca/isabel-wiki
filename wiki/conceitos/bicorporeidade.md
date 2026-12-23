@@ -20,7 +20,7 @@ O tema é tratado sistematicamente em [[wiki/obras/livro-dos-mediuns]], **2ª pa
 
 ### Mecanismo
 
-O Espírito do encarnado tem mobilidade quando o corpo dorme ou está em estado análogo (catalepsia, sonambulismo, êxtase místico). A ligação ao corpo é mantida por um **"cordão umbilical fluídico"** — vínculo perispiritual que permite o retorno (RE, mai/1859, "Ligação entre Espírito e corpo"). Em casos limites, o perispírito do encarnado pode adensar-se a ponto de tornar-se **visível e mesmo tangível** em lugar diferente — produzindo aparição reconhecível pelos parentes ou conhecidos.
+O Espírito do encarnado tem mobilidade quando o corpo dorme ou está em estado análogo (catalepsia, sonambulismo, êxtase místico). A ligação ao corpo é mantida por um **laço fluídico**, que um médium vidente, em relato recolhido por Kardec, descreve como rastro luminoso, "uma espécie de cordão umbilical que une as duas partes momentaneamente separadas do ser vivo" (RE, mai/1859). Em casos limites, o perispírito do encarnado pode adensar-se a ponto de tornar-se **visível e mesmo tangível** em lugar diferente — produzindo aparição reconhecível pelos parentes ou conhecidos.
 
 ### Tipologia
 
@@ -28,14 +28,13 @@ Dois subtipos principais:
 
 1. **Bicorporeidade visual ou tangível** — o Espírito do encarnado aparece em forma humana reconhecível (com vestes, traços, voz) em local distante. Caso paradigmático: [[wiki/personalidades/maria-dagreda|Maria de Jesus de Ágreda]] evangelizando os índios do Novo México entre 1622 e 1630, sem deixar fisicamente o convento de Castela (RE, nov/1860).
 
-2. **Bicorporeidade intelectual** — o Espírito do encarnado é evocado em sessão (como se evoca um desencarnado) e responde com plena consciência de si, enquanto o corpo dorme em outro lugar. Casos paradigmáticos do volume de 1860: [[wiki/personalidades/conde-de-r-c|Conde de R… C…]] (jan/1860) e [[wiki/personalidades/doutor-vignal|Dr. Vignal]] (fev/1860).
+2. **Bicorporeidade intelectual** — o Espírito do encarnado é evocado em sessão (como se evoca um desencarnado) e responde com plena consciência de si, enquanto o corpo dorme em outro lugar. Casos paradigmáticos do volume de 1860: [[wiki/personalidades/conde-de-r-c|Conde de R… C…]] (jan/1860) e [[wiki/personalidades/doutor-vignal|Dr. Vignal]] (mar/1860).
 
 ### Casos de referência na *Revista Espírita*
 
 | Caso | Fonte | Tipo |
 |------|-------|------|
 | Aparições espontâneas em sonho ao parente vivo | RE/1858 (vários) | Visual espontânea |
-| Sr. Lecomte em Brix recebe aparição tangível de antigo camarada vivo | RE jan/1860 ("Variedades — Aparição tangível") | Visual + tangível |
 | Conde de R… C… evocado em sessão da SPEE | RE jan/1860 ("Espírito de um lado, corpo do outro") | Intelectual em sessão |
 | Dr. Vignal evocado em sessão da SPEE | RE mar/1860 ("Estudo sobre o Espírito das pessoas vivas") | Intelectual em sessão |
 | Maria de Ágreda evangelizando o Novo México | RE nov/1860 ("Maria d'Agreda — Fenômeno de bicorporeidade") | Visual + tangível + ação prolongada |
@@ -65,7 +64,7 @@ Kardec lê a bicorporeidade como **convergência empírica entre fenomenologia e
 
 ### Frequência
 
-Kardec considera a bicorporeidade fenômeno **raro mas real**. A bicorporeidade visual/tangível é mais rara que a intelectual. Os casos da hagiografia católica são exemplos extremos de uma faculdade que, em escala menor, ocorre em todos os encarnados durante o sono (sob a forma de sonhos lembráveis, intuições, premonições — ver [[wiki/conceitos/desligamento-do-espirito]]).
+A bicorporeidade é o grau extremo de um fenômeno comum. Os casos da hagiografia católica são exemplos extremos de uma faculdade que, em escala menor, ocorre em todos os encarnados durante o sono (sob a forma de sonhos lembráveis, intuições, premonições — ver [[wiki/conceitos/desligamento-do-espirito]]).
 
 ## Aplicação prática
 
@@ -94,5 +93,5 @@ Nenhuma. Conceito de Kardec consolidado em LM cap. VII; sem tensão com Pentateu
 ## Fontes
 
 - KARDEC, Allan. *O Livro dos Médiuns*, 2ª parte, cap. VII (Da bicorporeidade e da transfiguração). Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *Revista Espírita*, jan/1860 ("Espírito de um lado, corpo do outro" + "Aparição tangível"); fev/1860 e mar/1860 ("Estudo sobre o Espírito das pessoas vivas — Dr. Vignal"); nov/1860 ("Maria d'Agreda"). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
+- KARDEC, Allan. *Revista Espírita*, jan/1860 ("Espírito de um lado, corpo do outro" + "Aparição tangível"); mar/1860 ("Estudo sobre o Espírito das pessoas vivas [...] Dr. Vignal"); nov/1860 ("Maria d'Agreda"). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
 - KARDEC, Allan. *Revista Espírita*, dez/1858 ("Fenômeno de bicorporeidade"); mai/1859 ("Ligação entre Espírito e corpo").

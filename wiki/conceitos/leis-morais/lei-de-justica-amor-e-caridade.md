@@ -11,7 +11,7 @@ status: ativo
 
 ## Definição
 
-Décima-primeira lei moral (e **coroação das dez leis**), tratada na Parte 3, Cap. XI (q. 873–892).
+Décima e última das leis morais (e **coroação das dez leis**: "a mais importante", que "resume todas as outras", LE, q. 648), tratada na Parte 3, Cap. XI (q. 873–892).
 
 ## Justiça
 
@@ -43,10 +43,10 @@ O amor e a caridade são o **complemento** da lei de justiça: amar o próximo �
 
 Os caps. XI a XV do ESE desenvolvem extensamente a lei de amor e caridade sob a luz dos ensinamentos evangélicos:
 
-- **Cap. XI — "Amar o próximo como a si mesmo"**: apresenta o mandamento como regra de conduta universal e analisa a parábola do bom samaritano (ESE, cap. XI).
+- **Cap. XI — "Amar o próximo como a si mesmo"**: apresenta o mandamento como regra de conduta universal e transcreve a parábola do credor incompassivo (ESE, cap. XI, itens 1–4).
 - **Cap. XII — "Amai os vossos inimigos"**: discute o perdão das ofensas, o amor aos inimigos e a indulgência como expressão superior da caridade (ESE, cap. XII).
-- **Cap. XIII — "Que a vossa mão esquerda não saiba o que dê a vossa mão direita"**: trata da caridade sem ostentação — a verdadeira beneficência é discreta e desinteressada (ESE, cap. XIII).
-- **Cap. XV — "Fora da caridade não há salvação"**: Kardec esclarece que salvação não é questão de crença ou culto, mas de prática da lei de amor — "fora da caridade não há salvação" é a divisa do Espiritismo (ESE, cap. XV).
+- **Cap. XIII — "Não saiba a vossa mão esquerda o que dê a vossa mão direita"**: trata da caridade sem ostentação — a verdadeira beneficência é discreta e desinteressada (ESE, cap. XIII).
+- **Cap. XV — "Fora da caridade não há salvação"**: comenta a parábola do bom samaritano (itens 2–3); Kardec esclarece que salvação não é questão de crença ou culto, mas de prática da lei de amor — "fora da caridade não há salvação" é a divisa do Espiritismo (ESE, cap. XV).
 
 Ver [[wiki/conceitos/caridade]] · [[wiki/obras/evangelho-segundo-o-espiritismo]].
 
@@ -60,8 +60,8 @@ A passagem é gêmea do hino de 1 Co 13 e da síntese de Jesus em Mt 22:37–40 
 
 A fórmula paulina ilumina dois pontos do Pentateuco:
 
-1. **Caridade sintetiza**, não substitui, o decálogo moral — Paulo lista os mandamentos e mostra que todos se resumem no amor ao próximo. Espelhando LE q. 886, comentário: "amar o próximo é fazer-lhe todo o bem que nos seria possível e que desejaríamos nos fosse feito".
-2. **"O amor não faz mal ao próximo"** (Rm 13:10) — critério negativo paralelo à [[wiki/conceitos/leis-morais/lei-de-igualdade|regra de ouro]]: onde há amor efetivo, não há dano; onde há dano, não há amor, por mais que se invoque a palavra. Este critério operacional é retomado em ESE cap. XV, item 10: "Ama o teu próximo como a ti mesmo, faze aos outros o que quiseras que te fizessem a ti; sintetiza todos os deveres do homem para com o seu semelhante".
+1. **Caridade sintetiza**, não substitui, o decálogo moral — Paulo lista os mandamentos e mostra que todos se resumem no amor ao próximo. Espelhando LE q. 886, comentário: "amar o próximo é fazer-lhe todo o bem que nos seja possível e que desejaríamos nos fosse feito".
+2. **"O amor não faz mal ao próximo"** (Rm 13:10) — critério negativo paralelo à [[wiki/conceitos/leis-morais/lei-de-igualdade|regra de ouro]]: onde há amor efetivo, não há dano; onde há dano, não há amor, por mais que se invoque a palavra. Este critério operacional é retomado em ESE cap. XI, item 4: "Amar o próximo como a si mesmo: fazer pelos outros o que quereríamos que os outros fizessem por nós".
 
 Paulo retoma o mesmo tema na ética prática de Rm 12:9–21 ("O amor seja não fingido [...] abençoai aos que vos perseguem [...] não vos vingueis a vós mesmos [...] não te deixes vencer do mal, mas vence o mal com o bem"), paralelo direto de ESE cap. XII ("Amai os vossos inimigos"). Ver [[wiki/obras/epistola-aos-romanos]].
 
@@ -89,7 +89,7 @@ Tiago articula três teses que fundem perfeitamente esta lei moral de Kardec:
 2. **"Lei perfeita da liberdade"** (1:25) ou **"lei da liberdade"** (2:12) — nome dado à mesma lei moral enquanto **vivida por dentro**, não imposta por fora. A antítese exata do legalismo: a Lei real **liberta** quem a cumpre porque elimina a fragmentação interior entre dever e querer (cf. ESE cap. XVII; LE q. 825–872 — [[wiki/conceitos/leis-morais/lei-de-liberdade]]).
 3. **"A misericórdia triunfa do juízo"** (2:13) — critério recíproco do juízo, eco direto da [[wiki/conceitos/bem-aventuranca-dos-misericordiosos|bem-aventurança dos misericordiosos]] (Mt 5:7) e da [[wiki/conceitos/parabola-do-credor-incompassivo|parábola do credor incompassivo]] (Mt 18:23–35). Quem mediu com indulgência será medido com indulgência; é [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] aplicada à esfera moral do juízo.
 
-A formulação de Tiago **fecha o anel** entre as três leis de Kardec que mais se entrelaçam: Lei de Justiça, Amor e Caridade (LE q. 873–892), Lei de Liberdade (LE q. 825–872) e Lei de Igualdade (LE q. 803–824) — esta última especialmente solicitada por Tg 2:1–9 ("não fazer acepção de pessoas").
+A formulação de Tiago **fecha o anel** entre as três leis de Kardec que mais se entrelaçam: Lei de Justiça, Amor e Caridade (LE q. 873–892), Lei de Liberdade (LE q. 825–872) e Lei de Igualdade (LE q. 803–824) — esta última especialmente solicitada por Tg 2:1–9 (não "fazer acepção de pessoas").
 
 Ver [[wiki/obras/epistola-de-tiago]] para análise integrada.
 

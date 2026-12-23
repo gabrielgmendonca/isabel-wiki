@@ -12,23 +12,23 @@ status: ativo
 
 Maomé (Mohammed em transliteração mais próxima do árabe) — **profeta árabe fundador do Islamismo**, nascido em Meca a **27 de agosto de 570** da era cristã (no ano dito do elefante) e falecido em Medina a **8 de junho de 632**, com 62 anos. Pertencia à tribo dos coraicitas (uma das mais importantes da Arábia, dominante em Meca), descendente em linha reta de Ismael, filho de Abraão e de Agar. Seus últimos antepassados — Cossayy, Abd-Menab, Hachim e Abd-el-Moutalib (avô) — foram chefes considerados na cidade de Meca.
 
-Órfão precoce: o pai Abd-Allah morreu dois meses antes de seu nascimento; a mãe Amina morreu quando ele tinha 6 anos; o avô Abd-el-Moutalib, dois anos depois. Foi criado pelos tios, pastoreando rebanhos até os 20 anos. Aos 25, casou-se com a prima **Khadidja** (viúva rica, 15 anos mais velha), união feliz que durou 24 anos até a morte dela em 619. Aos 40 anos (610), recebeu a primeira visão no Monte Hira. Em **622** fugiu de Meca para Yathrib (depois renomeada Medina) — episódio da **Hégira**, marco do calendário muçulmano. Após 10 anos de período guerreiro, retornou triunfante a Meca e morreu pouco depois.
+Órfão precoce: o pai Abd-Allah morreu dois meses antes de seu nascimento; a mãe Amina morreu quando ele tinha 6 anos; o avô Abd-el-Moutalib, dois anos depois. Foi criado pelos tios, pastoreando rebanhos até os 20 anos. Aos 25, casou-se com **Khadidja** (viúva rica, 15 anos mais velha), união feliz que durou 24 anos até a morte dela em 619. Aos 40 anos (610), recebeu a primeira visão no Monte Hira. Em **622** fugiu de Meca para Yathrib (depois renomeada Medina) — episódio da **Hégira**, marco do calendário muçulmano. Após 10 anos de período guerreiro, retornou triunfante a Meca e morreu pouco depois.
 
 ## Papel — avaliação espírita por Allan Kardec
 
-Kardec dedica **dois artigos extensos** na *Revista Espírita 1866* (RE ago/1866 + RE nov/1866) a um estudo monográfico de Maomé e do Islamismo — único caso na *Revista* de tratamento sistematizado de uma religião não-cristã. Baseia-se nos trabalhos orientalistas modernos de **Barthélemy Saint-Hilaire** (*Mahomet et le Coran*, 1865, livraria Didier), Caussin de Perceval, Dr. W. Muir (Inglaterra), G. Weil e Sprenger (Alemanha).
+Kardec dedica **dois artigos extensos** na *Revista Espírita 1866* (RE ago/1866 + RE nov/1866) a um estudo monográfico de Maomé e do Islamismo — raro caso na *Revista* de tratamento sistematizado de uma religião não-cristã. Baseia-se nos trabalhos orientalistas modernos de **Barthélemy Saint-Hilaire** (*Mahomet et le Coran*, livraria Didier), Caussin de Perceval, Dr. W. Muir (Inglaterra), G. Weil e Sprenger (Alemanha).
 
-**Tese editorial central de Kardec:** *"De todas as religiões, o Islamismo é a que, à primeira vista, parece encerrar maiores obstáculos a essa aproximação. [...] este assunto não poderia ser indiferente aos espíritas"* (RE ago/1866). O Islamismo é tratado como **derivação cristã legítima** que cumpriu papel providencial regenerando um povo bárbaro pelo culto da unidade de Deus.
+**Tese editorial central de Kardec:** *"De todas as religiões, o Islamismo é a que, à primeira vista, parece encerrar maiores obstáculos a essa aproximação. [...] este assunto não poderia ser indiferente aos espíritas"* (RE ago/1866). 
 
-### Maomé como médium autêntico — diagnóstico espírita
+### Os fenômenos de Maomé — leitura de Kardec
 
 Kardec descarta sistematicamente as duas interpretações dominantes na crítica de seu tempo:
 
 1. **Hipótese da impostura calculada** — incompatível com a vida pessoal irreprochável de Maomé até os 50 anos, com a alcunha *El-Amin* (*"o homem seguro, o homem fiel"*) que lhe foi dada pelos próprios coraicitas, e com a resistência inicial do próprio Maomé à missão profética (durante o período de **fitreh**, hesitação que durou meses).
 
-2. **Hipótese da epilepsia** — atribuída por *"escritores modernos, sem outras provas além de sua opinião pessoal"* (RE ago/1866). Kardec rejeita: os fenômenos descritos (*"o suor corria-lhe da fronte; os olhos tornavam-se vermelhos de sangue; ele soltava gemidos e a crise terminava, o mais das vezes, por uma síncope"*) são típicos de **estado extático, cataléptico ou sonambúlico espontâneo**, com produção de comunicações mediúnicas em estado de inconsciência, exatamente como o Espiritismo descreve.
+2. **Hipótese da epilepsia** — atribuída por *"escritores modernos atribuíram, sem outras provas além de sua opinião pessoal"* (RE ago/1866). Kardec rejeita: os fenômenos descritos (*"o suor corria-lhe da fronte; os olhos tornavam-se vermelhos de sangue; ele soltava gemidos e a crise terminava, o mais das vezes, por uma síncope"*) *"poderiam antes ser o efeito de um estado extático, cataléptico ou sonambúlico espontâneo"* (RE ago/1866).
 
-A leitura espírita: Maomé foi **médium auditivo, vidente e extático autêntico**. Suas inspirações eram **involuntárias e instantâneas** (*"a inspiração era irregular e instantânea, e ele não podia prever o momento em que seria tomado"*). O *Alcorão* não é obra escrita conscientemente, mas o **registro feito por seus amigos das palavras que ele pronunciava quando estava inspirado** — fragmentos depois compilados em 114 suratas pelos cuidados de Abu-Becr e Omar.
+Kardec não usa a palavra "médium" para ele, mas descreve fenômenos do gênero: visões, audições e crises extáticas. Suas inspirações eram **involuntárias e instantâneas** (*"a inspiração era irregular e instantânea, e ele não podia prever o momento em que seria tomado"*). O *Alcorão* não é obra escrita conscientemente, mas o **registro feito por seus amigos das palavras que ele pronunciava quando estava inspirado** — fragmentos depois compilados em 114 suratas pelos cuidados de Abu-Becr e Omar.
 
 ### Erro pessoal — a poligamia pós-Khadidja
 

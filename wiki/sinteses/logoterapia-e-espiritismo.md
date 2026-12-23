@@ -35,7 +35,7 @@ status: rascunho
 
 ## Pergunta motivadora
 
-Viktor Frankl (Viena, 1905–1997), neurologista e psiquiatra, sobreviveu a quatro campos de concentração nazistas — Theresienstadt, Auschwitz e dois subcampos de Dachau (Kaufering e Türkheim), onde perdeu a esposa, os pais e o irmão. Da experiência-limite extraiu a tese que fundou a **logoterapia**, a chamada "terceira escola vienense de psicoterapia" (após a psicanálise de Freud e a psicologia individual de Adler): o que move o ser humano em primeiro lugar não é a **vontade de prazer** (Freud) nem a **vontade de poder** (Adler), mas a **vontade de sentido** — *Wille zum Sinn*. E, sobretudo: um sentido a cumprir permite ao ser suportar quase qualquer sofrimento; a sua ausência — o **vazio existencial** — adoece.
+Viktor Frankl (Viena, 1905–1997), neurologista e psiquiatra, sobreviveu a quatro campos de concentração nazistas — Theresienstadt, Auschwitz e dois subcampos de Dachau (Kaufering e Türkheim); a esposa, os pais e o irmão morreram no Holocausto. A experiência-limite pôs à prova a tese que ele já elaborava desde antes da guerra, a da **logoterapia**, a chamada "terceira escola vienense de psicoterapia" (após a psicanálise de Freud e a psicologia individual de Adler): o que move o ser humano em primeiro lugar não é a **vontade de prazer** (Freud) nem a **vontade de poder** (Adler), mas a **vontade de sentido** — *Wille zum Sinn*. E, sobretudo: um sentido a cumprir permite ao ser suportar quase qualquer sofrimento; a sua ausência — o **vazio existencial** — adoece.
 
 A observação nasceu fora da Doutrina, na clínica e no cativeiro, sem pressuposto religioso. Ainda assim, ela reencontra, por via experimental, algo que o Espiritismo afirma desde 1857: que a vida terrena tem um **objetivo** (LE, q. 132), que o sofrimento bem suportado é **pedagógico** (ESE, cap. V), e que o desgosto de viver nasce da **falta de fé e de fim útil** (LE, q. 943). Três perguntas organizam esta síntese:
 
@@ -55,7 +55,7 @@ Para o leitor que chega sem contexto (síntese das noções de Frankl, para dar 
 - **Vontade de sentido** (*Wille zum Sinn*) — a motivação humana primária é encontrar um significado a realizar. A frustração dessa busca é a **frustração existencial**; quando cronifica, produz o **vazio existencial** (*existentielles Vakuum*) e a **neurose noogênica** — o adoecimento que nasce não de um conflito pulsional (como na neurose freudiana), mas da **perda de sentido**.
 - **Três caminhos para o sentido** — valores **criativos** (o que se faz, a obra, a ação), valores **vivenciais** ou experienciais (o que se vive: o amor, a beleza, o encontro) e valores **de atitude** (a postura que se assume diante do sofrimento inevitável).
 - **A dimensão noética** (do grego *noûs*, "espírito") — Frankl postula, acima do psíquico e do somático, uma **dimensão espiritual** (noológica) específica do humano, sede da liberdade e da consciência. É metodológica, não confessional: Frankl a mantém aberta, sem professar uma metafísica da alma.
-- **A última das liberdades** — a formulação mais célebre, forjada nos campos: mesmo despojado de tudo, resta ao ser humano *"a liberdade de escolher a atitude"* diante das circunstâncias. É o núcleo de *Em Busca de Sentido* (alemão, 1946; subtítulo *Ein Psychologe erlebt das Konzentrationslager*).
+- **A última das liberdades** — a formulação mais célebre, forjada nos campos: mesmo despojado de tudo, resta ao ser humano a liberdade de escolher a atitude diante das circunstâncias. É o núcleo de *Em Busca de Sentido* (alemão, 1946; subtítulo *Ein Psychologe erlebt das Konzentrationslager*).
 
 ### A ancoragem primeira: Jesus e o Pentateuco
 
@@ -67,7 +67,7 @@ Onde Frankl vê uma "vontade de sentido" inata, o Espiritismo já havia descrito
 
 > "Deus lhes impõe a encarnação com o fim de fazê-los chegar à perfeição. Para uns, é expiação; para outros, missão. Mas, para alcançarem essa perfeição, têm que sofrer todas as vicissitudes da existência corporal." (LE, q. 132)
 
-A "vontade de sentido" é, em vocabulário espírita, a face psicológica desse impulso ontológico: o Espírito quer progredir porque foi criado para progredir (LE, q. 132; q. 779 — *"o homem se desenvolve por si mesmo, naturalmente"*). O programa operacional dessa busca já fora dado por Kardec sob a máxima socrática — a mesma que a logoterapia reencena em seu **diálogo socrático**:
+A "vontade de sentido" é, em vocabulário espírita, a face psicológica desse impulso ontológico: o Espírito quer progredir porque foi criado para progredir (LE, q. 132; q. 779 — *"O homem se desenvolve por si mesmo, naturalmente"*). O programa operacional dessa busca já fora dado por Kardec sob a máxima socrática — a mesma que a logoterapia reencena em seu **diálogo socrático**:
 
 > "Um sábio da antiguidade vo-lo disse: Conhece-te a ti mesmo. […] O conhecimento de si mesmo é, portanto, a chave do progresso individual." (LE, q. 919)
 
@@ -83,7 +83,7 @@ A imagem que Lacordaire desenvolve no mesmo item — o militar que se alegra por
 
 > "Os sofrimentos que decorrem do pecado são-lhe uma advertência de que procedeu mal. Dão-lhe experiência, fazem-lhe sentir a diferença existente entre o bem e o mal e a necessidade de se melhorar." (ESE, cap. V, item 5)
 
-Onde a logoterapia diz "encontre um sentido para a sua dor e você a suportará", o Espiritismo diz mais: o sofrimento **já tem** um sentido — pedagógico e reparador — na economia das vidas sucessivas. Ver [[wiki/aprofundamentos/sofrimento-em-joanna-de-angelis]] e [[wiki/conceitos/provas-e-expiacoes]].
+Onde a logoterapia propõe encontrar um sentido para a dor a fim de suportá-la, o Espiritismo diz mais: o sofrimento **já tem** um sentido — pedagógico e reparador — na economia das vidas sucessivas. Ver [[wiki/aprofundamentos/sofrimento-em-joanna-de-angelis]] e [[wiki/conceitos/provas-e-expiacoes]].
 
 #### A liberdade de atitude
 
@@ -99,11 +99,11 @@ O **vazio existencial** de Frankl reencontra, um século depois, o *desgosto da 
 
 > "De onde nasce o desgosto da vida, que, sem motivos plausíveis, se apodera de certos indivíduos? — Efeito da ociosidade, da falta de fé e, não raro, da saciedade. Para aquele que usa de suas faculdades com fim útil […] a vida se escoa mais rapidamente." (LE, q. 943)
 
-Ociosidade, falta de fé e saciedade são o **diagnóstico kardecista** das raízes do vazio — ausência de tarefa, ausência de horizonte e o tédio do prazer que se esgota. Convém não forçar a costura: **Frankl aponta outra etiologia**. Na leitura que Joanna faz dele (ver adiante, *Amor, Imbatível Amor* cap. 22), o vazio nasce da perda dos instintos básicos que davam segurança e do desaparecimento das tradições que serviam de paradigma. A convergência, portanto, **não está na causa, mas no quadro e na terapêutica**: sem tarefa, sem horizonte e saciado, o ser adoece — e o remédio, nos dois, é a reconquista de um fim útil. E o desfecho extremo do vazio não tratado — o suicídio — recebe de Kardec a resposta doutrinária: *"O suicídio voluntário é uma transgressão da lei divina"* (LE, q. 944), porque a vida é dom a ser usado, não dispensado. O conceito já tem tratamento próprio na wiki: ver [[wiki/conceitos/vazio-existencial]] e [[wiki/conceitos/suicidio]].
+Ociosidade, falta de fé e saciedade são o **diagnóstico do LE** das raízes do vazio — ausência de tarefa, ausência de horizonte e o tédio do prazer que se esgota. Convém não forçar a costura: **Frankl aponta outra etiologia**. Na leitura que Joanna faz dele (ver adiante, *Amor, Imbatível Amor* cap. 22), o vazio nasce da perda dos instintos básicos que davam segurança e do desaparecimento das tradições que serviam de paradigma. A convergência, portanto, **não está na causa, mas no quadro e na terapêutica**: sem tarefa, sem horizonte e saciado, o ser adoece — e o remédio, nos dois, é a reconquista de um fim útil. E o desfecho extremo do vazio não tratado — o suicídio — recebe de Kardec a resposta doutrinária: *"O suicídio voluntário é uma transgressão da lei divina"* (LE, q. 944), porque a vida é dom a ser usado, não dispensado. O conceito já tem tratamento próprio na wiki: ver [[wiki/conceitos/vazio-existencial]] e [[wiki/conceitos/suicidio]].
 
 ### A recepção em Joanna de Ângelis
 
-A logoterapia não precisa ser trazida à Doutrina de fora: [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] já a integrou, ao longo da Série Psicológica psicografada por [[wiki/personalidades/divaldo-franco|Divaldo Franco]] (1989–2011). Frankl comparece nominalmente em pelo menos cinco volumes, sempre **promovido a interlocutor positivo** e sempre **subordinado à cristologia kardecista**.
+A logoterapia não precisa ser trazida à Doutrina de fora: [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] já a integrou, ao longo da Série Psicológica psicografada por [[wiki/personalidades/divaldo-franco|Divaldo Franco]] (1989–2011). Frankl comparece nominalmente em pelo menos cinco volumes, sempre **promovido a interlocutor positivo** e sempre **subordinado à cristologia de Kardec**.
 
 **A progressão Freud → Adler → Frankl.** Joanna reproduz, aprovando-a, a superação metodológica que a própria logoterapia propõe:
 
@@ -113,13 +113,13 @@ A logoterapia não precisa ser trazida à Doutrina de fora: [[wiki/personalidade
 
 > "A psicologia profunda de hoje desvela este lado escuro da criatura […] qual a contribuição proposta por Viktor Frankl, na sua constatação noética, palavra derivada do termo grego *nous* ou espírito." (*Momentos de Saúde e Consciência*)
 
-O contexto é explícito: a frase vem logo após *"O Reino dos Céus está dentro de vós"* (Lc 17:21) e desemboca em LE, q. 779 — Joanna faz a *dimensão noética* de Frankl encontrar-se com o Reino de Jesus e com o Espírito de Kardec num mesmo movimento. **Cautela editorial:** trata-se de uma *leitura convergente*, não de identidade. Frankl manteve a dimensão noética metodologicamente aberta, sem professar a substancialidade da alma; a Doutrina, essa, afirma o Espírito imortal (LE, q. 132). A convergência é real, mas Joanna vai além do que Frankl assinaria.
+O contexto é explícito: a frase vem logo após *"O Reino dos Céus está dentro de vós"* (Lc 17:21) e desemboca em LE, q. 779 — Joanna faz a *dimensão noética* de Frankl encontrar-se com o Reino de Jesus e com o Espírito de Kardec num mesmo movimento. **Cautela editorial:** trata-se de uma *leitura convergente*, não de identidade. Frankl manteve a dimensão noética metodologicamente aberta, sem professar a substancialidade da alma; a Doutrina, essa, afirma o Espírito imortal (LE, q. 83). A convergência é real, mas Joanna vai além do que Frankl assinaria.
 
 **O vazio existencial em detalhe.** *Amor, Imbatível Amor* dedica o cap. 22 ao tema, seguindo Frankl:
 
 > "Ocorrem, segundo Viktor Frankl, em seus estudos e aplicações logoterápicos, dois fenômenos que respondem pelo vazio existencial: a perda de alguns instintos animais, básicos, que lhe davam segurança, e o desaparecimento das tradições que se diluem, e antes eram-lhe paradigmas de equilíbrio." (*Amor, Imbatível Amor*, cap. 22)
 
-E o diagnóstico do "tem tudo e não é feliz": *"esse tudo não preenche o vazio, faltando o sentido da vida, seu significado, sua razão de ser"* — a que Joanna prescreve a *"psicoterapia unida à logoterapia […] propondo um sentido natural à existência, objetivos duradouros"* (cap. 22).
+E o diagnóstico do tem tudo e não é feliz: *"esse tudo não preenche o vazio, faltando o sentido da vida, seu significado, sua razão de ser"* — a que Joanna prescreve a *"psicoterapia unida à logoterapia […] propondo um sentido natural à existência, objetivos duradouros"* (cap. 22).
 
 **A cena dos campos.** No cap. 10 da mesma obra, Joanna cita diretamente o Frankl de *Em Busca de Sentido* — a pergunta que estrutura a logoterapia:
 
@@ -137,7 +137,7 @@ No mesmo volume, a **gratidão** é apresentada como *"também logoterapêutica,
 
 **A reivindicação de prioridade.** Por fim, Joanna situa a logoterapia numa genealogia em que a Psicologia Espírita chega antes:
 
-> "Muito antes da valiosa contribuição dos psiquiatras e psicólogos humanistas e transpessoais, quais Kübler-Ross, Grof, Raymond Moody Júnior, Maslow, Tart, Viktor Frankl […], a Psicologia Espírita demonstrou que, sem uma visão espiritual da existência física, a própria vida permaneceria sem sentido ou significado." (*Autodescobrimento*)
+> "[M]uito antes da valiosa contribuição dos psiquiatras e psicólogos humanistas e transpessoais, quais Kübler-Ross, Grof, Raymond Moody Júnior, Maslow, Tart, Viktor Frankl […], a Psicologia Espírita demonstrou que, sem uma visão espiritual da existência física, a própria vida permaneceria sem sentido ou significado." (*Autodescobrimento*)
 
 ### Convergências
 
@@ -147,7 +147,7 @@ No mesmo volume, a **gratidão** é apresentada como *"também logoterapêutica,
 | Valores de atitude / sofrimento com sentido | "Poucos sofrem bem" (ESE, cap. V, 18); prova como pedagogia (item 5) | O Espiritismo dá ao sofrimento um sentido *objetivo* (reparador/educativo), não só um sentido a ser *atribuído* |
 | A última das liberdades (escolher a atitude) | Livre-arbítrio (LE, q. 843); coragem "nas tenazes de uma pena moral" (ESE, cap. V, 18) | A liberdade de pensar sobrevive a todo cativeiro |
 | Dimensão noética / noológica (*noûs*) | Espírito (LE, q. 132) | Joanna lê *nous* = espírito; convergência real, mas Frankl manteve o ponto em aberto |
-| Vazio existencial / neurose noogênica | Tédio ou desgosto da vida (LE, q. 943–944) | Convergência no **quadro**, não na etiologia: as três raízes ("ociosidade, falta de fé e saciedade") são o diagnóstico de Kardec; Frankl aponta perda dos instintos + colapso das tradições |
+| Vazio existencial / neurose noogênica | Tédio ou desgosto da vida (LE, q. 943–944) | Convergência no **quadro**, não na etiologia: as três raízes (ociosidade, falta de fé e saciedade) são o diagnóstico de Kardec; Frankl aponta perda dos instintos + colapso das tradições |
 | Diálogo socrático | "Conhece-te a ti mesmo" (LE, q. 919) | Mesmo método maiêutico de reconquista do sentido |
 | Autotranscendência (sentido está *fora* do eu) | Caridade como fim da lei moral (LE, q. 886; ESE, cap. XI) | O sentido pleno é sair de si em direção ao próximo e a Deus |
 
@@ -157,13 +157,13 @@ A tabela é mapa de convergência funcional, não de identidade. Cada par opera 
 
 A logoterapia é fiel ao seu método científico e, por isso, **detém-se na soleira de duas perguntas** que só a Doutrina responde:
 
-1. **O que fundamenta o sentido?** Frankl afirma que o sentido é objetivo, mas não diz *em que* se ancora, para não ultrapassar a psicologia. O Espiritismo responde: o sentido último é a **imortalidade da alma e o seu progresso rumo à perfeição** (LE, q. 132). Joanna torna essa dependência explícita: *"Não houvesse a morte física, e o sentido da vida desapareceria, assim como a finalidade da luta"* (*Autodescobrimento*). Sem a sobrevivência do Espírito, a "vontade de sentido" ficaria sem objeto que a saciasse.
+1. **O que fundamenta o sentido?** Frankl afirma que o sentido é objetivo, mas não diz *em que* se ancora, para não ultrapassar a psicologia. O Espiritismo responde: o sentido último é a **imortalidade da alma e o seu progresso rumo à perfeição** (LE, q. 83 e 132). Joanna torna essa dependência explícita: *"Não houvesse a morte física, e o sentido da vida desapareceria, assim como a finalidade da luta"* (*Autodescobrimento*). Sem a sobrevivência do Espírito, a "vontade de sentido" ficaria sem objeto que a saciasse.
 
 2. **Um só campo, ou muitas vidas?** A logoterapia lê o sentido dentro de **uma** biografia. A Doutrina inscreve-o num arco **multiencarnatório**: a prova de hoje repara e educa em vista de um destino que excede a vida atual (ver [[wiki/aprofundamentos/escolha-de-provas]]). O "sentido" ganha, assim, uma profundidade que a moldura de uma vida só não comporta.
 
 Duas cautelas de leitura, para a casa espírita:
 
-- **Não confundir corroboração com autoridade.** Que um psiquiatra agnóstico, saído de Auschwitz, chegue por observação à centralidade do sentido é **confirmação experimental** valiosa — como o são os fatos da pesquisa psíquica —, mas não outorga à logoterapia voz sobre o Pentateuco. Quando a leitura de Frankl e a de Kardec parecerem competir, **Kardec prevalece** (regra de ouro da [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]).
+- **Não confundir corroboração com autoridade.** Que um psiquiatra, saído de Auschwitz e falando como clínico, chegue por observação à centralidade do sentido é **confirmação experimental** valiosa — como o são os fatos da pesquisa psíquica —, mas não outorga à logoterapia voz sobre o Pentateuco. Quando a leitura de Frankl e a de Kardec parecerem competir, **Kardec prevalece** (regra de ouro da [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]).
 - **Não sobre-cristianizar Frankl.** A identificação *nous* = espírito é de Joanna, não de Frankl. Ao citar a logoterapia em palestra, distinguir o que Frankl **afirma** (o sentido cura; a atitude é livre) do que a Doutrina **acrescenta** (o sentido é o Espírito imortal a caminho de Deus).
 
 ## Conclusão
@@ -179,7 +179,7 @@ Para a palestra, a fórmula é limpa: **Frankl mostra que o homem precisa de um 
 ### Conceitos
 - [[wiki/conceitos/vazio-existencial]] — o sintoma central, com tratamento próprio (Frankl + Joanna)
 - [[wiki/conceitos/autoconhecimento]] — "Conhece-te a ti mesmo" (LE, q. 919), o programa do sentido
-- [[wiki/conceitos/livre-arbitrio]] — a "última das liberdades" em chave kardecista
+- [[wiki/conceitos/livre-arbitrio]] — a "última das liberdades" em chave espírita
 - [[wiki/conceitos/individuacao]] — meta terapêutica a que o "sentido" conduz em Joanna
 - [[wiki/conceitos/provas-e-expiacoes]] — o sentido objetivo do sofrimento
 - [[wiki/conceitos/suicidio]] — desfecho extremo do vazio não tratado

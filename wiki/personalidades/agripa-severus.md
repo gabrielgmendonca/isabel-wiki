@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Filho mais velho de [[wiki/personalidades/flaminio-severus|Flamínio Severus]] e de [[wiki/personalidades/calpurnia|Calpúrnia]], irmão de [[wiki/personalidades/plinio-severus|Plínio]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Ama em silêncio [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]], que se casa com o irmão. Morre assassinado em Roma, em 58, pelo liberto [[wiki/personalidades/saul-de-gioras|Saul de Gioras]].
+Filho mais velho de [[wiki/personalidades/flaminio-severus|Flamínio Severus]] e de [[wiki/personalidades/calpurnia|Calpúrnia]], irmão de [[wiki/personalidades/plinio-severus|Plínio]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Ama em silêncio [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]], que se casa com o irmão. Morre assassinado em Roma, em 58, pelo liberto [[wiki/personalidades/saul-de-gioras|Saul de Gioras]].
 
 ## Papel
 
@@ -41,5 +41,5 @@ Agripa é o contraponto de Saul (ver [[wiki/sinteses/chamado-do-cristo-em-ha-doi
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, caps. I, II, IV, VII e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, caps. I, II, IV, VII e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. XII, item 9. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

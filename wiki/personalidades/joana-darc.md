@@ -22,11 +22,11 @@ Espírito **autora** de uma das comunicações mais notáveis da *Revista Espír
 
 > "É uma pergunta que nos tem sido feita muitas vezes, esta de saber se os Espíritos que respondem com maior ou menor precisão às perguntas que lhes são dirigidas poderiam fazer um trabalho de fôlego. A prova está na obra a que nos referimos, pois aqui já não se trata de uma série de perguntas e respostas, mas de uma narração completa e ordenada, como o faria um historiador, e contendo uma infinidade de detalhes pouco ou nada conhecidos sobre a vida da heroína." (RE, jan/1858)
 
-A *História de Joana d'Arc ditada por ela própria* foi publicada em volume separado pela editora Dentu (Palais-Royal, Paris, 1858, in-12, 3 fr.) — é a única das histórias então publicadas autonomamente; a de Luís XI ficou na *Revista*; a de Carlos VIII permaneceu inédita.
+A *História de Joana d'Arc ditada por ela própria* foi publicada em volume separado pela editora Dentu (Palais-Royal, Paris, 1858, in-12, 3 fr.) — é a única das histórias então publicadas autonomamente; as de Luís XI (com trechos na *Revista*) e de Carlos VIII estavam concluídas, mas ainda não publicadas, em jun/1858.
 
 A função doutrinária do trabalho é dupla:
 
-1. **Demonstração da continuidade da memória individual** entre encarnações — argumento contra a hipótese de absorção da alma em "todo universal" (LE, q. 150). Um Espírito pode lembrar com precisão "uma infinidade de detalhes pouco ou nada conhecidos" séculos depois de desencarnar.
+1. **Demonstração da continuidade da memória individual** entre encarnações — argumento contra a hipótese de absorção da alma no "todo universal" (LE, q. 151). Um Espírito pode lembrar com precisão "uma infinidade de detalhes pouco ou nada conhecidos" séculos depois de desencarnar.
 2. **Crítica à hipótese reducionista** que atribuiria o conteúdo à memória da médium. Aos catorze anos, sem acesso a "documentos íntimos, dificilmente encontradiços nos arquivos da época", o conteúdo não cabe na biografia da médium (RE, jan/1858).
 
 ## Reanálise como modelo de mediunidade — RE dez/1867
@@ -45,7 +45,7 @@ Kardec promete *"um estudo especial"* posterior. Quicherat é citado como autori
 4. **Visão à distância** — discerniu, estando em Tours, a presença de uma espada enferrujada com cinco cruzes, enterrada perto do altar da igreja de Sainte-Catherine de Fierbois (entre Loches e Chinon); a espada foi encontrada exatamente como descrita.
 5. **Predição verificada** — anunciou a Carlos VII, em uma das primeiras conversas, que seria ferida na libertação de Orléans sem ser posta fora de combate; o ferimento ocorreu em 7/05/1429, e em **12/04/1429 — 25 dias antes** — um embaixador flamengo na França já havia escrito ao governo de Brabante registrando a predição (texto consignado nos registros da Câmara de Contas de Bruxelas): *"Ela deve ser ferida por uma flecha num combate diante de Orléans, mas não morrerá"*.
 
-Kardec articula a recusa da hipótese reducionista (alucinação ou *"impressionabilidade sensitiva, radiação da força nervosa"*) com argumento metodológico: *"Estão bem certos de que essas leis existem e que jamais devem ser conhecidas? Enquanto não o forem, não é melhor confessar francamente sua ignorância do que propor tais explicações?"*
+Kardec articula a recusa da hipótese reducionista (alucinação ou *"impressionabilidade sensitiva, [...] uma radiação da força nervosa"*) com argumento metodológico: *"Estão bem certos de que essas leis existem e que jamais devem ser conhecidas? Enquanto não o forem, não é melhor confessar francamente sua ignorância do que propor tais explicações?"*
 
 A peça opera **três frentes** simultaneamente: (a) recuperação de Joana como **precursora histórica do Espiritismo** (não doutrinariamente, mas pelos fatos); (b) **reabilitação da fenomenologia mediúnica diante da crítica científica** moderna; (c) confirmação metodológica de que as faculdades mediúnicas pertencem à ordem natural — coerente com a recusa do "milagre" formulada em "Do emprego da palavra 'milagre'" (RE mai/1867) e fixada em [[wiki/obras/genese|*Gênese*]] caps. XIII–XV. Detalhe completo em [[wiki/obras/revista-espirita-1867]].
 

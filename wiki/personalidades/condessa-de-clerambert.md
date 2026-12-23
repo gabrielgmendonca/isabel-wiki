@@ -8,12 +8,12 @@ status: ativo
 
 # Condessa de Clérambert (Adèle de Clérambert)
 
-**Adèle de Clérambert** (provavelmente nascida no início do séc. XIX, falecida alguns anos antes de 1867), nobre francesa de Saint-Symphorien-sur-Coise (Departamento de Loire). Caso paradigmático histórico de **médium-médica** — distinção doutrinária fixada por Kardec em outubro de 1867: estudou Medicina por gosto natural inato (memória de existência anterior em que *"tinha sido médico"*), atendeu doentes desenganados pelos médicos com gratuidade absoluta, e fundamenta a tese de futuro da convergência ciência médica + mediunidade.
+**Adèle de Clérambert** (falecida, em idade avançada, alguns anos antes de 1867), condessa francesa que morava em Saint-Symphorien-sur-Coise (Departamento de Loire). Caso paradigmático histórico de **médium-médica** — distinção doutrinária fixada por Kardec em outubro de 1867: estudou Medicina por gosto natural inato (memória de existência anterior em que *"tinha sido médico"*), atendeu doentes desenganados pelos médicos com gratuidade absoluta, e fundamenta a tese de futuro da convergência ciência médica + mediunidade.
 
 ## Identificação
 
 - **Nome em vida:** Adélaïde de Clérambert (chamada por hábito de infância); o **Espírito assina Adèle** em comunicação pós-morte de 5/04/1867 — *"Adèle era o seu verdadeiro nome, e [...] só por hábito da infância chamavam-na Adélaïde"*.
-- **Naturalidade/residência:** Saint-Symphorien-sur-Coise, Departamento de Loire, França.
+- **Residência:** Saint-Symphorien-sur-Coise, Departamento de Loire, França.
 - **Vida:** datas exatas não fixadas pela *Revista Espírita*; faleceu em "idade avançada" alguns anos antes de 1867.
 - **Posição social:** condessa, situação econômica suficiente *"para tirar qualquer pretexto para uma remuneração qualquer"*.
 - **Atuação:** vinte últimos anos de vida consagrados ao alívio do sofrimento, com **devotamento filantrópico** e **abnegação completa**.

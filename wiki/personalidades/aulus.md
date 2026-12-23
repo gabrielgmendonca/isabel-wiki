@@ -12,7 +12,7 @@ status: ativo
 
 **Assistente** especializado em ciências mediúnicas, mentor protagonista de *Nos Domínios da Mediunidade* (1955). Apresentado por Clarêncio a André Luiz e Hilário para um curso técnico de mediunidade. Espírito de feição nobre e simpática; aliando "substanciosa riqueza cultural e o mais entranhado patrimônio de amor", trata os discípulos com "afetividade de um pai enternecido".
 
-Biografia espiritual relatada no cap. 2: interessou-se pelas experimentações mediúnicas desde **1779**, quando conheceu Mesmer em Paris, no estudo das proposições do magnetizador. Reencarnou no início do séc. XIX, "apreciara, de perto, as realizações de Allan Kardec, na codificação do Espiritismo, e privara com Cahagnet e Balzac, com Théophile Gautier e Victor Hugo, acabando seus dias na França". No mundo espiritual, prosseguiu na mesma linha; à data narrativa do livro, dedicava-se há "mais de trinta anos" à obra brasileira.
+Biografia espiritual relatada no cap. 1: interessou-se pelas experimentações mediúnicas desde **1779**, quando conheceu Mesmer em Paris, no estudo das proposições do magnetizador. Reencarnou no início do séc. XIX, "apreciara, de perto, as realizações de Allan Kardec, na codificação do Espiritismo, e privara com Cahagnet e Balzac, com Théophile Gautier e Victor Hugo, acabando seus dias na França". No mundo espiritual, prosseguiu na mesma linha; à data narrativa do livro, dedicava-se há "mais de trinta anos" à obra brasileira.
 
 ## Papel
 

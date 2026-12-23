@@ -20,7 +20,7 @@ Espírito **autor** das *Confissões de Luís XI — História de sua vida, dita
 
 A função doutrinária é dupla, semelhante à do trabalho com [[wiki/personalidades/joana-darc]]:
 
-1. **Demonstração da continuidade da memória** — um Espírito conserva "a lembrança tão precisa que pode um Espírito conservar de acontecimentos da vida terrena", inclusive detalhes não registrados em nenhuma fonte conhecida.
+1. **Demonstração da continuidade da memória** — um Espírito conserva "a lembrança tão precisa que pode um Espírito conservar de acontecimentos da vida terrena".
 2. **Confissão moral pós-morte** — diferentemente da biografia de Joana d'Arc (heroína já reabilitada), as *Confissões* têm caráter penitente: Luís XI assume sem rodeios a tentativa de envenenamento do Conde de Charolais, a sedução do despenseiro Jean Constain, a "ideia de um crime" que "não mais [o] espantava" (RE, mar/1858). É um caso modelo de **arrependimento e reconhecimento dos próprios erros** após a desencarnação — material pedagógico no espírito do que entrará depois em *O Céu e o Inferno* (1865).
 
 ## Obras associadas
@@ -31,7 +31,7 @@ Trechos das *Confissões* publicados em três fascículos:
 - **"Morte de Luís XI"** (RE, mai/1858) — extrato sobre os últimos instantes do rei.
 - **"Confissões de Luís XI"** (RE, jun/1858) — continuação.
 
-A obra completa nunca foi publicada em volume separado durante a vida de Kardec, ao contrário da biografia de Joana d'Arc. Os trechos da *Revista* são os únicos preservados.
+Em jun/1858 Kardec fazia votos para que a obra completa viesse "em breve colocar-se ao lado da de Joana d'Arc", já publicada em volume.
 
 ## Citações relevantes
 

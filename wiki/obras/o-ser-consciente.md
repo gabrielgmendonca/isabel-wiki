@@ -67,11 +67,11 @@ Define a conquista do self como meta primordial da existência terrena. Os **mec
 
 ### Oitava parte — Silêncio Interior (cap. 29–32)
 
-Sobre a aquisição da **paz** como a maior problemática-desafio. O silêncio interior é apresentado como condição de auto-encontro: "viajar para dentro de si, domando a mente irrequieta — que os orientais chamam o 'macaco louco que salta de galho em galho' — e induzi-la à reflexão". Trata da **desidentificação** dos vícios e fixações, da **libertação dos conteúdos negativos** e do "Essencial" (cap. 32) — ancorado em "buscai primeiro o reino dos Céus" (Mt 6:33).
+Sobre a aquisição da **paz** como a maior problemática-desafio. O silêncio interior é apresentado como condição de auto-encontro: "viajar para dentro de si, domando a mente irrequieta — que os orientais chamam o 'macaco louco que salta de galho em galho' — e induzi-la à reflexão". Trata da **desidentificação** dos vícios e fixações, da **libertação dos conteúdos negativos** e do "Essencial" (cap. 32) — ancorado em buscai "primeiro o reino dos Céus" (Mt 6:33).
 
 ### Nona parte — A Felicidade (cap. 33–36)
 
-Distingue **prazer e gozo** (sensações imediatas, frustrantes quando saciadas) de **felicidade em si mesma** (harmonia entre ego e self, identificação com o eu profundo). Cita: *"Jesus definiu com segurança o conceito pleno de felicidade, no conteúdo do pensamento meu reino não é deste mundo"* (Jo 18:36). As condições de felicidade incluem amor que não pede e sempre doa, criatividade, identificação com a unidade. Em **plenificação pela felicidade** (cap. 36): "a consciência iluminada é a responsável final pela felicidade".
+Distingue **prazer e gozo** (sensações imediatas, frustrantes quando saciadas) de **felicidade em si mesma** (harmonia entre ego e self, identificação com o eu profundo). Cita: *"Jesus definiu com segurança o conceito pleno de felicidade, no conteúdo do pensamento meu reino não é deste mundo"* (Jo 18:36). As condições de felicidade incluem amor que não pede e sempre doa, criatividade, identificação com a unidade. Em **plenificação pela felicidade** (cap. 36): "a consciência, portanto, iluminada é a responsável final pela felicidade".
 
 ### Décima parte — Conquista de Si Mesmo (cap. 37–39)
 
@@ -94,7 +94,7 @@ Em **o homem consciente** (cap. 37), retoma Gurdjieff (homem adormecido / homem 
 - [[wiki/conceitos/autoconhecimento]] — LE q. 919 como programa terapêutico
 - [[wiki/conceitos/perispirito]] — modelo organizador biológico, peça intermediária do tripé
 - [[wiki/conceitos/reencarnacao]] — método de progresso e fonte de conflitos psicogênicos
-- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — base da amorterapia (cap. 24)
+- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — correlato, em Kardec, da amorterapia (cap. 24)
 - [[wiki/conceitos/egoismo]] — dificuldade central do ego imaturo
 - [[wiki/conceitos/obsessao]] — interferência espiritual agravando neuroses (cap. 11)
 
@@ -105,13 +105,13 @@ Em **o homem consciente** (cap. 37), retoma Gurdjieff (homem adormecido / homem 
 - [[wiki/personalidades/allan-kardec]] — codificador, ancoragem em LE q. 919 e q. 621
 - [[wiki/personalidades/jesus]] — apresentado como "Psicoterapeuta Excelente"
 
-### Personalidades históricas mencionadas (sem página na wiki)
+### Personalidades históricas mencionadas
 
 - **Pioneiros da Psicologia Transpessoal**: Abraham Maslow, Ken Wilber, Stanislav Grof, Elisabeth Kübler-Ross, Raymond Moody Jr., J.B. Rhine, Roger Walsh, Frances Vaughan, Roberto Assagioli, Fritjof Capra
-- **Tradição psicológica clássica**: Sigmund Freud, Carl Gustav Jung, Alfred Adler, William James, Ernst Kretschmer
-- **Filosofia ocidental**: Sócrates, Platão, Aristóteles, Boécio, Tomás de Aquino, Kant, Kierkegaard, Auguste Comte, Émile Durkheim, Søren Kierkegaard
+- **Tradição psicológica clássica**: Sigmund Freud, [[wiki/personalidades/carl-gustav-jung|Carl Gustav Jung]], Alfred Adler, William James, Ernst Kretschmer
+- **Filosofia ocidental**: Aristóteles, Boécio, Tomás de Aquino, Kant, Kierkegaard
 - **Tradições orientais (referência conceitual)**: Buda, Vivekananda, Ramakrishna
-- **Outros**: Robert S. de Ropp, George Gurdjieff, Helen Keller, Franz Liszt, Demóstenes, Epicteto, Steinmetz, Beethoven, Chopin, Mozart, Milton, Francisco de Assis, Santa Teresa de Ávila
+- **Outros**: Robert S. de Ropp, George Gurdjieff, Helen Keller, Demóstenes, Epicteto, Steinmetz, Beethoven, Chopin, Mozart, Milton, Francisco de Assis, Santa Teresa de Ávila
 
 ## Fontes
 

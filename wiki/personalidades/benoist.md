@@ -14,7 +14,7 @@ Espírito que se apresentou espontaneamente a um médium em Bordeaux, em março 
 
 ## Situação no mundo espiritual
 
-Benoist descrevia sofrimentos semelhantes às pinturas tradicionais do inferno: "fogo que me devora", "sede que irrita meus lábios", "todos os elementos se encarniçam contra mim". Via seus carrascos — as próprias vítimas — com aparências conhecidas. Não conseguia pronunciar o nome de Deus. Seu arrependimento veio apenas após longo sofrimento. Com a ajuda da prece e da evocação, começou a sentir esperança e a compreender que suas penas não seriam eternas (C&I, 2ª parte, cap. VI, "Benoist").
+Benoist descrevia sofrimentos semelhantes às pinturas tradicionais do inferno: "fogo que me devora", sede que irrita meus lábios, "todos os elementos se encarniçam contra mim". Via seus carrascos — as próprias vítimas — com aparências conhecidas. Não conseguia pronunciar o nome de Deus. Seu arrependimento veio apenas após longo sofrimento. Com a ajuda da prece e da evocação, começou a sentir esperança e a compreender que suas penas não seriam eternas (C&I, 2ª parte, cap. VI, "Benoist").
 
 O guia espiritual do médium (Paulin) explicou que Benoist era "tanto mais culpado quanto tinha a inteligência, a instrução e o esclarecimento para se guiar", tendo falhado com conhecimento de causa.
 
@@ -34,4 +34,4 @@ O guia espiritual do médium (Paulin) explicou que Benoist era "tanto mais culpa
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Benoist". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Benoist". Trad. Maria Leonor Loureiro. IPEAK.

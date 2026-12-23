@@ -29,12 +29,12 @@ A leitura literalista — sustentada pela **teologia clássica da satisfação**
 Para a teologia penal substitutiva clássica, **Gl 3:13 é texto-fonte por três razões particulares**:
 
 - **Vocabulário transactional explícito.** O verbo *exēgorasen* ("resgatou") é vocabulário **comercial-jurídico**, designando a compra de escravo no mercado para liberá-lo. A **transação** é figura central da metáfora.
-- **Inversão do "Maldito".** Cristo "**fez-se maldição**" (*genomenos hyper hēmōn katara*) — a fórmula é **mais radical** que a de 1Pe 1:18–19 ("resgatados pelo precioso sangue") ou de 1Jo 2:2 (Cristo como "propiciação"). Cristo **não apenas paga** o preço; ele **se torna** o objeto da maldição. Para a leitura substitutiva clássica, isso é a **transferência ontológica** do estatuto de "maldito" do pecador ao Cristo.
+- **Inversão do "Maldito".** Cristo "**fez-se maldição**" (*genomenos hyper hēmōn katara*) — a fórmula é **mais radical** que a de 1Pe 1:18–19 (resgatados pelo "precioso sangue") ou de 1Jo 2:2 (Cristo como "propiciação"). Cristo **não apenas paga** o preço; ele **se torna** o objeto da maldição. Para a leitura substitutiva clássica, isso é a **transferência ontológica** do estatuto de "maldito" do pecador ao Cristo.
 - **Articulação com a Lei.** Gl 3:13 enquadra a substituição **especificamente** em relação à Lei mosaica como **sistema autossuficiente de justificação**. É a **única passagem do NT** que conjuga em fórmula tão concentrada (i) a maldição da Lei, (ii) o resgate vicário, (iii) o "pendurado no madeiro" como figura veterotestamentária da maldição (Dt 21:23). Sem Gl 3:13, a teologia da substituição teria de se construir sobre fragmentos isolados.
 
 Lutero foi quem mais **radicalizou** essa leitura: no comentário de 1535, fala em "**admiranda commutatio**" — a "admirável troca" pela qual o Cristo se torna **literalmente** "o maior pecador" (*peccator maximus*) ao tomar sobre si os pecados da humanidade, e os pecadores se tornam justos pela fé. Cumpre observar que essa formulação luterana **vai além** do texto paulino — Paulo diz "**fez-se maldição**", não "fez-se pecador"; mas a literalização luterana é o desenvolvimento mais consequente da leitura substitutiva radical.
 
-Junto com Rm 3:25 (Cristo como *hilastērion*, propiciatório), 1Pe 1:18–19; 2:24 ("levou em seu corpo os nossos pecados sobre o madeiro") e Hb 9:11–14 (sumo sacerdote no Santo dos Santos com seu próprio sangue), Gl 3:13 forma o **quadrilátero textual clássico** da teologia substitutiva ocidental. Das quatro passagens, **Gl 3:13 é a mais difícil de relativizar exegeticamente** — porque a "troca" não é apenas implícita ou metafórica, é **explicitamente formulada**.
+Junto com Rm 3:25 (Cristo como *hilastērion*, propiciatório), 1Pe 1:18–19; 2:24 (levou "em seu corpo os nossos pecados sobre o madeiro") e Hb 9:11–14 (sumo sacerdote no Santo dos Santos com seu próprio sangue), Gl 3:13 forma o **quadrilátero textual clássico** da teologia substitutiva ocidental. Das quatro passagens, **Gl 3:13 é a mais difícil de relativizar exegeticamente** — porque a "troca" não é apenas implícita ou metafórica, é **explicitamente formulada**.
 
 ## Posição de Kardec
 
@@ -44,25 +44,25 @@ A posição é a mesma já desenvolvida nas divergências irmãs ([[wiki/diverge
 
 > "O homem é quase sempre o obreiro da sua própria infelicidade. Pela prática da lei de Deus, a muitos males pode forrar-se, proporcionando a si mesmo felicidade tão grande quanto o comporte a sua existência grosseira." ([[wiki/obras/livro-dos-espiritos|LE]], q. 921)
 
-A **substituição vicária** — alguém pagar pelos pecados de outro — é categoria **estranha à doutrina de Kardec**. Cristo guia, intercede pedagogicamente, irradia auxílio fluídico, **mas não substitui** o Espírito faltoso na sua própria reabilitação (cf. ESE Introdução; OPE, "Estudo sobre a natureza do Cristo").
+A **substituição vicária** — alguém pagar pelos pecados de outro — é categoria **estranha à doutrina de Kardec**. Cristo guia, intercede pedagogicamente, irradia auxílio fluídico, **mas não substitui** o Espírito faltoso na sua própria reabilitação (cf. LE q. 625; OPE, "Estudo sobre a natureza do Cristo").
 
 ### 2. Nenhuma falta é irremissível, mas a remissão se dá pelo trabalho próprio
 
 > "Ensinam também não haver faltas irremissíveis, que a expiação não possa apagar." ([[wiki/obras/livro-dos-espiritos|LE]], Introdução, item VI)
 
-O perdão se opera por **três passos articulados** do próprio Espírito: [[wiki/conceitos/arrependimento|arrependimento]] sincero, propósito firme de não reincidir, e [[wiki/conceitos/expiacao-e-reparacao|reparação]] efetiva (LE q. 1003–1009; cf. [[wiki/questoes/arrependimento-expiacao-e-reparacao|síntese]]). **Nenhum dos três pode ser feito por outro** pelo Espírito faltoso — em particular, nenhum dos três pode ser feito **vicariamente** por Cristo no lugar do faltoso.
+O perdão se opera por **três passos articulados** do próprio Espírito: [[wiki/conceitos/arrependimento|arrependimento]] sincero, expiação, e [[wiki/conceitos/expiacao-e-reparacao|reparação]] efetiva (LE q. 999–1002; cf. [[wiki/questoes/arrependimento-expiacao-e-reparacao|síntese]]). **Nenhum dos três pode ser feito por outro** pelo Espírito faltoso — em particular, nenhum dos três pode ser feito **vicariamente** por Cristo no lugar do faltoso.
 
 ### 3. O Cristo como modelo, guia e auxiliar fluídico, não substituto
 
 > "Para o homem, Jesus constitui o tipo da perfeição moral a que a humanidade pode aspirar na Terra. Deus no-lo oferece como o mais perfeito modelo" ([[wiki/obras/livro-dos-espiritos|LE]], q. 625, comentário)
 
-> "Em vez do **sacrifício sangrento**, abominável aos olhos do Senhor, ofereceis o **sacrifício do coração** e este lhe é agradável." (Espíritos comunicantes, em [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XXVII, item 14)
+> "Deus, entretanto, nunca exigiu sacrifícios, nem de homens, nem, sequer, de animais." (LE, q. 669, b)
 
 O "sacrifício de Cristo" tem valor **moral e pedagógico** — exemplo do amor levado às últimas consequências —, **não jurídico-substitutivo**. A categoria da "maldição transferida" **pressupõe** uma economia jurídica em que o Pai cobra um preço de sangue para perdoar — categoria antropomórfica que Kardec recusa como projeção das paixões humanas sobre o divino (LE q. 11–13; OPE).
 
 ### 4. A "Lei" e a "maldição" relidas à luz de Kardec
 
-Para Kardec, a **Lei** que **maldiz** quem nela falta não é instrumento de Deus para punir antes de Cristo — é descrição da [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] enquanto regime moral. A "maldição" sobre o homem que falta à Lei é simplesmente o **efeito moral natural** das suas más ações sobre seu próprio Espírito. **Cristo não desativa** essa lei (que é constitutiva da justiça divina, [[wiki/obras/genese|Gênese]] cap. I, itens 14–16) — ele **mostra a saída** pelo caminho moral concreto, e oferece auxílio fluídico contínuo a quem se alinha à sua moral.
+À luz da doutrina de Kardec, que não comenta esta passagem, a Lei que maldiz quem nela falta não é instrumento de Deus para punir antes de Cristo — é descrição da [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] enquanto regime moral. A "maldição" sobre o homem que falta à Lei é simplesmente o **efeito moral natural** das suas más ações sobre seu próprio Espírito. **Cristo não desativa** essa lei (que é constitutiva da justiça divina, LE q. 615) — ele **mostra a saída** pelo caminho moral concreto, e oferece auxílio fluídico contínuo a quem se alinha à sua moral.
 
 ## Análise
 
@@ -72,9 +72,9 @@ Para Kardec, a **Lei** que **maldiz** quem nela falta não é instrumento de Deu
 
 A passagem de Gl 3:13 não pode ser lida fora do **alvo polêmico específico** da carta: os **judaizantes** que querem impor a circuncisão e o calendário litúrgico mosaico aos gentios convertidos. Paulo argumenta contra a **Lei mosaica como sistema autossuficiente de justificação** — e nisso usa a fórmula da maldição (Dt 27:26) que a própria Lei pronuncia sobre quem nela falha em qualquer ponto.
 
-A "maldição" de 3:10 é, portanto, **a maldição da Lei mosaica sobre quem se compromete a guardá-la inteiramente e falha** — não a "maldição genérica do pecado humano" que a teologia substitutiva radical posterior universalizou. O Cristo "se faz maldição" (3:13) **especificamente** no quadro do regime da Lei mosaica que pretende **justificar-se pela observância exaustiva impossível** — o "pendurado no madeiro" de Dt 21:23 era, na lei mosaica, sinal de quem morria sob a maldição da Lei, e Paulo extrai dessa figura a inversão paradoxal: a Lei mosaica, ao matar o Justo (que nela não falhou), **demonstra publicamente seu próprio fim** como sistema de justificação.
+A "maldição" de 3:10 é, portanto, **a maldição da Lei mosaica sobre quem se compromete a guardá-la inteiramente e falha** — não a *maldição genérica do pecado humano* que a teologia substitutiva radical posterior universalizou. O Cristo "se faz maldição" (3:13) **especificamente** no quadro do regime da Lei mosaica que pretende **justificar-se pela observância exaustiva impossível** — o "pendurado no madeiro" de Dt 21:23 era, na lei mosaica, sinal de quem morria sob a maldição da Lei, e Paulo extrai dessa figura a inversão paradoxal: a Lei mosaica, ao matar o Justo (que nela não falhou), **demonstra publicamente seu próprio fim** como sistema de justificação.
 
-A leitura paulina, **assim contextualizada**, não é primariamente "Cristo paga a dívida infinita do pecado original" — é "Cristo, executado segundo a Lei como maldito, demonstra na sua paixão a contradição interna do sistema da Lei como autojustificação, e abre acesso à promessa anterior feita a Abraão pela fé". A **substância argumentativa** de Paulo é **antijudaizante**, não anselmiana.
+A leitura paulina, **assim contextualizada**, não é primariamente *Cristo paga a dívida infinita do pecado original* — é *Cristo, executado segundo a Lei como maldito, demonstra na sua paixão a contradição interna do sistema da Lei como autojustificação, e abre acesso à promessa anterior feita a Abraão pela fé*. A **substância argumentativa** de Paulo é **antijudaizante**, não anselmiana.
 
 ### 2. A coerência interna da carta: justificação que produz fruto, não fé que dispensa obras
 
@@ -98,13 +98,13 @@ A leitura espírita resolve a tensão revertendo o gesto luterano: **a fé que P
 
 ### 4. Convergência da exegese crítica moderna
 
-A exegese crítica protestante e católica contemporânea (J. D. G. Dunn, *The Theology of Paul's Letter to the Galatians*, 1993; H. D. Betz, *Galatians*, Hermeneia, 1979; N. T. Wright, *Justification: God's Plan and Paul's Vision*, 2009) reconhece três pontos relevantes:
+A exegese crítica contemporânea (J. D. G. Dunn, *The Theology of Paul's Letter to the Galatians*, 1993; H. D. Betz, *Galatians*, Hermeneia, 1979; N. T. Wright, *Justification: God's Plan and Paul's Vision*, 2009) reconhece três pontos relevantes:
 
-- **A "justificação pela fé" paulina é mais "perspectiva da nova aliança"** que mecânica jurídica de transferência. Paulo está respondendo a quem é o "**povo de Deus**" — gentios pela fé têm acesso pleno à promessa de Abraão, sem precisar circuncidar-se. A leitura penal-substitutiva radical é **anacrônica** ao contexto histórico da carta.
+- **A "justificação pela fé" paulina é mais perspectiva da nova aliança** que mecânica jurídica de transferência. Paulo está respondendo a quem é o "**povo de Deus**" — gentios pela fé têm acesso pleno à promessa de Abraão, sem precisar circuncidar-se. A leitura penal-substitutiva radical é **anacrônica** ao contexto histórico da carta.
 - **"Resgate" (*exēgorasen*) tem alcance metafórico, não literal-comercial.** O verbo é mobilizado como **figura potente** da liberação espiritual operada pelo Cristo, não como descrição de uma transação contábil real entre o Pai e o Filho.
-- **"Maldição" (*katara*) é** vocabulário da própria Lei mosaica (Dt 27–28), **não** a "ira eterna de Deus contra o pecador" da teologia reformada radical. Ler Gl 3:13 sob a lente da "ira de Deus" é importar para o texto categorias que **não estão lá**.
+- **"Maldição" (*katara*) é** vocabulário da própria Lei mosaica (Dt 27–28), **não** a ira eterna de Deus contra o pecador da teologia reformada radical. Ler Gl 3:13 sob a lente da "ira de Deus" é importar para o texto categorias que **não estão lá**.
 
-A leitura espírita de Kardec **converge** com essa exegese crítica em recusar a literalização jurídica da metáfora sacrificial. **E vai além**: reposiciona a "salvação" como progresso moral indefinido por reparação pessoal (LE q. 1015–1019), e o Cristo como **guia, modelo e auxiliar fluídico**, não como substituto vicário.
+A leitura espírita de Kardec **converge** com essa exegese crítica em recusar a literalização jurídica da metáfora sacrificial. **E vai além**: reposiciona a "salvação" como progresso moral indefinido por reparação pessoal (LE q. 116), e o Cristo como **guia, modelo e auxiliar fluídico**, não como substituto vicário.
 
 ### 5. Comparação sintética
 
@@ -113,7 +113,7 @@ A leitura espírita de Kardec **converge** com essa exegese crítica em recusar 
 | **A maldição da Lei** = ira eterna de Deus contra todo homem em estado de pecado | **A maldição da Lei** = efeito moral natural sobre quem se compromete a guardar a Lei mosaica inteiramente e falha (Dt 27:26 lido em contexto antijudaizante) |
 | Cristo "**fez-se maldição**" = transferência ontológica do estatuto de maldito (Lutero: "*peccator maximus*") | Cristo "fez-se maldição" = **demonstrou** na sua paixão a **contradição** do sistema legalista (o Justo morto pela Lei como maldito) e abriu o caminho da fé viva |
 | **"Resgatou"** (*exēgorasen*) = pagamento jurídico real ao Pai | **"Resgatou"** = libertou moralmente do regime da Lei como autojustificação, oferecendo o caminho do Espírito |
-| Apropriação por **fé confessional** que recebe imputação de mérito alheio | "Salvação" se opera pelo **arrependimento + propósito + reparação efetiva** (LE q. 1003–1009); fé é "**fé que opera pelo amor**" (Gl 5:6 — adesão moral ativa) |
+| Apropriação por **fé confessional** que recebe imputação de mérito alheio | "Salvação" se opera pelo **arrependimento + expiação + reparação (C&I, 1ª parte, cap. VII, item 16; LE q. 999–1002)**; fé é "**fé que opera pelo amor**" (Gl 5:6 — adesão moral ativa) |
 | **Justificação** dispensa "tudo o que o homem semear, isso também ceifará" | **A própria carta** afirma 6:7–8 três capítulos depois — Gl 3:13 e Gl 6:7 são **complementares**, não contraditórios |
 | **Universalização** do "Maldito" a toda a humanidade | "Maldito" é **categoria do regime da Lei mosaica como autojustificação** — categoria local da polêmica antijudaizante, não cosmologia universal |
 
@@ -132,7 +132,7 @@ A divergência é com a **literalização jurídica** que substitui o caminho pr
 
 **Aberta.** A divergência é real e particularmente aguda — mais aguda do que a de 1 João ou de 1 Pedro, porque Gl 3:13 é a passagem **mais explicitamente substitutiva** do NT. É **mitigada** internamente pela própria carta — Gl 5:6 ("fé que opera pelo amor") e Gl 6:7–8 ("o que o homem semear, isso também ceifará") **bloqueiam** a leitura substitutiva radical à letra do próprio Paulo. A leitura paulina coerente, em chave espírita, é a **antijudaizante**: Cristo libera a humanidade do regime cerimonial da Lei mosaica e abre o caminho da fé viva — sem dispensar a reparação, sem substituir a colheita pelo bem semeado.
 
-A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia, modelo e auxiliar fluídico no progresso moral (cf. ESE Introdução); (b) recusar firmemente a teologia da expiação penal substitutiva — radicalizada por Lutero a partir desta passagem — que dispensa, em qualquer grau, a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] e a reparação pessoal pelo Espírito faltoso.
+A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia, modelo e auxiliar fluídico no progresso moral (cf. LE q. 625); (b) recusar firmemente a teologia da expiação penal substitutiva — radicalizada por Lutero a partir desta passagem — que dispensa, em qualquer grau, a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] e a reparação pessoal pelo Espírito faltoso.
 
 ### Relação com outras divergências
 
@@ -148,10 +148,10 @@ A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia, m
 - [[wiki/obras/epistola-aos-galatas]] — caps. 3 (3:10–14) e contexto polêmico antijudaizante de toda a carta
 - [[wiki/personalidades/paulo-de-tarso]] — autor da carta; ver especialmente seção "Complementaridade Paulo / Tiago em fé e obras"
 - [[wiki/personalidades/jesus]]
-- [[wiki/obras/livro-dos-espiritos]] — q. 11–13 (atributos divinos); q. 625 (Jesus modelo); q. 636 (responsabilidade individual); q. 875 (trabalho próprio); q. 1003–1009 (arrependimento, reparação, irremissibilidade nula); q. 1015–1019 (universalismo do progresso)
+- [[wiki/obras/livro-dos-espiritos]] — q. 11–13 (atributos divinos); q. 625 (Jesus modelo); q. 636 (responsabilidade individual); q. 1000 (reparação pelo próprio esforço); q. 999–1002 (arrependimento e reparação), q. 1006–1009 (nenhuma pena eterna); q. 116 (universalismo do progresso)
 - [[wiki/obras/ceu-e-inferno]] — 1ª parte caps. VI–VII (penas temporárias e medicinais)
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XV ("Fora da caridade não há salvação"), itens 4–10; cap. XXVII (a prece), item 14 (sacrifício do coração)
-- [[wiki/obras/genese]] — cap. I, itens 14–16 (imutabilidade das leis morais); cap. XI (raça adâmica)
+- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XV ("Fora da caridade não há salvação"), itens 4–10
+- [[wiki/obras/genese]] — cap. XI (raça adâmica)
 - [[wiki/obras/obras-postumas]] — "Estudo sobre a natureza do Cristo"
 - [[wiki/obras/epistola-de-tiago]] — Tg 2:14–24 e a tensão luterana com Gl 3:13
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — Gl 6:7–8 como contraprova interna da própria carta
@@ -170,10 +170,10 @@ A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia, m
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Epístola do Apóstolo S. Paulo aos Gálatas, 3:10–14; 5:6; 6:7–8. Deuteronômio 21:23; 27:26. Romanos 3:25; 5:12–21. 1 João 1:7; 2:1–2; 4:10. 1 Pedro 1:18–19; 2:24; 3:18. Hebreus 9:11–14. Tiago 2:14–24.
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 11–13 (atributos divinos), q. 625 (Jesus modelo), q. 636 (responsabilidade individual), q. 875 (trabalho próprio), q. 1003–1009 (arrependimento, reparação, irremissibilidade nula), q. 1015–1019 (universalismo da perfeição final).
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XV ("Fora da caridade não há salvação"), itens 4–10; cap. XXVII ("A prece"), item 14.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
-- KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. I, itens 14–16 (imutabilidade das leis); caps. XI e XIV.
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 11–13 (atributos divinos), q. 625 (Jesus modelo), q. 636 (responsabilidade individual), q. 1000 (reparação pelo próprio esforço), q. 999–1002 (arrependimento e reparação), q. 1006–1009 (nenhuma pena eterna), q. 116 (universalismo da perfeição final).
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XV ("Fora da caridade não há salvação"), itens 4–10.
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
+- KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. caps. XI e XIV.
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo".
 - ANSELMO DE CANTUÁRIA. *Cur Deus Homo* (1098). Documento histórico da formulação clássica da satisfação.
 - LUTERO, Martinho. *In Epistolam S. Pauli ad Galatas Commentarius* (1535). Comentário sobre Gálatas em que radicaliza a leitura substitutiva (admiranda commutatio; *peccator maximus*).

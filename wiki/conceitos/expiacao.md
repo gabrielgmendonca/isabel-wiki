@@ -16,11 +16,11 @@ Sofrimento decorrente das faltas cometidas, pelo qual o Espírito repara o mal p
 
 A expiação consiste nos sofrimentos físicos e morais consequentes à falta cometida. Pode dar-se na vida presente, na vida espiritual ou numa nova existência corpórea, e dura até que os traços da falta sejam completamente apagados (C&I, 1ª parte, cap. VII, item 17).
 
-Kardec distingue expiação de castigo divino: o Espírito sofre pelo próprio mal que fez, de modo que sua atenção, concentrada nas consequências desse mal, o leve a compreender seus inconvenientes e a corrigir-se (C&I, 1ª parte, cap. VII, item 7). A duração do sofrimento está subordinada ao aperfeiçoamento: "cessa quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13).
+Kardec distingue expiação de castigo divino: o Espírito sofre pelo próprio mal que fez, de modo que sua atenção, concentrada nas consequências desse mal, o leve a compreender seus inconvenientes e a corrigir-se (C&I, 1ª parte, cap. VII, item 7). A duração do sofrimento está subordinada ao aperfeiçoamento: cessa "quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13).
 
 ### Expiação e reencarnação
 
-A encarnação é imposta a uns como expiação, a outros como missão. A vida material é uma prova que lhes cumpre sofrer repetidamente, até que hajam atingido a perfeição; é uma espécie de filtro ou depurador de onde saem mais ou menos purificados (LE, q. 132). As vicissitudes da existência terrena são, em muitos casos, consequência de faltas de uma vida anterior (LE, q. 984–986).
+A encarnação é imposta a uns como expiação, a outros como missão. A vida material é uma prova que lhes cumpre sofrer repetidamente, até que hajam atingido a perfeição; é uma espécie de filtro ou depurador de onde saem mais ou menos purificados (LE, Introdução, item VI; q. 132). As vicissitudes da existência terrena são, em muitos casos, consequência de faltas de uma vida anterior (LE, q. 984–986).
 
 ### Expiação não é eterna
 
@@ -49,5 +49,5 @@ Compreender a expiação à luz espírita transforma a visão sobre o sofrimento
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. I; Parte 4, cap. II, q. 984–1009. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII. Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V, itens 4–21. Trad. Guillon Ribeiro. FEB.

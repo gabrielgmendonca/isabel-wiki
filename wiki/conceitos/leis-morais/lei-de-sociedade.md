@@ -11,7 +11,7 @@ status: ativo
 
 ## Definição
 
-Sétima lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. VII (q. 766–775).
+Sexta lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. VII (q. 766–775).
 
 > "A vida social está na Natureza? — Certamente. Deus fez o homem para viver em sociedade. Não lhe deu inutilmente a palavra e todas as outras faculdades necessárias à vida de relação." (LE, q. 766)
 

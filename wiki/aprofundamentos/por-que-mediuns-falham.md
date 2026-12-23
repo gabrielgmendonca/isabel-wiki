@@ -12,9 +12,9 @@ status: rascunho
 
 *Os Mensageiros* (André Luiz / Chico Xavier, 1944) abre, nos caps. 5-13, a seção mais densa do livro do ponto de vista doutrinário-operacional: a **preleção de Telésforo** sobre as causas do fracasso massivo dos cooperadores enviados de Nosso Lar para o trabalho mediúnico na Crosta, seguida de quatro casos paradigmáticos detalhados (Otávio, Acelino, Belarmino, Monteiro). O recorte se encaixa na linha de Kardec sobre os **médiuns imperfeitos** (LM, 2ª parte, cap. XX — *Da influência moral do médium*; cap. XXVIII — *Do charlatanismo e do embuste*, seção "Médiuns interesseiros"), oferecendo a fenomenologia narrativa que Kardec mantém em prosa doutrinária.
 
-A tese articulada nos nove capítulos é uma só: **mediunidade é missão e exige responsabilidade moral; sem isso, a faculdade volta-se contra o portador e os consulentes**. O recorte de Telésforo é dramático: "a maioria dos cooperadores enviados de Nosso Lar fracassa". A narrativa explora os mecanismos pelos quais isso acontece.
+A tese articulada nos nove capítulos é uma só: **mediunidade é missão e exige responsabilidade moral; sem isso, a faculdade volta-se contra o portador e os consulentes**. O recorte de Telésforo é dramático: a maioria dos cooperadores enviados de Nosso Lar fracassa. A narrativa explora os mecanismos pelos quais isso acontece.
 
-A base de Kardec convergente está em (LM, 2ª parte, cap. XX, itens 226-230) sobre a influência moral do médium e em (LM, 2ª parte, cap. XXVIII, itens 304-315) — seção "Médiuns interesseiros" — sobre médiuns interesseiros e mistificadores, além das instruções aos grupos sobre admissão e dispensa de médiuns na *Viagem Espírita em 1862*. O (ESE, cap. XXI — *Haverá falsos cristos e falsos profetas*, item 2 e comentário XIII) — "É pelos frutos que se conhece a árvore" — fecha o conjunto: julgar pela árvore, não pelas folhas.
+A base de Kardec convergente está em (LM, 2ª parte, cap. XX, itens 226-230) sobre a influência moral do médium e em (LM, 2ª parte, cap. XXVIII, itens 304-315) — seção "Médiuns interesseiros" — sobre médiuns interesseiros e mistificadores, além das instruções aos grupos sobre admissão e dispensa de médiuns na *Viagem Espírita em 1862*. O (ESE, cap. XXI — *Haverá falsos cristos e falsos profetas*, item 2) — "É pelos frutos que se conhece a árvore" — fecha o conjunto: julgar pela árvore, não pelas folhas.
 
 ## A preleção de Telésforo (caps. 5-6)
 
@@ -36,7 +36,7 @@ Telésforo recusa demonização das três frentes — "Toda expressão religiosa
 
 > "A causa geral dos desastres mediúnicos é a ausência da noção de responsabilidade e da recordação do dever a cumprir." (cap. 6)
 
-A descrição é minuciosa. Os médiuns abonados saem entusiastas, com promessas grandes; ao chegar à Crosta, **regressam à ambição, à comodidade, ao desvio sexual, à tirania doméstica, à preguiça e à vaidade**. Como médiuns, "muitos preferíeis a inconsciência de vós mesmos"; como doutrinadores, "formuláveis conceitos para exportação, jamais para uso próprio".
+A descrição é minuciosa. Os médiuns abonados saem entusiastas, com promessas grandes; ao chegar à Crosta, **regressam à ambição, à comodidade, ao desvio sexual, à tirania doméstica, à preguiça e à vaidade**. Como médiuns, muitos "preferíeis a inconsciência de vós mesmos"; como doutrinadores, "formuláveis conceitos para exportação, jamais para uso próprio".
 
 A advertência é frontal:
 
@@ -62,21 +62,21 @@ A parábola da enxada é citada em [[wiki/conceitos/cartas-vivas-de-jesus]]; aqu
 
 ### Otávio (cap. 7) — desvio sexual e fuga ao compromisso
 
-**Programa em Nosso Lar** (trinta anos de preparação): nascer em lar evangélico (cumprido), receber a doutrina cedo (cumprido), permanecer em **celibato** (necessário ao seu caso particular, por questões expiatórias específicas), exercer trabalho mediúnico em grupo, **receber em casa seis crianças órfãs** filhos da madrasta, a quem devia muito de existência anterior.
+**Programa em Nosso Lar** (trinta anos de preparação): exercer a tarefa mediúnica no Brasil, permanecer **solteiro** — "não que o casamento possa colidir com o exercício da mediunidade, mas porque meu caso particular assim o exigia" — e receber, aos vinte anos, como órfãos, **seis amigos espirituais** que o haviam ajudado em "Nosso Lar" e com os quais tinha grande débito.
 
-**Desvio.** Aos dezenove anos, depois de "apelos sagrados" insistentes do plano espiritual, Otávio busca um médico que lhe receita "experiências sexuais" — e ele entrega-se "desenfreadamente ao abuso de faculdades sublimes". Aos vinte e um anos, com a morte do pai, recusa acolher os seis órfãos: "Em vão implorou-me socorro a pobre viúva. Nunca me dignei aceitar os encargos redentores que me estavam destinados" (cap. 7). Casa-se obrigado, "por desvio"; atrai uma esposa "muito inferior à minha condição espiritual" e um filho-Espírito vingativo. Morre aos quarenta, "roído pela sífilis, pelo álcool e pelos desgostos".
+**Desvio.** Filho de mãe espiritista, órfão dela aos treze anos, recebe aos quinze os primeiros chamados da Esfera superior, mas duvida dos orientadores e critica os outros. Toma os apelos por alucinações e procura um médico, que lhe aconselha "experiências sexuais"; aos dezenove anos entrega-se "desenfreadamente ao abuso de faculdades sublimes". Com pouco mais de vinte, perde o pai e recusa amparar a madrasta viúva e as seis crianças: "Nunca me dignei aceitar os encargos redentores que me estavam destinados". Quando a madrasta é recolhida a um leprosário, abandona-as de vez. É obrigado a casar-se depois de "uma ação menos digna"; a esposa, "muito inferior à minha condição espiritual", atrai para o papel de filho uma entidade que o atormenta. Morre mal completados os quarenta anos, "roído pela sífilis, pelo álcool e pelos desgostos" (cap. 7).
 
 **Síntese própria** (cap. 7):
 
-> "Realizei todos os meus condenáveis desejos, menos os desejos de Deus."
+> "[...] realizei todos os meus condenáveis desejos, menos os desejos de Deus."
 
-**Eixo de fracasso**: descumprimento de um programa específico de disciplina sexual + recusa do encargo de tutela. Otávio não cobrava pela mediunidade; a faculdade simplesmente não pôde se manifestar porque o veículo se desorganizou. Articula-se com [[wiki/conceitos/suicidio]] (o "suicídio moral" de quem abrevia a vida por excessos conscientes: LE, q. 952 — categoria já tratada na wiki a partir de *Nosso Lar*) e com o celibato exigido pelo seu programa: Kardec só admite o celibato voluntário como meritório quando é "um sacrifício praticado em prol da humanidade", nunca por egoísmo (LE, q. 698-699; cf. [[wiki/obras/vida-e-sexo]], cap. 23, sobre abstinência e celibato).
+**Eixo de fracasso**: descumprimento de um programa específico de disciplina sexual + recusa do encargo de tutela, com raiz na "imprevidência" e na "vaidade" que o próprio Otávio confessa. A tarefa mediúnica não chegou a realizar-se: como lhe diz Acelino, "você perdeu a partida porque não jogou" (cap. 8). Articula-se com [[wiki/conceitos/suicidio]] (o "suicídio moral" de quem abrevia a vida por excessos conscientes: LE, q. 952 — categoria já tratada na wiki a partir de *Nosso Lar*) e com o celibato exigido pelo seu programa: Kardec só admite o celibato voluntário como meritório quando é "um sacrifício praticado em prol da humanidade", nunca por egoísmo (LE, q. 698-699; cf. [[wiki/obras/vida-e-sexo]], cap. 23, sobre abstinência e celibato).
 
 ### Acelino (cap. 8) — mercantilização
 
 **Programa em Nosso Lar.** Acelino partiu "no século findo" com **apoio de uma Ministra da Comunicação em pessoa**, casamento programado com Ruth, faculdades amplas (vidência, audição, psicografia). Aos vinte anos, foi chamado ao trabalho mediúnico em grupo doutrinário; "a alegria de todos era inexcedível".
 
-**Desvio.** Inclinou-se a transformar as faculdades em **fonte de renda material**. Arbitrou preço de consulta, encheu o consultório de famílias abastadas em busca de "negócios, ligações clandestinas e palpites comerciais". Caluniou o Evangelho, transformou a mediunidade em "fonte de palpites materiais e baixos avisos". Morreu, e os consulentes criminosos desencarnados o cercaram a cobrar palpites de cúmplices encarnados, soluções de ligações clandestinas — **onze anos preso a eles no Umbral**.
+**Desvio.** Inclinou-se a transformar as faculdades em **fonte de renda material**. Arbitrou preço de consulta, encheu o consultório de famílias abastadas em busca de negócios, ligações clandestinas e palpites comerciais. Chegou a zombar do Evangelho e transformou a mediunidade em "fonte de palpites materiais e baixos avisos". Morreu, e os consulentes criminosos desencarnados o cercaram a cobrar palpites de cúmplices encarnados, soluções de ligações clandestinas — **onze anos preso a eles nas "zonas inferiores"**.
 
 **Síntese própria** (cap. 8):
 
@@ -84,38 +84,39 @@ A parábola da enxada é citada em [[wiki/conceitos/cartas-vivas-de-jesus]]; aqu
 
 **Eixo de fracasso**: simonia + sintonia com consulentes inferiores. Tratado em página própria — ver [[wiki/conceitos/mercantilizacao-da-mediunidade]]. Articula-se diretamente com a seção "Médiuns interesseiros" do (LM, 2ª parte, cap. XXVIII, itens 304-315) e com o caso bíblico de Simão, o Mago (At 8:18-24).
 
-### Belarmino e Monteiro (caps. 11-12) — vaidade intelectual e tirania doméstica
+### Belarmino e Monteiro (caps. 11-12) — os doutrinadores falidos
 
-Os dois casos seguintes são tratados de forma menos densa que Otávio e Acelino, mas completam o quadro.
+Os dois casos seguintes não são de médiuns, mas de **doutrinadores**: André Luiz pede a Vicente que lhe apresente um, depois de ouvir tantos médiuns (cap. 11).
 
-**Belarmino, o doutrinador (cap. 11)** — falhou pela **vaidade intelectual**. Fora preparado como doutrinador erudito; chegou à Terra cercado de adesão, multiplicou conferências e estudos, mas converteu o serviço em **palco**. As discussões teológicas substituíram a vivência evangélica; a sutileza intelectual esvaziou-lhe a moralidade. "Formulava conceitos para exportação, jamais para uso próprio" — a fórmula é de Telésforo (cap. 6) e descreve com precisão o caso. A faculdade era vasta; o exercício, medíocre.
+**Belarmino Ferreira (cap. 11)** — falhou pela **vaidade e pelo apego ao comando**. Criado no Espiritismo, chegou à presidência de um grande grupo, com oito médiuns dedicados. "Enchi-me de exigências, levado pelo excessivo apego à posição de comando do barco doutrinário": colocou "acima de tudo o preceito científico das provas insofismáveis", atraiu amigos de prestígio intelectual e exigiu dos médiuns demonstrações que não vinham. Da irritação passou à dúvida e "da dúvida passei à descrença destruidora"; tachou o Evangelho de velharia, chegou ao "negativismo completo" e trocou o grupo pela "politicalha inferior" e pelo dinheiro. Terminou com "um palácio confortável de pedra e um deserto no coração". Resume a queda como a "de todos os que conhecem o bem, esquecendo-lhe a prática".
 
-**Monteiro (cap. 12)** — falhou pela **tirania doméstica e impaciência**. Recebeu mediunidade em ambiente doméstico difícil; em vez de tornar-se "carta viva" pela paciência, transformou-se em policial dos próprios. Cobrava da família a perfeição que não cultivava em si, e usava o vocabulário evangélico como instrumento de dominação. A mediunidade definhou; o lar virou expressão da Lei de Causa e Efeito antecipada.
+**Monteiro (cap. 12)** — falhou pelo **fascínio do fenômeno e pela incoerência**. Dirigia médiuns de efeitos físicos, psicografia e incorporação em quatro reuniões semanais e "me distraí completamente quanto à essência moral da Doutrina". Sentia "certa volúpia na doutrinação", com exortações decoradas; pregava paciência aos desencarnados e, em seguida, descompunha as crianças que brincavam na rua e repreendia as mães presentes. No comércio era implacável com os devedores e, à noite, "ia ensinar o amor aos semelhantes". Desencarnado, ouviu de entidades irônicas as suas próprias frases. O diagnóstico é da Ministra Veneranda:
 
-Os dois casos completam o catálogo: aos eixos sexual (Otávio) e financeiro (Acelino), somam-se vaidade (Belarmino) e tirania doméstica (Monteiro). Os quatro vícios são exatamente os enumerados por Telésforo no cap. 6: "ambição desmedida, existência cômoda, desvios sexuais, tirania doméstica, preguiça, vaidade".
+> "Entregou-se, você, excessivamente ao Espiritismo prático, junto dos homens, nossos irmãos, mas nunca se interessou pela verdadeira prática do Espiritismo junto de Jesus, nosso Mestre." (cap. 12)
+
+Aos dois cabe a fórmula de Telésforo sobre os doutrinadores que formulam "conceitos para exportação, jamais para uso próprio" (cap. 6).
 
 ### Padrão comum
 
-Os quatro casos compartilham estrutura:
+Os quatro casos têm traços em comum:
 
-- **Programa específico** preparado em Nosso Lar, com benfeitores envolvidos pessoalmente.
-- **Faculdades amplas** concedidas por antecipação, como capital de trabalho.
-- **Desvio inicial pequeno**, justificado por racionalização ("outros profissionais cobram", "preciso de um médico", "uma palavra mais firme à esposa").
-- **Aprofundamento progressivo** do desvio, com a faculdade diminuindo ou se invertendo.
-- **Morte em condições deterioradas** e período expiatório longo no plano espiritual.
-- **Lucidez póstuma**, no Centro de Mensageiros, sobre o próprio fracasso — sem condenação por outrem; é o próprio Espírito que articula a queda.
+- **Preparação em Nosso Lar**, com benfeitores empenhados no êxito da tarefa.
+- **Auxílio contínuo durante a encarnação** — familiares, companheiros e amigos espirituais que advertem em vão.
+- **Racionalização do desvio** — em Acelino, a comparação com a remuneração dos sacerdotes; em Belarmino, a exigência de provas.
+- **Sofrimento depois da morte** — explícito em Acelino (onze anos), Belarmino e Monteiro; Otávio já o traz do fim da existência.
+- **Lucidez póstuma**, no Centro de Mensageiros: é o próprio Espírito que narra e julga a sua queda.
 
-A análise narrativa cumpre função pedagógica explícita: Telésforo apresenta os casos para que outros aprendizes em treinamento de emergência **não repitam o padrão**.
+Quem conta os casos são os próprios protagonistas, em conversa com André Luiz e Vicente, depois da preleção de Telésforo.
 
 ## Articulação com Kardec
 
-**LM, 2ª parte, cap. XX, itens 226 e 228** — a faculdade "se radica no organismo; independe do moral. O mesmo não se dá, porém, com o seu uso, que pode ser bom, ou mau, conforme as qualidades do médium" (item 226); e "todas as imperfeições morais são outras tantas portas abertas ao acesso dos maus Espíritos" (item 228). Os quatro casos confirmam: a faculdade preservada (Otávio, Acelino, Belarmino, Monteiro) sem moralidade não atrai bons Espíritos; atrai os afins.
+**LM, 2ª parte, cap. XX, itens 226 e 228** — a faculdade "se radica no organismo; independe do moral. O mesmo não se dá, porém, com o seu uso, que pode ser bom, ou mau, conforme as qualidades do médium" (item 226); e "todas as imperfeições morais são outras tantas portas abertas ao acesso dos maus Espíritos" (item 228). O caso de Acelino ilustra a regra: a faculdade permaneceu, mas as companhias espirituais passaram a ser as afins ao seu uso.
 
-**LM, 2ª parte — médiuns imperfeitos do ponto de vista moral** — o cap. XX (itens 226-229) descreve o médium orgulhoso e o vicioso, cujas imperfeições afastam os bons Espíritos (Belarmino, Monteiro); o cap. XXVIII ("Médiuns interesseiros", itens 304-315) trata do médium que faz da faculdade indústria (Acelino). André Luiz dá narrativa aos tipos.
+**LM, 2ª parte — médiuns imperfeitos do ponto de vista moral** — o cap. XX (itens 226-229) descreve o médium orgulhoso e o vicioso, cujas imperfeições afastam os bons Espíritos (Otávio); o cap. XXVIII ("Médiuns interesseiros", itens 304-315) trata do médium que faz da faculdade indústria (Acelino). André Luiz dá narrativa aos tipos.
 
-**ESE, cap. XXI — "Haverá falsos cristos e falsos profetas" (item 2; comentário XIII)** — "É pelos frutos que se conhece a árvore": é pelos frutos, não pelo brilho do fenômeno. Os quatro casos eram "brilhantes" enquanto exerciam; a árvore só revelou seus frutos no plano espiritual.
+**ESE, cap. XXI — "Haverá falsos cristos e falsos profetas" (item 2)** — "É pelos frutos que se conhece a árvore": é pelos frutos, não pelo brilho do fenômeno. O critério vale para o médium e para o doutrinador.
 
-**Viagem Espírita em 1862** — instruções aos grupos sobre **admissão e dispensa de médiuns**. Kardec orienta: o médium interesseiro não deve ser admitido; o médium em desvio progressivo deve ser afastado. André Luiz mostra a outra face: o que acontece com o médium dispensado quando ninguém o detém.
+**Viagem Espírita em 1862** — instruções aos grupos sobre **admissão e dispensa de médiuns**. O modelo de regulamento (item 16) convida os médiuns a não se melindrarem com as críticas às suas comunicações e diz que a Sociedade "prefere passar sem aqueles que acreditam na infalibilidade" dos Espíritos que por eles se manifestam. André Luiz mostra a outra face: o que acontece com o médium dispensado quando ninguém o detém.
 
 **LE, q. 952 (suicídio moral)** — Otávio é caso paradigmático. Não desejou tirar a própria vida; abreviou-a com excessos conscientes. A wiki já trata isso — ver [[wiki/conceitos/suicidio]] e [[wiki/obras/nosso-lar]].
 
@@ -126,17 +127,17 @@ Derivadas, em sentido contrário, dos quatro casos:
 1. **Clareza de programa antes da reencarnação** — saber que mediunidade não é evento espontâneo, é missão programada com obrigações específicas. Sem clareza, há improviso; com improviso, há desvio.
 2. **Disciplina dos sentidos quando o programa exigir** — Otávio. Mediunidade não exige celibato em geral, mas exige acolhimento das condições específicas que cada caso comporta.
 3. **Gratuidade absoluta** — Acelino. Cobrar pela faculdade abre canal a consulentes inferiores; não há nuance.
-4. **Humildade contra vaidade** — Belarmino. A mediunidade não é vitrine; é trabalho. Conferências sem vivência são ferrugem da enxada.
-5. **Constância e responsabilidade no lar** — Monteiro. A "carta viva" começa em casa; sem coerência doméstica, a comunicação com o público é fachada.
+4. **Humildade contra vaidade** — Belarmino. Dirigir um grupo não é comandá-lo, nem exigir dos médiuns provas para impressionar gente de prestígio.
+5. **Coerência entre a palavra e a vida** — Monteiro. Quem doutrina os Espíritos precisa praticar o que ensina com as crianças da rua, os companheiros e os devedores.
 
 Acrescente-se uma sexta, transversal: **continuidade de cultivo evangélico**. A reunião evangélica semanal (próprio livro, caps. 33-39) é o substrato; sem ela, a faculdade perde o solo. Ver [[wiki/conceitos/culto-do-evangelho-no-lar]].
 
 ## Aplicação prática para a casa espírita
 
 - **Na admissão de aspirantes a médium** — observar não os fenômenos, mas a vida moral; o eixo é ESE cap. XXIV. Período de observação prolongado é regra, não exceção.
-- **Na dispensa de médiuns em desvio** — Kardec é claro em *Viagem Espírita*: a casa serve a Doutrina, não ao médium. Médium em desvio progressivo deve ser orientado e, se persistir, afastado.
-- **Sinais precoces** — pretensão a "consultas particulares", agenda de atendimentos individuais, tabela disfarçada de doação, vaidade sobre fenômenos, tom autoritário em casa.
-- **Para o próprio médium em formação** — ler os quatro casos como espelho. A pergunta não é "tenho faculdade?", é "tenho moralidade equivalente à faculdade que estou recebendo?".
+- **Na dispensa de médiuns em desvio** — o regulamento proposto na *Viagem Espírita* dispensa o concurso de quem não aceita crítica; daí se tira a orientação prática: a casa serve à Doutrina, não ao médium.
+- **Sinais precoces** — pretensão a "consultas particulares", agenda de atendimentos individuais, tabela disfarçada de doação, vaidade sobre fenômenos, distância entre o que se prega na sessão e a conduta fora dela.
+- **Para o próprio médium em formação** — ler os quatro casos como espelho. A pergunta não é "tenho faculdade?", é *tenho moralidade equivalente à faculdade que estou recebendo?*.
 - **Para o grupo** — cultivar a reunião evangélica como base. Casa que não tem culto evangélico regular não tem solo para mediunidade saudável.
 
 ## Conceitos relacionados
@@ -147,7 +148,7 @@ Acrescente-se uma sexta, transversal: **continuidade de cultivo evangélico**. A
 - [[wiki/conceitos/obsessao]] — mecanismo de fixação dos consulentes inferiores
 - [[wiki/conceitos/umbral]] — onze anos de Acelino e desfechos análogos
 - [[wiki/conceitos/leis-morais/lei-do-trabalho]] — mediunidade como ocupação responsável
-- [[wiki/conceitos/suicidio]] — Otávio como caso correlato (suicídio inconsciente)
+- [[wiki/conceitos/suicidio]] — Otávio como caso correlato (suicídio moral, LE q. 952)
 - [[wiki/conceitos/culto-do-evangelho-no-lar]] — substrato moral preventivo
 - [[wiki/personalidades/aniceto]] — orientador da semana de aprendizado
 - [[wiki/obras/os-mensageiros]] — caps. 3, 5-13

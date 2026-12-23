@@ -30,4 +30,4 @@ Encontra-se em estado de erraticidade, condição transitória que não traz fel
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Marquês de Saint-Paul". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Marquês de Saint-Paul". Trad. Maria Leonor Loureiro. IPEAK.

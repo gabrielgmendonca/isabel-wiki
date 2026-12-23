@@ -16,13 +16,13 @@ Suas turnês europeias ocorreram entre **1864 e 1866**: Inglaterra (set/1864 —
 
 ## Papel — pivô da demarcação metodológica de Kardec
 
-Os irmãos Davenport ocupam **lugar editorial significativo** em três volumes consecutivos da *Revista Espírita* — RE 1865 (set, out, nov), RE 1866 (jan menção, jul, set, com cobertura extensa em set), RE 1867 (referências residuais) — não pelo valor doutrinário das suas sessões, mas pela **crise editorial e institucional** que provocaram, e que serviu a Kardec como ocasião para **fixar princípios metodológicos absolutos** sobre mediunidade, charlatanismo, fenomenismo e exploração comercial dos dons.
+Os irmãos Davenport ocupam **lugar editorial significativo** em três volumes consecutivos da *Revista Espírita* — RE 1865 (out, nov), RE 1866 (jan menção, jul, set, com cobertura extensa em set), RE 1867 (referências residuais) — não pelo valor doutrinário das suas sessões, mas pela **crise editorial e institucional** que provocaram, e que serviu a Kardec como ocasião para **fixar princípios metodológicos absolutos** sobre mediunidade, charlatanismo, fenomenismo e exploração comercial dos dons.
 
 ### Cronologia da crise editorial
 
-**Verão de 1865 — Paris.** Irmãos Davenport hospedam-se no castelo de Gennevilliers e dão sessões privadas. Em **12/09/1865**, sessão pública na sala Hertz termina em **tumulto**: espectador invade o estrado e quebra o armário, gritando *"Eis o truque!"*. A imprensa francesa equipara Espiritismo a charlatanismo. Kardec articula resposta editorial em três peças (out, nov + dois artigos) — análise completa em [[wiki/obras/revista-espirita-1865]].
+**Verão de 1865 — Paris.** Irmãos Davenport hospedam-se no castelo de Gennevilliers e dão sessões privadas. Em **12/09/1865**, sessão pública na sala Hertz termina em **tumulto**: espectador invade o estrado e quebra o armário, gritando *"Eis o truque!"*. A imprensa francesa equipara Espiritismo a charlatanismo. Kardec responde em dois artigos (out e nov/1865) — análise completa em [[wiki/obras/revista-espirita-1865]].
 
-**Janeiro de 1866 — eco residual.** Em RE jan/1866, na alocução nas exéquias do Sr. Didier (livreiro-editor das obras de Kardec), há referência irônica de outro adversário a *"as charlatanices dos Irmãos Davenport"* — sinal de que o caso ainda repercutia.
+**Janeiro de 1866 — eco residual.** No artigo "A jovem cataléptica da Suábia" (RE jan/1866), Kardec comenta uma notícia de jornal que falava das *"charlatanices dos Irmãos Davenport"* — sinal de que o caso ainda repercutia.
 
 **Julho–setembro de 1866 — Bruxelas.** Irmãos Davenport passam pela Bélgica. **Sem incidentes** comparáveis aos de Paris. Sessões no *Círculo Artístico e Literário* de Bruxelas atraem público culto (incluindo o ministro Rogier dos Negócios Estrangeiros). O cronista **Sr. Bertram** (pseudônimo de **Eugène Landois**) publica análise extensa no *Office de Publicité* (8 e 22/07/1866), recebida favoravelmente. Kardec transcreve quase integralmente no número de **RE set/1866** ("Os irmãos Davenport em Bruxelas" + "Crônica de Bruxelas").
 
@@ -30,7 +30,7 @@ Os irmãos Davenport ocupam **lugar editorial significativo** em três volumes c
 
 A partir do caso Davenport, Kardec cristaliza três princípios absolutos que estruturam definitivamente a doutrina espírita sobre mediunidade pública:
 
-**1. Princípio absoluto sobre a impossibilidade de garantia.** *"É princípio ABSOLUTO que um médium jamais está seguro de receber um efeito determinado qualquer, porque isso não depende dele. [...] Para prometer a produção de um fenômeno com hora marcada, é preciso ter à disposição meios materiais que não vêm dos Espíritos."* (RE out/1865). É o critério que o caso Davenport fere frontalmente — sessões a hora marcada, em troca de bilhete pago.
+**1. Princípio absoluto sobre a impossibilidade de garantia.** *"como princípio ABSOLUTO que um médium jamais está seguro de receber um efeito determinado qualquer, porque isso não depende dele. [...] Para prometer a produção de um fenômeno com hora marcada, é preciso ter à disposição meios materiais que não vêm dos Espíritos."* (RE out/1865). É o critério que o caso Davenport fere frontalmente — sessões a hora marcada, em troca de bilhete pago.
 
 **2. O médium sério não compete com prestidigitadores.** *"Os Espíritos não são fazedores de peripécias e jamais um médium sério entrará em luta com alguém e, ainda menos, com um prestidigitador."* (RE out/1865).
 
@@ -50,18 +50,18 @@ A crise opera **como filtro doutrinário**: separa espíritas sinceros dos "adep
 
 Kardec **não condena** os Davenport pessoalmente, e tampouco confirma que sejam médiuns autênticos ou prestidigitadores. Adota posição **agnóstica metodológica**:
 
-> *"Se são charlatães, devemos ser gratos a todos os que ajudam a desmascará-los. [...] Se são médiuns reais, eles fazem mau uso de uma faculdade real, expondo-a à exploração comercial — atitude que o Espiritismo desaprova."* (síntese editorial de RE out/1865 e set/1866).
+*"Se são charlatães, devemos ser gratos a todos os que ajudam a desmascará-los [...]. Se são médiuns verdadeiros, as condições em que se apresentam, sendo de natureza a produzir uma impressão desfavorável, não podem servir utilmente à causa."* (RE, out/1865)
 
-A questão real, para Kardec, não é a autenticidade individual dos Davenport, mas o **dano editorial colateral** de associar o Espiritismo a um espetáculo comercial pago. *"Os Espíritos podem produzir efeitos físicos, isto está demonstrado. Mas não cabe ao Espiritismo cauçionar quem quer que faça desses efeitos um meio de subsistência."*
+A questão real, para Kardec, não é a autenticidade individual dos Davenport, mas o **dano editorial colateral** de associar o Espiritismo a um espetáculo comercial pago. *"O Espiritismo não está encarnado em ninguém; está na Natureza [...]. O Espiritismo não consiste em se fazer amarrar por cordas, nem nesta ou naquela experiência física"* (RE, out/1865).
 
 ## Carreira posterior
 
-Após o ciclo europeu de 1864–1866, os Davenport continuaram turnês na Austrália e nos Estados Unidos até **1877**, quando William morreu em **Sydney (01/07/1877)**. Ira viveu até **1911 (08/07/1911)**, sobrevivendo cinco décadas após a morte do irmão e dando entrevistas tardias ao mágico **Harry Houdini** que pretendiam confirmar a natureza estritamente prestidigitadora dos seus números — testemunho que historiadores do Espiritismo questionam pela proximidade entre Houdini e o irmão sobrevivente.
+Após o ciclo europeu de 1864–1866, os Davenport continuaram turnês na Austrália e nos Estados Unidos até **1877**, quando William morreu em **Sydney (01/07/1877)**. Ira viveu até **1911 (08/07/1911)**, sobrevivendo mais de três décadas à morte do irmão e dando entrevistas tardias ao mágico **Harry Houdini** que pretendiam confirmar a natureza estritamente prestidigitadora dos seus números — testemunho que historiadores do Espiritismo questionam pela proximidade entre Houdini e o irmão sobrevivente.
 
 ## Páginas relacionadas
 
 - [[wiki/conceitos/mediunidade]] — discussão geral, em particular **mediunidade de efeitos físicos** vs. **mediunidade moralizadora/comunicação inteligente**.
-- [[wiki/conceitos/discernimento-dos-espiritos]] — caso paradigmático para o critério do controle universal e da demarcação contra fenomenismo de palco.
+- [[wiki/conceitos/discernimento-dos-espiritos]] — caso paradigmático para o critério de exame dos fatos e de demarcação contra fenomenismo de palco.
 - [[wiki/obras/revista-espirita-1865]] — cobertura primária da crise (out + nov 1865 + carta circular SPEE 27/10/1865).
 - [[wiki/obras/revista-espirita-1866]] — cobertura da fase Bruxelas e refletida.
 - [[wiki/personalidades/allan-kardec]] — análise editorial.

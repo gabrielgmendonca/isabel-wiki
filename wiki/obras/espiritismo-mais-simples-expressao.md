@@ -114,7 +114,7 @@ A obra é citada por um eclesiástico como afirmando: *"O Espiritismo faz crer e
 
 ## Posição na codificação
 
-Esta obra **não é o Pentateuco** e não introduz tese nova. É um *resumo missionário* feito por Kardec em 1862 — quatro anos após o LE, um ano após o LM e dois anos antes do ESE. Suas formulações já aparecem nas obras maiores; o valor desta peça está na concisão, no tom apostrófico final e na consolidação da divisa "Fora da caridade não há salvação" como síntese identitária do Espiritismo cristão. Comparar com:
+Esta obra **não é o Pentateuco** e não introduz tese nova. É um *resumo missionário* feito por Kardec em 1862 — cinco anos após o LE, um ano após o LM e dois anos antes do ESE. Suas formulações já aparecem nas obras maiores; o valor desta peça está na concisão, no tom apostrófico final e na consolidação da divisa "Fora da caridade não há salvação" como síntese identitária do Espiritismo cristão. Comparar com:
 
 - [[wiki/obras/o-que-e-o-espiritismo]] (1859) — também introdutória, porém mais extensa, dialogada e técnica.
 - [[wiki/obras/livro-dos-espiritos]] — fonte filosófica de todas as proposições.

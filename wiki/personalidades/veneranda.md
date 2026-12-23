@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Espírito de elevadíssima estatura espiritual, **Ministra da Regeneração** em "Nosso Lar". Aparece como ensinadora e autoridade discreta a partir do cap. 31 de *Nosso Lar* (1944) e ganha protagonismo no cap. 37 ("A preleção da Ministra"), em que oferece a [[wiki/personalidades/andre-luiz|André Luiz]] e à assembleia uma das exposições mais cuidadas da obra sobre a natureza do pensamento.
+Espírito de elevadíssima estatura espiritual, **Ministra da Regeneração** em "Nosso Lar". Aparece como ensinadora e autoridade discreta a partir do cap. 28 de *Nosso Lar* (1944) e ganha protagonismo no cap. 37 ("A preleção da Ministra"), em que oferece a [[wiki/personalidades/andre-luiz|André Luiz]] e à assembleia uma das exposições mais cuidadas da obra sobre a natureza do pensamento.
 
 Segundo Narcisa (cap. 32), Veneranda **vive em "Nosso Lar" há mais de duzentos anos**, é a entidade com maior número de horas de serviço da colônia, e — com exceção do Governador — é "a única entidade em 'Nosso Lar' que já viu Jesus nas Esferas Resplandecentes". Habita interiormente zonas muito superiores e permanece na colônia "por espírito de amor e sacrifício", trabalhando há mais de mil anos pelo grupo de almas a que se dedica.
 
@@ -18,19 +18,18 @@ Recebeu das Fraternidades da Luz a Medalha do Mérito de Serviço — primeira e
 
 ## Papel
 
-Veneranda condensa a figura da mestra evangélica madura: ensino sem afetação, paternidade espiritual sem culto à personalidade, recusa programática de toda forma de homenagem.
+Veneranda condensa a figura da mestra evangélica madura: ensino sem afetação, maternidade espiritual sem culto à personalidade, recusa programática de toda forma de homenagem.
 
 - **Doutrina do pensamento como linguagem universal** (cap. 37) — "**O pensamento é a base das relações espirituais dos seres entre si.**" Mas adverte: o homem desencarnado dos planos transitórios ainda vive entre formas análogas às terrenas porque carrega "milenária viciação no desvio dessa força". Toda ideia produz "gerações mentais" que o emissor é compelido a sustentar; lutar contra essa filiação mental é dever espiritual essencial.
 - **Templos naturais e estética da Regeneração** — criou os "salões verdes" e o "mobiliário natural" do Ministério, com bancos esculturados no solo e flores trocadas mês a mês. Inspirou-se nas preleções de Jesus à beira do Tiberíades. O salão decorado para o Governador é, na fala de Narcisa, "nota de orgulho" da Regeneração.
 - **Educação por castelos de vegetação** — instituiu no Esclarecimento um castelo em forma de estrela, com cinco classes simultâneas e um aparelho central de "demonstrações pela imagem", à maneira de cinematógrafo terreno.
-- **Mãe espiritual de mediunidade** — em cap. 28, é Veneranda quem aceita endossar os planos reencarnatórios de Narcisa, mas exige dez anos de serviço prévio nas Câmaras: "afinal, o conselho não visava a interesses dela e sim ao meu próprio benefício."
-- **Reencarnação programada** (cap. 37 e referências adjacentes) — apresenta casos de mães que aceitam reencarnar em corpos limitados para acompanhar filhos, e de espíritos que pedem corpos defeituosos para reduzir possibilidade de mal. A reencarnação como decisão e oferta, não imposição.
+- **Amparo aos planos de reencarnação** — no cap. 28, é Veneranda quem aceita endossar os planos reencarnatórios de Narcisa, mas exige dez anos de serviço prévio nas Câmaras: "afinal, o conselho não visava a interesses dela e sim ao meu próprio benefício."
 
 ## Obras associadas
 
-Além de figurar em *Nosso Lar* e nos volumes seguintes da série [[wiki/personalidades/andre-luiz|André Luiz]] como Ministra recorrente, Veneranda é autora espiritual de obras psicografadas por [[wiki/personalidades/chico-xavier|Chico Xavier]]:
+Além de figurar em *Nosso Lar* e de ser lembrada de passagem em *Os Mensageiros*, Veneranda é autora espiritual de obras psicografadas por [[wiki/personalidades/chico-xavier|Chico Xavier]]:
 
-- **O Caminho Oculto** — narrativa de provação espiritual atravessada por uma alma a caminho da reencarnação; encontra-se com o Cristo nas Esferas Resplandecentes. Edição: [[raw/mediuns/chico-xavier/veneranda/o-caminho-oculto]].
+- **O Caminho Oculto** — história infantil: o jovem Leonardo, "aparentemente devoto", pede ao Senhor que lhe revele o caminho para o Céu e recebe a lição em sonho. Edição: [[raw/mediuns/chico-xavier/veneranda/o-caminho-oculto]].
 - **Os Filhos do Grande Rei** — Edição: [[raw/mediuns/chico-xavier/veneranda/os-filhos-do-grande-rei]].
 - [[wiki/obras/nosso-lar]] — Ministra da Regeneração; preleção do cap. 37.
 
@@ -38,7 +37,7 @@ Além de figurar em *Nosso Lar* e nos volumes seguintes da série [[wiki/persona
 
 > "O pensamento é a base das relações espirituais dos seres entre si, mas não olvidemos que somos milhões de almas dentro do Universo, algo insubmissas ainda às leis universais. [...] Toda a nossa energia, nesse particular, tem sido empregada por nós, em milênios sucessivos, nas criações mentais destrutivas ou prejudiciais a nós mesmos." (Veneranda, *Nosso Lar*, cap. 37)
 
-> "Uma ideia criminosa produzirá gerações mentais da mesma natureza; um princípio elevado obedecerá à mesma lei. [...] Conservemos a água com os detritos da terra e faremos habitação de micróbios destruidores." (Veneranda sobre a permanência das criações mentais, *Nosso Lar*, cap. 37)
+Uma ideia criminosa produzirá gerações mentais da mesma natureza; um princípio elevado obedecerá à mesma lei. [...] Conservemos a água com os detritos da terra e faremos habitação de micróbios destruidores. (Veneranda sobre a permanência das criações mentais, *Nosso Lar*, cap. 37)
 
 > "Compreendamos a grandiosidade das leis do pensamento e submetamo-nos a elas, desde hoje." (Veneranda à assembleia, *Nosso Lar*, cap. 37)
 
@@ -52,6 +51,6 @@ Além de figurar em *Nosso Lar* e nos volumes seguintes da série [[wiki/persona
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944, caps. 31, 32, 37, 50. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
+- XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944, caps. 28, 32, 37, 42 e 50. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
 - XAVIER, Francisco Cândido (Veneranda). *O Caminho Oculto*. Edição: [[raw/mediuns/chico-xavier/veneranda/o-caminho-oculto]].
 - XAVIER, Francisco Cândido (Veneranda). *Os Filhos do Grande Rei*. Edição: [[raw/mediuns/chico-xavier/veneranda/os-filhos-do-grande-rei]].

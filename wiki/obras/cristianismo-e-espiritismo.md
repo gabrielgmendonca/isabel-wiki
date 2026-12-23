@@ -88,7 +88,7 @@ Denis destaca que Jesus propôs "um culto simples e puro, todo de sentimento, co
 
 ### Decadência do Cristianismo (cap. VIII)
 
-Após 19 séculos de autoridade e 12 de poder absoluto, a Igreja fracassou na missão de regenerar a humanidade. Denis argumenta que a Igreja "falseou, desnaturou a ideia de Deus" ao impor o temor em vez do amor, gerando como reação o ateísmo, o materialismo e o grito "Nem Deus, nem Senhor!". Aponta que a ciência corrigiu a Igreja repetidamente — sobre a esfericidade da Terra, o movimento do globo (Galileu), a antiguidade do planeta — e que a Igreja será obrigada a se inclinar também diante da exegese histórica sobre Jesus.
+Após 19 séculos de autoridade e 12 de poder absoluto, a Igreja fracassou na missão de regenerar a humanidade. Denis argumenta que a Igreja falseou, desnaturou a ideia de Deus ao impor o temor em vez do amor, gerando como reação o ateísmo, o materialismo e o grito "Nem Deus, nem Senhor!". Aponta que a ciência corrigiu a Igreja repetidamente — sobre a esfericidade da Terra, o movimento do globo (Galileu), a antiguidade do planeta — e que a Igreja será obrigada a se inclinar também diante da exegese histórica sobre Jesus.
 
 ### A Nova Revelação (caps. IX–X)
 
@@ -116,7 +116,7 @@ Trindade, pecado original, penas eternas, infalibilidade papal — todos constru
 
 ### 4. Jesus como Espírito superior
 
-Denis nega a divindade de Jesus como dogma, vendo-o como "o homem que chegou ao ponto final da sua evolução" — nesse sentido, pode-se chamá-lo "deus", conciliando os que afirmam e os que negam a divindade. Cada ser humano, ao final de sua evolução, "tornar-se-á um Cristo". Alinha-se com Kardec (LE, q. 625), embora com tom mais reverencial e místico.
+Denis nega a divindade de Jesus como dogma, vendo-o como o homem que chegou ao ponto final da sua evolução — nesse sentido, pode-se chamá-lo "deus", conciliando os que afirmam e os que negam a divindade. Cada ser humano, ao final de sua evolução, "tornar-se-á um Cristo". Alinha-se com Kardec (LE, q. 625), embora com tom mais reverencial e místico.
 
 ### 5. Espiritismo como Terceira Revelação
 
@@ -140,14 +140,14 @@ Denis usa a analogia do sol sobre as águas: "Basta-lhe que se esforce para deix
 
 #### Relação com Kardec
 
-- **LE, q. 11:** "Poderemos algum dia compreender a essência de Deus?" — "Não; falta-vos para isso o sentido." Denis vai além: afirma que os Espíritos mais puros contemplam a Divindade, ainda que de forma limitada ("apenas aguentam o seu brilho").
+- **LE, q. 10:** "Pode o homem compreender a natureza íntima de Deus?" — "Não; falta-lhe para isso um sentido." Denis vai além: afirma que os Espíritos mais puros contemplam a Divindade, ainda que de forma limitada (apenas aguentam o seu brilho).
 - **LE, q. 13:** Os atributos de Deus — eterno, infinito, imutável, imaterial, único, onipotente, soberanamente justo e bom — são ideia completa "do vosso ponto de vista", mas o homem não tem a medida das coisas acima dele.
-- **LE, q. 5:** "Esse sentimento [da existência de Deus] é efeito da educação?" — "Se fosse, por que existiria nos vossos selvagens?" Denis complementa: o sentimento de Deus é acessível "pelos poderes do coração", mesmo sem instrução.
+- **LE, q. 6:** o sentimento íntimo da existência de Deus seria fruto da educação? — "Se assim fosse, por que existiria nos vossos selvagens esse sentimento?" Denis complementa: o sentimento de Deus é acessível "pelos poderes do coração", mesmo sem instrução.
 - **Gênese, cap. II** ("A visão de Deus"): Kardec trata a impossibilidade de perceber Deus pelos sentidos materiais como condição da encarnação, não limitação absoluta — abrindo margem para a visão de Denis de que Espíritos elevados possam ter acesso progressivo.
 - **ESE, cap. VIII** ("Bem-aventurados os puros de coração, porque verão a Deus"): Kardec interpreta "ver a Deus" como compreensão espiritual progressiva — "ver" no sentido de compreender, sentir, intuir a presença divina, não visão literal. Denis expande essa compreensão ao descrever uma experiência concreta dos Espíritos mais puros diante do "foco divino".
 
 > [!note] Mudança de ênfase
-> Denis descreve a "visão de Deus" em termos mais concretos e místicos que Kardec — fala em Deus que pode "revestir uma forma para aparecer a seus eleitos" e em Espíritos que "contemplam a Divindade sem véu". Kardec é mais sóbrio: a essência divina é incognoscível, e "ver a Deus" é compreensão espiritual, não percepção sensorial. Trata-se de mudança de ênfase e aprofundamento por via mediúnica, não de contradição doutrinária — Denis não afirma que Deus seja cognoscível em Sua essência, apenas que os Espíritos mais puros podem vislumbrar algo de Sua majestade.
+> Denis descreve a "visão de Deus" em termos mais concretos e místicos que Kardec — fala em Deus que pode "revestir uma para aparecer a seus eleitos" e em Espíritos que "têm o privilégio de contemplar a Divindade sem véu". Kardec é mais sóbrio: a essência divina é incognoscível, e "ver a Deus" é compreensão espiritual, não percepção sensorial. Trata-se de mudança de ênfase e aprofundamento por via mediúnica, não de contradição doutrinária — Denis não afirma que Deus seja cognoscível em Sua essência, apenas que os Espíritos mais puros podem vislumbrar algo de Sua majestade.
 
 ## Conceitos tratados
 
@@ -159,7 +159,7 @@ Denis usa a analogia do sol sobre as águas: "Basta-lhe que se esforce para deix
 - [[wiki/conceitos/progresso-espiritual]] — renovação moral pelo Espiritismo
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — responsabilidade pessoal vs. redenção vicária
 - [[wiki/conceitos/penas-eternas]] — refutação pelas leis divinas e pela tradição de Orígenes
-- [[wiki/conceitos/bem-aventurancas]] — "puros de coração verão a Deus"
+- [[wiki/conceitos/bem-aventurancas]] — puros de coração verão a Deus
 - [[wiki/conceitos/fe-raciocinada]] — razão como meio de descobrir a verdade
 - [[wiki/conceitos/prece]] — relação direta da consciência com Deus
 

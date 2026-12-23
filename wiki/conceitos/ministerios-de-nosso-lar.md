@@ -10,7 +10,7 @@ status: rascunho
 
 ## Definição curta
 
-Estrutura administrativa da colônia espiritual *[[wiki/obras/nosso-lar|Nosso Lar]]* descrita em 1944 por [[wiki/personalidades/andre-luiz|André Luiz]]: **seis Ministérios (Regeneração, Auxílio, Comunicação, Esclarecimento, Elevação, União Divina), com doze Ministros cada — 72 ao todo — todos convergindo numa Governadoria central** sob a direção de um ancião anônimo (o Governador) que chefia a colônia há 114 anos quando a narrativa começa. Topologia inédita na literatura espírita até então; reaparece como estrutura paradigmática nos volumes seguintes da série e em colônias-irmãs ("Moradia", cap. 24; "Alvorada Nova", cap. 11).
+Estrutura administrativa da colônia espiritual *[[wiki/obras/nosso-lar|Nosso Lar]]* descrita em 1944 por [[wiki/personalidades/andre-luiz|André Luiz]]: **seis Ministérios (Regeneração, Auxílio, Comunicação, Esclarecimento, Elevação, União Divina), com doze Ministros cada — 72 ao todo — todos convergindo numa Governadoria central** sob a direção de um ancião anônimo (o Governador) que chefia a colônia há 114 anos quando a narrativa começa. Topologia própria da série; reaparece como estrutura paradigmática nos volumes seguintes da série e em colônias-irmãs ("Moradia", cap. 24; "Alvorada Nova", cap. 11).
 
 ## Ensino de Kardec
 
@@ -42,7 +42,7 @@ Cada Ministério tem doze Ministros, totalizando 72 — número simbólico do c�
 
 ### A Governadoria
 
-Vértice administrativo e templo da prece coletiva. Localiza-se em palácio central, "encabeçado de torres soberanas, que se perdiam no céu" (cap. 8). O Governador — ancião anônimo, dirige a colônia "há mais de 114 anos" — preside o governo com três mil funcionários, é "o trabalhador mais infatigável e mais fiel que todos nós reunidos" (cap. 8) e "nunca aproveita o que lhe toca, nesse terreno" do repouso (cap. 11).
+Vértice administrativo e templo da prece coletiva. Localiza-se em palácio central, "encabeçado de torres soberanas, que se perdiam no céu" (cap. 8). O Governador — ancião anônimo, dirige a colônia há 114 anos ("Não faz muito, comemorou-se o 114.º aniversário da sua magnânima direção") — preside o governo com três mil funcionários, é "o trabalhador mais infatigável e mais fiel que todos nós reunidos" (cap. 8) e "nunca aproveita o que lhe toca, nesse terreno" do repouso (cap. 11).
 
 Sua administração combina firmeza moral e processo deliberativo. A reforma da alimentação (cap. 9) ilustra o método: trinta anos de assembleias, instrutores estrangeiros, indignação serena diante da rebeldia, calabouços de isolamento e baterias magnéticas de defesa, sem nunca castigar adversários por iniciativa pessoal — "requisitou assistência de nobres mentores, que nos orientam através do Ministério da União Divina, e jamais deixou o menor boletim de esclarecimento sem exame minucioso." O resultado: "a indignação do espírito manso e justo".
 
@@ -52,7 +52,7 @@ Segundo arquivos do Esclarecimento, "Nosso Lar" foi fundada por **portugueses de
 
 ### Rede de colônias
 
-"Nosso Lar" não é única. O receptor capta, no cap. 24, o apelo da colônia vizinha "Moradia" — "Negras falanges da ignorância, depois de espalharem os fachos sanguinários da guerra na Ásia, cercam as nações europeias" (cf. data da publicação: 1944). A topologia ministerial é estrutura comum entre colônias-irmãs nas vizinhanças da Terra; cada uma "apresenta particularidades essenciais" (cap. 11).
+"Nosso Lar" não é única. O receptor capta, no cap. 24, o apelo da colônia vizinha "Moradia" — "Negras falanges da ignorância, depois de espalharem os fachos sanguinários da guerra na Ásia, cercam as nações europeias" (a cena se passa em agosto de 1939). A topologia ministerial é estrutura comum entre colônias-irmãs nas vizinhanças da Terra; cada uma "apresenta particularidades essenciais" (cap. 11).
 
 ## Aplicação prática
 

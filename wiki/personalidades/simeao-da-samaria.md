@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Apóstolo cristão samaritano septuagenário do vale de Siquém, contemporâneo direto de Jesus — afirma ter ouvido o Mestre nas pregações da Galileia e ter assistido à crucificação. Personagem do romance *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1939) e mártir crucificado pelo lictor Sulpício Tarquínius por se recusar a entregar [[wiki/personalidades/livia|Lívia]] e Ana, suas hóspedes em fuga. Tio e protetor de Ana, a serva-irmã que acompanha Lívia.
+Apóstolo cristão samaritano septuagenário do vale de Siquém, contemporâneo direto de Jesus — afirma ter ouvido o Mestre nas pregações da Galileia e ter assistido à crucificação. Personagem do romance *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1940) e mártir crucificado pelo lictor Sulpício Tarquínius por se recusar a entregar [[wiki/personalidades/livia|Lívia]] e Ana, suas hóspedes em fuga. Tio e protetor de Ana, a serva-irmã que acompanha Lívia.
 
 ## Papel
 
@@ -18,7 +18,7 @@ Simeão encarna, no romance, o **tipo do mártir cristão por não-violência**.
 
 > "Sou dos que negam o próprio direito da chamada legítima defesa, porque está escrito na Lei que 'Não Matarás', sem nenhuma cláusula que autorize o homem a eliminar o seu irmão, nessa ou naquela circunstância… Toda a nossa defesa, neste mundo, está em Deus, porque só ele é o Criador de toda a vida e somente ele pode por e dispor em nossos destinos!…" (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, 1ª parte, cap. X, "O Apóstolo da Samaria")
 
-A ele coube reunir, em manuscritos artesanais, as máximas e lições do Mestre antes da redação dos evangelhos canônicos — o romance situa Simeão entre os "apóstolos anônimos" da primeira geração cristã, sem sinagoga, evangelizando "as criaturas sofredoras de todos os matizes" do vale samaritano. No instante do testemunho, prevê a chegada do lictor em visão e esconde Lívia, Ana e Flávia em refúgio escavado nas rochas, entregando-se em silêncio.
+A ele coube reunir, em manuscritos artesanais, as máximas e lições do Mestre antes da redação dos evangelhos canônicos — o romance situa Simeão entre os "apóstolos anônimos" da primeira geração cristã, sem sinagoga, evangelizando as "criaturas sofredoras de todos os matizes" do vale samaritano. No instante do testemunho, prevê a chegada do lictor em visão e esconde Lívia, Ana e Flávia em refúgio escavado nas rochas, entregando-se em silêncio.
 
 Após o martírio na cruz, recebe Lívia no Plano espiritual quando ela mesma desencarna no Circo Máximo de Roma, vinte e poucos anos depois, e a guia pelo "caminho radioso" entre Terra e Céu até a recepção por Jesus.
 
@@ -39,4 +39,4 @@ Após o martírio na cruz, recebe Lívia no Plano espiritual quando ela mesma de
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

@@ -16,15 +16,15 @@ status: ativo
 
 - **Autores espirituais:** 55 poetas brasileiros e portugueses desencarnados (entre eles Castro Alves, Augusto dos Anjos, Olavo Bilac, Cruz e Souza, Casimiro de Abreu, Alphonsus de Guimaraens, Antero de Quental, Guerra Junqueiro, Auta de Souza, Raimundo Corrêa, Antônio Nobre, João de Deus, Fagundes Varela) + prefácio "De pé, os mortos!" assinado por [[wiki/personalidades/humberto-de-campos|Humberto de Campos]].
 - **Médium:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier).
-- **Primeira edição:** 1932 (FEB) — **primeira obra publicada do médium**, aos 22 anos, em Pedro Leopoldo.
+- **Primeira edição:** 1932 (FEB) — **primeira obra publicada do médium**, aos 22 anos, em Pedro Leopoldo. A primeira edição trazia 14 poetas e 60 poemas; a obra foi ampliada nas seguintes, e a edição usada aqui reúne 55 poetas.
 - **Editora:** FEB.
 - **Gênero:** antologia poética mediúnica.
 - **Texto integral:** [[raw/mediuns/chico-xavier/diversos/parnaso-de-alem-tumulo]].
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pat/PatIntr.htm).
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pat/PatIntro.html).
 
 ## Estrutura
 
-Antologia em três prefácios + **55 capítulos**, um por poeta, em ordem alfabética (Abel Gomes → Valado Rosas). Cada capítulo abre com cápsula biográfica curta do autor encarnado (datas, escola literária, obras de referência) e segue com 1 a 6 poemas psicografados.
+Antologia em três prefácios + **55 capítulos**, um por poeta, em ordem alfabética (Abel Gomes → Valado Rosas). Cada capítulo abre com cápsula biográfica curta do autor encarnado (datas, escola literária, obras de referência) e segue com os poemas psicografados: um só em vários poetas, cerca de trinta em Augusto dos Anjos e em João de Deus.
 
 | Bloco | Conteúdo | Marca |
 |-------|----------|-------|
@@ -39,7 +39,7 @@ A galeria mistura nomes-marco da literatura lusófona com autores menores (provi
 
 ### O argumento de identidade pelo estilo
 
-Eixo programático da 1ª edição. O prefácio editorial fixa a tese: a prova da sobrevivência espiritual está na **manutenção do timbre literário** de cada comunicante. Romantismo, Condoreirismo, Parnasianismo e Simbolismo "se ostentam em louçanias de sons e de cores, para afirmar não mais subjetiva, mas **objetivamente, a sobrevivência dos seus intérpretes**". O médium, "quase adolescente sem lastro de cultura poética", recebe os poemas "de jato, e mais — quando de alguns autores não conhece uma estrofe". Aplicação direta do critério de Kardec da [[wiki/conceitos/identidade-dos-espiritos|identidade dos Espíritos]] (LM cap. XXIV) — não a um espírito isolado, mas a um corpus de 55 vozes simultâneas.
+Eixo programático da 1ª edição. O prefácio editorial fixa a tese: a prova da sobrevivência espiritual está na **manutenção do timbre literário** de cada comunicante. Romantismo, Condoreirismo, Parnasianismo e Simbolismo "se ostentam em louçanias de sons e de cores, para afirmar não mais subjetiva, mas **objetivamente, a sobrevivência dos seus intérpretes**". O médium, "um quase adolescente, sem lastro, portanto, de grande cultura", recebe os poemas "de jato, e mais — quando de alguns autores não conhece uma estrofe". Aplicação direta do critério de Kardec da [[wiki/conceitos/identidade-dos-espiritos|identidade dos Espíritos]] (LM cap. XXIV) — não a um espírito isolado, mas a um corpus de 55 vozes simultâneas.
 
 Concretude do critério visível em casos como **Augusto dos Anjos** (cap. 15): o poema de abertura ("Eu, Voz do Infinito") preserva o vocabulário científico-orgânico do *Eu* — "expressões orgânicas das formas", "embrião inicial", "atavismo revivendo", "cerebralidade putrescível", "molécula sofrendo afastada do Todo Universal" — agora **redirecionado para a confissão da concepção panteística como erro** e a abertura para a doutrina espírita. O estilo é o mesmo; a teologia, corrigida.
 
@@ -48,14 +48,14 @@ Concretude do critério visível em casos como **Augusto dos Anjos** (cap. 15): 
 Psicografia de Humberto para a reedição. Texto curto que articula três teses operacionais:
 
 1. **Continuidade da consciência e dos interesses**: *"Hão-de estranhar que os mortos prossigam com as mesmas tendências, tangendo os mesmos assuntos que aí constituíam a série de suas preocupações."* Resposta direta à objeção materialista de que a sobrevivência exigiria ruptura ontológica.
-2. **Determinismo sensorial por Esfera**: *"Cada Esfera da vida está subordinada a certo determinismo, no domínio do conhecimento e da sensação."* Os "vivos do Além" e os "vivos da Terra" não enxergam por prismas idênticos — alinhamento estrito com a teoria perispiritual de [[wiki/obras/livro-dos-espiritos|LE]] q. 257-261 (estado errante) e [[wiki/obras/genese|A Gênese]] cap. XIV.
+2. **Determinismo sensorial por Esfera**: *"Cada Esfera da vida está subordinada a certo determinismo, no domínio do conhecimento e da sensação."* Os "vivos do Além" e os "vivos da Terra" não enxergam por prismas idênticos — alinhamento estrito com a teoria perispiritual de [[wiki/obras/livro-dos-espiritos|LE]] q. 223-233 (Espíritos errantes) e [[wiki/obras/genese|A Gênese]] cap. XIV.
 3. **Convocação ativa do Além ao auxílio dos vivos**: ecoando o gesto histórico do almirante Tōgō no cemitério de Oogama após Tsushima, Humberto formula a sentença que dá título ao prefácio: *"De pé, os mortos!… porque os vivos da Terra se perdem nos abismos tenebrosos."*
 
 O texto é **anterior a *[[wiki/obras/boa-nova|Boa Nova]]*** (1941) e funciona como inflexão temática inicial do Humberto-espírito — pré-evangélica em escopo, mas já claramente assistencial.
 
 ### Cristo como centro recorrente
 
-Tema transversal a todos os 55 poetas, independente da escola literária. Romântico ou parnasiano, condoreiro ou simbolista, cada autor inscreve Jesus como referência redentora. Abel Gomes (cap. 1) fixa o eixo: *"Mas vós tendes Jesus em cada dia. / Trabalhemos na dor ou na alegria, / Na conquista de luz da Vida Eterna."* Alberto de Oliveira (cap. 3): *"E no escuro bulcão só Jesus persevera, / Como a luz imortal do amor que nunca morre."* Valado Rosas (cap. 55), fechando a obra: *"Feliz quem pode na dor terrestre / Seguir o Mestre com sua cruz."*
+Tema recorrente, independente da escola literária, embora não universal: cerca de metade dos 55 capítulos nomeia Jesus como referência redentora; outros falam só de Deus, e alguns tratam da dor, da morte e da sobrevivência sem nomear nenhum dos dois. Abel Gomes (cap. 1) fixa o eixo: *"Mas vós tendes Jesus em cada dia. / Trabalhemos na dor ou na alegria, / Na conquista de luz da Vida Eterna."* Alberto de Oliveira (cap. 3): *"E no escuro bulcão só Jesus persevera, / Como a luz imortal do amor que nunca morre."* Valado Rosas (cap. 55), fechando a obra: *"Feliz quem pode na dor terrestre / Seguir o Mestre com sua cruz."*
 
 A monotonia temática (apontada por críticos parnasianos como objeção à autenticidade) é resposta ela própria à doutrina: a vida no Além converge naturalmente para Jesus como [[wiki/personalidades/jesus|Diretor angélico do orbe]] (cf. [[wiki/obras/o-consolador]], q. 282), não há contradição em que vozes diversas falem do mesmo centro.
 
@@ -67,7 +67,7 @@ A monotonia temática (apontada por críticos parnasianos como objeção à aute
 
 Peça didática: reencarnação como **inversão de papéis para reaprendizagem moral** (senhor → escravo), com fechamento na ascensão final — *"Em suavíssima unção, / A pobre alma orando, / Chorando, / Nessa prece / Reconhece / A alvorada de sua redenção!"* Aplicação literal de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. V (provas voluntárias) e do regime de causa e efeito de [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|Lei de Causa e Efeito]]. A escolha de deixar este caso paradigmático em capítulo anônimo (sem cápsula biográfica) reforça o caráter de **parábola doutrinária** sobre confissão biográfica.
 
-### Eixos transversais nos demais 54 poemas
+### Eixos transversais nos demais 54 capítulos
 
 - **Sobrevivência consciente da personalidade** (Albérico Lobo, cap. 2: *"Viajor vacilante e extenuado / Depois de atravessar a sombra imensa, / Encontrei o país abençoado / Onde vive a celeste recompensa"*).
 - **Dor como pedagogia** (Alfredo Nora, cap. 4: *"É natural que padeça / A minha pobre cabeça / Perante a Luz, face a face"*; Valado Rosas, cap. 55: *"Graça divina de haver sofrido, / De ser vencido no mundo vão"*).
@@ -109,11 +109,11 @@ Personalidades com página própria na wiki:
 
 ## Divergências
 
-**Nenhuma divergência estrutural com Kardec identificada.** Os três prefácios e os 55 poemas sustentam doutrina alinhada ao Pentateuco: sobrevivência consciente, continuidade da personalidade no Além, primazia de Jesus, reencarnação como pedagogia, dor como instrutora, [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] como condição da Terra. Linguagem poética eventual ("paraísos siderais", "harmonias dos Paganinis siderais", "ventura sem termos") é metafórica romântico-simbolista — não fixa doutrina sobre topografia espiritual e não conflita com a escala de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. III.
+**Nenhuma divergência estrutural com Kardec identificada.** Os três prefácios e os poemas dos 55 autores sustentam doutrina alinhada ao Pentateuco: sobrevivência consciente, continuidade da personalidade no Além, primazia de Jesus, reencarnação como pedagogia, dor como instrutora, [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] como condição da Terra. Linguagem poética eventual ("paraísos siderais", "um hino de amor / Dos Paganinis siderais", "ventura sem termos") é metafórica romântico-simbolista — não fixa doutrina sobre topografia espiritual e não conflita com a escala de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. III.
 
 ## Fontes
 
 - XAVIER, Francisco Cândido. *Parnaso de Além-Túmulo: Poesias Mediúnicas*. Rio de Janeiro: FEB, 1932. Edição: [[raw/mediuns/chico-xavier/diversos/parnaso-de-alem-tumulo]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Pat/PatIntr.htm>.
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Pat/PatIntro.html>.
 - KARDEC, Allan. *O Livro dos Médiuns*, cap. XXIV ("Da identidade dos Espíritos"). Edição: [[raw/kardec/pentateuco/livro-dos-mediuns]].
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. III, V e XVII. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

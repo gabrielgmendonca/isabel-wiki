@@ -20,9 +20,9 @@ A resposta canônica está no **item 22 do cap. XXVII do Evangelho Segundo o Esp
 
 ## Comentário de Kardec
 
-V. Monod assina esta instrução, mas Kardec a reproduz na seção "Instruções dos Espíritos" do cap. XXVII, sob a rubrica "Maneira de orar" — sinal de que a passa pelo crivo do controle universal e a integra como ensino canônico. A instrução converge com o que o próprio Kardec já fixara nos itens 6-11 do mesmo capítulo: a prece não muda os decretos de Deus (item 6); o que se obtém são "a coragem, a paciência e a resignação" e "os meios de se tirar por si mesmo das dificuldades, mediante ideias que fará lhe sugiram os bons Espíritos" (item 7); e a alegoria do viajante perdido no deserto (item 8) ilustra a economia espiritual do socorro: ele vem como **inspiração**, não como milagre, deixando ao homem o mérito da ação.
+V. Monod assina esta instrução, mas Kardec a reproduz na seção "Instruções dos Espíritos" do cap. XXVII, sob a rubrica "Maneira de orar", o que a incorpora ao ESE. A instrução converge com o que o próprio Kardec já fixara nos itens 6-11 do mesmo capítulo: a prece não muda os decretos de Deus (item 6); o que se obtém são "a coragem, a paciência e a resignação" e "os meios de se tirar por si mesmo das dificuldades, mediante ideias que fará lhe sugiram os bons Espíritos" (item 7); e a alegoria do viajante perdido no deserto (item 8) ilustra a economia espiritual do socorro: ele vem como **inspiração**, não como milagre, deixando ao homem o mérito da ação.
 
-V. Monod acrescenta a parte propriamente pastoral: o diagnóstico do **pedido mal formulado**. A maior parte das pessoas, diz ele, pede "o bom êxito para os seus empreendimentos terrenos" — e depois acusa a Providência de não atender. Mas o pedido era inadequado desde o início. O pedido bem feito tem dois andares: (1) **paciência, resignação, fé** — para sustentar a prova enquanto ela durar; (2) **melhoria moral própria** — porque é da melhoria interior que decorrem, "por acréscimo", as consolações e graças que mudam a experiência da vida.
+V. Monod acrescenta a parte propriamente pastoral: o diagnóstico do **pedido mal formulado**. A maior parte das pessoas, diz ele, pede o bom êxito para os seus empreendimentos terrenos — e depois acusa a Providência de não atender. Mas o pedido era inadequado desde o início. O pedido bem feito tem dois andares: (1) **paciência, resignação, fé** — para sustentar a prova enquanto ela durar; (2) **melhoria moral própria** — porque é da melhoria interior que decorrem, "por acréscimo", as consolações e graças que mudam a experiência da vida.
 
 ## Análise
 
@@ -36,15 +36,15 @@ E também:
 
 Tiago e V. Monod descrevem o mesmo fato em vocabulários diferentes. **Há um pedido que se obtém com confiança — o pedido por sabedoria, discernimento, melhoria moral.** E há um pedido que sistematicamente não se obtém — o pedido pelo desfecho material que satisfaça o desejo egoísta. Não porque Deus seja avaro, mas porque Deus não administra a vida humana como concessão de privilégios; administra-a como escola de progresso. Conceder a riqueza ou abreviar a prova quando o caráter ainda precisa formar-se seria **roubar do educando o exercício** que o educa.
 
-A formulação cristã matriz está em Mt 6:33: "Buscai primeiro o reino de Deus e a sua justiça, e tudo o mais vos será acrescentado." A prece bem feita organiza essa prioridade: pede primeiro o reino (a melhoria moral, a paz interior, a sabedoria); o "tudo o mais" — quando vier — vem por acréscimo, e quando não vier, é porque a falta dele faz parte da formação.
+A formulação cristã matriz está em Mt 6:33: "Buscai primeiro o reino de Deus e a sua justiça, e tudo o mais vos será" acrescentado. A prece bem feita organiza essa prioridade: pede primeiro o reino (a melhoria moral, a paz interior, a sabedoria); o "tudo o mais" — quando vier — vem por acréscimo, e quando não vier, é porque a falta dele faz parte da formação.
 
 Três precisões pastorais:
 
-1. **Não é proibido pedir o desfecho material** — é só inútil. A prece honesta pode (e talvez deva) verbalizar o desejo concreto, porque entregá-lo a Deus já é parte do trabalho interior. O que V. Monod ensina é que o pedido **principal** não pode ser esse; precisa ser o pedido pela melhoria moral. O resto entra como contexto, não como petição central.
+1. **Não é proibido pedir o desfecho material** — é só inútil. Por leitura nossa, a prece honesta pode verbalizar o desejo concreto, porque entregá-lo a Deus já é parte do trabalho interior. O que V. Monod ensina é que o pedido **principal** não pode ser esse; precisa ser o pedido pela melhoria moral. O resto entra como contexto, não como petição central.
 
 2. **"Resignação" aqui não é passividade.** É o que [[wiki/conceitos/resignacao|resignação]] sempre foi na Doutrina: aceitação ativa do que não está ao alcance da vontade própria, combinada com esforço pleno no que está. O homem que pede paciência e resignação não está pedindo licença para cruzar os braços — está pedindo a têmpera para agir e seguir agindo enquanto a prova durar.
 
-3. **A "torrente de graças e consolações" é experiencial, não promessa de prosperidade.** V. Monod descreve o que de fato acontece com quem se entrega à melhoria moral: a paz interior se assenta, as inspirações elevadas chegam mais límpidas, o sentido das provas se revela aos poucos, a relação com os outros melhora, e o sofrimento — embora não desapareça — perde a parte que vinha da resistência egoísta a ele. É a "paz que excede todo o entendimento" de Filipenses 4:7. Quem orou bem ao longo de uma prova pesada reconhece a descrição.
+3. **A torrente de graças e consolações é experiencial, não promessa de prosperidade.** V. Monod descreve o que de fato acontece com quem se entrega à melhoria moral: a paz interior se assenta, as inspirações elevadas chegam mais límpidas, o sentido das provas se revela aos poucos, a relação com os outros melhora, e o sofrimento — embora não desapareça — perde a parte que vinha da resistência egoísta a ele. É a paz "que excede todo o entendimento" de Filipenses 4:7. Quem orou bem ao longo de uma prova pesada reconhece a descrição.
 
 ## Conceitos relacionados
 

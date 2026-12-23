@@ -16,7 +16,7 @@ Que critérios a codificação de Kardec oferece para distinguir uma comunicaç�
 
 Kardec classifica as comunicações em quatro categorias — **grosseiras, frívolas, sérias e instrutivas** — e vincula cada uma diretamente ao grau do Espírito comunicante na [[wiki/conceitos/escala-espirita]]:
 
-> "As comunicações hão de refletir a elevação, ou a baixeza de suas ideias, o saber e a ignorância deles, seus vícios e suas virtudes; numa palavra, elas não se hão de assemelhar mais do que as dos homens, desde os selvagens até o mais ilustrado europeu." (LM, 2ª parte, cap. X, item 133)
+> "que estas hão de refletir a elevação, ou a baixeza de suas ideias, o saber e a ignorância deles, seus vícios e suas virtudes; que, numa palavra, elas não se hão de assemelhar mais do que as dos homens, desde os selvagens até o mais ilustrado europeu." (LM, 2ª parte, cap. X, item 133)
 
 Portanto, **nem toda mensagem psicografada tem o mesmo valor**. A veracidade depende, antes de tudo, de *quem* comunica — e a escala espírita fornece a régua para essa avaliação.
 
@@ -81,7 +81,7 @@ O capítulo XXXI do LM (Dissertações espíritas — Comunicações apócrifas)
 
 - **Falso "Vicente de Paulo" (comunicação XXIX)**: afirma que há mais lugares ignorados do que conhecidos na Terra e anuncia a descoberta de um continente. Kardec diagnostica: "dizer que essas terras são povoadas e que Deus as conserva ocultas dos homens [...] é acreditar demasiado na confiança cega daqueles a quem semelhantes absurdos são propinados" (LM, 2ª parte, cap. XXXI, nota à comunicação XXIX).
 
-- **Verdadeiro "Vicente de Paulo" (comunicação XXX)**: no mesmo círculo, uma segunda comunicação sob o mesmo nome apresenta "ideias justas, profundas, sensatas" e pode ser atribuída sem receio ao Espírito (LM, 2ª parte, cap. XXXI, nota à comunicação XXX).
+- **Verdadeiro "Vicente de Paulo" (comunicação XXX)**: no mesmo círculo, uma segunda comunicação sob o mesmo nome apresenta ideias justas, profundas, sensatas e pode ser atribuída sem receio ao Espírito (LM, 2ª parte, cap. XXXI, nota à comunicação XXX).
 
 - **Falso "Napoleão" (comunicação XXXI)**: linguagem verbosa e burlesca, incompatível com o "estilo breve e conciso" que Napoleão tinha em vida. Kardec conclui: "talvez seja do Espírito de algum soldado que se chamava Napoleão" (LM, 2ª parte, cap. XXXI, nota à comunicação XXXI).
 
@@ -114,7 +114,7 @@ A [[wiki/conceitos/escala-espirita]] ajuda a entender os três graus de influên
 | Grau | Mecanismo | Risco |
 |------|-----------|-------|
 | **[[wiki/conceitos/obsessao|Obsessão simples]]** | Espírito se impõe ao médium, impede comunicação com outros; o médium reconhece a felonia | Desagradável, raramente engana (LM, 2ª parte, cap. XXIII, item 238) |
-| **Fascinação** | Espírito produz ilusão direta no pensamento do médium; paralisa-lhe o raciocínio; inspira confiança cega | Gravíssimo — "nem os homens de mais espírito estão isentos" (LM, 2ª parte, cap. XXIII, item 239) |
+| **Fascinação** | Espírito produz ilusão direta no pensamento do médium; paralisa-lhe o raciocínio; inspira confiança cega | Gravíssimo — "nem os homens de mais espírito" estão isentos (LM, 2ª parte, cap. XXIII, item 239) |
 | **Subjugação** | Constrangimento que pode ser moral ou corporal; domínio parcial ou total | Perda temporária de autonomia (LM, 2ª parte, cap. XXIII, item 240) |
 
 Na **fascinação**, o médium torna-se incapaz de discernir o embuste; "o que o fascinador mais teme são as pessoas que veem claro" (LM, 2ª parte, cap. XXIII, item 239). Por isso Kardec insiste que a análise nunca deve ser feita apenas pelo médium, mas pelo grupo.
@@ -130,7 +130,7 @@ A partir do ensino de Kardec, pode-se propor o seguinte roteiro de análise:
 5. **Submeter ao crivo da razão e do bom senso** — "não há outro critério, senão o bom senso, para se aquilatar do valor dos Espíritos" (LM, 2ª parte, cap. XXIV, item 267, 1.º).
 6. **Confrontar com a doutrina estabelecida** — toda comunicação que contradiga os princípios fundamentais da codificação ou "as leis imutáveis da natureza" é suspeita (LM, 2ª parte, cap. XXIV, item 267, 18.º).
 7. **Verificar as circunstâncias** — qual o perfil moral do médium? Qual a seriedade do ambiente? Houve verificação ou aceitação cega?
-8. **Buscar o "Controle Universal do Ensino dos Espíritos" (CUEE)** — a concordância de comunicações obtidas por médiuns diferentes, em lugares diferentes, é a garantia máxima de autenticidade (LE, Introdução, item XIII).
+8. **Buscar o "Controle Universal do Ensino dos Espíritos" (CUEE)** — a concordância de comunicações obtidas por médiuns diferentes, em lugares diferentes, é a garantia máxima de autenticidade (ESE, Introdução, item II).
 
 ## 8. Conclusão
 
@@ -148,7 +148,7 @@ A escala espírita não é mera classificação teórica — é ferramenta de an
 
 - [[wiki/conceitos/escala-espirita]]
 - [[wiki/obras/livro-dos-espiritos]]
-- [[wiki/obras/livro-dos-mediuns]] *(a ser criada no ingest em andamento)*
+- [[wiki/obras/livro-dos-mediuns]]
 - [[wiki/personalidades/sao-luis]]
 - [[wiki/personalidades/allan-kardec]]
 

@@ -26,7 +26,7 @@ Nos dois programas, Chico Xavier foi interrogado sobre o modo como recebe os liv
 
 Chico não nega que o médium participe; nega que a participação explique tudo. Confirma os dados do casal Ibsen (mais de 400 comunicantes) e diz que seria impossível conhecer o estilo de todos, pois trabalhou em fábrica, no comércio e 30 anos no Ministério da Agricultura (0:37:32). Respeita o ponto de vista do entrevistador, como respeita "qualquer homem de ciência" que ainda não aceita o realismo da mediunidade. A fala é um argumento de fato: o que ele não conhecia não pode ter saído da sua memória.
 
-**Nas obras de Chico Xavier.** André Luiz define o animismo como "o animismo ou conjunto dos fenômenos psíquicos produzidos com a cooperação consciente ou inconsciente dos médiuns em ação" (André Luiz / Chico Xavier, [[wiki/obras/mecanismos-da-mediunidade|*Mecanismos da Mediunidade*]], cap. 23, item 1), tratando-o como fenômeno real, não como refutação da comunicação espiritual. Ver [[wiki/conceitos/animismo]].
+**Nas obras de Chico Xavier.** André Luiz define o animismo como o "animismo ou conjunto dos fenômenos psíquicos produzidos com a cooperação consciente ou inconsciente dos médiuns em ação" (André Luiz / Chico Xavier, [[wiki/obras/mecanismos-da-mediunidade|*Mecanismos da Mediunidade*]], cap. 23, item 1), tratando-o como fenômeno real, não como refutação da comunicação espiritual. Ver [[wiki/conceitos/animismo]].
 
 **No Pentateuco.** Kardec admite a parte do médium: "é fora de dúvida que o Espírito do médium pode agir por si mesmo. Isso, porém, não é razão para que outros não atuem igualmente, por seu intermédio" (LM, 2ª parte, cap. XIX, item 223, 2ª). E manda distinguir "pela natureza das comunicações": "Estuda as circunstâncias e a linguagem e distinguirás" (LM, 2ª parte, cap. XIX, item 223, 3ª). O argumento de Chico, o conteúdo ignorado pelo médium, é exatamente o critério que Kardec manda aplicar.
 
@@ -108,7 +108,7 @@ Chico diz que Emmanuel lhe informou que, "em outras vidas", abusou da inteligên
 
 **Nas obras de Chico Xavier.** A ideia de um compromisso prévio com a mediunidade aparece na sua tradição oral, mas a wiki não localizou nas obras psicografadas consultadas uma afirmação equivalente. Fica como testemunho de Chico, nível 3.
 
-**No Pentateuco.** Kardec ensina que "os conhecimentos adquiridos jamais os perde o Espírito" (LM, 2ª parte, cap. XIX, item 223, 20ª) e que a mediunidade é concedida a quem "precisa mais do que as outras [pessoas], para se melhorarem" (LM, 2ª parte, cap. XX, item 226, 2ª). Não trata de escolha mediúnica anterior ao nascimento de uma pessoa em particular. Registrar como relato pessoal, sem generalizar.
+**No Pentateuco.** Kardec ensina que "os conhecimentos adquiridos jamais os perde o Espírito" (LM, 2ª parte, cap. XIX, item 223, 20ª) e que a mediunidade é concedida a quem "precisam mais do que as outras [pessoas], para se melhorarem" (LM, 2ª parte, cap. XX, item 226, 2ª). Não trata de escolha mediúnica anterior ao nascimento de uma pessoa em particular. Registrar como relato pessoal, sem generalizar.
 
 ### Emmanuel e o padre Manuel da Nóbrega
 
@@ -123,7 +123,7 @@ Chico dá "testemunho" de que Emmanuel sempre confirmou a identidade e diz dever
 
 **Nas obras de Chico Xavier.** O prefácio de *Há Dois Mil Anos* apresenta Emmanuel como "o ex-senador Públio Lentulus" (Emmanuel / Chico Xavier, [[wiki/obras/ha-dois-mil-anos|*Há Dois Mil Anos*]], "Ao leitor", item 1). A identificação com Nóbrega é outra vida do mesmo Espírito; ver [[wiki/personalidades/emmanuel]].
 
-**No Pentateuco.** Kardec adverte que "a identidade dos Espíritos das personagens antigas é a mais difícil de se conseguir, tornando-se muitas vezes impossível" e que então se fica "adstrito a uma apreciação puramente moral" (LM, 2ª parte, cap. XXIV, item 255). A identidade histórica de Emmanuel é testemunho de Chico, não prova material; julga-se pelo conteúdo moral e doutrinário das mensagens.
+**No Pentateuco.** Kardec adverte que "a identidade dos Espíritos das personagens antigas é a mais difícil de se conseguir, tornando-se muitas vezes impossível" e que então se fica adstrito "a uma apreciação puramente moral" (LM, 2ª parte, cap. XXIV, item 255). A identidade histórica de Emmanuel é testemunho de Chico, não prova material; julga-se pelo conteúdo moral e doutrinário das mensagens.
 
 ## Gratuidade da mediunidade
 
@@ -155,7 +155,7 @@ Chico confirma que a sua tarefa é o livro. Diz que os amigos espirituais, a ped
 
 **Nas obras de Chico Xavier.** A wiki não localizou nas obras psicografadas uma passagem que trate dessa prática de receitas; a fala vale como testemunho de Chico sobre o seu grupo. Para a mediunidade curativa ver [[wiki/conceitos/mediunidade-curativa]].
 
-**No Pentateuco.** Kardec reconhece os médiuns curadores, que agem "pelo simples toque, pelo olhar, mesmo por um gesto, sem o concurso de qualquer medicação" (LM, 2ª parte, cap. XIV, item 175), e a promessa de Jesus é de alívio: "Vinde a mim, todos vós que estais aflitos e sobrecarregados, que eu vos aliviarei" (ESE, cap. VI, item 1). Kardec não trata de receituário homeopático; a prática descrita é complementar, mas a ênfase de Chico no médico e na gratuidade é compatível com o ensino.
+**No Pentateuco.** Kardec reconhece os médiuns curadores, que agem "pelo simples toque, pelo olhar, mesmo por um gesto, sem o concurso de qualquer medicação" (LM, 2ª parte, cap. XIV, item 175), e a promessa de Jesus é de alívio: "Vinde a mim, todos vós que estais aflitos e sobrecarregados, que eu vos aliviarei" (ESE, cap. VI, item 1). O Pentateuco não trata de receituário homeopático (a homeopatia é tema da *Revista*: RE, ago/1863 e mar/1867); a prática descrita é complementar, mas a ênfase de Chico no médico e na gratuidade é compatível com o ensino.
 
 ## Médiuns lembrados, cura e materialização
 
@@ -247,7 +247,7 @@ Chico psicografa em silêncio, com música de fundo (3:21:30 a 3:34:18), e lê o
 
 ## Síntese
 
-- **Participação do médium e conteúdo desconhecido.** Chico não nega o papel do médium; sustenta que centenas de autores escreveram "à maneira deles" sem que ele os conhecesse. É o critério do conteúdo que Kardec propõe (LM, 2ª parte, cap. XIX, item 223).
+- **Participação do médium e conteúdo desconhecido.** Chico não nega o papel do médium; sustenta que centenas de autores escreveram "à maneira deles" sem que ele os conhecesse. Kardec também reconhece esse papel do Espírito do médium (LM, 2ª parte, cap. XIX, item 223).
 - **Emmanuel como professor e disciplinador.** Corrige a linguagem, impõe serenidade mental, filtra o que passa e revê as páginas. A figura corresponde ao Espírito protetor do ensino de Kardec (LE, q. 495), com a ressalva de que a disciplina em detalhe é testemunho de Chico.
 - **Gratuidade.** O episódio do pai e a resposta de Chico aplicam o "dai de graça" (ESE, cap. XXVI), e Emmanuel cita o desinteresse como base da mediunidade.
 - **Mediunidade não é privilégio.** Ana Prado e Arigó mostram que a faculdade não poupa o médium das provas da vida e da morte. Chico lê a desencarnação violenta como possível misericórdia, ponto que o Pentateuco não trata.

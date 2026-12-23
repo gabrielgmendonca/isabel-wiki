@@ -32,4 +32,4 @@ Revelou que na existência anterior já ficara cego aos trinta anos, devido a ex
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Joseph Maitre". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Joseph Maitre". Trad. Maria Leonor Loureiro. IPEAK.

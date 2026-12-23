@@ -18,7 +18,7 @@ Os Espíritos superiores ensinam que a resignação nasce da fé raciocinada: qu
 
 ### Resignação e bem-aventuranças
 
-Jesus proclama: "Bem-aventurados os aflitos, porque serão consolados" (S. Mateus, 5:4). Kardec interpreta: a consolação vem para os que aceitam seus sofrimentos com resignação e fé, não para os que se revoltam nem para os que buscam o esquecimento nos prazeres materiais (ESE, cap. V).
+Jesus proclama: "Bem-aventurados os que choram, pois que serão consolados" (S. Mateus, 5:4, em ESE, cap. V, item 1). Kardec interpreta: a consolação vem para os que aceitam seus sofrimentos com resignação e fé, não para os que se revoltam nem para os que buscam o esquecimento nos prazeres materiais (ESE, cap. V).
 
 ### Limites da resignação
 

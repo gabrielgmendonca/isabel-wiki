@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Espírito veterano de "Nosso Lar", **chefe das Câmaras de Retificação** no Ministério da Regeneração. Aparece a partir do cap. 27 de *Nosso Lar* (1944), quando [[wiki/personalidades/andre-luiz|André Luiz]], em sua primeira designação para o trabalho efetivo, é encaminhado a essa instituição de socorro a desencarnados perturbados. Acolhe André como instrutor e segundo orientador da obra (depois de [[wiki/personalidades/clarencio|Clarêncio]] e [[wiki/personalidades/lisias|Lísias]]).
+Espírito veterano de "Nosso Lar", **chefe das Câmaras de Retificação** no Ministério da Regeneração. Aparece a partir do cap. 26 de *Nosso Lar* (1944), quando [[wiki/personalidades/andre-luiz|André Luiz]], em sua primeira designação para o trabalho efetivo, é encaminhado a essa instituição de socorro a desencarnados perturbados. Acolhe André como instrutor e segundo orientador da obra (depois de [[wiki/personalidades/clarencio|Clarêncio]] e [[wiki/personalidades/lisias|Lísias]]).
 
 Casado duas vezes na Terra com Hilda e Luciana; recebe ambas em sua casa em "Nosso Lar", reorganizando o lar **na base da fraternidade legítima** (cap. 38) — caso paradigmático na obra para a tese de que o casamento espiritual é "alma com alma" e os demais arranjos terrenos são "conciliações indispensáveis à solução de necessidades ou processos retificadores".
 
@@ -19,9 +19,9 @@ Casado duas vezes na Terra com Hilda e Luciana; recebe ambas em sua casa em "Nos
 A função narrativa de Tobias é dupla: orientador clínico das Câmaras e exemplo doméstico de superação do ciúme inferior.
 
 - **Clínico das Câmaras de Retificação** — conduz André pelas enfermarias do Ministério da Regeneração, apresentando o quadro dos "contrabandistas na vida eterna": criaturas que supuseram que o prazer criminoso, o poder do dinheiro e a revolta contra a lei "atravessariam as fronteiras do túmulo" (cap. 27). Aplica passes de fortalecimento que provocam, nos pacientes, expulsão de "fluidos venenosos" pela boca — abertura da limpeza fluídica.
-- **Pedagogo da serenidade** — corrige a curiosidade ansiosa de André ("calem-se. Nada de qualidades que não possuo"), insiste na fraternidade como pré-requisito de toda caridade real, ensina que **o medo é "dos piores inimigos da criatura, por alojar-se na cidadela da alma"** (cap. 42).
-- **Caso Tobias** (cap. 38) — apresenta as duas esposas e narra, com Hilda e Luciana, a vitória sobre o ciúme. Frase-chave: "**O verdadeiro casamento é de almas e essa união ninguém poderá quebrantar.** Os demais arranjos são conciliações indispensáveis à solução de necessidades ou processos retificadores, embora todos sejam sagrados."
-- **Crítico do "valor essencial do tempo"** (cap. 37) — esclarece a André que o bônus-hora afere serviço, mas o valor espiritual último cabe ao Pai: "Cada filho acerta contas com o Pai, conforme o emprego da oportunidade, ou segundo suas obras."
+- **Pedagogo da serenidade** — insiste na fraternidade como base da vida em comum: "como podemos aspirar à companhia de seres angélicos, se ainda não somos nem mesmo fraternos uns com os outros?" (cap. 38).
+- **Caso Tobias** (cap. 38) — apresenta as duas esposas e narra, com Hilda e Luciana, a vitória sobre o ciúme. Frase-chave: "**o verdadeiro casamento é de almas e essa união ninguém poderá quebrantar**"; e, na voz de Luciana: "O matrimônio espiritual realiza-se, alma com alma, representando os demais simples conciliações indispensáveis à solução de necessidades ou processos retificadores, embora todos sejam sagrados."
+- **Crítico do valor essencial do tempo** (cap. 37) — esclarece a André que o bônus-hora afere serviço, mas o valor espiritual último cabe ao Pai: "Cada filho acerta contas com o Pai, conforme o emprego da oportunidade, ou segundo suas obras."
 
 Personagem-aprofundamento: enquanto Clarêncio acolhe e Lísias introduz, Tobias **forma**. A maior parte das lições difíceis da segunda metade da obra passa por sua mediação.
 
@@ -31,9 +31,9 @@ Personagem-aprofundamento: enquanto Clarêncio acolhe e Lísias introduz, Tobias
 
 ## Citações relevantes
 
-> "São contrabandistas na vida eterna. Acreditavam que as mercadorias propriamente terrestres teriam o mesmo valor nos Planos do Espírito. [...] Esqueceram de cambiar as posses materiais em créditos espirituais." (Tobias a André Luiz sobre os internados das Câmaras, *Nosso Lar*, cap. 27)
+São contrabandistas na vida eterna. Acreditavam que as mercadorias propriamente terrestres teriam o mesmo valor nos Planos do Espírito. [...] Esqueceram de cambiar as posses materiais em créditos espirituais. (Tobias a André Luiz sobre os internados das Câmaras, *Nosso Lar*, cap. 27)
 
-> "O verdadeiro casamento é de almas e essa união ninguém poderá quebrantar. [...] Os casos dessa natureza são resolvidos nos alicerces da fraternidade legítima." (Tobias a André Luiz, *Nosso Lar*, cap. 38)
+> "Os casos dessa natureza são resolvidos nos alicerces da fraternidade legítima, reconhecendo-se que o verdadeiro casamento é de almas e essa união ninguém poderá quebrantar." (Tobias a André Luiz, *Nosso Lar*, cap. 38)
 
 > "Cada filho acerta contas com o Pai, conforme o emprego da oportunidade, ou segundo suas obras." (Tobias a André Luiz, *Nosso Lar*, cap. 37)
 

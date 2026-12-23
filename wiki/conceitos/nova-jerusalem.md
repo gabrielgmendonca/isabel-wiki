@@ -18,7 +18,7 @@ A imagem aparece em três passos do Apocalipse:
 
 > "E vi um novo céu, e uma nova terra. Porque já o primeiro céu e a primeira terra passaram, e o mar já não existe. E eu, João, vi a santa cidade, a nova Jerusalém, que de Deus descia do céu, adereçada como uma esposa ataviada para o seu marido. E ouvi uma grande voz do céu, que dizia: Eis aqui o tabernáculo de Deus com os homens, pois com eles habitará, e eles serão o seu povo, e o mesmo Deus estará com eles, e será o seu Deus. E Deus limpará de seus olhos toda a lágrima; e não haverá mais morte, nem pranto, nem clamor, nem dor; porque já as primeiras coisas são passadas. E o que estava assentado sobre o trono disse: Eis que faço novas todas as coisas." (Ap 21:1–5)
 
-A passagem é citada **explicitamente** por Kardec em [[wiki/obras/genese|Gênese]] cap. XVIII ("Os tempos chegados") como **profecia direta da transição planetária**. É a única retomada não-alegórica do Apocalipse na Codificação — Kardec lê todo o resto do livro com cautela alegórica, mas Ap 21:1–5 é tratado como **descrição substantiva do horizonte profético** da humanidade terrestre.
+Kardec não cita a passagem na [[wiki/obras/genese|Gênese]]. A aproximação com o cap. XVIII ("São chegados os tempos"), que trata da renovação moral da humanidade terrestre, é leitura desta wiki.
 
 ## Ensino de Kardec
 
@@ -26,7 +26,7 @@ A passagem é citada **explicitamente** por Kardec em [[wiki/obras/genese|Gênes
 
 A leitura literalista clássica (paterismo medieval, milenarismo dispensacionalista, certas vertentes pentecostais modernas) entende a "nova Jerusalém" como **cidade física** que descerá literalmente do céu para o monte Sião num evento futuro. A medida em "doze mil estádios" (21:16 — c. 2200 km) e os "muros de jaspe" (21:18) são tomados como descrição técnica.
 
-A leitura espírita, sustentada por Kardec em Gênese cap. XVIII e por [[wiki/personalidades/emmanuel|Emmanuel]] em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] caps. 24–25, é firmemente **alegórica**:
+A leitura espírita, coerente com Gênese cap. XVIII e com [[wiki/personalidades/emmanuel|Emmanuel]] em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] caps. 24–25, é firmemente **alegórica**:
 
 - A "cidade" = a **humanidade regenerada** organizada em sociedade moralmente madura.
 - A "**descida do céu**" = a **infusão da influência espiritual elevada** sobre a humanidade encarnada — a [[wiki/conceitos/geracao-nova|geração nova]] de Espíritos mais adiantados que substituem gradualmente os endurecidos no mal (LE q. 1019; Gênese cap. XVIII, item 27).
@@ -48,13 +48,13 @@ A passagem dissolve qualquer leitura elitista ou exclusivista:
 
 > "No meio da sua praça, e de um e de outro lado do rio, estava a árvore da vida, que produz doze frutos, dando seu fruto de mês em mês; e as folhas da árvore são para a saúde das nações." (Ap 22:2)
 
-*"Para a saúde das nações"* (gr. *eis therapeian tōn ethnōn*) é universalização explícita: a regeneração é **para todos os povos**, não para um grupo eleito. Convergência total com a doutrina de Kardec do **progresso indefinido e universal**: nenhum Espírito é definitivamente perdido; a regeneração final alcança a totalidade da humanidade (LE q. 1015–1019; q. 1009; ESE cap. III, item 19 — "este mundo [...] mudar-se-á em planeta de regeneração").
+*"Para a saúde das nações"* (gr. *eis therapeian tōn ethnōn*) é universalização explícita: a regeneração é **para todos os povos**, não para um grupo eleito. Convergência total com a doutrina de Kardec do **progresso indefinido e universal**: nenhum Espírito é definitivamente perdido; a regeneração final alcança a totalidade da humanidade (LE q. 116; q. 1009; ESE cap. III, item 19 — a Terra "mudar-se-á em planeta de regeneração").
 
 Confirmação adicional em Ap 21:24: *"as nações dos salvos andarão à sua luz; e os reis da terra trarão para ela a sua glória e honra"* — até "os reis da terra" (que apareceram antes como cúmplices de Babilônia) acabam **trazendo glória** à humanidade regenerada. É descrição alegórica do **reencontro universal** ao fim do processo.
 
 ### O critério moral, não arbitrário
 
-A aparente exclusão em 21:27 — *"e não entrará nela coisa alguma que contamine, e cometa abominação e mentira"* — não contradiz a universalidade. Convergência com a leitura de Kardec das "penas e gozos futuros" (C&I 2ª parte): o Espírito **não é excluído por decreto arbitrário** — é a **incompatibilidade vibracional** entre seu estado moral e o estado da comunidade regenerada que o mantém afastado, **enquanto persiste no mal**. Quando se reforma, ingressa por sua própria adesão à moral (cf. LE q. 1009; ESE cap. XV, item 10; [[wiki/conceitos/dores-da-alma]]).
+A aparente exclusão em 21:27 — *"e não entrará nela coisa alguma que contamine, e cometa abominação e mentira"* — não contradiz a universalidade. Convergência com a leitura de Kardec das "penas e gozos futuros" (LE, q. 958-1019): o Espírito **não é excluído por decreto arbitrário** — é a **incompatibilidade vibracional** entre seu estado moral e o estado da comunidade regenerada que o mantém afastado, **enquanto persiste no mal**. Quando se reforma, ingressa por sua própria adesão à moral (cf. LE q. 1009; ESE cap. XV, item 10; [[wiki/conceitos/dores-da-alma]]).
 
 A ausência de "noite" (22:5 — *"ali não haverá mais noite, e não necessitarão de lâmpada nem de luz do sol, porque o Senhor Deus os ilumina"*) e do "mar" (21:1 — símbolo do caos primordial em Gn 1:2 e da hostilidade às forças da ordem moral) descreve, na chave espírita, a **consumação da ordem moral** universal, não desaparecimento físico de oceanos e ciclos diurnos.
 
@@ -63,11 +63,11 @@ A ausência de "noite" (22:5 — *"ali não haverá mais noite, e não necessita
 Emmanuel, em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] caps. 24–25, retoma as imagens do Apocalipse e as articula como descrição da **transição planetária**:
 
 - A "nova Jerusalém" é a humanidade que se forma sob a direção do **governo espiritual da Terra** (Comunidade dos Espíritos Puros sob direção de Jesus).
-- O processo é **gradual** — não cataclismo súbito (cf. Gênese cap. XVIII, item 27): *"a Terra alijará todos os Espíritos rebeldes e galvanizados no crime, que não souberam aproveitar a dádiva de numerosos milênios"* (cap. 24).
+- O processo é **gradual** — não cataclismo súbito (cf. Gênese cap. XVIII, item 27): *a Terra "alijará todos os Espíritos rebeldes e galvanizados no crime, que não souberam aproveitar a dádiva de numerosos milênios"* (cap. 24).
 - A geração nova (cf. [[wiki/conceitos/geracao-nova]]) protagoniza a edificação da nova era.
 - O Espiritismo é **força moral indispensável** à transição (cap. 24).
 
-A "descida do céu" da nova Jerusalém é, à luz de Kardec-emmanueliana, **a chegada coletiva dos Espíritos mais adiantados** que reencarnam progressivamente para substituir os obstinados no mal.
+A "descida do céu" da nova Jerusalém é, na leitura que aproxima Kardec e Emmanuel, **a chegada coletiva dos Espíritos mais adiantados** que reencarnam progressivamente para substituir os obstinados no mal.
 
 ## Desdobramentos
 
@@ -77,11 +77,11 @@ A leitura espírita rejeita explicitamente:
 
 1. **Milenarismo literal** (Joaquim de Fiore séc. XII; pré-milenarismo dispensacionalista de Darby séc. XIX; testemunhas de Jeová) — interpretação dos "mil anos" de Ap 20 como reinado físico de Cristo após a parusia.
 2. **Construtivismo terrestre** (utopias políticas de inspiração religiosa) — projetar a nova Jerusalém como projeto civilizacional humano sem a infusão espiritual elevada.
-3. **Escapismo escatológico** (passividade ante o presente esperando a vinda futura) — convergência com a recusa de Kardec ao "espera passiva" em [[wiki/obras/viagem-espirita-em-1862|*Viagem Espírita em 1862*]], Discurso III: a transição depende do **esforço moral ativo** de cada Espírito.
+3. **Escapismo escatológico** (passividade ante o presente esperando a vinda futura): a transição depende do **esforço moral ativo** de cada Espírito.
 
 ### A árvore da vida
 
-Detalhe importante de Ap 22:2 — a "árvore da vida" produzindo "doze frutos" e tendo folhas "para a saúde das nações" retoma a árvore do paraíso original (Gn 2:9; 3:22, 24) **invertendo** a expulsão: o que estava vedado em Gênesis volta acessível na nova Jerusalém. Para o estudo espírita: descrição da **comunhão direta** com a vida divina como horizonte do progresso (cf. LE q. 1015–1019).
+Detalhe importante de Ap 22:2 — a "árvore da vida" produzindo "doze frutos" e tendo folhas "para a saúde das nações" retoma a árvore do paraíso original (Gn 2:9; 3:22, 24) **invertendo** a expulsão: o que estava vedado em Gênesis volta acessível na nova Jerusalém. Para o estudo espírita: descrição da **comunhão direta** com a vida divina como horizonte do progresso (cf. LE q. 116).
 
 A imagem não tem paralelo direto na Codificação, mas converge funcionalmente com a [[wiki/conceitos/vida-espirita|vida espírita]] em sua forma plena (LE q. 84–85; C&I 1ª parte cap. III).
 
@@ -107,7 +107,7 @@ Em estudos e palestras, a "nova Jerusalém" é instrumento útil para:
 - [[wiki/conceitos/vida-espirita]] — comunhão direta com o plano espiritual.
 - [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]] — mecanismo de troca de populações na transição.
 - [[wiki/obras/apocalipse]] — passagem-fonte (caps. 21–22).
-- [[wiki/obras/genese]] — cap. XVIII cita Ap 21:1–5 explicitamente.
+- [[wiki/obras/genese]] — cap. XVIII, renovação moral da Terra (sem citar Ap 21).
 - [[wiki/obras/a-caminho-da-luz]] — caps. 24–25, desenvolvimento por Emmanuel.
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. III (transição planetária).
 - [[wiki/obras/viagem-espirita-em-1862]] — Discurso III (renovação moral, não cataclísmica).
@@ -115,8 +115,8 @@ Em estudos e palestras, a "nova Jerusalém" é instrumento útil para:
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Apocalipse 21:1–22:5.
-- KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. **Cap. XVIII** ("Os tempos chegados") — citação direta de Ap 21:1–5; itens 1–35.
+- KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. **Cap. XVIII** ("Os tempos chegados") — itens 1–35 (não cita o Apocalipse).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. **Cap. III** ("Há muitas moradas na casa de meu Pai"), itens 2–19; cap. XVII (sede perfeitos).
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 776–800 (Lei do Progresso); q. 919 (vontade firme); q. 1009 (nenhuma falta é irremissível); q. 1015–1019 (universalismo do progresso).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 776–800 (Lei do Progresso); q. 911 (vontade firme); q. 1009 (contra a eternidade das penas); q. 116 (universalismo do progresso).
 - KARDEC, Allan. *Viagem Espírita em 1862*. Trad. Wallace Leal V. Rodrigues. IDE. Discurso III (caridade, reforma social e transição planetária).
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. **Caps. 24–25** (transição planetária; nova era; seleção espiritual).

@@ -10,7 +10,7 @@ status: rascunho
 
 ## Pergunta motivadora
 
-A página da obra [[wiki/obras/ha-dois-mil-anos]] registra o capítulo VI do arco "presente" (2ª parte) — intitulado **"Alvoradas do Reino do Senhor"** — como a cena em que *"Lívia é recebida por Jesus"* após o martírio no circo. É uma descrição fiel, mas incompleta: o núcleo doutrinário do capítulo não é a paisagem do Além, e sim um **discurso profético de Jesus**, pronunciado no plano espiritual, que anuncia o eclipse futuro do Evangelho e sua restauração *"dentro das suaves revelações do Consolador"*. A pergunta que este mapa responde é: **o que o capítulo dramatiza do Pentateuco — e até onde essa dramatização permanece dentro de Kardec?**
+A página da obra [[wiki/obras/ha-dois-mil-anos]] registra o capítulo VI da 2ª parte — intitulado **"Alvoradas do Reino do Senhor"** — como a cena em que Lívia é recebida por Jesus após o martírio no circo. É uma descrição fiel, mas incompleta: o núcleo doutrinário do capítulo não é a paisagem do Além, e sim um **discurso profético de Jesus**, pronunciado no plano espiritual, que anuncia o eclipse futuro do Evangelho e sua restauração *"dentro das suaves revelações do Consolador"*. A pergunta que este mapa responde é: **o que o capítulo dramatiza do Pentateuco — e até onde essa dramatização permanece dentro de Kardec?**
 
 A resposta em uma frase: "Alvoradas do Reino do Senhor" é uma tradução romanceada de **ESE cap. VI ("O Cristo Consolador"), a promessa do Espírito de Verdade**, encenada na paisagem das **"muitas moradas" (ESE cap. III)** e fechada pela doutrina de **LE q. 934-936 sobre a afeição que sobrevive à morte** — com um único ponto de divergência, já catalogado, na linguagem das "almas-gêmeas".
 
@@ -38,7 +38,7 @@ O capítulo acompanha a desencarnação de [[wiki/personalidades/livia|Lívia]] 
 
 **(b) O anúncio do Espírito de Verdade.** Jesus profetiza que suas lições serão um dia "espezinhadas e esquecidas" e corrompidas pelo "mercado das cousas sagradas" — mas que a luz de suas verdades não poderá ser sepultada, porque virá o Consolador:
 
-> "Dentro das suaves revelações do Consolador, pela sabedoria e pela verdade, meu verbo se manifestará novamente no mundo… derramarei a minha luz sobre toda a carne." (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, 2ª parte, cap. VI)
+> "Dentro das suaves revelações do Consolador, pela sabedoria e pela verdade, meu verbo se manifestará novamente no mundo" — e, antes, "derramarei a minha luz sobre toda a carne." (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, 2ª parte, cap. VI)
 
 É a mesma promessa que Kardec cita e interpreta:
 
@@ -89,7 +89,7 @@ O valor está na hierarquia de nível 3 (consagrados): leitura **complementar e 
 
 - [[wiki/obras/ha-dois-mil-anos]] — obra de origem; tabela dos 20 capítulos e resumo por eixos.
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — quadro doutrinário do Consolador (cap. VI) e das muitas moradas (cap. III).
-- [[wiki/obras/o-consolador]] · [[wiki/obras/a-luz-do-consolador]] — outras obras de Emmanuel que desdobram o tema do Consolador prometido.
+- [[wiki/obras/o-consolador]] · [[wiki/obras/a-luz-do-consolador]] — a primeira, de Emmanuel; a segunda, crônicas de Yvonne Pereira.
 - [[wiki/sinteses/sermao-do-monte-em-emmanuel]] — mapa-irmão do cruzamento Emmanuel × Pentateuco (o Sermão do Monte nas coletâneas).
 - [[wiki/sinteses/hierarquia-de-autoridade]] — Pentateuco como chave de leitura; consagrados como nível 3.
 
@@ -110,7 +110,7 @@ O valor está na hierarquia de nível 3 (consagrados): leitura **complementar e 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, cap. VI ("Alvoradas do Reino do Senhor"). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, cap. VI ("Alvoradas do Reino do Senhor"). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. VI, itens 1, 3 e 4 (O Cristo Consolador / advento do Espírito de Verdade); cap. III, item 1 (muitas moradas). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 934-936 (dor pelos entes queridos, comunicação e reunião); q. 298-299 (recusa das almas criadas aos pares). Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - *Novo Testamento*. S. João, 14:1-3, 15-17, 26; S. Mateus, 11:28-30.

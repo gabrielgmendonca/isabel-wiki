@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Médico homeopata muito distinto de Albi (Tarn). Morreu em 25 de janeiro de 1865. Célebre por sua bondade e caridade inesgotáveis, especialmente para com os pobres, a quem dava não só remédios gratuitos mas também recursos materiais. Kardec disse dele que era "o cura d'Ars da medicina". Havia abraçado com ardor a doutrina espírita. Comunicou-se espontaneamente no mesmo dia em que Kardec soube de sua morte (30 de janeiro de 1865) e em Montauban no dia seguinte ao falecimento.
+Médico homeopata muito distinto de Albi (Tarn). Morreu em 25 de janeiro de 1865. Célebre por sua bondade e caridade inesgotáveis, especialmente para com os pobres, a quem dava não só remédios gratuitos mas também recursos materiais. Kardec escreveu que se podia dizer dele "que era o cura d’Ars da medicina". Havia abraçado com ardor a doutrina espírita. Comunicou-se espontaneamente no mesmo dia em que Kardec soube de sua morte (30 de janeiro de 1865) e em Montauban no dia seguinte ao falecimento.
 
 ## Situação no mundo espiritual
 
@@ -36,4 +36,4 @@ Tão logo se libertou, dedicou-se a cuidar espiritualmente de doentes, inclusive
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "O Doutor Demeure". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "O Doutor Demeure". Trad. Maria Leonor Loureiro. IPEAK.

@@ -58,34 +58,34 @@ Definição canônica retomada de OQE e LE:
 
 - O perispírito penetra os corpos e os atravessa "como a luz atravessa os corpos transparentes" — daí o erro de imaginar que os Espíritos se introduzam por buracos de fechadura ou tubos de chaminé (item 11).
 - **Aparições**: o Espírito faz o perispírito sofrer "uma espécie de modificação molecular que o torna visível e mesmo tangível" — fenômeno análogo ao do vapor que se condensa (item 12).
-- O perispírito é o único agente em todos os fenômenos físicos — mesas girantes, levitações, transportes, batidas (raps), escrita mediúnica. "É com a ajuda do seu perispírito que o Espírito faz os médiuns escreverem, falarem ou desenharem; não tendo mais corpo tangível para atuar ostensivamente, ele se serve do corpo do médium, de quem empresta os órgãos" (item 13).
-- **Crítica a um equívoco frequente**: nas mesas falantes, "o Espírito não está na mesa, mas ao lado, tal como estaria se estivesse vivo". Abraçar a mesa que comunica é "absolutamente como se elas abraçassem o bastão do qual um amigo se serve para dar pancadas" (item 14).
+- O perispírito é o único agente em todos os fenômenos físicos — mesas girantes, levitações, transportes, batidas (raps), escrita mediúnica. É "com a ajuda do seu perispírito que o Espírito faz os médiuns escreverem, falarem ou desenharem; não tendo mais corpo tangível para atuar ostensivamente [...] ele se serve do corpo do médium, de quem empresta os órgãos" (item 13).
+- **Crítica a um equívoco frequente**: nas mesas falantes, "o Espírito não na mesa, mas ao lado, tal como estaria se estivesse vivo". Abraçar a mesa que comunica é "absolutamente como se elas abraçassem o bastão do qual um amigo se serve para dar pancadas" (item 14).
 - **Levitação de mesas**: o Espírito não a ergue "com força do braço", mas a envolve com uma atmosfera fluídica que neutraliza a gravitação — "como o ar o faz para os balões e os papagaios de papel" (item 15). As pancadas são "um jato de fluido que produz o efeito de um choque elétrico" (item 15).
 
 ### IV — Defesas metodológicas (itens 16, 19–22)
 
 - A necessidade de obscuridade em certos efeitos físicos é defendida por **analogia química**: há combinações que não se operam sob a luz; o fluido luminoso pode ser contrário à combinação dos fluidos do médium e do Espírito (item 16).
-- Há médiuns que produzem efeitos quase à vontade, mas tais fenômenos são "mais curiosos do que instrutivos" e "se prestam a uma exploração" — daí a dúvida legítima (item 19).
+- Há médiuns que produzem efeitos quase à vontade, mas tais fenômenos são "mais curiosos do que instrutivos" e se prestam a uma exploração — daí a dúvida legítima (item 19).
 - A imitação é possível, mas "não pode enganar senão o ignorante incapaz de apreender as nuanças características do fenômeno verdadeiro" (item 20).
-- Para imitar pancadas, mesas e respostas banais basta destreza; para simular comunicações inteligentes elevadas seria preciso "uma instrução pouco comum, uma superioridade intelectual fora de série e uma faculdade de improvisação universal" (item 21).
+- Para imitar pancadas, mesas e respostas banais basta destreza; para simular comunicações inteligentes elevadas seria preciso "uma instrução pouco comum, uma superioridade intelectual fora de série e uma faculdade de improvisação" universal (item 21).
 - Os **espectros de teatro** foram apresentados injustamente como análogos às aparições — "é preciso ignorar os primeiros elementos do Espiritismo para ver nisso a menor analogia" (item 22).
 
 ### V — Liberdade e hierarquia (itens 17–18, 23–27)
 
 - Os Espíritos superiores **só se ocupam** de comunicações inteligentes voltadas à instrução; as manifestações puramente físicas pertencem aos **Espíritos batedores** (Espíritos inferiores) — assim como, entre os homens, "as habilidades dizem respeito aos saltimbancos e não aos sábios" (item 17).
 - **Liberdade absoluta**: "Os Espíritos são livres; se manifestam quando querem, a quem lhes convêm e também quando podem". Ninguém pode forçá-los; "**só o charlatanismo tem fontes infalíveis**" (item 18).
-- As [[wiki/conceitos/evocacao|evocações espíritas]] não consistem em "fazer voltar os mortos com um aspecto lúgubre da tumba". O corpo "está definitivamente na cova"; o que comunica é o ser espiritual fluídico, separado do envoltório no momento da morte (item 23).
+- As [[wiki/conceitos/evocacao|evocações espíritas]] não consistem em "fazer voltar os mortos com um aspecto lúgubre da tumba". O corpo está definitivamente na cova; o que comunica é o ser espiritual fluídico, separado do envoltório no momento da morte (item 23).
 - **Demolição da magia**: não há dias, horas ou lugares propícios; não há fórmulas, palavras sacramentais ou cabalísticas; não há iniciação; objetos materiais não atraem nem afastam Espíritos. "**A evocação dos Espíritos se faz em nome de Deus, com respeito e recolhimento**" (item 24).
 - **Critérios de discernimento**: "Os que provam a sabedoria e o saber são Espíritos avançados que progrediram; os que provam a ignorância e as más qualidades são Espíritos ainda atrasados, mas que progredirão com o tempo" (item 25; cf. LM, nº 257). Não basta dirigir-se a um Espírito qualquer: ele pode ser sábio (e confessar a ignorância sobre o que ignora), leviano (e responder sobre tudo) ou orgulhoso (e dar sua opinião como verdade absoluta) (item 26).
-- A qualidade dos Espíritos se reconhece **pela linguagem** — a dos superiores é "sempre digna, nobre, lógica, isenta de contradições; concisa e sem palavras inúteis"; a dos inferiores compensa "o vazio das idéias pela abundância das palavras" (item 27). Ver [[wiki/conceitos/identidade-dos-espiritos]] e [[wiki/conceitos/discernimento-dos-espiritos]].
+- A qualidade dos Espíritos se reconhece **pela linguagem** — a dos superiores é "sempre digna, nobre, lógica, isenta de contradições [...] concisa e sem palavras inúteis"; a dos inferiores compensa "o vazio das ideias, quase sempre, é compensado pela abundância das palavras" (item 27). Ver [[wiki/conceitos/identidade-dos-espiritos]] e [[wiki/conceitos/discernimento-dos-espiritos]].
 
 ### VI — Caráter natural dos fenômenos (itens 28–32)
 
-- **Objetivo providencial**: convencer os incrédulos da continuidade da vida e dar aos crentes ideias mais justas sobre o futuro. "Se bastasse interrogar os Espíritos para se obter a solução de todas as dificuldades científicas, todo ignorante poderia tornar-se sábio facilmente — é o que Deus não quer". Os Espíritos inspiram, mas não isentam o homem do trabalho (item 28).
+- **Objetivo providencial**: convencer os incrédulos da continuidade da vida e dar aos crentes ideias mais justas sobre o futuro. "Se bastasse interrogar os Espíritos para se obter a solução de todas as dificuldades científicas, [...] todo ignorante poderia tornar-se sábio facilmente — é [...] o que Deus não quer". Os Espíritos inspiram, mas não isentam o homem do trabalho (item 28).
 - Os Espíritos sérios recusam-se a "ocupar-se de coisas fúteis"; os levianos respondem a tudo "sem se inquietarem com a verdade, e sentem um prazer maligno ao mistificarem as pessoas muito crédulas" (item 29; cf. LM, nº 286).
 - As manifestações **não servem a interesses materiais** — não para descobrir tesouros, recuperar heranças ou enriquecer (item 30). Sua utilidade está nas consequências morais; mas, ainda que apenas demonstrassem a existência da alma, "isso já seria muito" (item 30).
 - **Refutação do "maravilhoso"**: "As manifestações espíritas, de qualquer natureza que sejam, nada têm de sobrenatural nem de maravilhoso. São fenômenos que se produzem em virtude da lei que rege as relações do mundo corporal e do mundo espiritual, lei também tão natural como a da eletricidade, da gravidade, etc." (item 31).
-- "Aqueles que acusam o Espiritismo de **ressuscitar o maravilhoso**, provam, por isso mesmo, que falam de uma coisa que não conhecem" (item 32). O conhecimento da nova lei "veio reduzir o maravilhoso a nada".
+- Aqueles "que acusam o Espiritismo de **ressuscitar o maravilhoso**, provam, por isso mesmo, que falam de uma coisa que não conhecem" (item 32). O conhecimento da nova lei veio reduzir o maravilhoso a nada.
 
 ### VII — Mediunidade e reuniões (itens 33–42)
 
@@ -96,7 +96,7 @@ Definição canônica retomada de OQE e LE:
 - A mediunidade é "essencialmente móvel e fugidia" — sujeita a intermitências por estar subordinada à vontade dos Espíritos. Por isso **não pode ser profissão lucrativa**: não seria nem permanente, nem aplicável a todos, e poderia faltar quando dela se tivesse necessidade (item 37).
 - Suspeita injusta de fraude: "**a melhor garantia de sinceridade está no desinteresse absoluto, porque aí onde nada tem a ganhar, o charlatanismo não tem razão de ser**" (item 38).
 - **Reuniões frívolas atraem Espíritos levianos**; reuniões sérias atraem os superiores. "Pela mesma razão que os homens graves e sérios não vão às assembléias levianas, os Espíritos sérios vão apenas às reuniões sérias, cujo objetivo é a instrução e não a curiosidade" (itens 39–40).
-- Toda reunião espírita "deve, como primeira condição, ser séria e recolhida; tudo deve se passar nela respeitosamente, religiosamente e com dignidade" (item 41).
+- Toda reunião espírita "deve, como primeira condição, ser séria e recolhida; que tudo deve se passar nela respeitosamente, religiosamente e com dignidade" (item 41).
 - **Crítica final ao convencimento por exibição**: o incrédulo escandaliza-se ao ver o ser amado convocado "no meio de mesas que dançam e da pantomima dos Espíritos levianos". As reuniões fúteis "fazem sempre mais mal do que bem, porque afastam da Doutrina mais pessoas do que a ela conduzem" (item 42).
 
 ## Temas centrais

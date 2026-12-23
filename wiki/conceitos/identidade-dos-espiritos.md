@@ -51,19 +51,19 @@ O cap. XXXI do LM apresenta comunicações sob nomes de Vicente de Paulo, Napole
 
 ### Identidade de contemporâneos
 
-Mais fácil de comprovar: "os hábitos, de que eles ainda não tiveram tempo de despojar-se, são que os fazem reconhecíveis" — particularidades espontâneas (linguagem familiar, fatos desconhecidos dos assistentes) são as provas mais seguras (LM, 2ª parte, cap. XXIV, itens 257–258).
+Mais fácil de comprovar: os "hábitos, de que eles ainda não tiveram tempo de despojar-se, são que os fazem reconhecíveis" — particularidades espontâneas (linguagem familiar, fatos desconhecidos dos assistentes) são as provas mais seguras (LM, 2ª parte, cap. XXIV, itens 257–258).
 
 ### Casos-modelo em RE 1862
 
-A [[wiki/obras/revista-espirita-1862|*Revista Espírita* de 1862]] traz dois casos editoriais paradigmáticos:
+A [[wiki/obras/revista-espirita-1862|*Revista Espírita* de 1862]] traz dois casos paradigmáticos; os demais são de 1865–1866:
 
-**Caso Carrère** (RE mar/1862) — subchefe de turma da estação ferroviária de Bordeaux, morto em 18/12/1861 no comando de uma manobra. A Sra. Beautey, esposa do chefe da estação, **vê o Espírito de Carrère em vigília** (sem ser médium iniciada) e o descreve com tal exatidão que o marido o reconhece imediatamente. Particularidade decisiva: **a Sra. Beautey jamais o vira em vida**. Caso-modelo do princípio "particularidade desconhecida do médium como prova de identidade".
+**Caso Carrère** (RE mar/1862) — subchefe de turma da estação ferroviária de Bordeaux, morto em 18/12/1861 no comando de uma manobra. A Sra. Beautey, esposa do chefe da estação, **vê o Espírito de Carrère em vigília** (sem ser médium iniciada) e o descreve com tal exatidão que o marido o reconhece imediatamente. Particularidade decisiva: **a Sra. Beautey jamais o vira em vida**. Caso-modelo do princípio particularidade desconhecida do médium como prova de identidade.
 
-**Caso [[wiki/personalidades/sr-sanson|Sanson]]** (RE mai–out/1862) — membro da SPEE morto em 21/04/1862, evocado no dia do enterro pelo médium **Leymarie**, que jamais o conhecera em vida. Leymarie descreve seu caráter (*"o tipo do verdadeiro filósofo"*, sua paciência na doença, sua serenidade ante a morte) com exatidão depois confirmada por todos os assistentes que o conheceram. Caso-modelo do critério da **linguagem como prova** — o estilo do Espírito coincide com o do encarnado conhecido por outros.
+**Caso [[wiki/personalidades/sr-sanson|Sanson]]** (RE mai–jun/1862) — membro da SPEE morto em 21/04/1862, evocado no dia do enterro pelo médium **Leymarie**, que jamais o conhecera em vida. Kardec destaca que o médium não sabia do seu caráter, dos seus hábitos nem se ele tinha filhos, de modo que o que escreveu a esse respeito foi espontâneo. Caso-modelo do critério da **linguagem como prova** — o estilo do Espírito coincide com o do encarnado conhecido por outros.
 
 **Caso N. G. Bach / Henrique III** (RE jul/1865 + continuação RE fev/1866 "A Espineta de Henrique III") — bisneto de Sebastian Bach, professor de piano em Paris; após receber em 04/05/1865 uma espineta de 1564, sonha com personagem da corte de Henrique III; ao acordar encontra na cama folha de música com escrita microscópica antiga — letra e melodia cuja **ortografia "absolutamente não é familiar ao Sr. Bach"**. Caso paradigmático cruzando escrita direta nocturna, audição mediúnica e prova histórica.
 
-**"Identidade dos Espíritos nas comunicações particulares"** (RE jul/1866, "Questões e problemas") — artigo metodológico especificamente dedicado ao discernimento da identidade em comunicações pessoais (mais difíceis que em sessões coletivas, porque a sugestão íntima do médium pode mascarar a comunicação real). Reforça os critérios já fixados em LM cap. XXIV.
+**"Identidade dos Espíritos nas comunicações particulares"** (RE jul/1866, "Questões e problemas") — artigo metodológico sobre os Espíritos que nos são caros e "se recusam a dar provas incontestáveis de sua identidade". A identidade só se constata com certeza nos que partiram há pouco, "cujo caráter e hábitos se refletem em suas palavras"; nos outros, resta julgar a linguagem.
 
 **Caso [[wiki/personalidades/thomas-martin|Thomas Martin]] de Gallardon** (RE dez/1866) — caso paradigmático com **prova de identidade externa e múltipla**: previsão antecipada de eventos verificados (encontros, viagens), conhecimento de língua estrangeira (inglês) ignorada pelo médium, reconhecimento das advertências pelo próprio rei Luís XVIII em 02/04/1816. Demonstra que a identidade do Espírito é demonstrável por **convergência de provas externas independentes** — não apenas pelo conteúdo subjetivo da mensagem.
 

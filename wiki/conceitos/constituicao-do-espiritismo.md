@@ -14,7 +14,7 @@ Projeto institucional formal de organização da Doutrina Espírita elaborado po
 
 ## Ensino de Kardec
 
-A formulação central está no texto **"Constituição Transitória do Espiritismo"** publicado em [[wiki/obras/revista-espirita-1868|RE dezembro/1868]] (Sessão da SPEE de 1º/11/1868). Estrutura em 9 capítulos:
+A formulação central está no texto **"Constituição Transitória do Espiritismo"** publicado em [[wiki/obras/revista-espirita-1868|RE dezembro/1868]]. Estrutura em 9 capítulos:
 
 1. **Considerações preliminares** — justifica o caráter *transitório* do plano: *"podendo este plano prestar-se a todos os desenvolvimentos que o futuro reserva, demos a essa constituição a qualificação de transitória"*.
 2. **Extrato do relatório da caixa do Espiritismo** (republicado de RE jun/1865) — contas pessoais, defesa contra calúnias.
@@ -30,9 +30,9 @@ A formulação central está no texto **"Constituição Transitória do Espiriti
 
 Kardec abre o texto com a **pergunta vital**:
 
-> *"Embora a doutrina ainda não tenha dito sua última palavra sobre todos os pontos, ela se aproxima de sua completude, e não está longe o momento em que será preciso dar-lhe uma base forte e durável […] dando toda segurança aos que indagam quem lhe tomará as rédeas depois de nós."* (RE dez/1868)
+> *"Embora o Espiritismo ainda não tenha dito sua última palavra sobre todos os pontos, ele se aproxima de sua completude, e não está longe o momento em que será preciso dar-lhe uma base forte e durável […] dando toda segurança aos que indagam quem lhe tomará as rédeas depois de nós."* (RE dez/1868)
 
-A expressão *"depois de nós"* é a primeira admissão pública direta da urgência sucessória. Kardec morrerá quatro meses após a publicação (31/03/1869).
+A sucessão já fora tocada em "Aos nossos correspondentes" (RE jan/1867). Kardec morrerá quatro meses após a publicação (31/03/1869).
 
 ### 2. Recusa do chefe individual
 
@@ -77,7 +77,7 @@ O Comitê Central terá, como dependências locais (cap. V):
 5. **Casa de retiro espírita**.
 6. **Sociedade de adeptos** com sessões regulares.
 
-A **propriedade pessoal** que Kardec adquiriu (mencionada no cap. II, "Extrato do relatório da caixa do Espiritismo") seria convertida em casa de retiro espírita após sua morte. *"Essa fundação se liga à propriedade que possuo, e é em vista disso que eu aplico uma parte de meus rendimentos em melhorá-la"* (cap. II).
+A **propriedade pessoal** que Kardec adquiriu (mencionada no cap. II, "Extrato do relatório da caixa do Espiritismo") seria convertida em casa de retiro espírita após sua morte. *"Essa fundação [...] se liga à propriedade que possuo, e é em vista disso que eu aplico uma parte de meus rendimentos em melhorá-la"* (cap. II).
 
 ### 5. Prevenção de cismas
 
@@ -109,7 +109,7 @@ A versão de [[wiki/obras/obras-postumas|*Obras Póstumas*]], redigida nos últi
 
 ### Não realização em vida
 
-Kardec morre em 31/03/1869, **quatro meses após** a publicação da Constituição Transitória. O Comitê Central de 12 membros não foi instituído por ele em vida. O movimento espírita pós-1869 desenvolveu-se sem essa estrutura institucional formal — a SPEE continuou sob direção da viúva **Amélie-Gabrielle Boudet**; a *Revue Spirite* foi continuada por colaboradores; nenhuma autoridade central comparable foi estabelecida.
+Kardec morre em 31/03/1869, **quatro meses após** a publicação da Constituição Transitória. O Comitê Central de 12 membros não foi instituído por ele em vida. O movimento espírita pós-1869 desenvolveu-se sem essa estrutura institucional formal — a SPEE seguiu com outra diretoria; a viúva, **Amélie-Gabrielle Boudet**, cuidou da obra editorial; a *Revue Spirite* foi continuada por colaboradores; nenhuma autoridade central comparable foi estabelecida.
 
 A ausência de um Comitê Central executivo é, em retrospecto, um dos fatores que permitiu a **multiplicidade de tradições espíritas** que se desenvolveram no século XX (FEB, USE, UEM, CEI, etc.) sem que houvesse uma instância internacional de arbitragem doutrinária. O que Kardec previu como problema (cismas) tornou-se, em parte, a forma efetiva de propagação.
 

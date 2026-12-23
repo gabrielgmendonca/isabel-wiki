@@ -14,7 +14,7 @@ Categorias **recusadas pelo Espiritismo** para descrever os fenômenos espírita
 
 ## Ensino de Kardec
 
-A formulação programática está em **"O maravilhoso e o sobrenatural"** ([[wiki/obras/revista-espirita-1860]], set/1860), em refutação ao primeiro volume da *Histoire du merveilleux* de [[wiki/personalidades/louis-figuier|Louis Figuier]]. O artigo fixa oito proposições canônicas que entrarão depois em [[wiki/obras/genese]] caps. XIII–XV ("Os fluidos / Os milagres / Os fluidos espíritas"):
+A formulação programática está em **"O maravilhoso e o sobrenatural"** ([[wiki/obras/revista-espirita-1860]], set/1860), em refutação ao primeiro volume da *Histoire du merveilleux* de [[wiki/personalidades/louis-figuier|Louis Figuier]]. O artigo fixa oito proposições canônicas retomadas em *O Livro dos Médiuns* (LM, 1ª parte, cap. II, item 14); a *Gênese* desenvolve o tema nos caps. XIII–XV:
 
 1. **Todos os fenômenos espíritas têm por princípio a existência da alma, sua sobrevivência ao corpo e suas manifestações.**
 2. **Sendo tais fenômenos baseados numa lei da Natureza, nada têm de maravilhoso nem de sobrenatural, no sentido vulgar desses vocábulos.**
@@ -33,7 +33,7 @@ Definição da Academia Francesa, citada por Kardec: *"um ato do poder divino, c
 
 > *"O milagre, já o dissemos, é uma derrogação das leis da Natureza. [...] O fenômeno da escrita direta, por mais extraordinário que seja, não derrogando absolutamente essas leis, não tem nenhum caráter miraculoso. O milagre não se explica; a escrita direta, ao contrário, explica-se da maneira mais racional. [...] Tem o milagre ainda outro caráter: o de ser insólito e isolado. Ora, desde que um fato se repete, por assim dizer, à vontade e por intermédio de diversas pessoas, não pode ser milagre."* (RE, out/1859, "Os milagres", retomado em RE set/1860)
 
-A formulação **prepara intacta** o tratamento em [[wiki/obras/genese]] cap. XIII (Os fluidos, item 11) e cap. XV (Os milagres, itens 1–9).
+A formulação **prepara intacta** o tratamento em [[wiki/obras/genese]] cap. XIII (Caracteres dos milagres, item 11) e cap. XV (Os milagres, itens 1–9).
 
 ### Apolônio de Tiana — caso-modelo da recusa do milagre como prova de divindade
 
@@ -61,7 +61,7 @@ A peça de 1867 é **matriz literal de [[wiki/obras/genese|*Gênese*]] cap. XIII
 | **Milagre** | Acepção corrente implica derrogação das leis naturais — incompatível com Espiritismo |
 | **Sobrenatural** | *"Insensatez do ponto de vista do Espiritismo"* — nada está fora da Natureza |
 | **Sobre-humano** (proposto por Philaléthès) | Os Espíritos *"não deixam de pertencer à humanidade"* |
-| **Demônio** | Sentido católico de "anjo decaído fora da humanidade" — recusado em RE fev/1867 ("Refutação da intervenção do demônio", recuperando Mons. Freyssinous, bispo de Hermópolis) |
+| **Demônio** | Sentido católico de anjo decaído fora da humanidade — recusado em RE fev/1867 ("Refutação da intervenção do demônio", recuperando Mons. Freyssinous, bispo de Hermópolis) |
 
 Conclusão programática: *"Vestir o Espiritismo com roupas velhas teria sido uma inabilidade; teria sido dar um golpe funesto na doutrina"*. Detalhe completo em [[wiki/obras/revista-espirita-1867]].
 
@@ -71,7 +71,7 @@ Kardec identifica que a recusa **do princípio** (alma + Espírito + ação invi
 
 > *"Os que atacam o Espiritismo em nome do maravilhoso se apoiam, em geral, no princípio materialista, pois negando todo efeito fora da matéria, negam, por isso mesmo, a existência da alma. [...] Levando à conta do maravilhoso tudo quanto decorre da existência da alma, são, pois, consequentes consigo mesmos; não admitindo a causa, não podem admitir os efeitos."* (RE, set/1860)
 
-Desse ponto deriva a regra metodológica: **antes de discutir um crítico do Espiritismo, descer ao seu ponto de partida sobre a alma**. Se ele nega a alma, não é juiz competente em matéria de Espiritismo, *"como um muçulmano em matéria de religião católica"* (RE, set/1860).
+Desse ponto deriva a regra metodológica: **antes de discutir um crítico do Espiritismo, descer ao seu ponto de partida sobre a alma**. Se ele nega a alma, não é juiz competente em matéria de Espiritismo, *como "um muçulmano em matéria de religião católica"* (RE, set/1860).
 
 ## Desdobramentos
 
@@ -107,7 +107,7 @@ O diagnóstico positivo: **mediunidade vidente, auditiva e escrevente** (caso na
 
 ### Recusa de profecias apocalípticas datadas — "O fim do mundo em 1911" ([[wiki/obras/revista-espirita-1868|RE abr/1868]])
 
-Continuidade direta do tratamento canônico em RE abr/1868 contra a brochura *Le fin du monde en 1911* de **Joseph Gustave Leserteur** (Lyon), que combinava sinais evangélicos com cálculo cabalístico do profeta alemão **Holzauzer** (1613). Kardec articula três argumentos:
+Continuidade direta do tratamento canônico em RE abr/1868 contra a brochura *Le fin du monde en 1911* de **Joseph Gustave Leserteur** (Lyon), que combinava sinais evangélicos com um cálculo cabalístico e o comentário do Apocalipse do profeta alemão **Holzauzer** (nascido em 1613). Kardec articula três argumentos:
 
 1. **Argumento histórico** — fim do mundo já fora previsto para 1840 (*"era pregado nas igrejas […] foram feitos pedidos e provocadas doações com esse objetivo"*). A profecia datada serve a interesses temporais e fracassa repetidamente.
 2. **Argumento teológico** — a narrativa de Holzauzer faz Satã mais poderoso que Deus: a Igreja sucumbe ao Anticristo, que faz milagres equivalentes aos divinos. *"Não está aí uma confissão ingênua de fraqueza e de impotência?"*
@@ -117,7 +117,7 @@ A peça consolida posição metodológica permanente: o Espiritismo recusa **tod
 
 ## Aplicação prática
 
-- **Em estudo doutrinário:** sempre que um leitor ou crítico empregar "sobrenatural" ou "milagre" para descrever fenômeno espírita, propor a substituição por "fenômeno natural ainda não compreendido" ou "fenômeno extraordinário explicado pelas leis dos fluidos e do perispírito".
+- **Em estudo doutrinário:** sempre que um leitor ou crítico empregar "sobrenatural" ou "milagre" para descrever fenômeno espírita, propor a substituição por *fenômeno natural ainda não compreendido* ou *fenômeno extraordinário explicado pelas leis dos fluidos e do perispírito*.
 - **Em palestra para casa espírita:** o tema é matriz para qualquer apresentação sobre métodos do Espiritismo. Conectar com [[wiki/conceitos/discernimento-dos-espiritos]] e [[wiki/conceitos/manifestacoes-espiritas]].
 - **Em diálogo com católicos:** o argumento de Kardec recupera a hagiografia (Maria d'Agreda) sem entrar em controvérsia teológica — usa o caso para mostrar que o fenômeno é real e explicável.
 - **Em diálogo com materialistas:** descer ao ponto de partida (existência da alma) antes de discutir os fenômenos.

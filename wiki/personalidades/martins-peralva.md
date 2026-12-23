@@ -13,9 +13,6 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=298585&avancada=true&tf
 
 ## Identificação
 
-- **Nome completo:** Carlos Augusto Martins Peralva
-- **Nascimento:** 1909, Brasil
-- **Desencarnação:** 1992, Brasil
 - **Função:** Escritor e expositor espírita; estudioso sistemático da obra de [[wiki/personalidades/emmanuel|Emmanuel]]/[[wiki/personalidades/chico-xavier|Chico Xavier]]
 - **Nível na hierarquia da wiki:** 3 — Consagrado (didática doutrinária)
 

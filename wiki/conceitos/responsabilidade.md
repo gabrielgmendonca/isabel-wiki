@@ -8,7 +8,7 @@ status: ativo
 
 # Responsabilidade
 
-Princípio moral segundo o qual cada Espírito responde por seus atos, pensamentos e omissões, na medida do conhecimento que possui e do livre-arbítrio de que dispõe. A responsabilidade é proporcional ao grau de entendimento: "de quem mais recebeu, mais se exigirá" (Lucas 12:48).
+Princípio moral segundo o qual cada Espírito responde por seus atos, pensamentos e omissões, na medida do conhecimento que possui e do livre-arbítrio de que dispõe. A responsabilidade é proporcional ao grau de entendimento: "ao que muito se lhe confiou, muito mais se lhe pedirá" (Lucas 12:48).
 
 ## Ensino de Kardec
 
@@ -46,7 +46,7 @@ No tema 3 ("Irresponsabilidade", ancorado em LE q. 851 e q. 860), Hammed desenvo
 
 > "Somos nós mesmos que fazemos os nossos caminhos e depois os denominamos de fatalidade." (Hammed, *As Dores da Alma*, "Irresponsabilidade")
 
-Apoiado em LE q. 851 ("a fatalidade existe unicamente pela escolha que o Espírito fez ao encarnar") e q. 860 (o homem pode alterar o curso dos fatos "se essa aparente mudança tiver cabimento na sequência da vida que ele escolheu"), Hammed articula a responsabilidade por meio da noção psicológica de **limites** — fronteiras internas que demarcam "onde nós terminamos e os outros começam". O amadurecimento, diz, "inicia-se quando cessam as acusações ao mundo". Ser responsável é "decidir por si mesmo para onde ir e descobrir a razão do próprio querer" — leitura psicológica coerente com o princípio kardecista do livre-arbítrio.
+Apoiado em LE q. 851 ("a fatalidade existe unicamente pela escolha que o Espírito fez ao encarnar") e q. 860 (o homem pode alterar o curso dos fatos "se essa aparente mudança [...] tiver cabimento na sequência da vida que ele escolheu"), Hammed articula a responsabilidade por meio da noção psicológica de **limites** — fronteiras internas que demarcam "onde nós terminamos e os outros começam". O amadurecimento, diz, inicia-se quando cessam as acusações ao mundo. Ser responsável é "decidir por si mesmo para onde ir e descobrir a razão do próprio querer" — leitura psicológica coerente com o ensino de Kardec sobre o livre-arbítrio.
 
 ## Páginas relacionadas
 

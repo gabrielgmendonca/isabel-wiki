@@ -17,16 +17,16 @@ status: ativo
 
 ## Papel
 
-Espírito **arrependido e revisor de sua própria obra** evocado em duas comunicações sucessivas na *Revista Espírita* de 1859, ambas publicadas após a sessão de **18 de março de 1859** da Sociedade Parisiense de Estudos Espíritas:
+Espírito **arrependido e revisor de sua própria obra** evocado em duas comunicações sucessivas na *Revista Espírita* de 1859, de origens independentes:
 
-1. **"Palestras familiares de além-túmulo — Voltaire e Frederico"** (RE, ago/1859) — diálogo simultâneo entre os dois Espíritos via **dois médiuns** atuando em paralelo, dispositivo metodológico raro na codificação.
-2. **"Confissão de Voltaire"** (RE, set/1859) — comunicação extensa traduzida do inglês, extraída de obra do **juiz Edmonds** publicada nos Estados Unidos. Tem a forma de diálogo entre Voltaire e o **cardeal Wolsey** (ministro de Henrique VIII). Recebida por dois médiuns americanos, sem comunicação com a primeira.
+1. **"Palestras familiares de além-túmulo — Voltaire e Frederico"** (RE, ago/1859) — diálogo simultâneo entre os dois Espíritos via **dois médiuns** atuando em paralelo, nas sessões da SPEE iniciadas em **18 de março de 1859**.
+2. **"Confissão de Voltaire"** (RE, set/1859) — comunicação extensa traduzida do inglês, extraída de obra do **juiz Edmonds** publicada nos Estados Unidos. Tem a forma de diálogo entre Voltaire e o **cardeal Wolsey** (ministro de Henrique VIII). Enviada por um correspondente de Boulogne; foi obtida em outra época e em outra língua que a primeira.
 
 A função doutrinária é tripla:
 
 1. **Modelo paradigmático de arrependimento e revisão de obra após desencarne** — Voltaire reconhece que sua negação radical de Deus e da imortalidade era movida por orgulho intelectual (*"Eu era orgulhoso; negava a divindade por orgulho, com o que sofri e do que me arrependo"*) e que sua influência efetiva foi **nefasta** mais do que libertadora.
 2. **Identificação por dupla atestação** — duas comunicações independentes (Paris × EUA), em línguas diferentes, com o mesmo lastro de pensamento. Kardec usa o caso para ensinar que **identidade dos Espíritos não exige idêntico estilo literário**, mas sim continuidade do pensamento de fundo: *"Se foi o mesmo Espírito que falou nas duas comunicações, por que é tão explícito e poético em uma delas, quanto lacônico e vulgar na outra? É preciso não ter estudado os fenômenos espíritas para não o compreender."*
-3. **Crítica retrospectiva do iluminismo materialista** — Voltaire reconhece que sua oposição radical à religião institucional, embora visasse "tolas opiniões", abriu caminho para a negação geral de Deus pelos espíritos "demasiado fracos e pequenos" para chegarem aonde ele chegava — sementes do materialismo que Kardec combaterá em "Resposta a Oscar Comettant" no mesmo volume.
+3. **Crítica retrospectiva do iluminismo materialista** — Voltaire reconhece que sua oposição radical à religião institucional, embora visasse "tolas opiniões", abriu caminho para a negação geral de Deus pelos espíritos "demasiado fracos e pequenos" para chegarem aonde ele chegava — sementes do materialismo que Kardec combaterá em "Resposta ao Sr. Oscar Comettant" no mesmo volume.
 
 ## Citações relevantes
 
@@ -45,7 +45,7 @@ Sobre o ateísmo declarado:
 
 Sobre a entrada no mundo espiritual:
 
-> *"Descrente e vacilante, entrei no mundo espírita. [...] Foi assim, zombeteiro e desafiador, que abordei o mundo espírita. A princípio fui levado para longe das habitações dos Espíritos, e percorri o espaço imenso. [...] Era obrigado a ver, e ver até que a minha alma ficasse deslumbrada pelos esplendores e esmagada ante o poder que controlava tais maravilhas."* (RE, set/1859, "Confissão de Voltaire")
+> *"Descrente e vacilante, entrei no mundo espírita. [...] Foi assim, zombeteiro e desafiador [...] que abordei o mundo espírita. A princípio fui levado para longe das habitações dos Espíritos, e percorri o espaço imenso. [...] Era obrigado a ver, e ver até que a minha alma ficasse deslumbrada pelos esplendores e esmagada ante o poder que controlava tais maravilhas."* (RE, set/1859, "Confissão de Voltaire")
 
 Sobre a permanência da consciência mesmo na incredulidade:
 
@@ -63,7 +63,7 @@ Texto curto entre os dois antigos amigos arrependidos:
 > Frederico ─ É verdade, meu caro Arouet, mas não finjamos mais. Seria inútil, pois caíram todos os véus.  
 > Voltaire ─ Deixamos tantos desastres atrás de nós que muitas lágrimas nos serão precisas a fim de obtermos o perdão.*
 
-Voltaire instrui o ex-monarca: *"Eu vos supunha menos bom do que realmente sois."* — *"Tornai-vos bom e humilde, para que eu também seja humilde."*
+Frederico diz a Voltaire: *"Eu vos supunha menos bom do que realmente sois."* Voltaire o exorta: *"Tornai-vos bom e humilde, para que eu também seja humilde."*
 
 ## Obras associadas
 

@@ -113,7 +113,7 @@ A literatura de nível 3 dramatiza os três pontos:
 
 ### A imagem de Lacordaire
 
-O segundo parágrafo do item muda de registro. O militar que não quer ficar na retaguarda — porque "o repouso no campo nenhuma ascensão de posto lhe faculta" — é a figura de quem **aceita a luta como oportunidade**. Mas Lacordaire logo desloca a batalha: ela "não consiste no fogo da batalha, mas nos amargores da vida", e "não é raro que aquele que se mantém firme em presença do inimigo fraqueje nas tenazes de uma pena moral".
+O segundo parágrafo do item muda de registro. O militar que não quer ficar na retaguarda — porque "o repouso no campo nenhuma ascensão de posto lhe faculta" — é a figura de quem **aceita a luta como oportunidade**. Mas Lacordaire logo desloca a batalha: ela "não consiste esta no fogo da batalha, mas nos amargores da vida", e "não é raro que aquele que se mantém firme em presença do inimigo fraqueje nas tenazes de uma pena moral".
 
 A mesma imagem volta, seis itens depois, na mensagem de Delfina de Girardin sobre a desgraça real:
 
@@ -124,7 +124,7 @@ A mesma imagem volta, seis itens depois, na mensagem de Delfina de Girardin sobr
 O ciclo romano de Emmanuel ([[wiki/obras/ha-dois-mil-anos]], [[wiki/obras/50-anos-depois]], [[wiki/obras/ave-cristo]]) é, em larga medida, uma galeria de mártires: catacumbas, circos, cruzes, fogueiras. Lido à luz do item 18, porém, o que esses romances mostram com mais insistência não é o heroísmo da arena, e sim **o longo sofrer silencioso que a precede** — a "pena moral" que Lacordaire põe acima do "combate sangrento".
 
 - **[[wiki/personalidades/livia|Lívia]]** (*Há Dois Mil Anos…*) morre nas feras do Circo Máximo, mas sua prova maior foram os **vinte e cinco anos** de afastamento do marido por causa de uma [[wiki/conceitos/calunia|calúnia]], suportados sem revolta. No cárcere, na véspera do martírio, pede para trocar a toga pela túnica da serva, porque desejava "comparecer ao sacrifício como aquelas criaturas desamparadas, que ouviam as consolações divinas junto do Tiberíades" (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, "Nas catacumbas da fé e no circo do martírio"). O círculo se fecha com a seção 1: a patrícia quer morrer **como a multidão aflita a quem o Sermão foi dirigido**.
-- **[[wiki/personalidades/celia|Célia]]** (*50 anos depois*) não morre na arena. Seu martírio é todo cotidiano: exílio voluntário para preservar a honra da mãe e, já como "Irmão Marinho" em Alexandria, acusada falsamente da paternidade do filho de Brunehilda, responde ao superior: *"Estou pronto, pois, a aceitar com resignação as penas que a vossa autoridade me impuser!"* — e pede apenas para ficar e cuidar da criança (Emmanuel / Chico Xavier, *50 anos depois*). É o bem sofrer levado ao extremo, sem sangue e sem plateia.
+- **[[wiki/personalidades/celia|Célia]]** (*50 anos depois*) não morre na arena. Seu martírio é todo cotidiano: declara-se mãe de um enjeitado para preservar a honra da mãe e é expulsa de casa; depois, já como "Irmão Marinho" em Alexandria, acusada falsamente da paternidade do filho de Brunehilda, responde ao superior: *"Estou pronto, pois, a aceitar com resignação as penas que a vossa autoridade me impuser!"* — e pede apenas para ficar e cuidar da criança (Emmanuel / Chico Xavier, *50 anos depois*). É o bem sofrer levado ao extremo, sem sangue e sem plateia.
 - **[[wiki/personalidades/quinto-varro|Corvino]]** (*Ave, Cristo!*), presbítero de Lião, contém o jovem Crispo, que queria correr ao tribunal para morrer com ele:
 
 > "Esqueceste que a maior exemplificação dos seguidores do Evangelho não é a da morte e sim a da vida? Não sabes que Jesus espera de nós a lição do amor e da fé onde respiramos?" (Emmanuel / Chico Xavier, *Ave, Cristo!*, "Martírio e amor")
@@ -168,7 +168,7 @@ A segunda parte de [[wiki/obras/ceu-e-inferno]] funciona como laboratório do it
 |------|----------|---------------|
 | [[wiki/personalidades/lapommeray\|Lapommeray]] | VII, Espíritos endurecidos | Revolta lúcida: vê tudo com clareza e ainda assim desafia a lei ("A vida é uma lúgubre comédia"). O orgulho transforma a própria luz em suplício. |
 | [[wiki/personalidades/rainha-de-oude\|A rainha de Oude]] | VII | O orgulho sobrevive à morte; a condição perdida continua reivindicada. Nenhuma aceitação, logo nenhum alívio. |
-| [[wiki/personalidades/xumene\|Xumène]] | VII | Quer a prece dos outros sem o próprio arrependimento — a "prece que não basta" (seção 3). |
+| [[wiki/personalidades/xumene\|Xumène]] | VII | Quer a prece dos outros sem o próprio arrependimento — a *prece que não basta* (seção 3). |
 | [[wiki/personalidades/angele\|Angèle]] · [[wiki/personalidades/espirito-aborrecido\|Um Espírito aborrecido]] | VII | O "repouso no campo" que Lacordaire condena: vidas inúteis que viram tédio e inércia no além. O militar que fugiu da linha de fogo. |
 | [[wiki/personalidades/anna-bitter\|O pai de Anna Bitter]] | VIII, Expiações terrestres | A prova (a doença da filha) era dele; a revolta a agravou. Quando por um instante se abrandou, a prova também se abrandou. |
 
@@ -177,12 +177,12 @@ A segunda parte de [[wiki/obras/ceu-e-inferno]] funciona como laboratório do it
 | Caso | Capítulo | O que ilustra |
 |------|----------|---------------|
 | [[wiki/personalidades/sr-letil\|Sr. Letil]] | VIII | Doze horas de agonia após queimaduras terríveis. O Espírito diz de si: "Ele sofreu sem murmurar, assim Deus vai dar-lhe seu perdão"; Kardec nota que o Espiritismo contribuiu "para manter-lhe a coragem pela fé sincera que lhe dera no futuro" (C&I, 2ª parte, cap. VIII, "Sr. Letil"). |
-| [[wiki/personalidades/marcel\|Marcel, o menino n.º 4]] | VIII | Criança deformada e abandonada, quatro anos de dor, sempre doce. Comunica que "na cama onde jaz a miséria, estão os enviados de Deus, cuja missão é ensinar à humanidade que não há dor que não se possa suportar com a ajuda do Onipotente e dos bons Espíritos" (C&I, 2ª parte, cap. VIII, "Marcel"). O "fardo proporcionado às forças" em primeira pessoa. |
+| [[wiki/personalidades/marcel\|Marcel, o menino n.º 4]] | VIII | Criança deformada e abandonada, quatro anos de dor, sempre doce. Comunica que "na cama onde jaz a miséria, estão os enviados de Deus, cuja missão é ensinar à humanidade que não há dor que não se possa suportar com a ajuda do Onipotente e dos bons Espíritos" (C&I, 2ª parte, cap. VIII, "Marcel"). O fardo proporcionado às forças em primeira pessoa. |
 | [[wiki/personalidades/julienne-marie\|Julienne-Marie]] | VIII | Mendiga resignada que depois vem, resplandecente, proteger seu benfeitor. Kardec vê no caso a aplicação de "bem-aventurados os aflitos, pois eles serão consolados" (C&I, 2ª parte, cap. VIII, "Julienne-Marie"). |
 | [[wiki/personalidades/szymel-slizgol\|Szymel Slizgol]] | VIII | Antigo tirano que escolhe renascer mendigo e distribui tudo o que recolhe. A prova assumida vira serviço. |
 | [[wiki/personalidades/clara-rivier\|Clara Rivier]] | VIII | Menina de dez anos, quatro de doença, nenhuma queixa; consolava a família falando da vida futura. |
 | [[wiki/personalidades/adelaide-marguerite-gosse\|Adélaïde-Marguerite Gosse]] | VIII | Pede uma existência humilde e de privações para avançar mais depressa — a prova *escolhida*, suportada com alegria. |
-| [[wiki/personalidades/samuel-philippe\|Samuel Philippe]] · [[wiki/personalidades/sixdeniers\|Sixdeniers]] | II, Espíritos felizes | O "repouso depois do labor": vidas de rudes provas suportadas com resignação e despertar sereno no além. |
+| [[wiki/personalidades/samuel-philippe\|Samuel Philippe]] · [[wiki/personalidades/sixdeniers\|Sixdeniers]] | II, Espíritos felizes | O *repouso depois do labor*: vidas de rudes provas suportadas com resignação e despertar sereno no além. |
 
 ### O caso-par: Joseph Maître
 
@@ -250,10 +250,10 @@ Arco sugerido em perguntas (padrão socrático):
 
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. III, itens 4, 17–18; cap. V, itens 3, 12, 18 (Lacordaire, Havre, 1863), 19, 24, 26; cap. XXVII, item 7. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 997. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- KARDEC, Allan. *O Céu e o Inferno*. FEB. 2ª parte, cap. II ("Samuel Philippe", "Sixdeniers"); cap. VII ("Lapommeray", "Angèle", "Um Espírito aborrecido", "A rainha de Oude", "Xumène"); cap. VIII ("Marcel", "Szymel Slizgol", "Julienne-Marie", "Sr. Letil", "Adélaïde-Marguerite Gosse", "Clara Rivier", "Anna Bitter", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 2ª parte, cap. II ("Samuel Philippe", "Sixdeniers"); cap. VII ("Lapommeray", "Angèle", "Um Espírito aborrecido", "A rainha de Oude", "Xumène"); cap. VIII ("Marcel", "Szymel Slizgol", "Julienne-Marie", "Sr. Letil", "Adélaïde-Marguerite Gosse", "Clara Rivier", "Anna Bitter", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - *Novo Testamento*. S. Mateus, 4:23–25; 5:1–4, 10. S. Lucas, 6:17–21.
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*. FEB, 1950. Caps. 89, 130. Edição: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]].
 - XAVIER, Francisco Cândido (Emmanuel). *Vinha de Luz*. FEB, 1952. Cap. 17. Edição: [[raw/mediuns/chico-xavier/emmanuel/vinha-de-luz]].
 - XAVIER, Francisco Cândido (Emmanuel). *Ave, Cristo!* FEB, 1953. Edição: [[raw/mediuns/chico-xavier/emmanuel/ave-cristo]].

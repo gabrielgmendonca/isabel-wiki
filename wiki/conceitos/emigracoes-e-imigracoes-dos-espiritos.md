@@ -32,7 +32,7 @@ Os Espíritos trazem consigo "a inteligência e a intuição dos conhecimentos q
 
 ### Exclusão dos obstinados no mal
 
-Quando um mundo chega a período de transformação, os que "perseveraram no mal, sempre revoltados contra Deus e suas leis, se tornariam daí em diante um embaraço ao ulterior progresso moral [...] e são excluídos da humanidade a que até então pertenciam e tangidos para mundos menos adiantados" (Gênese, cap. XI, item 43).
+Quando um mundo chega a período de transformação, os que "perseveraram no mal, sempre revoltados contra Deus e suas leis, se tornariam daí em diante um embaraço ao ulterior progresso moral [...] e são excluídos da humanidade a que até então pertenceram e tangidos para mundos menos adiantados" (Gênese, cap. XI, item 43).
 
 ## Desenvolvimento por Emmanuel
 

@@ -32,7 +32,7 @@ Bibliografia encarnada de Maria Lacerda — **fora do escopo desta wiki** (níve
 
 - *Em torno da educação* (1918)
 - *A mulher é uma degenerada?* (1924)
-- *Religião do amor e da beleza* (1929)
+- *Religião do amor e da beleza* (1926)
 - *Han Ryner e o amor plural* (1933)
 - *Serviço militar obrigatório para a mulher: recuso-me! denuncio!* (1933)
 - *Amai e... não vos multipliqueis* (1932)
@@ -43,7 +43,7 @@ Não foi ingerida nenhuma obra de Maria Lacerda nesta wiki; sua presença aqui r
 
 Da carta de Humberto (cap. 19), reconhecendo-a como interlocutora:
 
-> "Saturada de sociologia, você reconhece agora, como eu nos derradeiros anos de minha peregrinação pela Terra, a possibilidade remota de se consertar o edifício esburacado dos costumes humanos, dentro de uma civilização de barbaria, onde a moral cai aos pedaços e, voltando sua atenção para o mundo invisível, você conversa com as sombras, tornando-se a confidente abençoada dos mortos."
+> "Saturada de sociologia, você reconhece agora, como eu nos derradeiros anos de minha peregrinação pela Terra, a possibilidade remota de se consertar o edifício esburacado dos costumes humanos, dentro de uma civilização de barbárie, onde a moral cai aos pedaços e, voltando a sua atenção para o mundo invisível, você conversa com as sombras, tornando-se a confidente abençoada dos mortos."
 
 Convocação final (mesma crônica):
 
@@ -56,4 +56,4 @@ Convocação final (mesma crônica):
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/cronicas-de-alem-tumulo|Crônicas de Além-Túmulo]]*, cap. 19 "Carta a Maria Lacerda de Moura". Rio de Janeiro: FEB, 1935. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/cronicas-de-alem-tumulo]].
+- XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/cronicas-de-alem-tumulo|Crônicas de Além-Túmulo]]*, cap. 19 "Carta a Maria Lacerda de Moura". Rio de Janeiro: FEB, 1937. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/cronicas-de-alem-tumulo]].

@@ -21,11 +21,11 @@ status: ativo
 - **Editora:** FEB
 - **Gênero:** coletânea evangélica em forma de epígrafe + comentário pastoral
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/vinha-de-luz]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Vl/VlPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Vl/VlPref.html)
 
 ## Estrutura
 
-**180 capítulos curtos** (1–3 parágrafos cada) precedidos de um prólogo sem numeração — *"Brilhe vossa luz"* (Mateus 5.16) — datado de Pedro Leopoldo, 25 de novembro de 1951. Cada capítulo segue a forma do Pentateuco de Kardec (versículo + comentário): epígrafe evangélica ou apostólica seguida de meditação aplicada ao discípulo.
+**180 capítulos curtos** (cerca de 265 palavras cada) precedidos de um prólogo sem numeração — *"Brilhe vossa luz"* (Mateus 5.16) — datado de Pedro Leopoldo, 25 de novembro de 1951. Cada capítulo segue forma próxima à do ESE (versículo + comentário): epígrafe evangélica ou apostólica seguida de meditação aplicada ao discípulo.
 
 O título toma a metáfora joanina/sinóptica da **vinha** (Jo 15; parábola dos trabalhadores em Mt 20) cruzada com o imperativo de Mt 5.16 evocado no prólogo: a vinha do Senhor em que o discípulo trabalha é também o lugar onde a luz que recebeu deve **brilhar** — donde o título *Vinha de Luz*.
 
@@ -33,7 +33,7 @@ O título toma a metáfora joanina/sinóptica da **vinha** (Jo 15; parábola dos
 
 | Obra | Ano |
 |------|-----|
-| [[wiki/obras/caminho-verdade-e-vida|Caminho, Verdade e Vida]] | 1948 |
+| [[wiki/obras/caminho-verdade-e-vida|Caminho, Verdade e Vida]] | 1949 |
 | [[wiki/obras/pao-nosso|Pão Nosso]] | 1950 |
 | **Vinha de Luz** | 1952 |
 | *Fonte Viva* | 1956 |
@@ -60,7 +60,7 @@ Cap. 97 *O verbo é criador* (Mt 15.18) e cap. 179 *Palavras* (Tg 3.10) tratam a
 
 > "Os elementos psíquicos que exteriorizamos pela boca são potências atuantes em nosso nome, fatores ativos que agem sob nossa responsabilidade, em plano próximo ou remoto, de acordo com as nossas intenções mais secretas." (cap. 97)
 
-Tratamento pastoral que **antecipa** a fenomenologia da onda mental e da ideoplastia que aparecerá em [[wiki/obras/mecanismos-da-mediunidade]] (1959) e [[wiki/obras/evolucao-em-dois-mundos]] (1958). O princípio moral está aqui fixado em chave evangélica; a formulação técnica via vocabulário da microfísica virá depois.
+Tratamento pastoral que **antecipa** a fenomenologia da onda mental e da ideoplastia que aparecerá em [[wiki/obras/mecanismos-da-mediunidade]] (1960) e [[wiki/obras/evolucao-em-dois-mundos]] (1959). O princípio moral está aqui fixado em chave evangélica; a formulação técnica via vocabulário da microfísica virá depois.
 
 ### 3. Vida como negociação espiritual
 
@@ -82,11 +82,11 @@ Cap. 90 corrige o malentendido comum do "amai-vos" reduzido a sentimentalismo: o
 
 Caps. 99 *Nos diversos caminhos* (2 Co 13.5) e 100 *Que fazemos do Mestre?* (Mt 27.22) compõem um díptico didático.
 
-Cap. 99 enumera **oito posturas falsas** do estudante da Revelação Nova: periferia (que exige só fenomenologia), letra (longas discussões sem proveito), sectarismo, ego (reclama proteção indébita), passionalidade (alimento emocional), tristeza negativa, dúvida (criticismo gratuito), curiosidade crônica, presunção. Só os "que vivem na fé" examinam-se a si mesmos e refletem a Vontade Divina.
+Cap. 99 enumera **nove posturas falsas** do estudante da Revelação Nova: periferia (que exige só fenomenologia), letra (longas discussões sem proveito), sectarismo, ego (reclama proteção indébita), passionalidade (alimento emocional), tristeza negativa, dúvida (criticismo gratuito), curiosidade crônica, presunção. Só os "que vivem na fé" examinam-se a si mesmos e refletem a Vontade Divina.
 
 Cap. 100 repete o exercício à luz dos **personagens evangélicos**, mapeando atitudes contemporâneas em cada um:
 
-> "Os ociosos tentam convertê-lo em oráculo (…). Os vaidosos procuram transformá-lo em galeria de exibição (…). Grandes fileiras seguem-lhe os passos, qual a multidão que o acompanhava, no monte, apenas interessada na multiplicação de pães. Outros se acercam d'Ele, buscando atormentá-lo, à maneira dos fariseus arguciosos (…). Imitando o gesto de Jairo, suplicando bênçãos, crendo e descrendo ao mesmo tempo. (…) Vários corações observam-no, com simpatia, mas, na primeira oportunidade, indagam, como a esposa de Zebedeu, sobre a distribuição dos lugares celestes. (…) Grande maioria procede à moda de Pilatos que pergunta solenemente quanto ao que fará de Jesus e acaba crucificando-o." (cap. 100)
+> "Os ociosos tentam convertê-lo em oráculo (…). Os vaidosos procuram transformá-lo em galeria de exibição (…). Grandes fileiras seguem-lhe os passos, qual a multidão que o acompanhava, no monte, apenas interessada na multiplicação de pães [...] Outros se acercam d'Ele, buscando atormentá-lo, à maneira dos fariseus arguciosos (…). Imitando o gesto de Jairo, suplicando bênçãos, crendo e descrendo ao mesmo tempo. (…) Vários corações observam-no, com simpatia, mas, na primeira oportunidade, indagam, como a esposa de Zebedeu, sobre a distribuição dos lugares celestes. (…) Grande maioria procede à moda de Pilatos que pergunta solenemente quanto ao que fará de Jesus e acaba crucificando-o." (cap. 100)
 
 O capítulo culmina nos dois únicos modelos positivos — Pedro pós-Pentecostes e Paulo pós-Damasco —, fixando a **conversão amadurecida** como meta.
 
@@ -96,11 +96,11 @@ Cap. 41 *Credores diferentes* (Mt 5.44) é a leitura de Kardec mais explícita d
 
 > "Geralmente, somos devedores de altos benefícios a quantos nos perseguem e caluniam; constituem os instrumentos que nos trabalham a individualidade, compelindo-nos a renovações de elevado alcance que raramente compreendemos nos instantes mais graves da experiência. São eles que nos indicam as fraquezas, as deficiências e as necessidades a serem atendidas na tarefa que estamos executando." (cap. 41)
 
-Plenamente alinhado a [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XII]] (*"Amai os vossos inimigos"*) e à doutrina das provas como agentes de retificação ([[wiki/conceitos/livre-arbitrio]]). O inimigo torna-se "médico corajoso que faculta corretivo" — figura pastoral da mesma função que os "encontros providenciais" cumprem na narrativa de [[wiki/obras/acao-e-reacao]] (1957).
+Plenamente alinhado a [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XII]] (*"Amai os vossos inimigos"*) e à doutrina das provas como agentes de retificação ([[wiki/conceitos/livre-arbitrio]]). O inimigo torna-se médico corajoso que faculta corretivo — figura pastoral da mesma função que os "encontros providenciais" cumprem na narrativa de [[wiki/obras/acao-e-reacao]] (1957).
 
 ### 7. Cristo caminho-verdade-vida em chave individual
 
-Caps. 175 *A verdade* e 176 *O caminho* — ambos sobre Jo 14.6 — retomam o título de [[wiki/obras/caminho-verdade-e-vida|CVV]] mas em registro distinto. Em CVV (1948), Jo 14.6 organiza panoramicamente o livro inteiro como tríade hermenêutica. Em *Vinha de Luz*, a aplicação é deslocada para o **reino individual**:
+Caps. 175 *A verdade* e 176 *O caminho* — ambos sobre Jo 14.6 — retomam o título de [[wiki/obras/caminho-verdade-e-vida|CVV]] mas em registro distinto. Em CVV (1949), Jo 14.6 organiza panoramicamente o livro inteiro como tríade hermenêutica. Em *Vinha de Luz*, a aplicação é deslocada para o **reino individual**:
 
 > "Por enquanto, ninguém se atreverá, em boa lógica, a exibir, na Terra, a verdade pura, ante a visão das forças coletivas. (…) Cada escola religiosa, em razão disso, mantém no mundo cursos diferentes da revelação gradativa. (…) Semelhante imperativo, porém, para a mentalidade cristã, apenas vigora quanto às massas. Diante de cada discípulo, no reino individual, Jesus é a verdade sublime e reveladora." (cap. 175)
 
@@ -130,8 +130,8 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 
 ## Conceitos tratados
 
-- [[wiki/conceitos/leis-morais/lei-do-trabalho]] — eixo da vida como negociação (cap. 2); recusa do menor esforço espiritual (cap. 35)
-- [[wiki/conceitos/livre-arbitrio]] — escritura individual (cap. 94); convocação ao combate consigo mesmo (caps. 99-100)
+- [[wiki/conceitos/leis-morais/lei-do-trabalho]] — eixo da vida como negociação (cap. 2); os ociosos que tomam o Cristo por oráculo do menor esforço (cap. 100)
+- [[wiki/conceitos/livre-arbitrio]] — escritura individual (cap. 94); convite ao exame de si mesmo (cap. 99)
 - [[wiki/conceitos/caridade]] — caridade como disposição interior (caps. 5, 90); inimigos como credores (cap. 41)
 - [[wiki/conceitos/prece]] — prece como força recompositora do ambiente (cap. 98); harmonia versus aflição na oração
 - [[wiki/conceitos/fe-raciocinada]] — fé como construção interior (cap. 40); recusa do entusiasmo indiscriminado (cap. 93); finalidade da fé (cap. 92)
@@ -141,7 +141,7 @@ Além dos oito eixos acima, a obra trabalha de modo recorrente:
 ## Personalidades citadas
 
 - [[wiki/personalidades/jesus]] — figura organizadora; epígrafes evangélicas distribuídas por toda a obra, com peso significativo dos sinópticos e de João
-- [[wiki/personalidades/paulo-de-tarso]] — autor de cerca de metade das epígrafes apostólicas (Romanos, 1-2 Coríntios, Efésios, Filipenses, Colossenses, Tessalonicenses, Timóteo, Hebreus); citado também como modelo de conversão amadurecida (cap. 100)
+- [[wiki/personalidades/paulo-de-tarso]] — epígrafe de 78 dos 180 capítulos (Romanos, 1-2 Coríntios, Efésios, Filipenses, Colossenses, Tessalonicenses, Timóteo, Hebreus); citado também como modelo de conversão amadurecida (cap. 100)
 - [[wiki/personalidades/joao-apostolo]] — fonte das principais epígrafes joaninas (Jo 14.6 nos caps. 175-176; Jo 6.32 no cap. 173)
 - [[wiki/personalidades/pedro-apostolo]] — fonte de epígrafes (1 Pe); modelo positivo de conversão amadurecida no Pentecostes (cap. 100)
 - [[wiki/personalidades/tiago-irmao-do-senhor]] — fonte de epígrafes (Tg 3.10, 4.14, 5.20)
@@ -163,4 +163,4 @@ A relação com [[wiki/obras/pao-nosso|Pão Nosso]] (1950), publicado dois anos 
 ## Fontes
 
 - XAVIER, Francisco Cândido (Emmanuel). *Vinha de Luz*. Rio de Janeiro: FEB, 1952. Edição: [[raw/mediuns/chico-xavier/emmanuel/vinha-de-luz]].
-- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Vl/VlPref.htm) (transcrição online não-oficial).
+- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Vl/VlPref.html) (transcrição online não-oficial).

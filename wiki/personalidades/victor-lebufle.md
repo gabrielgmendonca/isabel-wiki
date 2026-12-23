@@ -35,4 +35,4 @@ O guia do médium explica que sua missão, embora obscura, foi tanto mais merit�
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Victor Lebufle". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Victor Lebufle". Trad. Maria Leonor Loureiro. IPEAK.

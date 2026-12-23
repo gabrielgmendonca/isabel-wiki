@@ -15,9 +15,9 @@ status: ativo
 - **Desencarnação:** 10 de outubro de 1837, Paris, França (aos 65 anos)
 - **Profissão:** Filósofo social, comerciante (corretor em Lyon, depois caixeiro em Paris e Marselha).
 
-Filósofo social francês, **um dos pais do socialismo utópico** (com Saint-Simon e Robert Owen) e fundador do sistema do **falanstério** (*phalanstère*) — comunidade modelo de produção e habitação coletiva organizada em **séries passionais**. Autor da *Théorie des quatre mouvements et des destinées générales* (1808), *Traité de l'association domestique-agricole* (1822) e *Le Nouveau Monde industriel et sociétaire* (1829). Postula a teoria das **doze paixões fundamentais** que, devidamente harmonizadas, conduziriam o homem ao seu destino. Embora seu sistema tenha sido **mal-sucedido na aplicação prática** (a única tentativa em larga escala, a colônia de Considérant em Réunion no Texas, fracassou em 1855-1860), os *fourieristas* permaneceram ativos na França até a década de 1870 — entre eles, **discípulos espíritas** que evocaram seu mestre na *Revue Spirite*.
+Filósofo social francês, **um dos pais do socialismo utópico** (com Saint-Simon e Robert Owen) e fundador do sistema do **falanstério** (*phalanstère*) — comunidade modelo de produção e habitação coletiva organizada em **séries passionais**. Autor da *Théorie des quatre mouvements et des destinées générales* (1808), *Traité de l'association domestique-agricole* (1822) e *Le Nouveau Monde industriel et sociétaire* (1829). Postula a teoria das **doze paixões fundamentais** que, devidamente harmonizadas, conduziriam o homem ao seu destino. Embora seu sistema tenha sido **mal-sucedido na aplicação prática** (uma das tentativas, a colônia de Considérant em Réunion no Texas, fracassou em 1855-1860), os *fourieristas* permaneceram ativos na França até a década de 1870 — entre eles, **discípulos espíritas** que evocaram seu mestre na *Revue Spirite*.
 
-Citado por Kardec **três vezes** com peso doutrinário direto: em [[wiki/obras/revista-espirita-1862|RE dez/1862]] ("Charles Fourier, Louis Jourdain e a reencarnação"), em [[wiki/obras/revista-espirita-1863|RE ago/1863]] ("Jean Reynaud e os precursores do Espiritismo"), e — peça central — em [[wiki/obras/revista-espirita-1869|RE abr/1869]] (comunicação direta de Fourier evocado pelo Grupo Desliens em 09/03/1869), com **autocrítica doutrinária** seminal sobre os limites do seu sistema.
+Citado por Kardec com peso doutrinário direto, entre outros lugares, em [[wiki/obras/revista-espirita-1862|RE dez/1862]] ("Charles Fourier, Louis Jourdain e a reencarnação"), em [[wiki/obras/revista-espirita-1863|RE ago/1863]] ("Jean Reynaud e os precursores do Espiritismo"), e — peça central — em [[wiki/obras/revista-espirita-1869|RE abr/1869]] (comunicação direta de Fourier evocado pelo Grupo Desliens em 09/03/1869), com **autocrítica doutrinária** seminal sobre os limites do seu sistema.
 
 ## Como precursor do Espiritismo
 
@@ -29,7 +29,7 @@ Linhagem traçada: **Swedenborg** (séc. XVIII) → **doutrina dos teósofos** (
 
 A contribuição doutrinária específica de Fourier é a tese da **alma progressiva pela reencarnação** — defendida por ele antes do Espiritismo:
 
-> *"O princípio [da reencarnação] foi claramente exposto em várias outras obras anteriores [...] entre outras em *Céu e Terra* de Jean Reynaud e no encantador livrinho do Sr. Louis Jourdan, intitulado *Preces de Ludovico,* publicado em 1849, sem contar que esse princípio era professado pelos Druidas, aos quais, certamente, nós não ensinamos. [...] Assim, nós ACEITAMOS esse dogma e não o INVENTAMOS, o que é muito diferente."* (Kardec, RE dez/1862, "Charles Fourier, Louis Jourdain e a reencarnação")
+> *"O princípio [da reencarnação] foi claramente exposto em várias outras obras anteriores [...] entre outras em *Céu e Terra* de Jean Reynaud e no encantador livrinho do Sr. Louis Jourdan, intitulado *Preces de Ludovico,* publicado em 1849, sem contar que esse princípio era professado pelos Druidas, aos quais, certamente, nós não ensinamos. [...] Assim, nós ACEITAMOS esse dogma e não o INVENTAMOS, o que é muito diferente."* (Kardec, RE fev/1862, "A reencarnação na América")
 
 Fourier é, portanto, citado por Kardec como **fonte filosófica anterior** que professou independentemente um dos princípios cardinais do Espiritismo. Continuidade do mesmo argumento em RE ago/1863.
 
@@ -56,9 +56,9 @@ Esta peça de Fourier é o **fechamento explícito** da linhagem precursora pelo
 ## Lições principais
 
 1. **Sistema × verdade.** Fourier distingue **princípio verdadeiro** (que ele captou: existência de leis universais de harmonia) de **aplicação errônea** (querer construir as séries em vez de descobrir as que Deus já estabeleceu). Lição metodológica para os espíritas.
-2. **Compatibilidade entre fourierismo e Espiritismo.** *"Os fourieristas e espíritas possam dar-se as mãos"* — Kardec sustenta a tese em RE mar/1869 ("Charles Fourier") com base na comparação programa-a-programa. Os pontos de convergência: (a) dignidade do trabalho; (b) interesse coletivo; (c) progresso indefinido; (d) lei de harmonia universal.
+2. **Compatibilidade entre fourierismo e Espiritismo.** *"Os fourieristas e espíritas possam dar-se as mãos"* — Kardec o conclui em RE mar/1869 depois de transcrever a profissão de fé de um fourierista (Math. Briancourt). Os pontos em comum são: um só Deus justo e bom; um corpo sutil além do visível; a vida após a morte, com a recompensa das obras; a volta a um corpo material em existências sucessivas.
 3. **Reencarnação como pressentimento pré-espírita.** Fourier admite a **sucessão de existências reparadoras** antes do Espiritismo — caso paradigmático de **descoberta intuitiva** verificada depois pela experiência mediúnica.
-4. **Autocrítica como modelo.** A retratação parcial pós-morte (*"falseei-o, ao querer aplicá-lo"*) é modelo de **humildade intelectual no estado de Espírito** — categoria-chave para [[wiki/conceitos/identidade-dos-espiritos]] e o controle universal.
+4. **Autocrítica como modelo.** A retratação parcial pós-morte (*"falseei-o, ao querer aplicá-lo"*) é modelo de **humildade intelectual no estado de Espírito** — ver [[wiki/conceitos/identidade-dos-espiritos]].
 
 ## Obras associadas
 
@@ -73,7 +73,7 @@ Esta peça de Fourier é o **fechamento explícito** da linhagem precursora pelo
 - [[wiki/obras/revista-espirita-1862]] — "Charles Fourier, Louis Jourdain e a reencarnação" (dez/1862).
 - [[wiki/obras/revista-espirita-1863]] — "Jean Reynaud e os precursores do Espiritismo" (ago/1863).
 - [[wiki/obras/revista-espirita-1869]] — comunicação pós-morte central (abr/1869).
-- [[wiki/personalidades/jean-reynaud]] — companheiro na linhagem precursora; citado por Fourier como *"parceiro do pressentimento da verdade"*.
+- [[wiki/personalidades/jean-reynaud]] — companheiro na linhagem precursora; citado por Fourier como parceiro do pressentimento da verdade.
 - [[wiki/personalidades/swedenborg]] — primeiro elo da linhagem dos precursores.
 - [[wiki/personalidades/lamartine]] — comunicação na mesma sessão (mar/1869).
 - [[wiki/conceitos/reencarnacao]] — Fourier como antecedente filosófico no séc. XIX.

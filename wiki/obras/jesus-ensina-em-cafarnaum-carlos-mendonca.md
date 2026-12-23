@@ -51,7 +51,7 @@ A palestra destaca que nas sinagogas judaicas a palavra era livre — qualquer p
 
 ### A desobsessão em Cafarnaum
 
-O espírito obsessor provocou Jesus durante a pregação: "Que queres de nós, Jesus Nazareno? Vieste para nos arruinar? Sei quem és tu, o Santo de Deus" (S. Marcos, 1:24). Jesus respondeu com firmeza: "Cala-te e sai dele." O espírito, sacudindo violentamente o homem e soltando um grande grito, deixou-o (S. Marcos, 1:25–26). O episódio ilustra a superioridade moral do Cristo sobre os Espíritos inferiores — "a força do bem sobrepujando o mal".
+O espírito obsessor provocou Jesus durante a pregação: "Ah! que temos contigo, Jesus Nazareno? Vieste destruir-nos? Bem sei quem és: o Santo de Deus." (S. Marcos, 1:24). Jesus respondeu com firmeza: "Cala-te, e sai dele." O espírito, sacudindo violentamente o homem e soltando um grande grito, deixou-o (S. Marcos, 1:25–26). O episódio ilustra a superioridade moral do Cristo sobre os Espíritos inferiores — "a força do bem sobrepujando o mal".
 
 ### O sábado como dia sagrado
 

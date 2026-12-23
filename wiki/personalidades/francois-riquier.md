@@ -31,4 +31,4 @@ Cinco anos após a morte, ainda não acreditava estar morto. Atormentava-se vend
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "François Riquier". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "François Riquier". Trad. Maria Leonor Loureiro. IPEAK.

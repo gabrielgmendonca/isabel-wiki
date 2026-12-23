@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição curta
 
-Eixo doutrinário, recorrente nas fontes nível 3 da wiki, que lê **Jesus como terapeuta da alma** — diagnóstico das causas profundas do sofrimento humano e proposição de cura pela palavra, pelo perdão, pelo despertar de potencialidades latentes e pela exigência de **decisão pessoal** ("querer e crer", cf. Mc 2,1-12). É distinto da leitura puramente moralista (Jesus como mestre de regras) e da puramente devocional (Jesus como objeto de adoração): aqui Jesus é **operador de cura**, e cada episódio evangélico, um caso clínico (cf. ESE, cap. XIX, item 6).
+Eixo doutrinário, recorrente nas fontes nível 3 da wiki, que lê **Jesus como terapeuta da alma** — diagnóstico das causas profundas do sofrimento humano e proposição de cura pela palavra, pelo perdão, pelo despertar de potencialidades latentes e pela exigência de **decisão pessoal** ("querer e crer", cf. Mc 2,1-12). É distinto da leitura puramente moralista (Jesus como mestre de regras) e da puramente devocional (Jesus como objeto de adoração): aqui Jesus é **operador de cura**, e cada episódio evangélico, um caso clínico.
 
 ## Ensino de Kardec
 
@@ -21,9 +21,9 @@ Kardec não usa o vocabulário "psicoterapia" (séc. XX), mas a leitura está im
 - **A fé transporta montanhas** (ESE, cap. XIX) — a fé como condição psicossomática do milagre, não credulidade.
 - **Coleção de preces espíritas** (ESE, cap. XXVIII) — a prece como técnica terapêutica, não como petição mágica.
 
-[[wiki/obras/livro-dos-espiritos|*O Livro dos Espíritos*]] ancora essa leitura em (LE, q. 919) — *"Conhece-te a ti mesmo"* — máxima socrática que Kardec eleva à *terapia constitutiva* da progressão espiritual, e em (LE, q. 625) sobre o critério do homem de bem.
+[[wiki/obras/livro-dos-espiritos|*O Livro dos Espíritos*]] ancora essa leitura em (LE, q. 919) — *"Conhece-te a ti mesmo"* — máxima socrática que Kardec eleva à *terapia constitutiva* da progressão espiritual, e em (LE, q. 625), que dá Jesus como guia e modelo.
 
-[[wiki/obras/livro-dos-mediuns|*O Livro dos Médiuns*]] descreve a continuidade técnica entre o passe de Jesus e a magnetização espírita (LM, 2ª parte, cap. XIV) — a cura se dá pelo *fluido* dirigido pela vontade pura, e Jesus é o protótipo absoluto desse fluido.
+[[wiki/obras/livro-dos-mediuns|*O Livro dos Médiuns*]] trata dos médiuns curadores (LM, 2ª parte, cap. XIV, item 175), e *A Gênese* explica a cura pela ação do fluido, na razão da sua pureza e da energia da vontade (Gênese, cap. XIV, item 31). Jesus, porém, não curava como médium: agia "por si mesmo, em virtude do seu poder pessoal" (Gênese, cap. XV, item 2).
 
 ## Desdobramentos nas fontes nível 3
 
@@ -61,7 +61,7 @@ A leitura de "Jesus-psicoterapeuta" tem três consequências práticas para o es
 
 ## Divergências
 
-**Nenhuma divergência com o Pentateuco.** A leitura "Jesus-psicoterapeuta" é uma *atualização vocabular* do que Kardec já formulara como moral terapêutica em ESE caps. XII, XV, XIX, XXVIII. O risco eventual seria *psicologizar* Jesus a ponto de reduzi-lo a um terapeuta entre outros — vício recorrente em leituras cristãs liberais. Joanna evita esse risco ancorando o método na divindade do Cristo (Espírito puro, [[wiki/obras/jesus-e-atualidade|*Jesus e Atualidade*]] cap. 2: *"Espírito puro, jamais enfermou"*) e na lei de causa e efeito reencarnatória.
+**Nenhuma divergência com o Pentateuco.** A leitura "Jesus-psicoterapeuta" é uma *atualização vocabular* do que Kardec já formulara como moral terapêutica em ESE caps. XII, XV, XIX, XXVIII. O risco eventual seria *psicologizar* Jesus a ponto de reduzi-lo a um terapeuta entre outros — vício recorrente em leituras cristãs liberais. Joanna evita esse risco ancorando o método na superioridade espiritual do Cristo (Espírito puro, não Deus: [[wiki/obras/jesus-e-atualidade|*Jesus e Atualidade*]] cap. 2: *"Espírito puro, jamais enfermou"*) e na lei de causa e efeito reencarnatória.
 
 ## Páginas relacionadas
 

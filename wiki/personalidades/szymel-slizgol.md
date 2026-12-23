@@ -18,10 +18,10 @@ Declarou-se "bastante feliz" e tendo "alcançado a plenitude de minha ambição"
 
 ## Lições principais
 
-1. **A lei de causa e efeito é rigorosa, mas reparadora.** Slizgol escolheu voluntariamente a vida de mendigo como reparação: "obtive a permissão de tomar a tarefa material de suportar os mesmos sofrimentos que eu fizera sofrer" (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
+1. **A lei de causa e efeito é rigorosa, mas reparadora.** Slizgol escolheu voluntariamente a vida de mendigo como reparação: obtive "a permissão de tomar a tarefa material de suportar os mesmos sofrimentos [...] que eu fizera sofrer" (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
 2. **A expiação no mundo espiritual pode ser terrível.** Durante séculos, foi posto na presença de todas as vítimas que torturara: "quão terrível é a visão constante daqueles a quem se fez mal!" (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
 3. **O livre-arbítrio amplia o mérito.** Deus lhe deixou o direito de ampliar os sofrimentos morais e físicos por decisão própria, e ele perseverou na resolução de praticar o bem graças ao auxílio dos bons Espíritos.
-4. **"Todo aquele que se elevar será abaixado, e aquele que se humilhar será elevado"** — máxima evangélica confirmada pela trajetória de tirano a mendigo caridoso.
+4. **"Todo aquele que se elevar será abaixado e que aquele que se humilhar será elevado"** — máxima evangélica confirmada pela trajetória de tirano a mendigo caridoso.
 
 ## Páginas relacionadas
 
@@ -34,4 +34,4 @@ Declarou-se "bastante feliz" e tendo "alcançado a plenitude de minha ambição"
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Szymel Slizgol". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Szymel Slizgol". Trad. Maria Leonor Loureiro. IPEAK.

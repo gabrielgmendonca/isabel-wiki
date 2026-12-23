@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição
 
-Neologismo cunhado pela Sociedade Parisiense de Estudos Espíritas em fevereiro de 1859 para designar **seres de aparência humana cujo "corpo" é, na realidade, perispírito momentaneamente solidificado, sem vida carnal correspondente em parte alguma**. O termo deriva do grego *a-* (privativo) + *génos* (geração) — "que não é resultado de uma geração". Categoria distinta da bicorporeidade.
+Neologismo cunhado pela Sociedade Parisiense de Estudos Espíritas em fevereiro de 1859 para designar **seres de aparência humana cujo "corpo" é, na realidade, perispírito momentaneamente solidificado, sem vida carnal correspondente em parte alguma**. O termo deriva do grego *a-* (privativo) + *génos* (geração) — que "não é o resultado de uma geração". Categoria distinta da bicorporeidade.
 
 > *"Como para nos entendermos necessitamos de um nome para cada coisa, a Sociedade Parisiense de Estudos Espíritas os chama agêneres, para indicar que sua origem não é o resultado de uma geração."* (RE, fev/1859, "Os agêneres")
 
@@ -46,7 +46,7 @@ Em sessão da SPEE, São Luís respondeu a 16 perguntas que firmam a doutrina:
 6. **Casos bíblicos** — São Luís indica que os "exemplos na Bíblia" pertencem a esta categoria (referência implícita a anjos que comem com Abraão e outros relatos).
 7. **Espírito protetor** — não toma essa forma; usa "recursos interiores" (inspiração).
 8. **Conde de Saint-Germain** — *não* era agênere: *"Era um hábil mistificador."*
-9. **Fim útil ou nocivo** — *"Em geral é nocivo. Não é possível manter contatos prolongados com tais seres. [...] São fatos excessivamente raros e jamais têm um caráter de permanência."*
+9. **Fim útil ou nocivo** — em geral, nocivo: *"não é possível manter contatos prolongados com tais seres. [...] Esses fatos são excessivamente raros e jamais têm um caráter de permanência."*
 
 ## Aplicação prática
 
@@ -54,11 +54,11 @@ A doutrina dos agêneres tem três usos:
 
 1. **Hermenêutica das Escrituras** — episódios em que "anjos" interagem corporalmente com humanos (Gênesis 18, Tobias) podem ser lidos como aparições de agêneres, sem necessidade de admitir uma "encarnação" milagrosa propriamente dita.
 2. **Casuística pré-espírita** — aparições "frias" de pessoas falecidas que indicam algo (esconderijo, parente em apuro, recado) podem ser agêneres temporários, não meras visões fortuitas. Caso paradigmático: Saint-Roch (fev/1859).
-3. **Limite da experimentação** — Kardec adverte: agêneres não podem ser submetidos a testes vulgares (frasco, retorta) porque a aparência se desfaz pela vontade do Espírito quando a investigação se torna grosseira (ver "Resposta ao Sr. Oscar Comettant", RE, dez/1859).
+3. **Limite da experimentação** — o agênere desaparece quando quer (São Luís, RE, fev/1859); e os Espíritos em geral, lembra Kardec, não podem "ser postos dentro de um frasco, para serem observados à vontade" ("Resposta ao Sr. Oscar Comettant", RE, dez/1859).
 
 ## Posição na codificação posterior
 
-A categoria não recebe tratamento exaustivo no Pentateuco — *O Livro dos Médiuns* (1861) preferirá tratar dos efeitos físicos e dos médiuns produtores; *A Gênese* (1868) tratará da formação de fluidos corporais por Espíritos no contexto dos milagres bíblicos. Os agêneres permanecem, portanto, como **conceito complementar de nível 2**, oriundo da *Revista*, citado por estudiosos de Kardec para explicar fenômenos limítrofes (aparições corpóreas duradouras de pessoas falecidas).
+A categoria entra no Pentateuco. *O Livro dos Médiuns* a define como "uma variedade da aparição tangível", o "estado de certos Espíritos que podem revestir momentaneamente as formas de uma pessoa viva, ao ponto de causar completa ilusão", e remete o pormenor à *Revista* de fev/1859 (LM, 2ª parte, cap. VII, item 125). *A Gênese* descreve o seu caráter: não têm carne, não nascem nem morrem como os outros homens, "não demoram longo tempo entre os humanos" e não podem "tornar-se comensais de uma casa" (Gênese, cap. XIV, item 36); no cap. XV, a ideia de que Jesus teria sido um agênere é examinada e recusada.aparições corpóreas duradouras de pessoas falecidas).
 
 ## Divergências
 
@@ -74,6 +74,8 @@ Não há. Conceito original da própria codificação (laboratório da *Revista*
 
 ## Fontes
 
+- KARDEC, Allan. *O Livro dos Médiuns*, 2ª parte, cap. VII, item 125. Edição: [[raw/kardec/pentateuco/livro-dos-mediuns]].
+- KARDEC, Allan. *A Gênese*, cap. XIV, item 36; cap. XV, itens 64–67. Edição: [[raw/kardec/pentateuco/genese]].
 - KARDEC, Allan. *Revista Espírita*, fev/1859, "Os agêneres". Edição local: [[raw/kardec/revista-espirita/1859/01-janeiro|raw/kardec/revista-espirita/1859/]].
 - KARDEC, Allan. *Revista Espírita*, jan/1859, "O duende de Bayonne" (caso empírico precursor da formulação).
 - KARDEC, Allan. *Revista Espírita*, fev/1859, "Meu amigo Hermann" (refutação da hipótese de dupla animação carnal — fronteira do conceito).

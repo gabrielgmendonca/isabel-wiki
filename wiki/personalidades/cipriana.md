@@ -37,7 +37,7 @@ Chefia uma turma de sete socorristas em descida às cavernas. Barra cordialmente
 A intuição de Cipriana se confirma: nas cavernas dos avarentos, André reconhece o avô paterno **Cláudio**, preso na ilusão dos punhados de lama-ouro. Cipriana orquestra a redenção em três tempos:
 
 1. **Magnetização para que enxergue a luz** (cap. 18) — Calderaro restitui a visão fluídica.
-2. **Resgate provisório à instituição socorrista intermediária** (cap. 19) — "Cláudio, durante dois anos aproximadamente, não poderá ausentar-se desta casa de assistência fraterna."
+2. **Resgate provisório à instituição socorrista intermediária** (cap. 19) — Cláudio, "durante dois anos aproximadamente, não poderá ausentar-se desta casa de assistência fraterna."
 3. **Visita à reencarnada Ismênia em Bangu** (cap. 19) — Cipriana traz a jovem ao plano espiritual em sono fisiológico, restitui-lhe a memória do passado fraterno com o avô-irmão e obtém dela o compromisso de acolher Cláudio reencarnado como filho do casamento humilde com Nicanor.
 
 ### O Lar de Cipriana: instituição regenerativa autogerida (cap. 20)
@@ -55,12 +55,12 @@ Cipriana "iniciou a obra e tornou-se-lhe provedora fidelíssima"; passou a deleg
 Três marcas na sua condução:
 
 1. **Maternidade explícita.** Trata os endurecidos por "filho meu", abraça-os ao peito, oscula-lhes a fronte. A ternura não é técnica, é instrumento.
-2. **Citação espontânea do Decálogo e do Evangelho.** Recorre a Gn 4:9 (Caim), Jó 1:21, Mt 7:1 (paráfrase de Jo 8:7) sem a formalidade preletora.
+2. **Citação espontânea do Decálogo e do Evangelho.** Recorre a Gn 4:9 (Caim), Jó 1:21, Jo 8:7 ("atirar a primeira pedra") sem a formalidade preletora.
 3. **Recusa do mito vitimário.** Posição doutrinária singular: a vítima também tem responsabilidade pela perpetuação do mal pelo ódio. "A condição de vítima não te confere santidade; vales-te dela para semear, na própria senda, ruína e miséria, treva e destroços."
 
 ## Citações relevantes
 
-> "Ó irmã! O conhecimento pode pouquíssimo, comparado com o muito que o amor pode sempre." (Cipriana a Calderaro, *No Mundo Maior*, cap. 5)
+> "Ó irmã! O conhecimento pode pouquíssimo, comparado com o muito que o amor pode sempre." (Calderaro a Cipriana, *No Mundo Maior*, cap. 5)
 
 > "As vítimas inacessíveis ao perdão e ao entendimento soem ultrapassar a dureza e a maldade dos precitos, provocando horror e compaixão. Quantos se valem desse título, para pôr de manifesto as monstruosidades que lhes povoam o ser!" (*No Mundo Maior*, cap. 5)
 

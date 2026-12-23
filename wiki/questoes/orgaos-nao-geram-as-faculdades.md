@@ -30,15 +30,15 @@ E ao subitem a), sobre se a diversidade de aptidões deriva *unicamente* do esta
 
 ### A inversão da causa: faculdade antes do órgão
 
-A frase-chave é cirúrgica: "Não confundais o efeito com a causa." A frenologia observava correlações entre conformações cerebrais e aptidões e concluía que o órgão **produz** a faculdade. Os Espíritos aceitam a correlação, mas invertem-lhe o sentido: a faculdade preexiste no Espírito e, exercida, "impulsiona o desenvolvimento dos órgãos". O cérebro especializa-se porque a faculdade o trabalha — "como os músculos por efeito do movimento" —, e não o contrário. Daí a fórmula que encerra o comentário: "os órgãos recebem o cunho das faculdades."
+A frase-chave é cirúrgica: "Não confundais o efeito com a causa." A frenologia observava correlações entre conformações cerebrais e aptidões e concluía que o órgão **produz** a faculdade. Os Espíritos aceitam a correlação, mas invertem-lhe o sentido: a faculdade preexiste no Espírito e, exercida, impulsiona o desenvolvimento dos órgãos. O cérebro especializa-se porque a faculdade o trabalha — "como os músculos por efeito do movimento" —, e não o contrário. Daí a fórmula que encerra o comentário: "os órgãos recebem o cunho das faculdades."
 
 Esse é exatamente o mesmo movimento lógico da [[wiki/questoes/unicidade-do-espirito|q. 366]], em que "tomam o efeito pela causa" desmonta a tese dos múltiplos Espíritos. Em ambas, o materialismo confunde a manifestação (plural, observável, corporal) com a origem (una, espiritual): nesta, supõe que o órgão faz a faculdade; naquela, que a variedade de faculdades exige variedade de almas. A recusa é uma só.
 
 ### Influência sim, origem não
 
-A doutrina não é espiritualismo ingênuo que negue o corpo. A q. 370a corrige quem leria a resposta como se a matéria nada pesasse: o termo "unicamente" "não exprime com toda a exatidão". O Espírito é o princípio das faculdades, mas "cumpre se leve em conta a influência da matéria, que mais ou menos lhe cerceia o exercício". O corpo é filtro e resistência — "como vidro muito opaco" à luz (q. 368a), ou "um charco lodoso" que tira a liberdade dos movimentos (q. 368, comentário). A matéria **modula** a manifestação; não a **gera**.
+A doutrina não é espiritualismo ingênuo que negue o corpo. A q. 370a corrige quem leria a resposta como se a matéria nada pesasse: o termo "unicamente" "não exprime com toda a exatidão". O Espírito é o princípio das faculdades, mas cumpre "se leve em conta a influência da matéria, que mais ou menos lhe cerceia o exercício". O corpo é filtro e resistência — "como vidro muito opaco" à luz (q. 368a), ou "um charco lodoso" que tira a liberdade dos movimentos (q. 368, comentário). A matéria **modula** a manifestação; não a **gera**.
 
-A subseção sobre idiotismo e loucura (q. 371–375) dá a essa distinção sua forma mais forte. A alma dos cretinos e idiotas não é inferior (q. 371): o Espírito está íntegro, mas "sofre da insuficiência dos meios de que dispõe para se comunicar". A imagem é decisiva: "Um músico excelente, com um instrumento defeituoso, não dará a ouvir boa música, o que não fará que deixe de ser bom músico" (q. 372a). Órgão avariado prejudica a execução, não a competência do executante — prova viva de que faculdade e órgão são coisas distintas.
+A subseção sobre idiotismo e loucura (q. 371–375) dá a essa distinção sua forma mais forte. A alma dos cretinos e idiotas não é inferior (q. 371): o Espírito está íntegro, mas sofre da insuficiência dos meios de que dispõe para se comunicar. A imagem é decisiva: "Um músico excelente, com um instrumento defeituoso, não dará a ouvir boa música, o que não fará que deixe de ser bom músico" (q. 372a). Órgão avariado prejudica a execução, não a competência do executante — prova viva de que faculdade e órgão são coisas distintas.
 
 ### Por que isto importa: o livre-arbítrio em jogo
 
@@ -52,7 +52,7 @@ A q. 370 responde a um debate vivo em 1857. A frenologia de Franz Joseph Gall, p
 
 ### Valor prático
 
-1. **Limitação orgânica não é limitação espiritual.** Doença, deficiência, declínio do corpo cerceiam a manifestação, não o Espírito — "o músico continua bom, ainda que o instrumento falhe".
+1. **Limitação orgânica não é limitação espiritual.** Doença, deficiência, declínio do corpo cerceiam a manifestação, não o Espírito — o músico continua bom, ainda que o instrumento falhe.
 2. **O caráter não é destino anatómico.** Nenhuma conformação cerebral condena ou consagra ninguém: a faculdade é do Espírito, e o exercício é livre. Negar isso é negar a responsabilidade.
 3. **O corpo se educa pelo exercício da faculdade.** Como o músculo pelo movimento, o órgão "recebe o cunho" do uso — fundamento espírita para a disciplina, o estudo e a reforma íntima como trabalho que molda o próprio instrumento.
 

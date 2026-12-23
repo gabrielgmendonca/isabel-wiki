@@ -18,13 +18,13 @@ Mini-parábola pronunciada por Jesus em Jerusalém, dias antes da Paixão, em re
 
 ## Ensino de Kardec
 
-Kardec cita diretamente o v. 25 ("Quem ama a sua vida perdê-la-á...") no cap. XXIV do ESE ("Não se pode servir a Deus e a Mamon"), item 15, para explicar a passagem paralela "Quem quiser salvar a sua vida, perdê-la-á" (S. Lucas, 9:24). A leitura é idêntica nas duas versões e articula três temas do Pentateuco:
+Kardec não comenta esta parábola. O v. 25 tem paralelo nas palavras "aquele que se quiser salvar a si mesmo, perder-se-á", que ele comenta no cap. XXIV do ESE ("Não ponhais a candeia debaixo do alqueire"), itens 17–19. A leitura espírita articula três temas do Pentateuco:
 
 - **A lei de destruição e renovação** (LE, q. 728–737; Gênese, cap. III) — a "morte" do grão não é aniquilação, mas transformação. O que na natureza chamamos morrer é, na ordem espiritual, transitar para forma mais fecunda. Jesus usa a lei natural como parábola da lei moral: renunciar a uma forma inferior de vida é condição para acessar uma forma superior.
 
-- **O desapego dos bens terrenos** (ESE, cap. XVI) — "amar a própria vida" é, no sentido evangélico, apegar-se às gratificações egoísticas da existência material: bens, prazeres, reputação, autoafirmação. "Odiar a própria vida neste mundo" (linguagem semítica de contraste) não é desprezo de si, mas recusa de colocar o eu no centro. É o mesmo ensino da parábola do mau rico ([[wiki/conceitos/parabola-do-mau-rico]]) e do rico insensato ([[wiki/conceitos/parabola-do-rico-insensato]]).
+- **O desapego dos bens terrenos** (ESE, cap. XVI) — amar "a própria vida" é, no sentido evangélico, apegar-se às gratificações egoísticas da existência material: bens, prazeres, reputação, autoafirmação. Odiar a própria vida "neste mundo" (Jo 12:25; linguagem semítica de contraste) não é desprezo de si, mas recusa de colocar o eu no centro. É o mesmo ensino da parábola do mau rico ([[wiki/conceitos/parabola-do-mau-rico]]) e do rico insensato ([[wiki/conceitos/parabola-do-rico-insensato]]).
 
-- **Expiação e reparação como fecundação** ([[wiki/conceitos/expiacao-e-reparacao]]) — o sofrimento livremente aceito por amor não é perda, é sementeira. Kardec insiste que "nenhuma dor é perdida" (ESE, cap. V): o que no instante parece morte produz, adiante, fruto moral abundante. A própria paixão de Jesus é a demonstração suprema: ele diz "é chegada a hora" (Jo 12:23) prevendo a morte na cruz, e a apresenta como glorificação — porque o grão que cai produzirá muito fruto (a difusão do Evangelho).
+- **Expiação e reparação como fecundação** ([[wiki/conceitos/expiacao-e-reparacao]]) — o sofrimento livremente aceito por amor não é perda, é sementeira. O ESE o afirma: "Nada fica perdido no reino de nosso Pai e os vossos suores e misérias formam o tesouro que vos tornará ricos nas esferas superiores" (ESE, cap. VI, item 6): o que no instante parece morte produz, adiante, fruto moral abundante. A própria paixão de Jesus é a demonstração suprema: ele diz "é chegada a hora" (Jo 12:23) prevendo a morte na cruz, e a apresenta como glorificação — porque o grão que cai produzirá muito fruto (a difusão do Evangelho).
 
 A leitura espírita, portanto, não isola o v. 24 como metáfora biológica isolada: lê-o no contexto do v. 25–26, onde Jesus explicita que quem o **segue** participa dessa mesma lei. Servir implica morrer — não ao corpo, mas ao egoísmo.
 
@@ -36,7 +36,7 @@ A parábola funda a teologia espírita do **sacrifício fecundo**, que atravessa
 
 2. **A cruz cotidiana.** Renunciar ao egoísmo em mil pequenas ocasiões — ceder a razão numa discussão, perdoar quem nos feriu, abrir mão de um ganho que seria injusto — é morrer como grão. Cada morte pequena produz fruto moral proporcional.
 
-3. **A lei do progresso.** Nenhum avanço espiritual se faz sem renúncia. O próprio movimento da encarnação é, para Kardec, uma descida voluntária do Espírito ao corpo — um "morrer" à liberdade do plano espiritual para fecundar a Terra com experiência e trabalho (LE, q. 132–148).
+3. **A lei do progresso.** Nenhum avanço espiritual se faz sem renúncia. A encarnação serve a esse fim: fazer o Espírito chegar à perfeição e tomar parte na obra da criação (LE, q. 132). Ver nela um "morrer" à liberdade do plano espiritual é imagem desta página, não de Kardec.
 
 ## Aplicação prática
 

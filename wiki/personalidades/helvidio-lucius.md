@@ -10,17 +10,17 @@ status: ativo
 
 ## Identificação
 
-Tribuno romano do séc. II d.C. — encarnação seguinte de **Pompílio Crasso**, irmão de destino de Públio Lêntulus na destruição de Jerusalém em [[wiki/obras/ha-dois-mil-anos]]. Filho do venerando Cneio Lucius, casado com Alba Lucínia (filha do censor Fábio Cornélio e de Júlia Spinther), pai de **Helvídia** (casada com Caio Fabrícius em Cápua) e de [[wiki/personalidades/celia|Célia]] (mártir cristã). Genro do círculo administrativo mais alto do Império. Personagem central do eixo "presente" de [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1939).
+Tribuno romano do séc. II d.C. — encarnação seguinte de **Pompílio Crasso**, irmão de destino de Públio Lêntulus na destruição de Jerusalém em [[wiki/obras/ha-dois-mil-anos]]. Filho do venerando Cneio Lucius, casado com Alba Lucínia (filha do censor Fábio Cornélio e de Júlia Spinther), pai de **Helvídia** (casada com Caio Fabrícius em Cápua) e de [[wiki/personalidades/celia|Célia]] (mártir cristã). Genro do círculo administrativo mais alto do Império. Personagem central de [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1940).
 
 A "Carta ao leitor" da obra explicita a continuidade: *"Quero referir-me a Pompílio Crasso, aquele mesmo irmão de destino na destruição de Jerusalém, cujo coração palpitante lhe fora retirado do peito por Nicandro, às ordens severas de um chefe cruel e vingativo. Pompílio Crasso é o mesmo Helvídio Lucius destas páginas, ressurgindo no mundo para o trabalho renovador."*
 
 ## Papel
 
-Sob o reinado de Adriano (~133 d.C.), Helvídio mantém posição estável na política romana e relação afetuosa com a esposa, mas sofre o assédio crônico do prefeito **Lólio Urbico** sobre Alba Lucínia — sem suspeitar da conspiração paralela engendrada pela esposa do prefeito, **Cláudia Sabina**, com ajuda da serva Hatéria. A trama culmina no auto-exílio silencioso de Célia, que Helvídio nunca reencontra em vida.
+Volta da Ásia Menor a Roma em 131, sob Adriano. Antiga ligação da mocidade, **Cláudia Sabina**, hoje esposa do prefeito **Lólio Urbico**, tenta reconquistá-lo, enquanto o prefeito assedia Alba Lucínia. Depois de mais de um ano na Grécia, a serviço do Imperador, Helvídio encontra em casa a cena forjada por Cláudia e pela serva Hatéria — um recém-nascido enjeitado — e ouve Célia declarar-se mãe da criança: chega a erguer o punhal contra a filha, amaldiçoa-a e a expulsa (2ª parte, cap. 2).
 
-Dez anos depois, sob Antonino Pio (~145 d.C.), recebe na própria casa a confissão tardia de Hatéria — convertida ao Cristianismo em Benevento — sobre as maquinações que destruíram a família. Em sucessão rápida: Cláudia é morta por Silano Pláutius (que descobre, no momento de executá-la, ser ela sua mãe biológica); Silano apunhala Fábio Cornélio em vingança e é abatido pelos pretorianos; **Alba Lucínia desencarna** após síncopes prolongadas; Hatéria é assassinada na Ponte Fabrícius e atirada no Tibre.
+Dez anos depois, sob Antonino Pio (~145 d.C.), recebe na própria casa a confissão tardia de Hatéria — convertida ao Cristianismo em Benevento — sobre as maquinações que destruíram a família. Em sucessão rápida: Cláudia é morta em diligência chefiada por Silano Pláutius, que descobre durante a execução ser ela sua mãe; Silano mata Fábio Cornélio e é abatido pelos guardas; **Alba Lucínia desencarna** após síncopes prolongadas; Hatéria é assassinada por ladrões perto da Ponte Fabrícius.
 
-Helvídio, viúvo e órfão de família, vagueia pela Itália buscando a filha exilada e nada encontra. De volta a Roma, é evangelizado pelo amigo de infância Rufio Propercio e ouve do pregador **Sáulo Antônio** falar de um santo apóstolo nos arredores de Alexandria, "o [[wiki/personalidades/celia|Irmão Marinho]]", que cura leprosos e consola os aflitos. Parte para o Egito esperando consolação — chega tarde demais. Encontra apenas a sepultura. **Não reconhece a filha**. Adoece de pneumonia ao ouvir, do superior Epiphanio, a verdade que os monges descobriram ao lavar o corpo de Marinho.
+Helvídio, viúvo e órfão de família, vagueia pela Itália buscando a filha exilada e nada encontra. De volta a Roma, é evangelizado pelo amigo de infância Rufio Propercio e ouve do pregador **Sáulo Antônio** falar de um santo apóstolo nos arredores de Alexandria, "o [[wiki/personalidades/celia|Irmão Marinho]]", que cura leprosos e consola os aflitos. Parte para o Egito, passa três dias no horto do monge e lhe confessa o remorso de pai injusto, sem reconhecê-lo. De volta a Roma, liberta os escravos e assume publicamente a fé cristã. Doente, regressa a Alexandria para morrer junto do Irmão Marinho; na agonia, Célia veste a túnica com que saíra de casa e **se dá a conhecer**. Já sem voz, Helvídio a envolve num olhar de amor e desencarna em seus braços (2ª parte, cap. 6).
 
 No plano espiritual, reúne-se aos seus na esfera de repouso de Cneio Lucius, e, na assembleia que decide a próxima reencarnação coletiva, **estende os braços a Lólio Urbico** como futuro irmão de luta — gesto-modelo de aplicação literal do "perdoar setenta vezes sete".
 
@@ -44,5 +44,5 @@ No plano espiritual, reúne-se aos seus na esfera de repouso de Cneio Lucius, e,
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].

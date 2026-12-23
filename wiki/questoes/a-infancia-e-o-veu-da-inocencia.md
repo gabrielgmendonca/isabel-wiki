@@ -38,7 +38,7 @@ A resposta nomeia explicitamente as duas razões pelas quais Deus reveste o rec�
 
 1. **Pela criança** — "para que não lhe possam imputar excessiva severidade". Se os maus pendores trazidos de existências anteriores se manifestassem cru desde o berço, a criatura seria julgada e tratada pelo que foi, não pelo que pode vir a ser. A inconsciência infantil suspende o juízo e abre uma janela de recomeço. O castigo, se a criança não se tornar o que deveria, "exclusivamente sobre elas recai" — a responsabilidade permanece, apenas adiada.
 
-2. **Pelos pais — "sobretudo"** — "de cujo amor necessita a fraqueza que as caracteriza". Esta é a ênfase que Kardec destaca. O amor materno e paterno, "o maior amor que um ser possa votar a outro", "se enfraqueceria grandemente à vista de um caráter áspero e intratável". A inocência aparente é o que torna os filhos "bons e dóceis" aos olhos dos pais, garantindo "toda a afeição e os mais minuciosos cuidados" de que a criança indefesa depende para sobreviver. O véu, portanto, é um **mecanismo de proteção da espécie**: alinha o instinto afetivo dos pais à necessidade real do filho.
+2. **Pelos pais — "sobretudo"** — "de cujo amor necessita a fraqueza que as caracteriza". Esta é a ênfase que Kardec destaca. O amor materno e paterno, "o maior amor que um ser possa votar a outro", "se enfraqueceria grandemente à vista de um caráter áspero e intratável". A inocência aparente é o que torna os filhos "bons e dóceis" aos olhos dos pais, garantindo "toda a afeição e os cercam dos mais minuciosos cuidados" de que a criança indefesa depende para sobreviver. O véu, portanto, é um **mecanismo de proteção da espécie**: alinha o instinto afetivo dos pais à necessidade real do filho.
 
 ### O "tamis da infância" — integração entre mundos
 
@@ -46,7 +46,7 @@ O trecho central da resposta é uma das formulações mais originais do LE sobre
 
 > "Como poderiam enfileirar-se entre vós, senão como Deus o determinou, isto é, passando pelo **tamis da infância**? Nesta se vêm confundir todos os pensamentos, todos os caracteres, todas as variedades de seres gerados pela infinidade dos mundos em que medram as criaturas." (LE, q. 385)
 
-A infância é um **filtro de transição** (tamis = peneira): nivela provisoriamente as diferenças trazidas de outras existências e mundos, e reapresenta cada Espírito à nova vida por um portal comum. A resposta estende a imagem à morte — "vós mesmos, ao morrerdes, vos achareis num estado que é uma espécie de infância, entre novos irmãos" —, fechando a simetria entre nascer e desencarnar que a [[wiki/conceitos/reencarnacao|pluralidade das existências]] estabelece (cf. LE, q. 319). Tanto o ingresso na carne quanto o retorno à erraticidade passam por uma fase de reaprendizado em que "as ideias se apagam" e voltam pouco a pouco.
+A infância é um **filtro de transição** (tamis = peneira): nivela provisoriamente as diferenças trazidas de outras existências e mundos, e reapresenta cada Espírito à nova vida por um portal comum. A resposta estende a imagem à morte — "vós mesmos, ao morrerdes, vos achareis num estado que é uma espécie de infância, entre novos irmãos" —, fechando a simetria entre nascer e desencarnar que a [[wiki/conceitos/reencarnacao|pluralidade das existências]] estabelece (cf. LE, q. 319). Tanto o ingresso na carne quanto o retorno à erraticidade passam por uma fase de reaprendizado em que as ideias se velam e voltam pouco a pouco.
 
 ### A utilidade educativa — a janela da maleabilidade
 
@@ -72,8 +72,8 @@ Para o estudante e para a palestra, a q. 385 oferece três deslocamentos de leit
 
 - [[wiki/conceitos/encarnacao]] — a economia da vida corporal em que a infância se inscreve como fase inicial.
 - [[wiki/conceitos/reencarnacao]] — por que cada criança traz um passado que a inocência vela (LE, q. 379–385).
-- [[wiki/conceitos/livre-arbitrio]] — a responsabilidade que o véu adia, mas não suprime ("o castigo exclusivamente sobre elas recai").
-- [[wiki/questoes/paternidade-como-missao]] — o dever educativo como missão de que os pais "darão contas" (LE, q. 582–583).
+- [[wiki/conceitos/livre-arbitrio]] — a responsabilidade que o véu adia, mas não suprime (o castigo exclusivamente sobre elas recai).
+- [[wiki/questoes/paternidade-como-missao]] — o dever educativo como missão de que os pais prestam contas (LE, q. 582–583).
 - [[wiki/questoes/esquecimento-do-passado]] — o véu sobre o passado, de que a inocência infantil é a face etária (LE, q. 392; cf. remissão a q. 319).
 - [[wiki/conceitos/pluralidade-dos-mundos-habitados]] — os "mundos" de onde vêm os Espíritos que o tamis da infância integra.
 - [[wiki/conceitos/progresso-espiritual]] — fim a que a reforma do caráter na infância se ordena.

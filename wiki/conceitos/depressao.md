@@ -24,15 +24,15 @@ Os pensamentos de tristeza, desânimo e pessimismo podem ser sugeridos por Espí
 
 ### Obsessão como fator agravante
 
-A obsessão — domínio que Espíritos inferiores exercem sobre certas pessoas — pode se manifestar como depressão persistente: perda de vitalidade, apatia, desinteresse afetivo (LM, 2ª parte, cap. XXIII, itens 237–254). Espíritos que nos acompanham por dívidas de existências passadas atuam por lei de afinidade: "onde está o devedor, logo ao seu lado está o cobrador" (cf. LM, 2ª parte, cap. XXIII, item 245).
+A obsessão é o domínio que Espíritos inferiores exercem sobre certas pessoas (LM, 2ª parte, cap. XXIII, item 237). Kardec não a associa ali à depressão; a ligação com quadros de apatia e perda de vitalidade é leitura da literatura espírita posterior. Divaldo Franco resume o vínculo com o obsessor na palestra *A conquista da saúde psicológica*: onde "está o devedor, logo ao seu lado está o cobrador". Em Kardec, a obsessão é às vezes vingança por queixas desta vida ou de outra existência (LM, 2ª parte, cap. XXIII, item 245).
 
 ### A doença como prova ou expiação
 
-As enfermidades — incluindo as de ordem psicológica — podem ser provas escolhidas pelo Espírito antes de reencarnar ou consequências de faltas passadas (LE, q. 258–262; C&I, 1ª parte, cap. VII). "Não existem doenças, existem doentes" — o Espírito é que adoece, e a doença orgânica ou psíquica é reflexo.
+As enfermidades — incluindo as de ordem psicológica — podem ser provas escolhidas pelo Espírito antes de reencarnar ou consequências de faltas passadas (LE, q. 258–262; C&I, 1ª parte, cap. VII). Na leitura da literatura espírita posterior, o Espírito é que adoece, e a doença orgânica ou psíquica é reflexo.
 
 ### Ondas de Espíritos e a crise atual
 
-Na atualidade, "ondas de Espíritos" perturbados são atraídas pela conduta permissiva da humanidade, agravando a prevalência de transtornos depressivos e obsessivos. Kardec descreve o mecanismo em *A Gênese*: Espíritos obstinados no mal, que não acompanham o progresso moral do planeta, geram "perturbação e confusão" antes de serem gradualmente afastados (Gênese, cap. XVIII, item 27).
+Segundo Divaldo Franco, na atualidade "ondas de Espíritos" perturbados são atraídas pela conduta permissiva da humanidade, agravando a prevalência de transtornos depressivos e obsessivos. *A Gênese* não trata de depressão, mas fala da transição: os Espíritos que praticam o mal pelo mal serão excluídos do planeta transformado, porque de novo lhe ocasionariam "perturbação e confusão" (Gênese, cap. XVIII, item 27).
 
 ## Desdobramentos — visão de Divaldo Franco
 
@@ -44,7 +44,7 @@ Na palestra *A conquista da saúde psicológica* (~2009), Divaldo Pereira Franco
 - Fatores exógenos (psicossociais, socioeconômicos, afetivos)
 - Fatores espirituais (obsessão, débitos reencarnatórios, afinidade vibratória)
 
-**Mecanismo neurológico:** carência de serotonina, noradrenalina e dopamina — substâncias produzidas pelos neurônios para as sinapses cerebrais. A mente (Espírito) comanda o cérebro, não o inverso: "O cérebro não produz o pensamento — decodifica o pensamento. A mente dele se serve."
+**Mecanismo neurológico:** carência de serotonina, noradrenalina e dopamina — substâncias produzidas pelos neurônios para as sinapses cerebrais. A mente (Espírito) comanda o cérebro, não o inverso: O cérebro não produz o pensamento — decodifica o pensamento. A mente dele se serve.
 
 **Ansiedade como gatilho:** viver fora do momento presente, querer estar em toda parte, medo da morte — fatores que desencadeiam a depressão (Divaldo Franco, *A conquista da saúde psicológica*).
 
@@ -90,9 +90,9 @@ A formulação é complementar — não concorrente — à abordagem neurobioló
 Em [[wiki/obras/triunfo-pessoal]] (LEAL, 2002), Joanna desenvolve no cap. 6 ("Transtornos profundos") o tratamento mais técnico-psiquiátrico da depressão dentro do corpus da Série Psicológica. Articulação em **quatro matrizes etiológicas**:
 
 1. **Frustração de desejos não realizados** — com referência a Freud sobre **luto/perda** como gatilho saudável até **6-8 semanas**. Além disso, é patológico e exige terapêutica bem-elaborada: *"Qualquer tipo de perda produz impacto aflitivo, perturbador, como é natural. Demora-se algum tempo, que não deve exceder a seis ou oito semanas."*
-2. **Eventos de vida** — perda profissional, abandono afetivo, traumatismos cranianos atingindo "duas regiões específicas do tronco cerebral: a *rafe*, encarregada da produção da serotonina e o *locus coeruleus*, que produz a noradrenalina".
+2. **Eventos de vida** — perda profissional, abandono afetivo, traumatismos cranianos atingindo duas regiões específicas do tronco cerebral: "a *rafe*, encarregada da produção da serotonina e o *locus coeruleus*, que produz a noradrenalina".
 3. **Etiologia perinatal** — *"a amargura da mãe que não desejava o filho, do pai violento, dos familiares irresponsáveis, das pelejas domésticas, da insegurança no processo da gestação, produzindo sulcos profundos que se irão manifestar mais tarde como traumas, conflitos, transtornos de comportamento."*
-4. **Transferência reencarnatória** — *"o ser espiritual viajor de multifários renascimentos carnais... ressumam como conflito avassalador, a princípio em manifestação de melancolia, de abandono de si mesmo, de desconsideração pelos próprios valores, de perda da autoestima."* Pode disparar **intercorrências obsessivas** quando a consciência culpada produz "clima psíquico para a sintonia com outras [mentes] fora do corpo somático... gerando sórdidos processos de parasitose espiritual".
+4. **Transferência reencarnatória** — os dramas e tragédias passados de uma existência a outra *"ressumam como conflito avassalador, a princípio em manifestação de melancolia, de abandono de si mesmo, de desconsideração pelos próprios valores, de perda da autoestima..."* Pode disparar **intercorrências obsessivas** quando a consciência culpada produz "clima psíquico para a sintonia com outras [mentes] fora do corpo somático [...] produzindo sórdidos processos de parasitose espiritual".
 
 **Terapêutica profilática preventiva**: identificar-se com os sentimentos e exteriorizá-los enquanto o tempo permite — *"Repetem-se as oportunidades desperdiçadas, nas quais se pode dizer aos familiares quanto eles são importantes... Nunca, pois, se devem postergar essas saudáveis e verdadeiras manifestações da afetividade, a fim de serem evitados futuros transtornos de comportamento, quando a culpa pretenda instalar-se em forma de arrependimento pelo não dito."*
 

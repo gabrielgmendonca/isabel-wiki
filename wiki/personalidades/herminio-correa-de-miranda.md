@@ -25,7 +25,7 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293830&avancada=true&tf
 
 ## Papel
 
-Pesquisador espírita de extensa obra investigativa. *Diálogo com as Sombras* tornou-se referência clássica sobre o processo obsessivo e a desobsessão; *Candeias na Noite Escura* trata da reencarnação e da relação entre Espiritismo e cristianismo; *Nas Fronteiras do Além* discute fenômenos de fronteira da consciência. Estudou criticamente cristianismo primitivo e patrística à luz da Doutrina.
+Pesquisador espírita de extensa obra investigativa. *Diálogo com as Sombras* tornou-se referência clássica sobre o processo obsessivo e a desobsessão. Estudou criticamente cristianismo primitivo e patrística à luz da Doutrina.
 
 ## Obras associadas
 
@@ -43,7 +43,6 @@ A preencher em futura ingestão (recomendado começar por *Diálogo com as Sombr
 ## Páginas relacionadas
 
 - [[wiki/conceitos/obsessao]] — tema central de *Diálogo com as Sombras*.
-- [[wiki/conceitos/reencarnacao]] — tema de *Candeias na Noite Escura*.
 - [[wiki/personalidades/allan-kardec]] — codificador cuja doutrina embasa a pesquisa.
 
 ## Fontes

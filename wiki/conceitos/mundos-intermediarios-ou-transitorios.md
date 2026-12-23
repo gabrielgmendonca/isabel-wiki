@@ -41,7 +41,7 @@ Antes da publicação consolidada em LE, o tema havia emergido na *Revista Espí
 | Há desses mundos no nosso sistema planetário? | *"Não."* (informação adicional, não tratada em LE) |
 | A Terra estará um dia nesse número? | *"Ela já esteve. [...] Durante a sua formação."* |
 
-A metáfora das aves migratórias é a mesma do LE q. 234 (*"bandos de aves que pousam numa ilha"*), agora retomada como *"aves de arribação"*. O artigo da RE confirma e detalha; não introduz divergência.
+A metáfora das aves migratórias é a mesma do LE q. 234 (*"bandos de aves que pousam numa ilha"*); na RE a tradução traz *"aves de arribação"*. O artigo da RE confirma e detalha; não introduz divergência.
 
 ## Desdobramentos
 
@@ -67,7 +67,7 @@ A doutrina cumpre três funções:
 
 ### Caráter material relativo
 
-LE q. 236 afirma que esses mundos têm superfície estéril mas não desprovida de beleza: *"A natureza reflete as belezas da imensidade, que não são menos admiráveis do que aquilo a que dais o nome de belezas naturais."* Santo Agostinho complementa, na RE de mai/1859, que os mundos *"têm uma constituição semelhante à dos outros planetas"*. Não é uma esfera "espiritual abstrata" oposta ao mundo material; é um plano material refinado, adequado às necessidades fluídicas dos errantes.
+LE q. 236 afirma que esses mundos têm superfície estéril mas não desprovida de beleza: *"A natureza reflete as belezas da imensidade, que não são menos admiráveis do que aquilo a que dais o nome de belezas naturais."* Santo Agostinho complementa, na RE de mai/1859, que os mundos *"têm uma constituição semelhante à dos outros planetas"*. São, portanto, globos materiais, não uma esfera abstrata.
 
 ## Aplicação prática
 

@@ -14,7 +14,7 @@ Agostinho de Hipona (354–430), bispo, Padre da Igreja. Nos textos espíritas, 
 
 ## Papel na codificação
 
-Citado por Kardec nos Prolegômenos de *O Livro dos Espíritos* entre os Espíritos que concorreram para o ensino consolidado na obra. Aparece com frequência em comunicações recolhidas por Kardec, especialmente em tópicos de moral e de correção de interpretações teológicas tradicionais.
+Signatário dos Prolegômenos de *O Livro dos Espíritos* entre os Espíritos que concorreram para o ensino consolidado na obra. Aparece com frequência em comunicações recolhidas por Kardec, especialmente em tópicos de moral e de correção de interpretações teológicas tradicionais.
 
 ## Citações no LE
 
@@ -26,26 +26,26 @@ Na Conclusão (item IX), exorta à unidade: "O Espiritismo é o laço que um dia
 
 ## Papel no ESE
 
-Santo Agostinho e um dos Espiritos que mais se manifestam em *O Evangelho Segundo o Espiritismo*. Assina instrucoes em diversos capitulos, entre os quais:
+Santo Agostinho é um dos Espíritos que mais se manifestam em *O Evangelho Segundo o Espiritismo*. Assina instruções em diversos capítulos, entre os quais:
 
-- **Cap. III — "Ha muitas moradas na casa de meu Pai"**: comunica sobre os mundos de expiacao e provas (ESE, cap. III, item 15) e sobre os mundos regeneradores (ESE, cap. III, item 18).
-- **Cap. V — "Bem-aventurados os aflitos"**: transmite instrucoes sobre os motivos de resignacao diante das provas terrenas (ESE, cap. V).
-- Aparece ainda em outros capitulos, sempre em temas de moral e esclarecimento doutrinario.
+- **Cap. III — "Há muitas moradas na casa de meu Pai"**: comunica sobre os mundos de expiação e provas (ESE, cap. III, item 15) e sobre os mundos regeneradores (ESE, cap. III, item 18).
+- **Cap. V — "Bem-aventurados os aflitos"**: assina "O mal e o remédio" (ESE, cap. V, item 19).
+- **Outros capítulos**: o duelo (ESE, cap. XII, item 11), a ingratidão dos filhos e os laços de família (ESE, cap. XIV, item 9) e a felicidade que a prece proporciona (ESE, cap. XXVII, item 23).
 
-No cap. I do ESE, Erasto complementa uma comunicacao de Santo Agostinho sobre a nova era (ESE, cap. I, item 10).
+No cap. I do ESE, Erasto apresenta Santo Agostinho como "um dos maiores vulgarizadores do Espiritismo" (ESE, cap. I, item 11).
 
 ## Obras associadas
 
 - [[wiki/obras/livro-dos-espiritos]] — revelador nomeado nos Prolegômenos; interlocutor em questões morais e na Conclusão.
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — um dos Espiritos comunicantes mais frequentes; assina instrucoes em varios capitulos.
+- [[wiki/obras/evangelho-segundo-o-espiritismo]] — um dos Espíritos comunicantes mais frequentes; assina instruções em vários capítulos.
 
 ## Páginas relacionadas
 
 - [[wiki/personalidades/espiritos-reveladores]] · [[wiki/personalidades/allan-kardec]]
-- [[wiki/personalidades/erasto]] — complementa comunicacao de Santo Agostinho no cap. I do ESE
+- [[wiki/personalidades/erasto]] — complementa comunicação de Santo Agostinho no cap. I do ESE
 - [[wiki/conceitos/penas-e-gozos-futuros]] — tema em que Santo Agostinho combate a eternidade das penas
 
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Prolegômenos; q. 1009; Conclusão, item IX. Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. III, itens 15 e 18; cap. V. Traducao de Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. III, itens 15 e 18; cap. V, item 19; cap. XII, item 11; cap. XIV, item 9; cap. XXVII, item 23. Tradução de Guillon Ribeiro. FEB.

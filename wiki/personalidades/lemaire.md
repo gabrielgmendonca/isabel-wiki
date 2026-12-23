@@ -10,11 +10,11 @@ status: ativo
 
 ## Identificação
 
-Criminoso condenado à pena de morte pelo tribunal de Aisne, executado em 31 de dezembro de 1857. Evocado pela Sociedade Espírita de Paris em 29 de janeiro de 1858.
+Criminoso condenado à pena de morte pelo tribunal de Aisne, executado em 31 de dezembro de 1857. Evocado em 29 de janeiro de 1858, antes da fundação da Sociedade de Paris (abril de 1858).
 
 ## Situação no mundo espiritual
 
-Lemaire encontrava-se em intenso sofrimento moral e físico. Logo após a execução, mergulhou em "perturbação imensa", sentindo uma dor lancinante — não física, mas moral — descrita como um remorso intolerável. Via suas vítimas, cujos olhares o perseguiam "até o fundo do ser", e permanecia reunido a seus cúmplices, cuja visão mútua era "um suplício contínuo". Reconheceu que a inclinação ao crime estava em sua natureza por ser "um Espírito inferior" que pedira uma prova acima de suas forças. Arrependeu-se sinceramente, mas compreendia que a expiação ainda estava distante (C&I, 2ª parte, cap. VI, "Lemaire").
+Lemaire encontrava-se em intenso sofrimento moral e físico. Logo após a execução, mergulhou em "perturbação imensa", sentindo uma dor lancinante — não física, mas moral — descrita como um remorso intolerável. Via suas vítimas, cujos olhares o perseguiam até o fundo do ser, e permanecia reunido a seus cúmplices, cuja visão mútua era "um suplício contínuo". Reconheceu que a inclinação ao crime estava em sua natureza por ser "um Espírito inferior" que pedira uma prova acima de suas forças. Arrependeu-se sinceramente, mas compreendia que a expiação ainda estava distante (C&I, 2ª parte, cap. VI, "Lemaire").
 
 ## Lições principais
 
@@ -32,4 +32,4 @@ Lemaire encontrava-se em intenso sofrimento moral e físico. Logo após a execu�
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Lemaire". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Lemaire". Trad. Maria Leonor Loureiro. IPEAK.

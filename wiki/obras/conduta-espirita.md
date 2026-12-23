@@ -134,7 +134,7 @@ Sem divergências doutrinárias identificadas. A obra é **explicitamente subord
 - [[wiki/personalidades/andre-luiz]] — autor espiritual
 - [[wiki/personalidades/waldo-vieira]] — médium psicógrafo (solo)
 - [[wiki/personalidades/emmanuel]] — autor do prefácio
-- [[wiki/personalidades/allan-kardec]] — referência de fundo (capítulo "Perante a Codificação de Kardec")
+- [[wiki/personalidades/allan-kardec]] — referência de fundo (capítulo "Perante a Codificação [de Kardec]")
 
 ## Divergências
 

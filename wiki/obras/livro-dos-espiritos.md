@@ -60,7 +60,7 @@ Origem e natureza da realidade: Deus, os elementos do Universo, a criação e o 
 - Matéria como "o laço que prende o espírito", o instrumento de que ele se serve e sobre o qual exerce ação (LE, q. 22).
 - Princípio vital: fluido vital distinto do princípio inteligente, intermediário entre espírito e matéria (LE, q. 65).
 - Inteligência vs. instinto: "O instinto é uma espécie de inteligência. É uma inteligência sem raciocínio" (LE, q. 73).
-- Pluralidade dos mundos habitados: "o homem terreno está longe de ser o primeiro em inteligência, em bondade e em perfeição" (LE, q. 55).
+- Pluralidade dos mundos habitados: "o homem terreno está longe de ser, como supõe, o primeiro em inteligência, em bondade e em perfeição" (LE, q. 55).
 - Considerações bíblicas sobre Adão, o dilúvio e a diversidade das raças (LE, q. 59, comentário).
 
 ### Parte Segunda — Do mundo espírita ou mundo dos Espíritos (q. 76–613)
@@ -90,7 +90,7 @@ Natureza dos Espíritos, encarnação, morte, reencarnação, vida espiritual, r
 - Esquecimento do passado como condição da encarnação (LE, q. 392–399).
 - Emancipação da alma: sono, sonhos, sonambulismo, êxtase, dupla vista (LE, q. 400–455).
 - Intervenção dos Espíritos: influência oculta, possessão, convulsionários, afeição dos Espíritos (LE, q. 456–557).
-- Progressão dos três reinos: mineral → vegetal → animal → homem, com o princípio inteligente individualizando-se progressivamente (LE, q. 585–613).
+- Os três reinos e o homem (LE, q. 585–613): o princípio inteligente "se elabora, se individualiza pouco a pouco" nos seres inferiores (LE, q. 607a), mas Kardec deixa em aberto a passagem do animal ao homem (LE, q. 613).
 
 ### Parte Terceira — Das leis morais (q. 614–919)
 
@@ -112,10 +112,10 @@ A lei natural e suas dez divisões, culminando na perfeição moral.
 | XII  | Da perfeição moral | 893–919 | [[wiki/conceitos/perfeicao-moral]] |
 
 **Destaques:**
-- Lei natural como lei de Deus, inscrita na consciência: "A lei de Deus está escrita na consciência" (LE, q. 621).
+- Lei natural como lei de Deus, inscrita na consciência: "Onde está escrita a lei de Deus? — Na consciência" (LE, q. 621).
 - Jesus como "tipo da perfeição moral a que a humanidade pode aspirar na Terra" (LE, q. 625).
-- Livre-arbítrio e fatalidade: não há fatalidade nos atos da vida moral (LE, q. 866).
-- Egoísmo como "a chaga da sociedade" (LE, q. 913).
+- Livre-arbítrio e fatalidade: não há fatalidade nos atos da vida moral (LE, q. 872).
+- Egoísmo como "a verdadeira chaga da sociedade" (LE, q. 913).
 
 ### Parte Quarta — Das esperanças e consolações (q. 920–1.019)
 
@@ -127,7 +127,7 @@ Penas e gozos no presente e no porvir; suicídio, expiação, arrependimento; pa
 | II   | Das penas e gozos futuros | 958–1.019 |
 
 **Destaques:**
-- Felicidade relativa e resignação: "O homem pode ser feliz na Terra?" — Não, mas pode gozar de certa soma de felicidade relativa (LE, q. 920–921, paráfrase).
+- Felicidade relativa e resignação: "Pode o homem gozar de completa felicidade na Terra?" — "Não, pois a vida lhe foi dada como prova ou expiação"; mas depende dele ser tão feliz quanto possível na Terra (LE, q. 920–921).
 - Suicídio: sempre uma falta; "o desapontamento" é consequência inevitável (LE, q. 957).
 - Penas e gozos futuros são morais, não materiais: "mil vezes mais vivos do que os que experimentais na Terra, porque o Espírito, uma vez liberto, é mais impressionável" (LE, q. 965).
 - Eternidade das penas rejeitada: "Deus não criou seres tendo por destino permanecerem votados perpetuamente ao mal" (LE, q. 1006).

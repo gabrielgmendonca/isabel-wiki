@@ -14,19 +14,19 @@ Ananias e Safira, casal da comunidade de Jerusalém, vendem uma propriedade, ret
 
 > "Ananias, por que encheu Satanás o teu coração, para que mentisses ao Espírito Santo, e retivesses parte do preço da herdade? [...] Não mentiste aos homens, mas a Deus. E Ananias, ouvindo estas palavras, caiu e expirou. E um grande temor veio sobre todos os que isto ouviram." (At 5:3–5, ACF)
 
-Três horas depois, Safira entra sem saber do ocorrido e repete a mentira. Pedro: "como é que entre vós vos concertastes para tentar o Espírito do Senhor? Eis aí à porta os pés dos que sepultaram o teu marido, e também a ti te levarão" (At 5:9). Ela também cai morta imediatamente.
+Três horas depois, Safira entra sem saber do ocorrido e repete a mentira. Pedro: como "é que entre vós vos concertastes para tentar o Espírito do Senhor? Eis aí à porta os pés dos que sepultaram o teu marido, e também te levarão a ti" (At 5:9). Ela também cai morta imediatamente.
 
 Lida à letra, a passagem apresenta:
 
 1. Um **castigo divino sumário e fulminante** pela mentira/hipocrisia.
 2. Uma morte **simultânea à denúncia apostólica**, sem oportunidade de arrependimento ou reparação.
-3. Uma finalidade pedagógica coletiva: "grande temor veio sobre toda a igreja" (At 5:11) — a pena serve de exemplo disciplinador.
+3. Uma finalidade pedagógica coletiva: "grande temor em toda a igreja" (At 5:11) — a pena serve de exemplo disciplinador.
 
 ## Posição de Kardec
 
-A justiça divina, na doutrina kardecista, é **progressiva, reparadora e nunca sumária**:
+A justiça divina, na doutrina de Kardec, é **progressiva, reparadora e nunca sumária**:
 
-1. **Penas temporárias e educativas.** As penas futuras são proporcionais e corretivas, jamais eternas: "Estando a duração do castigo subordinada à melhoria, daí resulta que o Espírito culpado que jamais se melhorasse sofreria sempre" (C&I, 1ª parte, cap. VII, item 14.º). Elas "são ao mesmo tempo castigos e remédios que devem ajudar a curar as feridas do mal" (item 30.º), e não condenações arbitrárias: "toda imperfeição, e toda falta que dela decorre, traz consigo seu próprio castigo, por suas consequências naturais e inevitáveis, [...] sem que haja necessidade de uma condenação especial para cada falta e cada indivíduo" (item 33.º). A eternidade das penas, ensina Kardec, "é relativa e não absoluta" (LE, q. 1009).
+1. **Penas temporárias e educativas.** As penas futuras são proporcionais e corretivas, jamais eternas: "Estando a duração do castigo subordinada à melhoria, daí resulta que o Espírito culpado que jamais se melhorasse sofreria sempre" (C&I, 1ª parte, cap. VII, item 14.º). Elas "são ao mesmo tempo castigos e remédios que devem ajudar a curar as feridas do mal" (item 30.º), e não condenações arbitrárias: "toda imperfeição, e toda falta que dela decorre, traz consigo seu próprio castigo, por suas consequências naturais e inevitáveis, [...] sem que haja necessidade de uma condenação especial para cada falta e cada indivíduo" (item 33.º). A eternidade das penas, ensina Kardec, "é, pois, relativa e não absoluta" (LE, q. 1009).
 
 2. **Oportunidade permanente de reparação.** "Deus não repudia nenhum de seus filhos; recebe-os no seu seio à medida que atingem a perfeição" (C&I, 1ª parte, cap. VII, item 4.º); ele "acolhe sempre o [[wiki/conceitos/arrependimento|arrependimento]], e infrutífero jamais fica o desejo que o Espírito manifeste de se melhorar" (LE, q. 1008). A morte como **ponto final punitivo imediato** pela mentira contraria esse princípio.
 
@@ -75,7 +75,7 @@ A divergência é **real quanto à atribuição causal** (morte como castigo div
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Atos dos Apóstolos, 5:1–11.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII (Código penal da vida futura, itens 4.º, 9.º, 14.º, 30.º, 33.º). Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII (Código penal da vida futura, itens 4.º, 9.º, 14.º, 30.º, 33.º). Trad. Maria Leonor Loureiro. IPEAK.
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 1008–1009. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. X, item 21. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *A Gênese*. Cap. XIV. Trad. Guillon Ribeiro. FEB.

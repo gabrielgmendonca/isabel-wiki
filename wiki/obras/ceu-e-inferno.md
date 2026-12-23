@@ -21,9 +21,9 @@ Quarta obra do Pentateuco de Kardec, publicada em Paris em agosto de 1865 (4ª e
 
 - **Autor:** Allan Kardec ([[wiki/personalidades/allan-kardec|Hippolyte Léon Denizard Rivail]])
 - **Publicação original:** Agosto de 1865, Paris; 4ª edição (definitiva): 1869.
-- **Tradução usada nesta wiki:** Guillon Ribeiro (FEB).
+- **Tradução usada nesta wiki:** Maria Leonor Loureiro, a partir da 4ª edição francesa (IPEAK).
 - **Texto integral:** [[raw/kardec/pentateuco/ceu-e-inferno]]
-- **Dossiê preparatório:** [[wiki/obras/revista-espirita-1865]] — dois capítulos foram **publicados como artigos antecipados** na *Revista*: "Da apreensão da morte" (RE fev/1865, → cap. II) e "Onde é o Céu?" (RE mar/1865, → cap. III), com nota editorial explícita de Kardec (*"extraídos da nova obra que o Sr. Allan Kardec publicará proximamente"*). Casuística pós-publicação ([[wiki/personalidades/doutor-vignal|Dr. Vignal]] mai/1865, padre Dégenettes ago/1865, Sr. Dozon ago/1865, Sr. Nant set/1865) alimenta a 2ª parte da obra.
+- **Dossiê preparatório:** [[wiki/obras/revista-espirita-1865]] — dois capítulos foram **publicados como artigos antecipados** na *Revista*: "Da apreensão da morte" (RE fev/1865, → cap. II) e "Onde é o Céu?" (RE mar/1865, → cap. III), com nota editorial explícita de Kardec (*"extraídos da nova obra que o Sr. Allan Kardec publicará proximamente"*). Casuística pós-publicação ([[wiki/personalidades/doutor-vignal|Dr. Vignal]] mai/1865, padre Dégenettes ago/1865) prolonga os exemplos da 2ª parte; só o caso Vignal está na obra.
 - **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** **1 — Pentateuco** (autoridade normativa máxima).
 
 ## Estrutura
@@ -60,7 +60,7 @@ A obra se divide em **duas partes**: a primeira doutrinária (11 capítulos), a 
 | Cap. | Título | Conteúdo |
 |------|--------|----------|
 | I | A passagem | Mecanismo fluídico da separação alma-corpo; perturbação; influência do grau moral sobre o desprendimento |
-| II | Espíritos felizes | 18 relatos de Espíritos em estado de felicidade |
+| II | Espíritos felizes | 17 relatos de Espíritos em estado de felicidade |
 | III | Espíritos em uma condição média | 6 relatos de Espíritos nem plenamente felizes, nem sofredores |
 | IV | Espíritos sofredores | 10 relatos de Espíritos em sofrimento |
 | V | Suicidas | 9 relatos de Espíritos que se suicidaram |
@@ -92,60 +92,60 @@ A obra se divide em **duas partes**: a primeira doutrinária (11 capítulos), a 
 | [[wiki/personalidades/morte-do-justo]] | Feliz; morte calma | Vida reta conduz a despertar sereno |
 | [[wiki/personalidades/sr-jobard]] | Feliz; espanto com a nova realidade | Surpresa alegre do Espírito esclarecido |
 | [[wiki/personalidades/samuel-philippe]] | Feliz; trabalhador humilde | Mérito do trabalho e da resignação |
-| [[wiki/personalidades/sr-van-durst]] | Feliz; morte serena | Caridade praticada recompensada |
-| [[wiki/personalidades/sixdeniers]] | Feliz; mendigo virtuoso | Pobreza aceita com dignidade é progresso |
-| [[wiki/personalidades/doutor-demeure]] | Feliz; médium e médico | Mediunidade como missão cumprida |
-| [[wiki/personalidades/sra-viuva-foulon]] | Feliz; mãe devotada | Amor materno e abnegação premiados |
-| [[wiki/personalidades/medico-russo]] | Feliz; cientista caridoso | Ciência a serviço do próximo |
-| [[wiki/personalidades/bernardin]] | Feliz; jovem falecido | Missão cumprida apesar de vida curta |
-| [[wiki/personalidades/condessa-paula]] | Feliz; aristocrata caridosa | Nobreza moral acima da social |
+| [[wiki/personalidades/sr-van-durst]] | Feliz, em condição humilde | A perturbação após a morte e a espera até a lucidez |
+| [[wiki/personalidades/sixdeniers]] | Feliz; morto por afogamento | Reconheceu-se só depois de muito tempo; a libertação comparada à saída de uma masmorra |
+| [[wiki/personalidades/doutor-demeure]] | Feliz; médico homeopata em Albi | Caridade com os pobres e desprendimento rápido |
+| [[wiki/personalidades/sra-viuva-foulon]] | Feliz; miniaturista, no Havre | Resignação e abnegação em longa série de provas |
+| [[wiki/personalidades/medico-russo]] | Feliz, em posição elevada | Separação sem dor; acolhida pelos amigos |
+| [[wiki/personalidades/bernardin]] | Feliz; servo do séc. XV | Injustiças suportadas com submissão |
+| [[wiki/personalidades/condessa-paula]] | Feliz; rica e caridosa | Virtude e caridade discreta no meio da fortuna |
 | [[wiki/personalidades/jean-reynaud]] | Feliz; filósofo espiritualista | Busca sincera da verdade recompensada |
 | [[wiki/personalidades/antoine-costeau]] | Feliz; operário simples | Humildade e trabalho honesto |
-| [[wiki/personalidades/srta-emma]] | Feliz; jovem falecida | Pureza de alma e resignação |
-| [[wiki/personalidades/doutor-vignal]] | Feliz; médico e espírita | Ciência aliada à fé |
-| [[wiki/personalidades/victor-lebufle]] | Feliz; criança | Inocência e encarnação breve como prova |
-| [[wiki/personalidades/sra-anais-gourdon]] | Feliz; mãe espírita | Consolo espírita diante da morte |
-| [[wiki/personalidades/maurice-gontran]] | Feliz; criança | Encarnação breve como missão de consolação |
+| [[wiki/personalidades/srta-emma]] | Feliz; morta em acidente com fogo | Sofrimento suportado com esperança; sem perturbação |
+| [[wiki/personalidades/doutor-vignal]] | Feliz; membro da Sociedade de Paris | Descrição do trabalho de separação do Espírito |
+| [[wiki/personalidades/victor-lebufle]] | Feliz; jovem piloto do Havre, morto aos 20 anos | Dedicação à mãe e sofrimento ocultado por amor |
+| [[wiki/personalidades/sra-anais-gourdon]] | Feliz; morta muito jovem | Serenidade e esperança; consolo à família |
+| [[wiki/personalidades/maurice-gontran]] | Feliz; filho único, morto aos 18 anos | A passagem sentida como sonho; consolo aos pais |
 
 ### Cap. III — Espíritos em condição média
 
 | Espírito | Situação | Lição principal |
 |----------|----------|-----------------|
-| [[wiki/personalidades/joseph-bre]] | Médio; apegado à matéria | Apego terreno retarda o progresso |
-| [[wiki/personalidades/sra-helene-michel]] | Médio; arrependida de faltas leves | Pequenas faltas geram sofrimento proporcionado |
-| [[wiki/personalidades/marques-de-saint-paul]] | Médio; orgulho aristocrático | Vaidade social sem valor no mundo espiritual |
-| [[wiki/personalidades/sr-cardon]] | Médio; indiferente ao progresso | Inércia espiritual prolonga estagnação |
-| [[wiki/personalidades/eric-stanislas]] | Médio; preso à vida terrestre | Materialismo dificulta desprendimento |
-| [[wiki/personalidades/sra-anna-belleville]] | Médio; ilusões terrestres | Futilidade das preocupações mundanas |
+| [[wiki/personalidades/joseph-bre]] | Médio; tido por honesto no mundo | Ser honesto segundo os homens não é sê-lo segundo Deus |
+| [[wiki/personalidades/sra-helene-michel]] | Médio; morta aos 25 anos, em plena perturbação | Bondade não basta para desprender quem só pensou na vida material |
+| [[wiki/personalidades/marques-de-saint-paul]] | Médio; na erraticidade, após longa perturbação | Auxílio das preces dos que não esquecem |
+| [[wiki/personalidades/sr-cardon]] | Médio; médico incrédulo, previu a própria morte | A incredulidade adia a felicidade entrevista |
+| [[wiki/personalidades/eric-stanislas]] | Médio; comunicação espontânea | Esteve perdido por muito tempo; arrependido, repara instruindo outros |
+| [[wiki/personalidades/sra-anna-belleville]] | Médio; morta aos 35 anos, após três anos de doença | Doença longa que prepara o desprendimento |
 
 ### Cap. IV — Espíritos sofredores
 
 | Espírito | Situação | Lição principal |
 |----------|----------|-----------------|
-| [[wiki/personalidades/o-castigo]] | Sofredor; expiação pelo remorso | Consciência como juiz implacável |
-| [[wiki/personalidades/novel]] | Sofredor; apego à matéria | Materialismo gera trevas espirituais |
-| [[wiki/personalidades/auguste-michel]] | Sofredor; incredulidade | Negação de Deus prolonga perturbação |
-| [[wiki/personalidades/arrependimento-de-um-dissoluto]] | Sofredor; arrependido | Dissolução moral gera sofrimento proporcional |
-| [[wiki/personalidades/lisbeth]] | Sofredora; orgulho e egoísmo | Egoísmo punido pelo isolamento |
-| [[wiki/personalidades/principe-ouran]] | Sofredor; tirano | Abuso de poder expiado em sofrimento |
-| [[wiki/personalidades/pascal-lavic]] | Sofredor; arrependido | Arrependimento tardio mas sincero |
-| [[wiki/personalidades/ferdinand-bertin]] | Sofredor; assassino | Crime expiado pela visão incessante da vítima |
-| [[wiki/personalidades/francois-riquier]] | Sofredor; avareza | Avareza punida pela perda de tudo |
-| [[wiki/personalidades/claire]] | Sofredora; suicida por amor | Paixão desordenada como fonte de sofrimento |
+| [[wiki/personalidades/o-castigo]] | Exposição geral ditada pelo Espírito Georges | Isolamento, desespero e arrependimento dos culpados |
+| [[wiki/personalidades/novel]] | Sofredor; morto aos 24 anos | Desprendimento difícil e vergonha diante das próprias faltas |
+| [[wiki/personalidades/auguste-michel]] | Sofredor; rico e entregue à vida material | Preso ao corpo depois da morte; alívio pela prece |
+| [[wiki/personalidades/arrependimento-de-um-dissoluto]] | Arrependido; viveu para os gozos materiais | É preciso reparar o tempo perdido |
+| [[wiki/personalidades/lisbeth]] | Sofredora; orgulho e egoísmo | O orgulho impede o progresso mesmo depois da morte |
+| [[wiki/personalidades/principe-ouran]] | Sofredor; príncipe déspota em três vidas de orgulho | Abuso do poder expiado em sofrimento |
+| [[wiki/personalidades/pascal-lavic]] | Sofredor; pescador morto no mar | Espírito preso ao corpo que flutuava nas ondas |
+| [[wiki/personalidades/ferdinand-bertin]] | Sofredor; morto em naufrágio ao socorrer a tripulação | Persistência da sensação da morte violenta |
+| [[wiki/personalidades/francois-riquier]] | Sofredor; avarento, morto havia cinco anos | Ainda se julga vivo e vê os herdeiros dividirem seus bens |
+| [[wiki/personalidades/claire]] | Sofredora; rica, bela e egoísta | Isolamento de quem só viveu para si |
 
 ### Cap. V — Suicidas
 
 | Espírito | Situação | Lição principal |
 |----------|----------|-----------------|
 | [[wiki/personalidades/suicida-da-samaritaine]] | Sofredor; ligado ao corpo | Suicídio não liberta, aprisiona |
-| [[wiki/personalidades/pai-e-o-recruta]] | Sofredor; remorso pelo filho | Suicídio por desespero familiar |
-| [[wiki/personalidades/louvet-francois-simon]] | Sofredor; arrependido | Arrependimento pós-suicídio |
-| [[wiki/personalidades/mae-e-seu-filho]] | Sofredora; suicídio com filho | Responsabilidade agravada |
+| [[wiki/personalidades/pai-e-o-recruta]] | Sofredor; matou-se para livrar o filho do serviço militar | A intenção atenua, mas não apaga a falta |
+| [[wiki/personalidades/louvet-francois-simon]] | Sofredor; lançou-se de uma torre no Havre | Quase seis anos depois, ainda sente a queda |
+| [[wiki/personalidades/mae-e-seu-filho]] | Sofredora; enforcou-se após a morte do filho | O suicídio separa em vez de reunir |
 | [[wiki/personalidades/duplo-suicidio-por-amor-e-por-dever]] | Sofredores; casal | Paixão não justifica o suicídio |
-| [[wiki/personalidades/louis-e-a-costureira-de-botinas]] | Sofredor; miséria | Pobreza não justifica o suicídio |
-| [[wiki/personalidades/um-ateu]] | Sofredor; negava a vida futura | Incredulidade agrava perturbação |
-| [[wiki/personalidades/sr-felicien]] | Sofredor; tédio da vida | Tédio não justifica o suicídio |
-| [[wiki/personalidades/antoine-bell]] | Sofredor; remorso | Suicídio como fuga frustrada |
+| [[wiki/personalidades/louis-e-a-costureira-de-botinas]] | Sofredor; matou-se após o rompimento do noivado | Desespero por amor não justifica o suicídio |
+| [[wiki/personalidades/um-ateu]] | Sofredor; materialista, afogou-se por tédio | A negação da vida futura leva ao desespero |
+| [[wiki/personalidades/sr-felicien]] | Sofredor; enforcou-se após perder a fortuna | Leviandade quanto à vida futura |
+| [[wiki/personalidades/antoine-bell]] | Sofredor; lembrança latente de crime de outra vida | Obsessão e suicídio como fuga frustrada |
 
 ### Cap. VI — Criminosos arrependidos
 
@@ -153,38 +153,38 @@ A obra se divide em **duas partes**: a primeira doutrinária (11 capítulos), a 
 |----------|----------|-----------------|
 | [[wiki/personalidades/verger]] | Arrependido; assassino | Arrependimento sincero abre caminho à reparação |
 | [[wiki/personalidades/lemaire]] | Arrependido; assassino | Remorso como primeiro passo do progresso |
-| [[wiki/personalidades/benoist]] | Arrependido; infanticida | Crime hediondo expiável pelo arrependimento |
-| [[wiki/personalidades/espirito-de-castelnaudary]] | Arrependido; criminoso | Confissão espiritual e desejo de reparar |
-| [[wiki/personalidades/jacques-latour]] | Arrependido; criminoso executado | Pena de morte não resolve; arrependimento sim |
+| [[wiki/personalidades/benoist]] | Arrependido; monge sem fé e perseguidor | Crimes ocultos à justiça humana também se expiam |
+| [[wiki/personalidades/espirito-de-castelnaudary]] | Arrependido; fratricida, ligado a casa assombrada | Longa expiação no lugar do crime |
+| [[wiki/personalidades/jacques-latour]] | Arrependido; assassino executado | Do desespero ao arrependimento |
 
 ### Cap. VII — Espíritos endurecidos
 
 | Espírito | Situação | Lição principal |
 |----------|----------|-----------------|
-| [[wiki/personalidades/lapommeray]] | Endurecido; assassino sem remorso | Obstinação no mal prolonga sofrimento indefinidamente |
+| [[wiki/personalidades/lapommeray]] | Endurecido; criminoso executado | "Castigo pela luz": ter as faltas à vista de todos |
 | [[wiki/personalidades/angele]] | Endurecida; nulidade moral | Vida inútil é falta grave |
 | [[wiki/personalidades/espirito-aborrecido]] | Endurecido; entediado | Tédio espiritual como castigo |
 | [[wiki/personalidades/rainha-de-oude]] | Endurecida; orgulho régio | Poder terreno nada vale no além |
-| [[wiki/personalidades/xumene]] | Endurecido; bárbaro | Barbárie e brutalidade geram trevas |
+| [[wiki/personalidades/xumene]] | Endurecido; egoísta e impaciente | Resistência ao bem, mesmo sofrendo |
 
 ### Cap. VIII — Expiações terrestres
 
 | Espírito | Situação | Lição principal |
 |----------|----------|-----------------|
-| [[wiki/personalidades/marcel]] | Expiação terrestre; criança enferma | Sofrimento infantil como expiação de vida anterior |
+| [[wiki/personalidades/marcel]] | Criança disforme, num hospital | Paciência e resignação em expiação de outra vida |
 | [[wiki/personalidades/szymel-slizgol]] | Expiação terrestre; mendigo caridoso | Tirano renascido como mendigo por escolha reparadora |
-| [[wiki/personalidades/julienne-marie]] | Expiação terrestre; mendiga resignada | Pobreza aceita como resgate do orgulho |
-| [[wiki/personalidades/max]] | Expiação terrestre; enfermo | Doença como prova purificadora |
-| [[wiki/personalidades/empregado-domestico]] | Expiação terrestre; servidão | Servidão como expiação de abuso de poder |
-| [[wiki/personalidades/antonio-b]] | Expiação terrestre; cego | Cegueira como expiação |
-| [[wiki/personalidades/sr-letil]] | Expiação terrestre; paralítico | Paralisia como prova escolhida |
-| [[wiki/personalidades/cientista-ambicioso]] | Expiação terrestre; frustração | Ambição sem caridade punida |
-| [[wiki/personalidades/charles-de-saint-g]] | Expiação terrestre; idiota | Idiotia como expiação do abuso da inteligência |
-| [[wiki/personalidades/adelaide-marguerite-gosse]] | Expiação terrestre; sofrimento físico | Provação aceita com fé |
-| [[wiki/personalidades/clara-rivier]] | Expiação terrestre; doença | Resignação como motor do progresso |
-| [[wiki/personalidades/francoise-vernhes]] | Expiação terrestre; miséria | Miséria como escola moral |
-| [[wiki/personalidades/anna-bitter]] | Expiação terrestre; sofrimento | Dor como resgate |
-| [[wiki/personalidades/joseph-maitre]] | Expiação terrestre; cego e paralítico | Dupla enfermidade como expiação proporcional |
+| [[wiki/personalidades/julienne-marie]] | Mendiga resignada | Pobreza em expiação do orgulho; gratidão a quem a socorreu |
+| [[wiki/personalidades/max]] | Mendigo quase centenário, na Baviera | Quem foi senhor renasce mendigo nos mesmos lugares |
+| [[wiki/personalidades/empregado-domestico]] | Criado distinto, morto jovem | Condição servil escolhida para expiar o orgulho |
+| [[wiki/personalidades/antonio-b]] | Escritor enterrado vivo por engano | A pena reproduz o crime de outra existência |
+| [[wiki/personalidades/sr-letil]] | Fabricante morto por queimaduras | Coragem em morte cruel e breve expiação |
+| [[wiki/personalidades/cientista-ambicioso]] | Mulher doente por setenta anos | Médico ambicioso de outrora, sacrificou doentes à glória |
+| [[wiki/personalidades/charles-de-saint-g]] | Jovem idiota de 13 anos, lúcido como Espírito | O Espírito encarcerado num corpo imperfeito |
+| [[wiki/personalidades/adelaide-marguerite-gosse]] | Criada dedicada, da Normandia | Devotamento de toda uma vida aos antigos patrões |
+| [[wiki/personalidades/clara-rivier]] | Menina de 10 anos, doente por quatro anos | Paciência e consolo à família |
+| [[wiki/personalidades/francoise-vernhes]] | Cega de nascença, catequista de crianças | Cegueira suportada com fé |
+| [[wiki/personalidades/anna-bitter]] | Filha única consumida por doença estranha | Provação ligada também ao egoísmo do pai |
+| [[wiki/personalidades/joseph-maitre]] | Cego e surdo, morto por volta de 50 anos | Resignação em dupla enfermidade |
 
 ## Como citar
 

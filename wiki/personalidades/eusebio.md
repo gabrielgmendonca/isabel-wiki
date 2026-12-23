@@ -49,8 +49,6 @@ Embora apareça pessoalmente apenas nos capítulos iniciais, Eusébio é a **aut
 
 > "Ao mundo atormentado proclamemos a nossa fé em Cristo Jesus para sempre!" (*No Mundo Maior*, cap. de abertura)
 
-> "É de notar, porém, que se achava quase de todo louco… Aproveitou-as para mais presto volver à irreflexão." — referência indireta de Calderaro ao acompanhamento por Eusébio do caso de Antídio (*No Mundo Maior*, cap. 14, em paráfrase do quadro institucional).
-
 ## Obras associadas
 
 - [[wiki/obras/no-mundo-maior]] — Instrutor superior, autoridade delegante; preleção contra o sectarismo cristão no capítulo de abertura "Apelo cristão"; referenciado ao longo do volume.

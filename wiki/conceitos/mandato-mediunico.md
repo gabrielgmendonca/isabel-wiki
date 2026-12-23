@@ -58,7 +58,7 @@ O mandato é o ápice — assume a tarefa por **delegação superior**; as demai
 
 ## Raiz de Kardec
 
-O conceito não é estranho à codificação. Kardec já distingue, no [[wiki/obras/livro-dos-mediuns|Livro dos Médiuns]], entre **médiuns para si** e **médiuns para os outros**, e descreve "missões mediúnicas" sob proteção de Espíritos elevados (LM, 2ª parte, cap. XIV). André Luiz precisa o quadro: mentor fixo, instrumento fluídico do enlace (funil de luz), responsabilidade ampliada, e — crucial — **risco de queda mantido**.
+O conceito não é estranho à codificação. No [[wiki/obras/livro-dos-mediuns|Livro dos Médiuns]], os Espíritos já chamam a mediunidade de "missão de que se incumbiram" os médiuns, "intérpretes dos Espíritos com os homens" (LM, 2ª parte, cap. XVII, item 220). André Luiz precisa o quadro: mentor fixo, instrumento fluídico do enlace (funil de luz), responsabilidade ampliada, e — crucial — **risco de queda mantido**.
 
 ## Aplicação prática
 

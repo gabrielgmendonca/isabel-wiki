@@ -38,19 +38,19 @@ João é responsável (segundo a tradição) por **cinco textos do NT**:
 
 - **[[wiki/obras/evangelho-segundo-joao|Evangelho segundo João]]** (c. 80–100 d.C.). O quarto canônico, mais teológico e contemplativo. Discursos longos de Jesus, sete sinais, declarações "Eu sou", "discursos de despedida" (caps. 13–17). Para o Espiritismo, **é a principal fonte da Promessa do Consolador** (Jo 14:16–17, 26; 16:13) — pedra angular da tese das [[wiki/conceitos/tres-revelacoes|Três Revelações]] (ESE cap. I; Gênese cap. XVII).
 - **[[wiki/obras/primeira-epistola-de-joao|Primeira Epístola de João]]** (c. 90–100 d.C.). 5 capítulos. Tratado pastoral sobre amor fraterno, discernimento de espíritos e fé verdadeira. Eixos: "Deus é amor" (4:8, 16); "provai os espíritos" (4:1); "ainda não é manifestado o que havemos de ser" (3:2); fé que se prova pela caridade (3:17–18; 4:20–21).
-- **[[wiki/obras/segunda-epistola-de-joao|Segunda Epístola de João]]** (c. 90–100 d.C.). 13 versículos. Carta breve à "senhora eleita" e seus filhos, alertando contra docetistas — "muitos enganadores [...] que não confessam que Jesus Cristo veio em carne; este tal é o enganador e o anticristo" (2 Jo 7).
+- **[[wiki/obras/segunda-epistola-de-joao|Segunda Epístola de João]]** (c. 90–100 d.C.). 13 versículos. Carta breve à "senhora eleita" e seus filhos, alertando contra docetistas — "muitos enganadores [...], os quais não confessam que Jesus Cristo veio em carne; este tal é o enganador e o anticristo" (2 Jo 7).
 - **[[wiki/obras/terceira-epistola-de-joao|Terceira Epístola de João]]** (c. 90–100 d.C.). 15 versículos. Carta breve a Gaio, sobre hospitalidade aos missionários itinerantes e o contraste entre Diótrefes (orgulho) e Demétrio (bom testemunho).
-- **[[wiki/obras/apocalipse|Apocalipse]]** (c. 95 d.C.). 22 capítulos. Livro profético-apocalíptico recebido em **êxtase mediúnico** (1:10; 4:1–2 — *"fui arrebatado em Espírito"*) durante o exílio de João em **Patmos** sob a perseguição domiciana. Estruturado em sete blocos paralelos: cartas às sete igrejas (caps. 2–3); visão do trono e dos sete Espíritos (caps. 4–5); selos (cap. 6); trombetas (caps. 8–11); Mulher, Dragão e Bestas (caps. 12–14); taças (caps. 15–16); Babilônia, milênio, segunda morte (caps. 17–20); novo céu, nova terra, nova Jerusalém (caps. 21–22). Kardec o utiliza com cautela em Gênese cap. XVII (sobre o Consolador) e cap. XVIII (sobre transformação planetária), citando explicitamente **Ap 21:1–5** ("novo céu e nova terra; Deus limpará toda lágrima") como passagem-fonte profética da [[wiki/conceitos/transicao-planetaria|transição planetária]]. Para o Espiritismo, o livro inteiro é leitura **alegórica da transição moral** da humanidade — não cronograma cosmológico. Duas divergências estruturais registradas: [[wiki/divergencias/penas-eternas-em-apocalipse]] e [[wiki/divergencias/diabo-ontologico-em-apocalipse]]. Conceitos próprios: [[wiki/conceitos/sete-espiritos-de-deus]] e [[wiki/conceitos/nova-jerusalem]].
+- **[[wiki/obras/apocalipse|Apocalipse]]** (c. 95 d.C.). 22 capítulos. Livro profético-apocalíptico recebido em **êxtase mediúnico** (1:10; 4:1–2 — *"fui arrebatado em Espírito"*) durante o exílio de João em **Patmos** sob a perseguição domiciana. Estruturado em sete blocos paralelos: cartas às sete igrejas (caps. 2–3); visão do trono e dos sete Espíritos (caps. 4–5); selos (cap. 6); trombetas (caps. 8–11); Mulher, Dragão e Bestas (caps. 12–14); taças (caps. 15–16); Babilônia, milênio, segunda morte (caps. 17–20); novo céu, nova terra, nova Jerusalém (caps. 21–22). A leitura espírita aproxima **Ap 21:1–5** (novo céu e nova terra; Deus limpará toda lágrima) do cap. XVIII da Gênese e da [[wiki/conceitos/transicao-planetaria|transição planetária]]. Para o Espiritismo, o livro inteiro é leitura **alegórica da transição moral** da humanidade — não cronograma cosmológico. Duas divergências estruturais registradas: [[wiki/divergencias/penas-eternas-em-apocalipse]] e [[wiki/divergencias/diabo-ontologico-em-apocalipse]]. Conceitos próprios: [[wiki/conceitos/sete-espiritos-de-deus]] e [[wiki/conceitos/nova-jerusalem]].
 
-### 4. Espírito de Verdade nos Prolegômenos do ESE
+### 4. João e o Espírito de Verdade na Codificação
 
-Kardec, ao reunir os "Espíritos da nova revelação" que assinam os Prolegômenos do [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]], inclui **João Evangelista** (assinado "JOÃO, EVANGELISTA") na lista canônica — junto com Mateus, Marcos, Lucas, Paulo, Pedro, Tiago e outros. A leitura espírita desse fato:
+**São João Evangelista** é o primeiro nome na assinatura coletiva dos Prolegômenos de *O Livro dos Espíritos*, seguido de Santo Agostinho, São Vicente de Paulo, São Luís, O Espírito de Verdade, Sócrates, Platão, Fénelon, Franklin e Swedenborg. Também assina uma instrução de 1863 no [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] (cap. VIII, item 18). A leitura espírita desse fato:
 
-- Os apóstolos que escreveram o NT continuam **ativos espiritualmente** após a desencarnação, e participam da **Terceira Revelação** dirigindo-se aos médiuns de Kardec para confirmar e desenvolver a moral do Cristo.
+- O evangelista continua **ativo espiritualmente** após a desencarnação, e participa da **Terceira Revelação** dirigindo-se aos médiuns da Codificação para confirmar e desenvolver a moral do Cristo.
 - João, em particular, retoma na Codificação os mesmos temas que dominam o corpus joanino do NT: amor, discernimento dos espíritos, filiação divina, vida eterna como progresso e não como recompensa estática.
-- O "**Espírito de Verdade**" — designação coletiva que Kardec atribui ao Cristo presidindo a Codificação (cf. ESE Prolegômenos, "O Espírito de Verdade" como signatário central) — é, em termos joaninos, **a mesma figura** prometida em Jo 14:16–17 e que João distingue, em 1 Jo 4:6, do "espírito do erro". A continuidade vocabular não é coincidência: Kardec lê o Quarto Evangelho como **profecia explícita do Espiritismo**, e os escritos de João como **chave de leitura** do que viria a ser a moral espírita.
+- O "**Espírito de Verdade**" — um dos signatários dos Prolegômenos do LE, que, segundo Kardec, preside ao advento do Espiritismo (ESE, cap. VI, item 4) — é, em termos joaninos, **a mesma figura** prometida em Jo 14:16–17 e que João distingue, em 1 Jo 4:6, do "espírito do erro". Kardec lê a promessa do Consolador, no Quarto Evangelho, como **anúncio do Espiritismo** (ESE, cap. VI, item 4; Gênese, cap. XVII, itens 37–40).
 
-Ver [[wiki/personalidades/espiritos-reveladores]] para tratamento sistemático dos Espíritos signatários do ESE.
+Ver [[wiki/personalidades/espiritos-reveladores]] para tratamento sistemático dos Espíritos reveladores.
 
 ## Obras associadas
 
@@ -58,19 +58,19 @@ Ver [[wiki/personalidades/espiritos-reveladores]] para tratamento sistemático d
 - [[wiki/obras/primeira-epistola-de-joao]] — homilia pastoral sobre amor, discernimento dos espíritos e filiação divina (c. 90–100 d.C.).
 - [[wiki/obras/segunda-epistola-de-joao]] — carta antidocetista breve (c. 90–100 d.C.): amar uns aos outros e discernir os enganadores que negam que Jesus veio em carne.
 - [[wiki/obras/terceira-epistola-de-joao]] — carta sobre hospitalidade missionária (c. 90–100 d.C.): Gaio acolhedor, Diótrefes ambicioso, Demétrio bem-testemunhado; "quem faz o bem é de Deus" (1:11).
-- [[wiki/obras/apocalipse]] — visões proféticas em êxtase mediúnico em Patmos (c. 95 d.C.). Sete cartas às igrejas + sete selos + sete trombetas + sete taças; visão dos sete Espíritos diante do trono (1:4; 4:5; 5:6); novo céu e nova terra como profecia da transição planetária (21:1–5, citado por Kardec em Gênese cap. XVIII).
+- [[wiki/obras/apocalipse]] — visões proféticas em êxtase mediúnico em Patmos (c. 95 d.C.). Sete cartas às igrejas + sete selos + sete trombetas + sete taças; visão dos sete Espíritos diante do trono (1:4; 4:5; 5:6); novo céu e nova terra como profecia da transição planetária (21:1–5; cf. Gênese cap. XVIII).
 
 ## Citações relevantes
 
 ### Sobre o discípulo amado e a confiança de Maria
 
-> "E estavam junto à cruz de Jesus, sua mãe, e a irmã de sua mãe, Maria mulher de Clopas, e Maria Madalena. Ora Jesus, vendo ali sua mãe, e que o discípulo a quem ele amava estava presente, disse a sua mãe: Mulher, eis aí o teu filho. Depois disse ao discípulo: Eis aí tua mãe. E desde aquela hora o discípulo a recebeu em sua casa." (Jo 19:25–27)
+> "E junto à cruz de Jesus estava sua mãe, e a irmã de sua mãe, Maria mulher de Clopas, e Maria Madalena. Ora Jesus, vendo ali sua mãe, e que o discípulo a quem ele amava estava presente, disse a sua mãe: Mulher, eis aí o teu filho. Depois disse ao discípulo: Eis aí tua mãe. E desde aquela hora o discípulo a recebeu em sua casa." (Jo 19:25–27)
 
 ### Promessa do Consolador (registrada por João)
 
 > "E eu rogarei ao Pai, e ele vos dará outro Consolador, para que fique convosco para sempre; o Espírito de verdade, que o mundo não pode receber, porque não o vê nem o conhece; mas vós o conheceis, porque habita convosco, e estará em vós." (Jo 14:16–17)
 
-> "Ainda tenho muito que vos dizer, mas vós não o podeis suportar agora. Mas, quando vier aquele, o Espírito de verdade, ele vos guiará em toda a verdade." (Jo 16:12–13)
+> "Ainda tenho muito que vos dizer, mas vós não o podeis suportar agora. Mas, quando vier aquele Espírito de verdade, ele vos guiará em toda a verdade." (Jo 16:12–13)
 
 Pedra angular da tese das [[wiki/conceitos/tres-revelacoes|Três Revelações]]: o Espiritismo é cumprimento dessa promessa joanina (ESE cap. I; Gênese cap. XVII).
 
@@ -78,7 +78,7 @@ Pedra angular da tese das [[wiki/conceitos/tres-revelacoes|Três Revelações]]:
 
 > "Amados, não creiais a todo o espírito, mas provai se os espíritos são de Deus, porque já muitos falsos profetas se têm levantado no mundo." (1 Jo 4:1)
 
-Citado por Kardec em ESE cap. XXI, item 9, como base escritural do método crítico aplicado às comunicações mediúnicas. Ver [[wiki/conceitos/discernimento-dos-espiritos]].
+Citado por Kardec em ESE cap. XXI, item 6, como base escritural do método crítico aplicado às comunicações mediúnicas. Ver [[wiki/conceitos/discernimento-dos-espiritos]].
 
 ### "Deus é amor"
 
@@ -92,12 +92,12 @@ A formulação mais sintética da teologia joanina, em convergência total com o
 
 > "Vede quão grande amor nos tem concedido o Pai, que fôssemos chamados filhos de Deus. [...] Amados, agora somos filhos de Deus, e ainda não é manifestado o que havemos de ser. Mas sabemos que, quando ele se manifestar, seremos semelhantes a ele; porque assim como é o veremos." (1 Jo 3:1–2)
 
-A passagem do NT mais convergente com o **progresso indefinido** de Kardec (LE q. 1015–1019).
+Passagem afim à ideia espírita de progresso (LE q. 116).
 
 ## Páginas relacionadas
 
 - [[wiki/personalidades/jesus]] — Mestre direto de João.
-- [[wiki/personalidades/espiritos-reveladores]] — João como signatário dos Prolegômenos do ESE.
+- [[wiki/personalidades/espiritos-reveladores]] — João como signatário dos Prolegômenos do LE.
 - [[wiki/personalidades/pedro-apostolo]] — companheiro de João no círculo íntimo e nos Atos dos Apóstolos.
 - [[wiki/personalidades/paulo-de-tarso]] — Paulo encontra João em Jerusalém (Gl 2:9) e o nomeia "coluna" da Igreja.
 - [[wiki/obras/evangelho-segundo-joao]] — Quarto Evangelho.
@@ -119,6 +119,6 @@ A passagem do NT mais convergente com o **progresso indefinido** de Kardec (LE q
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Evangelho segundo João, Primeira a Terceira Epístolas de João, Apocalipse. Evangelhos sinóticos: Mc 1:19–20; 3:17; 5:37; 9:2–8; 10:35–45; 14:33; Mt 17:1–8; 20:20–28; 26:37; Lc 8:51; 9:54. Atos dos Apóstolos 3:1–4:31; 8:14–25. Carta aos Gálatas 2:9.
 - IRINEU DE LYON. *Adversus Haereses*, livro III, cap. 1. Documento patrístico do séc. II atribuindo o Quarto Evangelho a João.
 - EUSÉBIO DE CESARÉIA. *Historia Ecclesiastica*, livro III, caps. 23–24. Tradição sobre a atuação tardia de João em Éfeso.
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Prolegômenos (signatários da Codificação); cap. I (Não vim destruir a Lei); cap. XXI (Haverá falsos cristos e falsos profetas), item 9.
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. VI (O Cristo consolador); cap. VIII, item 18; cap. I (Não vim destruir a Lei); cap. XXI (Haverá falsos cristos e falsos profetas), item 9.
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. XV (fluidos e fenômenos), cap. XVII (vinda do Consolador), cap. XVIII (transição planetária).
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 625 (Jesus modelo); q. 13 (Deus); q. 873–892 (Lei de Justiça, Amor e Caridade); q. 1015–1019 (universalismo do progresso).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 625 (Jesus modelo); q. 13 (Deus); q. 873–892 (Lei de Justiça, Amor e Caridade); q. 116 (universalismo do progresso).

@@ -43,20 +43,20 @@ A doutrina espírita afirma a **igualdade ontológica e jurídica dos sexos** (L
 
 E o comentário de Kardec à q. 822:
 
-> "Assim sendo, uma legislação, para ser perfeitamente justa, deve consagrar a igualdade dos direitos do homem e da mulher. Todo privilégio concedido a um ou outro contraria a justiça. **A emancipação da mulher acompanha o progresso da civilização; sua sujeição caminha com a barbárie.**" (paráfrase do contexto)
+> "Assim sendo, uma legislação, para ser perfeitamente justa, deve consagrar a igualdade dos direitos do homem e da mulher? [...] Todo privilégio a um ou a outro concedido é contrário à justiça. A emancipação da mulher acompanha o progresso da civilização. Sua escravização marcha de par com a barbaria." (LE, q. 822a)
 
 A diagnose mais ampla, em LE q. 818, articula a subordinação histórica como "predomínio injusto e cruel [...] resultado das instituições sociais e do abuso da força sobre a fraqueza. Entre homens moralmente pouco adiantados, a força faz o direito".
 
-ESE complementa pela regra de ouro (cap. XI, item 8) e pelo amor recíproco como cumprimento da lei (cap. XV, item 4 — "Fora da caridade não há salvação"). A relação conjugal, lida pela moral evangélica espírita, é **parceria entre iguais** dignificados pela mesma vocação ao progresso, não hierarquia derivada da estrutura corporal.
+ESE complementa pela regra de ouro (cap. XI, item 4) e pelo amor recíproco como cumprimento da lei (cap. XV, item 5 — "Fora da caridade não há salvação"). A relação conjugal, lida pela moral evangélica espírita, é **parceria entre iguais** dignificados pela mesma vocação ao progresso, não hierarquia derivada da estrutura corporal.
 
-A própria codificação cresceu com médiuns de ambos os sexos em pé de igualdade. As "filhas profetizarão" do Pentecostes (At 2:17) é direito neotestamentário fundacional — qualquer leitura paulina que anule esse direito deve ser recusada.
+A própria codificação contou com médiuns de ambos os sexos. As "filhas profetizarão" do Pentecostes (At 2:17) é direito neotestamentário fundacional — qualquer leitura paulina que anule esse direito deve ser recusada.
 
 ## Posição tradicional / literalista
 
 A tradição cristã absolutizou Ef 5:22–24 como **fundamento sacramental e disciplinar do casamento**:
 
 - **Patrística e medieval:** Crisóstomo, Agostinho, Tomás de Aquino articulam a "ordem natural" do casamento em torno da chefia masculina, com responsabilidades complementares.
-- **Direito Canônico:** A obrigação de obediência da esposa figurou no direito matrimonial católico até reformas recentes; o "*non placet*" feminino mantém-se central na liturgia ortodoxa do casamento.
+- **Direito Canônico:** A obrigação de obediência da esposa figurou no direito matrimonial católico até reformas recentes.
 - **Reforma Protestante:** Lutero e Calvino conservam a hierarquia, com nova ênfase no amor sacrificial do marido. Tradições reformadas conservadoras hoje sustentam a "**complementarianism**" — papéis distintos hierarquizados — apelando diretamente a Ef 5:22–24 e 1 Co 11:3.
 - **Hoje:** Há leituras "complementaristas" (chefia benevolente do marido) e "igualitaristas" (submissão mútua de 5:21 como chave que relativiza 5:22). O Vaticano II e parte do protestantismo principal aproximam-se da segunda linha; tradicionalismos católicos e fundamentalismos protestantes mantêm a primeira.
 

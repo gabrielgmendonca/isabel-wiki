@@ -29,7 +29,7 @@ status: ativo
 - **Nível:** 3 — Complementar aprovado
 - **Texto integral:** [[raw/mediuns/divaldo-franco/joanna-de-angelis/08-vida-desafios-e-solucoes-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis/08-vida-desafios-e-solucoes-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis]]
 
-A nota editorial inicial registra dedicatória dupla: a obra é homenagem ao **140º aniversário de *O Livro dos Espíritos*** (18 de abril de 1857) e ao **cinquentenário da mediunidade de Divaldo** (iniciada em 27 de março de 1947, em Aracaju-SE).
+A nota editorial inicial registra dedicatória dupla: a obra é homenagem ao **140º aniversário de *O Livro dos Espíritos*** (18 de abril de 1857) e ao **cinquentenário do labor espírita de Divaldo pela palavra** (iniciado em 27 de março de 1947, em Aracaju-SE).
 
 ## Tese central
 
@@ -40,7 +40,7 @@ Sucessor cronológico direto de [[wiki/obras/desperte-e-seja-feliz]] (Vol. 7, 19
 A tese-título — *"Viver é um desafio sublime, e realizá-lo com sabedoria é uma bem-aventurança"* — desdobra-se em mapeamento sistemático: cada categoria de desafio recebe diagnóstico nosográfico e proposta terapêutica articulada à Quarta Força em Psicologia (Transpessoal). É, em sentido próprio, o **manual operacional** da série.
 
 > [!note] Sobre o vocabulário
-> O Vol. 8 retoma com mais densidade Jung (individuação, arquétipos, ânima/ânimus), Maslow (hierarquia de necessidades + metanecessidades), Freud (complexos de Édipo/Eletra) e antecipa Goleman (inteligência emocional, cérebro intelectual × cérebro emocional). É a obra da série com mais abertura a referências de **neurociência** explícita (Binet/Simon, "memória funcional no córtex pré-frontal", neurolinguística, psiconeuroimunologia). Discordância nominal e parcial de Jung (cap. 7) inscreve o aporte joanniano: arquétipos têm raiz **também** reencarnacionista, não apenas no inconsciente coletivo da espécie.
+> O Vol. 8 retoma com mais densidade Jung (individuação, arquétipos, ânima/ânimus), a hierarquia de necessidades e as metanecessidades (vocabulário de Maslow, não citado), Freud (complexos de Édipo/Eletra) e retoma ideias divulgadas por Goleman em 1995 (inteligência emocional, cérebro intelectual × cérebro emocional). É a obra da série com mais abertura a referências de **neurociência** explícita (Binet/Simon, "memória funcional [...] no córtex pré-frontal", neurolinguística, psiconeuroimunologia). Discordância nominal e parcial de Jung (cap. 7) inscreve o aporte joanniano: arquétipos têm raiz **também** reencarnacionista, não apenas no inconsciente coletivo da espécie.
 
 ## Resumo por eixos
 
@@ -69,17 +69,17 @@ A subseção sobre a **mentira** estabelece convergência com a filosofia budist
 Estende a etiologia das fobias e psicoses depressivas: **claustrofobia** como reminiscência de mortes aparentes; **agorafobia** como recordação de cenas apavorantes em multidões pretéritas; **psicoses depressivas** como expressão de "consciência de culpa que preexiste ao corpo".
 
 > [!note] Convergência com Emmanuel — *Vida e Sexo* (1970)
-> A mesma tese aparece em [[wiki/obras/vida-e-sexo]] caps. 14 ("Vinculações") e 15 ("Desvinculações"), em registro pastoral espírita: Emmanuel descreve "ligações infantis como expressão de existências passadas" e o lar como "desligamento das paixões pretéritas", ancorado em LM item 205 e ESE cap. XIV item 8. Joanna vocabulariza em psicanálise (Édipo/Eletra) o que Emmanuel já formulara em 1970 em vocabulário pastoral; ambos descrevem a mesma operação reparatória — o reencontro em configuração filial daquilo que naufragou em configuração conjugal pretérita. Sistematização do tema em [[wiki/aprofundamentos/sexualidade-em-emmanuel]].
+> A mesma tese aparece em [[wiki/obras/vida-e-sexo]] caps. 14 ("Vinculações") e 15 ("Desvinculações"), em registro pastoral espírita: Emmanuel descreve as ligações infantis como expressão de existências passadas e o lar como lugar de desligamento das paixões pretéritas, ancorado em LE q. 205 e ESE cap. XIV item 8. Joanna vocabulariza em psicanálise (Édipo/Eletra) o que Emmanuel já formulara em 1970 em vocabulário pastoral; ambos descrevem a mesma operação reparatória — o reencontro em configuração filial daquilo que naufragou em configuração conjugal pretérita. Sistematização do tema em [[wiki/aprofundamentos/sexualidade-em-emmanuel]].
 
 **Cap. 7 — Descobrindo o inconsciente.** Análise junguiana sistemática (individuação, arquétipos, ânima/ânimus) com **discordância parcial nominal** registrada:
 
 > "Concordando, em parte, com o eminente mestre, agregaríamos que muitos símbolos, que se apresentam como arquétipos, provêm de um outro tipo de herança primordial: a da experiência de cada Espírito pelo imenso oceano das reencarnações."
 
-A individuação é redefinida como "conquista do Si, a elevação do Espírito". Joanna oferece também uma releitura espírita de Lázaro (João 11:11) — não milagre, mas catalepsia identificada por Jesus: o perispírito ainda não havia rompido seus laços com o corpo. A leitura é convergente com a interpretação de Kardec de morte aparente (cf. LM, 2ª parte; OPE, "Manifestações dos Espíritos"; LE q. 73).
+A individuação é redefinida como "conquista do Si, a elevação do Espírito". Joanna oferece também uma releitura espírita de Lázaro (João 11:11) — não milagre, mas catalepsia identificada por Jesus: o perispírito ainda não havia rompido seus laços com o corpo. A leitura é convergente com a interpretação de Kardec de morte aparente (Gênese, cap. XV, itens 39–40, sobre o próprio Lázaro; LE q. 422–424).
 
 ### Eixo 3 — Despertar do Si e disciplina da vontade (caps. 4, 5, 6, 8, 9)
 
-**Cap. 4 — Energias da vida.** Hábitos mentais como sede da terapia: o pessimismo como "clichê mental" cultivado, possível de ser substituído por insistência consciente. Articula com [[wiki/conceitos/onda-mental]] e prepara o terreno do conceito de "amorterapia" formalizado no Vol. 7 ([[wiki/conceitos/amorterapia]]).
+**Cap. 4 — Energias da vida.** Hábitos mentais como sede da terapia: o pessimismo como "clichê mental" cultivado, possível de ser substituído por insistência consciente. Articula com [[wiki/conceitos/onda-mental]] e retoma o conceito de "amorterapia", já formalizado no Vol. 7 ([[wiki/conceitos/amorterapia]]).
 
 **Cap. 5 — Significado do ser integral.** Bases da autorrealização e "lições de vida".
 
@@ -93,19 +93,19 @@ A **disciplina da vontade** é tratada como tríade: **paciência, perseverança
 
 **Cap. 9 — Relacionamentos saudáveis.** Mitos como remanescentes de fases primitivas do pensamento; **estabilidade de comportamento** como amadurecimento íntimo, não regra externa.
 
-### Eixo 4 — Maslow e metanecessidades (cap. 10)
+### Eixo 4 — Hierarquia de necessidades e metanecessidades (cap. 10)
 
-**Cap. 10 — A busca da realidade.** Joanna estrutura o cap. pela hierarquia de Maslow em três patamares: **necessidades fisiológicas** (alimentação, habitação, segurança, reprodução) → **necessidades estéticas** (beleza, harmonia, cultura, arte) → **metanecessidades** (autodescobrimento, interiorização, autorrealização). 1Tessalonicenses 5:16 ("Regozijai-vos sempre", de Paulo) é lido como **mandamento da metanecessidade**: regozijo independente das circunstâncias, "que implica viver o regozijo nos momentos difíceis e provacionais, por saber que ele tem importância liberativa".
+**Cap. 10 — A busca da realidade.** Joanna estrutura o cap. por uma hierarquia de necessidades, em vocabulário de Maslow (não citado), com três patamares: **necessidades fisiológicas** (alimentação, habitação, segurança, reprodução) → **necessidades estéticas** (beleza, harmonia, cultura, arte) → **metanecessidades** (autodescobrimento, interiorização, autorrealização). 1Tessalonicenses 5:16 ("Regozijai-vos sempre", de Paulo) é lido como **mandamento da metanecessidade**: regozijo independente das circunstâncias, "que implica viver o regozijo nos momentos difíceis e provacionais, por saber que ele tem importância liberativa".
 
-A autorrealização é ancorada na conquista do Si — "psiconáutica", "imersão no oceano íntimo", "liberação do inconsciente sagrado" (cf. cap. 9 de [[wiki/obras/autodescobrimento]] sobre o "inconsciente sagrado").
+A autorrealização é ancorada na conquista do Si — "psiconáutica", imersão no oceano íntimo, liberação do inconsciente sagrado (cf. cap. 9 de [[wiki/obras/autodescobrimento]] sobre o "inconsciente sagrado").
 
 ### Eixo 5 — Inteligência emocional + meditação como técnica (cap. 11)
 
 **Cap. 11 — Vida: Desafios e Soluções (homônimo).** Capítulo final operacional, com três sessões.
 
-**11.1 — O cérebro intelectual e o cérebro emocional.** Crítica direta à ditadura do QI (Binet/Simon) — homens e mulheres superdotados não conseguiram a felicidade prometida; outros com QI 90-100 superaram-nos pela tenacidade emocional. O ser humano possui **dois cérebros**: emocional e racional, "dois tipos de inteligência ou, mesmo, dois tipos de mentes". Cita "memória funcional no córtex pré-frontal" como categoria da neurociência. **Articulação convergente com Daniel Goleman (Inteligência Emocional, 1995)**, sem citá-lo nominalmente.
+**11.1 — O cérebro intelectual e o cérebro emocional.** Crítica direta à ditadura do QI (Binet/Simon) — homens e mulheres superdotados não conseguiram a felicidade prometida; outros com QI 90-100 superaram-nos pela tenacidade emocional. O ser humano possui **dois cérebros**: emocional e racional, "dois tipos de inteligência ou, mesmo, dois tipos de mentes". Cita "memória funcional [...] no córtex pré-frontal" como categoria da neurociência. **Articulação convergente com Daniel Goleman (Inteligência Emocional, 1995)**, sem citá-lo nominalmente.
 
-**11.2 — Meditação e visualização.** Único livro da Série Psicológica com **manual operacional** de meditação. A introdução é normativa:
+**11.2 — Meditação e visualização.** Traz um **manual operacional** de meditação. A introdução é normativa:
 
 > "Importantes não serão a postura, as palavras mântricas, as melodias condicionadoras, mas os meios que sejam mais compatíveis com cada candidato e suas resistências psicológicas."
 
@@ -115,12 +115,12 @@ Protocolo passo a passo: respiração ritmada (inspirar com boca cerrada, reter,
 
 > "Não desejamos com isso afirmar que, com o simples fato de elaborar-se uma ideia, necessariamente, acontecerá como se quer ou como se planeja. No entanto, a onda mental emitida se transforma em fator propiciatório, que irá contribuir para tornar viável o desejo, que deve ser acompanhado do empenho, do esforço para torná-lo real."
 
-Convergência com André Luiz em [[wiki/conceitos/onda-mental]] — a tese de Kardec do pensamento como força viva e atuante (LE q. 459-462; LM 1ª parte, cap. VI) recebe revestimento neurocientífico explícito.
+Convergência com André Luiz em [[wiki/conceitos/onda-mental]] — a tese de Kardec do pensamento como força viva e atuante (Gênese, cap. XIV, itens 14 e 15) recebe revestimento neurocientífico explícito.
 
 ## Conceitos tratados
 
 - [[wiki/conceitos/autoconhecimento]] — programa terapêutico ancorado em LE q. 919; eixo recorrente da série Joanna, aprofundado pelo manual de meditação do cap. 11.
-- [[wiki/conceitos/psicologia-transpessoal]] — Quarta Força em diálogo aberto com Maslow (cap. 10 — hierarquia + metanecessidades) e Jung (cap. 7).
+- [[wiki/conceitos/psicologia-transpessoal]] — Quarta Força no vocabulário das metanecessidades (cap. 10) e Jung (cap. 7).
 - [[wiki/conceitos/onda-mental]] — pensamento bem-direcionado (cap. 11.3) como confirmação neurocientífica da tese de Kardec e andreluziana do pensamento como força.
 - [[wiki/conceitos/amorterapia]] — formalizada no Vol. 7; nesta obra, raízes terapêuticas no cap. 4 (hábitos mentais).
 - [[wiki/conceitos/dor]] — tipologia funcional-pedagógica retomada (Vol. 7 já consolidou); aqui ampliada para "impedimentos" como categoria diagnóstica (cap. 1).
@@ -133,8 +133,8 @@ A obra tem aporte significativo em conceitos que ainda não têm página própri
 
 - **Individuação** (Jung) — cap. 7. Joanna integra ao "despertar do Si" e à conquista da identidade plena via reencarnações.
 - **Arquétipos** — cap. 7, com aporte joanniano explícito sobre **raiz reencarnacionista**, complementando (sem substituir) o inconsciente coletivo junguiano.
-- **Inteligência emocional / cérebro emocional × racional** — cap. 11.1, antecipando o vocabulário de Goleman.
-- **Hierarquia de Maslow / metanecessidades** — cap. 10, com 1Ts 5:16 como mandamento da metanecessidade.
+- **Inteligência emocional / cérebro emocional × racional** — cap. 11.1, em vocabulário próximo ao de Goleman (1995).
+- **Hierarquia de necessidades / metanecessidades** — cap. 10, com 1Ts 5:16 como mandamento da metanecessidade.
 - **Meditação e visualização** — cap. 11.2, único manual operacional na série, com proposta de meditação não-sectária como terapia.
 
 ## Personalidades citadas
@@ -142,32 +142,32 @@ A obra tem aporte significativo em conceitos que ainda não têm página própri
 - [[wiki/personalidades/joanna-de-angelis]] — Espírito autor.
 - [[wiki/personalidades/divaldo-franco]] — médium psicógrafo.
 - [[wiki/personalidades/jesus]] — episódios evangélicos relidos: Lázaro como catalepsia (cap. 7), Pedro e o cantar do galo como figuração do inconsciente que desperta (cap. 8), Sermão da Montanha pano de fundo da metanecessidade (cap. 10).
-- [[wiki/personalidades/allan-kardec]] — citado nominalmente no prefácio (homenagem ao 140º de *O Livro dos Espíritos*).
+- [[wiki/personalidades/allan-kardec]] — citado na nota da editora (homenagem ao 140º de *O Livro dos Espíritos*).
 - [[wiki/personalidades/leon-denis]] — cap. 8 (citação textual: "o psiquismo dorme no mineral, sonha no vegetal, sente no animal, pensa no homem").
 - [[wiki/personalidades/paulo-de-tarso]] — Romanos 13:11 e Efésios 5:14 (cap. 8); 1Tessalonicenses 5:16 (cap. 10); II Pedro 1:13 (cap. 8 — Pedro retomando a proposta paulina do despertamento).
 
-### Personalidades históricas mencionadas (sem página na wiki)
+### Personalidades históricas mencionadas
 
-- **Filósofos**: Sócrates ("Conhece-te a ti mesmo"), Aristóteles, Heráclito, Protágoras de Abdera, Santo Agostinho, Cláudio Bernard.
+- **Filósofos**: Aristóteles, Heráclito, Protágoras de Abdera, [[wiki/personalidades/santo-agostinho|Santo Agostinho]], Cláudio Bernard.
 - **Patrística e medieval**: Philo Judaeus, Irineu de Lyon (sobre arquétipos como Imago Dei), São Kevin (cap. 8 — paciência exemplar), São Francisco de Assis (referência indireta à reencarnação anterior de Joanna).
 - **Psicólogos**: Sigmund Freud (Pai da Psicanálise — cap. 2), [[wiki/personalidades/carl-gustav-jung|Carl Jung]] (cap. 7 — análise sistemática com discordância parcial nominal), Alfred Binet e Théodore Simon (cap. 11 — escala métrica da inteligência).
 - **Mitologia**: Sísifo (cap. 3 — fábula como alegoria moral central da obra).
-- **Bíblicos não-canônicos**: Lázaro de Betânia (cap. 7 — leitura espírita).
+- **Figura bíblica**: Lázaro de Betânia (cap. 7 — leitura espírita).
 
 ## Divergências com Kardec
 
 Nenhuma divergência estrutural identificada. Pontos sensíveis avaliados como **desdobramentos**, não divergências:
 
-- **Releitura reencarnacionista de Édipo/Eletra** (cap. 2) — extensão do princípio de Kardec de retorno em mesmos núcleos familiares (LE q. 202-203; ESE cap. XIV item 8). Não contradiz Freud, situa-o em moldura espírita; convergente com Emmanuel em [[wiki/obras/vida-e-sexo]] caps. 14-15.
-- **Discordância parcial de Jung** (cap. 7) — diálogo interdisciplinar dentro do quadro de Kardec. A tese — arquétipos como herança também reencarnacionista — é desdobramento natural da preexistência do Espírito (LE q. 78-79).
-- **Lázaro como catalepsia** (cap. 7) — convergente com a interpretação de Kardec de morte aparente (LM 2ª parte; OPE "Manifestações dos Espíritos"; LE q. 73, q. 154-155).
+- **Releitura reencarnacionista de Édipo/Eletra** (cap. 2) — extensão do princípio de Kardec de retorno em mesmos núcleos familiares (LE q. 205; ESE cap. XIV item 8). Não contradiz Freud, situa-o em moldura espírita; convergente com Emmanuel em [[wiki/obras/vida-e-sexo]] caps. 14-15.
+- **Discordância parcial de Jung** (cap. 7) — diálogo interdisciplinar dentro do quadro de Kardec. A tese — arquétipos como herança também reencarnacionista — é desdobramento natural da preexistência do Espírito (cf. LE q. 218, sobre o que o Espírito conserva das existências anteriores).
+- **Lázaro como catalepsia** (cap. 7) — convergente com a interpretação de Kardec de morte aparente (Gênese, cap. XV, itens 39–40; LE q. 422–424).
 - **Meditação não-sectária como terapia** (cap. 11) — alinhada à postura de Kardec sobre prece individual e ato pessoal (ESE cap. XXVII), sem importar esoterismo.
-- **Pensamento bem-direcionado com aporte de neurociência** (cap. 11.3) — extensão científica da tese de Kardec do pensamento como força (LE q. 459-462; LM 1ª parte, cap. VI).
+- **Pensamento bem-direcionado com aporte de neurociência** (cap. 11.3) — extensão científica da tese de Kardec do pensamento como força (Gênese, cap. XIV, itens 14 e 15).
 
 ## Fontes
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Vida: Desafios e Soluções*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 1997. 12ª ed., 2013, 176 p. Série Psicológica vol. 8. ISBN 978-85-61879-88-4. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/08-vida-desafios-e-solucoes-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis/08-vida-desafios-e-solucoes-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis]].
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 73 (morte aparente), q. 78-79 (preexistência do Espírito), q. 202-203 (laços familiares e mudança de sexo), q. 459-462 (pensamento como força), q. 919 (auto-conhecimento) como ancoragem das releituras reencarnacionistas e neurocientíficas.
-- Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 1ª parte cap. VI (pensamento como agente), 2ª parte cap. XXIII (obsessão), item 205 (vinculações pretéritas) como ancoragem dos eixos psicodinâmico e mediúnico.
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 73 (instinto e inteligência), q. 78-79 (preexistência do Espírito), q. 202-203 (laços familiares e mudança de sexo), q. 459-462 (pensamento como força), q. 919 (auto-conhecimento) como ancoragem das releituras reencarnacionistas e neurocientíficas.
+- Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIII (obsessão), como ancoragem do eixo mediúnico.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. XIV item 8 (filhos como vínculos pretéritos), cap. XXVII ("Pedi e obtereis" — prece como ato pessoal).
 - Bíblia. João 11:11 (Lázaro — cap. 7); Mateus 26:34 (cantar do galo — cap. 8); Romanos 13:11 e Efésios 5:14 (Paulo, despertamento — cap. 8); 1Tessalonicenses 5:16 (Paulo, regozijo — cap. 10); II Pedro 1:13 (cap. 8). Lucas 8:3 (referência à reencarnação anterior de Joanna como Joana de Cusa, na nota biográfica).

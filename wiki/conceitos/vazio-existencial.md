@@ -12,33 +12,33 @@ Estado psicológico de **perda do sentido da vida** — ausência de objetivos p
 
 ## Ensino de Kardec
 
-Kardec não usa o termo "vazio existencial" (vocabulário do séc. XX), mas trata diretamente do estado psicológico equivalente sob a categoria do **tédio da vida** e da **perda do sentido**:
+Kardec não usa o termo "vazio existencial" (vocabulário do séc. XX), mas trata diretamente do estado psicológico equivalente sob a categoria do **desgosto da vida** e da **perda do sentido**:
 
-### O tédio da vida (LE q. 943-947)
+### O desgosto da vida (LE q. 943-946)
 
-> "O homem que se mata para escapar das misérias desta vida, comete sempre uma falta?" — *"O Espírito que se mata por desgosto da vida ou por covardia diante dos males que lhe pesam, é punido segundo a gravidade da sua falta. Para ele, o suicídio é uma fuga, uma cobardia."* (paráfrase de LE q. 944)
+> "De onde nasce o desgosto da vida, que, sem motivos plausíveis, se apodera de certos indivíduos?" — "Efeito da ociosidade, da falta de fé e, não raro, da saciedade." (LE, q. 943)
 
-Kardec articula a perda do sentido a duas matrizes:
-- **Materialismo** — quem nega a sobrevivência do Espírito acaba sem horizonte: *"Se o homem julgasse que sua existência terminasse com a morte, no que serviria a sua passagem pela Terra?"* (cf. LE q. 167)
+Duas matrizes da perda do sentido podem ser lidas em Kardec:
+- **Materialismo** — quem nega a sobrevivência do Espírito acaba sem horizonte (cf. LE q. 943, "falta de fé"; ESE cap. II, item 5: quem duvida da vida futura "dirige todos os seus pensamentos para a vida terrestre").
 - **Apego aos bens terrenos** — quem deposita todo o sentido em fortuna, fama ou prazer terreno fica sem chão quando essas posses falham (cf. ESE cap. XVI sobre desapego e cap. V "Bem-aventurados os aflitos").
 
 ### Sentido da vida segundo Kardec
 
-A resposta de Kardec ao vazio é estrutural: *"Deus lhes impõe a encarnação com o fim de fazê-los chegar à perfeição"* (LE q. 132); *"Conhece-te a ti mesmo"* (LE q. 919) é programa terapêutico — o Espírito que descobre a si mesmo, descobre simultaneamente o sentido. ESE cap. V item 12 ensina que *"a vida do homem na Terra é uma prova"* — o sofrimento existencial é convite ao crescimento, não absurdo metafísico.
+A resposta de Kardec ao vazio é estrutural: *"Deus lhes impõe a encarnação com o fim de fazê-los chegar à perfeição"* (LE q. 132); *"Conhece-te a ti mesmo"* (LE q. 919) é programa terapêutico — o Espírito que descobre a si mesmo, descobre simultaneamente o sentido. Em ESE cap. V, item 12, Jesus "aponta a compensação que hão de ter os que sofrem" — o sofrimento existencial é convite ao crescimento, não absurdo metafísico.
 
-### Suicídio por tédio (LE q. 943, OQE)
+### Suicídio por tédio (LE q. 944–945)
 
-LE q. 943 trata explicitamente do suicídio motivado pelo *tédio da vida* — antecedente direto do que a logoterapia do séc. XX chamará vazio existencial. A resposta dos Espíritos é categórica: a vida é dom de Deus a ser usado, não dispensado. Ver [[wiki/conceitos/suicidio]].
+LE q. 945 trata explicitamente do suicídio "que tem como causa o desgosto da vida" — antecedente direto do que a logoterapia do séc. XX chamará vazio existencial. A resposta dos Espíritos é categórica: a vida não é propriedade do homem: "só a Deus assiste esse direito" (LE q. 944). Ver [[wiki/conceitos/suicidio]].
 
 ## Desdobramentos
 
 ### Cristalização em Joanna de Ângelis
 
-O termo **"vazio existencial"** é usado por Joanna em vários volumes da Série Psicológica como **diagnóstico contemporâneo** que reorganiza, sob vocabulário psicológico do séc. XX, o que Kardec chamou *tédio da vida* (LE q. 943-947) e o ESE chamou desapego mal-feito (cap. XVI).
+O termo **"vazio existencial"** é usado por Joanna em vários volumes da Série Psicológica como **diagnóstico contemporâneo** que reorganiza, sob vocabulário psicológico do séc. XX, o que Kardec chamou *desgosto da vida* (LE q. 943 e 945) e o ESE chamou desapego mal-feito (cap. XVI).
 
 **Em [[wiki/obras/amor-imbativel-amor|Amor, Imbatível Amor]]** cap. 60 ("Amorterapia"): o vazio é diagnosticado como sintoma social-coletivo — gerações inteiras esvaziadas pela busca da posse e do prazer imediato.
 
-**Em [[wiki/obras/o-despertar-do-espirito|O Despertar do Espírito]]** cap. 3 ("Problemas contemporâneos"): vazio existencial articulado a três sintomas-irmãos — violência urbana, alcoolismo/toxicomania e sexolatria, todos lidos como mecanismos de fuga do sem-sentido.
+**Em [[wiki/obras/o-despertar-do-espirito|O Despertar do Espírito]]** cap. 3 ("Problemas psicológicos contemporâneos"): vazio existencial articulado a três sintomas-irmãos — violência urbana, alcoolismo/toxicomania e sexolatria, todos lidos como mecanismos de fuga do sem-sentido.
 
 **Em [[wiki/obras/conflitos-existenciais|Conflitos Existenciais]]** cap. 15 — tratamento mais sistemático. Tese clínica:
 
@@ -77,7 +77,7 @@ Joanna nomeia explicitamente Viktor Frankl em [[wiki/obras/conflitos-existenciai
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 132 (objetivo da encarnação); q. 167 (objetivo da vida terrena); q. 919 (Conhece-te a ti mesmo); q. 943-947 (tédio da vida e suicídio).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 132 (objetivo da encarnação); q. 919 (Conhece-te a ti mesmo); q. 943-947 (desgosto da vida e suicídio).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. V "Bem-aventurados os aflitos"; cap. XVI "Não se pode servir a Deus e a Mamon".
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/amor-imbativel-amor|Amor, Imbatível Amor]]*. LEAL, 1998. Cap. 60 (Amorterapia).
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/o-despertar-do-espirito|O Despertar do Espírito]]*. LEAL, 2000. Cap. 3 (Problemas contemporâneos).

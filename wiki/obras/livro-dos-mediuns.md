@@ -14,7 +14,7 @@ status: ativo
 
 Segunda obra da codificação de Kardec e **guia prático do Espiritismo experimental**. Publicado em Paris em janeiro de 1861, complementa *O Livro dos Espíritos* com a teoria e a prática das manifestações espíritas e das comunicações mediúnicas.
 
-> "Espiritismo Experimental — Contendo o ensino especial dos Espíritos sobre a teoria de todos os gêneros de manifestações, os meios de comunicação com o mundo invisível, o desenvolvimento da mediunidade, as dificuldades e os tropeços que se podem encontrar na prática do Espiritismo." — subtítulo da obra.
+> "Espiritismo Experimental — Contendo ensino especial dos Espíritos sobre a teoria de todos os gêneros de manifestações, os meios de comunicação com o mundo invisível, o desenvolvimento da mediunidade, as dificuldades e os tropeços que se podem encontrar na prática do Espiritismo." — subtítulo da obra.
 
 ## Dados bibliográficos
 
@@ -24,11 +24,11 @@ Segunda obra da codificação de Kardec e **guia prático do Espiritismo experim
 - **Tradução usada nesta wiki:** Guillon Ribeiro (FEB).
 - **Texto integral:** [[raw/kardec/pentateuco/livro-dos-mediuns]]
 - **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** **1 — Pentateuco** (autoridade normativa máxima).
-- **Obra precursora:** [[wiki/obras/instrucoes-praticas-sobre-as-manifestacoes-espiritas|*Instruções Práticas sobre as Manifestações Espíritas*]] (1858) — manual prático descontinuado por Kardec após a 13ª edição definitiva de LE; o material foi reorganizado e expandido em LM. Kardec mesmo, no Cap. X da *Instrução*, anuncia LM como destino do estudante.
+- **Obra precursora:** [[wiki/obras/instrucoes-praticas-sobre-as-manifestacoes-espiritas|*Instruções Práticas sobre as Manifestações Espíritas*]] (1858) — manual prático que Kardec, depois de esgotado, preferiu não reimprimir e substituiu por LM (LM, Introdução). Kardec mesmo, no Cap. X da *Instrução*, anuncia LM como destino do estudante.
 
 ## Estrutura
 
-A obra contém **32 capítulos** organizados em **2 partes**, precedidas por uma Introdução e encerradas por um Vocabulário espírita.
+A obra contém **36 capítulos** organizados em **2 partes** (4 na primeira, 32 na segunda), precedidas por uma Introdução e encerradas por um Vocabulário espírita.
 
 ### Introdução
 
@@ -41,13 +41,13 @@ Preparação teórica para o estudo das manifestações.
 | Cap. | Título | Itens |
 |------|--------|-------|
 | I | Há Espíritos? | 1–6 |
-| II | Do maravilhoso e do sobrenatural | 7–13 |
-| III | Do método | 14–35 |
+| II | Do maravilhoso e do sobrenatural | 7–17 |
+| III | Do método | 18–35 |
 | IV | Dos sistemas | 36–51 |
 
 **Destaques:**
 - Demonstração lógica de que os Espíritos "não são senão as almas dos homens, despojadas do invólucro corpóreo" (LM, 1ª parte, cap. I, item 2).
-- O sobrenatural não existe: "Nada há de sobrenatural neste fato [...]. Logo, nada há de sobrenatural neste fato, nem de maravilhoso" (LM, 1ª parte, cap. II, item 7).
+- O sobrenatural não existe: "Logo, nada há de sobrenatural neste fato, nem de maravilhoso" (LM, 1ª parte, cap. II, item 7).
 - Método: observação, experimentação e exame crítico racional (LM, 1ª parte, cap. III).
 - Refutação dos sistemas de negação: charlatanismo, loucura, alucinação, músculo estalante, reflexo do pensamento (LM, 1ª parte, cap. IV).
 
@@ -59,14 +59,14 @@ Corpo principal da obra, dividido tematicamente:
 
 | Cap. | Título | Itens |
 |------|--------|-------|
-| I | Da ação dos Espíritos sobre a matéria | 52–68 |
-| II | Das manifestações físicas. Das mesas girantes | 69–71 |
-| III | Das manifestações inteligentes | 72–80 |
-| IV | Da teoria das manifestações físicas | 72–99 |
-| V | Das manifestações físicas espontâneas | 82–97 |
-| VI | Das manifestações visuais | 98–115 |
-| VII | Da bicorporeidade e da transfiguração | 116–129 |
-| VIII | Do laboratório do mundo invisível | 128–131 |
+| I | Da ação dos Espíritos sobre a matéria | 52–59 |
+| II | Das manifestações físicas. Das mesas girantes | 60–64 |
+| III | Das manifestações inteligentes | 65–71 |
+| IV | Da teoria das manifestações físicas | 72–81 |
+| V | Das manifestações físicas espontâneas | 82–99 |
+| VI | Das manifestações visuais | 100–113 |
+| VII | Da bicorporeidade e da transfiguração | 114–125 |
+| VIII | Do laboratório do mundo invisível | 126–131 |
 | IX | Dos lugares assombrados | 132 |
 
 **Destaques:**
@@ -80,9 +80,9 @@ Corpo principal da obra, dividido tematicamente:
 | Cap. | Título | Itens |
 |------|--------|-------|
 | X | Da natureza das comunicações | 133–138 |
-| XI | Da sematologia e da tiptologia | 139–150 |
-| XII | Da pneumatografia ou escrita direta. Da pneumatofonia | 151–156 |
-| XIII | Da psicografia | 157–162 |
+| XI | Da sematologia e da tiptologia | 139–145 |
+| XII | Da pneumatografia ou escrita direta. Da pneumatofonia | 146–151 |
+| XIII | Da psicografia | 152–158 |
 
 **Destaques:**
 - Classificação das comunicações em **grosseiras, frívolas, sérias e instrutivas** (LM, 2ª parte, cap. X, itens 134–137).
@@ -96,13 +96,13 @@ Corpo principal da obra, dividido tematicamente:
 |------|--------|-------|
 | XIV | Dos médiuns | 159–177 |
 | XV | Dos médiuns escreventes ou psicógrafos | 178–184 |
-| XVI | Dos médiuns especiais | 185–196 |
-| XVII | Da formação dos médiuns | 197–204 |
-| XVIII | Dos inconvenientes e perigos da mediunidade | 205–211 |
-| XIX | Do papel dos médiuns nas comunicações espíritas | 223–226 |
+| XVI | Dos médiuns especiais | 185–199 |
+| XVII | Da formação dos médiuns | 200–220 |
+| XVIII | Dos inconvenientes e perigos da mediunidade | 221–222 |
+| XIX | Do papel dos médiuns nas comunicações espíritas | 223–225 |
 | XX | Da influência moral do médium | 226–230 |
-| XXI | Da influência do meio | 231–234 |
-| XXII | Da mediunidade nos animais | 235–236 |
+| XXI | Da influência do meio | 231–233 |
+| XXII | Da mediunidade nos animais | 234–236 |
 
 **Destaques:**
 - "Todo aquele que sente, num grau qualquer, a influência dos Espíritos é, por esse fato, médium" (LM, 2ª parte, cap. XIV, item 159).
@@ -118,15 +118,15 @@ Corpo principal da obra, dividido tematicamente:
 |------|--------|-------|
 | XXIII | Da obsessão | 237–254 |
 | XXIV | Da identidade dos Espíritos | 255–268 |
-| XXV | Das evocações | 269–291 |
-| XXVI | Das perguntas que se podem fazer aos Espíritos | 292–296 |
+| XXV | Das evocações | 269–285 |
+| XXVI | Das perguntas que se podem fazer aos Espíritos | 286–296 |
 
 **Destaques:**
 - Três graus de obsessão: **simples**, **fascinação** e **subjugação** (LM, 2ª parte, cap. XXIII, itens 238–240).
 - "A linguagem dos Espíritos está sempre em relação com o grau de elevação a que já tenham chegado" — regra invariável e sem exceção (LM, 2ª parte, cap. XXIV, item 263).
 - 26 critérios para distinguir bons de maus Espíritos (LM, 2ª parte, cap. XXIV, item 267).
 - A identidade absoluta é questão secundária; o que importa é a qualidade moral da comunicação (LM, 2ª parte, cap. XXIV, item 255).
-- Possessão redefinida como subjugação — não há seres criados para o mal (LM, 2ª parte, cap. XXIII, item 241).
+- Possessão redefinida como subjugação — não há seres criados para o mal (LM, 2ª parte, cap. XXIII, item 241). Kardec admitiu depois a possessão, como substituição parcial e temporária (RE, dez/1863; Gênese, cap. XIV, itens 47–48).
 
 #### Contradições, fraudes e prática coletiva (caps. XXVII–XXX)
 
@@ -134,12 +134,12 @@ Corpo principal da obra, dividido tematicamente:
 |------|--------|-------|
 | XXVII | Das contradições e das mistificações | 297–303 |
 | XXVIII | Do charlatanismo e do embuste | 304–323 |
-| XXIX | Das reuniões e das sociedades espíritas | 324–353 |
-| XXX | Regulamento da Sociedade Parisiense de Estudos Espíritas | 354–369 |
+| XXIX | Das reuniões e das sociedades espíritas | 324–350 |
+| XXX | Regulamento da Sociedade Parisiense de Estudos Espíritas | (texto sem itens numerados) |
 
 **Destaques:**
 - Contradições entre comunicações se explicam pela diversidade de graus dos Espíritos: "Podendo manifestar-se Espíritos de todas as categorias, resulta que suas comunicações trazem o cunho da ignorância ou do saber que lhes seja peculiar" (LM, 2ª parte, cap. XXVII, item 299).
-- Médiuns interesseiros desvirtuam a mediunidade: Deus concedeu a faculdade mediúnica para um fim sério e santo e não para que sirva de instrumento da adivinhação e de ganha-pão (LM, 2ª parte, cap. XXVIII, item 304, paráfrase).
+- Médiuns interesseiros desvirtuam a mediunidade: nada "se prestaria melhor ao charlatanismo e à trapaça do que semelhante ofício" (LM, 2ª parte, cap. XXVIII, item 304).
 - Três tipos de reunião: frívolas, experimentais e instrutivas (LM, 2ª parte, cap. XXIX, item 324).
 
 #### Dissertações espíritas e vocabulário (caps. XXXI–XXXII)

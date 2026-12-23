@@ -14,7 +14,7 @@ status: ativo
 
 ## Papel
 
-Francisco do Espírito Santo Neto exerce principalmente a **psicografia mecânica** de mensagens do Espírito Hammed, com foco em obras de reflexão moral e psicologia aplicada ao *O Livro dos Espíritos*. Seu trabalho mediúnico inscreve-se na linhagem de autores que aproximam a Doutrina Espírita das categorias contemporâneas da psicologia — sem substituir a codificação, mas usando-a como lente de leitura. Classificado no **nível 4 da hierarquia de fontes** (complementar secundário alinhado à codificação), conforme convenção desta wiki.
+Francisco do Espírito Santo Neto exerce principalmente a **psicografia** de mensagens do Espírito Hammed, com foco em obras de reflexão moral e psicologia aplicada ao *O Livro dos Espíritos*. Seu trabalho mediúnico inscreve-se na linhagem de autores que aproximam a Doutrina Espírita das categorias contemporâneas da psicologia — sem substituir a codificação, mas usando-a como lente de leitura. Classificado no **nível 4 da hierarquia de fontes** (complementar secundário alinhado à codificação), conforme convenção desta wiki.
 
 ## Obras associadas
 

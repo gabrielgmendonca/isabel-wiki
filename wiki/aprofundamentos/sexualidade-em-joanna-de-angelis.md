@@ -12,13 +12,13 @@ status: rascunho
 
 A doutrina de Kardec fixa o quadro moral da sexualidade em três núcleos canônicos:
 
-- **LE q. 200–202** — os Espíritos não têm sexo; este é atributo do organismo. Reencarnam alternadamente como homens e mulheres ("isso pouco lhe importa") porque "cada sexo lhes proporciona provações e deveres especiais".
-- **LE q. 686–701** — a [[wiki/conceitos/leis-morais/lei-de-reproducao|Lei de Reprodução]] regula o instinto sexual: a reprodução é natural; o casamento é "progresso da humanidade"; a poligamia é "sensualidade", não afeição.
-- **ESE cap. XVII, item 11** (Espírito Georges) — equilíbrio explícito entre asceta e materialista: *"Amai a vossa alma, porém cuidai igualmente do vosso corpo, instrumento daquela. Desatender às necessidades que a própria Natureza indica é desatender a lei de Deus."*
+- **LE q. 200–202** — os Espíritos não têm sexo; este é atributo do organismo. Reencarnam alternadamente como homens e mulheres ("isso pouco lhe importa") porque "cada sexo [...] lhes proporciona provações e deveres especiais".
+- **LE q. 686–701** — a [[wiki/conceitos/leis-morais/lei-de-reproducao|Lei de Reprodução]] regula o instinto sexual: a reprodução é natural; o casamento é "um progresso na marcha da humanidade"; a poligamia é "sensualidade", não afeição.
+- **ESE cap. XVII, item 11** (Espírito Georges) — equilíbrio explícito entre asceta e materialista: *Amai "a vossa alma, porém cuidai igualmente do vosso corpo, instrumento daquela. Desatender às necessidades que a própria Natureza indica é desatender a lei de Deus."*
 
-Kardec **não desenvolve** uma doutrina aplicada da sexualidade contemporânea. O Pentateuco fixa princípios; a aplicação fina fica para o estudante e os complementares — Emmanuel ocupa esse espaço com vocabulário pastoral em [[wiki/obras/vida-e-sexo|*Vida e Sexo*]] (1970); André Luiz com fisiologia sutil e tese ativa em [[wiki/obras/evolucao-em-dois-mundos|*Evolução em Dois Mundos*]] (1958) e [[wiki/obras/sexo-e-destino|*Sexo e Destino*]] (1963). Ver [[wiki/aprofundamentos/sexualidade-em-emmanuel]] e [[wiki/aprofundamentos/sexualidade-em-andre-luiz]].
+Kardec **não desenvolve** uma doutrina aplicada da sexualidade contemporânea. O Pentateuco fixa princípios; a aplicação fina fica para o estudante e os complementares — Emmanuel ocupa esse espaço com vocabulário pastoral em [[wiki/obras/vida-e-sexo|*Vida e Sexo*]] (1970); André Luiz com fisiologia sutil e tese ativa em [[wiki/obras/evolucao-em-dois-mundos|*Evolução em Dois Mundos*]] (1959) e [[wiki/obras/sexo-e-destino|*Sexo e Destino*]] (1963). Ver [[wiki/aprofundamentos/sexualidade-em-emmanuel]] e [[wiki/aprofundamentos/sexualidade-em-andre-luiz]].
 
-**Joanna de Ângelis**, ao longo da Série Psicológica psicografada por Divaldo Pereira Franco entre 1989 e 2011 (16 vols. — ver [[wiki/sinteses/serie-psicologica-joanna-de-angelis]]), ocupa um terceiro espaço, distinto dos dois anteriores: nem tratado pastoral (Emmanuel), nem fisiologia sutil (André Luiz), mas **sistematização psicológico-terapêutica em diálogo aberto com a Psicologia Profunda (Freud, Adler, Jung) e Transpessoal (Maslow, Wilber, Assagioli, Reich) ancorada no Pentateuco**. O capítulo-síntese é o cap. 8 de [[wiki/obras/encontro-com-a-paz-e-a-saude|*Encontro com a Paz e a Saúde*]] (LEAL, 2007 — vol. 14, comemorativo do Sesquicentenário do LE), mas o tema atravessa toda a série.
+**Joanna de Ângelis**, ao longo da Série Psicológica psicografada por Divaldo Pereira Franco entre 1989 e 2011 (16 vols. — ver [[wiki/sinteses/serie-psicologica-joanna-de-angelis]]), ocupa um terceiro espaço, distinto dos dois anteriores: nem tratado pastoral (Emmanuel), nem fisiologia sutil (André Luiz), mas **sistematização psicológico-terapêutica em diálogo aberto com a Psicologia Profunda (Freud, Adler, Jung, Reich) e Transpessoal (Maslow, Wilber, Assagioli) ancorada no Pentateuco**. O capítulo-síntese é o cap. 8 de [[wiki/obras/encontro-com-a-paz-e-a-saude|*Encontro com a Paz e a Saúde*]] (LEAL, 2007 — vol. 14, comemorativo do Sesquicentenário do LE), mas o tema atravessa toda a série.
 
 A doutrina articula-se em quatro eixos operativos:
 
@@ -36,18 +36,18 @@ A doutrina articula-se em quatro eixos operativos:
 
 A tese-síntese do capítulo dedicado é antiascetista e antilibertina, em chave estritamente coerente com ESE cap. XVII, item 11. A formulação joanniana inverte a equação invertida da modernidade hipersexualizada:
 
-> "O sexo foi colocado a serviço da vida e não esta à sua servidão. (...) O sexo, portanto, a serviço da vida, é portador de saúde comportamental, que se expande na emoção e no psiquismo." (Joanna de Ângelis / Divaldo, *Encontro com a Paz e a Saúde*, cap. 8)
+> "O sexo foi colocado a serviço da vida e não esta à sua servidão." — e, adiante, "O sexo, portanto, a serviço da vida, é portador de saúde comportamental, que se expande na emoção e no psiquismo." (Joanna de Ângelis / Divaldo, *Encontro com a Paz e a Saúde*, cap. 8)
 
-A regra operativa: o juízo moral incide sobre **uso**, não sobre presença. A energia sexual é "dom da Sabedoria Divina" (cap. 8, recolhendo a tradição de Emmanuel em *Vida e Sexo* cap. 1 e da Lei de Reprodução de Kardec, LE q. 686).
+A regra operativa: o juízo moral incide sobre **uso**, não sobre presença. A energia sexual é dom da Sabedoria Divina (cap. 8, recolhendo a tradição de Emmanuel em *Vida e Sexo* cap. 1 e da Lei de Reprodução de Kardec, LE q. 686).
 
 ### 2. Neurobiologia integrada à antropologia espiritual (*Encontro*, cap. 8 — *Polaridades sexuais*)
 
 Onde Emmanuel descreve "circuito magnético" e André Luiz descreve "centro genésico", Joanna descreve **arquitetura neuroendócrina** — sem materializar a sexualidade, mas integrando-a ao quadro tripartite Espírito-perispírito-corpo. Quatro mediadores articulam o quadro:
 
-- **Luliberina** (hipotálamo) — "responsável pelo controle dos hormônios sexuais (...) Ao estímulo dessa área surge, por automatismo, o interesse do homem pela mulher, desencadeando o desejo sexual quase incontrolável" (cap. 8).
-- **Vasopressina** — "responde pelos sentimentos de fidelidade, de posse, de busca para a complementação sexual" no homem.
+- **Luliberina** (hipotálamo) — "responsável pelo controle dos hormônios sexuais" — e, adiante, "Ao estímulo dessa área surge, por automatismo, o interesse do homem pela mulher, desencadeando o desejo sexual quase incontrolável" (cap. 8).
+- **Vasopressina** — responde "pelos sentimentos de fidelidade, de posse, de busca para a complementação sexual" no homem.
 - **Oxitocina** — desencadeia o desejo nos dois sexos.
-- **Endorfina** — liberada no clímax: "para que haja bem-estar e satisfação, que podem ser prolongados pela ternura e gratidão, que devem suceder a esse momento".
+- **Endorfina** — liberada no clímax: para "que haja bem-estar e satisfação, que podem ser prolongados pela ternura e gratidão, que devem suceder a esse momento".
 
 Dimorfismo cerebral é descrito sem hierarquia: "área pré-óptica do hipotálamo (...) mais volumosa no cérebro masculino"; **núcleo ventromedial** como centro de estímulo feminino. A leitura é **instrumental, não reducionista**: a "sabedoria divina (...) compôs a organização cerebral para a união sexual, qual ocorre com as demais áreas referentes às diversas funções da vida fisiológica, psíquica e emocional" (cap. 8).
 
@@ -59,9 +59,9 @@ O cap. 4 ("Comportamentos conflitivos — Machismo / Feminismo / Direitos iguali
 
 > "Sendo o Self na sua estrutura psicológica assexuado, avança na escalada humana em busca da [[wiki/conceitos/individuacao|individuação]], assimilando os méritos transcendentes do animus e da anima, de modo a superar os impositivos biológicos da anatomia fisiológica, resultando em harmonia psicológica e de comportamento emocional." (cap. 4)
 
-A formulação é **rigorosamente de Kardec**: LE q. 200–202 ("os Espíritos não têm sexo no sentido que entendeis") relido com vocabulário junguiano (anima/animus). O Self é estrutura profunda assexuada; anima e animus são conteúdos psicológicos herdados de "milhares de reencarnações" (convergente com Emmanuel, *Vida e Sexo* cap. 14, e com André Luiz, *No Mundo Maior* cap. 11). A individuação é integração das duas polaridades, não privilégio de uma.
+A formulação é **rigorosamente de Kardec**: LE q. 200–202 ("Não como o entendeis, pois que os sexos dependem do organismo") relido com vocabulário junguiano (anima/animus). O Self é estrutura profunda assexuada; anima e animus são conteúdos psicológicos herdados de "milhares de reencarnações" (convergente com Emmanuel, *Vida e Sexo* cap. 14, e com André Luiz, *No Mundo Maior* cap. 11). A individuação é integração das duas polaridades, não privilégio de uma.
 
-A genealogia crítica do machismo invoca o mito da costela de Adão como construção arquetípica patriarcal — convergente com a hermenêutica alegórica de [[wiki/obras/genese|*A Gênese*]] cap. XI. Datas-marco mobilizadas: tecelãs de Nova Iorque (8/mar/1857), Clara Zetkin (Dia Internacional da Mulher, 1910), candidaturas femininas ao voto na América do Norte (1932), Marcha Mundial das Mulheres (2000). A âncora de Kardec é declarada: LE q. 817 ("são iguais perante Deus o homem e a mulher e têm os mesmos direitos? — *Não outorgou Deus a ambos a inteligência do bem e do mal e a faculdade de progredir?*").
+A genealogia crítica do machismo invoca o mito da costela de Adão como construção arquetípica patriarcal — convergente com a hermenêutica alegórica de [[wiki/obras/genese|*A Gênese cap. XII, item 11. Datas-marco mobilizadas: tecelãs de Nova Iorque (8/mar/1857), Clara Zetkin (Dia Internacional da Mulher, 1910), candidaturas femininas ao voto na América do Norte (1932), Marcha Mundial das Mulheres (2000). A âncora de Kardec é declarada: LE q. 817 ("são iguais perante Deus o homem e a mulher e têm os mesmos direitos? — *Não outorgou Deus a ambos a inteligência do bem e do mal e a faculdade de progredir?*").
 
 ### 4. Homossexualidade não-patológica — diálogo explícito com a OMS (*Encontro*, cap. 8)
 
@@ -90,7 +90,7 @@ Três corolários organizam a aplicação:
 - **Permanência × transitoriedade.** Eros "agrada e desaparece voraz, como chama crepitante que arde e gasta o combustível, logo se convertendo em cinzas que se esfriam" (cap. 2). A âncora antropológica: o amor nutre o Self, Eros nutre o ego.
 - **Diagnóstico clínico de Reich (cap. 3 — *Desejo e Prazer*).** Joanna registra reconhecimento e crítica da Bioenergética: *"Wilhelm Reich, o eminente autor da Bioenergética, centrou, no prazer, todas as buscas e aspirações humanas (...) propondo como terapia a Teoria dos Anéis"*. O reconhecimento da couraça muscular é aceito; a redução ao corpo é recusada — *"a natureza espiritual do ser humano, no entanto, não mereceu qualquer referencial de Reich"*. A Teoria dos Anéis descreve uma camada da fisiopsicologia, não a totalidade do ser.
 
-A distinção amor/Eros reaparece como matriz operativa em todos os volumes posteriores da série (vol. 10, *O Despertar do Espírito*; vol. 13, *Conflitos Existenciais*; vol. 14, *Encontro com a Paz e a Saúde*).
+O par amor/Eros não vira vocabulário fixo da série: nos volumes seguintes estudados aqui (vol. 10, *O Despertar do Espírito*; vol. 13, *Conflitos Existenciais*; vol. 14, *Encontro com a Paz e a Saúde*) o nome Eros não aparece.
 
 ### 6. Édipo e Eletra como vínculos cármicos (*Vida: Desafios e Soluções*, cap. 2)
 
@@ -104,7 +104,7 @@ A leitura **não nega Freud** — incorpora o achado clínico e o reinscreve no 
 
 Joanna sistematiza as separações em **tipologia tripartite**: litigiosas masculinas, litigiosas femininas, harmônicas. Cada gênero apresenta perfil clínico distinto — o homem foge para as lembranças do passado pré-relacional, a mulher transfere ressentimentos parentais para o cônjuge atual. As **separações harmônicas** preservam o respeito recíproco, especialmente quando há filhos.
 
-A leitura é coerente com a posição de André Luiz (divórcio como "mal menor") e com a posição de Emmanuel (divórcio como "bênção necessária contra o sofrimento indébito"), mas **acrescenta diagnóstico contemporâneo dos relacionamentos virtuais via INTERNET** como fonte de transtornos neuróticos: *"cada qual oculta os conflitos e transfere-os para a responsabilidade de outrem, ensejam encantamentos paradisíacos, despertam paixões vulcânicas"* (cap. 5). Âncoras: LE q. 755 (consequência do relaxamento dos laços de família) + Lc 17:1.
+A leitura é coerente com a posição de André Luiz (divórcio como "mal menor") e com a posição de Emmanuel (divórcio como bênção necessária contra o sofrimento indébito), mas **acrescenta diagnóstico contemporâneo dos relacionamentos virtuais via INTERNET** como fonte de transtornos neuróticos: *"cada qual oculta os conflitos e transfere-os para a responsabilidade de outrem, ensejam encantamentos paradisíacos, despertam paixões vulcânicas"* (cap. 5). Âncoras: LE q. 775 (consequência do relaxamento dos laços de família) + Lc 17:1.
 
 ### 8. Sexolatria e sublimação (*O Despertar do Espírito*, caps. 3–4)
 
@@ -112,7 +112,7 @@ Em [[wiki/obras/o-despertar-do-espirito|*O Despertar do Espírito*]] (LEAL, 2000
 
 > "Centralizando os objetivos da existência no sexo, muitas pessoas acreditam que somente ao encontrarem alguém capaz de as completarem, é que terão conseguido o momento culminante da jornada humana. Esquecem-se, no entanto, que, passadas as novidades, tudo se transforma em rotina, especialmente quando os interesses egóicos recebem primazia e se fazem responsáveis pelas motivações do eventual encontro." (*O Despertar do Espírito*, cap. 3)
 
-A sexolatria é apresentada como **sintoma de [[wiki/conceitos/vazio-existencial]]** — convergente com [[wiki/obras/conflitos-existenciais|*Conflitos Existenciais*]] cap. 15. O antídoto não é repressão; é **sublimação da função sexual** (cap. 4 das *Atividades libertadoras*), em diálogo crítico com Reich/Lowen e ancorada em Romanos 14 ("nada é impuro em si mesmo, mas o é para aquele que como tal o considera"). A energia não é negada; é canalizada — reformulação direta da posição de Emmanuel em *Vida e Sexo* cap. 23 ("essa energia simplesmente se canaliza para outros objetivos").
+A sexolatria é apresentada como **sintoma de [[wiki/conceitos/vazio-existencial]]** — convergente com [[wiki/obras/conflitos-existenciais|*Conflitos Existenciais*]] cap. 15. O antídoto não é repressão; é **sublimação da função sexual** (cap. 4 das *Atividades libertadoras*), em diálogo crítico com Reich/Lowen e ancorada em Romanos 14 (nada é impuro em si mesmo, mas o é para aquele que como tal o considera). A energia não é negada; é canalizada — reformulação direta da posição de Emmanuel em *Vida e Sexo* cap. 23 ("essa energia simplesmente se canaliza para outros objetivos").
 
 ### 9. Pedagogia das encarnações em gêneros diferentes — leituras contemporâneas
 
@@ -120,7 +120,7 @@ A tese-síntese **Self assexuado integrando anima/animus** (eixo 3) ganha aprofu
 
 #### 9.1 Articulação ego corporal × Self espiritual (Leonardo Machado)
 
-Leonardo Machado articula a **psicanálise freudiana com a psicologia espírita joanniana** num registro de raro alinhamento operacional. A premissa freudiana é que o ego se forma a partir do corpo — Freud em *O Ego e o Id* (1923) descreve o ego como *"projeção da superfície corporal"*, e a clínica observa empiricamente a diferenciação progressiva entre o "eu" e o mundo exterior. A criança tão fundida à mãe que aponta o nariz dela ao ser perguntada sobre o próprio nariz é exemplo cotidiano de que essa separação é **lenta e corporal**.
+Leonardo Machado articula a **psicanálise freudiana com a psicologia espírita joanniana** num registro de raro alinhamento operacional. A premissa freudiana é que o ego se forma a partir do corpo — Freud em *O Ego e o Id* (1923) descreve o ego como projeção da superfície corporal, e a clínica observa empiricamente a diferenciação progressiva entre o "eu" e o mundo exterior. A criança tão fundida à mãe que aponta o nariz dela ao ser perguntada sobre o próprio nariz é exemplo cotidiano de que essa separação é **lenta e corporal**.
 
 Na chave joanniana, o ego pertence à **materialidade** (perispírito + corpo); o **Self é o ser espiritual mais profundo**, assexuado e em individuação progressiva (cf. eixo 3 e *Encontro com a Paz e a Saúde* cap. 4). A consequência operacional é forte:
 
@@ -150,9 +150,9 @@ Divaldo associa a polaridade não a uma hierarquia, mas a complementaridades ped
 - **Masculinidade** — eixo de força, coragem, esforço.
 - **Feminilidade** — eixo de delicadeza, bondade, sentimento maternal.
 
-A formulação é didática (não doutrina canônica) e ilustrada com **exemplos artísticos históricos** — Chopin, Dante, Beethoven, Michelangelo — *"cujas tendências de temperamento nem sempre correspondiam ao corpo que habitavam"*. Sobre homossexualidade, Divaldo é direto:
+A formulação é didática (não doutrina canônica) e ilustrada com **exemplos artísticos históricos** — Chopin, Dante, Beethoven, Michelangelo — cujo temperamento, segundo o orador, nem sempre correspondia ao corpo que habitavam. Sobre homossexualidade, Divaldo é direto:
 
-> *"A pessoa pode ser homossexual e ter uma vida honrada, pode consorciar-se, pode adotar filhos com a maior dignidade."* (Divaldo Franco, palestra)
+> *"A pessoa pode ser homossexual, com uma vida honrada, pode consorciar-se, pode adotar filhos com a maior dignidade."* (Divaldo Franco, palestra)
 
 Convergente com a posição joanniana do eixo 4 (homossexualidade não-patológica, não-cármica) e com [[wiki/divergencias/mudanca-de-sexo-reencarnacao]]. O critério moral é deslocado da orientação para o **autoamor, o respeito pelo corpo e o equilíbrio mental** — *"pouco importando a posição do corpo"*.
 
@@ -166,13 +166,13 @@ Em resposta a pergunta formulada durante a inauguração de uma escola espírita
 
 A doutrina é cristalina sobre a **necessidade de progredir em diferentes corpos** para acumular experiência espiritual integral. Quanto mais variadas as vivências, maior a oportunidade de crescimento. Camazão acrescenta um **freio editorial importante** contra leitura superficial da plasticidade reencarnatória:
 
-> *"Mudar de gênero entre encarnações não é simples como trocar um chapéu."*
+Mudar de gênero entre encarnações, diz a palestrante, não é "igual trocar um chapéu".
 
 A explicação ancora-se em **LE q. 155** sobre a separação gradual da alma e do corpo:
 
 > "A separação se dá instantaneamente por brusca transição? Haverá alguma linha de demarcação nitidamente traçada entre a vida e a morte? — *Não; a alma se desprende gradualmente, não se escapa como um pássaro cativo a que se restitua subitamente a liberdade. Aqueles dois estados se tocam e confundem, de sorte que o Espírito se solta pouco a pouco dos laços que o prendiam. Estes laços se desatam, não se quebram.*" (LE, q. 155)
 
-A persistência do perispírito após a morte, e em especial a observação de Kardec de que *"a afinidade que persiste entre a alma e o corpo é, às vezes, muito penosa, [...] guardando sempre proporção com a preponderância que, durante a vida, o Espírito deu à matéria"*, sustenta clinicamente a tese de Camazão: **a memória encarnacional não se apaga de uma vida para outra**. Após cinco encarnações seguidas como mulher, por exemplo, encarnar como homem exige **adaptações profundas** — identificações acumuladas, aprendizados sedimentados, sensações somáticas internalizadas. A transição tem **gradações e exige novas adaptações** que tornam a experiência significativa, nunca trivial.
+Kardec observa, no comentário à mesma questão, que a demora do desprendimento vem de uma *"afinidade que guarda sempre proporção com a preponderância que, durante a vida, o Espírito deu à matéria"* (LE, q. 155). Ele trata aí do momento da morte; Camazão vai além e sustenta que **a memória encarnacional não se apaga de uma vida para outra**. Após cinco encarnações seguidas como mulher, por exemplo, encarnar como homem exige **adaptações profundas** — identificações acumuladas, aprendizados sedimentados, sensações somáticas internalizadas. A transição tem **gradações e exige novas adaptações** que tornam a experiência significativa, nunca trivial.
 
 A isso soma-se o **fator cultural**: encarnar como mulher no século XVI é radicalmente diferente de fazê-lo no século XX ou além. Cada época impõe comportamentos e modos de vida distintos, representando por si só um processo de adaptação substancial. Convergente com Joanna em *Encontro com a Paz e a Saúde* cap. 4 (datas-marco da história das mulheres: tecelãs de Nova Iorque 1857, Clara Zetkin 1910, candidaturas femininas ao voto 1932, Marcha Mundial 2000).
 
@@ -195,23 +195,23 @@ Joanna de Ângelis oferece, sobre a sexualidade, uma doutrina articulada em **oi
 1. **Tese-síntese**: o sexo a serviço da vida (não vida a serviço do sexo) — releitura contemporânea de ESE cap. XVII, item 11.
 2. **Neurobiológico**: hipotálamo, luliberina, oxitocina, vasopressina, endorfina como instrumentos da Sabedoria Divina, integrados à antropologia espírita.
 3. **Antropológico**: Self assexuado integrando anima/animus na individuação — ancoragem evolutiva de LE q. 200–202.
-4. **Pastoral sobre homossexualidade**: não-patológica, não-cármica, evolutiva — a formulação mais explícita da tradição espírita brasileira sobre o tema, com caução da OMS.
+4. **Pastoral sobre homossexualidade**: não-patológica, não-cármica, evolutiva — formulação explícita sobre o tema, com caução da OMS.
 5. **Distinção amor × Eros**: hierarquia integrativa (Eros sob domínio do amor maduro), com diálogo crítico com Reich.
 6. **Vincular**: Édipo e Eletra como heranças reencarnacionistas — extensão psicológica das "vinculações" de Emmanuel e dos laços cármicos do lar de André Luiz.
 7. **Tipologia clínica das separações**: litigiosas (masculinas/femininas) e harmônicas, com diagnóstico contemporâneo dos relacionamentos virtuais.
 8. **Sexolatria e sublimação**: fixação patológica como sintoma de vazio existencial; sublimação como canalização, não negação.
 9. **Pedagogia das encarnações em gêneros diferentes** (leituras contemporâneas, Mansão do Caminho ~2025): articulação ego corporal (Freud) × Self espiritual (Joanna) com reencarnação como desidentificação do ego (Leonardo Machado); pedagogia diferencial masculino (contenção com propósito) × feminino (liberdade espiritual diante de restrições), com Joanna como exemplo máximo do polo feminino; manifestação espiritual com último gênero e exemplos artísticos (Divaldo); troca de gênero como evento gradual e culturalmente situado, ancorada em LE q. 202 + q. 155 (Ana Teresa Camazão).
 
-A doutrina é coerente com Kardec em substância (LE q. 200–202, q. 686–701, q. 817; ESE cap. XVII, item 11), incorpora granularmente a Psicologia Profunda e Transpessoal sem reduzir-se a ela, e atualiza vocabularmente as posições pastorais de Emmanuel (1970) e André Luiz (1958–1963) para o contexto pós-Revolução Sexual e pós-despatologização da OMS.
+A doutrina é coerente com Kardec em substância (LE q. 200–202, q. 686–701, q. 817; ESE cap. XVII, item 11), incorpora granularmente a Psicologia Profunda e Transpessoal sem reduzir-se a ela, e atualiza vocabularmente as posições pastorais de Emmanuel (1970) e André Luiz (1959–1963) para o contexto pós-Revolução Sexual e pós-despatologização da OMS.
 
 ### Comparação com Emmanuel e André Luiz
 
-| Eixo | Joanna (*Série Psicológica*, 1989-2011) | Emmanuel (*Vida e Sexo*, 1970) | André Luiz (*Evolução em Dois Mundos*, 1958 + *Sexo e Destino*, 1963) |
+| Eixo | Joanna (*Série Psicológica*, 1989-2011) | Emmanuel (*Vida e Sexo*, 1970) | André Luiz (*Evolução em Dois Mundos*, 1959 + *Sexo e Destino*, 1963) |
 |---|---|---|---|
 | Linguagem | Psicológica-transpessoal, neurobiológica, junguiana | Pastoral, psicológica, jurídica | Anatômica, fisiopsicossomática, cosmológica |
 | Modelo do vínculo | "Amor × Eros"; Self assexuado integrando anima/animus | "Circuito magnético" entre parceiros | Centro genésico do psicossoma; "almas irmãs" |
 | Sexualidade e biologia | Neuroendócrino integrado (luliberina, oxitocina, vasopressina, endorfina) | Sem detalhamento fisiológico | Centros vitais e fisiologia sutil |
-| Homossexualidade | **Explícita despatologização (caução OMS)**; sem caráter cármico-punitivo | Cap. 21: dignidade pastoral; bissexualidade adquirida; teses reparativa **e** missionária | *Sexo e Destino* Parte 2 cap. 5: dignidade reencarnatória, igualdade ante a Justiça Divina |
+| Homossexualidade | **Explícita despatologização (caução OMS)**; sem caráter cármico-punitivo | Cap. 21: dignidade pastoral; bissexualidade adquirida; teses reparativa **e** missionária | *Sexo e Destino* Parte 2 cap. 9: dignidade reencarnatória, igualdade ante a Justiça Divina |
 | Aborto | Não tratado em capítulo monográfico específico (ver aprofundamento próprio) | Cap. 17: sequela obsessiva (relacional) | Parte II cap. 14: sequela orgânica em vidas futuras |
 | Divórcio | Tipologia clínica das separações; harmônica preservada | "Bênção necessária" contra dilapidação moral | "Mal menor" entre males maiores |
 | Tom geral | Terapêutico, integrativo, contemporâneo | Indulgência, anti-censura | Disciplina, anatomia das consequências |
@@ -224,7 +224,7 @@ Os três autores são **complementares, não contraditórios**. Emmanuel oferece
 **Pontos para a casa espírita** (compatíveis com o tom de Kardec e com a regra final de Emmanuel — *"abstende-vos de censura e condenação"*):
 
 - A energia sexual é dom da Sabedoria Divina; o juízo moral incide sobre o **uso**, não sobre a presença. A neurobiologia descreve o "como"; a moral espírita responde "para quê".
-- A leitura joanniana sobre **homossexualidade** oferece à casa espírita a referência espírita brasileira mais explícita contra a patologização — com caução da OMS e **sem nenhum caráter cármico-punitivo**, distinção doutrinariamente significativa em relação à tese reparativa de Emmanuel.
+- A leitura joanniana sobre **homossexualidade** oferece à casa espírita uma referência explícita contra a patologização — com caução da OMS e **sem nenhum caráter cármico-punitivo**, distinção doutrinariamente significativa em relação à tese reparativa de Emmanuel.
 - A distinção **amor × Eros** funciona pastoralmente bem para públicos formados em vocabulário freudiano: oferece um marco que integra (não nega) a libido, recusando simultaneamente o ascetismo e o reducionismo.
 - A categoria **sexolatria** é útil para diagnóstico de relacionamentos contemporâneos e cultura digital — antídoto não é repressão, é sublimação como canalização.
 - Os complexos **Édipo/Eletra** lidos em chave reencarnatória oferecem ponte direta entre a clínica psicológica e a doutrina das vinculações de Emmanuel (*Vida e Sexo* caps. 14–15) e dos laços cármicos do lar de André Luiz (*Evolução em Dois Mundos* parte II cap. 8).
@@ -247,7 +247,7 @@ Os três autores são **complementares, não contraditórios**. Emmanuel oferece
 - [[wiki/obras/o-despertar-do-espirito]] — sexolatria e sublimação (caps. 3–4)
 - [[wiki/obras/conflitos-existenciais]] — vazio existencial (cap. 15)
 - [[wiki/aprofundamentos/sexualidade-em-emmanuel]] — paralelo direto (Vida e Sexo, 1970)
-- [[wiki/aprofundamentos/sexualidade-em-andre-luiz]] — paralelo direto (Evolução em Dois Mundos, 1958 + Sexo e Destino, 1963)
+- [[wiki/aprofundamentos/sexualidade-em-andre-luiz]] — paralelo direto (Evolução em Dois Mundos, 1959 + Sexo e Destino, 1963)
 - [[wiki/aprofundamentos/aborto]] — síntese transversal sobre o tema
 - [[wiki/divergencias/mudanca-de-sexo-reencarnacao]] — registro do arco Denis → André Luiz → Emmanuel → Joanna sobre homossexualidade
 - [[wiki/sinteses/serie-psicologica-joanna-de-angelis]] — panorâmica dos 16 vols.
@@ -261,6 +261,6 @@ Os três autores são **complementares, não contraditórios**. Emmanuel oferece
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Conflitos Existenciais*. Salvador: LEAL, 2005. Cap. 15 (Vazio existencial). Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-conflitos-existenciais/joanna-de-angelis-conflitos-existenciais]].
 - Kardec, Allan. *O Livro dos Espíritos*, q. 155, q. 200–202, q. 686–701, q. 755, q. 817, q. 919. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XVII (item 11) e cap. XXII. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *A Gênese*, cap. XI. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *A Gênese*, cap. XII, item 11. Trad. Guillon Ribeiro. FEB.
 - Machado, Leonardo. *A questão do gênero em múltiplas reencarnações*. Palestra oral, web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], ~2025. Transcrição: [[raw/palestras/mansao-do-caminho/a-questao-do-genero-em-multiplas-reencarnacoes-leonardo-machado]].
 - Camazão, Ana Teresa; Franco, Divaldo Pereira. *Reencarnação e Sexualidade: a jornada do espírito em diferentes gêneros*. Palestra oral, web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], ~2025. Transcrição: [[raw/palestras/mansao-do-caminho/reencarnacao-e-sexualidade-a-jornada-do-espirito-em-diferentes-generos]].

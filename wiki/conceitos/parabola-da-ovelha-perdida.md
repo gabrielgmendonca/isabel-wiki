@@ -14,11 +14,11 @@ Parábola narrada em Mateus 18:12–14 (paralelo em Lc 15:3–7). O pastor que t
 
 ## Texto da parábola
 
-> "Que vos parece? Se algum homem tiver cem ovelhas, e uma delas se desgarrar, não irá pelos montes, deixando as noventa e nove, em busca da que se desgarrou? E, se porventura a acha, em verdade vos digo que maior prazer tem por aquela do que pelas noventa e nove que se não desgarraram. Assim também não é vontade de vosso Pai, que está nos céus, que um destes pequeninos se perca." (S. Mateus, 18:12–14)
+> "Que vos parece? Se algum homem tiver cem ovelhas, e uma delas se desgarrar, não irá pelos montes, deixando as noventa e nove, em busca da que se desgarrou? E, se porventura achá-la, em verdade vos digo que maior prazer tem por aquela do que pelas noventa e nove que se não desgarraram. Assim, também, não é vontade de vosso Pai, que está nos céus, que um destes pequeninos se perca." (S. Mateus, 18:12–14)
 
 ## Ensino de Kardec
 
-Kardec trata o tema no ESE, cap. XI ("Amar o próximo como a si mesmo"), e no cap. XVIII, ao discutir o cuidado que Jesus dedica aos "pequeninos" e aos que se desviaram. A parábola é **contraponto** à leitura rigorista da justiça divina: Deus não se apraz em punir, mas em recuperar. O [[wiki/conceitos/arrependimento|arrependimento]] de um pecador é festejado no mundo espiritual porque representa reintegração ao rebanho dos que progridem (ESE, cap. XI, item 10).
+No Pentateuco, a imagem do bom pastor em busca da ovelha aparece na resposta sobre as penas eternas (LE, q. 1009); Kardec não dedica à parábola um comentário próprio no ESE. A parábola é **contraponto** à leitura rigorista da justiça divina: Deus não se apraz em punir, mas em recuperar. O [[wiki/conceitos/arrependimento|arrependimento]] de um pecador é festejado no mundo espiritual porque representa reintegração ao rebanho dos que progridem.
 
 A lógica de Kardec é explícita em C&I: nenhuma ovelha se perde em definitivo. O [[wiki/conceitos/parabola-do-bom-pastor|Pastor]] dispõe da eternidade para buscá-la — as reencarnações sucessivas são, cada uma, oportunidade de retorno ao caminho (LE, q. 1009; C&I, 1ª parte, cap. VII).
 
@@ -36,13 +36,13 @@ Orienta o trabalho de evangelização e de acolhimento: não se abandonam os que
 
 - [[wiki/conceitos/parabola-do-credor-incompassivo]]
 - [[wiki/aprofundamentos/expiacao-e-arrependimento]]
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XI
+- [[wiki/obras/livro-dos-espiritos]] — q. 1009
 - [[wiki/obras/evangelho-segundo-mateus]] — cap. 18
 - [[wiki/obras/evangelho-segundo-lucas]] — cap. 15
 - [[wiki/conceitos/parabola-da-dracma-perdida]] · [[wiki/conceitos/parabola-do-filho-prodigo]]
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. XI, XVIII. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 1009. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
 - *Bíblia Sagrada* (ACF). S. Mateus, 18:12–14.

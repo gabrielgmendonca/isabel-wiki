@@ -17,8 +17,6 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293893&avancada=true&tf
 ## Identificação
 
 - **Nome completo:** Zêus Wantuil
-- **Nascimento:** 1909, Brasil
-- **Desencarnação:** 1987, Brasil
 - **Função:** Pesquisador e historiador espírita; biógrafo de [[wiki/personalidades/allan-kardec|Allan Kardec]] e dirigente da Federação Espírita Brasileira (FEB)
 - **Nível na hierarquia da wiki:** 3 — Consagrado (pesquisa histórica e biográfica de Kardec)
 

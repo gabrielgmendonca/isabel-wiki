@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Espírito jovem, **visitador dos serviços de saúde do Ministério do Auxílio** em "Nosso Lar". Aparece em cerca de trinta capítulos do livro homônimo (1944), cobrindo a primeira metade da experiência narrada por André Luiz: enfermeiro de plantão, depois instrutor cotidiano e, por fim, anfitrião quando a hospitalização termina e André passa a residir na casa de Lísias junto da mãe Laura e da esposa Hilda. Filho de Laura (cooperadora veterana do Auxílio que se prepara para reencarnar); pai ainda encarnado na Terra.
+Espírito jovem, **visitador dos serviços de saúde do Ministério do Auxílio** em "Nosso Lar". É mencionado em 35 dos 50 capítulos do livro homônimo (1944), cobrindo a primeira metade da experiência narrada por André Luiz: enfermeiro de plantão, depois instrutor cotidiano e, por fim, anfitrião quando a hospitalização termina e André passa a residir na casa de Lísias junto da mãe Laura e das irmãs. Filho de Laura (cooperadora veterana do Auxílio que se prepara para reencarnar); o pai, Ricardo, reencarnara três anos antes (cap. 21). É noivo de Lascínia, com quem planeja fundar casa na colônia (cap. 45).
 
 ## Papel
 

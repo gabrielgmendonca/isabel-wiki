@@ -26,7 +26,7 @@ Kardec situa esta parábola no capítulo XVIII do ESE ("Muitos os Chamados, Pouc
 
 - Kardec comenta que "todos os que reconhecem a missão de Jesus dizem: Senhor! Senhor! — Mas, de que serve lhe chamarem Mestre ou Senhor, se não lhe seguem os preceitos?" Compara os que apenas oram sem transformar sua conduta aos fariseus que "têm a prece nos lábios e não no coração" (ESE, cap. XVIII, item 9).
 
-- O comentário espírita arremata: "todas as instituições humanas, políticas, sociais e religiosas, que se apoiarem nessas palavras, serão estáveis como a casa construída sobre a rocha. As que, porém, forem uma violação daquelas palavras, serão como a casa edificada na areia: o vento das renovações e o rio do progresso as arrastarão" (ESE, cap. XVIII, item 9).
+- O comentário espírita arremata: "todas as instituições humanas, políticas, sociais e religiosas, que se apoiarem nessas palavras, serão estáveis como a casa construída sobre a rocha [...] As que, porém, forem uma violação daquelas palavras, serão como a casa edificada na areia: o vento das renovações e o rio do progresso as arrastarão" (ESE, cap. XVIII, item 9).
 
 - A parábola se conecta ao ensino da figueira seca (ESE, cap. XIX): a árvore que não dá frutos é cortada, assim como a casa sem alicerce desaba. Ambas reforçam que a fé sem obras é morta.
 

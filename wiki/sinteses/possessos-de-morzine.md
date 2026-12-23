@@ -12,9 +12,9 @@ status: rascunho
 
 Como a Doutrina Espírita interpreta um caso de **obsessão coletiva** observado por médicos oficiais e classificado pela patologia médica como "epidemia demoníaca"? E que **remédio** pode ser eficaz quando o sujeito é uma comunidade inteira, e não um indivíduo isolado?
 
-A pergunta ganha urgência prática em 1862. Em **Morzine**, comuna da Alta Saboia (departamento de Thonon), a partir de 1857 e durante mais de uma década, dezenas de meninas e mulheres adultas apresentaram crises convulsivas, comportamentos compulsivos, fala em línguas desconhecidas, repulsa a objetos sagrados — quadro classificado pelos médicos do governo francês como *"epidemia demoníaca"* ou *"demonomania"*. O caso foi acompanhado pelo Dr. Caille (encarregado pelo Ministério) e pelo Sr. Constant (inspetor das casas de alienados); duas senhoras de Morzine estavam em tratamento no hospital local.
+A pergunta ganha urgência prática em 1862. Em **Morzine**, comuna da Alta Saboia (região de Thonon), a partir de 1857 e durante mais de uma década, dezenas de meninas e mulheres adultas apresentaram crises convulsivas, comportamentos compulsivos, fala em línguas desconhecidas, repulsa a objetos sagrados — quadro classificado pelos médicos do governo francês como *"epidemia demoníaca"* ou *"demonomania"*. O caso foi acompanhado pelo Dr. Caille (encarregado pelo Ministério) e pelo Sr. Constant (inspetor das casas de alienados); duas senhoras de Morzine estavam em tratamento no hospital local.
 
-Kardec **visita Morzine in loco** durante a segunda viagem doutrinária (set–out/1862) e escreve, no fascículo de dezembro, o artigo programático "**Estudo sobre os possessos de Morzine — Causas da obsessão e meios de combate**", que se torna **o texto-síntese da doutrina espírita sobre obsessão coletiva**.
+Kardec **visita Morzine in loco** durante a terceira viagem doutrinária (set–out/1862) e escreve, no fascículo de dezembro, o artigo programático "**Estudo sobre os possessos de Morzine — Causas da obsessão e meios de combate**", que se torna **o texto-síntese da doutrina espírita sobre obsessão coletiva**.
 
 ## Análise
 
@@ -23,7 +23,7 @@ Kardec **visita Morzine in loco** durante a segunda viagem doutrinária (set–o
 - **abril/1862** — "Epidemia demoníaca na Sabóia" (RE abr/1862): primeira menção, com base em comunicação do Dr. Caille e em brochura ministerial. *"Casos muito numerosos de demonomania observados na comuna de Morzine"*. Kardec sinaliza que o assunto será tratado a sério.
 - **set–out/1862** — Kardec visita Morzine pessoalmente durante a viagem doutrinária. Coleta observações in loco e cruza com "casos idênticos e isolados vistos em outras localidades".
 - **novembro/1862** — em "Viagem espírita em 1862", Kardec anuncia: *"em nosso percurso fomos visitar os possessos de Morzine, na Saboia, e ali também recolhemos importantes observações, muito instrutivas, sobre as causas e o modo da obsessão em todos os graus, [...] sobre os meios de combate. Isso será objeto de um artigo especial e extenso"*.
-- **dezembro/1862** — "Estudo sobre os possessos de Morzine" (RE dez/1862): artigo programático de cerca de 8 mil palavras, articulando teoria fluídica + casuística + tese terapêutica. Promete **continuação no número seguinte** (jan/1863) sobre a obsessão coletiva propriamente dita e sobre o exorcismo.
+- **dezembro/1862** — "Estudo sobre os possessos de Morzine" (RE dez/1862): artigo programático que articula teoria fluídica + casuística + tese terapêutica. Promete **continuação no número seguinte** (jan/1863) sobre a obsessão coletiva propriamente dita e sobre o exorcismo.
 
 ### 2. Tese fluídica — fundação metodológica
 
@@ -33,10 +33,10 @@ Antes de tratar Morzine especificamente, o artigo **funda a teoria fluídica da 
 
 **b) A ação dos Espíritos por penetração fluídica.** *"Se um Espírito quer agir sobre uma pessoa, dela se aproxima e envolve-a, por assim dizer, com o seu perispírito, como se fosse um manto. Os fluidos se penetram; os dois pensamentos e as duas vontades se confundem"*.
 
-**c) Os três graus da obsessão.** Estabelecidos com clareza programática:
+**c) Os três graus da obsessão.** Já definidos em LM, 2ª parte, cap. XXIII, itens 238–240, e retomados no artigo:
 1. **Obsessão simples** — Espírito mau se manifesta obstinadamente pela escrita ou audição; o sujeito mantém a consciência crítica.
 2. **Fascinação** — o Espírito *"paralisa até mesmo a vontade e a razão, que abafa sob seus fluidos"*; o sujeito acredita estar com a verdade quando está sob ditado errôneo.
-3. **Subjugação** — *"o Espírito o constrange como numa armadilha; [...] incita-o a pensar, falar e agir por ele, conduzindo-o, contra sua vontade, a atos extravagantes ou ridículos"*. Ao paroxismo da subjugação dá-se o nome de **possessão**.
+3. **Subjugação** — *"ele o constrange como numa armadilha; [...] incita-o a pensar, falar e agir por ele, conduzindo-o, contra sua vontade, a atos extravagantes ou ridículos"*. Ao paroxismo da subjugação dá-se o nome de **possessão**.
 
 **d) Distinção entre loucura patológica e loucura obsessiva.** *"Ao lado de todas as variedades de loucura patológica, convém, pois, acrescentar a loucura obsessiva, que requer meios especiais."* Tese decisiva: os médicos materialistas confundem as duas e aplicam terapêutica errada.
 
@@ -52,7 +52,7 @@ Tese decisiva: **a obsessão preexiste ao Espiritismo**. Morzine não é causada
 
 Contra o exorcismo eclesiástico (que será tratado em artigo posterior, jan/1863) e contra a terapêutica médica materialista (impotente, *"como o prova a experiência"*), Kardec propõe **tríplice remédio**:
 
-**a) Vontade do obsidiado.** *"Contra um Espírito é necessário lutar de Espírito a Espírito, e o mais forte vencerá."* A força não é física, mas moral — *"a autoridade está subordinada à superioridade moral"*. *"Esforçar-se para ser bom; para tornar-se melhor se já se é bom; purificar-se de suas imperfeições"* — o caminho da emancipação não tem atalhos.
+**a) Vontade do obsidiado.** *"Contra um Espírito é necessário lutar de Espírito a Espírito, e o mais forte vencerá."* A força não é física, mas moral — *a "autoridade está subordinada à superioridade moral"*. *"Esforçar-se para ser bom; para tornar-se melhor se já se é bom; purificar-se de suas imperfeições"* — o caminho da emancipação não tem atalhos.
 
 **b) Prece do coração.** *"Não basta lhes pedir [aos bons Espíritos] que expulsem o mau Espírito. É necessário lembrar-se da máxima: 'Ajuda-te, e o Céu te ajudará'; e lhes pedir, sobretudo, a força que nos falta para vencer nossas más inclinações"*. Mais radicalmente: **orar pelo próprio Espírito obsessor** — *"orar pelo Espírito obsessor é retribuir-lhe o mal com o bem, e mostrar-se melhor que ele, o que já é uma demonstração de superioridade"*.
 
@@ -74,7 +74,7 @@ A passagem final é programática:
 
 Cláusula crítica final: *"a gente muitas vezes responsabiliza os Espíritos estranhos por maldades pelas quais eles não são responsáveis. Certos estados mórbidos e certas aberrações que são atribuídas a uma causa oculta, são, por vezes, devidos exclusivamente ao Espírito do indivíduo. As contrariedades frequentemente concentradas em si próprio, os sofrimentos amorosos, principalmente, têm levado ao cometimento de muitos atos excêntricos, que erradamente são levados à conta de obsessão. **Muitas vezes a criatura é seu próprio obsessor.**"*
 
-Princípio metodológico decisivo: **antes de diagnosticar obsessão, examinar o próprio Espírito**. Recusa do alibi "foi o Espírito que me fez fazer" — caridade epistemológica em direção à autoria do próprio mal.
+Princípio metodológico decisivo: **antes de diagnosticar obsessão, examinar o próprio Espírito**. Recusa do alibi *foi o Espírito que me fez fazer* — caridade epistemológica em direção à autoria do próprio mal.
 
 ## Conclusão
 
@@ -83,11 +83,11 @@ Morzine cristaliza, em 1862, a doutrina espírita sobre obsessão e obsessão co
 - Articulação **fluídica + casuística + terapêutica** que se torna padrão para todos os casos posteriores.
 - Estabelecimento dos **três graus** (obsessão / fascinação / subjugação) como gradação canônica.
 - **Recusa das fórmulas e talismãs** — que será reaproveitada na crítica ao exorcismo eclesiástico (jan/1863, na continuação anunciada).
-- **Categoria da loucura obsessiva** — doença que requer terapêutica espírita, não psiquiátrica nem religiosa formal.
+- **Categoria da loucura obsessiva** — que, para Kardec, "requer meios especiais", distintos dos usados na loucura patológica.
 - **Dimensão pedagógica** da obsessão — não toda manifestação obsessiva é mal absoluto; algumas são prova de fortificação.
 - **Limite do diagnóstico de obsessão** — a criatura pode ser seu próprio obsessor.
 
-Material decisivo para LM cap. XXIII (que recebe atualização tácita pelo artigo) e que será reaproveitado nos volumes 1864–1868 da *Revista*. O caso de Morzine, na imprensa francesa da época, foi uma das ocasiões em que o Espiritismo apresentou-se como **explicação alternativa à patologia médica oficial** — posição que prepara o tom da resposta a Trousseau (ago/1862) e a Cl. Bernard nos anos seguintes.
+Material decisivo para LM cap. XXIII (que recebe atualização tácita pelo artigo) e que será reaproveitado nos volumes 1864–1868 da *Revista*. O caso de Morzine, na imprensa francesa da época, foi uma das ocasiões em que o Espiritismo apresentou-se como **explicação alternativa à patologia médica oficial**.
 
 ## Páginas referenciadas
 

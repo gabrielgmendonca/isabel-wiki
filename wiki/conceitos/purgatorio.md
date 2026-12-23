@@ -50,7 +50,7 @@ O inferno permanece como "figura simbólica dos maiores sofrimentos cujo termo �
 
 O capítulo do purgatório é particularmente útil para palestras sobre o sentido do sofrimento. A concepção espírita transforma a dor de punição arbitrária em oportunidade pedagógica: cada vicissitude é "lição da experiência" que fortalece a alma. Isso oferece consolo ativo, não passivo — o sofrimento tem propósito e, mais importante, depende do próprio Espírito ultrapassá-lo.
 
-Para grupos de estudo, vale destacar a relação entre purgatório e livre-arbítrio: o Espírito é "artífice de seu futuro" (C&I, 1ª parte, cap. V, item 6). Essa visão combate tanto o fatalismo ("sofro porque Deus quer") quanto a vitimização ("sofro sem razão"). A comparação entre o purgatório eclesiástico (libertação por preces pagas) e o purgatório espírita (libertação pelo mérito próprio) é recurso didático eficaz para evidenciar a racionalidade da doutrina.
+Para grupos de estudo, vale destacar a relação entre purgatório e livre-arbítrio: o Espírito é "artífice de seu futuro" (C&I, 1ª parte, cap. V, item 6). Essa visão combate tanto o fatalismo (*sofro porque Deus quer*) quanto a vitimização ("sofro sem razão"). A comparação entre o purgatório eclesiástico (libertação por preces pagas) e o purgatório espírita (libertação pelo mérito próprio) é recurso didático eficaz para evidenciar a racionalidade da doutrina.
 
 ## Páginas relacionadas
 
@@ -65,4 +65,4 @@ Para grupos de estudo, vale destacar a relação entre purgatório e livre-arbí
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. V. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. V. Trad. Maria Leonor Loureiro. IPEAK.

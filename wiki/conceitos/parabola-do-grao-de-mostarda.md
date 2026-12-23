@@ -14,11 +14,11 @@ Breve parábola em Mateus 13:31–32 (paralelos em Mc 4:30–32 e Lc 13:18–19)
 
 ## Texto da parábola
 
-> "O reino dos céus é semelhante ao grão de mostarda que o homem, pegando dele, semeou no seu campo; o qual é, realmente, a menor de todas as sementes; mas, crescendo, é a maior das hortaliças, e faz-se árvore, de sorte que vêm as aves do céu, e se aninham nos seus ramos." (S. Mateus, 13:31–32)
+> "O reino dos céus é semelhante ao grão de mostarda que o homem, pegando nele, semeou no seu campo; o qual é, realmente, a menor de todas as sementes; mas, crescendo, é a maior das plantas, e faz-se uma árvore, de sorte que vêm as aves do céu, e se aninham nos seus ramos." (S. Mateus, 13:31–32)
 
 ## Ensino de Kardec
 
-No ESE, cap. XVIII (item 5), Kardec relaciona esta parábola ao **progresso silencioso da Doutrina** e ao desenvolvimento moral do indivíduo. A mensagem do Cristo, começando com um pequeno grupo de discípulos, cresceu até abranger o mundo. Analogamente, o Espiritismo — pequeno núcleo em seu início — está destinado a frutificar como "a maior das hortaliças" da fé raciocinada.
+Kardec não comenta esta parábola no ESE (o grão de mostarda que ali aparece é o da fé que transporta montanhas, cap. XIX, item 1). Por leitura do estudante, ela ilustra o **progresso silencioso da Doutrina** e o desenvolvimento moral do indivíduo. A mensagem do Cristo, começando com um pequeno grupo de discípulos, cresceu até abranger o mundo. Analogamente, o Espiritismo — pequeno núcleo em seu início — está destinado a frutificar como "a maior das hortaliças" da fé raciocinada.
 
 A parábola também se aplica à vida íntima: pequenas boas ações, praticadas com constância, transformam-se em árvore de virtudes onde outros encontram abrigo.
 
@@ -36,11 +36,11 @@ Desestimula o desânimo diante de esforços aparentemente pequenos. Uma prece si
 
 - [[wiki/conceitos/progresso-espiritual]] · [[wiki/conceitos/fe-raciocinada]]
 - [[wiki/conceitos/tres-revelacoes]]
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XVIII
+- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XIX, item 1
 - [[wiki/obras/evangelho-segundo-mateus]] — cap. 13
 - [[wiki/obras/parabola-do-grao-de-mostarda-carlos-mendonca]] — estudo Mendonça/EELDE: fé como disposição ativa, cita Emmanuel/*Vinha de Luz* sobre os tarefeiros que recuam diante dos "pântanos desprezados"
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XVIII. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XIX, item 1. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). S. Mateus, 13:31–32.

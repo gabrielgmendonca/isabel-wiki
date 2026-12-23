@@ -11,8 +11,8 @@ status: ativo
 ## Identificação
 
 - **Nome:** Jean Reynaud
-- **Nascimento:** fevereiro de 1808, Lyon, França
-- **Desencarnação:** 28 de junho de 1863, Paris, França (após curta moléstia, aos 55 anos)
+- **Nascimento:** fevereiro de 1806, Lyon, França (a *Revista Espírita* de ago/1863 diz 1808; notas de editor a Léon Denis e as fontes biográficas dão 1806)
+- **Desencarnação:** 28 de junho de 1863, Paris, França (após curta moléstia, aos 57 anos)
 - **Profissão:** Filósofo, ex-engenheiro de minas (Politécnica), ex-Subsecretário de Estado da Instrução Pública (1848), ex-conselheiro de Estado; depois deputado da Assembleia Constituinte de 1848.
 
 Filósofo democrata e espiritualista francês, autor da obra capital ***Terre et Ciel*** (*Céu e Terra*, 1854) — que sustentou a **pluralidade das existências** e a **habitabilidade dos mundos** por intuição filosófica rigorosa, sem qualquer apoio em manifestações espíritas. A obra foi **condenada e posta no Index pela cúria de Roma**, o que aumentou ainda o crédito de que já desfrutava. Pertenceu ao círculo dos sansimonianos na juventude — diz Henri Martin no *Siècle* de 16/07/1863: *"egresso da primeira turma da Escola Politécnica, era engenheiro de minas na Córsega no momento da eclosão da revolução de julho. Voltou a Paris, onde o sansimonismo acabava de irromper, e foi envolvido nesse grande e singular movimento"*. Compôs com Pierre Leroux a *Encyclopédie Nouvelle*. Sua intervenção pública em favor das ideias afins ao Espiritismo culminou em **agosto de 1862** com a "Carta do Sr. Jean Reynaud ao *Journal des Débats*", publicada em [[wiki/obras/revista-espirita-1862|RE ago/1862]]. Após a morte, deu comunicações espontâneas na Sociedade Espírita de Paris, numa reunião de família em Paris e em Bordeaux, por intermédio de três médiuns diferentes e desconhecidos entre si.
@@ -37,9 +37,9 @@ Comunicação conclusiva de Santo Agostinho:
 
 Jean Reynaud é tratado por Kardec como **antecedente filosófico explícito da reencarnação no séc. XIX**. Sua *Terre et Ciel* (1854), publicada **três anos antes do *Livro dos Espíritos***, é citada por Kardec entre os textos que professaram a doutrina das vidas sucessivas antes do Espiritismo:
 
-> *"O princípio [da reencarnação] foi claramente exposto em várias outras obras anteriores [...] entre outras em *Céu e Terra* de Jean Reynaud e no encantador livrinho do Sr. Louis Jourdan, intitulado *Preces de Ludovico,* publicado em 1849, sem contar que esse princípio era professado pelos Druidas, aos quais, certamente, nós não ensinamos. [...] Assim, nós ACEITAMOS esse dogma e não o INVENTAMOS, o que é muito diferente."* (Kardec, RE dez/1862, "Charles Fourier, Louis Jourdain e a reencarnação")
+> *"O princípio [da reencarnação] foi claramente exposto em várias outras obras anteriores [...] entre outras em *Céu e Terra* de Jean Reynaud e no encantador livrinho do Sr. Louis Jourdan, intitulado *Preces de Ludovico,* publicado em 1849, sem contar que esse princípio era professado pelos Druidas, aos quais, certamente, nós não ensinamos. [...] Assim, nós ACEITAMOS esse dogma e não o INVENTAMOS, o que é muito diferente."* (Kardec, RE fev/1862, "A reencarnação na América")
 
-A **carta ao *Journal des Débats*** (RE ago/1862) é intervenção pública direta de Reynaud em favor das ideias espiritualistas em momento em que o materialismo médico-acadêmico avançava — marco da defesa pública por figura de prestígio universitário-político.
+A **carta ao *Journal des Débats*** (RE ago/1862) é resposta ao Sr. Franck, que o tomara por partidário do panteísmo e da metempsicose. Reynaud repele as duas acusações e apresenta a vida atual como termo de uma série de existências análogas. Kardec a comenta como prova de que não foi o primeiro a proclamar a pluralidade das existências.
 
 Posteriormente (após sua morte em 28/06/1863), Reynaud dá comunicações espontâneas em três contextos diferentes — Sociedade Espírita de Paris, reunião familiar em Paris, e Bordeaux — por intermédio de **três médiuns diferentes e desconhecidos entre si**, configurando caso de **identidade cruzada por concordância** (ver [[wiki/conceitos/identidade-dos-espiritos]]). As comunicações entram em [[wiki/obras/ceu-e-inferno|C&I]], 2ª parte, cap. II ("Espíritos felizes").
 
@@ -73,13 +73,13 @@ Descreveu o despertar como uma admiração imensa diante dos esplendores celeste
 - [[wiki/conceitos/reencarnacao]] — Jean Reynaud como antecedente filosófico no séc. XIX.
 - [[wiki/conceitos/pluralidade-dos-mundos-habitados]] — *Terre et Ciel* como referência.
 - [[wiki/conceitos/progresso-espiritual]] — articulação com a tese central de Reynaud.
-- [[wiki/conceitos/fe-raciocinada]] — modelo de "espírita sem o nome".
+- [[wiki/conceitos/fe-raciocinada]] — modelo de quem partilha as ideias espíritas sem usar o nome.
 
 ## Fontes
 
 - KARDEC, Allan. "Carta do Sr. Jean Reynaud ao *Journal des Débats*". *Revista Espírita*, agosto de 1862.
 - KARDEC, Allan. "Charles Fourier, Louis Jourdain e a reencarnação". *Revista Espírita*, dezembro de 1862.
 - KARDEC, Allan. "Jean Reynaud e os precursores do Espiritismo". *Revista Espírita*, agosto de 1863.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Jean Reynaud". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Jean Reynaud". Trad. Maria Leonor Loureiro. IPEAK.
 - REYNAUD, Jean. *Terre et Ciel*. Paris: Furne, 1854.
 - Edição local integral: [[raw/kardec/revista-espirita/1862/01-janeiro|raw/kardec/revista-espirita/1862/]], [[raw/kardec/revista-espirita/1863/01-janeiro|raw/kardec/revista-espirita/1863/]].

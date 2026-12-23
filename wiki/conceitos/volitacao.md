@@ -16,10 +16,10 @@ status: rascunho
 
 A doutrina dá fundamento direto:
 
-- **A velocidade dos espíritos é a do pensamento** (LE, q. 90 e q. 92): "Para o espírito o espaço não existe a bem dizer, pois transporta-se num instante da Terra à Lua". O espírito desencarnado é "instantaneamente" onde quer estar.
-- **Locomoção pela vontade** (LE, q. 91): o espírito se move por simples ato de vontade; "querer ir é nele estar a vontade de transportar-se".
-- **Ubiquidade relativa** (LE, q. 92–93): o espírito pode dividir sua atenção entre vários lugares com graus de presença, embora não com presença plena simultânea.
-- **Volitação como faculdade gradual** — mais discreto em Kardec: a perfeição da locomoção espiritual cresce com o adiantamento. O peso fluídico do perispírito mais grosseiro reduz a "instantaneidade" da locomoção, atrelando os espíritos menos evoluídos a regiões e a velocidades menores.
+- **A velocidade dos Espíritos é a do pensamento** (LE, q. 89): gastam algum tempo para percorrer o espaço, "mas fazem-no com a rapidez do pensamento".
+- **Locomoção pela vontade** (LE, q. 90): o Espírito pode inteirar-se da distância que percorre, "mas também essa distância pode desaparecer completamente, dependendo isso da sua vontade, bem como da sua natureza mais ou menos depurada".
+- **Ubiquidade relativa** (LE, q. 92): "Não pode haver divisão de um mesmo Espírito; mas cada um é um centro que irradia para diversos lados."
+- **Faculdade gradual** — a força de irradiação "depende do grau de pureza de cada um" (LE, q. 92, a), e a distância some conforme a natureza "mais ou menos depurada" do Espírito (q. 90). A relação com o peso fluídico do perispírito é inferência a partir de André Luiz, não formulação dessas questões.
 
 A inovação narrativa de André Luiz é tratar a faculdade como **competência prática a ser exercitada** dentro da colônia espiritual, com convenções: quem ainda não a domina toma o aeróbus; quem domina abstém-se de usá-la em vias públicas por consideração aos que não dominam; entre cidades, livre.
 
@@ -53,7 +53,7 @@ No mesmo cap. 33, Narcisa explica por que o aeróbus não pode ser usado em toda
 
 ## Aplicação prática
 
-- **Em palestra** — boa ilustração para a doutrina espírita da **velocidade do pensamento como velocidade do espírito** (LE, q. 90). A imagem do aeróbus vs. volitação fixa que a "instantaneidade" cresce com a evolução; nem todo desencarnado pode tudo, e a graduação da experiência pós-mortem responde ao adiantamento.
+- **Em palestra** — boa ilustração para a doutrina espírita da **velocidade do pensamento como velocidade do Espírito** (LE, q. 89). A imagem do aeróbus vs. volitação fixa que a "instantaneidade" cresce com a evolução; nem todo desencarnado pode tudo, e a graduação da experiência pós-mortem responde ao adiantamento.
 - **Antídoto a sensacionalismo** — recurso para refutar ideias de "viagem astral" como técnica acessível a todos. Em *Nosso Lar*, volitação é faculdade conquistada por longa preparação moral, não exercício mediúnico opcional.
 - **Cuidado** — distinguir volitação (locomoção do espírito desencarnado ou emancipado, doutrinária) de "projeção astral" (registro neoespiritualista de tier 5, fora do escopo da wiki). A primeira tem base em Kardec; a segunda não.
 
@@ -68,4 +68,4 @@ No mesmo cap. 33, Narcisa explica por que o aeróbus não pode ser usado em toda
 ## Fontes
 
 - XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944, caps. 33, 50. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
-- Kardec, Allan. *O Livro dos Espíritos*, q. 90–93 (velocidade e ubiquidade dos espíritos) e q. 400–419 (emancipação da alma). FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 89–92 (velocidade e ubiquidade dos espíritos) e q. 400–419 (emancipação da alma). FEB.

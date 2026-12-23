@@ -31,4 +31,4 @@ Sofre intensamente o isolamento e o desamparo: ninguém pensa nela, ninguém se 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Claire". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Claire". Trad. Maria Leonor Loureiro. IPEAK.

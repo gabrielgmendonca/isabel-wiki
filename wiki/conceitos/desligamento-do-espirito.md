@@ -26,7 +26,7 @@ Após o desligamento, o Espírito pode experimentar um período de perturbação
 
 ### Morte violenta
 
-Nos casos de morte violenta ou súbita, o desligamento pode ser mais difícil, pois o Espírito não estava preparado para a separação. "Em todos os casos de morte violenta, quando a morte não resulta da extinção gradual das forças vitais, mais tenazes são os laços que prendem o corpo ao perispírito e, portanto, mais lento o desprendimento completo" (LE, q. 161–162).
+Nos casos de morte violenta ou súbita, o desligamento pode ser mais difícil, pois o Espírito não estava preparado para a separação. "Em todos os casos de morte violenta, quando a morte não resulta da extinção gradual das forças vitais, mais tenazes são os laços que prendem o corpo ao perispírito e, portanto, mais lento o desprendimento completo" (LE, q. 162, comentário).
 
 ## Aplicação prática
 
@@ -43,4 +43,4 @@ O conceito de desligamento gradual tem implicações práticas: justifica a prec
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. III, q. 149–165. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "Da passagem". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "Da passagem". Trad. Maria Leonor Loureiro. IPEAK.

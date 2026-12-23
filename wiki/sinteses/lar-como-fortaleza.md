@@ -29,9 +29,9 @@ Aniceto explica a André a economia do fenômeno:
 Dois dados doutrinários decisivos:
 
 1. **A força chega em porções iguais.** A graça não tem favoritos; o que diferencia os agentes não é o quanto recebem, é o quanto conseguem reter e exteriorizar. A economia fluídica é proporcional à capacidade de recepção.
-2. **A exteriorização é colorida pela disposição moral.** "Bolhas luminosas coloridas conforme a tonalidade interior" — cada orante distribui em sua própria cor. A prece não é entrada; é entrada-mais-saída, e a saída leva a marca de quem ora.
+2. **A exteriorização é colorida pela disposição moral.** Bolhas luminosas coloridas conforme a tonalidade interior — cada orante distribui em sua própria cor. A prece não é entrada; é entrada-mais-saída, e a saída leva a marca de quem ora.
 
-Isso articula-se com o ESE cap. XXVII (Sobre a prece), item 9: a oração coletiva "tem efeito superior à individual, quando todos os concorrentes, pelo coração e pelo pensamento, se associam a um mesmo sentimento e tenham um mesmo objetivo". Kardec explica que a soma é qualitativa, não meramente quantitativa; André Luiz dá a fenomenologia: bolhas luminosas, capacidade de recepção, "elementos-força que vitalizam nosso mundo interior".
+Isso articula-se com o ESE cap. XXVII ("Pedi e obtereis"), item 15: a oração coletiva "tem ação mais poderosa, quando todos os que oram se associam de coração a um mesmo pensamento e colimam o mesmo objetivo". Kardec explica que a soma é qualitativa, não meramente quantitativa; André Luiz dá a fenomenologia: bolhas luminosas, capacidade de recepção, "elementos-força que vitalizam nosso mundo interior".
 
 A formulação operacional vem na sequência (cap. 25), na voz de Aniceto:
 
@@ -41,7 +41,7 @@ A prece produz; o resultado pertence a Deus. A semeadura é nossa.
 
 ### Eixo 2 — O culto do Evangelho no lar como muralha (caps. 33-37)
 
-A obra desloca-se para a casa carioca de **Isidoro** (desencarnado, marido orientador) e **Isabel** (encarnada, viúva, médium intuitiva), com quatro filhas e um enteado. À noite, Isabel reúne os filhos: a caçula Neli faz a prece; Joaninha lê página doutrinária e fato do jornal; Isabel abre o Novo Testamento "ao acaso" — Isidoro do plano espiritual focaliza Mt 13:31 (parábola do grão de mostarda); o Espírito Fábio Aleto pousa a destra sobre a fronte da médium e fornece a interpretação evangélica que ela retransmite às crianças no nível da própria capacidade.
+A obra desloca-se para a casa carioca de **Isidoro** (desencarnado, marido orientador) e **Isabel** (encarnada, viúva, médium intuitiva), com quatro filhas e um filho. À noite, Isabel reúne os filhos: a pequena Neli, de nove anos, faz a prece; Joaninha lê página doutrinária e fato do jornal; Isabel abre o Novo Testamento "ao acaso" — Isidoro do plano espiritual focaliza Mt 13:31 (parábola do grão de mostarda); o Espírito Fábio Aleto pousa a destra sobre a fronte da médium e fornece a interpretação evangélica que ela retransmite às crianças no nível da própria capacidade.
 
 A síntese vem em duas formulações de Aniceto:
 
@@ -53,8 +53,8 @@ André confirma observando, do jardim, "formas sombrias, algumas monstruosas" se
 
 A muralha é feita de **camadas de prece habitual** — não de uma reunião isolada. A regularidade alimenta o campo defensivo. Articula-se com:
 
-- **LE, q. 658-672** — adoração íntima em todas as ações da vida; a casa é cenário privilegiado dessa continuidade.
-- **ESE, cap. XXVIII** — repertório de preces para uso doméstico (lar, filhos, doentes, desencarnados).
+- **LE, q. 653-673** — adoração íntima em todas as ações da vida; a casa é cenário privilegiado dessa continuidade.
+- **ESE, cap. XXVIII** — coletânea de preces que se presta ao uso doméstico (recém-nascidos, aflitos, doentes, desencarnados).
 - **LM, cap. XXIII (Obsessão)** — o foco obsessivo só se fixa onde encontra ancoragem; o culto disciplinado retira a ancoragem.
 
 Ver [[wiki/conceitos/culto-do-evangelho-no-lar]] para detalhamento estrutural do culto.
@@ -65,7 +65,7 @@ Após o culto, no mesmo aposento, durante a noite, André observa fluxo intenso 
 
 Aniceto explica a mecânica (cap. 38):
 
-> "O desprendimento no sono físico vulgar é fragmentário [...] o fenômeno é mais de **união espiritual** que de percepções sensoriais, propriamente ditas. A jovem está recebendo consolações positivas, de Espírito a Espírito. [...] Acordará, porém, encorajada e bem disposta, sem poder identificar a causa da restauração do bom ânimo."
+> "O desprendimento no sono físico vulgar é fragmentário [...] o fenômeno, pois, é mais de **união espiritual** que de percepções sensoriais, propriamente ditas. A jovem está recebendo consolações positivas, de Espírito a Espírito. [...] Acordará, porém, encorajada e bem disposta, sem poder identificar a causa da restauração do bom ânimo."
 
 A casa preparada amplifica o intercâmbio: "Não é fácil transmitir mensagens de teor instrutivo, nessa tarefa, utilizando lugares comuns, contaminados de matéria mental menos digna. Nas oficinas edificantes, porém, onde conseguimos acumular maiores quantidades de forças positivas da espiritualidade superior, é possível prestar grandes benefícios aos que se encontram encarnados no planeta" (cap. 38). A casa de Isabel funciona como **oficina edificante** — não por dom da médium, mas por **sedimentação de prece e leitura evangélica**.
 
@@ -74,7 +74,6 @@ Mas há também risco. Cap. 26: dois colegas que tiveram licença de visitar a f
 Articula-se com:
 
 - **LE, q. 400-455** — emancipação parcial da alma no sono; ver [[wiki/conceitos/emancipacao-da-alma]].
-- **LM, cap. VIII** — sono e sonhos como contato espiritual fragmentário.
 
 ### O argumento integrado
 
@@ -91,7 +90,7 @@ A "fortaleza" é, portanto, descrição precisa: arquitetura fluídica gerada pe
 Não há divergência. A trindade culto/prece/sono é coerente com:
 
 - **LE, q. 658-672** (Lei de Adoração — adoração íntima, prece como elevação)
-- **LM, cap. VIII** (sono e sonhos como emancipação)
+- **LE, 2ª parte, cap. VIII** (o sono e os sonhos; emancipação da alma)
 - **LM, cap. XXIII** (mecanismo de defesa contra obsessão por elevação moral)
 - **ESE, cap. XXVII** (eficácia da prece coletiva como soma qualitativa)
 - **ESE, cap. XXVIII** (repertório de preces para uso doméstico)
@@ -128,5 +127,5 @@ Couraça e fortaleza não são duas imagens para a mesma coisa. A couraça é in
 
 - XAVIER, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944, caps. 24-25, 26, 33-39, 47. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].
 - Kardec, Allan. *O Livro dos Espíritos*, q. 658-672 (Lei de Adoração); q. 400-455 (Emancipação da alma). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. VIII (Visitas espirituais entre pessoas vivas); cap. XXIII (Obsessão). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XXIII (Obsessão). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. XXVII-XXVIII (Sobre a prece; Coletânea de preces espíritas). Trad. Guillon Ribeiro. FEB.

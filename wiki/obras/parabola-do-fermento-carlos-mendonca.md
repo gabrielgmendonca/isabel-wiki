@@ -46,9 +46,9 @@ O fermento, em si, **não nutre nem alimenta**. Sua função exclusiva é **tran
 
 O ponto pedagógico central é que **a humanidade não assimila ensinamentos espirituais de uma só vez**. A analogia com a fermentação lenta sublinha que o processo de elevação moral e espiritual exige paciência e persistência. O palestrante aplica isso individualmente:
 
-> "A princípio lutamos com dificuldades para aceitar os preceitos divinos, mas, ao persistir no estudo, a compreensão vai crescendo até ficarmos hábeis não só para bem entendê-los como também para vivermos de conformidade com eles." (síntese de Carlos Mendonça, *Parábola do Fermento*, EELDE)
+> "A princípio lutamos com dificuldades para compreender e aceitar os preceitos divinos, mas, se persistirmos no estudo, nossa compreensão irá aumentando até ficarmos hábeis não só para bem entendê-los como também para vivermos de conformidade com eles." (síntese de Carlos Mendonça, *Parábola do Fermento*, EELDE)
 
-### "Fermento guardado na gaveta não fermenta nada"
+### O fermento guardado na gaveta
 
 O eixo prático mais incisivo. Fermento guardado na prateleira, **por melhores que sejam suas qualidades, não produz efeito algum**. É comparado a **capital morto**, energia usada inadequadamente, recurso escondido em caixa secreta. Jesus não compara o Reino ao fermento bem guardado, mas ao fermento que a mulher *tomou* e *escondeu* na farinha — o verbo é de **mistura ativa**, não de conservação.
 

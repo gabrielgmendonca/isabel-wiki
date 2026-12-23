@@ -18,9 +18,9 @@ status: ativo
 - **Médium:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier)
 - **Primeira edição:** 1955
 - **Editora:** FEB
-- **Gênero:** romance-relatório do plano espiritual (9º livro da série André Luiz)
+- **Gênero:** romance-relatório do plano espiritual (8º livro da série André Luiz)
 - **Texto integral:** [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ndm/NdmPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ndm/NdmPref.html)
 
 ## Estrutura
 
@@ -39,10 +39,10 @@ Distinto dos demais volumes da série, NDM é um **curso especializado em ciênc
 ### Personagens
 
 - **André Luiz** — narrador, discípulo em curso.
-- **Hilário** — companheiro questionador, contraponto didático (vem de *Libertação* e *Entre a Terra e o Céu*).
-- **Áulus** — Assistente especializado em ciências mediúnicas; conheceu Mesmer em 1779, conviveu com Kardec, Cahagnet e Victor Hugo, dedica-se há mais de trinta anos à obra brasileira.
+- **Hilário** — companheiro questionador, contraponto didático (vem de *Entre a Terra e o Céu*).
+- **Áulus** — Assistente especializado em ciências mediúnicas; conheceu Mesmer em 1779, acompanhou de perto a obra de Kardec, privou com Cahagnet e Victor Hugo e dedica-se há mais de trinta anos à obra brasileira.
 - **Albério** — Instrutor que abre o curso (cap. 1) com a tese da mente.
-- **Raul Silva** — dirigente encarnado do núcleo íntimo; psicografia consciente.
+- **Raul Silva** — dirigente encarnado do núcleo íntimo.
 - **Eugênia, Anélio Araújo, Antônio Castro, Celina** — médiuns do grupo de quatro analisados na "equipagem" (cap. 3).
 - **Clementino** — Espírito mentor do núcleo íntimo.
 - **Gabriel** — orientador-mor da grande sessão pública.
@@ -61,7 +61,7 @@ O Instrutor Albério abre o curso fixando o princípio que organiza o livro: "**
 
 Tipologia dos quatro médiuns do grupo:
 
-- **Raul Silva** — dirigente passivo-consciente, "instrumento fiel dos benfeitores desencarnados, que lhe identificam na mente um espelho cristalino".
+- **Raul Silva** — dirigente do grupo, "instrumento fiel dos benfeitores desencarnados, que lhe identificam na mente um espelho cristalino".
 - **Eugênia** — médium de grande docilidade, "excelente órgão de transmissão" para entidades sofredoras.
 - **Anélio Araújo** — clarividência, clariaudiência, psicografia em desenvolvimento.
 - **Antônio Castro** — sonâmbulo de risco: "deixa o corpo à mercê dos comunicantes" quando empresta o veículo a entidades dementes.
@@ -73,7 +73,7 @@ Comunicação espiritual descrita como circuito eletromagnético. Clementino "gr
 
 ### Possessão e epilepsia essencial (cap. 9)
 
-O caso Pedro: ataque epiléptico clássico identificado por Áulus como **possessão completa** — "transe mediúnico de baixo teor", reciprocidade no ódio entre dois desencarnados endividados desde o século passado. Pedro, médico libertino que outrora seduzira a esposa do irmão e o internara em hospício, traz o adversário acoplado cérebro-a-cérebro. Lição doutrinária: "**Penetramos forçosamente no inferno que criamos para os outros, a fim de experimentarmos, por nossa vez, o fogo com que afligimos o próximo. Ninguém ilude a justiça.**"
+O caso Pedro: ataque epiléptico clássico identificado por Áulus como **possessão completa** — "transe mediúnico de baixo teor", reciprocidade no ódio entre dois Espíritos, um encarnado e outro desencarnado, endividados desde o século XIX. Pedro, médico libertino que outrora seduzira a esposa do irmão e o internara em hospício, traz o adversário acoplado cérebro-a-cérebro. Lição doutrinária: "**Penetramos forçosamente no inferno que criamos para os outros, a fim de experimentarmos, por nossa vez, o fogo com que afligimos o próximo. Ninguém ilude a justiça.**"
 
 ### Sonambulismo torturado (cap. 10)
 
@@ -129,4 +129,4 @@ Síntese final. Áulus amplia o conceito a categoria existencial: "o lavrador é
 
 - XAVIER, Francisco Cândido (André Luiz). *Nos Domínios da Mediunidade*. Rio de Janeiro: FEB, 1955. 30 capítulos.
 - Edição: [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ndm/NdmPref.htm>
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ndm/NdmPref.html>

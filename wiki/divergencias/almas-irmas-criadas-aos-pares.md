@@ -28,13 +28,13 @@ Denis afirma a existência de almas criadas aos pares com destino conjugal perma
 
 Denis as descreve como "a forma mais completa, mais perfeita da vida e do sentimento" e usa esse conceito para reforçar seu argumento contra a mudança de sexo: a troca tornaria inviável a relação entre almas-irmãs.
 
-## Posição de Emmanuel (Há Dois Mil Anos…, 1939; O Consolador, 1940)
+## Posição de Emmanuel (Há Dois Mil Anos…, 1940; O Consolador, 1941)
 
-A formulação aparece pela primeira vez no romance [[wiki/obras/ha-dois-mil-anos]] (1939), em registro narrativo. No capítulo "Alvoradas do Reino do Senhor", Lívia chega ao Plano espiritual após o martírio no Circo Máximo e pede para retornar à Terra como espírito protetor de Públio. Uma entidade angélica fundamenta o pedido na doutrina do amor cosmogônico:
+A formulação aparece pela primeira vez no romance [[wiki/obras/ha-dois-mil-anos]] (1940), em registro narrativo. No capítulo "Alvoradas do Reino do Senhor", Lívia chega ao Plano espiritual após o martírio no Circo Máximo e pede para retornar à Terra como espírito protetor de Públio. Uma entidade angélica fundamenta o pedido na doutrina do amor cosmogônico:
 
 > "Sim — o amor é o laço de luz eterna que une todos os mundos e todos os seres da imensidade; sem ele, a própria Criação Infinita não teria razão de ser, porque Deus é a sua expressão suprema… As perspectivas deslumbrantes das Esferas felizes perderiam a divina beleza, se não guardássemos a esperança de participar, um dia, de suas ilimitadas venturas, junto dos nossos bem-amados, que se encontram na Terra ou noutros círculos de provação, do Universo…" (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "Alvoradas do Reino do Senhor")
 
-E Lívia se refere a Públio como *"a alma gêmea da minha, que a sabedoria de Deus, em seus profundos e doces mistérios, destinou ao meu modo de ser, desde a aurora dos tempos"* — ecoando exatamente a doutrina das "metades eternas" que Kardec havia rejeitado em LE q. 298–299.
+E Lívia se refere a Públio como *a "alma gêmea da minha, que a sabedoria de Deus, em seus profundos e doces mistérios, destinou ao meu modo de ser, desde a aurora dos tempos"* — ecoando exatamente a doutrina das "metades eternas" que Kardec havia rejeitado em LE q. 298–299.
 
 Um ano depois, Emmanuel formula a tese de modo doutrinário em [[wiki/obras/o-consolador]] (q. 378), na seção "União":
 
@@ -52,17 +52,17 @@ A motivação declarada por Emmanuel para preservar a ressalva é pastoral (comb
 
 ## Posição de Camille Flammarion (*Estela*, 1897)
 
-Convergência literária do nível 3 a partir de uma terceira voz. No romance filosófico-científico [[wiki/obras/estela|*Estela*]] (Paris: Ernest Flammarion, 1897), o casal protagonista — Rafael Dargilan e Estela d'Ossian — é apresentado como **par predestinado por afinidade adquirida em existência anterior**:
+Convergência literária, a partir de uma terceira voz (pesquisa psíquica, sem autoridade doutrinária). No romance filosófico-científico [[wiki/obras/estela|*Estela*]] (Paris: Ernest Flammarion, 1897), o casal protagonista — Rafael Dargilan e Estela d'Ossian — é apresentado como **par predestinado por afinidade adquirida em existência anterior**:
 
 > *"E assim também um mesmo sentimento intuitivo pareceu emergir em seus corações: o de já terem vivido, conservado certas idéias, certas preferências adquiridas em uma existência anterior, e de já se haverem conhecido. Uma afinidade misteriosa parecia uni-los por laços predestinados."* (Camille Flammarion, *Estela*, cap. XXVI)
 
 A obra encerra-se com Rafael e Estela morrendo juntos na geleira do Dachstein e reencarnando em Marte unidos *"em um par inseparável"*, com o "amor vitorioso da morte" como tema-síntese. A formulação de Flammarion difere de Denis e Emmanuel em um ponto: a predestinação é apresentada em registro **literário-poético**, sem ser sistematizada doutrinariamente como em *O Problema do Ser e do Destino* (Denis) ou em *O Consolador* q. 378 (Emmanuel). Não há ressalva ou retratação como na Casa de Ismael — Flammarion publica em romance, não em tratado, e a ficção dispensa o crivo plural característico da metodologia kardecista (ver [[wiki/obras/estela#gênero-romance-ensaio|callout sobre o gênero]]).
 
-A convergência de três vozes de nível 3 (Denis 1899, Flammarion 1897, Emmanuel/Chico 1939–1940) em torno da mesma tese contrária a LE q. 298 indica menos uma reflexão coordenada que **a força do topos literário das "almas gêmeas"** no período tardo-romântico e pós-romântico — exatamente o que Kardec enfrentou ao reduzir a teoria das metades eternas a *"uma simples figura, representativa da união de dois Espíritos simpáticos"*, expressão que *"se não deve tomar ao pé da letra"* (LE q. 303, comentário).
+A convergência de três vozes complementares (Flammarion 1897, Denis 1908, Emmanuel/Chico 1940–1941) em torno da mesma tese contrária a LE q. 298 indica menos uma reflexão coordenada que **a força do topos literário das "almas gêmeas"** no período tardo-romântico e pós-romântico — exatamente o que Kardec enfrentou ao reduzir a teoria das metades eternas a *"uma simples figura, representativa da união de dois Espíritos simpáticos"*, expressão que *"se não deve tomar ao pé da letra"* (LE q. 303, comentário).
 
 ## Análise
 
-**Divergência real, com tratamento exemplar em Emmanuel.** Denis e Emmanuel afirmam, em formulações próximas, o que Kardec nega. Na q. 298, Kardec recusa a noção de "união particular e fatal"; ambos a abraçam (Denis sob "almas-irmãs criadas aos pares", Emmanuel sob "alma gêmea como divino complemento da personalidade", já presente em registro narrativo em *Há Dois Mil Anos…*). Na q. 299, Kardec rejeita a expressão "metade" como inexata; Denis romantiza a ideia de pares inseparáveis e Emmanuel a recupera com mesma estrutura, primeiro em romance (1939) e depois em tratado doutrinário (1940).
+**Divergência real, com tratamento exemplar em Emmanuel.** Denis e Emmanuel afirmam, em formulações próximas, o que Kardec nega. Na q. 298, Kardec recusa a noção de "união particular e fatal"; ambos a abraçam (Denis sob almas-irmãs criadas aos pares, Emmanuel sob "alma gêmea da sua, como divino complemento da" personalidade, já presente em registro narrativo em *Há Dois Mil Anos…*). Na q. 299, Kardec rejeita a expressão "metade" como inexata; Denis romantiza a ideia de pares inseparáveis e Emmanuel a recupera com mesma estrutura, primeiro em romance (1940) e depois em tratado doutrinário (1941).
 
 A posição de Kardec fundamenta-se na individualidade plena de cada Espírito e na universalidade da simpatia: a perfeição aproxima todos os Espíritos, não apenas pares eleitos. Denis, ao sistematizar a noção de pares predestinados, introduz um elemento de fatalidade que Kardec expressamente combate.
 
@@ -84,6 +84,6 @@ O caso de *O Consolador* é doutrinariamente instrutivo por dois motivos:
 
 - Kardec, Allan. *O Livro dos Espíritos*, q. 298–303 — "Relações de simpatia e de antipatia entre os Espíritos. Metades eternas." Trad. Guillon Ribeiro. FEB.
 - Denis, Léon. *O Problema do Ser e do Destino*, cap. 13 — "As Vidas Sucessivas. A Reencarnação e suas Leis". Trad. Homero Dias de Carvalho. CELD, 2011.
-- Xavier, Francisco Cândido (Emmanuel). *O Consolador*, q. 378 e Nota final. Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]].
-- Xavier, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…*, cap. "Alvoradas do Reino do Senhor". Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- Flammarion, Camille. *Estela* (*[[wiki/obras/estela|Stella]]*, Paris: Ernest Flammarion, 1897), cap. XXVI. Trad. Almerindo Martins de Castro. FEB. Edição: [[raw/autores/camille-flammarion/estela/estela]].
+- Xavier, Francisco Cândido (Emmanuel). *O Consolador*, q. 378 e Nota final. Rio de Janeiro: FEB, 1941. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]].
+- Xavier, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…*, cap. "Alvoradas do Reino do Senhor". Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- Flammarion, Camille. *Estela* (*[[wiki/obras/estela|Stella]]*, Paris: Ernest Flammarion, 1897), cap. XXVI. Tradução brasileira. FEB. Edição: [[raw/autores/camille-flammarion/estela/estela]].

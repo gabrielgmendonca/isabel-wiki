@@ -20,7 +20,7 @@ Deus não condena a riqueza em si, mas o abuso e o apego. Ela "constitui uma pro
 
 ### "Não se pode servir a Deus e a Mamon"
 
-A máxima de Jesus dá título ao capítulo: "Não podeis servir simultaneamente a Deus e a Mamon" (ESE, cap. XVI, item 1; S. Lucas, 16:13). Fazer do amor ao ouro o senhor da vida escraviza o Espírito — Kardec adverte os que "venderiam a alma para possuir tesouros", presos aos "gozos das paixões" que os dominam (ESE, cap. XVI, item 11). A verdadeira riqueza é outra: "O homem só possui em plena propriedade aquilo que lhe é dado levar deste mundo" — ou seja, "as qualidades morais", únicas que a alma leva consigo (ESE, cap. XVI, item 9).
+A máxima de Jesus dá título ao capítulo: "Não podeis servir simultaneamente a Deus e a Mamon" (ESE, cap. XVI, item 1; S. Lucas, 16:13). Fazer do amor ao ouro o senhor da vida escraviza o Espírito — um Espírito adverte os que venderiam a alma para possuir tesouros, presos aos "gozos das paixões" que os dominam (ESE, cap. XVI, item 11). A verdadeira riqueza é outra: "O homem só possui em plena propriedade aquilo que lhe é dado levar deste mundo" — ou seja, "as qualidades morais", únicas que a alma leva consigo (ESE, cap. XVI, item 9).
 
 ### Parábola do mau rico
 
@@ -36,7 +36,7 @@ O melhor emprego da riqueza está na caridade: "Na caridade está, para as rique
 
 ### O que o LE ensina
 
-Deus concede a uns a riqueza e o poder, a outros a miséria, "para experimentá-los de modos diferentes" — provas que, ademais, "foram escolhidas pelos próprios Espíritos" (LE, q. 814). O uso dos bens da Terra deve servir às necessidades da vida e ao bem do próximo (LE, q. 711). A desigualdade das condições sociais não é lei da natureza: "é obra do homem e não de Deus" (LE, q. 806). Já a desigualdade na posse das riquezas Kardec atribui à diferença de aptidões — os homens não são "igualmente inteligentes, ativos e laboriosos para adquirir, nem sóbrios e previdentes para conservar" (ESE, cap. XVI, item 8).
+Deus concede a uns a riqueza e o poder, a outros a miséria, "para experimentá-los de modos diferentes" — provas que, ademais, "foram escolhidas pelos próprios Espíritos" (LE, q. 814). O uso dos bens da Terra é direito de todos os homens, consequente da necessidade de viver (LE, q. 711); bom é o uso de que resulta um bem para outrem (ESE, cap. XVI, item 13). A desigualdade das condições sociais não é lei da natureza: "é obra do homem e não de Deus" (LE, q. 806). Já a desigualdade na posse das riquezas Kardec atribui à diferença de aptidões — os homens não são "igualmente inteligentes, ativos e laboriosos para adquirir, nem sóbrios e previdentes para conservar" (ESE, cap. XVI, item 8).
 
 ## Desdobramentos
 

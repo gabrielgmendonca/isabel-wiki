@@ -10,9 +10,9 @@ status: ativo
 
 ## Definição
 
-**Autocura** é a técnica em quatro passos que [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] sistematiza no capítulo IX de [[wiki/obras/plenitude|Plenitude]] (1990) para o paciente trabalhar, ao lado da terapia médica e desobsessiva, a recuperação da saúde a partir do próprio Espírito. Parte da tese central da obra: o sofrimento é "doença da alma" desencadeada pelo mau uso do livre-arbítrio, e portanto a cura real exige reformulação interior — não basta tratar sintomas. A formulação espírita já está em germe em Kardec, que afirma a encarnação como meio de expiação e progresso (LE, q. 132) e propõe ao aflito a transformação interior como única saída efetiva da prova (ESE, cap. V, item 18).
+**Autocura** é a técnica em quatro passos que [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] sistematiza no capítulo IX de [[wiki/obras/plenitude|Plenitude]] (1991) para o paciente trabalhar, ao lado da terapia médica e desobsessiva, a recuperação da saúde a partir do próprio Espírito. Parte da tese central da obra: o sofrimento é "doença da alma" desencadeada pelo mau uso do livre-arbítrio, e portanto a cura real exige reformulação interior — não basta tratar sintomas. A formulação espírita já está em germe em Kardec, que afirma a encarnação como meio de expiação e progresso (LE, q. 132) e no ESE, em que Lacordaire (Espírito) adverte que "somente as provas bem suportadas" conduzem ao reino de Deus (ESE, cap. V, item 18).
 
-A técnica não substitui a medicina nem a desobsessão; **complementa-as**, atuando do Espírito para o corpo. O capítulo abre referindo Jesus aos enfermos: *"se quiseres, já que queres, levanta-te e anda, vê, sê limpo"* — a vontade lúcida do paciente é a faísca inicial.
+A técnica não substitui a medicina nem a desobsessão; **complementa-as**, atuando do Espírito para o corpo. O capítulo abre referindo Jesus aos enfermos: *"se quiseres, já que queres [...] levanta-te e anda, vê, sê limpo"* — a vontade lúcida do paciente é a faísca inicial.
 
 ## Os quatro passos
 
@@ -31,7 +31,7 @@ A enfermidade resulta de desarmonia vibratória; a regularização parte da ener
 
 ### 3. Cuidar do descanso, dieta, higiene e ordem nas atividades
 
-Repouso físico associado a *repouso mental* (mente em ação positiva, não em ociosidade). Leituras edificantes, alimentação balanceada (evitar excessos calóricos e digestão demorada — *"alimentação para a vida, não vida para a alimentação"*), higiene física e mental, e programação de metas. O leito de enfermidade torna-se "lugar para acuradas meditações".
+Repouso físico associado a *repouso mental* (mente em ação positiva, não em ociosidade). Leituras edificantes, alimentação balanceada (evitar excessos calóricos e digestão demorada — alimentação para a vida, não vida para a alimentação), higiene física e mental, e programação de metas. O leito de enfermidade torna-se "lugar para acuradas meditações".
 
 ### 4. Canalizar pensamentos e emoções para amor, compaixão, justiça, equanimidade e paz
 
@@ -64,4 +64,4 @@ A técnica também ecoa a fórmula paulina retomada no cap. VIII: o crente que s
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *[[wiki/obras/plenitude|Plenitude]]*, cap. IX. Salvador: LEAL, 1991. 17ª ed.
 - Kardec, Allan. *O Livro dos Médiuns*, cap. XXIII, itens 249, 252, 254. Trad. Guillon Ribeiro. FEB.
-- Bíblia. Mateus 9:5-7 (*"levanta-te e anda"*); Gálatas 2:20 (*"já não sou eu quem vive, mas Cristo vive em mim"*).
+- Bíblia. Mateus 9:5-7 (*"levanta-te e anda"*); Gálatas 2:20 (*"vivo, não mais eu, mas Cristo vive em mim"*).

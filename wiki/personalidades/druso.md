@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Espírito Instrutor, diretor da **Mansão Paz** — instituição assistencial fundada há mais de três séculos no Umbral, sob jurisdição de Nosso Lar — apresentado em *Ação e Reação* (André Luiz / Chico Xavier, FEB, 1957). Em sua última encarnação, foi homem rico que envenenou a segunda esposa, Aída, sob influência do filho do primeiro casamento ([[wiki/personalidades/silas]]). Há mais de cinquenta anos serve na Mansão, primeiro como enfermo, depois como padioleiro, magnetizador e finalmente diretor — em preparação ao reencontro reparador com Aída e ao retorno conjunto à carne.
+Espírito Instrutor, diretor da **Mansão Paz** — instituição assistencial fundada há mais de três séculos no Umbral, sob jurisdição de Nosso Lar — apresentado em *Ação e Reação* (André Luiz / Chico Xavier, FEB, 1957). Em sua última encarnação, foi homem rico que envenenou a segunda esposa, Aída, depois do flagrante armado pelo filho do primeiro casamento ([[wiki/personalidades/silas]]). Há mais de cinquenta anos serve na Mansão, primeiro como enfermo, depois como padioleiro, magnetizador e finalmente diretor — em preparação ao reencontro reparador com Aída e ao retorno conjunto à carne.
 
 ## Papel
 
@@ -21,7 +21,7 @@ Orientador da narrativa em todos os 20 capítulos de *Ação e Reação*. Conduz
 - **Visão de longo curso** — articula casuística individual com economia coletiva (regime de sanções, resgates coletivos).
 - **Humildade pedagógica** — apresenta-se como "companheiro à espera da volta", não como mestre acima dos discípulos: "Não me creiam separado de vocês por virtudes que não possuo" (cap. 2).
 
-A obra fecha com a **revelação tríplice** (cap. 20): Druso é pai pretérito de Silas; Aída é a esposa que envenenou; e os três séculos da Mansão prepararam justamente esse reencontro. Druso renunciará à direção da casa para reencarnar primeiro, abrindo o ciclo reparador.
+A obra fecha com a **revelação tríplice** (cap. 20): Druso é pai pretérito de Silas; Aída é a esposa que envenenou; e os mais de cinquenta anos de serviço de Druso na Mansão prepararam esse reencontro. Druso renunciará à direção da casa para reencarnar primeiro, abrindo o ciclo reparador.
 
 ## Obras associadas
 
@@ -33,7 +33,7 @@ A obra fecha com a **revelação tríplice** (cap. 20): Druso é pai pretérito 
 
 > "Morte física não é o mesmo que emancipação espiritual." (cap. 18)
 
-> "Quanto mais Céu interior na alma, através da sublimação da vida, mais ampla incursão da alma nos Céus exteriores… Ninguém se eleva a pleno Céu, sem plena quitação com a Terra." (cap. 18)
+> "Quanto mais Céu interior na alma, através da sublimação da vida, mais ampla incursão da alma nos Céus exteriores" — e, antes, "Ninguém se eleva a pleno Céu, sem plena quitação com a Terra." (cap. 18)
 
 > "Obrigado, Senhor!… Os penitentes como eu encontram igualmente o seu dia de graças!… Agora que me devolves ao coração criminoso a companheira que envenenei no mundo, dá-me forças para que eu possa erguê-la do abismo de sofrimento a que se precipitou por minha culpa!" (cap. 20)
 

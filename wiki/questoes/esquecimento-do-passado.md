@@ -45,9 +45,9 @@ O esquecimento é amplo, mas **nunca absoluto**. Kardec enumera, ao longo do cap
 |------------|---------|-------------------|
 | **Intuição** | Reminiscência velada das resoluções tomadas na erraticidade | "Tendes essa intuição no pensamento, no desejo criminoso que frequentemente vos assalta e a que instintivamente resistis" (q. 393) |
 | **Voz da consciência** | Lembrança operativa das faltas anteriores | "Essa voz, que é a lembrança do passado, vos adverte para não recairdes nas faltas de que já vos fizestes culpados" (q. 393) |
-| **Tendências instintivas** | Caráter herdado das encarnações pretéritas | "São os pendores instintivos uma reminiscência do seu passado" (q. 398) |
+| **Tendências instintivas** | Caráter herdado das encarnações pretéritas | São "os pendores instintivos uma reminiscência do seu passado" (q. 398) |
 
-A Quarta Edição de OQE retoma o ponto de modo direto: a consciência é "uma recordação intuitiva do progresso feito nas precedentes existências e das resoluções tomadas pelo Espírito antes de encarnar, resoluções que ele, muitas vezes, esquece como homem" (OQE, cap. III, q. 127).
+OQE retoma o ponto de modo direto: a consciência é "uma recordação intuitiva do progresso feito nas precedentes existências e das resoluções tomadas pelo Espírito antes de encarnar, resoluções que ele, muitas vezes, esquece como homem" (OQE, cap. III, q. 127).
 
 A consequência prática é clara: o homem não tem acesso aos atos pretéritos, mas tem acesso ao seu **caráter** — e o caráter denuncia o passado. "Basta estudar-se a si mesmo, e poderá julgar do que foi, não pelo que é, mas pelas suas tendências" (LE, q. 399, comentário).
 
@@ -83,7 +83,7 @@ O esquecimento não cancelou a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeit
 
 ### [[wiki/personalidades/empregado-domestico|Empregado doméstico]] — o esquecimento como condição da prova
 
-Jovem servo que escolhera renascer em condição servil para expiar a vaidade da educação recebida em vida anterior. Seu patrão atual, o Sr. de G..., fora antes o protetor que o acolhera. Se a lembrança fosse clara, "o Sr. de G... ficaria constrangido e a prova de ambos seria comprometida". O servo declarou:
+Jovem servo que escolhera renascer em condição servil para expiar a vaidade da educação recebida em vida anterior. Seu patrão atual, o Sr. de G..., fora antes o protetor que o acolhera. Se a lembrança fosse clara, o Sr. de G... ficaria constrangido e a prova de ambos seria comprometida. O servo declarou:
 
 > "Tive mais mérito ao lutar assim do que se me tivesse lembrado claramente do passado." (C&I, 2ª parte, cap. VIII, "História de um empregado doméstico")
 
@@ -93,7 +93,7 @@ O esquecimento aqui não é privação — é o **espaço operacional** em que a
 
 A leitura de Kardec é sintetizada por Léon Denis em [[wiki/obras/o-problema-do-ser-e-do-destino|*O Problema do Ser, do Destino e da Dor*]] em fórmula útil para o estudante:
 
-> "Em princípio, o esquecimento das existências anteriores é uma das consequências da reencarnação. Todavia, este esquecimento não é absoluto. Em muitas pessoas, o passado se acha sob a forma de impressões, senão de lembranças precisas. Às vezes, estas impressões influenciam nossos atos." (Léon Denis, *O Problema do Ser, do Destino e da Dor*)
+Em princípio, o esquecimento das existências anteriores é uma das consequências da reencarnação. Todavia, este esquecimento não é absoluto. Em muitas pessoas, o passado se acha sob a forma de impressões, senão de lembranças precisas. Às vezes, estas impressões influenciam nossos atos. (Léon Denis, *O Problema do Ser, do Destino e da Dor*)
 
 E em [[wiki/obras/depois-da-morte|*Depois da Morte*]]:
 
@@ -107,7 +107,7 @@ A leitura é coerente com Kardec: o esquecimento é parcial, dosado, e operacion
 
 A fórmula de Léon Denis — *"o passado se acha sob a forma de impressões, senão de lembranças precisas"* — recebe **ilustração narrativa exata** no caso Segismundo–Adelino–Raquel, capítulo central de [[wiki/obras/missionarios-da-luz|*Missionários da Luz*]] (1945). Adelino havia sido assassinado por Segismundo em encarnação anterior; agora o ex-adversário se prepara para reencarnar como filho do casal, em obra de resgate. Antes de qualquer aproximação espiritual à futura mãe, o orientador **[[wiki/personalidades/alexandre|Alexandre]]** precisa preparar Adelino — e o estado interior do encarnado revela o que a memória **não** apagou:
 
-> "Tenho tido receio de mim mesmo. Tão logo me acomodo num leito, sinto instintivamente que uma sombra se aproxima de mim. Adormeço sob incrível ansiedade e o pesadelo começa sem que eu saiba explicar conscientemente alguma coisa. [...] Vejo que um homem se aproxima de mim, estendendo as mãos a maneira de um mendigo vulgar a implorar socorro. Mas ao lhe fixar a fisionomia, inexplicável terror invade meu espírito. Tenho a impressão de que ele deseja assassinar-me pelas costas. [...] Fujo, sempre num misto de ódio e repugnância." (Adelino, em *Missionários da Luz*, cap. 13)
+> "Tenho tido receio de mim mesmo! Tão logo me acomodo no leito, sinto instintivamente que uma sombra se aproxima de mim. Adormeço sob incrível ansiedade e o pesadelo começa, sem que eu saiba explicar conscientemente coisa alguma. [...] vejo que um homem se aproxima de mim, estendendo as mãos, à maneira dum mendigo vulgar a implorar socorro, mas, ao lhe fixar a fisionomia, inexplicável terror invade-me o espírito… Tenho a impressão de que ele deseja assassinar-me pelas costas… [...] fujo sempre, num misto de ódio e repugnância!" (Adelino, em *Missionários da Luz*, cap. 13)
 
 Adelino não tem qualquer **enredo** disponível — não sabe quem é o homem do sonho, não sabe que foi assassinado, não sabe que Segismundo está a poucos metros, prestes a tornar-se seu filho. Mas toda a **impressão** está ativa: o pavor, a desconfiança das costas, a oscilação entre socorro instintivo e repulsa. [[wiki/personalidades/haroldo-dutra-dias|Haroldo Dutra Dias]] formula o princípio em palestra:
 
@@ -148,7 +148,7 @@ A frase que sintetiza o capítulo está no comentário final de Kardec à q. 399
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, Cap. VII — "Esquecimento do passado", q. 392–399. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, Cap. VIII — "Expiações terrestres": "Sr. Letil"; "História de um empregado doméstico". Trad. Manuel Justiniano Quintão. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, Cap. VIII — "Expiações terrestres": "Sr. Letil"; "História de um empregado doméstico". Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Que é o Espiritismo?*. Cap. III, q. 126–127 (esquecimento do passado e origem da consciência). Trad. FEB. Edição: [[raw/kardec/complementares/o-que-e-o-espiritismo]].
 - DENIS, Léon. *O Problema do Ser, do Destino e da Dor* (1903). Cap. sobre lembrança das vidas anteriores. Trad. FEB. Cf. [[wiki/obras/o-problema-do-ser-e-do-destino]].
 - DENIS, Léon. *Depois da Morte* (1891). Trad. João Lourenço de Souza. FEB. Edição: [[raw/autores/leon-denis/depois-da-morte/depois-da-morte]].

@@ -26,7 +26,7 @@ Os três comentários articulam-se a três blocos diferentes do LE, o que dá ao
 | 2 | Dureza social | q. 762 (Cap. VI) | [[wiki/conceitos/leis-morais/lei-de-destruicao]] |
 | 3 | Paixão como raiz | q. 908 (Cap. XII) | [[wiki/conceitos/perfeicao-moral]] |
 
-A leitura de Hammed pressupõe a tese central de Kardec sobre as paixões: elas "são alavancas que decuplicam as forças do homem e o auxiliam na execução dos desígnios da Providência" — só se tornam mal "quando, em vez de as dirigir, deixa que elas o dirijam" (LE, q. 908, comentário). O que Hammed acrescenta é o diagnóstico psicológico do **mecanismo** pelo qual a paixão escapa ao governo: o excesso, a compensação, a imobilização mental.
+A leitura de Hammed pressupõe a tese central de Kardec sobre as paixões: elas "são alavancas que decuplicam as forças do homem e o auxiliam na execução dos desígnios da Providência" — só se tornam mal quando, "em vez de as dirigir, deixa que elas o dirijam" (LE, q. 908, comentário). O que Hammed acrescenta é o diagnóstico psicológico do **mecanismo** pelo qual a paixão escapa ao governo: o excesso, a compensação, a imobilização mental.
 
 ---
 
@@ -36,33 +36,33 @@ A leitura de Hammed pressupõe a tese central de Kardec sobre as paixões: elas 
 
 > "Traçou a Natureza limites aos gozos? — Traçou, para vos indicar o limite do necessário. Mas, pelos vossos excessos, chegais à saciedade e vos punis a vós mesmos." (LE, q. 713)
 
-Kardec situa a questão na **lei de conservação**: a Natureza fixa o necessário; o homem que excede esse limite "se pune a si mesmo" pela saciedade. Hammed lê esse "punir-se a si mesmo" como dinâmica psíquica concreta, não como castigo divino externo:
+Kardec situa a questão na **lei de conservação**: a Natureza fixa o necessário; o homem que excede esse limite se pune a si mesmo pela saciedade. Hammed lê esse "punir-se a si mesmo" como dinâmica psíquica concreta, não como castigo divino externo:
 
 > "O excesso de rigidez e severidade faz com que criemos um padrão mental que influenciará os outros para que nos tratem da mesma forma como os tratamos." (Hammed/Francisco do Espírito Santo Neto, *As Dores da Alma*, "Rigidez", 1º comentário)
 
 A teimosia é tipificada como "apego obstinado às próprias idéias e gostos, nunca admitindo insuficiências e erros". O rígido se apresenta como instrutor permanente — "criaturas que estão sempre com a razão, que acreditam que nasceram para ensinar ou salvar todo mundo" — e reduz todo relacionamento ao par instrutor-aprendiz, mentor-pupilo. O preço é o desrespeito à individualidade do outro, "por não darem o devido espaço para as diferenças pessoais que existem nos amigos e familiares".
 
-A consequência psíquica do excesso é descrita em três tempos pelo próprio Hammed: o padrão mental atrai do ambiente o mesmo tratamento severo recebido; o sujeito instala em si próprio a austeridade com que tratou os outros; e o arrependimento, "associando-se à culpa", produz a "necessidade de expiação" em que "o indivíduo se compraz com o próprio sofrimento". A formulação ecoa a noção de Kardec de que a expiação é processo da consciência, não punição externa imposta (cf. [[wiki/aprofundamentos/expiacao-e-arrependimento]]).
+A consequência psíquica do excesso é descrita em três tempos pelo próprio Hammed: o padrão mental atrai do ambiente o mesmo tratamento severo recebido; o sujeito instala em si próprio a austeridade com que tratou os outros; e o arrependimento, associando-se à culpa, produz a "necessidade de expiação" em que "o indivíduo se compraz com o próprio sofrimento". A formulação ecoa a noção de Kardec de que a expiação é processo da consciência, não punição externa imposta (cf. [[wiki/aprofundamentos/expiacao-e-arrependimento]]).
 
 ### Eixo 2 — Rigidez institucional e pena de morte (LE q. 762)
 
-> A pena de morte, que pode vir a ser banida das sociedades civilizadas, não terá sido de necessidade em épocas menos adiantadas? — Necessidade não é o termo. O homem julga necessária uma coisa, sempre que não descobre outra melhor. À proporção que se instrui, vai compreendendo melhormente o que é justo e o que é injusto e repudia os excessos cometidos, nos tempos de ignorância, em nome da justiça. (LE, q. 762)
+> Se a pena de morte pode ser banida das sociedades civilizadas, não terá sido de necessidade em épocas menos adiantadas? "Necessidade não é o termo. O homem julga necessária uma coisa sempre que não descobre nada melhor. À proporção que se esclarece, vai compreendendo melhor o que é justo e o que é injusto e repudia os excessos cometidos, nos tempos de ignorância, em nome da justiça." (LE, q. 762)
 
 O segundo comentário desloca a análise do plano individual para o coletivo. Hammed enuncia a tese sem rodeios: "A pena de morte é uma rigidez dos costumes humanos". A rigidez moral institucional pretende resolver a falta matando o corpo, "com o esquecimento, porém, de que somente transfere a problemática para outras faixas da vida e cria revolta e desarmonia no ser em correção".
 
 Três movimentos kardecistas convergem aqui:
 
-**1. Erros como contingência evolutiva.** "Os erros são quase que inevitáveis para quem quer avançar e crescer. São acidentes de percurso, contingências do processo evolutivo que todos estamos destinados a vivenciar" (Hammed, *As Dores da Alma*, "Rigidez", 2º comentário). Quem age erroneamente "é porque não sabe como fazer melhor" — formulação compatível com LE q. 631 (distinguir bem e mal) e q. 636 (relatividade do bem e do mal segundo o estágio evolutivo).
+**1. Erros como contingência evolutiva.** "Os erros são quase que inevitáveis para quem quer avançar e crescer. São acidentes de percurso, contingências do processo evolutivo que todos estamos destinados a vivenciar" (Hammed, *As Dores da Alma*, "Rigidez", 2º comentário). Quem age erroneamente "é porque não sabemos como fazer melhor" — formulação compatível com LE q. 631 (distinguir bem e mal) e q. 636 (o bem e o mal são absolutos; varia o grau de responsabilidade).
 
 **2. Só o amor renova.** "A dor apenas terá função dentro dos imperativos da vida, enquanto os homens não aceitarem que somente o amor muda e renova as criaturas." Castigar por castigar não transforma; só o amor "é capaz de sublimar e educar as almas". Convergência direta com ESE cap. XV — "Fora da caridade não há salvação" — e com [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]].
 
-**3. A Providência não condena.** "Deus não condena ou castiga ninguém, mas o oposto: instituiu leis harmoniosas e justas que nos conduzirão fatalmente à felicidade plena, apesar de nossas faltas e desacertos." Se a fonte teológica não condena, a austeridade humana que condena se revela desproporcional à sua própria base — argumento ecoado por LE q. 1006 ("Deus não criou seres tendo por destino permanecerem votados perpetuamente ao mal") e por C&I 1ª parte, cap. VII (relatividade do bem e do mal).
+**3. A Providência não condena.** "Deus não condena ou castiga ninguém, mas o oposto: instituiu leis harmoniosas e justas que nos conduzirão fatalmente à felicidade plena, apesar de nossas faltas e desacertos." Se a fonte teológica não condena, a austeridade humana que condena se revela desproporcional à sua própria base — argumento ecoado por LE q. 1006 ("Deus não criou seres tendo por destino permanecerem votados perpetuamente ao mal") e por C&I 1ª parte, cap. VII (as penas futuras, proporcionais e temporárias).
 
 A rigidez institucional aparece, portanto, como **medida da ignorância coletiva** — o costume que perdura sempre que não se descobre outra melhor (LE, q. 762) — e não como virtude social.
 
 ### Eixo 3 — Paixão como inflexibilidade (LE q. 908)
 
-> "Como se poderá determinar o limite onde as paixões deixam de ser boas para se tornarem más? — As paixões são como um corcel, que só tem utilidade quando governado e que se torna perigoso desde que passe a governar. Uma paixão se torna perigosa a partir do momento em que deixais de poder governá-la e que dá em resultado um prejuízo qualquer para vós mesmos, ou para outrem." (LE, q. 908)
+> "Como se poderá determinar o limite onde as paixões deixam de ser boas para se tornarem más? — As paixões são como um corcel, que só tem utilidade quando governado, e que se torna perigoso quando passa a governar. Uma paixão se torna perigosa a partir do momento em que deixais de poder governá-la, e que dá em resultado um prejuízo qualquer para vós mesmos ou para outrem." (LE, q. 908)
 
 O terceiro comentário converge para a formulação mais kardecista do tema. Hammed glosa: "a predileção pelas nossas convicções é racional, mas o exagero é inflexibilidade, obstinação, ou seja, paixão". A flexibilidade, aqui, não é relativismo:
 
@@ -72,7 +72,7 @@ A imagem arquitetônica que Hammed propõe sintetiza o tema:
 
 > "A arquitetura de uma ponte prevê os movimentos oscilatórios, para que sua estrutura não sofra dano algum. As estruturas imobilizadas nunca são tão fortes como as flexíveis. Mentalidades rígidas não são consideradas desembaraçadas e rápidas, pois nunca estão prontas para mudar ou para receber novas informações."
 
-O fenômeno não se restringe ao plano físico: Espíritos desencarnados também "permanecem estacionados, compulsoriamente, a uma paixão doentia ligada a uma idéia única" — descrição que dialoga com a noção espírita de [[wiki/conceitos/obsessao]] e com os Espíritos endurecidos de C&I 2ª parte, cap. VII.
+O fenômeno não se restringe ao plano físico: Espíritos desencarnados também "permanecem estacionadas, compulsoriamente, a uma paixão doentia ligada a uma idéia única" — descrição que dialoga com a noção espírita de [[wiki/conceitos/obsessao]] e com os Espíritos endurecidos de C&I 2ª parte, cap. VII.
 
 ---
 
@@ -84,7 +84,7 @@ Três sintaxes kardecistas se cruzam no tema:
 
 - **Lei de conservação** (q. 713) — o excesso encontra na Natureza um limite que, transgredido, produz saciedade e autopunição.
 - **Lei de destruição** (q. 762) — a rigidez institucional é a forma que a ignorância coletiva assume enquanto não descobre algo melhor; a substituição é tarefa do progresso moral.
-- **Lei de justiça, amor e caridade** (q. 908, à luz de ESE cap. XV) — só o amor "muda e renova as criaturas"; a rigidez se desfaz pela substituição, não pela repressão.
+- **Perfeição moral (q. 908, à luz de ESE cap. XV)** — só o amor "muda e renova as criaturas"; a rigidez se desfaz pela substituição, não pela repressão.
 
 A saída prescrita não é o oposto simétrico (a frouxidão), mas a **predileção governada**: "predileção" é virtude (afeto, religião, lazer); seu exagero é vício (apego, fanatismo, ociosidade). O critério é o mesmo de Kardec em LE q. 908: a paixão é boa enquanto o homem a dirige; vira mal quando é dirigida por ela.
 
@@ -125,24 +125,24 @@ Jesus não aparece como contrapeso emocional à dureza farisaica, mas como **rec
 
 ### Convergências evangélicas — parábolas e bem-aventuranças
 
-Três parábolas comentadas por Kardec no ESE iluminam diretamente o padrão da rigidez. Funcionam como repertório vivo para a palestra (cf. [[wiki/sinteses/parabolas-de-jesus]]):
+Três parábolas iluminam diretamente o padrão da rigidez. Funcionam como repertório vivo para a palestra (cf. [[wiki/sinteses/parabolas-de-jesus]]):
 
-**[[wiki/conceitos/parabola-do-filho-prodigo|O irmão mais velho]]** (Lc 15:25–32; ESE cap. XI). O foco doutrinário de Kardec da parábola está na misericórdia do Pai — mas a figura do **irmão mais velho** é o retrato exato da rigidez de que Hammed fala: o que "nunca transgrediu mandamento algum", trabalhou sempre, fez tudo certo — e indigna-se com a festa pelo irmão restaurado. É o tipo do rígido na sua forma mais sutil: o "bem-comportado" que se acha credor da Providência. Convergência direta com o tema 2 de *As Dores da Alma* (orgulho como controle alheio) e com a austeridade institucional analisada em q. 762.
+**[[wiki/conceitos/parabola-do-filho-prodigo|O irmão mais velho]]** (Lc 15:25–32). Kardec evoca a parábola pelo lado do pai (Gênese, cap. XVII, item 66), sem tratar do irmão mais velho; o centro dela é a misericórdia do Pai, mas a figura do **irmão mais velho** é o retrato exato da rigidez de que Hammed fala: o que serve ao pai "sem nunca transgredir o teu mandamento" (Lc 15:29), trabalhou sempre, fez tudo certo — e indigna-se com a festa pelo irmão restaurado. É o tipo do rígido na sua forma mais sutil: o "bem-comportado" que se acha credor da Providência. Convergência direta com o tema 2 de *As Dores da Alma* (orgulho como controle alheio) e com a austeridade institucional analisada em q. 762.
 
-**[[wiki/conceitos/parabola-do-fariseu-e-do-publicano|O fariseu e o publicano]]** (Lc 18:9–14; ESE caps. VII e X). O fariseu reza "Senhor, dou-te graças porque não sou como os demais homens, roubadores, injustos, adúlteros, nem ainda como este publicano" — o orgulho rígido transformou a própria oração em sentença sobre o outro. Kardec vê aí o paradigma do orgulho espiritual; Hammed prolonga a leitura: a rigidez vira "censura moral furtiva" (cf. [[wiki/conceitos/orgulho]]).
+**[[wiki/conceitos/parabola-do-fariseu-e-do-publicano|O fariseu e o publicano]]** (Lc 18:9–14; ESE, cap. XXVII). O fariseu reza "Ó Deus, graças te dou porque não sou como os demais homens, roubadores, injustos e adúlteros; nem ainda como este publicano" — o orgulho rígido transformou a própria oração em sentença sobre o outro. Kardec vê aí o paradigma do orgulho espiritual; Hammed prolonga a leitura: a rigidez vira "censura moral furtiva" (cf. [[wiki/conceitos/orgulho]]).
 
-**[[wiki/conceitos/parabola-do-credor-incompassivo|O credor incompassivo]]** (Mt 18:23–35; ESE cap. XI). Perdoado uma dívida grande, o servo cobra com rigor a dívida pequena do conservo. Diagnóstico exato da **rigidez seletiva**: severidade com o erro alheio, indulgência com o próprio. Aplicação direta de LE q. 762 no plano íntimo.
+**[[wiki/conceitos/parabola-do-credor-incompassivo|O credor incompassivo]]** (Mt 18:23–35; ESE cap. XI). Perdoado uma dívida grande, o servo cobra com rigor a dívida pequena do conservo. Diagnóstico exato da **rigidez seletiva**: severidade com o erro alheio, indulgência com o próprio. É o contrário da regra de Jesus lembrada em LE q. 764: seremos perdoados como houvermos perdoado.
 
 Duas bem-aventuranças funcionam como antídoto explícito (cf. [[wiki/conceitos/bem-aventurancas]]):
 
-- **[[wiki/conceitos/bem-aventuranca-dos-brandos|Bem-aventurados os brandos]]** (Mt 5:5; ESE cap. IX) — recusa da violência em ato, palavra e pensamento. A brandura não é fraqueza; é a flexibilidade de Kardec de LE q. 908 traduzida em virtude evangélica.
+- **[[wiki/conceitos/bem-aventuranca-dos-brandos|Bem-aventurados os brandos]]** (Mt 5:5; ESE cap. IX) — recusa da violência em ato, palavra e pensamento. A brandura não é fraqueza: supõe o governo de si que LE q. 908 pede diante das paixões.
 - **[[wiki/conceitos/bem-aventuranca-dos-misericordiosos|Bem-aventurados os misericordiosos]]** (Mt 5:7; ESE cap. X) — "porque alcançarão misericórdia" enuncia em forma evangélica a mesma reciprocidade que Hammed diagnostica no eixo 1: o padrão de severidade que projetamos sobre os outros volta sobre nós.
 
 ### Paulo de Tarso — legalismo, liberdade e a conversão como caso-limite
 
 A leitura paulina da rigidez religiosa é, talvez, a mais aguda do Novo Testamento (cf. [[wiki/personalidades/paulo-de-tarso]]).
 
-**"A letra mata, mas o espírito vivifica"** (2 Co 3:6) é o veredito apostólico contra o legalismo — princípio que Kardec eleva a chave hermenêutica do próprio ESE (Introdução, item I). A rigidez religiosa, para Paulo, não é mero excesso de zelo: é o ministério "da letra" que produz morte, distinto do ministério "do espírito" que vivifica. Aplicação direta da q. 762 ao plano espiritual: a austeridade que se julga fiel à Lei pode ser, ela mesma, a forma que a ignorância coletiva assume diante da Providência.
+**"A letra mata, mas o espírito vivifica"** (2 Co 3:6) é o veredito apostólico contra o legalismo — princípio que Kardec evoca ao interpretar o "Não julgueis" (ESE, cap. X, item 13). A rigidez religiosa, para Paulo, não é mero excesso de zelo: é o ministério "da letra" que produz morte, distinto do ministério "do espírito" que vivifica. Aplicação direta da q. 762 ao plano espiritual: a austeridade que se julga fiel à Lei pode ser, ela mesma, a forma que a ignorância coletiva assume diante da Providência.
 
 **"Estai, pois, firmes na liberdade com que Cristo nos libertou"** (Gl 5:1) e **"a fé que opera pelo amor"** (Gl 5:6) deslocam a religião do cumprimento exterior para o ato vivo — exatamente a substituição (não repressão) que Hammed propõe no fechamento do tema 14. O fruto do Espírito de Gl 5:22–23 — "longanimidade, benignidade, bondade, fé, mansidão, temperança" — é o catálogo das virtudes opostas à rigidez.
 
@@ -168,11 +168,11 @@ Caso de pena de morte com desfecho oposto, em **[[wiki/personalidades/jacques-la
 
 A série de André Luiz acrescenta o **diagnóstico fenomenológico** da rigidez cristalizada (cf. [[wiki/personalidades/andre-luiz]]):
 
-- Em *No Mundo Maior* (1947), nas cavernas de sofrimento, André Luiz reencontra o **avô paterno Cláudio** — avarento preso à ilusão de "punhados de lama-ouro". Ilustração concreta da "estrutura imobilizada" que Hammed contrapõe à arquitetura flexível: o Espírito permanece "estacionado, compulsoriamente, a uma paixão doentia ligada a uma idéia única". O resgate não vem por confronto, mas pelo concurso da irmã reencarnada Ismênia — substituição do laço, não eliminação dele. Ver [[wiki/obras/no-mundo-maior]].
-- Em *Libertação* (1949), o caso de **Gregório** — diretor da colônia purgatorial — exemplifica a obstinação prolongada por séculos e a redenção pelo amor de Matilde no clímax. Concordância com o argumento de Hammed: "só o amor muda e renova as criaturas". Ver [[wiki/obras/libertacao]].
+- Em *No Mundo Maior* (1947), nas cavernas de sofrimento, André Luiz reencontra o **avô paterno Cláudio** — avarento que toma por ouro "os punhados de lodo". Ilustração concreta da "estrutura imobilizada" que Hammed contrapõe à arquitetura flexível: o Espírito permanece estacionado, "compulsoriamente, a uma paixão doentia ligada a uma idéia única". O resgate não vem por confronto, mas pelo concurso da irmã reencarnada Ismênia — substituição do laço, não eliminação dele. Ver [[wiki/obras/no-mundo-maior]].
+- Em *Libertação* (1949), o caso de **Gregório** — diretor da colônia purgatorial — exemplifica a obstinação prolongada por séculos e a redenção pelo amor de Matilde no clímax. Concordância com o argumento de Hammed: só "o amor muda e renova as criaturas". Ver [[wiki/obras/libertacao]].
 - Em *Ação e Reação* (1957), Druso e Silas estabelecem a **tipologia tríplice da dor** (evolução / expiação / auxílio) — quadro doutrinário que ajuda a discernir, na pastoral espírita, qual o tipo de dor que a rigidez de cada caso está a produzir. Ver [[wiki/obras/acao-e-reacao]].
 
-A convergência é doutrinária, não acidental: o que LE q. 908 enuncia ("a paixão se torna perigosa quando passa a governar"), C&I 2ª parte demonstra empiricamente, *As Dores da Alma* lê psicologicamente e a série André Luiz fenomenologa do plano espiritual. Rigidez é, no quatro lados, a paixão que cristalizou.
+A convergência é doutrinária, não acidental: o que LE q. 908 enuncia (a paixão se torna perigosa quando passa a governar), C&I 2ª parte demonstra empiricamente, *As Dores da Alma* lê psicologicamente e a série André Luiz fenomenologa do plano espiritual. Rigidez é, no quatro lados, a paixão que cristalizou.
 
 ### Aplicação prática para a palestra
 
@@ -182,7 +182,7 @@ Três entradas possíveis para o estudante:
 2. **Diagnóstico relacional** (q. 762). Em que situação eu trato o erro do outro como falta a punir, e não como acidente do percurso evolutivo dele? Onde minha austeridade está mais alta que a Providência que ela invoca?
 3. **Trabalho moral** (q. 908). Qual paixão hoje me dirige em vez de eu dirigi-la? Que virtude oposta posso começar a desenvolver — não por repressão, mas por substituição?
 
-A pergunta-síntese de Kardec, do autoexame da Conclusão do LE, vale como fecho: Que fiz do orgulho e da vaidade? Sacrifiquei-os? (LE, Conclusão, item III).
+O autoexame proposto por Santo Agostinho vale como fecho: "Dirigi, pois, a vós mesmos perguntas, interrogai-vos sobre o que tendes feito e com que objetivo procedestes em tal ou tal circunstância" (LE, q. 919, a).
 
 ---
 
@@ -196,7 +196,7 @@ A pergunta-síntese de Kardec, do autoexame da Conclusão do LE, vale como fecho
 - [[wiki/conceitos/livre-arbitrio]] — fundamento do "governar a paixão" (q. 908)
 - [[wiki/conceitos/leis-morais/lei-de-conservacao]] — limite do necessário (q. 713)
 - [[wiki/conceitos/leis-morais/lei-de-destruicao]] — pena de morte e progresso moral (q. 762)
-- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — "só o amor renova" (ESE cap. XV)
+- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]]
 - [[wiki/conceitos/caridade]] — antídoto estrutural à dureza social
 - [[wiki/aprofundamentos/expiacao-e-arrependimento]] — distinção entre expiação consciente e autopunição compulsiva
 
@@ -233,8 +233,8 @@ A pergunta-síntese de Kardec, do autoexame da Conclusão do LE, vale como fecho
 
 ### Pentateuco
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Questões 631, 636, 713, 762, 893–919 (esp. 908), 1006; Conclusão, item III. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. VII ("Bem-aventurados os pobres de espírito"), cap. IX ("Bem-aventurados os brandos e pacíficos"), cap. X ("Bem-aventurados os misericordiosos"), cap. XI ("Amar o próximo como a si mesmo" — parábolas do filho pródigo, da ovelha perdida e do credor incompassivo), cap. XV ("Fora da caridade não há salvação"), cap. XVII ("Sede perfeitos"). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Guillon Ribeiro. FEB. 1ª parte, cap. VII (relatividade do bem e do mal); 2ª parte, cap. IV ("Lisbeth"), cap. VI ("Jacques Latour"), cap. VII (Espíritos endurecidos: "Lapommeray", "Angele", "Rainha de Oude"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. VII ("Bem-aventurados os pobres de espírito"), cap. IX ("Bem-aventurados os que são brandos e pacíficos"), cap. X ("Bem-aventurados os que são misericordiosos"), cap. XI ("Amar o próximo como a si mesmo" — parábola do credor incompassivo), cap. XV ("Fora da caridade não há salvação"), cap. XVII ("Sede perfeitos"). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII (as penas futuras, proporcionais e temporárias); 2ª parte, cap. IV ("Lisbeth"), cap. VI ("Jacques Latour"), cap. VII (Espíritos endurecidos: "Lapommeray", "Angele", "Rainha de Oude"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 
 ### Novo Testamento
 - *Bíblia Sagrada* (ACF). S. Mateus 5:3–12 (bem-aventuranças); 18:23–35 (credor incompassivo). S. Lucas 15:11–32 (filho pródigo); 18:9–14 (fariseu e publicano). Atos dos Apóstolos 9:1–9 (caminho de Damasco). Romanos 7:19; 14:12. 2 Coríntios 3:6. Gálatas 3:28; 5:1; 5:6; 5:22–23.

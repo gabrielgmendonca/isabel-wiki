@@ -2,8 +2,6 @@
 tipo: personalidade
 fontes: [Humberto de Campos/Chico Xavier]
 tags: [ismael, espirito-mensageiro, brasil, patria-do-evangelho, autor/humberto-de-campos, autor/chico-xavier, tema/historia-doutrina, grau/intermediario]
-aliases:
-  - "Helil"
 atualizado_em: 2026-05-12
 status: ativo
 ---
@@ -12,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Espírito mensageiro de [[wiki/personalidades/jesus|Jesus]] designado, conforme a narrativa de *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo, Pátria do Evangelho]]* (Humberto de Campos / Chico Xavier, 1938), como **zelador permanente da Terra do Cruzeiro**. Não é descrita encarnação atual; sua figura aparece exclusivamente no plano espiritual ao longo da obra. Uma encarnação anterior é nomeada — **Helil**, mensageiro encarregado dos problemas sociológicos da Terra, que reencarna em 1394 como D. Henrique de Sagres (filho de D. João I e D. Filipa de Lancastre) para preparar as grandes navegações portuguesas. Após a desencarnação de D. Henrique em 1460, Helil reassume seu nome celeste e passa a articular o destino do Brasil; em 1500, com a chegada de Cabral, Jesus o nomeia formalmente **Ismael**, entregando-lhe o estandarte branco com a inscrição **"Deus, Cristo e Caridade"**.
+Espírito mensageiro de [[wiki/personalidades/jesus|Jesus]] designado, conforme a narrativa de *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo, Pátria do Evangelho]]* (Humberto de Campos / Chico Xavier, 1938), como **zelador permanente da Terra do Cruzeiro**. Não é descrita encarnação atual; sua figura aparece exclusivamente no plano espiritual ao longo da obra. Em 1500, com a chegada de Cabral, Jesus o encarrega da "Terra do Cruzeiro", entregando-lhe o estandarte branco com a inscrição **"Deus, Cristo e Caridade"**. Não se confunde com **Helil**, outro mensageiro da mesma obra, que reencarna em 1394 como D. Henrique de Sagres: o livro fala das "falanges de Ismael e de Helil".
 
 ## Papel
 
@@ -20,7 +18,7 @@ Articulador permanente do plano espiritual do Brasil. Em *[[wiki/obras/brasil-co
 
 - **A formação tripla do povo** (índios, degredados portugueses, africanos escravizados) como composição providencial (caps. 3–7).
 - **O ciclo monárquico** (1500–1889): sustenta D. Pedro II como missionário (caps. 20, 24–25), inspira as falanges responsáveis pelas pacificações da Regência e do Segundo Reinado.
-- **A instalação do Espiritismo no Brasil**: designa pessoalmente [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] em assembleia espiritual antes do fim do Primeiro Reinado (cap. 22); manifesta-se diretamente sob o pseudônimo "Confúcius" no Grupo Confúcius (1873); consolida a Federação Espírita Brasileira (FEB) através de Sayão, Bittencourt Sampaio e, finalmente, Bezerra em 1895 (caps. 23, 28).
+- **A instalação do Espiritismo no Brasil**: designa pessoalmente [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] em assembleia espiritual antes do fim do Primeiro Reinado (cap. 22); um de seus emissários, sob o pseudônimo "Confúcios", transmite mensagens nos grupos da cidade, e em 1873 funda-se o Grupo Confúcius; consolida a Federação Espírita Brasileira (FEB) através de Sayão, Bittencourt Sampaio e, finalmente, Bezerra em 1895 (caps. 23, 28).
 - **A abolição (1888)** e a **proclamação da República (1889)**, descritas como vitórias diretas suas, "sem derramamento de sangue".
 - **Após 1889** — recebe de Jesus a ordem de recuar das instituições políticas brasileiras (que atingiram "maioridade coletiva") e concentrar-se na evangelização permanente dos discípulos encarnados (cap. 27).
 
@@ -29,8 +27,8 @@ A bandeira/estandarte "Deus, Cristo e Caridade" — descrita como um fragmento l
 ## Obras associadas
 
 - [[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho]] — fonte primária; Ismael é o protagonista espiritual da narrativa.
-- [[wiki/obras/cronicas-de-alem-tumulo]] — Humberto de Campos / Chico Xavier (FEB, 1935); **antecipação narrativa** da doutrina sobre Ismael, três anos antes de BCM. Caps. 18 ("A Casa de Ismael") e 33 ("Uma venerável instituição") descrevem a Federação Espírita Brasileira como "Casa de Ismael" na Avenida Passos, com falanges invisíveis cooperando junto aos administradores encarnados — preparação literária do que a tese providencial sistemática de 1938 vai articular em escala macro-histórica. [[wiki/personalidades/pedro-richard|Pedro Richard]] aparece como espírito-cooperador residente da Casa, recepcionista e expositor doutrinário.
-- [[wiki/obras/a-caminho-da-luz]] — obra adjacente (Emmanuel/Chico, 1939) que generaliza a tese providencial para a história universal; o Brasil aparece no cap. 25 como "celeiro da civilização futura".
+- [[wiki/obras/cronicas-de-alem-tumulo]] — Humberto de Campos / Chico Xavier (FEB, 1937); **antecipação narrativa** da doutrina sobre Ismael, um ano antes de BCM. Caps. 18 ("A Casa de Ismael") e 33 ("Uma venerável instituição") descrevem a Federação Espírita Brasileira como "Casa de Ismael" na Avenida Passos, com falanges invisíveis cooperando junto aos administradores encarnados — preparação literária do que a tese providencial sistemática de 1938 vai articular em escala macro-histórica. [[wiki/personalidades/pedro-richard|Pedro Richard]] aparece como espírito-cooperador residente da Casa, recepcionista e expositor doutrinário.
+- [[wiki/obras/a-caminho-da-luz]] — obra adjacente (Emmanuel/Chico, 1939) que generaliza a tese providencial para a história universal; o Brasil aparece no cap. 20 como o coração da América e no cap. 23 pela "missão generosa do povo brasileiro na civilização do porvir".
 
 ## Citações relevantes
 
@@ -40,11 +38,11 @@ Da entrega do estandarte por Jesus, na assembleia que sucedeu à chegada de Cabr
 
 Da alocução pré-Bezerra, quando designa o "grande discípulo" para a missão brasileira (cap. 22):
 
-> "Irmãos, o século atual, como sabeis, vai assinalar a vinda do Consolador à face da Terra. Nestes cem anos, se efetuarão os grandes movimentos preparatórios dos outros cem anos que hão de vir. […] Concentraremos, agora, os nossos esforços na terra do Evangelho, para que possamos plantar no coração de seus filhos as sementes benditas que, mais tarde, frutificarão no solo abençoado do Cruzeiro."
+> "ele, o século atual, como sabeis, vai assinalar a vinda do Consolador à face da Terra. Nestes cem anos, se efetuarão os grandes movimentos preparatórios dos outros cem anos que hão de vir. […] Concentraremos, agora, os nossos esforços na terra do Evangelho, para que possamos plantar no coração de seus filhos as sementes benditas que, mais tarde, frutificarão no solo abençoado do Cruzeiro."
 
 Da inflexão de método após a Proclamação da República, quando Jesus determina o recuo das instituições políticas (cap. 27):
 
-> "A nova revelação não se verifica para que se opere a conversão compulsória de César às cousas de Deus, mas para que César esclareça o seu próprio coração, edificando-se no exemplo dos seus subordinados e tornando divina a sua imperfeita obra terrestre."
+> "A nova revelação não se verifica para que se opere a conversão compulsória de César às coisas de Deus, mas para que César esclareça o seu próprio coração, edificando-se no exemplo dos seus subordinados e tornando divina a sua imperfeita obra terrestre."
 
 ## Páginas relacionadas
 

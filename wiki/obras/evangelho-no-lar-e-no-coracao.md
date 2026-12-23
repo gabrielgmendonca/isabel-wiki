@@ -57,7 +57,7 @@ A edição anterior do livreto explicitava esse terceiro passo com uma seção f
 
 A fundamentação fecha com a citação-âncora de [[wiki/personalidades/emmanuel|Emmanuel]] que reaparece duas vezes no livreto (p. 9 e p. 14):
 
-> "O culto do Evangelho no lar não é uma inovação. É uma necessidade em toda parte onde o Cristianismo lance raízes de aperfeiçoamento e sublimação. [...] Quando o ensinamento do Mestre vibra entre as quatro paredes de um templo doméstico, os pequeninos sacrifícios tecem a felicidade comum." (Emmanuel / Chico Xavier, *Luz no Lar*, cap. 1)
+> "O culto do Evangelho no lar não é uma inovação. É uma necessidade em toda parte onde o Cristianismo lance raízes de aperfeiçoamento e sublimação. [...] Quando o ensinamento do Mestre vibre entre as quatro paredes de um templo doméstico, os pequeninos sacrifícios tecem a felicidade comum." (Emmanuel / Chico Xavier, *Luz no Lar*, cap. 1)
 
 E a tese pedagógica complementar:
 
@@ -116,7 +116,7 @@ Capítulo 1 de [[wiki/obras/jesus-no-lar|*Jesus no Lar*]], antologizado integral
 
 Questão 341 de *Seara dos Médiuns* (reunião pública de 25/7/60). Lista de 20 binômios curtos descrevendo o lar como "academia da alma": *"A responsabilidade governa. A afeição inspira. O dever obriga. O trabalho soluciona. [...] A dor ilumina. A exigência destrói. A humildade refunde."* Fecha com a tese:
 
-> "Todas as disciplinas referentes ao aprimoramento do cérebro são facilmente encontradas nas universidades da Terra, mas **a família é a escola do coração**, erguendo entes amados à condição de professores do Espírito." (Emmanuel / Chico Xavier, *Seara dos Médiuns*, q. 341)
+> "Todas as disciplinas referentes ao aprimoramento do cérebro são facilmente encontradas nas universidades da Terra, mas **a família é a escola do coração**, erguendo seres amados à condição de professores do espírito." (Emmanuel / Chico Xavier, *Seara dos Médiuns*, q. 341)
 
 ### 3. "No Recinto Doméstico" — André Luiz / Chico Xavier (p. 25-26)
 

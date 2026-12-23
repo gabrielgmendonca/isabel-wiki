@@ -33,7 +33,7 @@ Os Evangelhos não fazem cosmologia, mas fixam as três notas que o Espiritismo 
 | Gênese, cap. XIV, itens 2–3 | Fluido cósmico: estado etéreo e estado material |
 
 > [!note] Autoria do cap. VI da Gênese
-> A *Uranografia geral* não é redação de Kardec: são comunicações do Espírito **Galileu**, que Kardec reproduz e assume como ensino da obra (ele as chama "as de Galileu, reproduzidas no capítulo VI" — Gênese, cap. XVIII, item 8, nota). Por isso o texto fala em primeira pessoa ("eu, que apenas sou, como vós, um ser relativamente ignorante" — Gênese, cap. VI, item 9) e marca os próprios limites (item 19).
+> A *Uranografia geral* não é redação de Kardec: são comunicações do Espírito **Galileu**, que Kardec reproduz e assume como ensino da obra (ele as chama "das de Galileu, reproduzidas no capítulo VI" — Gênese, cap. XVIII, item 8, nota). Por isso o texto fala em primeira pessoa ("eu, que apenas sou, como vós, um ser relativamente ignorante" — Gênese, cap. VI, item 9) e marca os próprios limites (item 19).
 
 ---
 
@@ -158,7 +158,7 @@ No mesmo capítulo, Denis responde aos positivistas que proclamavam "a unidade d
 
 ### André Luiz — plasma divino, matéria mental e cocriação
 
-Dois livros da série retomam os elementos gerais com o vocabulário da física do século XX: [[wiki/obras/evolucao-em-dois-mundos|Evolução em Dois Mundos]] (1958) e [[wiki/obras/mecanismos-da-mediunidade|Mecanismos da Mediunidade]] (1959). O próprio autor chama esse vocabulário de "vestimenta necessária, mas transitória" da explicação espírita (André Luiz / Chico Xavier, *Mecanismos da Mediunidade*, prefácio). A física é a roupa; o conteúdo é o do Pentateuco.
+Dois livros da série retomam os elementos gerais com o vocabulário da física do século XX: [[wiki/obras/evolucao-em-dois-mundos|Evolução em Dois Mundos]] (1959) e [[wiki/obras/mecanismos-da-mediunidade|Mecanismos da Mediunidade]] (1960). O próprio autor chama esse vocabulário de "vestimenta necessária, mas transitória" da explicação espírita (André Luiz / Chico Xavier, *Mecanismos da Mediunidade*, prefácio). A física é a roupa; o conteúdo é o do Pentateuco.
 
 **O fluido cósmico, meio que sustenta a Criação.** *Evolução em Dois Mundos* começa pelo terceiro termo da q. 27:
 
@@ -177,7 +177,7 @@ Dois livros da série retomam os elementos gerais com o vocabulário da física 
 
 ### Emmanuel — o Verbo, o éter e a falsa "Trindade"
 
-Em [[wiki/obras/o-consolador|O Consolador]] (1940), Emmanuel responde a várias perguntas que tocam os três termos. Aqui elas são citadas sem número, porque o texto disponível perdeu a numeração.
+Em [[wiki/obras/o-consolador|O Consolador]] (1941), Emmanuel responde a várias perguntas que tocam os três termos. Aqui elas são citadas sem número, porque o texto disponível perdeu a numeração.
 
 - **A trindade universal não é a Trindade teológica.** Emmanuel afirma que "os textos primitivos da organização cristã não falam da concepção da Igreja romana, quanto à chamada 'Santíssima Trindade'", e aproxima o dogma da tríade bramânica Brama, Vishnu e Çiva (Emmanuel / Chico Xavier, *O Consolador*). Isso confirma a leitura do eixo 2: na q. 27, "trindade" nomeia Deus acima e dois elementos criados, não três pessoas divinas.
 - **O limite sobre a origem.** "O primeiro instante da matéria está, para os Espíritos da minha Esfera, tão obscuro quanto o primeiro momento da energia espiritual", mas "o 'nada' nunca existiu" (Emmanuel / Chico Xavier, *O Consolador*). São a q. 21 ("Só Deus o sabe") e a q. 23a ("o nada não existe") na voz de um Espírito mais adiantado: espírito e matéria permanecem igualmente misteriosos na origem.

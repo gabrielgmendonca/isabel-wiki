@@ -14,7 +14,7 @@ Espírito não identificado por nome, ligado a uma casa assombrada perto de Cast
 
 ## Situação no mundo espiritual
 
-Desde a morte, permaneceu confinado à casa do crime durante cerca de dois séculos, condenado a reviver perpetuamente a cena do assassinato, sem poder dirigir o pensamento a outra coisa. No espaço, encontrava apenas "trevas e solidão". Toda comunicação com outros Espíritos lhe era proibida. Só começou a sentir remorsos pouco antes de ser evocado; a partir da evocação e das preces, foi progressivamente aliviado: deixou de carregar o punhal, pôde sair da casa e vagar pela Terra, e passou a entrever esperança (C&I, 2ª parte, cap. VI, "O Espírito de Castelnaudary").
+Desde a morte, permaneceu confinado à casa do crime durante cerca de dois séculos, condenado a reviver perpetuamente a cena do assassinato, sem poder dirigir o pensamento a outra coisa. No espaço, ficava "nas trevas e na solidão". Toda comunicação com outros Espíritos lhe era proibida. Só começou a sentir remorsos pouco antes de ser evocado; a partir da evocação e das preces, foi progressivamente aliviado: deixou de carregar o punhal, pôde sair da casa e vagar pela Terra, e passou a entrever esperança (C&I, 2ª parte, cap. VI, "O Espírito de Castelnaudary").
 
 ## Lições principais
 
@@ -34,4 +34,4 @@ Desde a morte, permaneceu confinado à casa do crime durante cerca de dois sécu
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "O Espírito de Castelnaudary". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "O Espírito de Castelnaudary". Trad. Maria Leonor Loureiro. IPEAK.

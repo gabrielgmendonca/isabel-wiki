@@ -34,4 +34,4 @@ Reconheceu que o anjo guardião e Espíritos amigos a assistiram durante as long
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A Srta. Emma". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A Srta. Emma". Trad. Maria Leonor Loureiro. IPEAK.

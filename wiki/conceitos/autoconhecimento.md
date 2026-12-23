@@ -27,11 +27,11 @@ A máxima recolhida do oráculo de Delfos é apropriada por Kardec não como sab
 
 E prossegue propondo o **balanço diário**:
 
-> "Dê balanço no seu dia moral para, a exemplo do comerciante, avaliar suas perdas e seus lucros, e eu vos asseguro que a conta destes será mais avultada que a daquelas. Se puder dizer que foi bom o seu dia, poderá dormir em paz e aguardar sem receio o despertar na outra vida." (LE, q. 919, comentário de Santo Agostinho)
+> "Faça o balanço de seu dia moral, como o comerciante faz o de suas perdas e seus lucros; e eu vos asseguro que a primeira operação será mais proveitosa do que a segunda. Se puder dizer que foi bom o seu dia, poderá dormir em paz e aguardar sem receio o despertar na outra vida." (LE, q. 919a, resposta de Santo Agostinho)
 
 Este é o protocolo de Kardec: **(1)** examinar a ação como se fosse de outrem (descentramento que neutraliza o amor-próprio); **(2)** balanço moral diário; **(3)** correção contínua, não-acusatória.
 
-A questão complementar é **LE, q. 621**: "A lei de Deus está escrita na consciência" — o que torna o autoconhecimento possível: o critério moral não é externo nem aprendido por convenção; está inscrito no Espírito, e o autoexame é a forma de torná-lo lúcido.
+A questão complementar é **LE, q. 621**: a lei de Deus está escrita "na consciência" — o que torna o autoconhecimento possível: o critério moral não é externo nem aprendido por convenção; está inscrito no Espírito, e o autoexame é a forma de torná-lo lúcido.
 
 ## Desdobramentos
 
@@ -62,7 +62,7 @@ O autoconhecimento, na dimensão transpessoal, conduz à **conquista do self** �
 **Disciplina de Kardec mínima** (cf. LE q. 919 + ESE cap. XVII):
 
 1. **Balanço moral diário**: recolher-se à noite e examinar atos, palavras e pensamentos do dia. Não como inventário punitivo, mas como avaliação serena de avanços e recuos.
-2. **Teste do espelho**: diante de ato duvidoso, perguntar — "como qualificaria esta ação se a tivesse praticado outra pessoa?" Eliminar o privilégio inconsciente do amor-próprio.
+2. **Teste do espelho**: diante de ato duvidoso, perguntar — *como qualificaria esta ação se a tivesse praticado outra pessoa?* Eliminar o privilégio inconsciente do amor-próprio.
 3. **Identificação dos defeitos dominantes**: cada um tem traços recorrentes (orgulho, preguiça, irritação, ciúme). Trabalhar um por vez, com persistência, é mais eficaz do que tentar se transformar em bloco.
 4. **Oração + meditação como par**: prece ativa (pedido, gratidão, intercessão) e meditação receptiva (escuta, silêncio interior). O autoconhecimento amadurece na alternância.
 5. **Vigilância antes da oração** (recomendação de Jesus, retomada por Joanna): o auto-encontro precede a entrega — sem vigilância, a oração vira distração ou autocompaixão devocional.
@@ -75,7 +75,7 @@ O autoconhecimento, na dimensão transpessoal, conduz à **conquista do self** �
 
 ## Páginas relacionadas
 
-- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — bloco doutrinário em que LE q. 919 está inserida (q. 873–919)
+- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — lei que o capítulo da perfeição moral, onde está a q. 919, prolonga (LE q. 873–892)
 - [[wiki/conceitos/psicologia-transpessoal]] — vocabulário contemporâneo do mesmo programa
 - [[wiki/personalidades/joanna-de-angelis]] — autora da síntese moderna
 - [[wiki/obras/o-ser-consciente]] — tratamento sistemático em chave psicológica (Vol. 5)

@@ -20,7 +20,7 @@ Confirmou ter sido enterrado vivo e que esse fim fora previsto e aceito antes do
 
 1. **A justiça divina atinge sempre o culpado, ainda que tardiamente.** Uma existência honrosa não isenta das provas escolhidas como complemento de expiação (C&I, 2ª parte, cap. VIII, "Antonio B...").
 2. **A lei de talião espiritual opera pela escolha do próprio Espírito.** Antonio não foi condenado por um tribunal externo, mas escolheu voluntariamente a forma de expiação proporcional à falta cometida.
-3. **Todas as existências se encadeiam.** Erasto ensina: "todas as vossas existências dependem umas das outras, e nenhuma é independente das outras."
+3. **Todas as existências se encadeiam.** Erasto ensina: "todas as vossas existências dependem umas das outras, e que nenhuma é independente das outras."
 
 ## Páginas relacionadas
 
@@ -33,4 +33,4 @@ Confirmou ter sido enterrado vivo e que esse fim fora previsto e aceito antes do
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Antonio B...". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Antonio B...". Trad. Maria Leonor Loureiro. IPEAK.

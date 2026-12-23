@@ -8,7 +8,7 @@ status: ativo
 
 # Humildade
 
-Virtude moral que consiste no reconhecimento sincero das próprias limitações e no respeito ao valor alheio. No ensino espírita, é o antídoto do orgulho e condição para o verdadeiro progresso — "os Espíritos Bons só dispensam assistência aos que servem a Deus com humildade e desinteresse" (LE, Parte 2, cap. I, Introdução).
+Virtude moral que consiste no reconhecimento sincero das próprias limitações e no respeito ao valor alheio. No ensino espírita, é o antídoto do orgulho e condição para o verdadeiro progresso — "os Espíritos Bons só dispensam assistência aos que servem a Deus com humildade e desinteresse" (LE, Prolegômenos).
 
 ## Ensino de Kardec
 
@@ -22,7 +22,7 @@ A humildade é companheira inseparável da caridade. Quem é verdadeiramente car
 
 ### Condição para receber a assistência espiritual
 
-Os Espíritos protetores auxiliam preferencialmente os humildes. O orgulhoso repele o socorro dos bons Espíritos por julgar-se autossuficiente (LE, Parte 2, cap. I, Introdução).
+"Os Espíritos Bons só dispensam assistência aos que servem a Deus com humildade e desinteresse"; "eles se afastam do orgulhoso e do ambicioso" (LE, Prolegômenos).
 
 ### "Deus resiste aos soberbos, mas dá graça aos humildes" (Tg 4:6)
 
@@ -32,7 +32,7 @@ A [[wiki/obras/epistola-de-tiago|Epístola de Tiago]] formula em uma sentença o
 
 > "Humilhai-vos perante o Senhor, e ele vos exaltará." (Tg 4:10)
 
-A imagem da "graça que Deus dá" não é arbitrário favoritismo — é, na chave espírita, **descrição da sintonia**: a humildade abre o canal aos bons Espíritos protetores; a soberba o fecha. A "humilhação" prescrita em 4:9–10 não é doloremania ou auto-flagelo, mas **lucidez moral** — o passo do penitente que vê com clareza o que precisa mudar (cf. [[wiki/conceitos/arrependimento]] em LE q. 990–1009 e C&I 1ª parte cap. VII).
+A imagem da graça que Deus dá não é arbitrário favoritismo — é, na chave espírita, **descrição da sintonia**: a humildade abre o canal aos bons Espíritos protetores; a soberba o fecha. A "humilhação" prescrita em 4:9–10 não é doloremania ou auto-flagelo, mas **lucidez moral** — o passo do penitente que vê com clareza o que precisa mudar (cf. [[wiki/conceitos/arrependimento]] em LE q. 990–1009 e C&I 1ª parte cap. VII).
 
 Convergência total com a primeira [[wiki/conceitos/bem-aventuranca-dos-pobres-de-espirito|bem-aventurança]] (Mt 5:3) e com a sequência ESE caps. VII e X. Tiago não inova doutrinariamente — apenas dá ao princípio sua **forma escritural mais lapidar**.
 
@@ -44,9 +44,9 @@ Em [[wiki/obras/epistola-aos-filipenses|Filipenses]], Paulo dá à humildade uma
 
 Três pontos para o estudo espírita:
 
-1. **"Considerar os outros superiores a si mesmo" (2:3)** — preceito gêmeo de Mt 23:11–12 ("o maior dentre vós será vosso servo") e da bem-aventurança dos pobres de espírito (Mt 5:3; ESE cap. VII). Não é auto-humilhação patológica; é **inversão da régua egoica** que normalmente nos leva a comparar-nos vantajosamente.
-2. **A humildade tem fundamentação cristológica** (2:5–8). O modelo é Jesus que voluntariamente "se esvazia" (gr. *ekenōsen*, daí o termo técnico **kenose**). Para o Espiritismo, é descrição da humildade voluntária de Espírito superior em missão — coerente com LE q. 625 ("Jesus, tipo mais perfeito") e com a leitura de Kardec de Jesus como Espírito puro que aceita encarnação humana e a "morte de cruz" como prova escolhida (LE q. 258, q. 851), não imposição arbitrária. Tratamento conceitual em [[wiki/conceitos/kenose-de-cristo]].
-3. **Vanglória como obstáculo direto** (2:3, gr. *kenodoxia*). Paulo nomeia explicitamente a "vã glória" como vício oposto da humildade — paralelo direto com o orgulho moral que ESE cap. VII e LE Parte 2, cap. I, Introdução tratam como impedimento à assistência espiritual.
+1. **Considerar "os outros superiores a si mesmo" (2:3)** — preceito gêmeo de Mt 23:11–12 ("o maior dentre vós será vosso servo") e da bem-aventurança dos pobres de espírito (Mt 5:3; ESE cap. VII). Não é auto-humilhação patológica; é **inversão da régua egoica** que normalmente nos leva a comparar-nos vantajosamente.
+2. **A humildade tem fundamentação cristológica** (2:5–8). O modelo é Jesus que voluntariamente "se esvazia" (gr. *ekenōsen*, daí o termo técnico **kenose**). Para o Espiritismo, é descrição da humildade voluntária de Espírito superior em missão — coerente com LE q. 625 (Jesus, "tipo mais perfeito") e com a leitura de Kardec de Jesus como Espírito puro que aceita encarnação humana e a "morte de cruz" no cumprimento da missão (Espírito puro não tem mais provas a sofrer, LE q. 113), não imposição arbitrária. Tratamento conceitual em [[wiki/conceitos/kenose-de-cristo]].
+3. **Vanglória como obstáculo direto** (2:3, gr. *kenodoxia*). Paulo nomeia explicitamente a "vã glória" como vício oposto da humildade — paralelo direto com o orgulho moral que o ESE (cap. VII) e o LE (Prolegômenos) tratam como impedimento à assistência espiritual.
 
 Diferentemente de Tiago 4:6 (que enuncia o **princípio**) e da bem-aventurança de Mt 5:3 (que **proclama**), Paulo em Fp 2 oferece o **modelo operacional** — Cristo descendo voluntariamente como medida prática para o discípulo que considera os outros superiores a si mesmo. Lê-se na chave de Kardec sem dificuldade: a humildade do Espírito superior em missão é princípio universal da escala progressiva (LE q. 100–113).
 

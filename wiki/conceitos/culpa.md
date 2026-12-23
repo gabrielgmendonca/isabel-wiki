@@ -22,13 +22,13 @@ A **culpa saudável** corresponde, neste quadro, ao **estado moral do arrependim
 
 ### A consciência como tribunal
 
-> "A voz da consciência é a voz dos Espíritos bons, é o conjunto das ideias e sentimentos íntimos que constituem o senso moral, distinguindo o bem do mal." (cf. LE q. 621, q. 919)
+> "Onde está escrita a lei de Deus?" — "Na consciência." (LE, q. 621)
 
 A culpa, lida à luz de Kardec, é manifestação da **consciência moral** — testemunha imparcial do Espírito. Quando saudável, **avisa**; quando dominada pelo orgulho ou pela má-formação, **mascara-se** (transferência de culpa, justificações, fugas).
 
 ### Distinção implícita: culpa que conduz à reparação × culpa estéril
 
-Em ESE cap. X "Bem-aventurados os misericordiosos", Kardec firma que **a misericórdia se exerce também sobre si mesmo** — não há perdão de Deus para quem não se perdoa, na proporção em que repara: *"Perdoai, para que Deus vos perdoe; pois, se não perdoardes, como vos será perdoado? Se não sois indulgentes, como esperais que Deus o seja convosco?"* (cf. ESE cap. X, item 14). A culpa que **paralisa** o paciente em autopunição masoquista, sem mover ao bem-fazer, é estéril e contraria a economia da misericórdia.
+Em ESE cap. X "Bem-aventurados os misericordiosos", os Espíritos ligam o perdão que se recebe ao perdão que se dá: *"Perdoai, pois, meus amigos, a fim de que Deus vos perdoe, porquanto, se fordes duros, exigentes, inflexíveis, se usardes de rigor até por uma ofensa leve, como querereis que Deus esqueça de que cada dia maior necessidade tendes de indulgência?"* (ESE, cap. X, item 15). A extensão dessa indulgência a si mesmo é leitura desta wiki, não letra do ESE. A culpa que **paralisa** o paciente em autopunição masoquista, sem mover ao bem-fazer, é estéril e contraria a economia da misericórdia.
 
 ## Desdobramentos
 
@@ -42,7 +42,7 @@ Em ESE cap. X "Bem-aventurados os misericordiosos", Kardec firma que **a miseric
 
 **Distinção operacional:**
 - **Culpa saudável (= sentido de responsabilidade)** — *"Há uma culpa saudável que deve acompanhar os atos humanos quando estes não correspondem aos padrões do equilíbrio e da Ética. Esse sentimento, porém, deve ser encarado como um sentido de responsabilidade. Sem ela, perder-se-ia o controle da situação, permitindo que os indivíduos agissem irresponsavelmente."*
-- **Culpa-castigo (autopunitiva, perversa)** — quando *"introjetada, a culpa assenhoreia-se da emoção e torna-se punitiva, castradora e perversa"*. Pode induzir comportamentos doentios, criminalidade compensatória, traições, transtornos depressivos.
+- **Culpa-castigo (autopunitiva, perversa)** — quando *introjetada, "a culpa assenhoreia-se da emoção e torna-se punitiva, castradora e perversa"*. Pode induzir comportamentos doentios, criminalidade compensatória, traições, transtornos depressivos.
 
 **Antídoto único:** o perdão.
 
@@ -86,7 +86,7 @@ Caso clínico tratado em Conflitos cap. 6: *"Quando, num acidente, alguém morre
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 621 (consciência), q. 919 (Conhece-te a ti mesmo), q. 990–1009 (arrependimento), Parte 4 cap. II.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. X "Bem-aventurados os misericordiosos"; cap. XI "Amar o próximo como a si mesmo".
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Justiniano Quintão. FEB. 1ª parte, cap. VII, itens 16-17 (arrependimento, expiação, reparação).
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII, itens 16-17 (arrependimento, expiação, reparação).
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/conflitos-existenciais|Conflitos Existenciais]]*. LEAL, 2005. Cap. 6 (Culpa).
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/o-despertar-do-espirito|O Despertar do Espírito]]*. LEAL, 2000. Cap. 2 (autoperdão; substituição "pecado" → "responsabilidade").
 - Bíblia. Mateus 6:14-15; Mateus 7:1-5; 1 João 1:9.

@@ -14,7 +14,7 @@ Aparelho fluídico do plano espiritual destinado à **auscultação da alma** �
 
 > "É um aparelho a que intuitivamente se referiu ilustre estudioso da fenomenologia espirítica, em fins do século passado. Destina-se à auscultação da alma, com o poder de definir-lhe as vibrações e com capacidade para efetuar diversas observações em torno da matéria. (...) Funciona à base de eletricidade e magnetismo, utilizando-se de elementos radiantes, análogos na essência aos raios gama. É constituído por óculos de estudo, com recursos disponíveis para a microfotografia." (cap. 2)
 
-Pesa "alguns gramas" na Terra. Usado pelo Assistente como ferramenta narrativa estruturante: cada caso do livro é primeiro lido pelo psicoscópio (estado vibratório, classificação fluídica) e depois interpretado moralmente.
+Pesa "alguns gramas" na Terra. No início do livro, André Luiz examina com ele a equipe mediúnica (cap. 2).
 
 ## Função teórica
 
@@ -24,7 +24,7 @@ A premissa do aparelho é o **paralelo entre matéria densa e matéria sutil**:
 
 Áulus prevê que a humanidade desenvolverá instrumentos análogos:
 
-> "Mais tarde, o homem poderá examinar uma emissão de otimismo ou de confiança, de tristeza ou desesperação e fixar-lhes a densidade e os limites, como já pode separar e estudar as radiações do átomo de urânio." (cap. 2)
+> "Mais tarde, o homem poderá examinar uma emissão de otimismo ou de confiança, de tristeza ou desesperação e fixar-lhes a densidade e os limites, como já pode separar e estudar as radiações do átomo de urânio." (cap. 3)
 
 ## O que se vê pelo psicoscópio
 
@@ -56,7 +56,7 @@ NDM cap. 16 introduz outro instrumento — o **espelho fluídico** ("televisor" 
 
 Para o leitor encarnado, o psicoscópio funciona como advertência: **somos lidos**. A "ficha psicoscópica" de cada um já existe; a vida moral não é privada porque o mundo invisível registra as emanações. Decorre o princípio prático:
 
-> "O psicoscópio, sobretudo, determina a natureza de nossos pensamentos e, através de semelhante auscultação, é fácil ajuizar dos nossos méritos ou das nossas necessidades." (André Luiz / Chico Xavier, *Nos Domínios da Mediunidade*, cap. 2)
+> "ficha psicoscópica, sobretudo, determina a natureza de nossos pensamentos e, através de semelhante auscultação, é fácil ajuizar dos nossos méritos ou das nossas necessidades." (André Luiz / Chico Xavier, *Nos Domínios da Mediunidade*, cap. 3)
 
 A pedagogia do livro inteiro está aí: a tipologia das mediunidades é inferida das fichas psicoscópicas observadas pelos discípulos.
 

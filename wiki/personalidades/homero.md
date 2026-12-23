@@ -13,19 +13,19 @@ status: ativo
 - **Nome:** Homero (em grego antigo, Ὅμηρος, *Hómēros*)
 - **Datação tradicional:** poeta grego do séc. VIII a.C., usualmente situado entre c. 750 e c. 700 a.C.
 - **Origem:** Esmirna ou Quios (cidades do litoral jônico), conforme a tradição antiga; sete cidades disputaram a honra de ter sido seu berço (Esmirna, Quios, Cólofon, Salamina, Rodes, Argos e Atenas)
-- **Apelido infantil:** **Melesígeno** (Μελησιγενής), do rio Mélès em Esmirna, *"porque passou a juventude entre os caniços do Mélès"*
+- **Apelido infantil:** **Melesígeno** (Μελησιγενής), do rio Mélès em Esmirna, *porque passou "a juventude entre os caniços do Mélès"*
 - **Obra:** os poemas épicos *Ilíada* e *Odisseia* — fundadores da literatura ocidental
-- **Tradição:** descrito como **cego** (origem do epíteto *"o Cego de Esmirna"*); a tradição é antiga, embora não confirmada historicamente
+- **Tradição:** descrito como **cego**; Esmirna e Quios estão entre as cidades que a Antiguidade apontava como sua terra; a tradição é antiga, embora não confirmada historicamente
 
 ## Papel
 
-Espírito **comunicante espontâneo** em sessão privada de **dois médiuns desconhecidos de Sens**, em outubro de 1860 — sem que os médiuns soubessem quem ditava. A comunicação foi apresentada à SPEE em 26/10/1860 e publicada em [[wiki/obras/revista-espirita-1860]] (nov/1860, "Homero"). Caso-modelo de **prova de identidade por revelação espontânea de informação ignorada pelo médium**.
+Espírito **comunicante espontâneo** com **dois médiuns de Sens**, conhecidos de Kardec "há muito tempo", em outubro de 1860 — sem que os médiuns soubessem quem ditava. A comunicação foi apresentada à SPEE em 26/10/1860 e publicada em [[wiki/obras/revista-espirita-1860]] (nov/1860, "Homero"). Caso-modelo de **prova de identidade por revelação espontânea de informação ignorada pelo médium**.
 
 A função doutrinária é dupla:
 
-1. **Prova de identidade pelo apelido "Melesígeno".** Os médiuns ignoravam totalmente o termo. Quando Kardec, surpreso, recebeu a comunicação, foi consultar e confirmou em dicionário mitológico o apelido tradicional do poeta. Este é o tipo de prova que o Espiritismo considera **mais forte** do que a confirmação simples de nomes ou fatos amplamente conhecidos — porque o pensamento dos médiuns, como reflexo, não poderia ter produzido informação ignorada.
+1. **Prova de identidade pelo apelido "Melesígeno".** Os médiuns ignoravam totalmente o termo; surpresos, encontraram-no depois no dicionário mitológico. Este é o tipo de prova que o Espiritismo considera **mais forte** do que a confirmação simples de nomes ou fatos amplamente conhecidos — porque o pensamento dos médiuns, como reflexo, não poderia ter produzido informação ignorada.
 
-2. **Caso da Antiguidade greco-romana evocada como autora consciente.** Continuação da abertura feita em mar/1859 com [[wiki/personalidades/plinio-o-moco|Plínio, o moço]] — figuras do mundo clássico responderam pessoalmente a perguntas sobre suas próprias obras e contextos. Em ambos os casos, **as comunicações relativizam o autor literário** ("os poemas da Ilíada e da Odisseia foram alterados", diz Homero) e firmam a continuidade da consciência através dos séculos.
+2. **Caso da Antiguidade greco-romana evocada como autora consciente.** Continuação da abertura feita em mar/1859 com [[wiki/personalidades/plinio-o-moco|Plínio, o moço]] — figuras do mundo clássico responderam pessoalmente a perguntas sobre suas próprias obras e contextos. Em ambos os casos, **as comunicações relativizam o autor literário** (perguntado se os poemas que temos são os que compôs, Homero responde: "Não. Eles foram alterados") e firmam a continuidade da consciência através dos séculos.
 
 ## Citações relevantes
 

@@ -35,4 +35,4 @@ Viu-se rodeado de pessoas queridas já falecidas. A comunicação de pensamentos
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Samuel Philippe". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Samuel Philippe". Trad. Maria Leonor Loureiro. IPEAK.

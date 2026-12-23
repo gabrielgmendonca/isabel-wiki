@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Instrutor espiritual que dirige a expedição de socorro narrada em *Libertação* (1949). Espírito de elevada evolução moral, técnico em "missões de socorro às trevas" — penetra colônias purgatorialmente organizadas para resgatar Espíritos arrebanhados pela perversidade. Pai espiritual de **Margarida** em existências passadas; o vínculo afetivo de eras pretéritas é o motor pessoal da missão.
+Instrutor espiritual que dirige a expedição de socorro narrada em *Libertação* (1949). Espírito de elevada evolução moral, técnico em missões de socorro às trevas — penetra colônias purgatorialmente organizadas para resgatar Espíritos arrebanhados pela perversidade. Pai espiritual de **Margarida** em existências passadas; o vínculo afetivo de eras pretéritas é o motor pessoal da missão.
 
 Análogo, em papel narrativo, ao **Clarêncio** de *Entre a Terra e o Céu* (1954): orientador paciente e preciso de André Luiz numa operação de desobsessão envolvente, com método de socorro que respeita o livre-arbítrio de obsidiados e obsessores.
 

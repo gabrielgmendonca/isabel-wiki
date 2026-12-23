@@ -46,7 +46,7 @@ Os Espíritos dão três sentidos aos flagelos. Primeiro, eles aceleram o progre
 
 | Diante do flagelo | O que a Doutrina pede | Fonte |
 |---|---|---|
-| Quem morreu | Não julgar: "Não, vos digo" | Lc 13:4-5; ESE, cap. V, item 9 |
+| Quem morreu | Não julgar: "Não, vos digo" | Lc 13:4-5 |
 | O Espírito de quem morreu | Confiar: o general cuida do soldado | LE, q. 738a; Gênese, cap. XVIII, item 33 |
 | Quem ficou | Socorrer: abnegação, amor ao próximo | LE, q. 740 |
 | A sociedade | Prevenir: pesquisar as causas | LE, q. 741 e comentário |

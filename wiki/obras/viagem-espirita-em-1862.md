@@ -39,12 +39,12 @@ Observações centrais:
 - O **lado filosófico e moral** é buscado com avidez; a fenomenologia não é tomada como entretenimento.
 - Os médiuns de efeitos físicos diminuem, enquanto os de comunicações inteligentes (moralistas) se multiplicam — sinal de que o **segundo período** do Espiritismo (filosofia) se firmou; o primeiro (curiosidade) já passou; o terceiro (reforma da Humanidade) está por vir.
 - Os grupos seguem os princípios de *O Livro dos Espíritos* e mantêm ordem, recolhimento e **desinteresse material** exemplar. Médiuns profissionais são exceções raras e repelidos pelas reuniões sérias.
-- Crianças educadas nos princípios espíritas demonstram **raciocínio precoce, docilidade e respeito filial** — "é uma geração espírita que se educa".
+- Crianças educadas nos princípios espíritas demonstram **raciocínio precoce, docilidade e respeito filial** — é "uma geração espírita que se educa".
 - A **coragem de opinião** cresce: já não se teme dizer-se espírita.
 
 ### Discurso I — Questões pessoais e adversários
 
-Kardec expõe as categorias de adversários que enfrenta: (1) especuladores frustrados pela condenação da mediunidade profissional; (2) ambiciosos cujo orgulho foi ferido; (3) invejosos do sucesso da Doutrina; (4) médiuns fascinados que se irritam com a crítica; (5) susceptibilidades pueris de amor-próprio. Sua resposta é sempre a moderação e o silêncio — "jamais respondi injúria com injúria".
+Kardec expõe as categorias de adversários que enfrenta: (1) especuladores frustrados pela condenação da mediunidade profissional; (2) ambiciosos cujo orgulho foi ferido; (3) invejosos do sucesso da Doutrina; (4) médiuns fascinados que se irritam com a crítica; (5) susceptibilidades pueris de amor-próprio. Sua resposta é sempre a moderação e o silêncio — jamais respondi injúria com injúria.
 
 ### Discurso II — O futuro do Espiritismo e o combate ao materialismo
 

@@ -31,4 +31,4 @@ Passou por perturbação intensa e prolongada. Dias após a morte, ainda se sent
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Auguste Michel". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Auguste Michel". Trad. Maria Leonor Loureiro. IPEAK.

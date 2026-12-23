@@ -50,7 +50,7 @@ Análise dos quatro solos como representações da diversidade evolutiva, com id
 - **Entre espinhos** — pessoas materialistas para quem os prazeres e confortos da vida material são prioridade absoluta. *"Os cuidados do mundo, a sedução da riqueza e as ambições de outras coisas os penetram, sufocam a palavra e a tornam infrutífera"* (Mc 4:19).
 - **Terra boa** — aqueles que acumularam aprendizado espiritual suficiente para acolher a palavra e produzir frutos em graus distintos (30, 60 ou 100).
 
-A gradação no quarto solo é ancorada em 1 Coríntios 3:8-9: *"o que planta e o que rega são um, mas cada um receberá o seu galardão segundo o seu trabalho, porque nós somos colaboradores de Deus."*
+A gradação no quarto solo é ancorada em 1 Coríntios 3:8-9: *"o que planta e o que rega são um, mas cada um receberá o seu galardão segundo o seu trabalho. Porque nós somos colaboradores de Deus."*
 
 ### Parte 3 — Os quatro solos (aprofundamento doutrinário)
 
@@ -70,7 +70,7 @@ Marcos 4:13 — *"se não compreendeis essa parábola, como podereis entender to
 
 A leitura espírita rejeita a interpretação fatalista do texto. Os quatro solos não descrevem **tipos** de pessoas (como se houvesse um grupo permanentemente indiferente, outro permanentemente entusiasmado-mas-superficial etc.), mas **estágios** pelos quais o mesmo Espírito passa em sua jornada evolutiva. A Lei do Progresso garante que cedo ou tarde todos atingirão a terra boa — porque o progresso é estrutural, não opcional (LE, q. 776-800).
 
-> "Pela lei do progresso, que alcança todos os seres da criação, cedo ou tarde todos os habitantes do planeta desenvolverão o aprendizado espiritual necessário." (síntese de Carlos Mendonça, *Parábola do Semeador EELDE*, parte 2)
+Pela lei do progresso, que alcança todos os seres da criação, cedo ou tarde todos os habitantes do planeta desenvolverão o aprendizado espiritual necessário. (síntese de Carlos Mendonça, *Parábola do Semeador EELDE*, parte 2)
 
 ### Gradação na terra boa — colaboração com Deus
 
@@ -78,7 +78,7 @@ O segundo aporte distintivo da série, ausente da palestra de vídeo único, é 
 
 ### Caridade na convivência com solos diferentes
 
-O fechamento da série (parte 4) introduz um eixo que a versão condensada não desenvolve: **conviver com a diversidade evolutiva é exercício de caridade**. Não se trata apenas de identificar em qual solo o estudante está; trata-se de **acolher** os solos diferentes que o cercam, sem julgar o ritmo alheio. *"Cada um está no seu tempo certo, cada um está no seu momento escolhido para estar"* — formulação que articula o convite de Mc 4:23 (*"quem tem ouvidos de ouvir, que ouça"*) à Lei de Justiça, Amor e Caridade (LE q. 873-919).
+O fechamento da série (parte 4) introduz um eixo que a versão condensada não desenvolve: **conviver com a diversidade evolutiva é exercício de caridade**. Não se trata apenas de identificar em qual solo o estudante está; trata-se de **acolher** os solos diferentes que o cercam, sem julgar o ritmo alheio. *"Cada um está no seu tempo certo, cada um está no seu momento escolhido para estar"* — formulação que articula o convite de Mc 4:23 (*"quem tem ouvidos de ouvir, que ouça"*) à Lei de Justiça, Amor e Caridade (LE q. 873-892).
 
 ## Conceitos tratados
 

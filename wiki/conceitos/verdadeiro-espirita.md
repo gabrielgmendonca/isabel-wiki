@@ -50,7 +50,7 @@ A distinção entre as três categorias explica "anomalias aparentes" no movimen
 
 ## Aplicação prática
 
-O autoexame constante é o caminho: Fiz o bem que podia? Sacrifiquei algum interesse em favor do próximo? (LE, Conclusão, item III). A caridade não é só esmola — é indulgência, perdão, benevolência em todas as relações. Quem se diz espírita sem praticar a caridade dá de si mesmo o mais formal desmentido (ESE, cap. XV, item 10).
+O autoexame constante é o caminho: "ao fim do dia, interrogava a minha consciência, passava revista ao que fizera e perguntava a mim mesmo se não faltara a algum dever" (Santo Agostinho, LE, q. 919a). A caridade não é só esmola — é indulgência, perdão, benevolência em todas as relações. Quem se diz espírita sem praticá-la contradiz a máxima que o Espiritismo apresenta "como regra": *Fora da caridade não há salvação* (ESE, cap. XV, item 10).
 
 ## Páginas relacionadas
 
@@ -65,6 +65,6 @@ O autoexame constante é o caminho: Fiz o bem que podia? Sacrifiquei algum inter
 
 ## Fontes
 
-- Kardec, Allan. *Viagem Espírita em 1862*. Discurso I — "Questões pessoais e adversários".
+- Kardec, Allan. *Viagem Espírita em 1862*. Discurso I (passagem sobre as questões pessoais e os adversários).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. XV ("Fora da caridade não há salvação") e Cap. XVII ("Sede perfeitos"). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Livro dos Espíritos*. Parte 3, cap. XII, q. 893–919; Conclusão, item III. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*. Parte 3, cap. XII, q. 893–919. Trad. Guillon Ribeiro. FEB.

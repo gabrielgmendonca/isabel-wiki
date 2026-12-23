@@ -14,7 +14,7 @@ Dois tipos de sofrimento que o Espírito experimenta na existência corporal: as
 
 ### Distinção entre prova e expiação
 
-A encarnação é imposta a uns como expiação, a outros como missão. "A vida material é uma prova que lhes cumpre sofrer repetidamente, até que hajam atingido a absoluta perfeição; é uma espécie de filtro ou depurador de onde saem mais ou menos purificados" (LE, Parte 2, cap. I, Introdução).
+A encarnação é imposta a uns como expiação, a outros como missão. "A vida material é uma prova que lhes cumpre sofrer repetidamente, até que hajam atingido a absoluta perfeição; é uma espécie de filtro ou depurador de onde saem mais ou menos purificados" (LE, Introdução, item VI).
 
 - **Prova**: dificuldade que o Espírito solicita para testar suas forças e adquirir méritos. O Espírito errante pode escolher o gênero de prova, embora nem sempre esteja em condições de escolher com acerto (LE, q. 258–262).
 - **Expiação**: sofrimento que é consequência direta de faltas passadas. Não é escolhido, mas aceito como condição da nova encarnação.
@@ -29,7 +29,7 @@ Esse polo — o sofrimento que **criamos agora**, por uso indevido do [[wiki/con
 
 > "As vicissitudes da vida são sempre a punição das faltas atuais? — Não; já dissemos: são provas impostas por Deus, ou que vós mesmos escolhestes como Espíritos, antes de encarnardes, para expiação das faltas cometidas em outra existência" (LE, q. 984)
 
-O Espírito pode também sofrer sem culpa própria aparente, por missão de abnegação ou pela própria fragilidade diante de provas escolhidas com excesso de confiança (LE, q. 259).
+O Espírito pode também sofrer sem que isso denote uma falta determinada: muitas vezes são simples provas que ele buscou para se depurar e progredir (ESE, cap. V, item 9). Pode também escolher uma prova acima de suas forças e sucumbir (LE, q. 269).
 
 ### Escolha das provas
 
@@ -47,8 +47,8 @@ A [[wiki/obras/epistola-aos-hebreus|Epístola aos Hebreus]], no cap. 12, formula
 
 Três convergências com Kardec:
 
-1. **Pai dos espíritos** (12:9) — Deus é chamado literalmente "Pai dos espíritos", em contraste com "pais segundo a carne". Paternidade **ontológica**, não apenas biológica — eco do princípio afirmado em LE q. 1 (Deus como causa primária) e coerente com a doutrina espírita da paternidade divina universal sobre os seres espirituais.
-2. **Correção pedagógica, não castigo** (12:10) — "para nosso proveito, para sermos participantes da sua santidade". É **exatamente** o que ensina ESE cap. V, item 12: "o sofrimento é o único meio de levar o Espírito à reflexão, ao arrependimento e à melhora". A prova é educação, não vingança.
+1. **Pai dos espíritos** (12:9) — Deus é chamado literalmente "Pai dos espíritos", em contraste com "pais segundo a carne". Paternidade **ontológica**, não apenas biológica — cf. LE q. 77 ("somos seus filhos, pois que somos obra sua") e coerente com a doutrina espírita da paternidade divina universal sobre os seres espirituais.
+2. **Correção pedagógica, não castigo** (12:10) — "para nosso proveito, para sermos participantes da sua santidade". Converge com ESE cap. V, item 10, sobre as provações da vida: "São o remédio que limpa as chagas e cura o doente. Quanto mais grave é o mal, tanto mais enérgico deve ser o remédio". A prova é educação, não vingança.
 3. **Fruto pacífico de justiça nos exercitados por ela** (12:11) — a prova bem atravessada produz **virtude concreta**. Coerente com LE q. 258–262 (as provas escolhidas pelo Espírito com vistas ao aperfeiçoamento) e com o conceito de [[wiki/conceitos/resignacao|resignação]] ativa.
 
 A **corrigibilidade** é signo de filiação: "se estais sem disciplina [...] sois então bastardos, e não filhos" (12:8). Quem se deixa corrigir e aprende é filho; quem se endurece, afasta-se — chave de leitura coerente com o livre-arbítrio (LE q. 843) e com a classificação dos Espíritos endurecidos em C&I 2ª parte cap. VII.
@@ -72,6 +72,6 @@ Distinguir prova de expiação ajuda a evitar dois extremos comuns: culpar a si 
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. I (Introdução); q. 258–262; Parte 4, cap. II, q. 984–989. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. III. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. III. Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. III — "Há muitas moradas na casa de meu Pai"; cap. V — "Bem-aventurados os aflitos", itens 4–5 ("Causas atuais das aflições"). Trad. Guillon Ribeiro. FEB.
 - PEREIRA, Yvonne do Amaral ([[wiki/personalidades/yvonne-pereira|Frederico Francisco]]). *À Luz do Consolador*. Rio de Janeiro: FEB, 1997 (*Tormentos voluntários*; *Destino e livre-arbítrio*). Ver [[wiki/obras/a-luz-do-consolador]].

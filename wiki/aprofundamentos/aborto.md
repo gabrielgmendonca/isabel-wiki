@@ -12,7 +12,7 @@ status: rascunho
 
 O aborto é tratado por Kardec dentro do bloco **"União da alma e do corpo. Aborto"** do Livro dos Espíritos (LE q. 344-360), na sequência imediata das questões sobre o regresso à vida corpórea (q. 330-343). O tema é, portanto, doutrinariamente **subordinado à fenomenologia da reencarnação** — não é capítulo de moral autônomo, e sim aplicação da doutrina geral da união alma-corpo a um caso concreto. A condenação moral aparece em q. 358 e q. 750 (infanticídio), mas só é inteligível à luz das 14 questões anteriores que descrevem como, quando e em que medida o Espírito designado se vincula ao corpo em formação.
 
-Kardec retoma a doutrina poucos meses depois da publicação do LE numa **nota corretiva da Revista Espírita** (março/1858), à margem de uma comunicação em que o Espírito comunicante situara a união alma-corpo num momento posterior à concepção. Essa nota é a única reafirmação direta do tema no Kardec complementar: o Pentateuco fixa o ensino, a RE confirma, e o ESE/LM/Gênese não desenvolvem o ponto.
+Kardec retoma a doutrina menos de um ano depois da publicação do LE numa **nota corretiva da Revista Espírita** (março/1858), à margem de uma comunicação em que o Espírito comunicante situara a união alma-corpo num momento posterior à concepção. *A Gênese* volta à união desde a concepção (cap. XI, itens 18 e 20): um laço fluídico, expansão do perispírito, liga o Espírito ao gérmen "desde o momento da concepção". Sobre o aborto em si, porém, o ensino está no LE.
 
 A codificação **não tematiza casos contemporâneos** que dominam o debate moderno do aborto — estupro, anencefalia, gestação ectópica, métodos contraceptivos abortivos, prazos legais. Para a aplicação fina desses casos, o estudante depende (a) da extensão dos princípios fixados em q. 344-360, (b) dos complementares de nível 3 que tratam o tema com vocabulário do séc. XX (Emmanuel em *Vida e Sexo*, André Luiz em *Evolução em Dois Mundos* e *E a Vida Continua…*) e (c) do bom senso, à luz da hierarquia de autoridade. Este aprofundamento **agrega** o que está espalhado; não inova doutrina.
 
@@ -26,8 +26,8 @@ A doutrina é precisa quanto ao instante:
 
 Três notas operativas decorrem:
 
-- **A concepção marca o início, não a completude.** O Espírito está designado e ligado por laço fluídico, mas não encarnado no sentido pleno. A encarnação se completa quando a criança respira ("o grito que então solta anuncia que ela se conta no número dos vivos"). Entre concepção e nascimento há um continuum de adesão crescente — princípio que André Luiz desdobrará em fisiologia detalhada (ver eixo 5).
-- **A designação é definitiva, mas o vínculo é frágil.** Outro Espírito não substitui o designado, mas o designado pode renunciar ao corpo "se recua diante da prova que escolheu. Em tal caso, porém, a criança não vinga" (q. 345). Isto é, o aborto espontâneo nas primeiras semanas pode ter no recuo do reencarnante uma de suas causas — Kardec não a transforma em regra, mas registra a possibilidade.
+- **A concepção marca o início, não a completude.** O Espírito está designado e ligado por laço fluídico, mas não encarnado no sentido pleno. A encarnação se completa quando a criança respira ("o grito que então solta anuncia que ela se conta no número dos vivos"). Entre concepção e nascimento há um continuum de adesão crescente — princípio que André Luiz desdobrará em fisiologia detalhada (ver eixo 7a).
+- **A designação é definitiva, mas o vínculo é frágil.** Outro Espírito não substitui o designado, mas o designado pode renunciar ao corpo se "recua diante da prova que escolheu. Em tal caso, porém, a criança não vinga" (q. 345). Isto é, o aborto espontâneo pode ter no recuo do reencarnante uma de suas causas — Kardec não a transforma em regra, mas registra a possibilidade.
 - **Faculdades em perturbação progressiva.** Durante a gestação, o Espírito está "mais ou menos" em posse de suas faculdades, em estado análogo ao do encarnado durante o sono; à medida que se aproxima o nascimento, "suas ideias se apagam, assim como a lembrança do passado" (q. 351). Princípio que sustenta a doutrina do esquecimento das vidas anteriores no recém-nascido.
 
 ### 2. O status moral do feto (q. 353-356, q. 360)
@@ -36,7 +36,7 @@ A doutrina recusa simultaneamente dois reducionismos:
 
 > *"O Espírito que o vai animar existe, de certo modo, fora dele. O feto não tem pois, propriamente falando, uma alma, visto que a encarnação está apenas em via de operar-se. Acha-se, entretanto, ligado à alma que virá a possuir."* (LE, q. 353)
 
-Não é "amontoado de células" (a alma designada já está ligada por laço fluídico desde a concepção); mas também não é "pessoa completa no sentido pleno" (a encarnação só se consuma com a respiração). O feto vive "vida vegetal e animal" (q. 354) — terminologia aristotélica reapropriada — completada em vida espiritual ao nascer.
+Não é "amontoado de células" (a alma designada já está ligada por laço fluídico desde a concepção); mas também não é *pessoa completa no sentido pleno* (a encarnação só se consuma com a respiração). O feto vive "vida vegetal e animal" (q. 354) completada em vida espiritual ao nascer.
 
 Os **natimortos** recebem tratamento residual em q. 355-356: alguns nascem porque o Espírito designado fugiu à prova; outros porque o corpo é constitucionalmente inviável; **alguns nem sequer tinham Espírito designado** — "tais crianças então só vêm em função de seus pais" (q. 356). Essa última categoria é teologicamente importante: Kardec **não** afirma que toda gestação envolve um Espírito reencarnante. Há corpos que se formam para servir a uma prova dos pais, sem encarnação programada — princípio que o estudante moderno pode mobilizar ao pensar gestações inviáveis (ver eixo 8).
 
@@ -56,10 +56,10 @@ Os dois núcleos doutrinários sobre o aborto provocado:
 
 Quatro pontos doutrinariamente decisivos:
 
-- **A consequência para o Espírito reencarnante é "existência nula".** Não há agravamento moral no Espírito que perde o corpo (ele é vítima, não réu); há prejuízo de oportunidade. As provas e a missão programadas ficam adiadas para nova reencarnação. Princípio coerente com q. 349 ("nem sempre é suprida imediatamente").
+- **A consequência para o Espírito reencarnante é "existência nula".** Não há agravamento moral no Espírito que perde o corpo (ele é vítima, não réu); há prejuízo de oportunidade. As provas e a missão programadas ficam adiadas para nova reencarnação. Princípio coerente com q. 349 ("Nem sempre o é imediatamente").
 - **A criminalidade independe do período da gestação.** "Em qualquer período" — o argumento que sustenta a permissão até a 12ª/14ª/22ª semana, conforme legislações modernas, não tem amparo na doutrina codificada. O laço fluídico existe desde a concepção (q. 344); a interrupção em qualquer momento da gestação rompe o pacto.
 - **A culpa recai sobre quem provoca, não sobre o Espírito.** A formulação "uma mãe, **ou quem quer que seja**" é importante: pais que pressionam, parceiros que abandonam, médicos que executam, Estados que coagem — todos os agentes da provocação compartilham responsabilidade. A redução jurídica moderna do crime ao corpo da gestante é estranha à formulação de Kardec.
-- **O critério moral é "impedir uma alma de passar pelas provas".** Não é o "matar uma vida humana" no sentido católico (a "alma plena" só está completa ao nascer), nem o "remover um aglomerado celular" no sentido secular (o laço fluídico já está estabelecido). É uma terceira posição: **o aborto provocado é crime contra a economia reencarnatória** — interrompe um plano de provas pactuado entre o Espírito que reencarna e a Espiritualidade que o assiste.
+- **O critério moral é impedir "uma alma de passar pelas provas".** Não é o *matar uma vida humana* no sentido católico (a "alma plena" só está completa ao nascer), nem o *remover um aglomerado celular* no sentido secular (o laço fluídico já está estabelecido). É uma terceira posição: **o aborto provocado é crime contra a economia reencarnatória** — interrompe um plano de provas pactuado entre o Espírito que reencarna e a Espiritualidade que o assiste.
 
 ### 4. O caso de risco à vida da mãe (q. 359)
 
@@ -71,7 +71,7 @@ O ponto é frequentemente esquecido em discussões kardecistas que reduzem o abo
 
 A linguagem é cuidadosa: não diz "permitido", diz "preferível". Não há aqui uma cláusula de fair-use moral em que tudo se equipara — há uma hierarquização ontológica. Mas a porta está aberta: em risco real à vida da gestante, a interrupção não é o crime de q. 358.
 
-A linha entre "risco à vida" e "risco à saúde", "ao bem-estar", "ao projeto de vida" é deixada ao discernimento do estudante. Kardec não desenvolve casuística; o princípio é a conservação do existente sobre o em-formação quando há conflito real entre os dois.
+A linha entre "risco à vida" e "risco à saúde", "ao bem-estar", *ao projeto de vida* é deixada ao discernimento do estudante. Kardec não desenvolve casuística; o princípio é a conservação do existente sobre o em-formação quando há conflito real entre os dois.
 
 ### 5. Infanticídio (LE q. 750)
 
@@ -79,13 +79,13 @@ Estendendo a moldura:
 
 > *"Qual o mais condenável aos olhos de Deus, o parricídio ou o infanticídio?* — Ambos o são igualmente, porque todo crime é um crime."* (LE, q. 750)
 
-A equivalência moral entre parricídio e infanticídio é doutrinariamente importante: nem a fragilidade do recém-nascido nem o vínculo paterno-filial autorizam gradação. O infanticídio (após o nascimento — encarnação plena) é categoricamente **mais grave** que o aborto provocado (antes do nascimento — encarnação em via de consumar-se), mas a doutrina recusa a leitura inversa que veria no aborto algo "menos sério" por proximidade.
+A equivalência moral entre parricídio e infanticídio é doutrinariamente importante: nem a fragilidade do recém-nascido nem o vínculo paterno-filial autorizam gradação. Kardec não compara o infanticídio com o aborto provocado: a q. 750 trata do primeiro, e a q. 358 chama o segundo de crime.
 
-A questão 751 acrescenta nuance histórica relevante: o desenvolvimento intelectual de uma cultura não garante o juízo moral correto. Civilizações que consagraram o infanticídio em legislação (Esparta, povos da Antiguidade) "apenas sabem" — desenvolvimento intelectual sem desenvolvimento moral. O argumento "tal país já legalizou" não tem peso doutrinário.
+A questão 751 acrescenta nuance histórica relevante: o desenvolvimento intelectual de uma cultura não garante o juízo moral correto. Civilizações que consagraram o infanticídio em legislação (Esparta, povos da Antiguidade) "apenas sabem" — desenvolvimento intelectual sem desenvolvimento moral. O argumento *tal país já legalizou* não tem peso doutrinário.
 
 ### 6. Confirmação na Revista Espírita (março/1858)
 
-Poucos meses após a publicação do LE (abril/1857), Kardec recebe uma comunicação em que um Espírito situa a união alma-corpo num momento posterior à concepção. A nota redacional é direta:
+Menos de um ano após a publicação do LE (abril/1857), Kardec recebe uma comunicação em que um Espírito situa a união alma-corpo num momento posterior à concepção. A nota redacional é direta:
 
 > *"Nota: A teoria dada por este Espírito sobre o instante da união da alma ao corpo não é bem exata. A união começa desde a concepção, isto é, desde o momento em que o Espírito, sem estar encarnado, liga-se ao corpo por um laço fluídico que se vai reforçando cada vez mais, até o nascimento. A encarnação só se completa quando a criança respira (Vide o Livro dos Espíritos, n.º 344 e seguintes)."* (RE, mar/1858, "Palestras familiares de além-túmulo")
 
@@ -95,11 +95,11 @@ A nota é metodologicamente reveladora: comunicações mediúnicas, mesmo de Esp
 
 Kardec não desenvolveu fisiologia, casuística pastoral nem aplicação clínica. Três obras de nível 3 ocupam esse espaço — sem inovar doutrina, ampliam a fenomenologia.
 
-#### 7a. *Evolução em Dois Mundos* (André Luiz, 1958, parte II, caps. 13-14): o eixo fisiológico
+#### 7a. *Evolução em Dois Mundos* (André Luiz, 1959, parte II, caps. 13-14): o eixo fisiológico
 
 A obra distingue dois quadros:
 
-- **Gestação frustrada** (cap. 13) — sem entidade reencarnante presente, "obedecendo aos moldes mentais maternos". Sem dívida grave perante a Lei. Análoga aos natimortos de LE q. 356.
+- **Gestação frustrada** (cap. 13) — sem entidade reencarnante presente, obedecendo aos moldes mentais maternos. Sem dívida grave perante a Lei. Análoga aos natimortos de LE q. 356.
 - **Aborto provocado** (cap. 14) — com entidade reencarnante presente. André Luiz descreve sequelas perispiríticas que repercutem **em vidas futuras**: prenhez ectópica, salpingites, descolamentos placentários, distúrbios endócrinos, toxemias, eritroblastose por incompatibilidade Rh, problemas cardíacos. A linguagem é severa, a tese é fisiológica:
 
 > *"A mulher e o homem, acumpliciados nas ocorrências do aborto delituoso, mas principalmente a mulher, cujo grau de responsabilidade nas faltas dessa natureza é muito maior […] desajustam as energias psicossomáticas, com mais penetrante desequilíbrio do centro genésico, implantando nos tecidos da própria alma a sementeira de males que frutescerão, mais tarde, em regime de produção a tempo certo."* (André Luiz / Chico Xavier + Waldo Vieira, *Evolução em Dois Mundos*, parte II, cap. 14)
@@ -116,13 +116,13 @@ O aborto criminoso aparece como "um dos grandes fornecedores das moléstias de e
 
 #### 7c. *Missionários da Luz* (André Luiz/Chico Xavier, 1945, cap. 13-15): o eixo do planejamento reencarnatório
 
-Sem capítulo explícito sobre aborto, a obra oferece o **substrato fisiológico** que sustenta a posição moral: a reencarnação assistida envolve reconciliação prévia com Espíritos credores, leitura de mapas cromossômicos pelos Construtores, redução perispiritual do reencarnante e fecundação dirigida em casos de missão. Os primeiros 21 dias da gestação são descritos como "delicados serviços de magnetização celular"; Herculano "não arreda da câmara" durante os meses de gestação, defendendo o templo maternal contra forças menos dignas. Dado esse pano de fundo operacional, o aborto provocado aparece como **rompimento de um pacto que envolveu múltiplos agentes espirituais**, não apenas a recusa privada de uma gestação. Ver tratamento sistemático em [[wiki/conceitos/planejamento-reencarnatorio]].
+Sem capítulo explícito sobre aborto, a obra oferece o **substrato fisiológico** que sustenta a posição moral: a reencarnação assistida envolve reconciliação prévia com Espíritos credores, leitura de mapas cromossômicos pelos Construtores, redução perispiritual do reencarnante e fecundação dirigida em casos de missão. Os primeiros 21 dias da gestação são descritos como "delicados serviços de magnetização celular"; Herculano "não arredou da câmara" durante os meses de gestação, defendendo o templo maternal contra forças menos dignas. Dado esse pano de fundo operacional, o aborto provocado aparece como **rompimento de um pacto que envolveu múltiplos agentes espirituais**, não apenas a recusa privada de uma gestação. Ver tratamento sistemático em [[wiki/conceitos/planejamento-reencarnatorio]].
 
-A obra também registra o caso paradigmático de **fracasso reencarnatório por leviandade da mãe** (cap. 15 — Cesarina, gestante no sétimo mês com dois abortos prévios, sai a noitada de bar contra o conselho amigo; Apuleio retira preventivamente o reencarnante). A doutrina ali é nítida: "A maioria, em regra geral, origina-se do recuo inesperado dos pais terrestres, diante das sagradas obrigações assumidas, ou aos excessos de leviandade e inconsciência criminosa das mães, menos preparadas na responsabilidade e na compreensão para este ministério divino."
+A obra também registra o caso paradigmático de **fracasso reencarnatório por leviandade da mãe** (cap. 15 — Cesarina, gestante no sétimo mês com dois abortos prévios, sai a noitada de bar contra o conselho amigo; Apuleio retira preventivamente o reencarnante). A doutrina ali é nítida: A maioria, "em regra geral, origina-se do recuo inesperado dos pais terrestres, diante das sagradas obrigações assumidas, ou aos excessos de leviandade e inconsciência criminosa das mães, menos preparadas na responsabilidade e na compreensão para este ministério divino."
 
 #### 7d. *E a Vida Continua…* (André Luiz/Chico Xavier, 1968): o caso Evelina e o aborto terapêutico
 
-Único caso narrativo na série André Luiz que registra **aborto terapêutico** (interrupção médica por risco real, não criminoso) numa protagonista doutrinariamente exemplar. Evelina Serpa, católica praticante, casada havia seis anos, perdera "por aborto terapêutico o único filho concebido". A obra **não estigmatiza** o caso — Evelina é a heroína espiritual do livro, encerra-o em matrimônio espiritual com Ernesto. O tratamento narrativo confirma operacionalmente a leitura de LE q. 359: aborto por risco materno não cai sob a condenação de q. 358.
+Único caso narrativo na série André Luiz que registra **aborto terapêutico** (interrupção médica por risco real, não criminoso) numa protagonista doutrinariamente exemplar. Evelina Serpa, católica praticante, casada havia seis anos, perdera por aborto terapêutico o único filho concebido. A obra **não estigmatiza** o caso — Evelina é a heroína espiritual do livro, encerra-o em matrimônio espiritual com Ernesto. O tratamento narrativo confirma operacionalmente a leitura de LE q. 359: aborto por risco materno não cai sob a condenação de q. 358.
 
 A obra também acrescenta o cenário em que a perda do filho preparou Evelina para o serviço espiritual posterior: tutela do Espírito Túlio Mancini em ajuste, mediunização de Caio no cemitério, condução do esquema reencarnatório de 30 anos sob orientação do Instrutor Ribas. Princípio: a interrupção da gestação por risco real, longe de fechar destinos, pode abrir tarefas reparadoras de outra ordem.
 
@@ -133,8 +133,8 @@ A obra também acrescenta o cenário em que a perda do filho preparou Evelina pa
 Kardec não casuístiza, mas os princípios fixados em q. 344-360 e q. 750-751 permitem ler com sobriedade os casos modernos mais discutidos. Em todos, a regra de método é: **não inventar doutrina; explicitar o que se segue dos princípios e o que fica em zona de discernimento pastoral**.
 
 - **Risco real à vida da mãe** — q. 359 explícito. Interrupção é "preferível"; não é crime de q. 358. Cobertura clínica de **gestação ectópica** (tubária) entra aqui: o feto é por definição inviável no local em que se implantou, e a vida da gestante está em risco — o quadro material é q. 359 com inviabilidade de q. 355-356.
-- **Anencefalia e inviabilidade fetal grave** — articulação de q. 355-356 (corpos não viáveis preexistem; alguns sem Espírito designado) com q. 360 (humildade diante das obras incompletas por vontade do Criador). A doutrina **não autoriza** o aborto eugênico (decidir sobre a vida com base em qualidade prevista); mas reconhece que existem corpos constitucionalmente inviáveis cuja gestação serve apenas como prova dos pais. A linha entre "deixar seguir o curso natural até onde for" e "interromper para evitar sofrimento prolongado" não é traçada por Kardec — exige discernimento pastoral, médico e familiar.
-- **Estupro** — Kardec não trata. A pergunta doutrinária honesta é: existe Espírito designado para um corpo concebido em violência? A resposta não é dada na codificação. O que está fixado é (a) a criminalidade do agressor, óbvia; (b) o caso de q. 356 — corpos sem Espírito designado existem, especialmente em concepções que não correspondem a planejamento reencarnatório; (c) a primazia da vida da mãe (q. 359) como princípio extensível a casos de risco psicológico grave. A casa espírita honesta não converte o silêncio doutrinário em condenação automática; reconhece a zona de discernimento e ampara.
+- **Anencefalia e inviabilidade fetal grave** — articulação de q. 355-356 (corpos não viáveis preexistem; alguns sem Espírito designado) com q. 360 (humildade diante das obras incompletas por vontade do Criador). A doutrina **não autoriza** o aborto eugênico (decidir sobre a vida com base em qualidade prevista); mas reconhece que existem corpos constitucionalmente inviáveis cuja gestação serve apenas como prova dos pais. A linha entre *deixar seguir o curso natural até onde for* e *interromper para evitar sofrimento prolongado* não é traçada por Kardec — exige discernimento pastoral, médico e familiar.
+- **Estupro** — Kardec não trata. A pergunta doutrinária honesta é: existe Espírito designado para um corpo concebido em violência? A resposta não é dada na codificação. O que está fixado é (a) a criminalidade do agressor, óbvia; (b) o caso de q. 356 — corpos sem Espírito designado existem, mas nada no texto permite dizer que seja esse o caso; (c) a preferência pela vida da mãe quando o nascimento a põe em perigo (q. 359); estendê-la a outros riscos é interpretação, não ensino de Kardec. A casa espírita honesta não converte o silêncio doutrinário em condenação automática; reconhece a zona de discernimento e ampara.
 - **Métodos contraceptivos abortivos vs. contraceptivos preventivos** — distinção operacional importante. O contraceptivo preventivo (que impede a fecundação) não cai sob q. 358 (não há concepção, não há laço fluídico). O abortivo (que interrompe após a concepção, ainda que precoce) cai sob "em qualquer período da gestação" (q. 358). A leitura é coerente com a doutrina, embora Kardec não trate do tema.
 - **Aborto "voluntário não-terapêutico"** — quadro central de q. 358. Crime contra a economia reencarnatória; sequelas relacionais (Emmanuel) e fisiológicas (André Luiz) em vidas seguintes; cláusula evangélica de misericórdia sempre aberta. Não há circunstância atenuante que retire o ato da categoria de q. 358 quando há gestação consentida e consciente, com vínculo emocional e material compatível com o cuidado, e a interrupção é decidida por conveniência.
 
@@ -155,8 +155,8 @@ A doutrina é **conservadora em substância** (não relativiza o crime, não aut
 
 **Pontos para a casa espírita** (compatíveis com tom kardecista e cautela ética):
 
-- **Não converter silêncio doutrinário em condenação** — Kardec não tratou estupro, anencefalia, gestação ectópica. O estudante que apresenta esses temas como "Kardec ensinou que…" inventa doutrina. A leitura honesta é "Kardec fixou estes princípios; segue-se que…" — com a humildade de reconhecer onde a aplicação exige discernimento.
-- **q. 359 é parte do ensino, não exceção menor** — palestras que apresentam o aborto como "crime sempre, sem exceção" silenciam o próprio Kardec. Risco real à vida da mãe é caso autorizado, e o argumento ontológico ("ainda não existe / já existe") merece ser exposto.
+- **Não converter silêncio doutrinário em condenação** — Kardec não tratou estupro, anencefalia, gestação ectópica. O estudante que apresenta esses temas como "Kardec ensinou que…" inventa doutrina. A leitura honesta é *Kardec fixou estes princípios; segue-se que…* — com a humildade de reconhecer onde a aplicação exige discernimento.
+- **q. 359 é parte do ensino, não exceção menor** — palestras que apresentam o aborto como *crime sempre, sem exceção* silenciam o próprio Kardec. Risco real à vida da mãe é caso autorizado, e o argumento ontológico ("ainda não existe [...] já existe") merece ser exposto.
 - **A cláusula evangélica de misericórdia é universal** — quem passou pelo ato não deve ser tratado como impuro permanente. André Luiz e Emmanuel são explícitos: a renovação do destino é diária, e a caridade cobre a multidão de males.
 - **O critério é a economia reencarnatória, não o vitalismo biológico** — distinção importante para o diálogo com posições católicas (que se ancoram na "alma desde a concepção" no sentido pleno) e seculares (que se ancoram em viabilidade neurológica). A posição de Kardec é uma terceira via: laço fluídico desde a concepção, encarnação plena ao nascer, crime quando a interrupção rompe o pacto reencarnatório.
 - **Acolhimento prático** — gestantes em situação difícil que procuram a casa espírita precisam de orientação informada, não de juízo. Os autores nível 3 (Emmanuel especialmente) modelam o tom: clareza doutrinária sem condenação pessoal, "abstende-vos de censura e condenação" (Emmanuel, *Vida e Sexo*, cap. 26).
@@ -164,12 +164,12 @@ A doutrina é **conservadora em substância** (não relativiza o crime, não aut
 **Comparações e desdobramentos futuros:**
 
 - **Joanna de Ângelis / Divaldo Franco** — Série Psicológica (1989-2011), psicologia transpessoal e neurobiologia integradas ao Pentateuco. Não trata o aborto em capítulo monográfico, mas a sistematização da sexualidade joanniana está em [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]].
-- **Hammed / Francisco do Espírito Santo Neto** — *Renovando Atitudes*, *Tudo Vale a Pena*. A ingerir para verificar tratamento direto.
-- **Léon Denis** — não desenvolve o tema diretamente (*O Problema do Ser, do Destino e da Dor* trata reencarnação e perispírito, mas não aborto). Nível 2 europeu fica silente.
+- **Hammed / Francisco do Espírito Santo Neto** — *Renovando Atitudes. A ingerir para verificar tratamento direto.
+- **Léon Denis** — não desenvolve o tema diretamente (*O Problema do Ser, do Destino e da Dor* trata reencarnação e perispírito, mas não aborto).
 
 ## Conceitos relacionados
 
-- [[wiki/conceitos/encarnacao]] — moldura de Kardec ampla (LE q. 344-345 como abertura)
+- [[wiki/conceitos/encarnacao]] — moldura ampla em Kardec (LE q. 344-345 como abertura)
 - [[wiki/conceitos/reencarnacao]] — pacto reencarnatório que o aborto interrompe
 - [[wiki/conceitos/perispirito]] — laço fluídico desde a concepção
 - [[wiki/conceitos/planejamento-reencarnatorio]] — fenomenologia detalhada (Missionários da Luz, caps. 13-15)
@@ -178,7 +178,7 @@ A doutrina é **conservadora em substância** (não relativiza o crime, não aut
 - [[wiki/conceitos/expiacao-e-reparacao]] — porta evangélica da misericórdia
 - [[wiki/aprofundamentos/sexualidade-em-andre-luiz]] — eixo fisiológico, *Evolução em Dois Mundos* parte II caps. 13-14
 - [[wiki/aprofundamentos/sexualidade-em-emmanuel]] — eixo relacional/obsessivo, *Vida e Sexo* cap. 17
-- [[wiki/obras/evolucao-em-dois-mundos]] — fonte primária (1958)
+- [[wiki/obras/evolucao-em-dois-mundos]] — fonte primária (1959)
 - [[wiki/obras/vida-e-sexo]] — fonte primária (1970)
 - [[wiki/obras/missionarios-da-luz]] — substrato fisiológico (1945)
 - [[wiki/obras/e-a-vida-continua]] — caso Evelina, aborto terapêutico (1968)
@@ -186,8 +186,9 @@ A doutrina é **conservadora em substância** (não relativiza o crime, não aut
 ## Fontes
 
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 344-360 (União da alma e do corpo. Aborto), q. 750-751 (infanticídio). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
+- KARDEC, Allan. *A Gênese*, cap. XI, itens 18 e 20 (união do Espírito ao corpo desde a concepção). Edição: [[raw/kardec/pentateuco/genese]].
 - KARDEC, Allan. *Revista Espírita — Jornal de Estudos Psicológicos*, ano I, mar/1858, "Palestras familiares de além-túmulo" (nota redacional sobre o instante da união alma-corpo, em referência a *O Livro dos Espíritos*, n.º 344 e seguintes). Edição: [[raw/kardec/revista-espirita/1858/03-marco]].
-- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1958. Parte II, caps. 13-14. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
+- XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1959. Parte II, caps. 13-14. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
 - XAVIER, Francisco Cândido (Emmanuel). *Vida e Sexo*. Rio de Janeiro: FEB, 1970. Cap. 17 (Aborto), cap. 26 (cláusula final pastoral). Edição: [[raw/mediuns/chico-xavier/emmanuel/vida-e-sexo]].
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. Rio de Janeiro: FEB, 1945. Caps. 13-15 (planejamento reencarnatório, fracasso reencarnatório por leviandade — caso Cesarina). Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - XAVIER, Francisco Cândido (André Luiz). *E a vida continua…* Rio de Janeiro: FEB, 1968. Caso Evelina Serpa (aborto terapêutico). Edição: [[raw/mediuns/chico-xavier/andre-luiz/e-a-vida-continua]].

@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição
 
-Cunhagem joanniana para o **amor como medida terapêutica** — aplicação prática da [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] (LE q. 873-919) ao tratamento das paixões inferiores, dos conflitos sociais e das enfermidades psicossomáticas. Lê o ensinamento de Jesus ("Amai-vos uns aos outros") como **proposta clínica** e não apenas moral, articulando-a aos achados contemporâneos da [[wiki/conceitos/jesus-psicoterapeuta|psicoterapia espírita]] e da Psiconeuroimunologia.
+Cunhagem joanniana para o **amor como medida terapêutica** — aplicação prática da [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] (LE q. 873-892) ao tratamento das paixões inferiores, dos conflitos sociais e das enfermidades psicossomáticas. Lê o ensinamento de Jesus ("Amai-vos uns aos outros") como **proposta clínica** e não apenas moral, articulando-a aos achados contemporâneos da [[wiki/conceitos/jesus-psicoterapeuta|psicoterapia espírita]] e da Psiconeuroimunologia.
 
 A formulação canônica está em [[wiki/obras/desperte-e-seja-feliz]] (cap. 22): *"Amorterapia — eis a proposta de Jesus."*
 
@@ -18,7 +18,7 @@ A formulação canônica está em [[wiki/obras/desperte-e-seja-feliz]] (cap. 22)
 
 ### Lei de Justiça, Amor e Caridade
 
-A base doutrinária está nas q. 873-919 do *Livro dos Espíritos*, na **Lei de Justiça, Amor e Caridade** — a última e mais alta das dez leis morais. Kardec resume:
+A base doutrinária está nas q. 873-892 do *Livro dos Espíritos*, na **Lei de Justiça, Amor e Caridade** — a última e mais alta das dez leis morais. Kardec resume:
 
 > "Fora da caridade não há salvação." (ESE, cap. XV, item 5)
 
@@ -34,13 +34,13 @@ Esta distinção é decisiva para a amorterapia: amar o adversário não é conf
 
 ### Cura pelo amor — o exemplo de Jesus
 
-Em ESE cap. V, item 12, Kardec articula a cura pelo amor como traço característico do Mestre: *"Sempre que Jesus curava, envolvia o paciente em sucessivas ondas de amor."* O amor é causa eficiente da harmonia, não apenas seu sintoma.
+Joanna de Ângelis descreve a cura pelo amor como traço característico do Mestre: *"Sempre que Jesus curava, envolvia o paciente em sucessivas ondas de amor."* (*Desperte e Seja Feliz*) O amor é causa eficiente da harmonia, não apenas seu sintoma.
 
 ## Desenvolvimento em Joanna de Ângelis
 
 ### Antecedente em *O Ser Consciente* (1993)
 
-Em [[wiki/obras/o-ser-consciente]] cap. 24, Joanna já mencionava "a base da amorterapia" como ancoragem da Lei de Justiça, Amor e Caridade. O termo aparece em registro técnico, sem desenvolvimento próprio.
+Em [[wiki/obras/o-ser-consciente]] cap. 24, Joanna já empregava o termo: "A amorterapia tem as suas diretrizes firmadas no ensinamento evangélico, proposto por Jesus" — o mandamento de amar a Deus e ao próximo como a si mesmo —, com ênfase no auto-amor como recurso de equilíbrio e saúde.
 
 ### Formulação plena em *[[wiki/obras/desperte-e-seja-feliz|Desperte e Seja Feliz]]* (1996, cap. 22)
 
@@ -64,7 +64,7 @@ A amorterapia é a contraparte sociomoral do que [[wiki/conceitos/medico-interno
 
 > "Amorterapia, portanto, é o processo mediante o qual se pode contribuir conscientemente em favor de uma sociedade mais saudável, logo, mais justa e nobre. Essa terapia decorre do **auto-amor**, quando o ser se enriquece de estima por si mesmo […] e, esplendente de alegria, reparte com as demais pessoas o sentimento que o assinala."
 
-A novidade do cap. 60 é a **ancoragem psiconeuroimunológica direta**: o pensamento amoroso "estimula os neurônios à produção de enzimas saudáveis que respondem pela harmonia do sistema nervoso simpático e estímulo das glândulas de secreção endócrina, superando as toxinas […] e a deficiência imunológica". O amor é tratado como vetor mensurável de **imunoglobulinas** que "preservam o organismo físico de várias infecções", articulando a Psiconeuroimunologia ao ensino de Kardec da [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]].
+A novidade do cap. 60 é a **ancoragem psiconeuroimunológica direta**: o pensamento amoroso "estimula os neurônios à produção de enzimas saudáveis que respondem pela harmonia do sistema nervoso simpático e estímulo das glândulas de secreção endócrina, superando as toxinas de qualquer natureza, responsáveis pelos processos degenerativos e pela deficiência imunológica". A alegria de viver estimularia a multiplicação de **imunoglobulinas** que "preservam o organismo físico de várias infecções", articulando a Psiconeuroimunologia ao ensino de Kardec da [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]].
 
 ### Cristalização final em *Conflitos Existenciais* (2005)
 
@@ -105,7 +105,7 @@ A amorterapia opera em três campos:
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 873-919 (Lei de Justiça, Amor e Caridade).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 873-892 (Lei de Justiça, Amor e Caridade).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. XI (Amar o próximo como a si mesmo); cap. XII (Amar os inimigos); cap. XV (Fora da caridade não há salvação) e item 5 do mesmo capítulo.
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *[[wiki/obras/desperte-e-seja-feliz|Desperte e Seja Feliz]]*, cap. 22 — "Amorterapia". Salvador: LEAL, 1996.
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *O Ser Consciente*, cap. 24. Salvador: LEAL, 1993.

@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Filha de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e de [[wiki/personalidades/livia|Lívia]], irmã de [[wiki/personalidades/marcus-lentulus|Márcus Lêntulus]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Menina leprosa aos sete anos, é a razão da viagem da família à Palestina e é curada por Jesus em Cafarnaum. Na 2ª parte, já moça, casa-se com [[wiki/personalidades/plinio-severus|Plínio Severus]]; perde a vista envenenada por ordem da prima [[wiki/personalidades/aurelia|Aurélia]] e passa os últimos anos em Pompeia, com o pai e a serva [[wiki/personalidades/ana-samaritana|Ana]]. Morre no terremoto que precede a erupção do Vesúvio, em 79, abraçada ao pai e ao marido regenerado.
+Filha de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e de [[wiki/personalidades/livia|Lívia]], irmã de [[wiki/personalidades/marcus-lentulus|Márcus Lêntulus]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Menina leprosa aos sete anos, é a razão da viagem da família à Palestina e é curada por Jesus em Cafarnaum. Na 2ª parte, já moça, casa-se com [[wiki/personalidades/plinio-severus|Plínio Severus]]; perde a vista envenenada por ordem da prima [[wiki/personalidades/aurelia|Aurélia]] e passa os últimos anos em Pompeia, com o pai e a serva [[wiki/personalidades/ana-samaritana|Ana]]. Morre no terremoto que precede a erupção do Vesúvio, em 79, abraçada ao pai e ao marido regenerado.
 
 ## Papel
 
@@ -45,6 +45,6 @@ Em *50 anos depois*, Emmanuel informa que Flávia e Márcus estavam encarnados n
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, cap. V; 2ª parte, caps. II, III, IV, VII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1939. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, cap. V; 2ª parte, caps. II, III, IV, VII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. V, item 12. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

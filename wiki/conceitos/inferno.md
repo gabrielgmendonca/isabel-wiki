@@ -50,7 +50,7 @@ As visões de santos que "visitaram" o inferno — como Santa Teresa de Ávila �
 
 O vocabulário escatológico mais carregado das tradições do inferno cristão vem do [[wiki/obras/apocalipse|Apocalipse]] joanino: *"lago de fogo e enxofre"* (Ap 19:20; 20:10, 14–15; 21:8); *"a fumaça do seu tormento sobe para todo o sempre"* (Ap 14:11; cf. 19:3); *"esta é a segunda morte"* (Ap 20:14; 21:8). Essas passagens, lidas literalmente, alimentaram diretamente as descrições medievais do inferno (Dante, *Inferno*) e os tratados sistemáticos da escolástica.
 
-A leitura espírita dissolve a literalidade aplicando a chave hermenêutica do gênero apocalíptico (alegoria moral) e os argumentos doutrinários de C&I 1ª parte caps. VI–VII (penas temporárias, proporcionais, medicinais e interrompíveis pelo arrependimento). O "lago de fogo" é **estado moral autoinfligido** pelos Espíritos que persistem no mal, não lugar físico com chamas literais; "para todo o sempre" (gr. *eis aiōnas aiōnōn*) traduz duração extensa, não infinitude metafísica (ESE cap. III, item 6, sobre o uso bíblico de "eterno"); a "segunda morte" é alegoria da [[wiki/conceitos/morte-espiritual|morte espiritual]] prolongada — atrofia moral grave mas reversível pela reforma (LE q. 1009).
+A leitura espírita dissolve a literalidade aplicando a chave hermenêutica do gênero apocalíptico (alegoria moral) e os argumentos doutrinários de C&I 1ª parte caps. VI–VII (penas temporárias, proporcionais, medicinais e interrompíveis pelo arrependimento). O "lago de fogo" é **estado moral autoinfligido** pelos Espíritos que persistem no mal, não lugar físico com chamas literais; "para todo o sempre" (gr. *eis aiōnas aiōnōn*) traduz duração extensa, não infinitude metafísica (LE q. 1009, sobre o sentido antigo de "eterno"); a "segunda morte" é alegoria da [[wiki/conceitos/morte-espiritual|morte espiritual]] prolongada — atrofia moral grave mas reversível pela reforma (LE q. 1009).
 
 Tratamento detalhado em [[wiki/divergencias/penas-eternas-em-apocalipse]].
 
@@ -73,4 +73,4 @@ A comparação sistemática entre o inferno pagão e o cristão (Plutão/Satã, 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. IV. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. IV. Trad. Maria Leonor Loureiro. IPEAK.

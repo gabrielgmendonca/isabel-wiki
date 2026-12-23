@@ -16,14 +16,14 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293894&avancada=true&tf
 ## Identificação
 
 - **Nome completo:** Zilda Gama
-- **Nascimento:** 1878, Juiz de Fora, Minas Gerais, Brasil
+- **Nascimento:** 1878, São José das Três Ilhas, região de Juiz de Fora, Minas Gerais, Brasil
 - **Desencarnação:** 1969, Brasil
 - **Função:** Professora e médium psicógrafa; uma das primeiras romancistas mediúnicas do Brasil
 - **Nível na hierarquia da wiki:** 3 — Consagrada (médium psicógrafa)
 
 ## Papel
 
-Médium psicógrafa pioneira dos romances espíritas brasileiros. Seus romances mediúnicos — *Almas Crucificadas*, *Do Calvário ao Infinito*, *Dor Suprema*, *Na Sombra e na Luz*, *Redenção* — são tradicionalmente atribuídos ao Espírito **Victor Hugo** e tratam de expiação, provas e [[wiki/conceitos/reencarnacao|reencarnação]] em chave dramática. Antecedem e abrem caminho para a tradição do romance mediúnico depois consolidada por outros médiuns da FEB.
+Médium psicógrafa de romances espíritas brasileiros. Seus romances mediúnicos — *Almas Crucificadas*, *Do Calvário ao Infinito*, *Dor Suprema*, *Na Sombra e na Luz*, *Redenção* — são tradicionalmente atribuídos ao Espírito **Victor Hugo** e tratam de expiação, provas e [[wiki/conceitos/reencarnacao|reencarnação]] em chave dramática. Antecedem e abrem caminho para a tradição do romance mediúnico depois consolidada por outros médiuns da FEB.
 
 ## Obras associadas
 

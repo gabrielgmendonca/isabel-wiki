@@ -28,7 +28,7 @@ Trabalhos ditados por intermédio de Ermance Dufaux na *Revista Espírita* de 18
 
 - **História de Joana d'Arc, ditada por ela mesma** (jan/1858) — autobiografia espiritual de [[wiki/personalidades/joana-darc]], publicada pela editora Dentu (Palais-Royal, Paris, 1858). É a única das histórias então publicada em volume separado.
 - **História de Luís XI, ditada por ele mesmo** (mar, mai e jun/1858) — *Confissões de Luís XI*, com a "rapidez de execução" de quinze dias para um "grosso volume" e detalhes inéditos sobre a política do rei (RE, mar/1858). Ver [[wiki/personalidades/luis-xi]].
-- **História de Carlos VIII, ditada por ele mesmo** — anunciada por Kardec como em preparo na mesma série; permaneceu inédita.
+- **História de Carlos VIII, ditada por ele mesmo** — em jun/1858 Kardec a dá por concluída, à espera de publicação.
 
 Dissertações morais ditadas por [[wiki/personalidades/sao-luis]] à Srta. Dufaux:
 

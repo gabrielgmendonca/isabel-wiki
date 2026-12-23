@@ -42,7 +42,7 @@ Agrupadas por autor espiritual. A primeira entrada — *Vem Estudar Com a Gente*
 
 #### [[wiki/personalidades/meimei|Meimei]] / Chico Xavier
 
-- **Oração de Mãe** — pedido de discernimento para não confundir maternidade com posse; filhos como "depósitos da bondade de Deus" e "consciências livres". Encerra com a entrega de Maria: *"cumpra-se em mim, segundo a tua palavra."* [[raw/palestras/espiritualidade-e-vida/oracao-da-mae-que-cuida-educa-e-ora-pelos-filhos-linda-mensagem-com-haroldo-dutra-dias]].
+- **Oração de Mãe** — pedido de discernimento para não confundir maternidade com posse; filhos como "depósitos de tua bondade" e "consciências livres". Encerra com a entrega de Maria: *"cumpra-se em mim, segundo a tua palavra."* [[raw/palestras/espiritualidade-e-vida/oracao-da-mae-que-cuida-educa-e-ora-pelos-filhos-linda-mensagem-com-haroldo-dutra-dias]].
 
 #### [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] (atribuído)
 
@@ -54,7 +54,7 @@ Agrupadas por autor espiritual. A primeira entrada — *Vem Estudar Com a Gente*
 - **O Sinal Espírita** (Albino Teixeira / Chico Xavier) — dez sinais de renovação interior marcados pelo "mais" nos domínios do bem; distingue ter entrado no Espiritismo de o Espiritismo ter entrado na pessoa. [[raw/palestras/espiritualidade-e-vida/oracao-da-renovacao-interior-o-sinal-espirita-albino-teixeira-chico-xavier]].
 - **Mais Amor** (Casimiro Cunha / Chico Xavier) — refrão meditativo que responde a cada obstáculo (provação, calúnia, decepção) com a prescrição "mais amor". [[raw/palestras/espiritualidade-e-vida/oracao-do-amor-que-cura-e-transforma-mais-amor-oracoes-diarias-haroldo-dutra-dias]].
 - **Depois do Temporal** (Maria Dolores / Chico Xavier) — metáfora da tempestade; *"Espera e crê!… O temporal vai longe!"* [[raw/palestras/espiritualidade-e-vida/oracao-para-quem-esta-cansado-e-ferido-pela-vida-depois-do-temporal-haroldo-dutra-dias]].
-- **Trabalho e Sacrifício** (Batuíra) — diante de toda dificuldade, trabalhar mais; *"trabalhando no bem de todos enxugaremos as próprias lágrimas"*. [[raw/palestras/espiritualidade-e-vida/oracao-para-continuar-mesmo-nas-lutas-trabalho-e-sacrificio-batuira]].
+- **Trabalho e Sacrifício** (Batuíra) — diante de toda dificuldade, trabalhar mais; *"trabalhando no bem de todos que enxugaremos as próprias lágrimas"*. [[raw/palestras/espiritualidade-e-vida/oracao-para-continuar-mesmo-nas-lutas-trabalho-e-sacrificio-batuira]].
 - **Rogativas** (Zeferino Brazil / Chico Xavier) — soneto que pede paz, alegria e consolo no caminho do bem; *"a coragem da fé e a força de vencer"*. [[raw/palestras/espiritualidade-e-vida/oracao-da-coragem-e-da-fe-rogativas-chico-xavier-haroldo-dutra-dias]].
 - **Fala Contigo** (Alma Eros / Chico Xavier) — exercício de contemplar a história do que feriu; transmutação consciente da cólera em Compreensão — *"Filha de Deus, Irmã da Humanidade e Serva da Natureza"*. [[raw/palestras/espiritualidade-e-vida/oracao-para-acalmar-o-coracao-ferido-fala-contigo-alma-eros-chico-xavier]].
 

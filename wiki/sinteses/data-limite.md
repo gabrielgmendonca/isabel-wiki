@@ -23,7 +23,7 @@ A versão difundida vem de uma entrevista de Geraldo Lemos Neto, fundador da Cas
 
 Segundo o relato:
 
-- **A reunião anunciada por Emmanuel.** Em *A Caminho da Luz* (1938), Emmanuel fala de uma nova reunião das "potências angélicas do sistema", "pela terceira vez, na atmosfera terrestre", para decidir sobre os destinos do mundo. Chico teria dito que essa reunião ocorreu quando o homem pisou a Lua, em 20 de julho de 1969.
+- **A reunião anunciada por Emmanuel.** Em *A Caminho da Luz* (1939), Emmanuel fala de uma nova reunião das "potências angélicas do sistema", "pela terceira vez, na atmosfera terrestre", para decidir sobre os destinos do mundo. Chico teria dito que essa reunião ocorreu quando o homem pisou a Lua, em 20 de julho de 1969.
 - **A moratória.** Jesus teria concedido "uma moratória de 50 anos à sociedade terrena, a iniciar-se em 20 de julho de 1969, e, portanto, a findar-se em julho de 2019".
 - **A condição.** As nações mais desenvolvidas deveriam "aprender a se suportarem umas às outras", evitando "uma guerra de extermínio nuclear". Cumprida a condição, a Terra seria admitida "como um mundo em regeneração".
 - **Os dois desfechos.** No melhor caso viriam o fim da pobreza e da fome, a cura das doenças pela genética, o contato aberto com seres de outros planetas e aparelhos para falar com os mortos. No pior, uma terceira guerra mundial "terminada" por forças telúricas (terremotos, tsunamis, vulcões, degelo), tornando inabitável o Hemisfério Norte. Haveria então migração em massa e ocupação militar do Brasil, dividido entre potências estrangeiras.
@@ -44,7 +44,7 @@ Contados de 1971, os "50 anos" levariam a 2021, não a 2019. O ponto de partida 
 
 ### 3. O texto de Emmanuel que serve de âncora
 
-O capítulo final de *A Caminho da Luz* anuncia a "nova reunião da comunidade das potências angélicas do sistema", "pela terceira vez", para decidir sobre os destinos do mundo. Não lhe dá data nem conteúdo: "Que resultará desse conclave dos Anjos do Infinito? Deus o sabe" (Emmanuel / Chico Xavier, *A Caminho da Luz*, cap. 24). A identificação da reunião com a chegada à Lua, a moratória e o prazo são acréscimos do relato oral; não estão no livro. Ver [[wiki/obras/a-caminho-da-luz]].
+O penúltimo capítulo de *A Caminho da Luz* anuncia a "nova reunião da comunidade das potências angélicas do sistema", "pela terceira vez", para decidir sobre os destinos do mundo. Não lhe dá data nem conteúdo: "Que resultará desse conclave dos Anjos do Infinito? Deus o sabe" (Emmanuel / Chico Xavier, *A Caminho da Luz*, cap. 24). A identificação da reunião com a chegada à Lua, a moratória e o prazo são acréscimos do relato oral; não estão no livro. Ver [[wiki/obras/a-caminho-da-luz]].
 
 ### 4. Confronto com a Codificação
 

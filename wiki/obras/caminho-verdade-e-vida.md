@@ -16,23 +16,23 @@ status: ativo
 
 - **Autor espiritual:** Emmanuel
 - **Médium:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier)
-- **Primeira edição:** 1948
+- **Primeira edição:** 1949 (proêmio datado de 2/9/1948)
 - **Editora:** FEB
 - **Gênero:** coletânea evangélica em forma de epígrafe + comentário pastoral
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Cvv/CvvPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Cvv/CvvPref.html)
 
 ## Estrutura
 
-**180 capítulos curtos** (1–3 parágrafos cada), precedidos de um proêmio "Interpretação dos Textos Sagrados" que abre com 2 Pedro 1.20 — *"nenhuma profecia da Escritura é de particular interpretação"* — fixando o registro hermenêutico da obra: leitura comunitária e coerente, não interpretação privada.
+**180 capítulos curtos** (cerca de 240 palavras cada), precedidos de um proêmio "Interpretação dos Textos Sagrados" que abre com 2 Pedro 1.20 — *"nenhuma profecia da Escritura é de particular interpretação"* — fixando o registro hermenêutico da obra: leitura comunitária e coerente, não interpretação privada.
 
-Cada capítulo segue a mesma forma do Pentateuco de Kardec (versículo + comentário): epígrafe **predominantemente do Evangelho ou de Paulo** seguida de meditação aplicada ao cotidiano do discípulo. O título tomado de João 14.6 (*"Eu sou o caminho, a verdade e a vida"*) sinaliza que o foco organizador é a vida prática **em Cristo** mais que a sistematização doutrinária — função que Emmanuel já cumprira em [[wiki/obras/o-consolador]] (1940), em formato Q&A.
+Cada capítulo segue forma próxima à do ESE (versículo + comentário): epígrafe **predominantemente do Evangelho ou de Paulo** seguida de meditação aplicada ao cotidiano do discípulo. O título tomado de João 14.6 (*"Eu sou o caminho, a verdade e a vida"*) sinaliza que o foco organizador é a vida prática **em Cristo** mais que a sistematização doutrinária — função que Emmanuel já cumprira em [[wiki/obras/o-consolador]] (1941), em formato Q&A.
 
 É a **primeira de quatro coletâneas evangélicas** psicografadas por Chico nos moldes de comentário ao Evangelho:
 
 | Obra | Ano |
 |------|-----|
-| **Caminho, Verdade e Vida** | 1948 |
+| **Caminho, Verdade e Vida** | 1949 |
 | *Pão Nosso* | 1950 |
 | *Vinha de Luz* | 1952 |
 | *Fonte Viva* | 1956 |
@@ -59,13 +59,13 @@ Articula-se em linha direta com o **Espiritismo como Consolador prometido** ([[w
 
 ### 3. Reuniões cristãs e a transição Deuteronômio → NT
 
-Cap. 9 ("Reuniões cristãs", sobre João 20.19) explica a aparente contradição entre a vedação mosaica ao intercâmbio com os mortos (Dt 18.10–12) e a instituição da comunhão com a espiritualidade pelo próprio Cristo ressurreto. A tese é que Jesus *"suavizou as determinações de Moisés"* — a vedação atendia à *"necessidade de afastar a mente humana de cogitações prematuras"* num estágio evolutivo anterior; a presença do Cristo entre os discípulos a portas fechadas inaugura a era em que *"a Humanidade terrena foi considerada digna das relações com a espiritualidade"*. Compatível com [[wiki/obras/livro-dos-mediuns|LM, 1ª parte]] e [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. I]].
+Cap. 9 ("Reuniões cristãs", sobre João 20.19) explica a aparente contradição entre a vedação mosaica ao intercâmbio com os mortos (Dt 18.10–12) e a instituição da comunhão com a espiritualidade pelo próprio Cristo ressurreto. A tese é que Jesus suavizou as determinações de Moisés — a vedação atendia à *"necessidade de afastar a mente humana de cogitações prematuras"* num estágio evolutivo anterior; a presença do Cristo entre os discípulos a portas fechadas inaugura a era em que *"a Humanidade terrena foi considerada digna das relações com a espiritualidade"*. Compatível com [[wiki/obras/livro-dos-mediuns|LM, 1ª parte]] e [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. I]].
 
 ### 4. Conversão como processo, não como evento
 
 Cap. 15 ("Conversão", sobre Lucas 22.32 — *"e tu, quando te converteres, confirma teus irmãos"*). O caso paradigmático é Pedro: três anos de convivência diária com Jesus, presenciando leprosos limpos, cegos que voltavam a ver, a transfiguração no Tabor e a ressurreição de Lázaro **não bastaram** para convertê-lo. A conversão exigiu Jerusalém, o Calvário, *"os trabalhos imensos (…), os sacrifícios pessoais, as lutas enormes consigo mesmo"*.
 
-> "Não é tão fácil a conversão do homem, quanto afirmam os portadores de convicções apressadas. Muitos dizem 'eu creio', mas poucos podem declarar 'estou transformado'." (cap. 15)
+> "Não é tão fácil a conversão do homem, quanto afirmam os portadores de convicções apressadas. Muitos dizem 'eu creio', mas poucos podem declarar 'estou conformado'." (cap. 15)
 
 Eixo retomado nos caps. 88 (Velar com Jesus) e 89 (O fracasso de Pedro): a queda de Pedro tem causa identificável — *"acompanharem o Cristo a distância, receosos de perderem gratificações imediatistas"*. A conversão é tema permanente de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. XVIII]] (*"Muitos os chamados, poucos os escolhidos"*).
 
@@ -89,7 +89,7 @@ A imputação moral cabe ao espírito; a carne é meio, não causa. Articula-se 
 
 Além dos seis eixos acima, a obra trabalha de modo recorrente:
 
-- **Vigilância no testemunho** — caps. 86 ("Jesus e os amigos"), 87 ("Por que dormis?"), 88 ("Velar com Jesus"), 89 ("O fracasso de Pedro"). O sono dos discípulos no Horto é tomado como figura permanente da invigilância cristã.
+- **Vigilância no testemunho** — caps. 86 ("Jesus e os amigos"), 87 ("Por que dormis?"), 88 ("Velar com Jesus"), 89 ("O fracasso [...] de Pedro"). O sono dos discípulos no Horto é tomado como figura permanente da invigilância cristã.
 - **Cristo como única porta** — caps. 142 ("Um só Senhor") e 178 ("A porta divina"), em torno de João 10.9. Recusa do duplo serviço e da fragmentação da fidelidade.
 - **Educação no lar** — cap. 12 (sobre João 8.38). Os pais como primeiros mentores; recusa da delegação à "sociologia improvisada".
 - **Responsabilidade pessoal** — cap. 14 ("Em ti mesmo", sobre Romanos 14.22). A confiança em si próprio diante de Deus como exigência cotidiana, não como autossuficiência.
@@ -110,9 +110,9 @@ Além dos seis eixos acima, a obra trabalha de modo recorrente:
 ## Personalidades citadas
 
 - [[wiki/personalidades/jesus]] — figura organizadora da obra
-- [[wiki/personalidades/paulo-de-tarso]] — epígrafe de cerca de um quarto dos capítulos (Romanos, 1–2 Coríntios, Gálatas, Filipenses, Hebreus, Tito, 1 Tessalonicenses)
+- [[wiki/personalidades/paulo-de-tarso]] — epígrafe de 31 dos 180 capítulos (Romanos, Coríntios, Gálatas, Efésios, Filipenses, Timóteo, Tito, Filemom, Hebreus)
 - [[wiki/personalidades/pedro-apostolo]] — protagonista dos caps. 5 (Bases), 15 (Conversão), 88 (Velar com Jesus), 89 (O fracasso de Pedro)
-- [[wiki/personalidades/joao-apostolo]] — fonte da maioria das epígrafes evangélicas
+- [[wiki/personalidades/joao-apostolo]] — o evangelista mais citado nas epígrafes
 - **Maria de Magdala** — cap. 92 (Madalena), sobre a primeira aparição do Cristo ressurreto
 - **[[wiki/personalidades/judas-iscariotes|Judas Iscariotes]]** — caps. 90 (Ensejo ao bem) e 91 (Campo de Sangue), sobre o ensejo ao bem oferecido até o fim e o destino simbólico das trinta moedas
 
@@ -122,5 +122,5 @@ Além dos seis eixos acima, a obra trabalha de modo recorrente:
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Caminho, Verdade e Vida*. Rio de Janeiro: FEB, 1948. Edição: [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]].
-- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Cvv/CvvPref.htm) (transcrição online não-oficial).
+- XAVIER, Francisco Cândido (Emmanuel). *Caminho, Verdade e Vida*. Rio de Janeiro: FEB, 1949. Edição: [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]].
+- Disponível também em: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Cvv/CvvPref.html) (transcrição online não-oficial).

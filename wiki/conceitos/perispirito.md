@@ -12,7 +12,7 @@ status: ativo
 
 Envoltório **semimaterial** do Espírito, de natureza intermédia entre o Espírito e a matéria grosseira — o elo que liga a alma ao corpo (LE, q. 93, q. 135).
 
-> "Envolve-o uma substância, vaporosa para os teus olhos, mas ainda bastante grosseira para nós; assaz vaporosa, entretanto, para poder elevar-se na atmosfera e transportar-se aonde queira." (LE, q. 93)
+> "Envolve-o uma substância, vaporosa para ti, mas ainda bastante grosseira para nós; assaz vaporosa, entretanto, para poder elevar-se na atmosfera e transportar-se aonde queira." (LE, q. 93)
 
 A etimologia é apresentada por Kardec em nota: do mesmo modo que o *perisperma* envolve o gérmen do fruto, uma substância envolve o Espírito propriamente dito — daí *perispírito* (LE, q. 93, comentário).
 
@@ -24,7 +24,7 @@ Em mundos superiores, o perispírito é mais etéreo; na Terra, para manifestar-
 
 ## Função
 
-Permite a comunicação entre a alma (Espírito) e o corpo físico: "É preciso que seja assim para que os dois possam comunicar-se um com o outro. Por meio desse laço é que o Espírito atua sobre a matéria e reciprocamente." (LE, q. 135).
+Permite a comunicação entre a alma (Espírito) e o corpo físico: "É preciso que seja assim para que os dois se possam comunicar um com o outro. Por meio desse laço é que o Espírito atua sobre a matéria e reciprocamente." (LE, q. 135).
 
 O homem é, portanto, composto de **três partes**: corpo material, alma (Espírito encarnado) e perispírito (LE, q. 135, comentário).
 
@@ -54,7 +54,7 @@ O cap. XIV de *A Gênese* apresenta o desenvolvimento mais completo sobre o peri
 
 O cap. XIV de [[wiki/obras/genese|*A Gênese*]] tem como base direta o tratado "Introdução ao estudo dos fluidos espirituais" publicado em [[wiki/obras/revista-espirita-1866|RE mar/1866]] (10 seções romanas). Pontos centrais especificamente sobre o perispírito:
 
-- **Mecanismo de formação fluídica** (seção VII): *"o perispírito é, igualmente, uma condensação do fluido cósmico em redor do foco de inteligência, ou alma. Mas aqui a transformação molecular opera-se diferentemente, porque o fluido conserva sua imponderabilidade e suas qualidades etéreas."*
+- **Mecanismo de formação fluídica** (seção VII): *o "perispírito é, igualmente, uma condensação do fluido cósmico em redor do foco de inteligência, ou alma. Mas aqui a transformação molecular opera-se diferentemente, porque o fluido conserva sua imponderabilidade e suas qualidades etéreas."*
 - **Identidade material com o corpo, em estado diferente**: *"O corpo perispiritual e o corpo humano têm, pois, sua fonte no mesmo fluido; um e outro são matéria, embora sob dois estados diferentes."*
 - **Articulação com Moisés (Gn 2:7)**: *"Sendo o fluido universal o princípio de todos os corpos da Natureza, animados e inanimados [...] Moisés estava certo quando disse: 'Deus formou o corpo do homem do limo da terra'. Isto não quer dizer que Deus tomou um pouco de terra, a petrificou e com ela modelou o corpo do homem [...], mas que o corpo era formado dos mesmos princípios ou elementos."*
 - **Articulação com Paulo (1Co 15)**: *"Como envoltório do Espírito após a morte, ele foi suspeitado desde a mais alta Antiguidade [...]. São Paulo diz em termos precisos que nós renascemos com um corpo espiritual."*
@@ -70,17 +70,17 @@ Paulo elabora a distinção entre **corpo natural** (*soma psychikon*, animal/or
 
 > "A carne e o sangue não podem herdar o reino de Deus, nem a corrupção herdar a incorrupção." (1 Co 15:50)
 
-Kardec cita diretamente Paulo para fundamentar a teoria do perispírito:
+Kardec lembra que o perispírito foi "designado por São Paulo sob o nome de corpo espiritual" (Gênese, cap. I, item 39) e explica sua natureza:
 
-> "O corpo carnal e o perispírito têm pois origem no mesmo elemento primitivo; ambos são matéria, ainda que em dois estados diferentes." (Gênese, cap. XIV, item 7)
+> "O corpo perispirítico e o corpo carnal têm pois origem no mesmo elemento primitivo; ambos são matéria, ainda que em dois estados diferentes." (Gênese, cap. XIV, item 7)
 
-A passagem paulina resolve, em chave espírita, o aparente paradoxo da "ressurreição" cristã: não se trata de reanimação de cadáver, mas da **persistência consciente do Espírito em seu corpo espiritual** (perispírito) após a separação do corpo carnal (cf. LE, q. 150, letra a).
+A formulação paulina (1 Co 15:44) resolve, em chave espírita, o aparente paradoxo da "ressurreição" cristã: não se trata de reanimação de cadáver, mas da **persistência consciente do Espírito em seu corpo espiritual** (perispírito) após a separação do corpo carnal (cf. LE, q. 150, letra a).
 
 **Eco em 2 Coríntios 5.** Paulo retoma a mesma estrutura conceitual em sua segunda carta aos coríntios, agora em chave de **continuidade existencial**:
 
 > "Porque sabemos que, se a nossa casa terrestre deste tabernáculo se desfizer, **temos de Deus um edifício, uma casa não feita por mãos, eterna, nos céus**. [...] Mas temos confiança e desejamos antes deixar este corpo, para habitar com o Senhor." (2 Co 5:1, 8)
 
-O "tabernáculo" (corpo físico, morada provisória) e a "casa eterna não feita por mãos" (vida do Espírito em seu corpo espiritual) traduzem em metáfora arquitetônica o mesmo dualismo de 1 Co 15:44. Para o Espiritismo, a "casa eterna nos céus" é o perispírito persistindo na erraticidade — não morada metafísica abstrata, mas envoltório fluídico do Espírito em sua continuidade consciente (LE q. 150, 165–169; C&I 2ª parte cap. I). Ver [[wiki/obras/segunda-epistola-aos-corintios]].
+O "tabernáculo" (corpo físico, morada provisória) e a casa eterna não feita por mãos (vida do Espírito em seu corpo espiritual) traduzem em metáfora arquitetônica o mesmo dualismo de 1 Co 15:44. Para o Espiritismo, a casa "eterna nos céus" é o perispírito persistindo na erraticidade — não morada metafísica abstrata, mas envoltório fluídico do Espírito em sua continuidade consciente (LE q. 150, 165–169; C&I 2ª parte cap. I). Ver [[wiki/obras/segunda-epistola-aos-corintios]].
 
 **Variação conforme o mundo e o grau moral.** Paulo acrescenta:
 
@@ -104,18 +104,18 @@ Ver [[wiki/conceitos/perturbacao]] e [[wiki/conceitos/morte]].
 
 ## Na palestra de Divaldo Franco (~2023)
 
-Divaldo explica o perispírito ao público como "o corpo intermediário entre o Espírito e o corpo físico", usando linguagem acessível: "é o que o povo chama de corpo astral; Kardec dá o nome de perispírito — é semimaterial, é uma matéria semiespiritual." No contexto da palestra, o perispírito aparece como o **mecanismo da obsessão**: o ex-namorado desencarnado de sua prima Baby mantinha ligação com ela pelo perispírito, causando afonia sem causa orgânica (cf. LM, 2ª parte, cap. XXIII, item 245). Ver [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]].
+Divaldo explica o perispírito ao público como o intermediário entre o Espírito e o corpo físico, usando linguagem acessível: é o que o povo chama de corpo astral; Kardec dá o nome de perispírito — é semimaterial, é uma matéria semiespiritual. No contexto da palestra, o perispírito aparece como o **mecanismo da obsessão**: o ex-namorado desencarnado de sua prima Baby mantinha ligação com ela pelo perispírito, causando afonia sem causa orgânica (cf. LM, 2ª parte, cap. XXIII, item 245). Ver [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]].
 
 ## Galeria multimilenar dos nomes (Joanna, *[[wiki/obras/o-homem-integral|O Homem Integral]]*, cap. 38)
 
-No tratado mais completo do **Modelo Organizador Biológico** (MOB) na sua bibliografia, [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] reúne os nomes pelos quais o perispírito atravessou a história do pensamento, atestando o reconhecimento intuitivo do envoltório semi-material desde a Antiguidade:
+Na exposição que faz do **Modelo Organizador Biológico** (MOB), [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] reúne os nomes pelos quais o perispírito atravessou a história do pensamento, atestando o reconhecimento intuitivo do envoltório semi-material desde a Antiguidade:
 
 - **Hipócrates** — *Enormon*
 - **Plotino** — *Corpo Aéreo* ou *Ígneo*
 - **Tertuliano** — *Corpo Vital da Alma*
 - **Orígenes** — *Aura*
 - **Paulo** — *Corpo Espiritual* / *Corpo Incorruptível* (1 Co 15)
-- **Vedanta** — *Manontaya-Kosha*
+- **Vedanta** — *Manomaya-kosha*
 - **Budismo Esotérico** — *Kainarupa*
 - **Egípcios** — *Ka*
 - **Zend Avesta** — *Baodhas*
@@ -131,7 +131,7 @@ Joanna cita o filósofo escocês **Woodsworth** caracterizando o perispírito co
 
 ## Efluviografia Kirlian e "corpo bioplásmico" (*Pinga-Fogo*, 1971)
 
-Interrogado sobre as fotografias Kirlian, Chico Xavier espera que a ciência chegue à "positivação da existência do corpo espiritual", "o mediador da vida", único capaz de explicar o equilíbrio orgânico (adrenalina e acetilcolina); a mente diante do cérebro lesado é "o artista que encontrou um violino desafinado" (Chico Xavier, *Pinga-Fogo II*, 1:03:36). A identificação Kirlian–perispírito é hipótese de pesquisa psíquica, sem autoridade doutrinária. Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
+Interrogado sobre as fotografias Kirlian, Chico Xavier espera que a ciência chegue à "positivação da existência do corpo espiritual", "mediador da vida", único capaz de explicar o equilíbrio orgânico (adrenalina e acetilcolina); a mente diante do cérebro lesado é o "artista que encontrou um violino desafinado" (Chico Xavier, *Pinga-Fogo II*, 1:03:36). A identificação Kirlian–perispírito é hipótese de pesquisa psíquica, sem autoridade doutrinária. Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
 
 ## Nas Obras Póstumas
 
@@ -169,4 +169,4 @@ A obra acrescenta uma ilustração marcante da **correlação perispírito–cor
 - Kardec, Allan. *O Livro dos Espíritos*, q. 93–94, q. 135, q. 150. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*. 1ª parte, cap. I, item 3; 2ª parte, caps. IV, VI–VII. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, cap. XIV, itens 7–12, 18, 21. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "A passagem". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "A passagem". Trad. Maria Leonor Loureiro. IPEAK.

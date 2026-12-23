@@ -24,7 +24,7 @@ Em **9 de outubro de 1861, às 10h30**, na esplanada da cidade de Barcelona — 
 4. *O Livro dos Médiuns* (Allan Kardec, recém-publicado)
 5. *O Que é o Espiritismo* (Allan Kardec)
 6. *Fragmento de sonata ditada pelo Espírito de Mozart*
-7. *Carta de um católico sobre o Espiritismo* (Dr. Grand-Boulogne, Bélgica)
+7. *Carta de um católico sobre o Espiritismo* (Dr. Grand, antigo vice-cônsul da França)
 8. *A História de Joana d'Arc, ditada por ela mesma* à [[wiki/personalidades/ermance-dufaux|Ermance Dufaux]]
 9. *A realidade dos Espíritos demonstrada pela escrita direta* (Barão de Goldenstubbe)
 
@@ -39,7 +39,7 @@ A ata oficial registra os participantes:
 
 *"Uma inumerável multidão enchia as calçadas e cobria a imensa esplanada onde se erguia a fogueira. Quando o fogo consumiu os trezentos volumes ou brochuras espíritas, o sacerdote e seus ajudantes se retiraram, cobertos pelas vaias e maldições de numerosos assistentes, que gritavam: Abaixo a Inquisição!"* (RE, nov/1861)
 
-Após a fogueira, *"várias pessoas aproximaram-se da fogueira e recolheram cinza"*. Uma parte dessas cinzas foi enviada a Kardec, **incluindo um fragmento meio queimado do *Livro dos Espíritos***, que ele preserva como *"testemunho autêntico desse ato de insensatez"*.
+Após a fogueira, *"várias pessoas, a seguir, aproximaram-se da fogueira e recolheram cinza"*. Uma parte dessas cinzas foi enviada a Kardec, **incluindo um fragmento meio queimado do *Livro dos Espíritos***, que ele preserva como *"testemunho autêntico desse ato de insensatez"*.
 
 ### 2. A questão de direito internacional
 
@@ -47,7 +47,7 @@ O proprietário das obras, ao ver a sentença de queima, **pediu o reenvio dos v
 
 > *"A Igreja católica é universal, e sendo estes livros contra a fé católica, o governo não pode consentir que eles vão perverter a moral e a religião de outros países."* (Resposta oficial citada por Kardec, RE nov/1861)
 
-O proprietário foi obrigado a pagar os direitos alfandegários sobre obras que não tinha como reaver, *"taxas que, parece, não deveriam ser exigidas"*. Kardec denuncia a pretensão como **inversão do direito internacional**:
+O proprietário foi obrigado a pagar os direitos alfandegários sobre obras que não tinha como reaver, taxas que, parece, não deveriam ser exigidas. Kardec denuncia a pretensão como **inversão do direito internacional**:
 
 > *"O que não é menos exorbitante, e nos admiramos de não se ver nenhum protesto enérgico contra isso, é a estranha pretensão que se arroga o Bispo de Barcelona, de policiar a França. [...] Eis um bispo estrangeiro que se institui juiz do que convém ou não convém à França!"* (Kardec, RE nov/1861)
 
@@ -63,11 +63,11 @@ A imprensa liberal de Madri e Barcelona reagiu com mais energia que a francesa. 
 
 > *"Pode a jurisprudência admitir que um bispo diocesano tenha uma autoridade sem apelo e possa impedir a publicação e a circulação de um livro? [...] Os sacerdotes deveriam limitar-se a aconselhar aos seus fiéis a abstenção de tal ou qual leitura, [...] mas não se lhes deveria conceder um poder absoluto, que os torna juízes e carrascos."* (*La Corona*, citado em RE dez/1861)
 
-**c) *Diário de Barcelona*** (ultramontano) — único jornal espanhol que defendeu o auto-de-fé:
+**c) *Diário de Barcelona*** (ultramontano) — o primeiro a anunciar o auto-de-fé, e em tom de defesa:
 
 > *"Os títulos dos livros queimados bastavam para justificar a sua condenação. É direito e dever da Igreja fazer respeitar a sua autoridade, tanto mais quando se dá mais latitude à liberdade de imprensa, principalmente nos países que gozam da terrível chaga da liberdade de cultos."* (*Diário de Barcelona*, citado em RE dez/1861)
 
-A imprensa francesa foi mais tímida — *Le Siècle* (14 de outubro) tratou o evento com ironia *"e não seríamos nós que nos divertiríamos neste momento em fazer girar mesas na Espanha"* — atitude que Kardec critica diretamente: *"Então o Siècle ainda está vendo o Espiritismo nas mesas girantes? [...] Toda uma doutrina filosófica, eminentemente progressiva, saiu dessas mesas, de que tanto zombaram"*.
+A imprensa francesa foi mais tímida — *Le Siècle* (14 de outubro) tratou o evento com ironia *e "não seríamos nós que nos divertiríamos neste momento em fazer girar mesas na Espanha"* — atitude que Kardec critica diretamente: *"Então o Siècle ainda está vendo o Espiritismo nas mesas girantes? [...] Toda uma doutrina filosófica, eminentemente progressiva, saiu dessas mesas, de que tanto zombaram"*.
 
 ### 4. As comunicações espirituais
 
@@ -93,7 +93,7 @@ Kardec articula a leitura programática em quatro tempos:
 
 **c) Ideias não se queimam.** *"Podem queimar-se livros, mas não se queimam ideias. As chamas das fogueiras superexcitam-nas, em vez de abafá-las. Aliás, as ideias estão no ar, e não há Pireneus bastante altos para detê-las."*
 
-**d) Marco a inscrever no calendário espírita.** A frase mais conhecida do volume:
+**d) Marco a inscrever no calendário espírita.** Kardec aos espíritas de todos os países:
 
 > *"Espíritas de todos os países! Não esqueçais a data de 9 de outubro de 1861. Ela ficará marcada nos fastos do Espiritismo. Que ela seja para vós um dia de festa, e não de luto, porque é o penhor de vosso próximo triunfo!"* (Kardec, RE nov/1861)
 
@@ -110,7 +110,7 @@ O Auto-de-fé articula-se com vários pontos doutrinários do Pentateuco:
 
 O Auto-de-fé de 09/10/1861 foi o **primeiro choque institucional externo** da codificação. Antes dele, as polêmicas com Figuier (1860), com Mirville e com a imprensa católica francesa eram debates editoriais; o Auto-de-fé é evento físico, público, ritual. A leitura de Kardec **não o trata como derrota**, mas como prova de que a doutrina atingiu massa crítica suficiente para gerar reação institucional, e como mecanismo de divulgação involuntária — *"quanto mais perseguições houver, tanto mais depressa esta sublime doutrina chegará ao apogeu"* (Dollet).
 
-A previsão de Kardec se confirmou no curto prazo — o eco na imprensa espanhola, depois argentina, mexicana, catalã e brasileira fez muito mais pelo Espiritismo na América hispânica que qualquer campanha planejada poderia. Em 1862, durante a [[wiki/obras/viagem-espirita-em-1862|Viagem Espírita pela França]], Kardec relata explicitamente o **efeito multiplicador** do Auto-de-fé sobre a curiosidade pública. O Espiritismo na Espanha cresceria nas décadas seguintes apesar — ou por causa — do choque de 1861.
+A repercussão do episódio deu ao Espiritismo na Espanha a publicidade que Kardec previra. O movimento na Espanha cresceria nas décadas seguintes apesar — ou por causa — do choque de 1861.
 
 A frase *"penhor de vosso próximo triunfo"* fixa o quadro de leitura de Kardec para todas as perseguições posteriores: a doutrina é robusta porque distribuída, descentralizada e fundada na ideia, não em organização institucional vulnerável. As fogueiras de Barcelona não destruíram nada que tenha consequência — Kardec havia organizado a Sociedade de Paris precisamente para que ela **não fosse indispensável** ao Espiritismo (RE dez/1861, "Organização do Espiritismo"), justamente prevendo cenários como esse.
 

@@ -27,7 +27,7 @@ Catálogo ativo na loja FEB Editora (scrape em 2026-05-15): *Em torno do mestre*
 
 ## Citações relevantes
 
-> "Jesus como sábio educador costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os ouvintes. Esse processo é eminentemente prático e pedagógico, pois supre as deficiências intelectuais do educando sempre que se trata de assuntos transcendentes."
+> "Jesus, como sábio educador, costumava recorrer frequentemente às parábolas a fim de melhor interessar e impressionar os seus ouvintes. Esse processo é eminentemente prático e pedagógico, pois supre as deficiências intelectuais do educando sempre que se trata de assuntos transcendentes."
 > — Vinícius (Pedro de Camargo), *Em torno do Mestre*
 
 ## Páginas relacionadas

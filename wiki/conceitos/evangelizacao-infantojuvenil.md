@@ -34,9 +34,9 @@ Kardec projeta o efeito multiplicador ao longo das gerações:
 
 ### Fundamento doutrinário
 
-O LE (q. 383–385) ensina que os Espíritos reencarnantes trazem tendências inatas da vida anterior, mas o meio e a educação podem fortalecer ou enfraquecer essas tendências. A educação moral é, portanto, dever dos pais — "preparam o terreno" para que o Espírito da criança desenvolva suas melhores qualidades.
+O LE (q. 383–385) ensina que a infância torna o Espírito "mais acessível às impressões que recebe, capazes de lhe auxiliarem o adiantamento" (q. 383), e que "nessa fase é que se lhes pode reformar os caracteres e reprimir os maus pendores" (q. 385). A educação moral é, portanto, dever dos pais: "missão sagrada de que terão de dar contas" (q. 385).
 
-O ESE (cap. XIV, item 9) reforça que a honra dos pais consiste em "guiar os Espíritos que Deus lhes confiou para a vida terrestre" — tarefa de responsabilidade espiritual, não apenas material.
+O ESE (cap. XIV, item 9) reforça a missão dos pais: "ponde todo o vosso amor em aproximar de Deus essa alma" — tarefa de responsabilidade espiritual, não apenas material.
 
 ### Admissão dos jovens nas reuniões
 
@@ -50,7 +50,7 @@ A evangelização infantojuvenil é uma das atividades centrais das casas espír
 
 ### Obras de apoio
 
-A literatura mediúnica dedicada à criança fornece material clássico para a evangelização. [[wiki/personalidades/meimei|Meimei]], pela psicografia de [[wiki/personalidades/chico-xavier|Chico Xavier]], compôs uma série voltada à formação infantil — *Cartilha do Bem*, *Mãe*, *Amizade* e, sobretudo, *[[wiki/obras/pai-nosso|Pai Nosso]]* (1952), que comenta as petições da [[wiki/conceitos/oracao-dominical|oração dominical]] uma a uma, em linguagem de criança, com contos, máximas e quadras. É modelo do método: doutrina de Kardec fiel (cada capítulo reproduz o comentário de Kardec ao Pai-Nosso, ESE cap. XXVIII), mediada por narrativa simples e memorizável.
+A literatura mediúnica dedicada à criança fornece material clássico para a evangelização. [[wiki/personalidades/meimei|Meimei]], pela psicografia de [[wiki/personalidades/chico-xavier|Chico Xavier]], compôs uma série voltada à formação infantil — *Cartilha do Bem*, *Mãe*, *Amizade* e, sobretudo, *[[wiki/obras/pai-nosso|Pai Nosso]]* (1952), que comenta as petições da [[wiki/conceitos/oracao-dominical|oração dominical]] uma a uma, em linguagem de criança, com contos, máximas e quadras. É modelo do método: doutrina de Kardec fiel (cada capítulo comenta uma petição do Pai-Nosso, como faz Kardec no ESE cap. XXVIII), mediada por narrativa simples e memorizável.
 
 ## Páginas relacionadas
 

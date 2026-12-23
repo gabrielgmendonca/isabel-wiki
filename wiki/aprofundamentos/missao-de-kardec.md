@@ -18,15 +18,15 @@ Estudo sistemático do que se entende, na Doutrina Espírita, por "missão de Ka
 
 A missão de Kardec é tema que comporta três tipos de fonte de pesos diferentes — todos legítimos, mas hierarquizados (ver [[wiki/sinteses/hierarquia-de-autoridade]]):
 
-1. **Nível 1 — Pentateuco.** A doutrina das Três Revelações (ESE, cap. VI; Introdução, item 4) e a profecia da nova geração (Gênese, cap. XVIII) fixam o **lugar doutrinário** da missão: o Espiritismo como Consolador prometido por Jesus em João 14:16–17. Aqui, a missão é tratada antes pelo lado da obra do que pela biografia.
-2. **Nível 2 — Obras Póstumas.** A Segunda Parte de OPE reproduz o *Livro das Previsões* — comunicações mediúnicas de 1855 a 1868 sobre a missão de Kardec, anotadas por ele próprio. É a única fonte em que o Codificador fala em primeira pessoa sobre o tema. Ver [[wiki/obras/obras-postumas]].
+1. **Nível 1 — Pentateuco.** A doutrina das Três Revelações (ESE, caps. I e VI) e a profecia da nova geração (Gênese, cap. XVIII) fixam o **lugar doutrinário** da missão: o Espiritismo como Consolador prometido por Jesus em João 14:16–17. Aqui, a missão é tratada antes pelo lado da obra do que pela biografia.
+2. **Nível 2 — Obras Póstumas.** A Segunda Parte de OPE reproduz o *Livro das Previsões* — comunicações mediúnicas de 1855 a 1868 sobre a missão de Kardec, anotadas por ele próprio. É a fonte principal em que o Codificador fala em primeira pessoa sobre o tema. Ver [[wiki/obras/obras-postumas]].
 3. **Nível 3 — Aprofundamentos mediúnicos.** *A Caminho da Luz* (Emmanuel/Chico Xavier), cap. 22, descreve Kardec como missionário do Consolador no contexto da história universal. Ver [[wiki/obras/a-caminho-da-luz]]. Lê-se à luz do Pentateuco.
 
 Quando se aborda este tema diante de público iniciante, é prudente **começar pelo nível 1** (a missão como função doutrinária impessoal) e só depois descer ao nível 2 (a biografia do Codificador). Inverter a ordem tende a favorecer a personalização que a própria Doutrina recusa.
 
 ### Por que o tema é delicado
 
-Kardec antecipou-se ao problema. Em ESE, cap. I, item 7, ele consigna que o caráter coletivo da revelação espírita é justamente o que a distingue das anteriores — "é um ser coletivo, não é uma pessoa". Em OPE ("Constituição do Espiritismo", §III), reforça: o "chefe do Espiritismo" não pode ser indivíduo. A "missão de Kardec" precisa, portanto, ser lida em chave estritamente funcional: a função de codificar, ordenar, dar forma — não a de revelar, profetizar ou salvar.
+Kardec antecipou-se ao problema. Em ESE, cap. I, item 6, ele consigna que o caráter coletivo da revelação espírita é justamente o que a distingue das anteriores — "é, de certa maneira, um ser coletivo, formado pelo conjunto dos seres do mundo espiritual". Em OPE ("Constituição do Espiritismo", §III), reforça: o "chefe do Espiritismo" não pode ser indivíduo. A "missão de Kardec" precisa, portanto, ser lida em chave estritamente funcional: a função de codificar, ordenar, dar forma — não a de revelar, profetizar ou salvar.
 
 ---
 
@@ -38,8 +38,8 @@ Em *O Livro dos Espíritos*, Kardec se atribui a função de **coordenador**, n�
 
 A Terceira Revelação tem duas características que limitam a centralidade do Codificador:
 
-- **É coletiva.** A revelação espírita não foi feita só por intermédio de um homem, foi feita simultaneamente em todos os pontos do globo, por uma multidão de Espíritos por intermédio de uma multidão de médiuns (ESE, cap. I, item 7). Ver [[wiki/personalidades/espiritos-reveladores]].
-- **É progressiva.** A cada fase do progresso intelectual e moral corresponde um grau de revelação (ESE, Introdução, item 4). Nenhum codificador pode encerrar a Doutrina; ela seguirá completando-se. Ver [[wiki/conceitos/tres-revelacoes]].
+- **É coletiva.** A revelação espírita não foi feita só por intermédio de um homem, foi feita simultaneamente em todos os pontos do globo, por uma multidão de Espíritos por intermédio de uma multidão de médiuns (ESE, cap. I, item 6). Ver [[wiki/personalidades/espiritos-reveladores]].
+- **É progressiva.** A cada fase do progresso intelectual e moral corresponde um grau de revelação (ESE, cap. XXIV, item 5). Nenhum codificador pode encerrar a Doutrina; ela seguirá completando-se. Ver [[wiki/conceitos/tres-revelacoes]].
 
 A missão de Kardec, então, é abrir um ciclo que **não termina nele**. Os Espíritos lhe disseram isso explicitamente: "não és, como aliás bem o sabes, a única entidade capaz de desempenhar essa missão. Se o seu desempenho se interrompesse por uma causa qualquer, não faltariam a Deus outros que te substituíssem" (OPE, "Meu sucessor", 22 de dezembro de 1861).
 
@@ -51,7 +51,7 @@ A Segunda Parte de *Obras Póstumas* reúne, em ordem cronológica, comunicaçõ
 - **25 de março de 1856 — Meu Guia Espiritual.** Manifestação do Espírito que adota o nome **A Verdade** ("para ti, chamar-me-ei A Verdade"). Identificado mais tarde como o Espírito de Verdade — o mesmo que presidirá às comunicações superiores da codificação. Ver [[wiki/personalidades/espiritos-reveladores]].
 - **30 de abril de 1856 — Primeira revelação da missão.** Em sessão na casa do Sr. Roustan (médium: Srta. Japhet), uma cesta-pião escreve espontaneamente: "Quanto a ti, [[wiki/personalidades/allan-kardec|Rivail]], a tua missão é aí. (...) Ele, [[wiki/personalidades/allan-kardec|Rivail]], virá em segundo lugar: é o obreiro que reconstrói o que foi demolido" (OPE, "Primeira revelação da minha missão"). Kardec anota a emoção do momento.
 - **12 de junho de 1856 — Minha missão.** Comunicação capital, em que o Espírito Verdade descreve o **custo** da missão: "a missão dos reformadores é prenhe de escolhos e perigos. (...) terás de sustentar uma luta quase contínua, com sacrifício de teu repouso, da tua tranquilidade, da tua saúde e até da tua vida" (OPE, "Minha missão"). Em janeiro de 1867, Kardec anota que a previsão se cumpriu "em todos os pontos".
-- **6 de maio de 1857 — A Tiara Espiritual.** Em consulta à Sra. de Cardone, Kardec ouve falar pela primeira vez em "tiara espiritual". A resposta é cuidadosa: "**autoridade moral** e **religiosa** e não soberania efetiva" (OPE). Em 1866, a previsão é confirmada e Kardec anota que "**autoridade moral** é a que de fato lhe coube".
+- **6 de maio de 1857 — A Tiara Espiritual.** Em consulta à Sra. de Cardone, Kardec ouve falar pela primeira vez em "tiara espiritual". A resposta é cuidadosa: "**autoridade moral** e **religiosa** e não soberania efetiva" (OPE). Em 1866, a previsão é confirmada e a Sra. de Cardone lhe explica que se tratava da autoridade que ele passara a exercer entre os espíritas: "Em matéria de Espiritismo, haverá alguém cujo nome tenha mais autoridade do que o seu?" (OPE).
 
 A leitura conjunta dessas comunicações desfaz dois mal-entendidos comuns. Kardec **não foi escolhido por superioridade espiritual** — os próprios Espíritos lhe dizem que outros poderiam fazê-lo (OPE, "Meu sucessor"). E a missão **não lhe foi imposta** — em 12 de junho de 1856 ele responde por escrito: "se estou destinado a servir de instrumento aos desígnios da Providência, que ela disponha de mim" (OPE, "Minha missão"). É missão aceita, não imposta; assistida, não dispensada do esforço.
 
@@ -64,7 +64,7 @@ Quatro princípios emergem da prática que Kardec descreve em "A minha primeira 
 1. **Observar, comparar e julgar** — regra que ele cunhou em 1855 e nunca abandonou (OPE, "A minha primeira iniciação no Espiritismo").
 2. **Concurso de muitos médiuns.** "Mais de dez médiuns prestaram concurso" (OPE, idem). Nenhuma resposta de Espírito é tomada como ensino doutrinário antes de confirmada por médiuns independentes em locais distintos.
 3. **Espíritos não são reveladores predestinados.** Kardec os trata como "meios de me informar e não reveladores predestinados" (OPE, idem). Os Espíritos podem errar; o critério é a razão.
-4. **Submissão ao crivo da razão.** A doutrina espírita se rejeita, sem hesitar, todo princípio que se choque com a razão (LE, Conclusão, item I).
+4. **Submissão ao crivo da razão.** A comunicação que contradiga a razão é recusada, por mais respeitável que seja o nome que a assine (ESE, Introdução, item II).
 
 Esses quatro princípios formam a baliza prática da missão. Sem eles, a "missão" se converteria em revelação pessoal — exatamente o que Kardec recusa.
 
@@ -74,9 +74,9 @@ A obra deixada por Kardec se organiza em três frentes que a Constituição inac
 
 | Frente | Realizações | Estado em 1869 |
 |--------|-------------|----------------|
-| **Codificação doutrinária** | LE (1857), LM (1861), ESE (1864), C&I (1865), Gênese (1868) | Pentateuco completo, com revisões ainda em curso (uma 5ª edição da Gênese ficou interrompida) |
+| **Codificação doutrinária** | LE (1857), LM (1861), ESE (1864), C&I (1865), Gênese (1868) | Pentateuco completo, com revisões ainda em curso |
 | **Direção do movimento** | *Revista Espírita* (1858), Sociedade Parisiense de Estudos Espíritas (1858) | Em pleno funcionamento; faltava sucessão estruturada |
-| **Defesa da Doutrina** | Resposta ao auto-de-fé de Barcelona (1861), polêmica com a Igreja, controvérsia com Renan | Conflitos abertos, missão considerada por Kardec como não terminada |
+| **Defesa da Doutrina** | Resposta ao auto-de-fé de Barcelona (1861), polêmica com a Igreja, crítica à Vida de Jesus de Renan (RE, maio e junho/1864) | Conflitos abertos, missão considerada por Kardec como não terminada |
 
 Em 1868, Kardec esboçava também a **Constituição do Espiritismo** — projeto de organização institucional que deveria sobreviver à sua morte. Os princípios-chave (OPE, "Constituição do Espiritismo"):
 
@@ -111,12 +111,12 @@ A previsão tem corolário pessoal: em 10 de junho de 1860 ("Minha volta"), o Es
 
 Em *A Caminho da Luz* (Emmanuel/Chico Xavier, FEB, 1939), Kardec aparece duas vezes na narrativa histórica:
 
-- **Cap. 22 — A Revolução Francesa.** Kardec nasce em 1804, em Lyon, como "um dos mais lúcidos discípulos do Cristo". Sua missão é caracterizada como "inaugurar o Espiritismo, isto é, o Consolador prometido pelo Mestre" — articulação direta com João 14:16 e com a tese das Três Revelações.
-- **Cap. 24 — O Espiritismo e as grandes transições.** Hydesville (1848) e a codificação parisiense (1857–1869) são apresentadas como peças coordenadas de uma operação espiritual única, dirigida pela "Comunidade dos Espíritos Puros e Eleitos" (cap. 1) sob a presidência de Jesus.
+- **Cap. 22 — A Revolução Francesa.** Kardec nasce em 1804, em Lyon, como "um dos mais lúcidos discípulos do Cristo". Sua missão é caracterizada como "abrir caminho ao Espiritismo, a grande voz do Consolador prometido ao mundo pela misericórdia de Jesus-Cristo" — articulação direta com João 14:16 e com a tese das Três Revelações.
+- **Cap. 23 — O século XIX. Kardec chega acompanhado de "uma plêiade de companheiros e colaboradores", e o Plano Invisível localiza na América, em Hydesville, "as primeiras manifestações tangíveis do mundo espiritual". Competia ao Codificador "reorganizar o edifício desmoronado da crença".**
 
 A leitura de Emmanuel **não contradiz o Pentateuco**. Confirma a tese da Terceira Revelação, atribuindo agência espiritual aos eventos que Kardec descreve em chave histórica e fenomenológica. Onde Kardec diz "os Espíritos", Emmanuel detalha quem são e em que falanges trabalham. Esse aprofundamento mediúnico é coerente com a moldura do Codificador, mas precisa ser distinguido **em peso doutrinário**: nas dúvidas, prevalece o ESE e a Gênese, não a narrativa de *A Caminho da Luz*. Ver [[wiki/sinteses/hierarquia-de-autoridade]].
 
-Um ponto pede cuidado: a tendência, em ambientes espíritas brasileiros, de personificar a missão de Kardec a partir do esquema cristológico — "Kardec apóstolo", "Kardec missionário do Cristo" — corre o risco de inverter exatamente o que ele recusou em OPE ("Constituição do Espiritismo", §III). A frase de Emmanuel "discípulo do Cristo" é ortodoxa; a leitura que dela se faça pode não ser. O critério pentateuquiano permanece: a Doutrina é coletiva, progressiva e impessoal.
+Um ponto pede cuidado: a tendência, em ambientes espíritas brasileiros, de personificar a missão de Kardec a partir do esquema cristológico — "Kardec apóstolo", *Kardec missionário do Cristo* — corre o risco de inverter exatamente o que ele recusou em OPE ("Constituição do Espiritismo", §III). A frase de Emmanuel "discípulo do Cristo" é ortodoxa; a leitura que dela se faça pode não ser. O critério pentateuquiano permanece: a Doutrina é coletiva, progressiva e impessoal.
 
 ---
 
@@ -124,7 +124,7 @@ Um ponto pede cuidado: a tendência, em ambientes espíritas brasileiros, de per
 
 A "missão de Kardec" tem três camadas que precisam ser mantidas separadas em qualquer apresentação séria:
 
-1. **Camada doutrinária (Pentateuco).** O Espiritismo é a Terceira Revelação — Consolador prometido, fé raciocinada, ensino coletivo dos Espíritos. Nesse plano, a missão de Kardec é a de **coordenador da revelação coletiva**, não a de revelador individual (LE, Prolegômenos; ESE, cap. I, item 7; cap. VI).
+1. **Camada doutrinária (Pentateuco).** O Espiritismo é a Terceira Revelação — Consolador prometido, fé raciocinada, ensino coletivo dos Espíritos. Nesse plano, a missão de Kardec é a de **coordenador da revelação coletiva**, não a de revelador individual (LE, Prolegômenos; ESE, cap. I, item 6; cap. VI).
 2. **Camada biográfica (Obras Póstumas).** Kardec descreve em primeira pessoa como a missão lhe foi anunciada (1856), aceita (1856), confirmada na prática (1867) e prevista para continuar em encarnação posterior (1860). Nessa camada, a missão tem rosto e biografia, mas é apresentada com sobriedade — sem messianismo, sem culto, com previsão expressa de comissão coletiva como sucessão.
 3. **Camada mediúnica (Caminho da Luz).** Emmanuel localiza a missão de Kardec dentro da história universal dirigida pelo Cristo. Aprofunda sem contradizer; deve ser lida sob a moldura do Pentateuco.
 
@@ -133,9 +133,9 @@ Quatro pontos podem servir de núcleo para uma apresentação:
 - **A missão é função, não personagem.** Codificar, não profetizar.
 - **O método é parte da missão.** Sem o "observar, comparar e julgar", não há codificação — há revelação pessoal, exatamente o que Kardec recusou.
 - **A autoridade é moral, não institucional.** "Tiara espiritual" significa peso da obra, não cadeira instituída.
-- **A missão é aberta.** Continua na nova geração, na comissão central nunca formalizada e — segundo as previsões de OPE — na reencarnação anunciada para "o fim deste século ou o princípio do outro".
+- **A missão é aberta.** Continua na nova geração, na comissão central nunca formalizada e — segundo as previsões de OPE — na reencarnação anunciada para o "fim deste século ou no princípio do outro".
 
-A consequência prática é direta: estudar Kardec é estudar a obra que ele coordenou, não a pessoa que a coordenou. A wiki, neste ponto, segue a recomendação que ele próprio inseriu no §III da Constituição inacabada: o Espiritismo "rejeita, do modo mais absoluto, todo aquele que por si mesmo se apresente qual messias, quer como chefe do Espiritismo, quer como simples apóstolo da Doutrina".
+A consequência prática é direta: estudar Kardec é estudar a obra que ele coordenou, não a pessoa que a coordenou. A wiki, neste ponto, segue a recomendação que ele próprio inseriu no §III da Constituição inacabada: o Espiritismo rejeita, "do modo mais absoluto, todo aquele que por si mesmo se apresente qual messias, quer como chefe do Espiritismo, quer como simples apóstolo da Doutrina".
 
 ---
 
@@ -173,7 +173,7 @@ A consequência prática é direta: estudar Kardec é estudar a obra que ele coo
 ## Fontes
 
 - Kardec, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Segunda Parte: "A minha primeira iniciação no Espiritismo"; "Meu Espírito Protetor" (11/12/1855); "Meu Guia Espiritual" (25/03/1856); "Primeira revelação da minha missão" (30/04/1856); "Minha missão" (07/05/1856; 12/06/1856; 12/04/1860); "A tiara espiritual" (06/05/1857); "Minha volta" (10/06/1860); "Auto-de-fé em Barcelona" (21/09 e 09/10/1861); "Meu sucessor" (22/12/1861); "A nova geração" (30/01/1866); "Regeneração da Humanidade" (25/04/1866); "Constituição do Espiritismo" (1868), §§I–X. Edição: [[raw/kardec/complementares/obras-postumas-feb/obras-postumas-feb]].
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução, item 4 (revelação progressiva); cap. I, itens 5–7 ("Não vim destruir a Lei" e caráter coletivo da Terceira Revelação); cap. VI ("O Cristo consolador"). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
-- Kardec, Allan. *A Gênese, os Milagres e as Predições Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. XVII ("As predições do Evangelho"); cap. XVIII ("Os tempos são chegados"). Edição: [[raw/kardec/pentateuco/genese]].
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. cap. XXIV, item 5 (revelação gradual); cap. I, itens 5–7 ("Não vim destruir a Lei" e caráter coletivo da Terceira Revelação); cap. VI ("O Cristo consolador"). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
+- Kardec, Allan. *A Gênese, os Milagres e as Predições Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. XVII ("Predições do Evangelho"); cap. XVIII ("São chegados os tempos"). Edição: [[raw/kardec/pentateuco/genese]].
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução; Prolegômenos (método e Espíritos reveladores); Conclusão, item I (rejeição do que se choca com a razão). Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Xavier, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. Cap. 22 ("A Revolução Francesa"); cap. 24 ("O Espiritismo e as grandes transições"). Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]]. Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.htm>.
+- Xavier, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. Cap. 22 ("A Revolução Francesa"); cap. 23 ("O século XIX"). Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]]. Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.html>.

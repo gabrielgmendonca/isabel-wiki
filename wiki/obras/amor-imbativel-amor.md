@@ -38,7 +38,7 @@ A obra encadeia em arco único o que [[wiki/obras/o-ser-consciente]] (1993) sist
 > "Examinamos, no presente livro, várias psicopatologias e conflitos hodiernos, recorrendo a admiráveis especialistas nessa área […]; no entanto, colocamos uma ponte espiritual entre as suas terapias valiosas e o amor, conforme a visão espírita, herdada do Psicoterapeuta galileu."
 
 > [!note] Sobre o vocabulário e o diálogo com a psicologia
-> A obra retoma referências consolidadas da série — Wilhelm Reich (Bioenergética, criticado no cap. 3 por reduzir a vida ao corpo, omitindo a natureza espiritual), Roberto Assagioli (Psicossíntese — vocabulário de **subpersonalidades** e **superpersonalidades**), Robin Kasarjian (estudos sobre o ressentimento, cap. 61) — e mantém termos do hinduísmo/budismo (*samadhi*, *nirvana*) como ponte conceitual com a Quarta Força em Psicologia, sem deslocar a base estrutural de Kardec (tripé Espírito-perispírito-corpo, reencarnação, lei de causa e efeito).
+> A obra retoma referências consolidadas da série — Wilhelm Reich (Bioenergética, criticado no cap. 3 por reduzir a vida ao corpo, omitindo a natureza espiritual), Robin Kasarjian (estudos sobre o ressentimento, cap. 61, com o vocabulário de **subpersonalidades** e **superpersonalidades**) — e mantém termos do hinduísmo/budismo (*samadhi*, *nirvana*) como ponte conceitual com a Quarta Força em Psicologia, sem deslocar a base estrutural de Kardec (tripé Espírito-perispírito-corpo, reencarnação, lei de causa e efeito).
 
 ## Estrutura
 
@@ -65,11 +65,11 @@ Os capítulos 7–15 percorrem a busca do prazer (poder, fuga da dor, afeições
 Catálogo da quarta e quinta partes. Destaques:
 
 - **Cap. 17 — Feridas e cicatrizes da infância.** Etiologia precoce dos transtornos, com leitura reencarnacionista das vinculações pais-filhos.
-- **Cap. 19 — Nostalgia e Depressão.** Identifica a nostalgia clínica como vetor depressivo e propõe sua redireção pela **terapia da vida presente** ("a saudade só se torna pesada quando se converte em fuga do agora").
+- **Cap. 19 — Nostalgia e Depressão.** Identifica a nostalgia clínica como vetor depressivo e propõe sua redireção pela **terapia da vida presente** (a saudade só se torna pesada quando se converte em fuga do agora).
 - **Cap. 20 — Existências fragmentadas.** Releitura reencarnacionista do "self fragmentado" — fragmentação como acúmulo não-integrado de experiências de vidas anteriores.
 - **Cap. 22 — O Vazio Existencial.** Diálogo com Viktor Frankl (logoterapia) — o vazio é tratado como **sintoma da ausência de objetivo transcendente**, não como condição última.
 - **Cap. 24 — Significado do sofrimento na vida.** Função pedagógica da dor, em continuidade com a tipologia de [[wiki/obras/desperte-e-seja-feliz]] cap. 21 (dor-elevação, dor-conquista, dor-resgate).
-- **Cap. 25 — Relatividade da vida física.** Pedagogia da imortalidade — "a vida física é etapa, não soma".
+- **Cap. 25 — Relatividade da vida física.** Pedagogia da imortalidade: a vida física é uma etapa, não o todo.
 
 ### Eixo 4 — Tormentos modernos, despersonalização, doenças da alma (cap. 26–58)
 
@@ -87,9 +87,9 @@ A décima-terceira parte é a culminação terapêutica.
 
 > "Amorterapia, portanto, é o processo mediante o qual se pode contribuir conscientemente em favor de uma sociedade mais saudável, logo, mais justa e nobre. Essa terapia decorre do **auto-amor**, quando o ser se enriquece de estima por si mesmo […] e, esplendente de alegria, reparte com as demais pessoas o sentimento que o assinala."
 
-A novidade do cap. 60 é a **ancoragem psiconeuroimunológica**: o pensamento amoroso "estimula os neurônios à produção de enzimas saudáveis que respondem pela harmonia do sistema nervoso simpático e estímulo das glândulas de secreção endócrina, superando as toxinas […] e a deficiência imunológica". O amor é tratado como **vetor mensurável de imunoglobulinas**, em ressonância com a Psiconeuroimunologia.
+A novidade do cap. 60 é a **ancoragem fisiológica**: o pensamento amoroso "estimula os neurônios à produção de enzimas saudáveis que respondem pela harmonia do sistema nervoso simpático e estímulo das glândulas de secreção endócrina, superando as toxinas de qualquer natureza, responsáveis pelos processos degenerativos e pela deficiência imunológica". A alegria de viver, diz o texto, "estimula a multiplicação de imunoglobulinas".
 
-**Cap. 61 — Amor-Perdão.** Apoia-se nominalmente em **Robin Kasarjian** (estudos sobre o ressentimento) e em **Roberto Assagioli** (Psicossíntese) para introduzir o vocabulário de **subpersonalidades** (qualidades morais inferiores — inveja, ciúme, malquerença, raiva, ódio) e **superpersonalidades** (qualidades elevadas). A imagem do ressentimento como **brasa** que "queima a mão daquele que a carrega" sintetiza a tese clínica: o ressentimento é autodestrutivo antes de ser ofensivo. O **amor-perdão** transforma subpersonalidades em superpersonalidades, anulando a sintonia vibratória que faculta a captação dos "petardos inferiores".
+**Cap. 61 — Amor-Perdão.** Apoia-se nominalmente em **Robin Kasarjian** (estudos sobre o ressentimento) para introduzir o vocabulário de **subpersonalidades** (qualidades morais inferiores — inveja, ciúme, malquerença, raiva, ódio) e **superpersonalidades** (qualidades elevadas). A imagem do ressentimento como **brasa** que "queima a mão daquele que a carrega" sintetiza a tese clínica: o ressentimento é autodestrutivo antes de ser ofensivo. O **amor-perdão** transforma subpersonalidades em superpersonalidades, anulando a sintonia vibratória que faculta a captação dos "petardos inferiores".
 
 **Cap. 62 — Amor que liberta.** Articula o amor maduro à **distância sem perda** (vínculo metafísico que a separação física não interrompe) e reconhece que muitos distúrbios comportamentais têm na raiz "a ausência do amor que se não recebeu, produzindo uma terra psicológica árida".
 
@@ -101,10 +101,10 @@ A inversão é explicitamente pedagógica, não doutrinária — Joanna a aprese
 
 ## Temas centrais
 
-1. **Amor como substância ontológica e clínica** — "essência divina", "oxigênio da alma", e ao mesmo tempo recurso terapêutico mensurável (sistema nervoso simpático, imunoglobulinas).
+1. **Amor como substância ontológica e clínica** — "essência divina", "oxigênio da alma", e ao mesmo tempo recurso terapêutico (sistema nervoso simpático, imunoglobulinas).
 2. **Amor × Eros / Self × ego** — o amor maduro pertence ao Self; Eros, ao ego.
 3. **Amorterapia ampliada** (cap. 60) — definição operacional + ancoragem psiconeuroimunológica.
-4. **Subpersonalidades × superpersonalidades** (cap. 61) — vocabulário Assagioli + Kasarjian para o trabalho com o ressentimento; o amor-perdão como recurso de transmutação.
+4. **Subpersonalidades × superpersonalidades** (cap. 61) — vocabulário de Kasarjian para o trabalho com o ressentimento; o amor-perdão como recurso de transmutação.
 5. **Catálogo de psicopatologias contemporâneas** — mecanismos conflitivos, feridas da infância, doenças da alma, transtornos contemporâneos —, todas relidas em chave reencarnacionista.
 6. **Síntese pedagogicamente invertida do mandamento** (cap. 63) — Si → próximo → Deus como caminho de aprendizagem afetiva, sem reescritura da ordem canônica.
 7. **Continuidade da Série Psicológica** — articulação explícita com os volumes anteriores, em especial *O Ser Consciente* e *[[wiki/obras/desperte-e-seja-feliz|Desperte e Seja Feliz]]*.
@@ -121,7 +121,7 @@ A inversão é explicitamente pedagógica, não doutrinária — Joanna a aprese
 - [[wiki/conceitos/dor]] — função pedagógica do sofrimento (cap. 24).
 - [[wiki/conceitos/obsessao]] — interferências obsessivas compartilhadas em comportamentos autodestrutivos (cap. 34).
 - [[wiki/conceitos/caridade]] — sinônimo prático do amor cristão (ESE cap. XV).
-- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — base canônica da amorterapia (LE q. 873–919).
+- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — base canônica da amorterapia (LE q. 873–892).
 
 ## Personalidades citadas
 
@@ -132,16 +132,16 @@ A inversão é explicitamente pedagógica, não doutrinária — Joanna a aprese
 
 ### Personalidades históricas mencionadas (sem página na wiki)
 
-- **Psicologia clínica:** Wilhelm Reich (Bioenergética, Teoria dos Anéis — criticado no cap. 3); Roberto Assagioli (Psicossíntese, vocabulário de sub/superpersonalidades); Robin Kasarjian (estudos sobre ressentimento); Viktor Frankl (logoterapia, referência implícita no cap. 22).
-- **Cultura e história:** Goethe (citado no cap. 3 sobre prazer como dádiva); Demóstenes; figuras imperiais romanas (Honório, general Estilicão) na narrativa do prefácio sobre o fim das lutas de gladiadores em 404 d.C.
+- **Psicologia clínica:** Wilhelm Reich (Bioenergética, Teoria dos Anéis — criticado no cap. 3); Robin Kasarjian (estudos sobre ressentimento); Viktor Frankl (logoterapia, referência implícita no cap. 22).
+- **Cultura e história:** Goethe (citado no cap. 3 sobre prazer como dádiva); figuras imperiais romanas (Honório) na narrativa do prefácio sobre o fim das lutas de gladiadores em 404 d.C.
 
 ## Divergências
 
-**Nenhuma divergência estrutural com Kardec identificada.** A inversão pedagógica do mandamento (cap. 63 — Si → próximo → Deus) é explicitamente declarada pela autora espiritual como acomodação prática à dificuldade de conceber o Absoluto, e não como reescritura da ordem canônica de ESE caps. XI–XII. A trilogia "Amar a Deus, ao próximo e a si mesmo" permanece como horizonte; a sequência invertida é proposta como caminho interior de aprendizagem afetiva.
+**Nenhuma divergência estrutural com Kardec identificada.** A inversão pedagógica do mandamento (cap. 63 — Si → próximo → Deus) é explicitamente declarada pela autora espiritual como acomodação prática à dificuldade de conceber o Absoluto, e não como reescritura da ordem canônica de ESE caps. XI–XII. A trilogia "Amar a Deus [...] ao próximo como a si mesmo" permanece como horizonte; a sequência invertida é proposta como caminho interior de aprendizagem afetiva.
 
 ## Fontes
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Amor, Imbatível Amor*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 1ª ed. 1998. Série Psicológica vol. 9. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-amor-imbativel-amor/joanna-de-angelis-amor-imbativel-amor]].
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 873-919 (Lei de Justiça, Amor e Caridade).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 873-892 (Lei de Justiça, Amor e Caridade).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. XI (Amar o próximo como a si mesmo); cap. XII (Amar os inimigos); cap. XV (Fora da caridade não há salvação).
 - Bíblia. Mateus 18:3-4 (citado no cap. 15 como nota da própria autora espiritual).

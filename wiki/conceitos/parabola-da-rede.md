@@ -14,18 +14,18 @@ Parábola conclusiva do bloco parabólico de Mateus 13 (vv. 47–50). O Reino do
 
 ## Texto da parábola
 
-> "Igualmente, o reino dos céus é semelhante a uma rede lançada ao mar, e que apanha toda a qualidade de peixes. E, estando cheia, puxam-na para a praia; e, assentando-se, apanham para os cestos os bons; os ruins, porém, lançam fora. Assim será na consumação dos séculos: virão os anjos, e separarão os maus dentre os justos." (S. Mateus, 13:47–50)
+> "Igualmente, o reino dos céus é semelhante a uma rede lançada ao mar, e que apanha toda a qualidade de peixes. E, estando cheia, a puxam para a praia; e, assentando-se, apanham para os cestos os bons; os ruins, porém, lançam fora. Assim será na consumação dos séculos: virão os anjos, e separarão os maus de entre os justos." (S. Mateus, 13:47–50)
 
 ## Ensino de Kardec
 
-Kardec a trata em paralelo à parábola do [[wiki/conceitos/parabola-do-joio-e-do-trigo|joio e do trigo]] (ESE, cap. XVIII): ambas descrevem a **triagem moral** que ocorre ao final de um ciclo. A diferença de imagem é pedagógica — enquanto o joio e o trigo enfatizam a convivência prolongada no campo, a rede enfatiza o momento da separação.
+Kardec não comenta esta parábola no ESE; por leitura do estudante, ela corre em paralelo à do [[wiki/conceitos/parabola-do-joio-e-do-trigo|joio e do trigo]]: ambas descrevem a **triagem moral** que ocorre ao final de um ciclo. A diferença de imagem é pedagógica — enquanto o joio e o trigo enfatizam a convivência prolongada no campo, a rede enfatiza o momento da separação.
 
-Na [[wiki/conceitos/transicao-planetaria|transição planetária]], a Terra passa de [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] a [[wiki/conceitos/mundos-regeneradores|mundo regenerador]] (ESE, cap. III, item 13; Gênese, cap. XVIII). Os Espíritos endurecidos no mal serão transferidos para outros mundos onde continuarão a evoluir; os que se aperfeiçoaram permanecem. "Lançar fora" não é aniquilar — é realocar segundo o grau de adiantamento.
+Na [[wiki/conceitos/transicao-planetaria|transição planetária]], a Terra passa de [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] a [[wiki/conceitos/mundos-regeneradores|mundo regenerador]] (ESE, cap. III, item 19; Gênese, cap. XVIII). Os Espíritos endurecidos no mal serão transferidos para outros mundos onde continuarão a evoluir; os que se aperfeiçoaram permanecem. "Lançar fora" não é aniquilar — é realocar segundo o grau de adiantamento.
 
 ## Leitura espírita
 
 - **"Toda qualidade de peixes"** — a rede recolhe a todos, sem discriminação prévia: bons e maus convivem no mesmo mar terrestre, como no mesmo campo.
-- **Separação pelo próprio Espírito.** Os "anjos ceifeiros" são Espíritos encarregados da organização dessa triagem; mas a separação reflete o estado moral que cada um construiu (C&I, 1ª parte).
+- **Separação pelo próprio Espírito.** Os anjos da parábola podem ser lidos como os Espíritos adiantados que executam os desígnios de Deus (LE, q. 113; C&I, 1ª parte, cap. VIII); mas a separação reflete o estado moral que cada um construiu.
 - **"Consumação dos séculos"** não significa fim do mundo material, mas **conclusão de um ciclo** planetário (ESE, cap. III; Gênese, cap. XVIII).
 
 ## Aplicação prática

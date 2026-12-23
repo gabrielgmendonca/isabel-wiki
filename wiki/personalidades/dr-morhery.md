@@ -20,7 +20,7 @@ status: ativo
 
 Médico que **controlou clinicamente** a mediunidade de cura de [[wiki/personalidades/desiree-godu|Désirée Godu]] em sua casa em Plessis-Bloudet, entre **25/02 e ~20/03/1860**, fichando em método científico **152 casos de doenças diversas** — panarícios, oftalmias graves, paralisias antigas, escrofulose, dartrose, cataratas, cânceres terminais.
 
-O caso é registrado em duas cartas suas publicadas em [[wiki/obras/revista-espirita-1860]] (abr/1860, "Cartas do Dr. Morhéry sobre a Srta. Désirée Godu"), com novas notícias em out/1860 e nov/1860.
+O caso é registrado em duas cartas suas publicadas em [[wiki/obras/revista-espirita-1860]] (abr/1860, "Cartas do Dr. Morhéry sobre a Srta. Désirée Godu"), com novas cartas em mai e jun/1860 e menções nos boletins do fim do ano.
 
 A função doutrinária é tripla:
 
@@ -28,7 +28,7 @@ A função doutrinária é tripla:
 
 2. **Modelo da deferência humilde do médico ao fenômeno mediúnico.** *"Não sou homem que deixe ao esquecimento certos meios empregados, que hoje desprezamos. [...] Voltarei ao assunto e vos porei ao corrente desta curiosa experiência. Ligo a isto a maior importância. Se ela triunfar, será uma brilhante manifestação contra a qual será impossível lutar, porque nada detém os que sofrem e querem curar-se. Estou decidido a tudo enfrentar com esse objetivo, inclusive o ridículo que tanto se teme na França."* Modelo do médico que coloca o serviço aos doentes acima do amor-próprio profissional.
 
-3. **Defesa do princípio aberto da Ciência.** *"A Faculdade constata os fatos, agrupa-os e classifica-os, para formar a preciosa base do ensino, mas não os produz exclusivamente. [...] Não foi a Faculdade que descobriu a vacina, mas simples pastores; não foi a Faculdade que descobriu a casca do Peru, mas os índios daquele país."* — argumento programático da humildade epistêmica que Kardec elogia.
+3. **Defesa do princípio aberto da Ciência.** *"A Faculdade constata os fatos, agrupa-os e classifica-os, para formar a preciosa base do ensino, mas não os produz exclusivamente."* — e, antes, *"Não foi a Faculdade que descobriu a vacina, mas simples pastores; não foi a Faculdade que descobriu a casca do Peru, mas os índios daquele país."* — argumento programático da humildade epistêmica que Kardec elogia.
 
 ## Citações relevantes
 
@@ -50,7 +50,7 @@ Comentário de Kardec sobre Morhéry:
 
 ## Obras associadas
 
-- [[wiki/obras/revista-espirita-1860]] — cartas em abr/1860; novas notícias em out e nov/1860.
+- [[wiki/obras/revista-espirita-1860]] — cartas em abr, mai e jun/1860; menções nos boletins do fim do ano.
 
 Sua tese inaugural de medicina (mencionada nas cartas mas não citada em detalhe por Kardec) — protesto contra o materialismo médico do começo do séc. XIX — não é tratada doutrinariamente.
 

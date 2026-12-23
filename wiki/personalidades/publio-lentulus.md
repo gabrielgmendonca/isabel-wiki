@@ -13,7 +13,7 @@ status: ativo
 
 ## Identificação
 
-Senador romano da **gens Cornélia**, comissionado na província da Palestina ao tempo de Tibério, Cláudio e Nero — encarnação documentada do Espírito **Emmanuel** segundo *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1939). Descendente de **Públio Lêntulus Sura**, cônsul ao tempo de Cícero envolvido na conspiração de Catilina e estrangulado em 63 a.C. Casado com Lívia, pai de Flávia Lentúlia e Márcus Lêntulus.
+Senador romano da **gens Cornélia**, comissionado na província da Palestina ao tempo de Tibério, Cláudio e Nero — encarnação narrada do Espírito **Emmanuel** segundo *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1940). Descendente de **Públio Lêntulus Sura**, cônsul ao tempo de Cícero envolvido na conspiração de Catilina e estrangulado em 63 a.C. Casado com Lívia, pai de Flávia Lentúlia e Márcus Lêntulus.
 
 ## Papel
 
@@ -30,7 +30,7 @@ A obra explicita, no sonho do capítulo "O Messias de Nazaret" (1ª parte, cap. 
 - **Cafarnaum, ano 33** — encontro com Jesus à beira do lago. Cura da pequena Flávia. Públio rejeita o "minuto glorioso".
 - **Cesareia–Roma, ano 46** — retorno a Roma após morte do amigo Flamínio Sevérus.
 - **Roma, ano 58** — sob Nero; Lívia, convertida ao cristianismo, é presa nas catacumbas e martirizada no Circo Máximo. Públio descobre a fé tardia da esposa e sua humildade — *"de joelhos ante a relíquia de Simeão, como de seu recente costume, Públio Lêntulus meditava"*.
-- **Após desencarnação** — sucessivas reencarnações de expiação e serviço, até a apresentação como mentor espiritual de Chico Xavier em Pedro Leopoldo no séc. XX. A primeira reencarnação documentada na wiki é a do escravo cristão [[wiki/personalidades/nestorio|Nestório]], em Roma sob Adriano (séc. II d.C.) — *"sob a veste humilde dos escravos, que o seu orgulhoso coração havia espezinhado outrora"* (Emmanuel, *50 anos depois*, Carta ao leitor) —, narrado em [[wiki/obras/50-anos-depois]].
+- **Após desencarnação** — sucessivas reencarnações de expiação e serviço, até a apresentação como mentor espiritual de Chico Xavier em Pedro Leopoldo no séc. XX. A primeira reencarnação narrada na wiki é a do escravo cristão [[wiki/personalidades/nestorio|Nestório]], em Roma sob Adriano (séc. II d.C.) — *"sob a veste humilde dos escravos, que o seu orgulhoso coração havia espezinhado outrora"* (Emmanuel, *50 anos depois*, Carta ao leitor) —, narrado em [[wiki/obras/50-anos-depois]].
 
 ## Citações relevantes
 
@@ -56,4 +56,4 @@ A obra explicita, no sonho do capítulo "O Messias de Nazaret" (1ª parte, cap. 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

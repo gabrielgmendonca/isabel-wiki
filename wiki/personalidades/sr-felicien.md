@@ -6,23 +6,23 @@ atualizado_em: 2026-04-06
 status: ativo
 ---
 
-# Sr. Felicien
+# Sr. Félicien
 
-## Identificacao
+## Identificação
 
-Homem rico, instruido, poeta espirituoso, de carater bom, cortes e afavel, de perfeita honradez. Especulacoes equivocas comprometeram sua fortuna; sem possibilidade de restabelece-la pela idade, cedeu ao desalento e enforcou-se em seu quarto em dezembro de 1864. Nao era materialista nem ateu, mas leviano quanto a vida futura. Evocado quatro meses apos a morte por Allan Kardec, que o conhecia pessoalmente.
+Homem rico, instruído, poeta espirituoso, de caráter bom, cortês e afável, de perfeita honradez. Especulações equívocas comprometeram sua fortuna; sem possibilidade de restabelecê-la pela idade, cedeu ao desalento e enforcou-se em seu quarto em dezembro de 1864. Não era materialista nem ateu, mas leviano quanto à vida futura. Evocado quatro meses após a morte por Allan Kardec, que o conhecia pessoalmente.
 
-## Situacao no mundo espiritual
+## Situação no mundo espiritual
 
-Encontra-se em meio a Espiritos inferiores que o obsidiam com "risos, gritos e zombarias infernais", chamando-o covarde. Inicialmente tentou disfarcar seu genero de morte com linguagem leve e observadora, mas confessou sob pergunta direta — e ficou muito afetado. Reconhece que e a quarta vez que sucumbe a prova do suicidio, tendo prometido a si mesmo nao falhar novamente (C&I, 2a parte, cap. V, "Sr. Felicien").
+Encontra-se em meio a Espíritos inferiores que o obsidiam com "risos, gritos e zombarias infernais", chamando-o covarde. Inicialmente tentou disfarçar seu gênero de morte com linguagem leve e observadora, mas confessou sob pergunta direta — e ficou muito afetado. Reconhece que é a quarta vez que sucumbe à prova do suicídio, tendo prometido a si mesmo não falhar novamente (C&I, 2ª parte, cap. V, "Sr. Félicien").
 
-## Licoes principais
+## Lições principais
 
-1. **Prova recorrente** — Este caso demonstra que quando o objetivo de aperfeicoamento nao e alcancado, a prova se renova a cada existencia ate que o Espirito saia vitorioso: "E a quarta vez que eu sucumbo a essa prova" (C&I, 2a parte, cap. V, "Sr. Felicien").
-2. **Nao ha fatalidade** — Kardec refutou a alegacao de fatalidade: o homem e sempre livre, e "unicamente seu orgulho o leva a acusar o Destino de suas desgraças". A ruina de Felicien decorreu de imprevidencia, nao de destino (C&I, 2a parte, cap. V, "Sr. Felicien").
-3. **Forca pela prece** — Felicien pede oracao para adquirir a forca necessaria na proxima encarnacao: "Extrai-se forca da prece, ao que se diz: orai por mim; quero orar tambem" (C&I, 2a parte, cap. V, "Sr. Felicien").
+1. **Prova recorrente** — Este caso demonstra que quando o objetivo de aperfeiçoamento não é alcançado, a prova se renova a cada existência até que o Espírito saia vitorioso: "É a quarta vez que eu sucumbo a essa prova" (C&I, 2ª parte, cap. V, "Sr. Félicien").
+2. **Não há fatalidade** — Kardec refutou a alegação de fatalidade: o homem é sempre livre, e "unicamente seu orgulho o leva a acusar o Destino de suas desgraças". A ruína de Félicien decorreu de imprevidência, não de destino (C&I, 2ª parte, cap. V, "Sr. Félicien").
+3. **Força pela prece** — Félicien pede oração para adquirir a força necessária na próxima encarnação: "Extrai-se força da prece, ao que se diz: orai por mim; quero orar também" (C&I, 2ª parte, cap. V, "Sr. Félicien").
 
-## Paginas relacionadas
+## Páginas relacionadas
 
 - [[wiki/obras/ceu-e-inferno]]
 - [[wiki/conceitos/suicidio]]
@@ -32,4 +32,4 @@ Encontra-se em meio a Espiritos inferiores que o obsidiam com "risos, gritos e z
 
 ## Fontes
 
-- Kardec, Allan. *O Ceu e o Inferno*. 2a parte, cap. V, "Sr. Felicien". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V, "Sr. Félicien". Trad. Maria Leonor Loureiro. IPEAK.

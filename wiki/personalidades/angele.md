@@ -14,7 +14,7 @@ Espírito feminino que se apresentou espontaneamente ao médium. Em sua última 
 
 ## Situação no mundo espiritual
 
-Angele não sofria dores agudas, mas carecia de paz — e nem sequer reconhecia isso como sofrimento. Disse não se arrepender e ter vindo ao médium apenas "para fazer uma tentativa". Em vida, não cometera crimes graves, mas vivera na total inutilidade: negligenciou marido e filhos, entregou a casa aos domésticos, e sua existência foi "tão inútil para os outros quanto para ela mesma". Quando lhe foi proposto ajudar Espíritos sofredores pela prece, recusou: "O fadiga" (C&I, 2ª parte, cap. VII, "Angèle").
+Angele não sofria dores agudas, mas carecia de paz — e nem sequer reconhecia isso como sofrimento. Disse não se arrepender e ter vindo ao médium apenas "para fazer uma tentativa". Em vida, não cometera crimes graves, mas vivera na total inutilidade: negligenciou marido e filhos, entregou a casa aos domésticos, e sua existência foi "tão inútil para os outros quanto para" ela mesma. Quando lhe foi proposto ajudar Espíritos sofredores pela prece, recusou: "O fadiga" (C&I, 2ª parte, cap. VII, "Angèle").
 
 O guia Monod explicou que Angele representa aqueles que não praticam o mal, mas tampouco praticam o bem — "o mal nasce do bem negligenciado". Sua preguiça e indiferença a condenavam a uma inércia espiritual da qual não tinha forças para sair.
 
@@ -34,4 +34,4 @@ O guia Monod explicou que Angele representa aqueles que não praticam o mal, mas
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Angèle". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Angèle". Trad. Maria Leonor Loureiro. IPEAK.

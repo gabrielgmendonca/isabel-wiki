@@ -10,13 +10,13 @@ status: rascunho
 
 ## Definição
 
-Uso da faculdade mediúnica como **fonte de renda material direta**: cobrança por consulta, palpites comerciais sob preço, mensagens psicografadas por encomenda paga, intermediação financeira de comunicações com desencarnados. Inclui modalidades veladas — "doação sugerida", "oferta voluntária com tabela", "consulta espiritual em consultório terapêutico" — sempre que a transação financeira seja condição de acesso ao trabalho mediúnico.
+Uso da faculdade mediúnica como **fonte de renda material direta**: cobrança por consulta, palpites comerciais sob preço, mensagens psicografadas por encomenda paga, intermediação financeira de comunicações com desencarnados. Inclui modalidades veladas — "doação sugerida", *oferta voluntária com tabela*, *consulta espiritual em consultório terapêutico* — sempre que a transação financeira seja condição de acesso ao trabalho mediúnico.
 
 Distingue-se de **emprego em casa espírita** (médium contratado para função institucional, com salário desvinculado de atendimento individual), de **doação livre** após o trabalho, e de **profissão paralela** (o médium pode trabalhar como qualquer outra pessoa para ganhar a vida — só não pode trabalhar *como médium*).
 
 ## Ensino de Kardec
 
-Kardec é taxativo em LM 2ª parte, cap. XXVIII (Dos médiuns interesseiros), itens 294-297, e em diversos lugares da *Revista Espírita* e da *Viagem Espírita em 1862*. A tese central é dupla:
+Kardec é taxativo em LM 2ª parte, cap. XXVIII (Dos médiuns interesseiros), itens 304–313, e em diversos lugares da *Revista Espírita* e da *Viagem Espírita em 1862*. A tese central é dupla:
 
 **A faculdade é gratuita por origem, deve permanecer gratuita.** O médium não fabrica a mediunidade; recebe-a de Deus para serviço. Cobrar é vender o que não é seu — exatamente o erro de Simão, o Mago (At 8:18-24).
 
@@ -26,7 +26,7 @@ Kardec é taxativo em LM 2ª parte, cap. XXVIII (Dos médiuns interesseiros), it
 
 > "Sabe-se que aversão infunde aos Espíritos tudo o que cheira a cobiça e a egoísmo, o pouco caso que fazem das coisas materiais; como, então, admitir-se que se prestem a ajudar quem queira traficar com a presença deles?" (LM, 2ª parte, cap. XXVIII, item 305)
 
-A *Viagem Espírita em 1862* repete a regra na orientação aos grupos: médiuns interesseiros são repelidos pelos Espíritos sérios; o grupo deve recusar admissão. Nas instruções aos sociétés, Kardec inclui a vedação explícita.
+Na *Viagem Espírita em 1862*, Kardec registra a repulsa geral à especulação com a mediunidade, e o modelo de regulamento proíbe exigir ou solicitar qualquer retribuição de ouvintes e visitantes (item 17).
 
 A posição é precoce e estável: já em [[wiki/obras/instrucoes-praticas-sobre-as-manifestacoes-espiritas|*Instruções Práticas sobre as Manifestações Espíritas*]] (1858, Cap. VIII, "Médiuns remunerados") Kardec formula o argumento que LM apenas consolidará — *"como poderíamos supor que um Espírito, por menos elevado que fosse, estivesse continuamente às ordens de um vendedor de consultas e submetido às suas exigências para satisfazer a curiosidade do primeiro que chegasse?"* e *"sabemos da aversão dos Espíritos por tudo quanto cheira a cupidez e a egoísmo, o pouco caso que ligam às coisas materiais e queríamos que eles ajudassem a traficar com a sua presença?!"*. O mesmo capítulo já alerta para o sinal de falsidade institucional: *"Tomemos como tal sempre que virmos anúncios de pretensas sessões de espiritismo ou espiritualismo a tanto a cadeira"*.
 
@@ -87,7 +87,7 @@ Em sentido contrário: a gratuidade quebra o contrato. O médium que serve sem c
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XXVIII (Dos médiuns interesseiros), itens 294-297. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XXVIII (Dos médiuns interesseiros), itens 304–313. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *Viagem Espírita em 1862*, instruções aos grupos. Trad. Wallace Leal V. Rodrigues. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XXVI (Dai de graça o que de graça recebestes). Trad. Guillon Ribeiro. FEB.
 - XAVIER, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944, cap. 8. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].

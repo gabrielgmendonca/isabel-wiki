@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Lictor de confiança de [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]] na Judeia, em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Comanda a escolta que recebe [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e passa algum tempo ao serviço do senador na Galileia. Cúmplice de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] na calúnia contra [[wiki/personalidades/livia|Lívia]] e algoz de [[wiki/personalidades/simeao-da-samaria|Simeão da Samaria]]. Morre na Samaria, atingido pela cruz do próprio supliciado.
+Lictor de confiança de [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]] na Judeia, em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Comanda a escolta que recebe [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e passa algum tempo ao serviço do senador na Galileia. Cúmplice de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] na calúnia contra [[wiki/personalidades/livia|Lívia]] e algoz de [[wiki/personalidades/simeao-da-samaria|Simeão da Samaria]]. Morre na Samaria, atingido pela cruz do próprio supliciado.
 
 ## Papel
 
@@ -40,6 +40,6 @@ Sulpício é, depois de Pilatos, o caso mais nítido do chamado recebido em pess
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. II, III, VI, VII e X; 2ª parte, cap. IV. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
-- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1939. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. II, III, VI, VII e X; 2ª parte, cap. IV. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, item 13. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].

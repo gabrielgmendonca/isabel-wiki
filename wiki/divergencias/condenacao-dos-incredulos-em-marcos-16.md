@@ -20,17 +20,17 @@ Lida à letra, a passagem afirmaria **condenação absoluta** pela simples ausê
 
 Kardec nega a condenação pela incredulidade e a eternidade das penas em múltiplos pontos:
 
-1. **A fé deve ser raciocinada, não imposta.** "A fé inabalável é somente aquela que pode encarar frente a frente a razão, em todas as épocas da Humanidade" (ESE, cap. XIX, item 7). A fé cega "já não é deste século". Exigir crença pela ameaça subverte a natureza mesma da adesão moral.
+1. **A fé deve ser raciocinada, não imposta.** A "fé inabalável só o é a que pode encarar de frente a razão em todas as épocas da humanidade" (ESE, cap. XIX, item 7). A fé cega "já não é deste século". Exigir crença pela ameaça subverte a natureza mesma da adesão moral.
 
 2. **Ninguém é condenado pelo que não pôde conhecer.** Seria contradição atribuir a Deus a bondade infinita e, ao mesmo tempo, supô-lo a punir "uma infração de suas leis [...] praticada pelos que não as conheciam" (LE, q. 1009). O que importa é a conduta segundo a [[wiki/conceitos/lei-natural|lei natural]] que Deus inscreveu em todo coração (LE, q. 621) — não a adesão formal a uma confissão.
 
-3. **As penas são temporárias, proporcionais e medicinais.** *O Céu e o Inferno*, 1ª parte, caps. IV–VII, demonstra que "Deus tem por si a eternidade para aguardar o arrependimento do culpado". Nenhuma pena é perpétua; nenhuma falta finita gera consequência infinita.
+3. **As penas são temporárias, proporcionais e medicinais.** *O Céu e o Inferno*, 1ª parte, caps. IV–VII, demonstra que Deus tem por si a eternidade para aguardar o arrependimento do culpado. Nenhuma pena é perpétua; nenhuma falta finita gera consequência infinita.
 
-4. **Batismo como símbolo, não condição de salvação.** No Espiritismo, o batismo é rito humano; o que salva é a reforma íntima (ESE, cap. XVII). Coerente com o próprio Jesus, que salva pela fé e pela conduta, não pelo ritual (Mc 7:1–23 — o que contamina vem de dentro).
+4. **Batismo como símbolo, não condição de salvação.** No Espiritismo não há batismo ritual, e o verdadeiro espírita se reconhece "pela sua transformação moral" (ESE, cap. XVII, item 4). Coerente com o próprio Jesus, que salva pela fé e pela conduta, não pelo ritual (Mc 7:1–23 — o que contamina vem de dentro).
 
 ## Posição tradicional (leitura literal)
 
-A teologia católica medieval e a protestante pós-reforma sustentaram, com base em Mc 16:16, Jo 3:5 e paralelos, a necessidade absoluta do batismo e da fé explícita em Cristo para a salvação. Daí o dogma do *limbo* das crianças não batizadas e a condenação dos pagãos que não tiveram anúncio do Evangelho — posições hoje muito atenuadas mesmo na teologia católica contemporânea (vd. "possibilidade universal de salvação" no *Catecismo da Igreja Católica*, §1260–1261), mas ainda sustentadas por segmentos literalistas.
+A teologia católica medieval e a protestante pós-reforma sustentaram, com base em Mc 16:16, Jo 3:5 e paralelos, a necessidade absoluta do batismo e da fé explícita em Cristo para a salvação. Daí a hipótese teológica (nunca definida como dogma) do *limbo* das crianças não batizadas e a condenação dos pagãos que não tiveram anúncio do Evangelho — posições hoje muito atenuadas mesmo na teologia católica contemporânea (cf. *Catecismo da Igreja Católica*, §1260–1261, sobre a possibilidade de salvação dos não batizados), mas ainda sustentadas por segmentos literalistas.
 
 ## Análise
 
@@ -55,7 +55,7 @@ Trata-se, portanto, de **divergência com a tradição dogmática literalista**,
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). S. Marcos, 16:15–16.
-- KARDEC, Allan. *O Céu e o Inferno*, 1ª parte, caps. IV–VII. Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Céu e o Inferno*, 1ª parte, caps. IV–VII. Trad. Maria Leonor Loureiro. IPEAK.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. XIX. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 621, 1009. Trad. Guillon Ribeiro. FEB.
 - *Novum Testamentum Graece* (Nestle-Aland, 28. ed.). Stuttgart: Deutsche Bibelgesellschaft, 2012. Aparato crítico em Mc 16:9–20.

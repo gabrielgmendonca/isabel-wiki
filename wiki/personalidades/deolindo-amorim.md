@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [Deolindo Amorim]
 aliases:
-  - "Deolindo Amorim dos Santos"
+  - "Deolindo Amorim"
 atualizado_em: 2026-05-15
 status: rascunho
 tags: [deolindo-amorim, espiritismo-brasil, complementar, grau/intermediario, tema/historia-doutrina]
@@ -15,9 +15,9 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=293801&avancada=true&tf
 
 ## Identificação
 
-- **Nome completo:** Deolindo Amorim dos Santos
-- **Nascimento:** 1906, Vitória da Conquista, Bahia, Brasil
-- **Desencarnação:** 1984, Rio de Janeiro, Brasil
+- **Nome completo:** Deolindo Amorim
+- **Nascimento:** 23 de janeiro de 1906, Baixa Grande, Bahia, Brasil
+- **Desencarnação:** 24 de abril de 1984, Rio de Janeiro, Brasil
 - **Função:** Jornalista, professor e intelectual espírita; fundador do **Instituto de Cultura Espírita do Brasil (ICEB)**
 - **Nível na hierarquia da wiki:** 3 — Consagrado (cultura e doutrina espírita)
 
@@ -42,3 +42,4 @@ A preencher em futura ingestão.
 ## Fontes
 
 - FEB Editora. Catálogo "Deolindo Amorim". Disponível em: <https://www.febeditora.com.br/listaprodutos.asp?fil=293801&avancada=true&tfil=Deolindo+Amorim>. Acesso em: 2026-05-15.
+- Recanto das Letras. "Deolindo Amorim" (datas e local de nascimento e desencarnação). Disponível em: <https://www.recantodasletras.com.br/biografias/5222833>. Acesso em: 2026-12-22.

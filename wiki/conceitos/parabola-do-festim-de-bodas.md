@@ -14,9 +14,9 @@ Parábola narrada por Jesus sobre um rei que prepara o banquete nupcial de seu f
 
 ## Texto da parábola
 
-> "O reino dos céus é semelhante a um rei que celebrou as bodas de seu filho. Enviou os seus servos a chamar os que estavam convidados para as bodas; mas estes não quiseram vir. [...] Então disse aos seus servos: As bodas estão prontas; mas os convidados não eram dignos. Ide, pois, às saídas dos caminhos, e a quantos encontrardes, convidai-os para as bodas. Saíram aqueles servos pelos caminhos, ajuntaram todos quantos encontraram, tanto maus como bons; e a festa ficou cheia de convidados." (S. Mateus, 22:2–10)
+> "O reino dos céus é semelhante a um certo rei que celebrou as bodas de seu filho; E enviou os seus servos a chamar os convidados para as bodas, e estes não quiseram vir. [...] Então diz aos servos: As bodas, na verdade, estão preparadas, mas os convidados não eram dignos. Ide, pois, às saídas dos caminhos, e convidai para as bodas a todos os que encontrardes. E os servos, saindo pelos caminhos, ajuntaram todos quantos encontraram, tanto maus como bons; e a festa nupcial foi cheia de convidados." (S. Mateus, 22:2–10)
 
-> "O rei, entrando para ver os que estavam à mesa, viu ali um homem que não estava vestido com traje de bodas, e perguntou-lhe: Amigo, como entraste aqui sem veste nupcial? E ele emudeceu. Então o rei disse aos servos: Amarrai-o de pés e mãos, e lançai-o nas trevas exteriores. [...] Porque muitos são chamados, mas poucos escolhidos." (S. Mateus, 22:11–14)
+> "E o rei, entrando para ver os convidados, viu ali um homem que não estava trajado com veste de núpcias. E disse-lhe: Amigo, como entraste aqui, não tendo veste nupcial? E ele emudeceu. Disse, então, o rei aos servos: Amarrai-o de pés e mãos, levai-o, e lançai-o nas trevas exteriores; ali haverá pranto e ranger de dentes. Porque muitos são chamados, mas poucos escolhidos." (S. Mateus, 22:11–14)
 
 ## Ensino de Kardec
 
@@ -28,7 +28,7 @@ Kardec desdobra a parábola em chave espírita (ESE, cap. XVIII, itens 1–2):
 
 - A **veste nupcial** simboliza a pureza de coração, a prática sincera da caridade e da humildade. Não basta ser chamado — isto é, ouvir a Doutrina ou conhecer os princípios morais. É preciso revestir-se interiormente das virtudes que o Evangelho ensina. Aquele que entra no banquete sem a veste é quem aceita a fé de boca, mas não transforma sua conduta.
 
-- "**Muitos são chamados, poucos escolhidos**" — Kardec explica que a escolha não é arbitrária: Deus chama a todos sem distinção. Os "escolhidos" são aqueles que, pelo livre-arbítrio, responderam ao chamado com esforço moral real (ESE, cap. XVIII, item 2). Não há predestinação; há mérito.
+- "**Muitos são chamados, mas poucos escolhidos**" — Kardec explica que "não basta a ninguém ser convidado": poucos são os escolhidos porque poucos guardam a palavra divina "e a aplicam proveitosamente" (ESE, cap. XVIII, item 2). Não há predestinação; há mérito.
 
 ## Aplicação prática
 

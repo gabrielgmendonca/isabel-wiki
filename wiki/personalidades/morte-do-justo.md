@@ -34,4 +34,4 @@ Em contraste, a alma de quem morre sem fé "se dilacera e palpita escapando do c
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A morte do Justo". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A morte do Justo". Trad. Maria Leonor Loureiro. IPEAK.

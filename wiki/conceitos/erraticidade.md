@@ -16,17 +16,17 @@ Estado do Espírito no intervalo entre duas encarnações. O Espírito errante n
 
 > "Que é a alma no intervalo das encarnações? — Espírito errante, que aspira a novo destino; fica esperando." (LE, q. 224)
 
-A erraticidade é a condição normal do Espírito desencarnado. A duração desse estado varia enormemente: "desde algumas horas até alguns milhares de séculos. Propriamente falando, não há limite máximo estabelecido para o estado de erraticidade, que pode prolongar-se muitíssimo, mas que nunca é perpétuo" (LE, q. 224).
+A erraticidade é a condição do Espírito desencarnado que ainda tem de reencarnar; os Espíritos puros não são errantes, pois "se encontram no seu estado definitivo" (LE, q. 226). A duração desse estado varia enormemente: "desde algumas horas até alguns milhares de séculos. Propriamente falando, não há limite máximo estabelecido para o estado de erraticidade, que pode prolongar-se muitíssimo, mas que nunca é perpétuo" (LE, q. 224).
 
 ### Erraticidade não é sinal de inferioridade
 
-A erraticidade, por si só, não indica o grau do Espírito. Espíritos de todas as ordens passam pelo estado errante. O que varia é a qualidade da erraticidade: os mais elevados se ocupam de missões úteis, instruem-se e auxiliam os encarnados; os menos adiantados podem vagar sem propósito definido ou sofrer as consequências de suas faltas (LE, q. 225–226).
+A erraticidade, por si só, não indica o grau do Espírito. "Há Espíritos errantes de todos os graus" (LE, q. 225), exceto os puros. O que varia é a qualidade da erraticidade: os mais elevados se ocupam de missões úteis, instruem-se e auxiliam os encarnados; os menos adiantados podem vagar sem propósito definido ou sofrer as consequências de suas faltas (LE, q. 225–226).
 
 ### Atividades do Espírito errante
 
 No estado errante, o Espírito pode:
 - Estudar e preparar-se para a próxima encarnação (LE, q. 227)
-- Auxiliar os encarnados como Espírito protetor ou guia (LE, q. 229)
+- Auxiliar os encarnados como Espírito protetor ou guia (LE, q. 489–495)
 - Instruir-se junto a Espíritos superiores (LE, q. 227)
 - Escolher as provas da próxima existência (LE, q. 258)
 

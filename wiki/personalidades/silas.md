@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Espírito Assistente da **Mansão Paz**, apresentado em *Ação e Reação* (André Luiz / Chico Xavier, FEB, 1957). Em sua última encarnação, foi médico formado por insistência da mãe, mas dilapidou a vocação pela paixão da posse. Filho único de família abastada, vigiou o patrimônio paterno com tal rigor que, ao ver o pai sexagenário casar-se com **Aída** (jovem da idade do próprio Silas), tramou o adultério da madrasta com o primo Armando — forçando o pai dilacerado a envenená-la. Pouco depois, em crise de gastralgia, ingeriu por engano arsênico no lugar de bicarbonato; morreu em sofrimento atroz, em circunstâncias que os amigos atribuíram a suicídio. É filho pretérito de [[wiki/personalidades/druso]], o Instrutor diretor da Mansão.
+Espírito Assistente da **Mansão Paz**, apresentado em *Ação e Reação* (André Luiz / Chico Xavier, FEB, 1957). Em sua última encarnação, foi médico formado por insistência da mãe, mas dilapidou a vocação pela paixão da posse. Filho único de família abastada, vigiou o patrimônio paterno com tal rigor que, ao ver o pai sexagenário casar-se com **Aída** (jovem da idade do próprio Silas), armou o adultério da madrasta com o primo Armando para desfazer o casamento e levou o pai a surpreendê-los. Aída apareceu morta, e o caso passou por suicídio; no leito de morte, o pai confessou tê-la envenenado. Mais tarde, em crise de gastralgia, ingeriu por engano arsênico no lugar de bicarbonato; morreu em sofrimento atroz, em circunstâncias que os amigos atribuíram a suicídio. É filho pretérito de [[wiki/personalidades/druso]], o Instrutor diretor da Mansão.
 
 ## Papel
 

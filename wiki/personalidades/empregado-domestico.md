@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Jovem empregado doméstico a serviço de uma família de alta posição (a família do Sr. de G...), notável por seu rosto inteligente, maneiras distintas e sentimentos acima de sua condição social. Morreu jovem, durante uma visita à sua terra natal. Evocado após a morte na Sociedade Espírita de Paris.
+Jovem empregado doméstico a serviço de uma família de alta posição (a família do Sr. de G...), notável por seu rosto inteligente, maneiras distintas e sentimentos acima de sua condição social. Morreu jovem, durante uma visita à sua terra natal. Evocado por Kardec após a morte.
 
 ## Situação no mundo espiritual
 
@@ -31,4 +31,4 @@ Revelou que, na penúltima encarnação, pertencera a uma excelente família arr
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "História de um empregado doméstico". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "História de um empregado doméstico". Trad. Maria Leonor Loureiro. IPEAK.

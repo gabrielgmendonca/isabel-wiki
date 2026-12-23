@@ -42,7 +42,7 @@ Diagnóstico panorâmico do mal-estar contemporâneo. Cap. 1 (**Fatores de pertu
 
 ### Segunda parte — Estranhos rumos, seguros roteiros (cap. 7–10)
 
-Cap. 7 (**Homens-aparência**) — perda da identidade no convencional social; surge a postura horizontal das conquistas externas. Cap. 8 (**Fobia social**) — tratamento técnico da síndrome moderna: medo de ler em voz alta, assinar diante de outros; raízes em mentes desencarnadas associadas. Cap. 9 (**Ódio e suicídio**) — ódio como "lixo do inconsciente", filho da selvageria primitiva; suicídio direto e indireto. Cap. 10 (**Mitos**) — dos mitos ancestrais (Prometeu, Éden) aos contemporâneos (Rambo, super-heróis biônicos).
+Cap. 7 (**Homens-aparência**) — perda da identidade no convencional social; surge a postura horizontal das conquistas externas. Cap. 8 (**Fobia social**) — tratamento técnico da síndrome moderna: medo de ler em voz alta, assinar diante de outros; raízes em mentes desencarnadas associadas. Cap. 9 (**Ódio e suicídio**) — ódio como "lixo do inconsciente", filho da selvageria primitiva; suicídio direto e indireto. Cap. 10 (**Mitos**) — dos mitos ancestrais (Prometeu, Éden) aos contemporâneos (super-homens, He-Man, heróis da mídia e da biônica).
 
 ### Terceira parte — A busca da realidade (cap. 11–13)
 
@@ -54,26 +54,26 @@ Cap. 14 (**Insegurança e crises**) — crise de autoridade, de valores ético-m
 
 ### Quinta parte — Doenças contemporâneas (cap. 17–21)
 
-Cap. 17 (**O conceito de saúde**) — definição da OMS (bem-estar psicológico + equilíbrio orgânico + satisfação econômica). Cap. 18 (**Os comportamentos neuróticos**) — raízes psicogênicas em reencarnações passadas, somadas a pressões exógenas. Cap. 19 (**Doenças físicas e mentais**) — *"só há doenças porque há doentes"*; psicossoma como modelador do soma; congênitas como impositivos cármicos. Cap. 20 (**A tragédia do cotidiano**) — perda dos arquétipos; violência salvacionista. Cap. 21 (**O homem moderno**) — fuga do enfrentamento com o eu; introduz a sequência observador → observação → observado.
+Cap. 17 (**O conceito de saúde**) — definição da OMS (bem-estar psicológico + equilíbrio orgânico + satisfação econômica). Cap. 18 (**Os comportamentos neuróticos**) — raízes psicogênicas em reencarnações passadas, somadas a pressões exógenas. Cap. 19 (**Doenças físicas e mentais**) — só há doenças porque há doentes; psicossoma como modelador do soma; congênitas como impositivos cármicos. Cap. 20 (**A tragédia do cotidiano**) — perda dos arquétipos; violência salvacionista. Cap. 21 (**O homem moderno**) — fuga do enfrentamento com o eu; introduz a sequência observador → observação → observado.
 
 ### Sexta parte — Maturidade psicológica (cap. 22–27)
 
-Cap. 22 (**Mecanismos de evasão**) — infância psicológica prolongada, autocompaixão, dependência. Cap. 23 (**O problema do espaço**) — territorialidade; afetos imaturos invadem o espaço alheio. Cap. 24 (**A reconquista da identidade**) — coragem para *aceitar-se* como condição da maturidade. Cap. 25 (**Ter e ser**) — falsa segurança da posse; o ter pode "possuir o possuidor". Cap. 26 (**Observador, observação e observado**) — superação da dissociação cartesiana; a unidade observador-observado como nova consciência. Cap. 27 (**O devir psicológico**) — a moderna psicologia profunda foca o vir-a-ser, não a anamnese culpabilizadora; cita Ouspensky.
+Cap. 22 (**Mecanismos de evasão**) — infância psicológica prolongada, autocompaixão, dependência. Cap. 23 (**O problema do espaço**) — territorialidade; afetos imaturos invadem o espaço alheio. Cap. 24 (**A reconquista da identidade**) — coragem para *aceitar-se* como condição da maturidade. Cap. 25 (**Ter e ser**) — falsa segurança da posse; o ter pode "possuir o possuidor". Cap. 26 (**Observador, observação e observado**) — superação da dissociação cartesiana; a unidade observador-observado como nova consciência. Cap. 27 (**O devir psicológico**) — a moderna psicologia profunda foca o vir-a-ser, não a anamnese culpabilizadora.
 
-> [!note] Continuidade temática em *Plenitude* (1990)
-> O capítulo 33 desta obra ("Os sofrimentos humanos", 8ª parte) é continuado e expandido em [[wiki/obras/plenitude|Plenitude]] (Joanna/Divaldo, prefácio out/1990, LEAL 1991), que dedica 14 capítulos exclusivamente ao tema. A própria *Plenitude* abre referindo, em nota da autora espiritual, que o estudo aqui aberto "oportunamente" foi aprofundado em livro próprio. O par *O Homem Integral* + *Plenitude* funciona como **díptico psicológico-doutrinário** publicado no mesmo ano.
+> [!note] Continuidade temática em *Plenitude* (1991)
+> O capítulo 33 desta obra ("Os sofrimentos humanos", 8ª parte) é continuado e expandido em [[wiki/obras/plenitude|Plenitude]] (Joanna/Divaldo, prefácio out/1990, LEAL 1991), que dedica 14 capítulos exclusivamente ao tema. A própria *Plenitude* abre referindo, em nota da autora espiritual, que o estudo aqui aberto "oportunamente" foi aprofundado em livro próprio. O par *O Homem Integral* + *Plenitude* funciona como **díptico psicológico-doutrinário** publicado em anos seguidos (1990 e 1991).
 
 ### Sétima parte — Plenificação interior (cap. 28–31)
 
-Cap. 28 (**Problemas sexuais**) — entre castração e libertação sem disciplina; sexo como "santuário da vida"; cita Alice Bailey (alienações "psicológicas, hereditárias, coletivas e cármicas"). Cap. 29 (**Relacionamentos perturbadores**) — o amor não é gratidão ("não é amor, é reconhecimento"); a separação nunca resolve sem reforma íntima. Cap. 30 (**Manutenção de propósitos**) — perceber o fato sem julgamento; a renovação como aceitação contínua. Cap. 31 (**Leis cármicas e felicidade**) — incerteza como fomento ao crescimento; resignação dinâmica como primeira fase do estado feliz.
+Cap. 28 (**Problemas sexuais**) — entre castração e libertação sem disciplina; sexo como "santuário da vida"; cita Alice Bailey (alienações psicológicas, hereditárias, coletivas e cármicas). Cap. 29 (**Relacionamentos perturbadores**) — o amor não é gratidão ("não é amor, é reconhecimento"); a separação nunca resolve sem reforma íntima. Cap. 30 (**Manutenção de propósitos**) — perceber o fato sem julgamento; a renovação como aceitação contínua. Cap. 31 (**Leis cármicas e felicidade**) — incerteza como fomento ao crescimento; resignação dinâmica como primeira fase do estado feliz.
 
 ### Oitava parte — O homem perante a consciência (cap. 32–35)
 
-Cap. 32 (**Nascimento da consciência**) — Jung extensamente citado (*"a existência só é real quando é consciente para alguém"*; "a tarefa do homem é conscientizar-se dos conteúdos que pressionam para cima, vindos do inconsciente"); Pedra Filosofal e Santo Gral como mediadores dos opostos. Cap. 33 (**Os sofrimentos humanos**) — Buda como precursor do Espiritismo (parábolas, Lei do carma). Cap. 34 (**Recursos para a liberação dos sofrimentos**) — terapia em quatro fases: (a) ver bem todos como dignos de amor, (b) identificar a bondade alheia, (c) compaixão diante da agressão, (d) amor como antídoto universal. Cap. 35 (**Meditação e ação**) — meditação breve e gratificante, nunca peso; coroada pela ação ("será inútil a mais excelente terapia teórica ao paciente que se recusa a aplicá-la").
+Cap. 32 (**Nascimento da consciência**) — Jung extensamente citado (*"a existência só é real quando é consciente para alguém"*; a tarefa do homem é conscientizar-se dos conteúdos que pressionam para cima, vindos do inconsciente); Pedra Filosofal e Santo Gral como mediadores dos opostos. Cap. 33 (**Os sofrimentos humanos**) — Buda como mestre que ensinou por parábolas antes de Jesus e fundou sua lição na Lei do carma. Cap. 34 (**Recursos para a liberação dos sofrimentos**) — terapia em quatro fases: (a) ver bem todos como dignos de amor, (b) identificar a bondade alheia, (c) compaixão diante da agressão, (d) amor como antídoto universal. Cap. 35 (**Meditação e ação**) — meditação breve e gratificante, nunca peso; coroada pela ação ("será inútil a mais excelente terapia teórica ao paciente que se recusa" a aplicá-la).
 
 ### Nona parte — O futuro do homem (cap. 36–39)
 
-Cap. 36 (**A morte e seu problema**) — o homem teme a morte porque receia a vida; impermanência grosseira × sutil; o *continuum* da consciência sobrevive à disjunção cadavérica. Cap. 37 (**A controvertida comunicação dos Espíritos**) — fenômenos de ectoplasmia, vidência, psicofonia, psicografia e os hodiernos da Metaciência (spiricon, vidicom); a Doutrina Espírita "ainda não superada". Cap. 38 (**O modelo organizador biológico**) — tratado mais completo do MOB na bibliografia Joanna; galeria multimilenar dos nomes do perispírito (Hipócrates, Plotino, Tertuliano, Orígenes, Paulo, Vedanta, Confúcio, Leibniz). Cap. 39 (**A reencarnação**) — fechamento ancorando explicitamente em Kardec; a Quarta Força (Maslow, Wilber, Grof, Assagioli) como redescoberta parcial do que o Espiritismo já oferece desde 1857.
+Cap. 36 (**A morte e seu problema**) — o homem teme a morte porque receia a vida; impermanência grosseira × sutil; o *continuum* da consciência sobrevive à disjunção cadavérica. Cap. 37 (**A controvertida comunicação dos Espíritos**) — fenômenos de ectoplasmia, vidência, psicofonia, psicografia e os hodiernos da Metaciência (spiricon, vidicom); a Doutrina Espírita "ainda não superada". Cap. 38 (**O modelo organizador biológico**) — exposição extensa do MOB; galeria multimilenar dos nomes do perispírito (Hipócrates, Plotino, Tertuliano, Orígenes, Paulo, Vedanta, Confúcio, Leibniz). Cap. 39 (**A reencarnação**) — fechamento ancorando explicitamente em Kardec; a Quarta Força (Maslow, Wilber, Grof, Assagioli) como redescoberta parcial do que o Espiritismo já oferece desde 1857.
 
 ## Temas centrais
 
@@ -99,19 +99,19 @@ Cap. 36 (**A morte e seu problema**) — o homem teme a morte porque receia a vi
 
 - [[wiki/personalidades/joanna-de-angelis]] — autora espiritual.
 - [[wiki/personalidades/divaldo-franco]] — médium psicógrafo.
-- [[wiki/personalidades/allan-kardec]] — codificador, ancoragem explícita no cap. 39.
+- [[wiki/personalidades/allan-kardec]] — codificador, nomeado nos caps. 12 e 37.
 - [[wiki/personalidades/jesus]] — "biótipo do Homem Integral", "Psicoterapeuta Excelente".
 
 ### Personalidades históricas mencionadas (sem página na wiki)
 
 - **Filósofos antigos**: Pitágoras, Sócrates, Platão, Aristóteles, Sófocles (Édipo), Buda ([[wiki/personalidades/buda|Príncipe Gautama]]), Confúcio.
-- **Padres da Igreja e místicos**: Hipócrates, Plotino, Tertuliano, Orígenes, São Vicente de Paulo, Santa Teresa, Francisco de Assis.
-- **Modernos**: Descartes, Leibniz, Nietzsche, Kierkegaard, Freud, Adler, Jung, Maslow, Wilber, Grof, Assagioli, Sutich, Capra, Walsh, Vaughan, Kübler-Ross, Moody, Alice Bailey, Pedro Ouspensky, Burcke, Mivart, Cézanne, Schweitzer, Gandhi.
-- **Bíblicos/lendários**: Adão (jardim do Éden), Caim/Abel, Prometeu, Zeus, Jocasta/Laio (Édipo), Medusa/Perseu/Atena, Caronte (mitologia grega), Midas.
+- **Padres da Igreja e místicos**: Hipócrates, Plotino, Tertuliano, Orígenes, São Vicente de Paulo.
+- **Modernos**: Descartes, Leibniz, Nietzsche, Freud, Jung, Maslow, Wilber, Grof, Assagioli, Sutich, Alice Bailey, Burcke, Mivart, Cézanne, Schweitzer, Gandhi.
+- **Bíblicos/lendários**: Adão (jardim do Éden), Prometeu, Zeus, Jocasta/Laio (Édipo), Medusa/Perseu/Atena, Caronte (mitologia grega), Midas.
 
 ## Divergências com Kardec
 
-**Nenhuma divergência estrutural identificada.** A obra ancora explicitamente em Kardec no cap. 39 (*"a Doutrina Espírita, apresentada por Allan Kardec, resultado de acuradas observações e experimentos de laboratório"*). As referências a Buda (cap. 33), Jung (caps. 21, 32), Freud, Adler, Maslow e à Quarta Força funcionam como **ponte conceitual**, não substituição doutrinária — o mesmo padrão registrado em [[wiki/conceitos/psicologia-transpessoal]] como "ponte conceitual, não adoção doutrinária".
+**Nenhuma divergência estrutural identificada.** A obra ancora explicitamente em Kardec no cap. 37 (*"a Doutrina Espírita, apresentada por Allan Kardec, resultado de acuradas observações e experimentos de laboratório"*). As referências a Buda (cap. 33), Jung (caps. 32, 37), Freud, Maslow e à Quarta Força funcionam como **ponte conceitual**, não substituição doutrinária — o mesmo padrão registrado em [[wiki/conceitos/psicologia-transpessoal]] como *ponte conceitual, não adoção doutrinária*.
 
 ## Fontes
 

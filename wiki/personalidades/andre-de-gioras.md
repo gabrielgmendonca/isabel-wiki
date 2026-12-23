@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Judeu das cercanias de Jerusalém, pai de [[wiki/personalidades/saul-de-gioras|Saul]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Apresenta-se ao senador como "operário modesto e paupérrimo, não obstante numerosos membros de minha família terem atribuições importantes no Templo" (1ª parte, cap. II). Rapta [[wiki/personalidades/marcus-lentulus|Márcus]], filho de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]]; quatro décadas depois, como um dos chefes da resistência de Jerusalém, manda cegar o senador. Levado a Roma no triunfo de Tito, é executado na Prisão Mamertina, depois de pedir perdão à sua vítima.
+Judeu das cercanias de Jerusalém, pai de [[wiki/personalidades/saul-de-gioras|Saul]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Apresenta-se ao senador como "operário modesto e paupérrimo, não obstante numerosos membros de minha família terem atribuições importantes no Templo" (1ª parte, cap. II). Rapta [[wiki/personalidades/marcus-lentulus|Márcus]], filho de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]]; quatro décadas depois, como um dos chefes da resistência de Jerusalém, manda cegar o senador. Levado a Roma no triunfo de Tito, é executado na Prisão Mamertina, depois de pedir perdão à sua vítima.
 
 ## Papel
 
@@ -41,5 +41,5 @@ André e Públio são, no romance, dois orgulhos que se alimentam. A dureza do s
 ## Fontes
 
 - *Novo Testamento*. S. Mateus, 5:23-24; 18:21-22.
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. II, VI e X; 2ª parte, caps. VIII e IX. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. II, VI e X; 2ª parte, caps. VIII e IX. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. X, item 8; cap. XII, item 9. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

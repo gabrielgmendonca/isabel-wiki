@@ -36,13 +36,13 @@ A **resignação** é primeiro passo — recusar a queixa estéril; o **contenta
 
 ### "Posso todas as coisas em Cristo que me fortalece"
 
-A fórmula final de Paulo (Fp 4:13) é, à luz de Kardec, **confiança no auxílio do modelo Cristo** articulada à liderança dos Espíritos protetores (LE q. 538–540) e à força que vem da imitação consciente de Jesus (LE q. 625):
+A fórmula final de Paulo (Fp 4:13) é, à luz de Kardec, **confiança no auxílio do modelo Cristo** articulada à liderança dos Espíritos protetores (LE q. 489–495) e à força que vem da imitação consciente de Jesus (LE q. 625):
 
 > "Poderia sempre o homem, pelos seus esforços, vencer as suas más inclinações? — Sim, e por vezes fazendo esforços bem pequenos. O que lhe falta é a vontade. Ah! Quão poucos dentre vós fazem esforços!" (LE q. 909)
 >
 > "Sim, porquanto aquele que ora com fervor e confiança se faz mais forte contra as tentações do mal e Deus lhe envia Espíritos bons para assisti-lo." (LE, q. 660)
 
-A "força" paulina não é injeção mágica de capacidade sobrenatural — é **vontade** (LE q. 909) sustentada por sintonia mediúnica positiva (LE q. 538; LM 2ª parte cap. XX). O contentamento não é heroísmo solitário; é **trabalho com auxílio**, exatamente como Paulo descreve em Fp 2:12–13 ("operai a vossa salvação [...] Deus é o que opera em vós").
+A "força" paulina não é injeção mágica de capacidade sobrenatural — é **vontade** (LE q. 909) sustentada por sintonia mediúnica positiva (LE q. 489–521; LM 2ª parte cap. XX). O contentamento não é heroísmo solitário; é **trabalho com auxílio**, exatamente como Paulo descreve em Fp 2:12–13 ("operai a vossa salvação [...] Deus é o que opera em vós").
 
 ### Crítica ao apego e à inveja
 
@@ -51,9 +51,9 @@ A "força" paulina não é injeção mágica de capacidade sobrenatural — é *
 Os obstáculos ao contentamento, no Espiritismo, são duas paixões correlatas:
 
 1. **Apego desordenado aos bens materiais** — eco direto de Fp 3:19 ("cujo Deus é o ventre [...] que só pensam nas coisas terrenas") e do que ESE cap. XVI articula como "não se pode servir a Deus e a Mamon".
-2. **Inveja e cobiça** — comparação degradante com a sorte alheia (LE q. 932 — egoísmo; LE q. 947). Quem inveja perde a serenidade pelo mero contraste.
+2. **Inveja e cobiça** — comparação degradante com a sorte alheia (LE q. 933). Quem inveja perde a serenidade pelo mero contraste.
 
-A virtude oposta a ambas é **a confiança em Deus** (LE q. 916), traduzida operacionalmente como contentamento.
+A virtude oposta a ambas é **a confiança em Deus** (LE q. 963), traduzida operacionalmente como contentamento.
 
 ## Desdobramentos
 
@@ -64,22 +64,22 @@ Tentar identificar Paulo com o estoicismo do I século (Sêneca, Epicteto) é eq
 - **Estoicismo:** o sábio é auto-suficiente porque domina suas paixões pela razão e desliga-se das circunstâncias externas. A serenidade vem da **indiferença** às coisas que não dependem de nós.
 - **Paulo / leitura espírita:** a auto-suficiência é **suficiência em Cristo** — vem **de fora**, do auxílio do modelo e dos Espíritos protetores. A serenidade não é desligamento; é **confiança ativa**.
 
-A distinção tem consequências práticas. O estoico **reduz** o desejo até atingir tranquilidade. O cristão paulino / espírita **reorienta** o desejo (de "coisas terrenas" para "coisas que estão diante", Fp 3:13–14) e mantém afetos vivos — saudade, gratidão, alegria, tristeza diante da prisão e da iminência da morte. O contentamento espírita **não anestesia** — ordena.
+A distinção tem consequências práticas. O estoico **reduz** o desejo até atingir tranquilidade. O cristão paulino / espírita **reorienta** o desejo (das coisas terrenas para as "que estão diante", Fp 3:13–14) e mantém afetos vivos — saudade, gratidão, alegria, tristeza diante da prisão e da iminência da morte. O contentamento espírita **não anestesia** — ordena.
 
 ### Alegria como disciplina (Fp 4:4)
 
-"Regozijai-vos sempre no Senhor; outra vez digo, regozijai-vos" (Fp 4:4) é o **complemento operacional** do contentamento de 4:11–13. A alegria não é estado emocional flutuante — é **disciplina cultivada**, eco de LE q. 916 (confiança em Deus) e de ESE cap. V (bem-aventurados os aflitos: "felizes" não porque o sofrimento desapareça, mas porque dele se extrai progresso).
+"Regozijai-vos sempre no Senhor; outra vez digo, regozijai-vos" (Fp 4:4) é o **complemento operacional** do contentamento de 4:11–13. A alegria não é estado emocional flutuante — é **disciplina cultivada**, eco de LE q. 963 (Deus se ocupa de todos os seres) e de ESE cap. V (bem-aventurados os aflitos: "felizes" não porque o sofrimento desapareça, mas porque dele se extrai progresso).
 
 ### Gratidão como disciplina
 
-Em Fp 4:6, a "ação de graças" (gr. *eucharistia*) introduz a **[[wiki/conceitos/gratidao|gratidão]]** como instrumento da prece tranquilizadora. Para o Espiritismo, é parte da [[wiki/conceitos/leis-morais/lei-de-adoracao|Lei de Adoração]] (LE q. 660–663): orar não é só pedir, é **agradecer e reconhecer**. A gratidão dispõe o orante à recepção dos auxílios espirituais; o contentamento é seu fruto cotidiano. O tratamento monográfico mais extenso desta articulação na literatura espírita brasileira está em [[wiki/obras/psicologia-da-gratidao]] (Joanna de Ângelis / Divaldo, 2011) — vol. 16 da Série Psicológica.
+Em Fp 4:6, a "ação de graças" (gr. *eucharistia*) introduz a **[[wiki/conceitos/gratidao|gratidão]]** como instrumento da prece tranquilizadora. Para o Espiritismo, é parte da [[wiki/conceitos/leis-morais/lei-de-adoracao|Lei de Adoração]] (LE q. 659): orar não é só pedir, é **agradecer e reconhecer**. A gratidão dispõe o orante à recepção dos auxílios espirituais; o contentamento é seu fruto cotidiano. Tratamento monográfico desta articulação em [[wiki/obras/psicologia-da-gratidao]] (Joanna de Ângelis / Divaldo, 2011) — vol. 16 da Série Psicológica.
 
 ## Aplicação prática
 
 - **Aprender o contentamento como exercício gradual.** Paulo não nasceu contente — "aprendi" (Fp 4:11). O cooperador da casa espírita exercita-se diariamente na aceitação do que é, **enquanto trabalha** pelo que pode ser. Não é virtude de partida, é meta de chegada.
 - **Distinguir aceitação ativa de resignação inerte.** O contentamento não é "deixar como está" — é **trabalhar sereno** sob qualquer condição. A pessoa contente cumpre o dever na fartura e na privação com igual qualidade moral.
 - **Cultivar gratidão concreta.** Listar, no fim do dia, três coisas pelas quais agradecer não é piedade ingênua — é treinamento da atenção em direção ao bom (Fp 4:8 — "tudo o que é amável [...] nisso pensai"). Disciplina que prepara o solo do contentamento.
-- **Recusar a comparação degradante.** Olhar a sorte alheia para se queixar da própria é **veneno do contentamento**. ESE cap. V, item 4, e LE q. 922–931 articulam a paixão da inveja como obstáculo direto ao progresso. O contentamento começa pela **abstinência mental** da comparação.
+- **Recusar a comparação degradante.** Olhar a sorte alheia para se queixar da própria é **veneno do contentamento**. ESE cap. V, item 23, e LE q. 933 tratam a inveja como tormento que o homem cria para si. O contentamento começa pela **abstinência mental** da comparação.
 - **Não confundir contentamento com conformismo social.** Lutar por justiça, melhorar a casa, recusar abusos — tudo isso é coerente com contentamento espírita. A virtude diz respeito à **paz interior diante das circunstâncias**, não à imobilidade diante de injustiças que cabe combater (Lei de Igualdade, LE q. 803–824).
 
 ## Páginas relacionadas
@@ -97,6 +97,6 @@ Em Fp 4:6, a "ação de graças" (gr. *eucharistia*) introduz a **[[wiki/conceit
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Epístola aos Filipenses, 4:4–13. Edição: [[wiki/biblia/filipenses/4]].
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 538 (assistência dos Espíritos), q. 625 (Jesus como tipo mais perfeito), q. 660–663 (prece e gratidão), q. 916 (confiança em Deus), q. 919 (vontade firme), q. 920–933 (felicidade e infelicidade na Terra), q. 932 (egoísmo), q. 947 (inveja).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 489–521 (assistência dos Espíritos), q. 625 (Jesus como tipo mais perfeito), q. 659 (prece e gratidão), q. 963 (Deus se ocupa de todos os seres), q. 911 (vontade firme), q. 920–933 (felicidade e infelicidade na Terra) (inveja: q. 933).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. V (bem-aventurados os aflitos), cap. XVI (não se pode servir a Deus e a Mamon).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte cap. XX (sintonia mediúnica).

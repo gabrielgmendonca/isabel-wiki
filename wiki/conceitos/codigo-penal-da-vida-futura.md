@@ -6,71 +6,71 @@ atualizado_em: 2026-04-16
 status: ativo
 ---
 
-# Codigo penal da vida futura
+# Código penal da vida futura
 
-Conjunto de 33 principios deduzidos das observacoes espiritas que governam as penas e recompensas da alma apos a morte do corpo. Nao se trata de um codigo imposto por autoridade, mas de leis naturais constatadas pelo estudo dos Espiritos desencarnados em todas as categorias e por inumeros intermediarios ao redor do globo (C&I, 1a parte, cap. VII).
+Conjunto de 33 princípios deduzidos das observações espíritas que governam as penas e recompensas da alma após a morte do corpo. Não se trata de um código imposto por autoridade, mas de leis naturais constatadas pelo estudo dos Espíritos desencarnados em todas as categorias e por inúmeros intermediários ao redor do globo (C&I, 1ª parte, cap. VII).
 
 ## Ensino de Kardec
 
-### A carne e fraca
+### A carne é fraca
 
-Antes de enunciar o codigo, Kardec refuta o pretexto de que a "carne e fraca" desculparia as mas acoes. Demonstra que o Espirito e o artesao de seu proprio corpo, moldando-o conforme suas necessidades e tendencias. Nao e o temperamento bilioso que torna o homem colerico, mas o Espirito irascivel que impele ao temperamento bilioso (C&I, 1a parte, cap. VII, "A carne e fraca").
+Antes de enunciar o código, Kardec refuta o pretexto de que a "carne é fraca" desculparia as más ações. Demonstra que o Espírito é o artesão de seu próprio corpo, moldando-o conforme suas necessidades e tendências. Não é o temperamento bilioso que torna o homem colérico, mas o Espírito irascível que impele ao temperamento bilioso (C&I, 1ª parte, cap. VII, "A carne é fraca").
 
-> "Lancar a culpa de suas mas acoes a fraqueza da carne nao e, portanto, senao um subterfugio para escapar da responsabilidade. A carne so e fraca porque o Espirito e fraco." (C&I, 1a parte, cap. VII)
+> "Lançar a culpa de suas más ações à fraqueza da carne não é, portanto, senão um subterfúgio para escapar da responsabilidade. A carne só é fraca porque o Espírito é fraco." (C&I, 1ª parte, cap. VII)
 
-A responsabilidade moral e, pois, total, mas proporcional ao desenvolvimento intelectual do Espirito: quanto mais esclarecido, menos desculpavel.
+A responsabilidade moral é, pois, total, mas proporcional ao desenvolvimento intelectual do Espírito: quanto mais esclarecido, menos desculpável.
 
-### Os 33 principios --- selecao dos mais significativos
+### Os 33 princípios --- seleção dos mais significativos
 
-O codigo penal da vida futura resume-se em 33 pontos. Eis os mais centrais:
+O código penal da vida futura resume-se em 33 pontos. Eis os mais centrais:
 
-1. **Sofrimento vinculado a imperfeicao (1o).** A alma sofre, na vida espiritual, as consequencias de todas as imperfeicoes de que nao se despojou durante a vida corporal. Seu estado, feliz ou desgraçado, e inerente ao grau de sua purificacao (C&I, 1a parte, cap. VII, 1o).
+1. **Sofrimento vinculado à imperfeição (1º).** A alma sofre, na vida espiritual, as consequências de todas as imperfeições de que não se despojou durante a vida corporal. Seu estado, feliz ou desgraçado, é inerente ao grau de sua purificação (C&I, 1ª parte, cap. VII, 1º).
 
-2. **Felicidade perfeita ligada a perfeicao (2o).** Toda imperfeicao e ao mesmo tempo causa de sofrimento e de privacao de gozo; toda qualidade adquirida e causa de gozo e de atenuacao dos sofrimentos (C&I, 1a parte, cap. VII, 2o).
+2. **Felicidade perfeita ligada à perfeição (2º).** Toda imperfeição é ao mesmo tempo causa de sofrimento e de privação de gozo; toda qualidade adquirida é causa de gozo e de atenuação dos sofrimentos (C&I, 1ª parte, cap. VII, 2º).
 
-3. **Proporcionalidade rigorosa (3o).** Nao ha uma unica imperfeicao que nao traga consequencias lastamaveis, nem uma unica boa qualidade que nao seja fonte de gozo. A soma das penas e proporcionada a soma das imperfeicoes (C&I, 1a parte, cap. VII, 3o).
+3. **Proporcionalidade rigorosa (3º).** Não há uma única imperfeição que não traga consequências lastimáveis, nem uma única boa qualidade que não seja fonte de gozo. A soma das penas é proporcionada à soma das imperfeições (C&I, 1ª parte, cap. VII, 3º).
 
-4. **Livre-arbitrio e progresso (4o).** Em virtude da lei do progresso, toda alma tem a possibilidade de adquirir o bem que lhe falta e desfazer-se do mal. O futuro nao esta fechado a nenhuma criatura. Deus nao repudia nenhum de seus filhos (C&I, 1a parte, cap. VII, 4o).
+4. **Livre-arbítrio e progresso (4º).** Em virtude da lei do progresso, toda alma tem a possibilidade de adquirir o bem que lhe falta e desfazer-se do mal. O futuro não está fechado a nenhuma criatura. Deus não repudia nenhum de seus filhos (C&I, 1ª parte, cap. VII, 4º).
 
-5. **O inferno esta em toda parte (5o).** O sofrimento esta vinculado a imperfeicao; a alma carrega em si mesma seu proprio castigo. Nao e preciso um lugar circunscrito. O inferno esta em toda parte onde ha almas sofredoras, como o ceu esta onde ha almas bem-aventuradas (C&I, 1a parte, cap. VII, 5o).
+5. **O inferno está em toda parte (5º).** O sofrimento está vinculado à imperfeição; a alma carrega em si mesma seu próprio castigo. Não é preciso um lugar circunscrito. O inferno está em toda parte onde há almas sofredoras, como o céu está onde há almas bem-aventuradas (C&I, 1ª parte, cap. VII, 5º).
 
-6. **Omissao do bem (6o).** O Espirito sofre nao so por todo o mal que fez, mas por todo o bem que poderia ter feito e nao fez (C&I, 1a parte, cap. VII, 6o).
+6. **Omissão do bem (6º).** O Espírito sofre não só por todo o mal que fez, mas por todo o bem que poderia ter feito e não fez (C&I, 1ª parte, cap. VII, 6º).
 
-7. **Conta rigorosa do bem e do mal (8o).** Nao ha uma unica ma acao, um unico mau pensamento que nao tenha consequencias fatais, nem um unico bom movimento da alma que seja perdido, mesmo nos mais perversos, porque e um comeco de progresso (C&I, 1a parte, cap. VII, 8o).
+7. **Conta rigorosa do bem e do mal (8º).** Não há uma única má ação, um único mau pensamento que não tenha consequências fatais, nem um único bom movimento da alma que seja perdido, mesmo nos mais perversos, porque é um começo de progresso (C&I, 1ª parte, cap. VII, 8º).
 
-8. **Penas subordinadas ao aperfeicoamento (13o).** A duracao do castigo esta subordinada ao aperfeicoamento do Espirito culpado. Nenhuma condenacao por tempo determinado e pronunciada. O Espirito e sempre o arbitro de seu proprio destino (C&I, 1a parte, cap. VII, 13o).
+8. **Penas subordinadas ao aperfeiçoamento (13º).** A duração do castigo está subordinada ao aperfeiçoamento do Espírito culpado. Nenhuma condenação por tempo determinado é pronunciada. O Espírito é sempre o árbitro de seu próprio destino (C&I, 1ª parte, cap. VII, 13º).
 
-> "Deus, que e justo, pune o mal enquanto ele existe; cessa de punir quando o mal nao existe mais." (C&I, 1a parte, cap. VII, 13o)
+> "Deus, que é justo, pune o mal enquanto ele existe; cessa de punir quando o mal não existe mais." (C&I, 1ª parte, cap. VII, 13º)
 
-9. **Arrependimento, expiacao e reparacao (16o-17o).** O arrependimento e o primeiro passo, mas sozinho nao basta; sao precisas a expiacao e a reparacao. A reparacao consiste em fazer bem aquele a quem se fez mal. Quem nao repara suas faltas nesta vida encontrar-se-a, numa existencia ulterior, em contato com as mesmas pessoas (C&I, 1a parte, cap. VII, 16o-17o).
+9. **Arrependimento, expiação e reparação (16º-17º).** O arrependimento é o primeiro passo, mas sozinho não basta; são precisas a expiação e a reparação. A reparação consiste em fazer bem àquele a quem se fez mal. Quem não repara suas faltas nesta vida encontrar-se-á, numa existência ulterior, em contato com as mesmas pessoas (C&I, 1ª parte, cap. VII, 16º-17º).
 
-> "A necessidade da reparacao e um principio de rigorosa justica que se pode considerar como a verdadeira lei de reabilitacao moral dos Espiritos." (C&I, 1a parte, cap. VII, 17o, nota)
+> "A necessidade da reparação é um princípio de rigorosa justiça que se pode considerar como a verdadeira lei de reabilitação moral dos Espíritos." (C&I, 1ª parte, cap. VII, 17º, nota)
 
-10. **Deus nunca abandona (20o).** Sejam quais forem a inferioridade e a perversidade dos Espiritos, Deus nunca os abandona. Todos tem seu anjo guardiao que vela por eles, espia os movimentos de sua alma e esforca-se para suscitar bons pensamentos. O guia age quase sempre de maneira oculta, sem exercer nenhuma pressao (C&I, 1a parte, cap. VII, 20o).
+10. **Deus nunca abandona (20º).** Sejam quais forem a inferioridade e a perversidade dos Espíritos, Deus nunca os abandona. Todos têm seu anjo guardião que vela por eles, espia os movimentos de sua alma e esforça-se para suscitar bons pensamentos. O guia age quase sempre de maneira oculta, sem exercer nenhuma pressão (C&I, 1ª parte, cap. VII, 20º).
 
-11. **Responsabilidade pessoal (21o).** Cada um e responsavel apenas por suas faltas pessoais; ninguem carrega a pena das faltas de outrem, a menos que tenha dado lugar a tal (C&I, 1a parte, cap. VII, 21o).
+11. **Responsabilidade pessoal (21º).** Cada um é responsável apenas por suas faltas pessoais; ninguém carrega a pena das faltas de outrem, a menos que tenha dado lugar a tal (C&I, 1ª parte, cap. VII, 21º).
 
-12. **Igualdade absoluta na criacao (32o).** Deus nao criou seres privilegiados. Sua justica brilha na igualdade absoluta que preside a criacao de todos os Espiritos. Todos tem um mesmo ponto de partida; a estrada da felicidade esta aberta a todos (C&I, 1a parte, cap. VII, 32o).
+12. **Igualdade absoluta na criação (32º).** Deus não criou seres privilegiados. Sua justiça brilha na igualdade absoluta que preside à criação de todos os Espíritos. Todos têm um mesmo ponto de partida; a estrada da felicidade está aberta a todos (C&I, 1ª parte, cap. VII, 32º).
 
-### Sintese final (33o)
+### Síntese final (33º)
 
-O item 33 condensa todo o codigo em tres principios-sintese:
+O item 33 condensa todo o código em três princípios-síntese:
 
-> "*O sofrimento esta vinculado a imperfeicao.*"
+> "*O sofrimento está vinculado à imperfeição.*"
 >
-> "*Toda imperfeicao, e toda falta que dela decorre, traz consigo seu proprio castigo, por suas consequencias naturais e inevitaveis, como a doenca e decorrente dos excessos, o tedio da ociosidade, sem que haja necessidade de uma condenacao especial para cada falta e cada individuo.*"
+> "*Toda imperfeição, e toda falta que dela decorre, traz consigo seu próprio castigo, por suas consequências naturais e inevitáveis, como a doença é decorrente dos excessos, o tédio da ociosidade, sem que haja necessidade de uma condenação especial para cada falta e cada indivíduo.*"
 >
-> "*Todo homem, podendo desfazer-se das imperfeicoes pelo efeito de sua vontade, pode poupar a si mesmo os males que delas decorrem, e assegurar sua felicidade futura.*" (C&I, 1a parte, cap. VII, 33o)
+> "*Todo homem, podendo desfazer-se das imperfeições pelo efeito de sua vontade, pode poupar a si mesmo os males que delas decorrem, e assegurar sua felicidade futura.*" (C&I, 1ª parte, cap. VII, 33º)
 
-E conclui: tal e a lei da justica divina --- *a cada um segundo suas obras, no ceu como na terra*.
+E conclui: tal é a lei da justiça divina --- *a cada um segundo suas obras, no céu como na terra*.
 
-## Aplicacao pratica
+## Aplicação prática
 
-Este capitulo e uma ferramenta de estudo e de palestra de enorme valor, pois resume toda a doutrina espirita sobre as penas futuras em principios claros e numerados. Ao preparar palestras sobre justica divina, expiacao ou vida futura, o palestrante pode selecionar os principios mais relevantes ao tema e apresenta-los de forma organizada, sempre com a citacao correspondente.
+Este capítulo é uma ferramenta de estudo e de palestra de enorme valor, pois resume toda a doutrina espírita sobre as penas futuras em princípios claros e numerados. Ao preparar palestras sobre justiça divina, expiação ou vida futura, o palestrante pode selecionar os princípios mais relevantes ao tema e apresentá-los de forma organizada, sempre com a citação correspondente.
 
-O conceito de que o sofrimento e inerente a imperfeicao --- e nao uma punicao imposta de fora --- transforma a compreensao do mal: nao ha um Deus vingativo que castiga, mas uma lei natural que opera como a doenca decorre dos excessos. Essa perspectiva e particularmente util para consolar os aflitos, pois mostra que o sofrimento tem fim e que o proprio Espirito possui os meios de abrevia-lo.
+O conceito de que o sofrimento é inerente à imperfeição --- e não uma punição imposta de fora --- transforma a compreensão do mal: não há um Deus vingativo que castiga, mas uma lei natural que opera como a doença decorre dos excessos. Essa perspectiva é particularmente útil para consolar os aflitos, pois mostra que o sofrimento tem fim e que o próprio Espírito possui os meios de abreviá-lo.
 
-## Paginas relacionadas
+## Páginas relacionadas
 
 - [[wiki/obras/ceu-e-inferno]]
 - [[wiki/conceitos/penas-eternas]]
@@ -83,5 +83,5 @@ O conceito de que o sofrimento e inerente a imperfeicao --- e nao uma punicao im
 
 ## Fontes
 
-- Kardec, Allan. *O Ceu e o Inferno*. 1a parte, cap. VII. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V. FEB.

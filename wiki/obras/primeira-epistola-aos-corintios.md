@@ -15,7 +15,7 @@ status: ativo
 - **Autor:** [[wiki/personalidades/paulo-de-tarso|Paulo de Tarso]], em colaboração com o irmão Sóstenes (1 Co 1:1). Escrita provavelmente de Éfeso (1 Co 16:8), por volta de 54–55 d.C., durante a terceira viagem missionária.
 - **Destinatário:** "À igreja de Deus que está em Corinto" (1 Co 1:2) — comunidade fundada pelo próprio Paulo na segunda viagem ([[wiki/obras/atos-dos-apostolos|At]] 18:1–17).
 - **Título:** Primeira Epístola do Apóstolo Paulo aos Coríntios (Bíblia ACF — Almeida Corrigida e Fiel).
-- **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** Nível 3 — escrito apostólico (NT canônico não-evangélico). Citado seletivamente por Kardec (caps. 13 e 15:44 são referências clássicas no ESE); lido à luz do Pentateuco.
+- **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** Nível 3 — escrito apostólico (NT canônico não-evangélico). Citado seletivamente por Kardec (caps. 13 e 14, no ESE, caps. XV e XXVII; o "corpo espiritual" do cap. 15, na Gênese, cap. I, item 39, e em RE, dez/1863); lido à luz do Pentateuco.
 - **Capítulos:** 16
 - **Texto integral:** [[wiki/biblia/1-corintios/1]]
 
@@ -26,11 +26,11 @@ Primeira Coríntios é, entre as epístolas paulinas, a **mais densa para o estu
 Para o estudo espírita, 1 Coríntios é precioso por quatro razões:
 
 1. **Hino à caridade (cap. 13)** — base escritural direta de [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XV ("Fora da caridade não há salvação"). Kardec retoma Paulo como formulação neotestamentária da lei moral suprema.
-2. **Corpo natural e corpo espiritual (cap. 15)** — a distinção paulina (1 Co 15:44) é **formulação neotestamentária do [[wiki/conceitos/perispirito|perispírito]]**, aproveitada por Kardec na Gênese cap. XIV e em ESE cap. IV.
+2. **Corpo natural e corpo espiritual (cap. 15)** — a distinção paulina (1 Co 15:44) é **formulação neotestamentária do [[wiki/conceitos/perispirito|perispírito]]**, aproveitada por Kardec na Gênese (cap. I, item 39) e em RE, dez/1863 ("São Paulo, precursor do Espiritismo").
 3. **Dons do Espírito e ordenação mediúnica (caps. 12–14)** — maior corpus neotestamentário sobre [[wiki/conceitos/mediunidade|mediunidade]]. Lista de dons (12:8–10), critério "Deus não é Deus de confusão, senão de paz" (14:33), princípio de controle do médium: "os espíritos dos profetas estão sujeitos aos profetas" (14:32). Inclui a primeira menção neotestamentária ao **[[wiki/conceitos/discernimento-dos-espiritos|discernimento de espíritos]]** como dom (12:10).
 4. **Ceia e autoexame (cap. 11)** — "Examine-se, pois, o homem a si mesmo" (11:28) é a formulação paulina litúrgica do princípio do **"Conhece-te a ti mesmo"** ensinado por Santo Agostinho em [[wiki/obras/livro-dos-espiritos|LE]] q. 919.
 
-Passagens-chave citadas ou aproveitadas por Kardec: **1 Co 13:1–13** (caridade, ESE cap. XV, item 4); **1 Co 15:44** (corpo espiritual, Gênese cap. XIV; ESE cap. IV); **1 Co 13:13** (fé, esperança, caridade — hierarquia das virtudes); **1 Co 3:13–15** (prova pelo fogo, coerente com C&I sobre penas reparadoras); **1 Co 12:10** (discernimento de espíritos, fundamento NT de LM 2ª parte cap. XXIV).
+Passagens-chave citadas ou aproveitadas por Kardec: **1 Co 13:1–13** (caridade, ESE cap. XV, item 6); **1 Co 15:44** (corpo espiritual, Gênese cap. I, item 39; RE, dez/1863); **1 Co 13:13** (fé, esperança, caridade — hierarquia das virtudes); **1 Co 3:13–15** (prova pelo fogo, coerente com C&I sobre penas reparadoras); **1 Co 12:10** (discernimento de espíritos; cf. LM 2ª parte cap. XXIV).
 
 ## Estrutura e temas por capítulo
 
@@ -41,10 +41,10 @@ Passagens-chave citadas ou aproveitadas por Kardec: **1 Co 13:1–13** (caridade
 **Cap. 2 — Sabedoria espiritual vs. sabedoria humana.** "O homem natural não compreende as coisas do Espírito de Deus, porque lhe parecem loucura; e não pode entendê-las, porque elas se discernem espiritualmente" (2:14). Distinção crucial entre **"espírito do mundo"** e **"Espírito que provém de Deus"** (2:12). Para o estudo espírita, paralelo direto com ESE cap. XXIV ("Não ponhais a candeia debaixo do alqueire" — as verdades espirituais se revelam progressivamente aos que têm ouvidos para ouvir) e com a [[wiki/conceitos/fe-raciocinada|fé raciocinada]] (ESE cap. XIX). Ver [[wiki/biblia/1-corintios/2]].
 - **Conceitos:** [[wiki/conceitos/fe-raciocinada]]
 
-**Cap. 3 — Carnais e espirituais; o fundamento; prova pelo fogo.** Paulo classifica os coríntios como "carnais, como a meninos em Cristo" (3:1); distingue **níveis de maturidade espiritual**, coerente com a progressividade das provas (LE q. 776–800). "Eu plantei, Apolo regou; mas Deus deu o crescimento" (3:6) — desativação do culto à personalidade. [[wiki/personalidades/haroldo-dutra-dias|Haroldo Dutra Dias]] retoma 3:6 como diretriz contra a vaidade do expositor espírita, aplicável diretamente às disputas internas dos centros (palestra *Vem Estudar Com a Gente*). **Alegoria da prova pelo fogo** (3:12–15): quem edifica sobre o fundamento de Cristo com "ouro, prata, pedras preciosas" vê a obra permanecer; quem edifica com "madeira, feno, palha" sofrerá o detrimento, "mas o tal será salvo, todavia como pelo fogo". Leitura espírita: alegoria das **penas temporárias e reparadoras** ([[wiki/obras/ceu-e-inferno|C&I]] 1ª parte caps. VI–VII) — não fogo eterno, mas prova purificadora proporcional ao desvio. "Não sabeis vós que sois o templo de Deus e que o Espírito de Deus habita em vós?" (3:16) — paralelo com ESE cap. XVII (adoração em espírito e verdade). Ver [[wiki/biblia/1-corintios/3]].
+**Cap. 3 — Carnais e espirituais; o fundamento; prova pelo fogo.** Paulo classifica os coríntios como "carnais, como a meninos em Cristo" (3:1); distingue **níveis de maturidade espiritual**, coerente com a progressividade das provas (LE q. 776–800). "Eu plantei, Apolo regou; mas Deus deu o crescimento" (3:6) — desativação do culto à personalidade. [[wiki/personalidades/haroldo-dutra-dias|Haroldo Dutra Dias]] retoma 3:6 como diretriz contra a vaidade do expositor espírita, aplicável diretamente às disputas internas dos centros (palestra *Vem Estudar Com a Gente*). **Alegoria da prova pelo fogo** (3:12–15): quem edifica sobre o fundamento de Cristo com "ouro, prata, pedras preciosas" vê a obra permanecer; quem edifica com "madeira, feno, palha" sofrerá o detrimento, "mas o tal será salvo, todavia como pelo fogo". Leitura espírita: alegoria das **penas temporárias e reparadoras** ([[wiki/obras/ceu-e-inferno|C&I]] 1ª parte caps. VI–VII) — não fogo eterno, mas prova purificadora proporcional ao desvio. "Não sabeis vós que sois o templo de Deus e que o Espírito de Deus habita em vós?" (3:16) — paralelo com LE q. 621 (a lei de Deus escrita na consciência). Ver [[wiki/biblia/1-corintios/3]].
 - **Conceitos:** [[wiki/conceitos/expiacao-e-reparacao]], [[wiki/conceitos/penas-eternas]]
 
-**Cap. 4 — Autoridade apostólica e julgamento humano.** "A mim mui pouco se me dá de ser julgado por vós, ou por algum juízo humano; nem eu tampouco a mim mesmo me julgo. Porque em nada me sinto culpado; mas nem por isso me considero justificado, pois quem me julga é o Senhor" (4:3–4) — **princípio de consciência** que relativiza o juízo alheio sem dispensar o juízo divino. "O Senhor [...] trará à luz as coisas ocultas das trevas, e manifestará os desígnios dos corações" (4:5) — coerente com a justiça divina que "não se ilude" (ESE cap. XVIII). Ver [[wiki/biblia/1-corintios/4]].
+**Cap. 4 — Autoridade apostólica e julgamento humano.** "A mim mui pouco se me dá de ser julgado por vós, ou por algum juízo humano; nem eu tampouco a mim mesmo me julgo. Porque em nada me sinto culpado; mas nem por isso me considero justificado, pois quem me julga é o Senhor" (4:3–4) — **princípio de consciência** que relativiza o juízo alheio sem dispensar o juízo divino. "O Senhor [...] trará à luz as coisas ocultas das trevas, e manifestará os desígnios dos corações" (4:5) — coerente com a justiça divina, que julga as intenções. Ver [[wiki/biblia/1-corintios/4]].
 
 ### Questões morais e casos de consciência (caps. 5–10)
 
@@ -62,7 +62,7 @@ Passagens-chave citadas ou aproveitadas por Kardec: **1 Co 13:1–13** (caridade
 
 **Cap. 9 — Direitos do apóstolo e renúncia voluntária; "fiz-me tudo para todos".** Paulo defende seu direito de ser sustentado pelo evangelho, mas **renuncia voluntariamente** para não criar obstáculo (9:12, 9:15). "Fiz-me tudo para todos, para por todos os meios chegar a salvar alguns" (9:22) — princípio de **adaptação pedagógica** coerente com o ensino espírita da linguagem acessível e da progressividade da revelação (ver [[wiki/conceitos/tres-revelacoes]]). Alegoria do atleta que se abstém de tudo para alcançar a coroa incorruptível (9:24–27). Ver [[wiki/biblia/1-corintios/9]].
 
-**Cap. 10 — Tipologia do Êxodo; idolatria e demônios; liberdade e consciência do outro.** "Estas coisas lhes sobreveio como figuras" (10:11) — princípio hermenêutico de leitura **alegórica** do AT, compatível com a leitura espírita. "As coisas que os gentios sacrificam, as sacrificam aos [[wiki/conceitos/demonios|demônios]], e não a Deus" (10:20) — em chave espírita, os cultos idolátricos atraem espíritos inferiores que se aproveitam da sintonia (LM 2ª parte cap. XXIII). "Todas as coisas me são lícitas, mas nem todas as coisas edificam. Ninguém busque o proveito próprio; antes cada um o que é de outrem" (10:23–24) — princípio da liberdade subordinada à caridade. Ver [[wiki/biblia/1-corintios/10]].
+**Cap. 10 — Tipologia do Êxodo; idolatria e demônios; liberdade e consciência do outro.** "tudo isto lhes sobreveio como figuras" (10:11) — princípio hermenêutico de leitura **alegórica** do AT, compatível com a leitura espírita. "As coisas que os gentios sacrificam, as sacrificam aos [[wiki/conceitos/demonios|demônios]], e não a Deus" (10:20) — em chave espírita, os cultos idolátricos atraem espíritos inferiores que se aproveitam da sintonia (LM 2ª parte cap. XXIII). "Todas as coisas me são lícitas, mas nem todas as coisas edificam. Ninguém busque o proveito próprio; antes cada um o que é de outrem" (10:23–24) — princípio da liberdade subordinada à caridade. Ver [[wiki/biblia/1-corintios/10]].
 - **Conceitos:** [[wiki/conceitos/demonios]]
 
 ### Culto, ceia e dons espirituais (caps. 11–14)
@@ -75,18 +75,18 @@ Passagens-chave citadas ou aproveitadas por Kardec: **1 Co 13:1–13** (caridade
 >
 > "Fazei o que eu fazia quando vivi na Terra: ao fim do dia, interrogava a minha consciência, passava revista ao que fizera e perguntava a mim mesmo se não faltara a algum dever." (LE q. 919, Santo Agostinho)
 
-A ceia é, nessa leitura espírita, **ocasião ritual do exame diário de consciência** — não magia eucarística que opera por si, mas ato moral que requer auto-avaliação prévia ("quem come e bebe indignamente, come e bebe para sua própria condenação", 11:29). Ver [[wiki/biblia/1-corintios/11]].
+A ceia é, nessa leitura espírita, **ocasião ritual do exame diário de consciência** — não magia eucarística que opera por si, mas ato moral que requer auto-avaliação prévia (quem "come e bebe indignamente, come e bebe para sua própria condenação", 11:29). Ver [[wiki/biblia/1-corintios/11]].
 
 > [!warning] Divergência com Kardec
-> Os trechos 11:3–16 (véu feminino, "o homem é a cabeça da mulher") e 14:34–35 ("as vossas mulheres estejam caladas nas igrejas") contrastam com a doutrina da **igualdade dos sexos** em LE q. 817–822, especialmente q. 822: "O homem e a mulher são iguais perante Deus, por conseguinte devem sê-lo perante a lei". Também contrasta com Atos 2:17 ("vossas filhas profetizarão") e Gálatas 3:28 ("não há macho nem fêmea"). Crítica exegética moderna discute se 14:34–35 é interpolação pós-paulina.
+> Os trechos 11:3–16 (véu feminino, "o homem a cabeça da mulher") e 14:34–35 ("as vossas mulheres estejam caladas nas igrejas") contrastam com a doutrina da **igualdade dos sexos** em LE q. 817–822, especialmente q. 822, a: "A lei humana, para ser equitativa, deve consagrar a igualdade dos direitos do homem e da mulher". Também contrasta com Atos 2:17 ("vossas filhas profetizarão") e Gálatas 3:28 ("não há macho nem fêmea"). Crítica exegética moderna discute se 14:34–35 é interpolação pós-paulina.
 > Ver [[wiki/divergencias/condicao-feminina-nas-paulinas]].
 
-**Cap. 12 — Diversidade dos dons; corpo único.** "Há diversidade de dons, mas o Espírito é o mesmo" (12:4). Lista programática (12:8–10): sabedoria, ciência, fé, **dons de curar**, operação de maravilhas, **profecia**, **discernimento dos espíritos**, variedade de línguas, interpretação das línguas. Cada uma dessas categorias tem paralelo direto no quadro sinótico dos médiuns em [[wiki/obras/livro-dos-mediuns|LM]] 2ª parte caps. XVI–XVII (itens 187–196): médiuns curadores, inspirados, proféticos, poliglotas etc. A formulação **"discernimento dos espíritos"** (12:10) é a primeira menção neotestamentária explícita do que Kardec desenvolverá em LM 2ª parte cap. XXIV (identificação dos Espíritos) — ver [[wiki/conceitos/discernimento-dos-espiritos]].
+**Cap. 12 — Diversidade dos dons; corpo único.** "Há diversidade de dons, mas o Espírito é o mesmo" (12:4). Lista programática (12:8–10): sabedoria, ciência, fé, **dons de curar**, operação de maravilhas, **profecia**, **discernimento dos espíritos**, variedade de línguas, interpretação das línguas. Cada uma dessas categorias tem paralelo direto no quadro sinótico dos médiuns em [[wiki/obras/livro-dos-mediuns|LM]] 2ª parte cap. XVI (itens 185–199): médiuns curadores, inspirados, proféticos, poliglotas etc. A formulação **"discernimento dos espíritos"** (12:10) é a primeira menção neotestamentária explícita do que Kardec desenvolverá em LM 2ª parte cap. XXIV (identificação dos Espíritos) — ver [[wiki/conceitos/discernimento-dos-espiritos]].
 
-**Metáfora do corpo** (12:12–27): unidade na diversidade. "Se um membro padece, todos os membros padecem com ele" (12:26) — formulação paulina da **solidariedade espiritual** (LE q. 775 — "a solidariedade é a lei eterna"; ESE cap. XIV). Ver [[wiki/biblia/1-corintios/12]].
+**Metáfora do corpo** (12:12–27): unidade na diversidade. "Se um membro padece, todos os membros padecem com ele" (12:26) — formulação paulina da **solidariedade espiritual** (LE q. 799 — "a grande solidariedade que os há de unir como irmãos"). Ver [[wiki/biblia/1-corintios/12]].
 - **Conceitos:** [[wiki/conceitos/mediunidade]], [[wiki/conceitos/discernimento-dos-espiritos]]
 
-**Cap. 13 — O caminho mais excelente: o amor (caridade).** O "hino à caridade" — capítulo central para o estudo espírita. Na ACF, a palavra grega *agape* é traduzida como **"amor"** (nas traduções seguidas por Kardec — Louis Segond em francês, Vulgata *caritas* — a mesma palavra aparece como **"caridade"**):
+**Cap. 13 — O caminho mais excelente: o amor (caridade).** O "hino à caridade" — capítulo central para o estudo espírita. Na ACF, a palavra grega *agape* é traduzida como **"amor"** (em Kardec, como na Vulgata, *caritas*, a mesma palavra aparece como **"caridade"**):
 
 > "Ainda que eu falasse as línguas dos homens e dos anjos, e não tivesse amor, seria como o metal que soa ou como o sino que tine. E ainda que tivesse o dom de profecia, e conhecesse todos os mistérios e toda a ciência, e ainda que tivesse toda a fé [...] e não tivesse amor, nada seria." (1 Co 13:1–2)
 >
@@ -94,13 +94,13 @@ A ceia é, nessa leitura espírita, **ocasião ritual do exame diário de consci
 >
 > "Agora, pois, permanecem a fé, a esperança e o amor, estes três, mas o maior destes é o amor." (1 Co 13:13)
 
-Kardec cita esta passagem em ESE cap. XV, item 4, como base neotestamentária da máxima **"Fora da caridade não há salvação"**. O v. 8 — "O amor nunca falha; mas havendo profecias, serão aniquiladas; havendo línguas, cessarão; havendo ciência, desaparecerá" — estabelece a **primazia da moral sobre os fenômenos**: dons mediúnicos passam; a caridade permanece (cf. Viagem Espírita em 1862 — o período moralista sucede o fenomênico). Ver [[wiki/biblia/1-corintios/13]].
+Kardec cita esta passagem em ESE cap. XV, item 6, como base neotestamentária da máxima **"Fora da caridade não há salvação"**. O v. 8 — "O amor nunca falha; mas havendo profecias, serão aniquiladas; havendo línguas, cessarão; havendo ciência, desaparecerá" — estabelece a **primazia da moral sobre os fenômenos**: dons mediúnicos passam; a caridade permanece (cf. Viagem Espírita em 1862 — o período moralista sucede o fenomênico). Ver [[wiki/biblia/1-corintios/13]].
 - **Conceitos:** [[wiki/conceitos/caridade]], [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]]
 
 **Cap. 14 — Profecia, línguas e ordem no culto.** "Segui o amor, e procurai com zelo os dons espirituais, mas principalmente o de profetizar" (14:1). Paulo **hierarquiza os dons pela utilidade coletiva**: profecia (comunicação inteligível) > línguas (ininteligível sem intérprete). "Cinco palavras na minha própria inteligência" valem mais que "dez mil palavras em língua desconhecida" (14:19). Princípios centrais para o estudo espírita da mediunidade:
 
 - **Controle e lucidez do médium:** "Os espíritos dos profetas estão sujeitos aos profetas" (14:32). O médium não é autômato; mesmo nas comunicações inspiradas, conserva ou deve conservar o discernimento (LM 2ª parte cap. XIX, item 223). O "abandono total" é tão condenável como a intervenção excessiva.
-- **Critério da paz:** **"Deus não é Deus de confusão, senão de paz"** (14:33). Manifestações tumultuadas, desordenadas, produtoras de medo, não procedem de Espíritos elevados (LM 2ª parte cap. XXIV — identificação; cap. X — evocações perigosas). A **paz interior** é critério positivo de autenticidade.
+- **Critério da paz:** **"Deus não é Deus de confusão, senão de paz"** (14:33). Manifestações tumultuadas, desordenadas, produtoras de medo, não procedem de Espíritos elevados (LM 2ª parte cap. XXIV — identificação; cap. X — natureza das comunicações). A **paz interior** é critério positivo de autenticidade.
 - **Julgamento coletivo:** "Falem dois ou três profetas, e os outros julguem" (14:29). Princípio do **discernimento em grupo** — ninguém tem acesso privilegiado à verdade; a comunicação se valida pelo exame pelos pares (cf. LM 2ª parte cap. XXIX; Viagem Espírita em 1862 — seriedade dos grupos).
 - **Edificação como critério:** "Faça-se tudo para edificação" (14:26); "faça-se tudo decentemente e com ordem" (14:40).
 
@@ -109,7 +109,7 @@ Ver [[wiki/biblia/1-corintios/14]].
 
 ### Ressurreição e despedida (caps. 15–16)
 
-**Cap. 15 — Ressurreição dos mortos e corpo espiritual.** Capítulo doutrinariamente decisivo. Paulo argumenta que negar a ressurreição é negar a própria pregação (15:12–19). Recebe tradição antiga sobre as aparições do Cristo ressurgido (15:3–8), culminando na sua própria (15:8 — "como a um abortivo"). "Porque, assim como todos morrem em Adão, assim também todos serão vivificados em Cristo" (15:22) — universalismo da salvação (cf. ESE cap. XI; LE q. 1009–1016).
+**Cap. 15 — Ressurreição dos mortos e corpo espiritual.** Capítulo doutrinariamente decisivo. Paulo argumenta que negar a ressurreição é negar a própria pregação (15:12–19). Recebe tradição antiga sobre as aparições do Cristo ressurgido (15:3–8), culminando na sua própria (15:8 — "como a um abortivo"). "Porque, assim como todos morrem em Adão, assim também todos serão vivificados em Cristo" (15:22) — universalismo da salvação (cf. ESE cap. XI; LE q. 1006–1009).
 
 A partir de 15:35, Paulo enfrenta a pergunta "com que corpo virão?":
 
@@ -123,7 +123,7 @@ A distinção *soma psychikon* (corpo natural/animal) vs. *soma pneumatikon* (co
 
 > "O homem é, portanto, formado de três partes essenciais: 1° – o corpo, ou ser material análogo aos animais e animado pelo mesmo princípio vital; 2° – a alma, Espírito encarnado que tem no corpo a sua habitação; 3° – o princípio intermediário, ou perispírito, substância semimaterial que serve de primeiro envoltório ao Espírito e liga a alma ao corpo." (LE q. 135, comentário)
 
-Na Gênese cap. XIV, item 7, Kardec cita diretamente Paulo: "o corpo carnal e o perispírito têm pois origem no mesmo elemento primitivo; ambos são matéria, ainda que em dois estados diferentes". A "ressurreição" paulina, lida pelo Espiritismo, não é reanimação de cadáver mas **persistência consciente do Espírito em seu corpo espiritual** após a morte do corpo carnal (cf. LE q. 150, letra a — "o Espírito conserva a aparência da última encarnação").
+Na Gênese, Kardec diz que São Paulo designou o perispírito "sob o nome de corpo espiritual" (cap. I, item 39) e explica, no cap. XIV, item 7, que ele e "o corpo carnal têm pois origem no mesmo elemento primitivo; ambos são matéria, ainda que em dois estados diferentes". A "ressurreição" paulina, lida pelo Espiritismo, não é reanimação de cadáver mas **persistência consciente do Espírito em seu corpo espiritual** após a morte do corpo carnal (cf. LE q. 150, letra a — o Espírito conserva a aparência da última encarnação).
 
 Também relevante: "Qual o terreno, tais são também os terrestres; e, qual o celestial, tais também os celestiais" (15:48) — a configuração do perispírito se modifica conforme o mundo habitado e o grau moral (Gênese cap. XIV, itens 8 e 10 — variação do perispírito conforme o mundo e conforme o progresso do Espírito). "A carne e o sangue não podem herdar o reino de Deus" (15:50) — o corpo físico é incompatível com a vida espiritual; a transformação é regra da passagem.
 
@@ -136,12 +136,12 @@ Ver [[wiki/biblia/1-corintios/15]].
 ## Temas centrais para o estudo espírita
 
 1. **Caridade como síntese da lei moral** — 1 Co 13 é a formulação paulina da lei de amor, base escritural de ESE cap. XV. A hierarquia "fé, esperança, amor" (13:13) coloca a caridade como vértice. Nota filológica: ACF "amor" = Kardec "caridade" = *agape* (grego) = *caritas* (Vulgata).
-2. **Corpo espiritual e perispírito** — 1 Co 15:44 é a referência neotestamentária clássica do perispírito. A progressividade 15:40–41 (sol, lua, estrelas — diferentes glórias) articula com a [[wiki/conceitos/pluralidade-dos-mundos-habitados|pluralidade dos mundos habitados]] e a hierarquia dos mundos (LE q. 172; Gênese cap. III).
+2. **Corpo espiritual e perispírito** — 1 Co 15:44 é a referência neotestamentária clássica do perispírito. A progressividade 15:40–41 (sol, lua, estrelas — diferentes glórias) articula com a [[wiki/conceitos/pluralidade-dos-mundos-habitados|pluralidade dos mundos habitados]] e a hierarquia dos mundos (LE q. 172; ESE cap. III).
 3. **Dons espirituais e tipologia mediúnica** — 1 Co 12:8–10 é o locus classicus do NT; paralelo direto com o quadro de LM cap. XVI. Os dons paulinos se distribuem nas categorias de Kardec: cura, profecia, xenoglossia, discernimento.
-4. **Discernimento dos espíritos** — 1 Co 12:10 introduz explicitamente o dom; 1 Co 14:29 institui o **julgamento coletivo** das comunicações. Fundamentos neotestamentários de LM 2ª parte cap. XXIV. Ver [[wiki/conceitos/discernimento-dos-espiritos]].
+4. **Discernimento dos espíritos** — 1 Co 12:10 introduz explicitamente o dom; 1 Co 14:29 institui o **julgamento coletivo** das comunicações. Paralelo neotestamentário de LM 2ª parte cap. XXIV (aproximação nossa). Ver [[wiki/conceitos/discernimento-dos-espiritos]].
 5. **Ordenação mediúnica** — "os espíritos dos profetas estão sujeitos aos profetas" (14:32) + "Deus não é Deus de confusão" (14:33) + "faça-se tudo decentemente e com ordem" (14:40) = tríade paulina de controle, paz e ordem. Critérios operacionais da boa prática mediúnica.
 6. **Sabedoria espiritual vs. sabedoria humana** — "o homem natural não compreende" (2:14); "a ciência incha, mas o amor edifica" (8:1). Fundamento paulino da [[wiki/conceitos/fe-raciocinada|fé raciocinada]] e da primazia moral sobre a erudição (ESE cap. XIX; LE q. 886).
-7. **Autoexame moral** — "examine-se o homem a si mesmo" (11:28). Paralelo direto com LE q. 919 (Conhece-te a ti mesmo — Santo Agostinho). A ceia como ocasião do exame diário.
+7. **Autoexame moral** — "examine-se, pois, o homem a si mesmo" (11:28). Paralelo direto com LE q. 919 (Conhece-te a ti mesmo — Santo Agostinho). A ceia como ocasião do exame diário.
 8. **Prova pelo fogo** — 1 Co 3:13–15 é alegoria das penas reparadoras; o salvo "como pelo fogo" refuta a tese do castigo eterno (cf. [[wiki/conceitos/penas-eternas]]; C&I 1ª parte caps. VI–VII).
 9. **Idolatria e demônios** — 8:4 + 10:20 articulam monoteísmo (ídolo nada é) com reconhecimento dos espíritos inferiores associados a cultos degradados (cf. [[wiki/conceitos/demonios]]).
 10. **Universalismo e adaptação pedagógica** — "fiz-me tudo para todos" (9:22); todos vivificados em Cristo (15:22). Articula com a progressividade da revelação e com a [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|lei de justiça, amor e caridade]].
@@ -152,25 +152,25 @@ Ver [[wiki/biblia/1-corintios/15]].
 |---|---|
 | 1 Co 2:14 — homem natural não compreende o Espírito | ESE cap. XIX (fé raciocinada); cap. XXIV (candeia sob o alqueire) |
 | 1 Co 3:13–15 — prova pelo fogo | C&I 1ª parte caps. VI–VII (penas temporárias e reparadoras) |
-| 1 Co 3:16; 6:19 — templo de Deus / do Espírito | ESE cap. XVII (adoração em espírito e verdade); LE q. 658–664 |
-| 1 Co 5:3 — "ausente no corpo, presente no espírito" | Gênese cap. XIV, item 18 (irradiação fluídica); LE q. 400–418 (emancipação) |
+| 1 Co 3:16; 6:19 — templo de Deus / do Espírito | LE q. 621 (a lei na consciência); ESE cap. XVII, item 11 (cuidar do corpo e do Espírito) |
+| 1 Co 5:3 — "ausente no corpo, mas presente no espírito" | Gênese cap. XIV, item 18 (irradiação fluídica); LE q. 400–418 (emancipação) |
 | 1 Co 7 — celibato como ideal | **Divergência** com LE q. 698–699 (Lei de Reprodução) |
 | 1 Co 8:1 — "a ciência incha, mas o amor edifica" | ESE cap. VII (pobres de espírito); LE q. 886 |
-| 1 Co 10:11 — "foram-nos feitas em figura" | ESE Introdução (leitura alegórica do AT) |
+| 1 Co 10:6, 11 — "foram-nos feitas em figura" | ESE Introdução, item I (linguagem alegórica das Escrituras) |
 | 1 Co 10:20 — sacrificam aos demônios | LM 2ª parte cap. XXIII (espíritos inferiores em sintonia) |
 | 1 Co 11:3–16; 14:34–35 — véu e silêncio das mulheres | **Divergência** com LE q. 817–822 (igualdade dos sexos) |
-| 1 Co 11:28 — "examine-se o homem a si mesmo" | **LE q. 919** (Conhece-te a ti mesmo — Santo Agostinho) |
+| 1 Co 11:28 — "examine-se, pois, o homem a si mesmo" | **LE q. 919** (Conhece-te a ti mesmo — Santo Agostinho) |
 | 1 Co 12:8–10 — diversidade dos dons | LM 2ª parte cap. XVI, itens 187–196 (quadro sinótico dos médiuns) |
 | 1 Co 12:10 — discernimento dos espíritos | LM 2ª parte cap. XXIV (identificação dos Espíritos) |
-| 1 Co 12:12–27 — um corpo, muitos membros | LE q. 775 (solidariedade); ESE cap. XIV |
-| 1 Co 13 — hino à caridade | **ESE cap. XV, item 4** ("Fora da caridade não há salvação") |
+| 1 Co 12:12–27 — um corpo, muitos membros | LE q. 767 (auxílio mútuo); ESE cap. XIV |
+| 1 Co 13 — hino à caridade | **ESE cap. XV, itens 6–7** ("Fora da caridade não há salvação") |
 | 1 Co 13:13 — fé, esperança, amor | ESE cap. XIX (fé); LE q. 886–892 |
-| 1 Co 14:32 — "espíritos dos profetas sujeitos aos profetas" | LM 2ª parte cap. XIX, item 223 (o médium como intérprete ativo) |
+| 1 Co 14:32 — "espíritos dos profetas estão sujeitos aos profetas" | LM 2ª parte cap. XIX, item 223 (o médium como intérprete ativo) |
 | 1 Co 14:33 — "Deus não é Deus de confusão" | LM 2ª parte cap. XXIV (critérios de identificação) |
 | 1 Co 14:29 — "e os outros julguem" | LM 2ª parte cap. XXIV; Viagem Espírita em 1862 (grupos sérios) |
-| 1 Co 15:22 — "todos vivificados em Cristo" | ESE cap. XI; LE q. 1009–1016 (salvação universal) |
-| 1 Co 15:40–41 — glória diferente dos corpos celestes | LE q. 172 (hierarquia dos mundos); Gênese cap. III |
-| 1 Co 15:44 — corpo natural / corpo espiritual | **Gênese cap. XIV, item 7** (perispírito); ESE cap. IV; LE q. 135 |
+| 1 Co 15:22 — todos "vivificados em Cristo" | ESE cap. XI; LE q. 1006–1009 (salvação universal) |
+| 1 Co 15:40–41 — glória diferente dos corpos celestes | LE q. 172 (hierarquia dos mundos); ESE cap. III |
+| 1 Co 15:44 — corpo natural / corpo espiritual | **Gênese cap. I, item 39** e cap. XIV, item 7 (perispírito); LE q. 135 |
 | 1 Co 15:48 — qual o terreno, tais os terrestres | Gênese cap. XIV, itens 8–10 (variação do perispírito) |
 | 1 Co 15:50 — carne e sangue não herdam o reino | LE q. 150 (persistência do perispírito) |
 
@@ -212,8 +212,8 @@ Ver [[wiki/biblia/1-corintios/15]].
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Primeira Epístola aos Coríntios, caps. 1–16. Texto integral em [[wiki/biblia/1-corintios/1]].
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. IV, XI, XV (item 4), XVII, XIX, XXIV.
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 93, 135, 150, 172, 400–418, 658–664, 686–701 (Lei de Reprodução — esp. q. 698–699 sobre celibato), 775, 817–822 (igualdade dos sexos), 886–892, 919 (Conhece-te a ti mesmo), 1009–1016.
-- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, caps. XVI–XVII (quadro sinótico), XIX (o médium como intérprete), XXIII (obsessão), XXIV (identificação dos Espíritos), XXIX (desinteresse).
-- KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. III (mundos); cap. XIV (perispírito), itens 7–10, 18, 21.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Guillon Ribeiro. FEB. Esp. 1ª parte, caps. VI–VII (penas temporárias e reparadoras).
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. IV, XI, XV (item 6), XVII, XIX, XXIV.
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 93, 135, 150, 172, 400–418, 658–664, 686–701 (Lei de Reprodução — esp. q. 698–699 sobre celibato), 775, 817–822 (igualdade dos sexos), 886–892, 919 (Conhece-te a ti mesmo), 1006–1009.
+- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. XVI (quadro sinótico), XIX (o médium como intérprete), XXIII (obsessão), XXIV (identificação dos Espíritos), XXVIII (desinteresse).
+- KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. XIV (perispírito), itens 7–10, 18, 21.
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. Esp. 1ª parte, caps. VI–VII (penas temporárias e reparadoras).

@@ -35,4 +35,4 @@ Revelou que sua felicidade não é contemplação passiva, mas atividade constan
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Condessa Paula". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Condessa Paula". Trad. Maria Leonor Loureiro. IPEAK.

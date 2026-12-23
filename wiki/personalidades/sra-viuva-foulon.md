@@ -36,4 +36,4 @@ Relatou ter sido conduzida por Espíritos irmãos rumo a um mundo feliz, superio
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sra. Viúva Foulon". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sra. Viúva Foulon". Trad. Maria Leonor Loureiro. IPEAK.

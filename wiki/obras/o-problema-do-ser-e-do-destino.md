@@ -120,7 +120,7 @@ Compilação de declarações de cientistas favoráveis à realidade dos fenôme
 > Ver [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
 
 > [!warning] Divergência com Kardec
-> Denis afirma a existência de "almas-irmãs criadas aos pares", unidas para sempre. Kardec nega "união particular e fatal" (LE, q. 298).
+> Denis afirma a existência de *almas-irmãs criadas aos pares*, unidas para sempre. Kardec nega "união particular e fatal" (LE, q. 298).
 > Ver [[wiki/divergencias/almas-irmas-criadas-aos-pares]].
 
 > [!note] Mudança de ênfase

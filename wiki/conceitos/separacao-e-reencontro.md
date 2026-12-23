@@ -18,15 +18,15 @@ Kardec ensina que os Espíritos ligados pela afeição se reconhecem e se buscam
 
 > "Os Espíritos se reconhecem por terem coabitado a Terra? O filho reconhece o pai, o amigo reconhece o seu amigo? — Perfeitamente e, assim, de geração em geração." (LE, q. 285)
 
-O Espírito desencarnado pode acompanhar e proteger os que ficaram, servindo-lhes de guia espiritual (LE, q. 284–285).
+O Espírito desencarnado pode acompanhar e proteger os que ficaram, servindo-lhes de Espírito protetor (LE, q. 488–495).
 
 ### Reencontro na erraticidade
 
-Na vida espiritual, os Espíritos afins se reúnem por simpatia e afinidade moral. Os que se amaram formam grupos espirituais que transcendem as relações de uma única existência — o pai de hoje pode ter sido o filho ontem, e o amigo de amanhã (LE, q. 274–278).
+Na vida espiritual, os Espíritos afins se reúnem por simpatia e afinidade moral. Os que se amaram formam grupos espirituais que transcendem as relações de uma única existência — o pai de hoje pode ter sido o filho ontem, e o amigo de amanhã (LE, q. 205, 278, 285, 290).
 
 ### Reencontro na reencarnação
 
-Os Espíritos ligados pela afeição podem reencarnar juntos para prosseguir relações iniciadas em vidas anteriores, auxiliar-se mutuamente nas provas ou reparar faltas recíprocas (LE, q. 284–285). A família terrestre é, em muitos casos, o reencontro de Espíritos que já conviveram.
+Os Espíritos ligados pela afeição podem reencarnar juntos para prosseguir relações iniciadas em vidas anteriores, auxiliar-se mutuamente nas provas ou reparar faltas recíprocas (ESE, cap. IV, item 18; LE, q. 205). A família terrestre é, em muitos casos, o reencontro de Espíritos que já conviveram.
 
 ### Exemplos do C&I
 
@@ -46,5 +46,5 @@ O conceito de separação e reencontro é um dos mais consoladores do Espiritism
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. VI, q. 274–285. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II — "Espíritos felizes". FEB.
+- Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. IV, q. 205; cap. VI, q. 278–290; cap. IX, q. 488–495. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II — "Espíritos felizes". Trad. Maria Leonor Loureiro. IPEAK.

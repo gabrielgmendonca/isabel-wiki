@@ -21,7 +21,7 @@ Slug com sufixo `-assistente` para desambiguar de São Jerônimo (tradutor da Vu
 Jerônimo conduz uma equipe de quatro — André Luiz, padre Hipólito (interpretação evangélica), Irmã Luciana (clarividência) e ele próprio — em missão de aproximadamente trinta dias de "auxílio e estudo, com vistas ao nosso desenvolvimento espiritual" (cap. 1). A expedição opera nas zonas inferiores próximas à Crosta Terrestre, com base na **Casa Transitória de Fabiano** dirigida pela Irmã Zenóbia, e cumpre quatro tarefas-tipo:
 
 1. **Socorro ao abismo** — descida à zona purgatorial mais densa para atender o padre Domênico via leitura mental (cap. 7) e evangelizar a multidão sofredora antes da passagem dos desintegradores etéricos (caps. 8, 10).
-2. **Assistência a moribundos na Crosta** — acompanhamento de Dimas (cap. 11), Carlindo, Cavalcante (cap. 14) e Adelaide (caps. 16–19).
+2. **Assistência a moribundos na Crosta** — acompanhamento de Dimas (caps. 13–15), Fábio (cap. 16), Cavalcante (cap. 18) e Adelaide (cap. 19).
 3. **Defesa do recém-liberto** — escolta de Dimas pelo cemitério e contenção de "vampiros" entre malfeitores etéricos (cap. 13).
 4. **Ação intercessória individual** — caso particular de Zenóbia, que pede a expedição para socorrer Domênico (irmão sentimental ligado a ela por vínculo da juventude, conforme se revela no cap. 7).
 
@@ -31,7 +31,7 @@ Três marcas próprias na condução da expedição:
 
 1. **Conter o personalismo do discípulo.** Quando André pergunta indiscretamente por que Zenóbia precisa da clarividência de Luciana se ela mesma "vê", Jerônimo responde com a doutrina da especialização das faculdades — "todas as aquisições espirituais exigem perseverança no estudo, na observação e no serviço aplicado" (cap. 4). Não há atalho; cada faculdade desenvolvida no tempo cumpre função específica.
 
-2. **Equilibrar disciplina e fraternidade.** Em diversos momentos atalha conversações que tendem ao "campo do personalismo direto" (cap. 4), preserva o tempo da Irmã Zenóbia, mantém o ritmo da missão sem brusquidão. Com Cavalcante (cap. 19), por exemplo, "repeliu Jerônimo, com severa argumentação" os apegos sentimentais à esposa terrena, mas delega a Hipólito a interlocução afetiva — porque "nosso companheiro possuía sobre o recém-liberto importante ascendente espiritual".
+2. **Equilibrar disciplina e fraternidade.** Em diversos momentos atalha conversações que tendem ao "campo do personalismo direto" (cap. 4), preserva o tempo da Irmã Zenóbia, mantém o ritmo da missão sem brusquidão. Com Cavalcante (cap. 19), por exemplo, é o próprio recém-liberto quem "repeliu Jerônimo, com severa argumentação"; o Assistente então delega a Hipólito a interlocução afetiva — porque "nosso companheiro possuía sobre o recém-liberto importante ascendente espiritual".
 
 3. **Articular ciência e doutrina.** A exposição mais técnica do livro — sobre a ação eletromagnética de drogas e anestésicos no corpo perispiritual (cap. 19) — sai dos seus lábios:
 

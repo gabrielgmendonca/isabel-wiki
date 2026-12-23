@@ -18,7 +18,7 @@ Feliz, em posição elevada. A separação não foi dolorosa — sentiu apenas u
 
 Sobre a natureza de sua felicidade:
 
-> "A felicidade de que gozo é um contentamento extremo de mim mesmo (...) imerso no amor de Deus, no reconhecimento de sua bondade infinita; é a alegria profunda de ver o bom, o bem." (C&I, 2ª parte, cap. II, "Um médico russo")
+> "A felicidade de que gozo é um contentamento extremo de mim mesmo (...) dizer, no amor de Deus, no reconhecimento de sua bondade infinita; é a alegria profunda de ver o bom, o bem." (C&I, 2ª parte, cap. II, "Um médico russo")
 
 Descreveu regiões tão resplandecentes do fogo divino que ofuscam mesmo através do véu que as cobre, mas advertiu que as palavras humanas não podem expressar o que ultrapassa a experiência terrestre.
 
@@ -37,4 +37,4 @@ Descreveu regiões tão resplandecentes do fogo divino que ofuscam mesmo atravé
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Um médico russo". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Um médico russo". Trad. Maria Leonor Loureiro. IPEAK.

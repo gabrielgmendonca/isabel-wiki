@@ -25,26 +25,26 @@ status: ativo
 
 ## Estrutura
 
-A obra reúne 25 capítulos breves (5 a 8 parágrafos cada), antecedidos de um prefácio assinado em Uberaba (jun/1970). Cada capítulo abre com uma **epígrafe do Pentateuco** — LE, ESE, LM ou OQE — que ancora o tema na Codificação. Recurso editorial deliberado, alinhado à autodescrição da obra como "reformulação" dos ensinos de Kardec.
+A obra reúne 26 capítulos breves (cerca de 600 palavras cada), antecedidos de um prefácio assinado em Uberaba (jun/1970). Cada capítulo abre com uma **epígrafe do Pentateuco** — LE ou ESE (as duas epígrafes ilegíveis no `raw/`, caps. 23 e 25, ficam sem indicação na tabela) — que ancora o tema na Codificação. Recurso editorial deliberado, alinhado à autodescrição da obra como "reformulação" dos ensinos de Kardec.
 
 | Cap. | Título | Tema central | Ancoragem |
 |------|--------|--------------|-----------|
 | — | Prefácio | As quatro normas-síntese (educação, emprego digno, controle, responsabilidade) | — |
-| 1 | Em torno do sexo | Sexo como atributo "santo" da Natureza, exigindo educação e controle | LM 2ª parte, item 201 |
+| 1 | Em torno do sexo | Sexo como atributo "santo" da Natureza, exigindo educação e controle | LE q. 201 |
 | 2 | Família | Lar como educandário cármico, "filtro da família espiritual" | ESE cap. XIV, item 8 |
-| 3 | Namoro | Atração afetiva como reencontro de afinidades pretéritas | LM item 291 |
+| 3 | Namoro | Atração afetiva como reencontro de afinidades pretéritas | LE q. 291 |
 | 4 | Ambiente doméstico | Reencarnação no mesmo meio para reparar relações | ESE cap. V, item 11 |
-| 5 | Energia sexual | Recurso da Lei de Atração, gerando cargas magnéticas | LM item 60 |
+| 5 | Energia sexual | Recurso da Lei de Atração, gerando cargas magnéticas | LE q. 60 |
 | 6 | Compromisso afetivo | Circuito de forças entre parceiros; dever do coração | ESE cap. XVII, item 7 |
 | 7 | Casamento | União permanente como assistência mútua e responsabilidade recíproca | LE q. 695 |
 | 8 | Divórcio | Bênção necessária quando há dilapidação moral; não estimulado, mas admissível | ESE cap. XXII, item 5 |
-| 9 | União infeliz | Casamento como educandário; "recebemos no companheiro os reflexos de nós próprios" | LM item 167 |
+| 9 | União infeliz | Casamento como educandário; recebemos "no companheiro [...] os reflexos de nós próprios" | LE q. 167 |
 | 10 | Filhos | Dever do parceiro lesado de amparar os filhos da união | ESE cap. XIV, item 8 |
-| 11 | Alterações afetivas | Da paixão ao "ouro vivo do amor puro"; sublimação progressiva | — |
+| 11 | Alterações afetivas | Da paixão ao "ouro vivo do amor puro"; sublimação progressiva | LE q. 208 |
 | 12 | Desajustes | Aceitação mútua e estudo da reencarnação como saída para conflitos | ESE cap. X, item 16 |
 | 13 | Tédio no lar | Simbiose magnética dos cônjuges; resistência às influências externas | LE q. 939 |
 | 14 | Vinculações | Ligações infantis como expressão de existências passadas | ESE cap. XIV, item 8 |
-| 15 | Desvinculações | Pais e filhos: lar como desligamento das paixões pretéritas | LM item 205 |
+| 15 | Desvinculações | Pais e filhos: lar como desligamento das paixões pretéritas | LE q. 205 |
 | 16 | Aversões | Antipatias inatas no quadro familiar; ódios pretéritos a sanar | ESE cap. XIV, item 8 |
 | 17 | Aborto | Aborto criminoso como fuga ao dever; antigos amigos voltam como perseguidores | LE q. 358 |
 | 18 | Pais e filhos | Bilateralidade do dever; pais e filhos são originariamente livres filhos de Deus | ESE cap. XIV, item 9 |
@@ -68,11 +68,11 @@ A obra reúne 25 capítulos breves (5 a 8 parágrafos cada), antecedidos de um p
 3. Não indisciplina, mas **controle**.
 4. Não impulso livre, mas **responsabilidade**.
 
-**A energia.** Caps. 1, 5, 24 fundam a antropologia: o sexo é "atributo profundamente santo da Natureza", herdado do reino animal, sublimado pela razão. A energia sexual é "recurso da Lei de Atração" — agente cósmico, não meramente fisiológico. Toda criatura traz "carga erótica" inalienável, da qual não se liberta por palavras, mas por experiência e trabalho. Ver [[wiki/conceitos/energia-sexual]].
+**A energia.** Caps. 1, 5, 24 fundam a antropologia: o sexo é atributo profundamente santo da Natureza, herdado do reino animal, sublimado pela razão. A energia sexual é "recurso da Lei de Atração" — agente cósmico, não meramente fisiológico. Toda criatura traz "carga erótica" inalienável, da qual não se liberta por palavras, mas por experiência e trabalho. Ver [[wiki/conceitos/energia-sexual]].
 
-**O laço.** Caps. 2, 6, 7, 11, 13 desenham a doutrina do vínculo conjugal: a comunhão sexual estabelece "circuito de forças" entre dois corações, que passam a alimentar-se mutuamente de energias espirituais. Ruptura desleal é "saque afetivo", punível pela Lei de Causa e Efeito. O matrimônio é "progresso da humanidade" (cf. LE q. 695); o lar, "templo" e educandário cármico onde se reencontram afetos e desafetos para os ajustes do destino.
+**O laço.** Caps. 2, 6, 7, 11, 13 desenham a doutrina do vínculo conjugal: a comunhão sexual estabelece "circuito de forças" entre dois corações, que passam a alimentar-se mutuamente de energias espirituais. Ruptura desleal é "saque afetivo", punível pela Lei de Causa e Efeito. O matrimônio é "progresso na marcha da humanidade" (LE q. 695); o lar, "templo" e educandário cármico onde se reencontram afetos e desafetos para os ajustes do destino.
 
-**As patologias.** Caps. 8, 9, 12, 13, 17, 22 examinam os males do laço: divórcio (admissível como mal menor contra a dilapidação moral), tédio (sintoma de poligamia residual, exigindo dieta emotiva), aborto criminoso (fuga ao dever, com obsessões como sequela), adultério e prostituição (instrumentos transitórios de prova). O tom é firme mas não condenatório: Emmanuel insiste em que "ninguém ferre alguém sem ferir a si mesmo" — a Lei de Causa e Efeito é o tribunal silencioso.
+**As patologias.** Caps. 7, 8, 9, 12, 13, 17, 22 examinam os males do laço: divórcio (admissível como mal menor contra a dilapidação moral), tédio (sintoma de poligamia residual, exigindo dieta emotiva), aborto criminoso (fuga ao dever, com obsessões como sequela), adultério e prostituição (instrumentos transitórios de prova). O tom é firme mas não condenatório: Emmanuel insiste em que "ninguém fere alguém sem ferir a si mesmo" (cap. 7) — a Lei de Causa e Efeito é o tribunal silencioso.
 
 **O ponto sensível.** O cap. 21 (Homossexualidade) é notavelmente respeitoso para 1970: descreve milhões de homens e mulheres "solicitando atenção e respeito em pé de igualdade ao respeito e à atenção devidos às criaturas heterossexuais"; explica o fenômeno pela bissexualidade adquirida em milênios de reencarnações em sexos alternados (compatível com LE q. 200–202); admite que pode ser **prova/expiação** ou **escolha consciente de missão**. A linguagem ainda confunde homossexualidade com transexualidade ("hoje chamada transexualidade") — vocabulário datado a ler com discernimento.
 

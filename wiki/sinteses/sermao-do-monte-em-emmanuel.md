@@ -20,15 +20,15 @@ Levantamento feito por grep direto sobre as epígrafes (formato `> — Jesus, MA
 
 | Obra | Ano | Capítulos com epígrafe do Sermão |
 |------|-----|----------------------------------|
-| [[wiki/obras/caminho-verdade-e-vida\|Caminho, Verdade e Vida]] | 1948 | 7 — 47, 76, 80, 106, 121, 122, **180** |
+| [[wiki/obras/caminho-verdade-e-vida\|Caminho, Verdade e Vida]] | 1949 | 7 — 47, 76, 80, 106, 121, 122, **180** |
 | [[wiki/obras/pao-nosso\|Pão Nosso]] | 1950 | 7 — 9, 72, 80, 89, 120, 137, 156 |
 | [[wiki/obras/vinha-de-luz\|Vinha de Luz]] | 1952 | 12 — 17, 18, 41, 57, 60, 62, 63, 86, 93, 152, 159, 161 |
 | [[wiki/obras/fonte-viva\|Fonte Viva]] | 1956 | 10 — 7, 77, 81, 96, **104**, 105, 113, 135, 164, 177 |
-| [[wiki/obras/palavras-de-vida-eterna\|Palavras de Vida Eterna]] | 1964 | 16 — 8, 13, 16, 35, 66, 69, 70, 71, 76, 79, 111, 112, 166, 172, 178, 179 |
+| [[wiki/obras/palavras-de-vida-eterna\|Palavras de Vida Eterna]] | 1965 | 16 — 8, 13, 16, 35, 66, 69, 70, 71, 76, 79, 111, 112, 166, 172, 178, 179 |
 
 Dois capítulos merecem destaque já à entrada do corpus:
 
-- **CVV 180** "Façamos nossa luz" (Mt 5.16) — **fechamento programático do primeiro volume** com a perícope da luz do mundo. O ciclo evangélico Emmanuel/Chico se inaugura, em 1948, fechando-se sobre o Sermão.
+- **CVV 180** "Façamos nossa luz" (Mt 5.16) — **fechamento programático do primeiro volume** com a perícope da luz do mundo. O ciclo evangélico Emmanuel/Chico se inaugura, em 1949, fechando-se sobre o Sermão.
 - **FV 104** "Diante da multidão" (Mt 5.1) — o **único** capítulo das cinco coletâneas dedicado ao cenário do Sermão ("E Jesus, vendo a multidão, subiu a um monte…"). Emmanuel lê a subida ao monte como modelo: cultos, ricos e poderosos sobem ao monte da autoridade para humilhar ou explorar o povo; Jesus sobe para ensinar.
 
 ---
@@ -67,10 +67,10 @@ A tabela abaixo recompõe o Sermão a partir das coletâneas, na ordem do texto 
 |-------|----------|-------------------|
 | 5:20 — justiça maior | **VL 161** "Cristãos" · **PVE 112** "Diante da justiça" | Escribas e fariseus eram corretos exteriormente, *"mas não vacilavam em humilhar o irmão infeliz"* (VL 161). Em Jesus, justiça é conferir a cada qual o que lhe compete — começou aplicando-a a si mesmo perante Judas. |
 | 5:25 — reconcilia-te | **PNV 120** "Conciliação" · **PVE 111** "Perante os inimigos" · **PVE 178** "Adversários e delinquentes" | "Concilia-te" = "faze de tua parte". Adversário ignorante = doente em vias de cura. **PVE 178** introduz a distinção pastoral fina: *adversário a respeitar* vs. *delinquente a deter* — Mt 5.25 cruzado com Lc 16.2 ("dá conta de tua mordomia"). |
-| 5:37 — sim sim, não não | **PNV 80** "O 'não' e a luta" | O "não" salutar é construtivo; o tom (não a palavra) é que dilacera. |
+| 5:37 — sim sim, não não | **PNV 80** O 'não' e a luta | O "não" salutar é construtivo; o tom (não a palavra) é que dilacera. |
 | 5:39 — não resistais ao mal | **VL 62** "Resistência ao mal" · **VL 63** "Atritos físicos" | Não resistir ≠ indiferença; é bem ativo. Oferecer a outra face é apelo à superioridade, não à covardia: bom senso e lógica — *"o murro da cólera somente surge quando a razão foi afastada"*. |
 | Lc 6:30 — dá a quem pedir | **CVV 106** "Dar" | Dar como Jesus deu: bem-aventuranças aos aflitos, advertências aos vendilhões — **segundo as necessidades, não segundo os caprichos**. |
-| 5:44 — amai os inimigos | **VL 41** "Credores diferentes" · **PVE 16** "Na senda do Cristo" | Inimigos como credores que *"situam o mal com vigor"*, enquanto os amigos contemporizam. Amar não é ajoelhar; é viver de modo que o adversário se sinta auxiliado. |
+| 5:44 — amai os inimigos | **VL 41** "Credores diferentes" · **PVE 16** "Na senda do Cristo" | Inimigos como credores que situam o mal com vigor, enquanto os amigos contemporizam. Amar não é ajoelhar; é viver de modo que o adversário se sinta auxiliado. |
 | Lc 6:35 — amai os inimigos | **PNV 137** "Inimigos" | Mestre preocupou-se acima de tudo em **preservar o discípulo do veneno do ódio**. |
 | 5:47 — "que fazeis de especial?" | **VL 60** "Que fazeis de especial?" | Capítulo notável: enumera dezenas de **conhecimentos doutrinários espíritas** (sobrevivência, perispírito, reencarnação, lei de causa e efeito…) e fecha com a pergunta do Mestre. Subordinação tácita da erudição espírita à prática. |
 | Lc 6:38 — com a medida | **PNV 72** "Contempla mais longe" | Antecipação do eixo da palavra-força/ondas mentais: a Natureza retorna o que projetamos. |
@@ -79,7 +79,7 @@ A tabela abaixo recompõe o Sermão a partir das coletâneas, na ordem do texto 
 
 | Mt | Capítulo | Eixo de Emmanuel |
 |----|----------|-------------------|
-| 6:6 — prece em segredo | **PVE 172** "Oração e cooperação" | *"Quem rogou favor da Infinita Bondade, é justo que o Senhor lhe peça concurso aos que se afligem junto"* — prece como ato bilateral. |
+| 6:6 — prece em segredo | **PVE 172** "Oração e cooperação" | "se exigimos o amparo do Senhor, em nosso benefício, é perfeitamente justo que o Senhor nos solicite algum amparo, em favor dos que se afligem, junto de nós" — prece como ato bilateral. |
 | 6:9 — "Pai nosso" | **FV 77** "Pai Nosso" · **FV 164** "Diante de Deus" | Comentário linha-a-linha de "Pai" (Deus) e "Nosso" (Humanidade). Para Jesus, Deus não é objeto de altercação metafísica — *"chama-lhe simplesmente Nosso Pai"*. |
 | 6:13 — livrai-nos do mal | **VL 57** "Não te afastes" | Inflexão importante: Jesus pediu **livramento do mal, não afastamento da luta**. Crítica à santidade artificialista que foge à experiência terrestre. |
 | 6:14 — perdoai aos homens | **FV 135** "Desculpa sempre" | *"Condenar é cristalizar as trevas, opondo barreiras ao serviço da luz."* |
@@ -99,16 +99,16 @@ A tabela abaixo recompõe o Sermão a partir das coletâneas, na ordem do texto 
 
 | Mt/Lc | Capítulo | Eixo de Emmanuel |
 |-------|----------|-------------------|
-| 7:2 — com a medida que medirdes | **PVE 76** "Socorramos" · **PVE 179** "Discernir e corrigir" | Censura faz distância, desprezo perde o irmão. *"Quem identifica as necessidades alheias é porque já pode auxiliar"* (179) — discernir sem julgar. |
+| 7:2 — com a medida que medirdes | **PVE 76** "Socorramos" · **PVE 179** "Discernir e corrigir" | Censura faz distância, desprezo perde o irmão. "se o Senhor nos permite identificar as necessidades alheias, é porque, de um modo ou de outro, já podemos auxiliar" (179) — discernir sem julgar. |
 | 7:3 — argueiro e trave | **FV 113** "Busquemos o melhor" · **PVE 35** "Observemos amando" | Jesus viu Madalena como *"formoso coração feminino"*, Zaqueu como *"amigo do trabalho"*, Pedro como *"brilhante entranhado nas sombras do preconceito"*, Saulo como *"companheiro mal conduzido"*. **Observar amando** é o método. |
 | 7:6 — pérolas aos porcos | **VL 93** "Cães e coisas santas" | Discernimento na difusão da fé: nem todo bem-trajado está habilitado ao banquete; nem toda autoridade temporária recomenda o ouvinte. |
 | 7:9 — pão ou pedra | **PVE 166** "No ato de orar" | Pai terrestre não dá dinamite ao filho criança — confiar no discernimento divino quando a prece parece tardar. |
 | 7:12 — regra de ouro | **PVE 66** "O primeiro passo" | *"Querer o bem é impulso de todos, mas, na prática do estatuto sublime, é forçoso sejamos nós quem se adiante a fazê-lo."* |
-| 7:16 — pelos frutos | **FV 7** "Pelos frutos" | Litania anafórica de quinze "nem pela…" (tamanho, ramagens, copa, casca, flores, aroma…), fechando: *"ninguém dará testemunho de nós pelo que parecemos, mas sim pela substância de nossa colaboração no progresso comum"*. |
+| 7:16 — pelos frutos | **FV 7** "Pelos frutos" | Litania anafórica de quinze "nem pela…" (tamanho, ramagens, copa, casca, flores, aroma…), fechando: *"ninguém [...] dará testemunho de nós pelo que parecemos, [...] mas sim pela substância de nossa colaboração no progresso comum"*. |
 | Lc 6:44 — abrolhos | **CVV 121** "Espinheiros" | Não se vindima dos abrolhos ≠ "cruzemos os braços". O Mestre forneceu ferramentas; ataque-se o chão duro. |
 | 7:20 — pelos frutos | **CVV 122** "Frutos" | *"A realização mais difícil do homem, na Esfera carnal, é viver e morrer fiel ao supremo bem."* |
 | Lc 6:46 — "Senhor, Senhor" | **CVV 47** "A grande pergunta" | Não esperar a morte do corpo para ouvir o Cristo. O Mestre permanece vivo em seu Evangelho. |
-| 7:24 — casa sobre a rocha | **PNV 9** "Homens de fé" | *"Os homens de fé não são aqueles apenas palavrosos e entusiastas, mas portadores igualmente da atenção e da boa vontade."* Selo da prudência sobre a eloquência. |
+| 7:24 — casa sobre a rocha | **PNV 9** "Homens de fé" | *"Os homens de fé não são aqueles apenas palavrosos e entusiastas, mas [...] portadores igualmente da atenção e da boa vontade."* Selo da prudência sobre a eloquência. |
 
 ---
 
@@ -162,7 +162,7 @@ Seis cláusulas que condensam a leitura emanueliana do Sermão, em ordem do text
 
 > "Cristão sem espírito de sacrifício é lâmpada morta no santuário do Evangelho." (*Fonte Viva*, cap. 105 — Mt 5.14)
 
-> "Em verdade, sabemos tudo isto. (…) Em face, pois, de tantos conhecimentos e informações dos Planos mais altos, a beneficiarem nossos círculos felizes de trabalho espiritual, é justo ouçamos a interrogação do Divino Mestre: — Que fazeis mais que os outros?" (*Vinha de Luz*, cap. 60 — Mt 5.47)
+> "Efetivamente, sabemos tudo isto. (…) Em face, pois, de tantos conhecimentos e informações dos Planos mais altos, a beneficiarem nossos círculos felizes de trabalho espiritual, é justo ouçamos a interrogação do Divino Mestre: — Que fazeis mais que os outros?" (*Vinha de Luz*, cap. 60 — Mt 5.47)
 
 > "Pede a Ele te liberte do mal, mas que não te afaste dos lugares de luta, a fim de que aprendas, em companhia d'Ele, a cooperar na execução da Vontade Celeste, quando, como e onde for necessário." (*Vinha de Luz*, cap. 57 — Mt 6.13)
 
@@ -179,9 +179,9 @@ Seis cláusulas que condensam a leitura emanueliana do Sermão, em ordem do text
 | Palestra evangélica sobre uma perícope do Sermão | Cruzar [[wiki/sinteses/sermao-do-monte\|mapa Mt 5–7 → ESE]] (Kardec) com a linha correspondente na tabela acima (Emmanuel). O ESE dá o quadro doutrinário; a coletânea oferece o tom pastoral aplicado à perícope específica. |
 | Estudo das bem-aventuranças | PVE 69 (misericordiosos), PVE 70 e 79 (pacificadores), PNV 89 (perseguidos) complementam as oito páginas individuais já indexadas em [[wiki/conceitos/bem-aventurancas]]. |
 | Estudo do Pai-Nosso | FV 77 (Pai-Nosso linha-a-linha), FV 164 (Deus como Pai), VL 57 (livrai do mal), FV 135 (perdão), PVE 172 (prece em segredo) — leitura emanueliana paralela ao cap. XXVIII do ESE. |
-| Tema "amor aos inimigos" | Quatro capítulos a articular: VL 41, VL 60, PNV 120, PNV 137, PVE 16, PVE 111, PVE 178. PVE 178 fecha com a distinção pastoral *adversário × delinquente*. |
+| Tema "amor aos inimigos" | Sete capítulos a articular: VL 41, VL 60, PNV 120, PNV 137, PVE 16, PVE 111, PVE 178. PVE 178 fecha com a distinção pastoral *adversário × delinquente*. |
 | Tema "luz do mundo" | Sequência cronológica: CVV 76 → CVV 180 (fecho do livro) → VL 159 → FV 81 → FV 105 → PVE 13. Cinco capítulos sobre Mt 5.14–16 mostram o **aprofundamento da tese da luz como serviço** ao longo das cinco coletâneas. |
-| Tema "frutos / casa sobre a rocha" | FV 7 (litania dos "nem pela…"), CVV 121–122, PNV 9 (selo do Sermão). |
+| Tema frutos / casa sobre a rocha | FV 7 (litania dos "nem pela…"), CVV 121–122, PNV 9 (selo do Sermão). |
 
 ---
 
@@ -220,10 +220,10 @@ A função na hierarquia da wiki é nível 3 (consagrados) — leitura **complem
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Caminho, Verdade e Vida*. Rio de Janeiro: FEB, 1948. Caps. 47 (Lc 6.46), 76 (Mt 5.14), 80 (Lc 6.26), 106 (Lc 6.30), 121 (Lc 6.44), 122 (Mt 7.20), 180 (Mt 5.16). Edição: [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]].
+- XAVIER, Francisco Cândido (Emmanuel). *Caminho, Verdade e Vida*. Rio de Janeiro: FEB, 1949. Caps. 47 (Lc 6.46), 76 (Mt 5.14), 80 (Lc 6.26), 106 (Lc 6.30), 121 (Lc 6.44), 122 (Mt 7.20), 180 (Mt 5.16). Edição: [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]].
 - XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*. Rio de Janeiro: FEB, 1950. Caps. 9 (Mt 7.24), 72 (Lc 6.38), 80 (Mt 5.37), 89 (Lc 6.22), 120 (Mt 5.25), 137 (Lc 6.35), 156 (Mt 6.20). Edição: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]].
 - XAVIER, Francisco Cândido (Emmanuel). *Vinha de Luz*. Rio de Janeiro: FEB, 1952. Caps. 17 (Mt 5.2), 18 (Mt 6.33), 41 (Mt 5.44), 57 (Mt 6.13), 60 (Mt 5.47), 62 (Mt 5.39), 63 (Mt 5.39), 86 (Mt 6.31), 93 (Mt 7.6), 152 (Mt 6.34), 159 (Mt 5.16), 161 (Mt 5.20). Edição: [[raw/mediuns/chico-xavier/emmanuel/vinha-de-luz]].
 - XAVIER, Francisco Cândido (Emmanuel). *Fonte Viva*. Rio de Janeiro: FEB, 1956. Caps. 7 (Mt 7.16), 77 (Mt 6.9), 81 (Mt 5.15), 96 (Mt 5.46), 104 (Mt 5.1), 105 (Mt 5.14), 113 (Mt 7.3), 135 (Mt 6.14), 164 (Mt 6.9), 177 (Mt 6.20). Edição: [[raw/mediuns/chico-xavier/emmanuel/fonte-viva]].
-- XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*. Rio de Janeiro: FEB, 1964. Caps. 8 (Mt 6.25), 13 (Mt 5.16), 16 (Mt 5.44), 35 (Mt 7.3), 66 (Mt 7.12), 69 (Mt 5.7), 70 (Mt 5.9), 71 (Mt 6.22), 76 (Mt 7.2), 79 (Mt 5.9), 111 (Mt 5.25), 112 (Mt 5.20), 166 (Mt 7.9), 172 (Mt 6.6), 178 (Mt 5.25 ‖ Lc 16.2), 179 (Mt 7.2). Edição: [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]].
+- XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*. Uberaba: CEC, 1965. Caps. 8 (Mt 6.25), 13 (Mt 5.16), 16 (Mt 5.44), 35 (Mt 7.3), 66 (Mt 7.12), 69 (Mt 5.7), 70 (Mt 5.9), 71 (Mt 6.22), 76 (Mt 7.2), 79 (Mt 5.9), 111 (Mt 5.25), 112 (Mt 5.20), 166 (Mt 7.9), 172 (Mt 6.6), 178 (Mt 5.25 ‖ Lc 16.2), 179 (Mt 7.2). Edição: [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Caps. I, V, VII–XIII, XVI–XVIII, XXI, XXII, XXIV, XXV, XXVII, XXVIII (quadro doutrinário de leitura do Sermão).
 - *Novo Testamento*. S. Mateus, 5–7; S. Lucas, 6:20–49.

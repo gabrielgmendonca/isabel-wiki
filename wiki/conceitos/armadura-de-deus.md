@@ -38,13 +38,13 @@ A leitura literalista monta uma **demonologia** com hierarquia paralela à divin
 
 > "Assim, pois, os Espíritos não são senão as almas dos homens, despojadas do invólucro corpóreo." (LM 1ª parte cap. I, item 2)
 
-Os "principados, potestades, hostes espirituais da maldade" são, à luz de Kardec, **Espíritos imperfeitos hierarquizados na escala espírita** (LE q. 100–113) — terceira ordem (Espíritos impuros, levianos, pseudo-sábios, neutros, batedores e perturbadores). Imperfeitos, sim; condenados eternamente, não — todos podem progredir.
+Os principados, potestades, "hostes espirituais da maldade" são, à luz de Kardec, **Espíritos imperfeitos hierarquizados na escala espírita** (LE q. 100–113) — terceira ordem (Espíritos impuros, levianos, pseudo-sábios, neutros, batedores e perturbadores). Imperfeitos, sim; condenados eternamente, não — todos podem progredir.
 
 Ver [[wiki/conceitos/escala-espirita]] e [[wiki/conceitos/demonios]].
 
 ### 3. Combate moral pelas próprias armas
 
-> "A mediunidade permite se veja o inimigo face a face, ataque-o em campo aberto, e combatê-lo com suas próprias armas." (LM 2ª parte cap. XXIII, item 244)
+> "A mediunidade permite se veja o inimigo face a face, se assim nos podemos exprimir, e combatê-lo com suas próprias armas." (LM 2ª parte cap. XXIII, item 244)
 
 O "combate" de Kardec não é exorcismo ritual — é **elevação moral do obsidiado e doutrinação fraterna do obsessor**. Os "dardos inflamados do maligno" (Ef 6:16) são, em chave espírita, as **sugestões fluídicas dos Espíritos inferiores** que se aproveitam de pontos de menor vigilância (raiva sustentada, orgulho ferido, sensualidade desregrada) para perturbar o encarnado. O escudo da fé é a sintonia moral elevada que **dispersa essas sugestões antes que penetrem**.
 
@@ -56,10 +56,10 @@ O "combate" de Kardec não é exorcismo ritual — é **elevação moral do obsi
 |---|---|---|
 | **Cíngulo da verdade** (6:14a) | Sinceridade interior; coerência entre pensamento, palavra e ato | LE q. 875 (justiça); ESE cap. XVII (homem de bem) |
 | **Couraça da justiça** (6:14b) | Prática ativa do dever moral; "respeitar os direitos dos demais" | LE q. 875 (justiça); ESE cap. XV |
-| **Sandálias do evangelho da paz** (6:15) | Disposição itinerante do bem; "sintonia com a paz evangélica" | ESE cap. IX (afetos terrestres); ESE cap. X (bem-aventurança dos pacificadores) |
-| **Escudo da fé** (6:16) | [[wiki/conceitos/fe-raciocinada]] — fé que vê, dispersa as sugestões inferiores | ESE cap. XIX (fé viva); LE q. 622–625 |
-| **Capacete da salvação** (6:17a) | Esperança certa do progresso indefinido; convicção da imortalidade e da justiça divina | LE q. 1009–1016 (salvação universal); C&I 1ª parte cap. VII |
-| **Espada do Espírito — palavra de Deus** (6:17b) | Conhecimento doutrinário aplicado; ESE como ferramenta ativa | ESE Introdução; LE q. 622 (fé raciocinada) |
+| **Sandálias do evangelho da paz** (6:15) | Disposição itinerante do bem; sintonia com a paz evangélica | ESE cap. IX (bem-aventurança dos brandos e pacíficos) |
+| **Escudo da fé** (6:16) | [[wiki/conceitos/fe-raciocinada]] — fé que vê, dispersa as sugestões inferiores | ESE cap. XIX (fé viva) |
+| **Capacete da salvação** (6:17a) | Esperança certa do progresso indefinido; convicção da imortalidade e da justiça divina | LE q. 1006–1009 (salvação universal); C&I 1ª parte cap. VII |
+| **Espada do Espírito — palavra de Deus** (6:17b) | Conhecimento doutrinário aplicado; ESE como ferramenta ativa | ESE Introdução; LE q. 627 (a verdade tornada inteligível para todos) |
 
 ### Oração e vigilância como fechamento (Ef 6:18)
 
@@ -75,14 +75,14 @@ A imagem da armadura é **referência clássica** em estudos espíritas sobre pr
 
 1. **Auto-exame.** Cada peça funciona como tópico de exame de consciência: estou sendo verdadeiro? Pratico a justiça? Mantenho a paz evangélica? Cultivo fé raciocinada? Tenho esperança certa? Aplico a palavra (= conhecimento doutrinário)?
 2. **Roteiro de palestra.** Estudo sequencial das seis peças + prece e vigilância dá material para palestra de 30–40 minutos, com paralelos ao ESE cap. XVII e a LM 2ª parte cap. XXIII.
-3. **Prevenção de obsessão.** Reuniões mediúnicas que abrem com leitura de Ef 6:10–18 articulam a postura interior dos médiuns à doutrina de Kardec da elevação moral como armadura natural (LM 2ª parte cap. XXIII, item 244).
+3. **Prevenção de obsessão.** Reuniões mediúnicas que abrem com leitura de Ef 6:10–18 articulam a postura interior dos médiuns à doutrina de Kardec da elevação moral como armadura natural (LM 2ª parte cap. XXIII, item 252).
 
 ## Divergências
 
 A imagem em si não diverge — ela traduz em vocabulário militar a disciplina moral de Kardec. A divergência é com a **leitura literalista** que monta demonologia hierárquica autônoma:
 
-- Ler "principados, potestades, príncipes das trevas, hostes espirituais da maldade" (Ef 6:12) como hierarquia paralela do mal, presidida por Satanás-pessoal, é incompatível com C&I 1ª parte caps. IX–X (demônios = Espíritos imperfeitos progressivos) e com LE q. 100–113 (escala espírita). Ver [[wiki/conceitos/demonios]].
-- Ler a armadura como **rito ou amuleto** (recitar Ef 6 como fórmula protetora) contradiz LM 2ª parte cap. XXIII, item 244 — a única "arma" eficaz é o esforço moral; rito sem reforma íntima não protege ninguém.
+- Ler principados, potestades, "príncipes das trevas [...] hostes espirituais da maldade" (Ef 6:12) como hierarquia paralela do mal, presidida por Satanás-pessoal, é incompatível com C&I 1ª parte caps. IX–X (demônios = Espíritos imperfeitos progressivos) e com LE q. 100–113 (escala espírita). Ver [[wiki/conceitos/demonios]].
+- Ler a armadura como **rito ou amuleto** (recitar Ef 6 como fórmula protetora) contradiz LM 2ª parte cap. XXIII, itens 249 e 252 — a única "arma" eficaz é o esforço moral; rito sem reforma íntima não protege ninguém.
 
 ## Páginas relacionadas
 
@@ -102,7 +102,7 @@ A imagem em si não diverge — ela traduz em vocabulário militar a disciplina 
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Epístola aos Efésios, 6:10–18. Ver [[wiki/obras/epistola-aos-efesios]] e [[wiki/biblia/efesios/6]].
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 100–113 (escala espírita), 622–625 (fé), 873–892 (Lei de Justiça, Amor e Caridade), 909, 919 (vontade firme contra más inclinações).
-- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIII (obsessão; combate moral pelas próprias armas — item 244).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 100–113 (escala espírita), 622–625 (fé), 873–892 (Lei de Justiça, Amor e Caridade), 909, 911 (vontade firme contra más inclinações).
+- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIII (obsessão; combate moral pelas próprias armas — item 252).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Caps. IX, X, XV, XVII (sede perfeitos), XIX (fé viva), XXVII–XXVIII (prece).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, caps. IX–X (demônios = Espíritos imperfeitos).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IX–X (demônios = Espíritos imperfeitos).

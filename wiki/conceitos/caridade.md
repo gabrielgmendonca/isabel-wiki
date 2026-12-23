@@ -16,28 +16,28 @@ Virtude suprema que resume toda a lei moral: amor ao próximo em pensamentos, pa
 
 ### "Fora da caridade não há salvação"
 
-Máxima central do ESE, cap. XV: "Fora da caridade não há salvação" — entendida não como exclusivismo de seita, mas como lei universal. Cada um será julgado segundo as suas obras (ESE, cap. XV, item 10). Não importa a crença professada de lábios, mas a prática efetiva do bem.
+Máxima central do ESE, cap. XV: "Fora da caridade não há salvação" — entendida não como exclusivismo de seita, mas como lei universal. No juízo figurado por Jesus, decide a caridade praticada, não a crença (ESE, cap. XV, itens 1–3). Não importa a crença professada de lábios, mas a prática efetiva do bem.
 
 ### Caridade material e caridade moral
 
 Kardec distingue duas faces complementares da caridade:
 
-- **Caridade material** (beneficência): dar o pão, o abrigo, o socorro ao necessitado. Dar ao pobre é restituir-lhe o que lhe é devido (ESE, cap. XIII, item 6).
+- **Caridade material** (beneficência): dar o pão, o abrigo, o socorro ao necessitado. "O óbolo do pobre, do que dá privando-se do necessário, pesa mais na balança de Deus do que o ouro do rico que dá sem se privar de coisa alguma" (ESE, cap. XIII, item 6).
 - **Caridade moral**: a indulgência para com o próximo, o perdão das ofensas, a benevolência em todas as relações. "Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas" (LE, q. 886).
 
 ### A caridade segundo S. Paulo
 
-S. Paulo sintetiza a caridade em termos imortais: "A caridade é paciente, é benigna; a caridade não é invejosa, não é temerária, não se ensoberbece; tudo desculpa, tudo crê, tudo espera, tudo suporta" (1 Coríntios, 13:4–7). Kardec comenta que sem a caridade de nada valem a eloquência, a ciência ou mesmo a fé (ESE, cap. XV, item 4).
+S. Paulo sintetiza a caridade em termos imortais: "A caridade é paciente; é branda e benfazeja; a caridade não é invejosa; não é temerária, nem precipitada; não se enche de orgulho; [...] tudo suporta, tudo crê, tudo espera, tudo sofre" (1 Coríntios, 13:4–7, na versão do ESE, cap. XV, item 6). Kardec comenta que sem a caridade de nada valem a eloquência, a ciência ou mesmo a fé (ESE, cap. XV, itens 6–7).
 
 #### Nota filológica: "amor" ou "caridade"?
 
-A Bíblia ACF ([[wiki/biblia/1-corintios/13|1 Co 13]]) traduz a palavra grega *agape* como **"amor"** ("Ainda que eu falasse as línguas dos homens e dos anjos, e não tivesse **amor**..."). Kardec, seguindo a Vulgata latina (*caritas*) e a tradução francesa de Louis Segond (*charité*), cita a mesma passagem como **"caridade"**. É a mesma palavra grega — *agape* — distinta de *eros* (amor desejo) e *philia* (amizade). O leitor que consulta a ACF e o ESE lado a lado precisa fazer essa equivalência: **ACF "amor" = Kardec "caridade" = *agape***.
+A Bíblia ACF ([[wiki/biblia/1-corintios/13|1 Co 13]]) traduz a palavra grega *agape* como **"amor"** ("Ainda que eu falasse as línguas dos homens e dos anjos, e não tivesse **amor**..."). Kardec, na linha da Vulgata latina (*caritas*) e do francês *charité*, cita a mesma passagem como **"caridade"**. É a mesma palavra grega — *agape* — distinta de *eros* (amor desejo) e *philia* (amizade). O leitor que consulta a ACF e o ESE lado a lado precisa fazer essa equivalência: **ACF "amor" = Kardec "caridade" = *agape***.
 
 #### A hierarquia paulina: fé, esperança, amor
 
 > "Agora, pois, permanecem a fé, a esperança e o amor, estes três, mas o maior destes é o amor." ([[wiki/biblia/1-corintios/13|1 Co 13]]:13)
 
-A ordenação paulina coloca a caridade no topo — acima mesmo da fé. É a mesma hierarquia afirmada por Kardec em ESE cap. XV: a caridade é critério de salvação; a fé sem caridade "nada aproveita" (cf. ESE cap. XV, item 10). O v. 8 — "O amor nunca falha; mas havendo profecias, serão aniquiladas; havendo línguas, cessarão; havendo ciência, desaparecerá" — estabelece a **primazia da moral sobre os fenômenos**: dons mediúnicos passam; a caridade permanece.
+A ordenação paulina coloca a caridade no topo — acima mesmo da fé. É a mesma hierarquia afirmada por Kardec em ESE cap. XV: a caridade é critério de salvação; a fé sem caridade nada é (1 Co 13:2, transcrito em ESE, cap. XV, item 6). O v. 8 — "O amor nunca falha; mas havendo profecias, serão aniquiladas; havendo línguas, cessarão; havendo ciência, desaparecerá" — estabelece a **primazia da moral sobre os fenômenos**: dons mediúnicos passam; a caridade permanece.
 
 Ver [[wiki/obras/primeira-epistola-aos-corintios]] — cap. 13 para leitura integral.
 
@@ -47,7 +47,7 @@ Numa formulação compacta da mesma tese, Paulo escreve aos colossenses:
 
 > "E, sobre tudo isto, revesti-vos de amor, que é o **vínculo da perfeição**." ([[wiki/biblia/colossenses/3|Cl 3:14]])
 
-Após elencar virtudes ("entranhas de misericórdia, benignidade, humildade, mansidão, longanimidade", 3:12), Paulo coroa: o amor é o que **liga e completa** tudo. A imagem do "vínculo" (gr. *syndesmos*) é arquitetônica — sem ele, as virtudes ficam soltas; com ele, formam corpo. Eco direto de 1 Co 13:13 e base paulina paralela de ESE cap. XV. Ver [[wiki/obras/epistola-aos-colossenses]].
+Após elencar virtudes ("entranhas de misericórdia, de benignidade, humildade, mansidão, longanimidade", 3:12), Paulo coroa: o amor é o que **liga e completa** tudo. A imagem do "vínculo" (gr. *syndesmos*) é arquitetônica — sem ele, as virtudes ficam soltas; com ele, formam corpo. Eco direto de 1 Co 13:13 e base paulina paralela de ESE cap. XV. Ver [[wiki/obras/epistola-aos-colossenses]].
 
 ### O egoísmo como negação da caridade
 
@@ -59,7 +59,7 @@ A verdadeira caridade não se restringe à esmola; segundo Jesus, é "Benevolên
 
 ## Desdobramentos
 
-A caridade é o critério de julgamento perante as leis divinas. O LE ensina que a caridade, junto à justiça e ao amor, forma a lei moral fundamental (LE, q. 886). O amor ao próximo é "o verdadeiro roteiro" dado por Jesus (LE, q. 886, comentário).
+A caridade é o critério de julgamento perante as leis divinas. O LE ensina que a caridade, junto à justiça e ao amor, forma a lei moral fundamental (LE, q. 886). "Amar o próximo é fazer-lhe todo o bem que nos seja possível e que desejaríamos nos fosse feito" (LE, q. 886, comentário).
 
 ## Aplicação prática
 
@@ -71,15 +71,15 @@ A primeira comunidade cristã de Jerusalém, narrada em [[wiki/obras/atos-dos-ap
 
 > "E todos os que criam estavam juntos, e tinham tudo em comum. E vendiam suas propriedades e bens, e repartiam com todos, segundo cada um havia de mister." (At 2:44–45)
 
-> "E da multidão dos que criam era um o coração e a alma. E ninguém dizia ser sua própria coisa alguma que possuísse, mas todas as coisas lhes eram comuns. [...] Não havia, pois, entre eles necessitado algum; porque todos os que possuíam herdades ou casas, vendendo-as, traziam o preço do que fora vendido, e o depositavam aos pés dos apóstolos. E repartia-se por cada um, segundo a necessidade de cada um." (At 4:32–35)
+> "E era um o coração e a alma da multidão dos que criam, e ninguém dizia que coisa alguma do que possuía era sua própria, mas todas as coisas lhes eram comuns. [...] Não havia, pois, entre eles necessitado algum; porque todos os que possuíam herdades ou casas, vendendo-as, traziam o preço do que fora vendido, e o depositavam aos pés dos apóstolos. E repartia-se a cada um, segundo a necessidade que cada um tinha." (At 4:32–35)
 
 Três aspectos espíritas:
 
-1. **É caridade vivida, não programa político.** A partilha é **espontânea** — "nem se lhes podia dizer que o vendessem; depois de vendida, não estava em teu poder?" (Pedro a Ananias, At 5:4). A coação mataria a caridade (LE, q. 888 — "o mérito está em fazer o bem por amor de Deus"). ESE cap. XVI ("não se pode servir a Deus e a Mamon") é o eixo moral; a comunhão de bens é seu **fruto comunitário**, não imposição externa.
+1. **É caridade vivida, não programa político.** A partilha é **espontânea** — "Guardando-a não ficava para ti? E, vendida, não estava em teu poder?" (Pedro a Ananias, At 5:4). A coação mataria a caridade. ESE cap. XVI ("não se pode servir a Deus e a Mamon") é o eixo moral; a comunhão de bens é seu **fruto comunitário**, não imposição externa.
 
 2. **A moral prevalece sobre o bem material.** Ananias e Safira não morrem por terem retido parte do preço — morrem (na leitura espírita, por choque e remorso; ver [[wiki/divergencias/morte-de-ananias-e-safira]]) por **mentir** sobre a oferta. A falta é contra a sinceridade, não contra a propriedade. A caridade só é caridade se é **verdadeira**.
 
-3. **"Mais bem-aventurada coisa é dar do que receber" (At 20:35).** Logion de Jesus preservado apenas por Paulo em Atos; citado por Kardec (ESE, cap. XIII). Sintetiza a **psicologia da caridade**: o bem recai primeiro sobre o doador — desapego, crescimento moral, gozo espiritual — e só depois sobre o beneficiário material.
+3. **"Mais bem-aventurada coisa é dar do que receber" (At 20:35).** Logion de Jesus preservado apenas por Paulo em Atos; convergente com ESE, cap. XIII. Sintetiza a **psicologia da caridade**: o bem recai primeiro sobre o doador — desapego, crescimento moral, gozo espiritual — e só depois sobre o beneficiário material.
 
 ## Caridade prática em Tiago
 
@@ -93,7 +93,7 @@ A definição mínima de religião que Tiago oferece é **caridade prática + in
 
 ### A acepção de pessoas como ruptura da caridade (Tg 2:1–9)
 
-Tiago descreve cena cotidiana: na assembleia entra um rico de anel de ouro e um pobre de vestes sórdidas; tratá-los diferentemente é "fazer-se juízes de maus pensamentos" (2:4) e quebrar a "lei real" — *amarás a teu próximo como a ti mesmo* (2:8). A caridade de Tiago não admite hierarquia social: onde há acepção de pessoas, **a caridade já está corrompida**, ainda que não tenha sido nomeada como tal. Convergência com At 10:34, com [[wiki/conceitos/leis-morais/lei-de-igualdade]] (LE q. 803–824) e com a moral de Jesus.
+Tiago descreve cena cotidiana: na assembleia entra um rico de anel de ouro e um pobre de vestes sórdidas; tratá-los diferentemente é fazer-se "juízes de maus pensamentos" (2:4) e quebrar a "lei real" — *amarás a teu próximo como a ti mesmo* (2:8). A caridade de Tiago não admite hierarquia social: onde há acepção de pessoas, **a caridade já está corrompida**, ainda que não tenha sido nomeada como tal. Convergência com At 10:34, com [[wiki/conceitos/leis-morais/lei-de-igualdade]] (LE q. 803–824) e com a moral de Jesus.
 
 ### A fé sem obras é morta (Tg 2:14–17)
 
@@ -113,19 +113,19 @@ A [[wiki/obras/primeira-epistola-de-joao|Primeira Epístola de João]] formula a
 
 A fórmula joanina **não diz** que Deus tem amor ou que ama — diz que Deus **é** amor: a substância do agir divino. À luz de Kardec, é o reverso operacional da máxima "fora da caridade não há salvação" (ESE cap. XV): conhecer Deus se mede pela prática efetiva do amor ao próximo. Quem ama **conhece** Deus — não em sentido especulativo, mas em sentido **moral e existencial**. Convergência total com LE q. 13 (Deus como soberana bondade) e com a [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade|Lei de Justiça, Amor e Caridade]] (LE q. 873–892).
 
-Sobre o vocabulário: a ACF traduz como **"amor"** o mesmo *agape* grego que Kardec, seguindo a Vulgata e o francês Segond, cita como **"caridade"** (cf. nota filológica acima). Em 1 João, *agape* aparece ~50 vezes em 105 versículos — a carta é, no NT, **a mais densa em vocabulário do amor**.
+Sobre o vocabulário: a ACF traduz como **"amor"** o mesmo *agape* grego que Kardec, na linha da Vulgata, cita como **"caridade"** (cf. nota filológica acima). Em 1 João, *agape* aparece ~50 vezes em 105 versículos — a carta é, no NT, **a mais densa em vocabulário do amor**.
 
 ### "Quem ama a Deus, ame também a seu irmão" (1 Jo 4:19–21)
 
 > "Se alguém diz: Eu amo a Deus, e odeia a seu irmão, é mentiroso. Pois quem não ama a seu irmão, ao qual viu, como pode amar a Deus, a quem não viu? E dele temos este mandamento: que quem ama a Deus, ame também a seu irmão." (1 Jo 4:20–21)
 
-João radicaliza ao plano da **psicologia moral** o que Tiago formulou como "fé sem obras é morta" (Tg 2:17). O argumento é estrutural: o amor a Deus, por ser invisível, não pode ser **falsificado** isoladamente; o amor ao irmão é teste **verificável** — e, sem ele, a profissão de amor a Deus é mentira. Convergência direta com Mt 25:31–46 (o juízo das nações pela caridade efetiva ao "menor destes meus irmãos") e com a tese de Kardec de que a religiosidade autêntica se afere pela prática moral horizontal (ESE cap. XV; LE q. 886).
+João radicaliza ao plano da **psicologia moral** o que Tiago formulou como "fé sem obras é morta" (Tg 2:26). O argumento é estrutural: o amor a Deus, por ser invisível, não pode ser **falsificado** isoladamente; o amor ao irmão é teste **verificável** — e, sem ele, a profissão de amor a Deus é mentira. Convergência direta com Mt 25:31–46 (o juízo das nações pela caridade efetiva ao menor destes meus irmãos) e com a tese de Kardec de que a religiosidade autêntica se afere pela prática moral horizontal (ESE cap. XV; LE q. 886).
 
 ### Amar por obra, não por palavra (1 Jo 3:17–18)
 
 > "Quem, pois, tiver bens do mundo, e, vendo o seu irmão necessitado, lhe cerrar as suas entranhas, como estará nele o amor de Deus? Meus filhinhos, **não amemos de palavra, nem de língua, mas por obra e em verdade**." (1 Jo 3:17–18)
 
-Passagem **paralela direta** de Tg 2:14–17 ("se o irmão ou a irmã estiverem nus [...] e não lhes derdes as coisas necessárias para o corpo"). O amor sentimental que se dispensa do ato é descrito como **autoengano**. Kardec retoma exatamente em ESE cap. XIII, item 4: "a verdadeira caridade não consiste apenas no ato de dar esmola, mas na benevolência, na indulgência e no perdão" — e no item 7 detalha que o sentimento sem ato é insuficiente. Para o estudo espírita, é texto programático para o atendimento fraterno e o trabalho assistencial das casas espíritas.
+Passagem **paralela direta** de Tg 2:14–17 ("se o irmão ou a irmã estiverem nus [...] e não lhes derdes as coisas necessárias para o corpo"). O amor sentimental que se dispensa do ato é descrito como **autoengano**. Kardec registra a definição dos Espíritos em LE q. 886: "Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas". Para o estudo espírita, é texto programático para o atendimento fraterno e o trabalho assistencial das casas espíritas.
 
 Ver [[wiki/obras/primeira-epistola-de-joao]] para tratamento exegético completo da carta e [[wiki/divergencias/sangue-expiatorio-em-1-joao]] para a leitura de Kardec das passagens expiacionistas (1 Jo 1:7; 2:2; 4:10).
 
@@ -147,7 +147,7 @@ Um devoto sem recursos materiais, "escravo do lar que lhe absorvia o suor", reco
 
 > "Distribuamos o pão e a cobertura, acendamos luz para a ignorância e intensifiquemos a fraternidade aniquilando a discórdia, mas não nos esqueçamos do combate metódico e sereno contra o mal, em esforço diário, convictos de que, nessa batalha santificante, conquistaremos a divina coroa da caridade desconhecida." (*Jesus no Lar*, cap. 20)
 
-O conceito amplia ESE cap. XIII, item 4 (*"a verdadeira caridade não consiste apenas no ato de dar esmola"*): há uma caridade **invisível e cotidiana** — o combate ao mal nos próprios pensamentos, na recusa da maledicência, na desfeita silenciosa da calúnia — que é tão constitutiva da virtude quanto a beneficência material. Pastoralmente, é texto-base para reabilitar a noção de caridade entre trabalhadores espíritas de baixa renda: a falta de dinheiro **não isenta** do dever caritativo nem **dispensa** sua prática.
+O conceito amplia ESE cap. XI, item 14 (*"A verdadeira caridade não consiste apenas na esmola que dais"*): há uma caridade **invisível e cotidiana** — o combate ao mal nos próprios pensamentos, na recusa da maledicência, na desfeita silenciosa da calúnia — que é tão constitutiva da virtude quanto a beneficência material. Pastoralmente, é texto-base para reabilitar a noção de caridade entre trabalhadores espíritas de baixa renda: a falta de dinheiro **não isenta** do dever caritativo nem **dispensa** sua prática.
 
 ### Caridade direta supera a caridade por procuração (cap. 29)
 
@@ -155,7 +155,7 @@ Releitura da parábola do bom samaritano: vários transeuntes ricos e poderosos 
 
 > "A caridade, por substitutos, indiscutivelmente é honrosa e louvável, mas o bem que praticamos em sentido direto, dando de nós mesmos, é sempre o maior e o mais seguro de todos." (*Jesus no Lar*, cap. 29)
 
-A categoria *caridade direta* completa a noção de Kardec de caridade moral: não basta dar (material), nem basta sentir (moral); a caridade plena exige **presença corporal e tempo pessoal** — o doador entrega-se a si mesmo, não apenas a sua bolsa. Convergência com 1 Jo 3:18 (*"não amemos de palavra, nem de língua, mas por obra e em verdade"*) e com o critério paulino de 1 Co 13:3 (*"se eu repartisse todos os meus bens [...] e não tivesse amor, nada disso me aproveitaria"*).
+A categoria *caridade direta* completa a noção de Kardec de caridade moral: não basta dar (material), nem basta sentir (moral); a caridade plena exige **presença corporal e tempo pessoal** — o doador entrega-se a si mesmo, não apenas a sua bolsa. Convergência com 1 Jo 3:18 (*"não amemos de palavra, nem de língua, mas por obra e em verdade"*) e com o critério paulino de 1 Co 13:3 (*"ainda que distribuísse toda a minha fortuna para sustento dos pobres [...] e não tivesse amor, nada disso me aproveitaria"*).
 
 ## Na *Viagem Espírita em 1862*
 
@@ -185,6 +185,6 @@ Ver [[wiki/conceitos/verdadeiro-espirita]], [[wiki/obras/viagem-espirita-em-1862
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Caps. XI ("Amar o próximo como a si mesmo"), XIII ("Que a mão esquerda não saiba o que dá a direita"), XV ("Fora da caridade não há salvação").
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Caps. XI ("Amar o próximo como a si mesmo"), XIII ("Não saiba a vossa mão esquerda o que dê a vossa mão direita"), XV ("Fora da caridade não há salvação").
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 3, cap. XI (q. 886–892) — "Lei de justiça, de amor e de caridade".
 - XAVIER, Francisco Cândido (Neio Lúcio). *Jesus no Lar*, caps. 9, 20, 29. Rio de Janeiro: FEB, 1950. Edição: [[raw/mediuns/chico-xavier/neio-lucio/jesus-no-lar]].

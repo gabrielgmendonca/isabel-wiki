@@ -20,7 +20,7 @@ status: ativo
 - **Editora:** FEB
 - **Gênero:** história da humanidade sob a perspectiva espiritual
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.html)
 
 ## Estrutura
 
@@ -35,26 +35,29 @@ A obra contém Antelóquio, Introdução, 25 capítulos e Conclusão:
 | 3 | As Raças Adâmicas | Exílio de Espíritos de Capela; origem das raças adâmicas |
 | 4 | A Civilização Egípcia | Egípcios como os mais elevados entre os degredados |
 | 5 | A Índia | Civilização indiana, Vedas, castas |
-| 6 | A China | Civilização chinesa, Confúcio |
-| 7 | O Egito e a Grécia | Intercâmbio cultural, mistérios iniciáticos |
-| 8 | A Grécia | Filosofia grega, Sócrates, Platão |
-| 9 | Israel | Povo hebreu, Moisés, monoteísmo |
-| 10 | A Vinda de Jesus | Encarnação do Cristo na Palestina |
-| 11 | O Sublime Missionário | Vida e ensinamentos de Jesus |
-| 12 | As Lições do Calvário | Crucificação e significado espiritual |
-| 13 | Os Primeiros Cristãos | Igreja primitiva, Paulo de Tarso |
-| 14 | Constantino | Aliança Igreja-Estado, desvios doutrinários |
-| 15 | O Islamismo | Maomé, expansão islâmica |
-| 16 | A Idade Média | Trevas espirituais, feudalismo, Cruzadas |
-| 17 | A Igreja Medieval | Inquisição, poder temporal da Igreja |
-| 18 | O Renascimento | Renovação artística e científica |
-| 19 | As Novas Descobertas | Grandes navegações, imprensa |
-| 20 | A Companhia de Jesus | Jesuítas, missões na América |
-| 21 | Época de Transição | Reforma Protestante, guerras religiosas |
+| 6 | A Família Indo-Europeia | Civilização ariana; formação dos povos europeus |
+| 7 | O Povo de Israel | Povo de Israel, Moisés, monoteísmo; a incompreensão do Cristo |
+| 8 | A China Milenária | Civilização chinesa, Fo-Hi, Lao-Tsé e Confúcio; crítica ao Nirvana |
+| 9 | As Grandes Religiões do Passado | Unidade das tradições religiosas; a origem de todas no coração do Cristo |
+| 10 | A Grécia e a Missão de Sócrates | Atenas e Esparta, filosofia grega, Sócrates e seus discípulos |
+| 11 | Roma | Etruscos, fundação de Roma, família romana, a República e as conquistas |
+| 12 | A Vinda de Jesus | A manjedoura, o Cristo e os essênios, o cumprimento das profecias, a lição para o futuro |
+| 13 | O Império Romano e os seus Desvios | Abusos do poder, os Césares, os primeiros seguidores do Nazareno |
+| 14 | A Edificação Cristã | Propagação da nova crença, redação dos Evangelhos, o Apocalipse |
+| 15 | A Evolução do Cristianismo | Martírio e expansão do Cristianismo; primeiras formas de vida monástica |
+| 16 | A Igreja e a Invasão dos Bárbaros | Aliança Igreja-Estado, invasões bárbaras, queda de Roma |
+| 17 | A Idade Medieval | Império bizantino, Maomé e o Islamismo, Carlos Magno, feudalismo |
+| 18 | Os Abusos do Poder Religioso | Gregório VII, as "heresias", Francisco de Assis, a Inquisição |
+| 19 | As Cruzadas e o Fim da Idade Média | Cruzadas, fim da Idade Média, universidades |
+| 20 | A Renascença do Mundo | Descoberta da América, Renascença, Reforma, Companhia de Jesus |
+| 21 | Épocas de Transição | Guerras religiosas, Inglaterra e França, a Enciclopédia, independência americana |
 | 22 | A Revolução Francesa | Revolução, Napoleão, nascimento de Kardec |
-| 23 | O Século XIX | Independências, abolição, avanços científicos |
-| 24 | O Espiritismo e as Grandes Transições | Hydesville, codificação, papel social do Espiritismo |
+| 23 | O Século XIX | Independências na América, avanços da Ciência, Kardec e Hydesville, fim do poder temporal dos papas |
+| 24 | O Espiritismo e as Grandes Transições | Abolição da escravidão, socialismo, infalibilidade papal, papel do Espiritismo |
 | 25 | O Evangelho e o Futuro | Transição planetária, seleção espiritual, nova era |
+
+> [!note] Origem dos títulos
+> O texto em `raw/` traz os capítulos só numerados. Os títulos acima vêm do índice da 1ª edição (FEB, 1939).
 
 ## Resumo geral
 
@@ -72,11 +75,11 @@ Espíritos rebeldes de um mundo da Constelação do Cocheiro (Capela) foram degr
 
 Emmanuel percorre as grandes civilizações — Egito, Índia, China, Grécia, Roma, Idade Média, Renascimento, Reforma — interpretando cada período pela lente da ação espiritual. Destaca o Egito como a civilização moralmente mais elevada entre os degredados: seus iniciados conheciam a reencarnação, a comunicação com os mortos e a pluralidade dos mundos, preservando esses conhecimentos nos mistérios e nas pirâmides.
 
-### Jesus na Terra e o Cristianismo (caps. 10–14)
+### Jesus na Terra e o Cristianismo (caps. 12–16)
 
-A vinda de Jesus é o ápice da narrativa: o Sublime Missionário encarna na Palestina para trazer o Evangelho. Emmanuel narra a vida, ensinamentos, crucificação e os primeiros séculos do Cristianismo, denunciando a aliança Igreja-Estado a partir de Constantino como o início da deturpação da mensagem cristã.
+A vinda de Jesus é o ápice da narrativa: o Cristo encarna na Palestina para trazer o Evangelho. Emmanuel narra a vida, ensinamentos, crucificação e os primeiros séculos do Cristianismo, denunciando a aliança Igreja-Estado a partir de Constantino como o início da deturpação da mensagem cristã.
 
-### Reforma, Revolução e Kardec (caps. 21–23)
+### Reforma, Revolução e Kardec (caps. 20–23)
 
 A Reforma Protestante é vista como tentativa de retorno às fontes evangélicas. A Revolução Francesa, apesar dos excessos, traz conquistas de liberdade. Napoleão é descrito como missionário que falhou em sua missão por vaidade. Allan Kardec nasce em 1804 como "um dos mais lúcidos discípulos do Cristo", com a missão de inaugurar o Espiritismo — o Consolador prometido (João 14:16).
 
@@ -120,4 +123,4 @@ Emmanuel apresenta o Espiritismo como a força moral capaz de restaurar o Cristi
 ## Fontes
 
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939.
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.htm>
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Acl/AclPref.html>

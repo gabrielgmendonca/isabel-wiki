@@ -21,14 +21,14 @@ status: ativo
 
 Espírito **médium vidente e escritor intuitivo precursor**, com obra de doutrina parcial — reconhecido por Kardec como uma das grandes figuras cuja lembrança fica ligada à pré-história do Espiritismo, **apesar dos erros do seu sistema**. Tratado em duas peças sucessivas em **novembro de 1859** da *Revista Espírita*:
 
-1. **"Swedenborg"** — notícia biográfica (compilada pela Sra. P... e revisada por Kardec) e crítica doutrinária.
+1. **"Swedenborg"** — notícia biográfica (com dados de uma notícia enviada pela Sra. P...) e crítica doutrinária.
 2. **"Comunicação de Swedenborg prometida na sessão de 16 de setembro"** — evocação na qual o próprio Swedenborg retrata seus principais erros.
 
 A função doutrinária é tripla:
 
 1. **Diagnóstico mediúnico retroativo** — Kardec recusa as duas leituras polarizadas (santo taumaturgo / charlatão visionário) e enquadra Swedenborg na **categoria objetiva da mediunidade**: foi médium vidente e escritor intuitivo, faculdade natural, sem milagre nem fraude.
 2. **Lição metodológica sobre controle das comunicações** — Swedenborg cometeu o erro **modelar** de aceitar cegamente o Espírito que se identificou como "Deus, o Senhor, Criador e Redentor". O caso é citado para advertir os médiuns contra a fascinação por nomes elevados.
-3. **Reabertura por arrependimento** — o próprio Swedenborg, evocado, retrata seus principais erros doutrinários (penas eternas, três céus / três infernos, doutrina das correspondências). Modelo de Espírito que, depois de morto, **revisa publicamente seu próprio sistema** — caso paralelo ao de [[wiki/personalidades/voltaire]] no mesmo ano.
+3. **Reabertura por arrependimento** — o próprio Swedenborg, evocado, retrata seus principais erros doutrinários (penas eternas, o que dizia do mundo dos anjos, doutrina das correspondências). Modelo de Espírito que, depois de morto, **revisa publicamente seu próprio sistema** — caso paralelo ao de [[wiki/personalidades/voltaire]] no mesmo ano.
 
 ## Críticas de Kardec à doutrina swedenborguiana
 
@@ -60,7 +60,7 @@ O próprio Swedenborg evocado confirma o erro:
 > — Por que tomou ele o nome de Deus?  
 > — Para ser melhor obedecido."* (RE, nov/1859)
 
-A lição metodológica é decisiva para a codificação: **Espíritos que se anunciam com nomes muito elevados (Deus, Cristo, Maria) devem ser submetidos ao controle severo da razão, não acolhidos pela autoridade do nome**. Princípio que entrará no LM (1861), 2ª parte, cap. XXIV, item 267, regra 8.
+A lição metodológica é decisiva para a codificação: **Espíritos que se anunciam com nomes muito elevados (Deus, Cristo, Maria) devem ser submetidos ao controle severo da razão, não acolhidos pela autoridade do nome**. O LM (1861) desenvolve o mesmo cuidado: qualquer ofensa à lógica denuncia o Espírito, "seja qual for o nome com que se ostente" (LM, 2ª parte, cap. XXIV, item 267, 5º).
 
 ## Reconhecimento de Kardec
 

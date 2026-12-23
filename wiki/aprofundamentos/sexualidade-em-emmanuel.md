@@ -10,16 +10,16 @@ status: rascunho
 
 ## Contexto doutrinário
 
-A doutrina de Kardec fixa o quadro moral da sexualidade em três passagens-chave:
+A doutrina de Kardec fixa o quadro moral da sexualidade em quatro passagens-chave:
 
-- **LE q. 200–202** — Os Espíritos não têm sexo; este é atributo do organismo. Encarnam alternadamente como homens e mulheres ("isso pouco lhe importa") porque "cada sexo lhes proporciona provações e deveres especiais".
-- **LE q. 686–701** — A [[wiki/conceitos/leis-morais/lei-de-reproducao|Lei de Reprodução]] regula o instinto sexual: a reprodução é natural; o casamento é "progresso da humanidade"; a poligamia é "sensualidade", não afeição; o celibato vale pelo motivo (egoísmo desagrada, sacrifício pelo bem eleva).
-- **ESE cap. XVII, item 11** (Espírito Georges) — Equilíbrio entre asceta e materialista: "Amai a vossa alma, porém cuidai igualmente do vosso corpo, instrumento daquela. Desatender às necessidades que a própria Natureza indica é desatender a lei de Deus."
+- **LE q. 200–202** — Os Espíritos não têm sexo; este é atributo do organismo. Encarnam alternadamente como homens e mulheres ("isso pouco lhe importa") porque "cada sexo [...] lhes proporciona provações e deveres especiais".
+- **LE q. 686–701** — A [[wiki/conceitos/leis-morais/lei-de-reproducao|Lei de Reprodução]] regula o instinto sexual: a reprodução é natural; o casamento é "um progresso na marcha da humanidade"; a poligamia é "sensualidade", não afeição; o celibato vale pelo motivo (egoísmo desagrada, sacrifício pelo bem eleva).
+- **ESE cap. XVII, item 11** (Espírito Georges) — Equilíbrio entre asceta e materialista: Amai "a vossa alma, porém cuidai igualmente do vosso corpo, instrumento daquela. Desatender às necessidades que a própria Natureza indica é desatender a lei de Deus."
 - **ESE cap. XXII** — "Não separareis o que Deus juntou": indissolubilidade do casamento é lei humana, não natural; sem afeto, o vínculo é só convencional.
 
 Kardec **não desenvolve** uma doutrina aplicada da sexualidade contemporânea — namoro, divórcio civil, aborto, homossexualidade, controle de natalidade. O Pentateuco fixa princípios; a aplicação fina fica para o estudante e os complementares.
 
-**Emmanuel**, em *Vida e Sexo* ([[wiki/obras/vida-e-sexo|obra]], Uberaba, jun/1970), ocupa esse espaço com 25 capítulos breves dedicados ao ciclo afetivo–sexual humano. A obra se autodescreve como "reformulação" dos ensinos dos Mensageiros que orientaram Allan Kardec — cada capítulo abre com epígrafe do Pentateuco — e oferece, em vocabulário pastoral pós-1960, um regime moral síntese ancorado em quatro normas:
+**Emmanuel**, em *Vida e Sexo* ([[wiki/obras/vida-e-sexo|obra]], Uberaba, jun/1970), ocupa esse espaço com 26 capítulos breves dedicados ao ciclo afetivo–sexual humano. A obra se autodescreve como "reformulação" dos ensinos dos Mensageiros que orientaram Allan Kardec — cada capítulo abre com epígrafe do Pentateuco — e oferece, em vocabulário pastoral pós-1960, um regime moral síntese ancorado em quatro normas:
 
 1. Não proibição, mas **educação**.
 2. Não abstinência imposta, mas **emprego digno**.
@@ -51,13 +51,13 @@ A ruptura desleal é "saque afetivo" punível pela [[wiki/conceitos/leis-morais/
 
 ### 3. Família como educandário e laços cármicos (caps. 2, 4, 14, 18)
 
-A família é "filtro da família espiritual sediada além da existência física" (cap. 2). Reúne afetos e desafetos para os ajustes do destino — formulação que reescreve ESE cap. XIV, item 8 ("os que encarnam numa família, sobretudo como parentes próximos, são, as mais das vezes, Espíritos simpáticos, ligados por anteriores relações"), estendendo-a com a tese das antipatias-residual.
+A família é "filtro da família espiritual sediada além da existência física" (cap. 2). Reúne afetos e desafetos para os ajustes do destino — formulação que acompanha ESE cap. XIV, item 8 ("os que encarnam numa família, sobretudo como parentes próximos, são, as mais das vezes, Espíritos simpáticos, ligados por anteriores relações"), cujo texto também admite os parentes "completamente estranhos uns aos outros", separados por antipatias anteriores.
 
-O cap. 18 (Pais e filhos) fixa o princípio operativo: "Os filhos não pertencem aos pais; entretanto, de igual modo, os pais não pertencem aos filhos." A tutela é bilateral; ambas as partes são "originariamente, consciências livres, livres filhos de Deus" — eco direto de LE q. 622 e da Lei de Liberdade.
+O cap. 18 (Pais e filhos) fixa o princípio operativo: "Os filhos não pertencem aos pais; entretanto, de igual modo, os pais não pertencem aos filhos." A tutela é bilateral; ambas as partes são "originariamente, consciências livres, livres filhos de Deus" — eco da Lei de Liberdade (LE q. 825–872).
 
 ### 4. Namoro, casamento e união conjugal (caps. 3, 7, 11)
 
-O namoro é "encantamento" sustentado por afinidades pretéritas (cap. 3); o casamento é "regime de vivência pelo qual duas criaturas se confiam uma à outra, no campo da assistência mútua" (cap. 7) — formulação coerente com LE q. 695. Emmanuel insiste, com Kardec, que **não existem uniões ao acaso**: "não existem no mundo conjugações afetivas, sejam elas quais forem, sem raízes nos princípios cármicos".
+O namoro é "encantamento" sustentado por afinidades pretéritas (cap. 3); o casamento é "regime de vivência pelo qual duas criaturas se confiam uma à outra, no campo da assistência mútua" (cap. 7) — formulação coerente com LE q. 695. **Emmanuel insiste que não existem uniões ao acaso**: "não existem no mundo conjugações afetivas, sejam elas quais forem, sem raízes nos princípios cármicos".
 
 O cap. 11 narra a evolução natural do laço: da paixão ao "ouro vivo do amor puro", "habilitando o casal para mais altos destinos na Vida Superior". A sublimação não exige negação — exige amadurecimento.
 
@@ -69,7 +69,7 @@ O **divórcio** (cap. 8) é tratado em chave estritamente de Kardec — abre com
 
 A **união infeliz** (cap. 9) é apresentada como "educandário bendito": o cônjuge difícil é "criatura anteriormente dilapidada por nós, a ferir-nos justamente nos pontos em que a prejudicamos, no passado". A leitura cármica não anula o direito à proteção (cap. 8) — articula uma via de elevação possível para quem permanece.
 
-O **tédio no lar** (cap. 13) é diagnosticado como sintoma de "desregramentos poligâmicos" pretéritos, exigindo "salvadora dieta emotiva" — não evasão para novas ligações. Os **desajustes** (cap. 12) pedem "indulgência e perdão recíprocos" e o estudo da reencarnação como chave de leitura.
+O **tédio no lar** (cap. 13) é diagnosticado como sintoma de "desregramentos poligâmicos" pretéritos, exigindo "salvadora dieta emotiva" — não evasão para novas ligações. Os **desajustes** (cap. 12) pedem "indulgência e do perdão recíprocos" e o estudo da reencarnação como chave de leitura.
 
 ### 6. Aborto criminoso (cap. 17)
 
@@ -79,13 +79,13 @@ O cap. 17 ("Aborto") é severo, em linha com a posição de André Luiz em *Evol
 
 Aborto criminoso aparece como "um dos grandes fornecedores das moléstias de etiologia obscura e das obsessões catalogáveis na patologia da mente". A linguagem é de fuga ao dever, não de pecado intrínseco — a porta da regeneração permanece aberta.
 
-**Coerência com Kardec.** LE q. 358 (cap. VII da Parte 2) trata do início da união alma-corpo: o perispírito liga-se gradualmente desde a concepção. A interrupção voluntária é, nessa lógica, interferência num processo de reencarnação já iniciado. Emmanuel aprofunda a leitura sem inovar doutrinariamente.
+**Coerência com Kardec.** LE q. 344 fixa na concepção o início da união alma-corpo, por um laço fluídico que se aperta até o nascimento; a q. 358 chama crime a provocação do aborto. A interrupção voluntária é, nessa lógica, interferência num processo de reencarnação já iniciado. Emmanuel aprofunda a leitura sem inovar doutrinariamente.
 
 ### 7. Vinculações e desvinculações (caps. 10, 14, 15, 16)
 
 Caps. 14–16 formam um pequeno bloco sobre laços infanto-juvenis. Emmanuel oferece uma releitura reencarnacionista do que a psicologia da época nomeava como "complexos" — sem desautorizar a psicologia clínica, mas pedindo que ela se complemente pelo princípio da reencarnação.
 
-> "Geralmente, com muitas exceções, aliás, as filhas se voltam para os pais e os filhos se pronunciam por mais entranhado afeto para com as mães. Subsistirá, no entanto, qualquer estranheza nisso, quando não ignoramos que toda a estrutura psicológica, em que se nos erguem os destinos, foi manipulada com os ingredientes do sexo, através de milhares de reencarnações?" (cap. 14)
+> "Com frequência, mas não sempre, as filhas propendem mais acentuadamente para a ligação com os pais, enquanto que os filhos se pronunciam por mais entranhado afeto para com as mães. Subsistirá, no entanto, qualquer estranheza nisso, quando não ignoramos que toda a estrutura psicológica, em que se nos erguem os destinos, foi manipulada com os ingredientes do sexo, através de milhares de reencarnações?" (cap. 14)
 
 O cap. 15 (Desvinculações) descreve o lar como "pouso de desligamento" — espaço de liberação progressiva das paixões pretéritas. O cap. 16 (Aversões) admite que o quadro familiar pode comportar antipatias inatas, residuais de existências passadas, exigindo "amparo educativo" e, quando necessário, intervenção clínica.
 
@@ -93,7 +93,7 @@ O cap. 15 (Desvinculações) descreve o lar como "pouso de desligamento" — esp
 
 O cap. 21 é o mais notável da obra do ponto de vista pastoral. Em 1970 — duas décadas antes da despatologização da homossexualidade pela OMS (1990) —, Emmanuel formula uma posição de **dignidade integral**:
 
-> "A coletividade humana aprenderá, gradativamente, a compreender que os conceitos de normalidade e de anormalidade deixam a desejar quando se trate simplesmente de sinais morfológicos, para se erguerem como agentes mais elevados de definição da dignidade humana. (...) O mundo vê, na atualidade, em todos os países, extensas comunidades de irmãos em experiência dessa espécie, somando milhões de homens e mulheres, solicitando atenção e respeito, em pé de igualdade ao respeito e à atenção devidos às criaturas heterossexuais." (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21)
+> "A coletividade humana aprenderá, gradativamente, a compreender que os conceitos de normalidade e de anormalidade deixam a desejar quando se trate simplesmente de sinais morfológicos, para se erguerem como agentes mais elevados de definição da dignidade humana." — e, antes, "O mundo vê, na atualidade, em todos os países, extensas comunidades de irmãos em experiência dessa espécie, somando milhões de homens e mulheres, solicitando atenção e respeito, em pé de igualdade ao respeito e à atenção devidos às criaturas heterossexuais." (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21)
 
 A explicação doutrinária parte da **bissexualidade adquirida** ao longo de milênios em sexos alternados — coerente com LE q. 200–202:
 
@@ -118,7 +118,7 @@ O cap. 22 é estruturado em torno da sentença joanina: "aquele que estiver sem 
 
 Adultério e prostituição são apresentados como "instrumentos de prova e expiação, destinados naturalmente a desaparecer, na equação dos direitos do homem e da mulher" — formulação alinhada à Lei de Igualdade (LE q. 817–822) e ao "predomínio injusto e cruel" denunciado em LE q. 818.
 
-O **amor livre** (cap. 19) é recusado em chave doutrinária — não puritana —, ancorada na noção de que "as relações sexuais envolvem responsabilidade" e que "se os parceiros da união sexual possuem deveres a observar entre si, à face de preceitos humanos, voluntariamente aceitos, no plano das chamadas ligações extralegais acham-se igualmente submetidos aos princípios das Leis Divinas que regem a Natureza". A regra opera com ou sem chancela civil.
+O **amor livre** (cap. 19) é recusado em chave doutrinária — não puritana —, ancorada na noção de que as relações sexuais envolvem responsabilidade e que "se os parceiros da união sexual possuem deveres a observar entre si, à face de preceitos humanos, voluntariamente aceitos, no plano das chamadas ligações extralegais acham-se igualmente submetidos aos princípios das Leis Divinas que regem a Natureza". A regra opera com ou sem chancela civil.
 
 No *Pinga-Fogo* de dez/1971, o divórcio aparece como "medida humana, medida legítima" — sem pressa legislativa e com respeito à maioria católica —, e o amor livre recebe a fórmula de Emmanuel: "O amor, vindo de Deus, é livre. Mas no sexo, ele, o amor, é responsável" (Chico Xavier, *Pinga-Fogo II*, 2:32:26; 2:57:47). Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
 
@@ -145,7 +145,7 @@ A doutrina é coerente com Kardec em substância (LE q. 200–202, q. 686–701;
 
 ### Comparação rápida com André Luiz
 
-| Eixo | Emmanuel (*Vida e Sexo*, 1970) | André Luiz (*Evolução em Dois Mundos*, 1958) |
+| Eixo | Emmanuel (*Vida e Sexo*, 1970) | André Luiz (*Evolução em Dois Mundos*, 1959) |
 |---|---|---|
 | Linguagem | Pastoral, psicológica, jurídica | Anatômica, fisiopsicossomática |
 | Modelo do vínculo | "Circuito magnético" entre parceiros | Centro genésico do psicossoma |
@@ -160,8 +160,8 @@ Os dois autores são **complementares, não contraditórios**. Emmanuel oferece 
 
 **Comparações já desenvolvidas e futuras:**
 
-- **Joanna de Ângelis / Divaldo Franco** — sistematização psicológica e neurobiológica em diálogo com a Psicologia Profunda e Transpessoal, ancorada no Pentateuco. Posição mais explícita da tradição espírita brasileira sobre homossexualidade não-patológica (com caução da OMS), distinção amor × Eros, releitura reencarnacionista de Édipo/Eletra. Ver [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]].
-- **[[wiki/personalidades/hammed|Hammed]] / Francisco do Espírito Santo Neto** — *Renovando Atitudes*, *Tudo Vale a Pena*: sublimação como caminho prático.
+- **Joanna de Ângelis / Divaldo Franco** — sistematização psicológica e neurobiológica em diálogo com a Psicologia Profunda e Transpessoal, ancorada no Pentateuco. Posição explícita sobre homossexualidade não-patológica (com caução da OMS), distinção amor × Eros, releitura reencarnacionista de Édipo/Eletra. Ver [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]].
+- **[[wiki/personalidades/hammed|Hammed]] / Francisco do Espírito Santo Neto** — *Renovando Atitudes: sublimação como caminho prático.
 - **[[wiki/personalidades/leon-denis|Léon Denis]]** — *O Problema do Ser e do Destino*, cap. 13: tratamento mais filosófico, com viés conservador francês — diametralmente oposto a Emmanuel sobre homossexualidade. Ver [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
 
 **Pontos para a casa espírita** (compatíveis com o tom de Kardec e com a cláusula final de Emmanuel — "abstende-vos de censura e condenação"):

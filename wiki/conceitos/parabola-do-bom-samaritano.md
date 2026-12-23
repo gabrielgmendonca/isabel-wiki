@@ -14,21 +14,21 @@ Parábola contada por Jesus em resposta à pergunta "quem é o meu próximo?". E
 
 ## Texto da parábola
 
-> "Um homem, que descia de Jerusalém para Jericó, caiu nas mãos de ladrões, que o despojaram e, depois de o haverem maltratado, se foram, deixando-o meio morto. Um sacerdote, que por acaso descia pelo mesmo caminho, tendo-o visto, passou adiante. Um levita, achando-se no mesmo lugar, também o viu e passou adiante. Mas um samaritano, passando pelo mesmo caminho e vendo-o, teve compaixão dele, e, aproximando-se, lhe atou as feridas, deitando nelas azeite e vinho; pô-lo sobre a sua cavalgadura, levou-o a uma hospedaria e cuidou dele." (S. Lucas, 10:30–34)
+> "Descia um homem de Jerusalém para Jericó, e caiu nas mãos dos salteadores, os quais o despojaram, e espancando-o, se retiraram, deixando-o meio morto. E, ocasionalmente descia pelo mesmo caminho certo sacerdote; e, vendo-o, passou de largo. E de igual modo também um levita, chegando àquele lugar, e, vendo-o, passou de largo. Mas um samaritano, que ia de viagem, chegou ao pé dele e, vendo-o, moveu-se de íntima compaixão; E, aproximando-se, atou-lhe as feridas, deitando-lhes azeite e vinho; e, pondo-o sobre o seu animal, levou-o para uma estalagem, e cuidou dele." (S. Lucas, 10:30–34)
 
-Jesus pergunta então ao doutor da lei: "Qual destes três te parece ter sido o próximo daquele que caíra nas mãos dos ladrões?" A resposta é inevitável: "Aquele que usou de misericórdia com ele." E Jesus conclui: "Vai e faze o mesmo." (S. Lucas, 10:36–37)
+Jesus pergunta então ao doutor da lei: "Qual, pois, destes três te parece que foi o próximo daquele que caiu nas mãos dos salteadores?" A resposta é inevitável: "O que usou de misericórdia para com ele." E Jesus conclui: "Vai e faze o mesmo." (S. Lucas, 10:36–37)
 
 ## Ensino de Kardec
 
-Kardec destaca que esta parábola define o verdadeiro sentido da palavra "próximo" (ESE, cap. XV, itens 2–4):
+Kardec transcreve a parábola (ESE, cap. XV, item 2) e comenta que Jesus "coloca o samaritano, considerado herético, mas que pratica o amor do próximo, acima do ortodoxo que falta com a caridade" (ESE, cap. XV, item 3). O desdobramento a seguir é leitura do estudante:
 
 - O **sacerdote** e o **levita** representam os que professam a fé de boca, conhecem a lei, mas não a praticam. Passam ao largo do sofrimento alheio, talvez por preconceito, indiferença ou falso zelo religioso.
 
 - O **samaritano** — membro de um povo desprezado pelos judeus — é justamente quem socorre o ferido. Não pergunta quem é a vítima, de que crença ou nação; age movido pela compaixão pura.
 
-Kardec conclui que o próximo não é apenas o compatriota, o correligionário ou o amigo: **é todo ser humano**, sem exceção. A caridade verdadeira não faz distinção. Esse ensino se alinha à máxima espírita: "[[wiki/aprofundamentos/fora-da-caridade-nao-ha-salvacao|Fora da caridade não há salvação]]" (ESE, cap. XV, item 10).
+A lição da parábola é que o próximo não é apenas o compatriota, o correligionário ou o amigo: **é todo ser humano**, sem exceção. A caridade verdadeira não faz distinção. Esse ensino se alinha à máxima espírita: "[[wiki/aprofundamentos/fora-da-caridade-nao-ha-salvacao|Fora da caridade não há salvação]]" (ESE, cap. XV, item 10).
 
-O ensino também se conecta à lei de justiça, amor e caridade codificada por Kardec (LE, q. 886): "A caridade, segundo Jesus, não se restringe à esmola, mas abrange todas as relações entre os homens."
+O ensino também se conecta à lei de justiça, amor e caridade codificada por Kardec (LE, q. 886): "A caridade, segundo Jesus, não se restringe à esmola, abrange todas as relações em que nos achamos com os nossos semelhantes".
 
 ## Aplicação prática
 

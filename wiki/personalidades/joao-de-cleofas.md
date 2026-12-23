@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Emissário da igreja de Antioquia em Roma sob Nero, em 58 d.C. na cronologia do romance — personagem de *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1939). Apóstolo já encanecido, chegado à capital com mensagem profética do "santo patriarca de Antioquia" para os cristãos das catacumbas romanas. É preso no mesmo recinto subterrâneo em que [[wiki/personalidades/livia|Lívia]] participa da assembleia, e morre no Circo Máximo no dia seguinte, primeiro a entrar na arena.
+Emissário da igreja de Antioquia em Roma sob Nero, em 58 d.C. na cronologia do romance — personagem de *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1940). Apóstolo já encanecido, chegado à capital com mensagem profética do "santo patriarca de Antioquia" para os cristãos das catacumbas romanas. É preso no mesmo recinto subterrâneo em que [[wiki/personalidades/livia|Lívia]] participa da assembleia, e morre no Circo Máximo no dia seguinte, primeiro a entrar na arena.
 
 ## Papel
 
@@ -35,4 +35,4 @@ Na irrupção dos pretorianos, recusa a tentativa armada de defesa de dois joven
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

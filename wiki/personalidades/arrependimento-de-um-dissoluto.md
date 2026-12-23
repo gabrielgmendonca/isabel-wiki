@@ -31,4 +31,4 @@ Encontra-se no caminho do arrependimento. Livre da cadeia que o prendia ao corpo
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Arrependimento de um dissoluto". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Arrependimento de um dissoluto". Trad. Maria Leonor Loureiro. IPEAK.

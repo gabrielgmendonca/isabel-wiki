@@ -23,7 +23,7 @@ Tem o homem o poder de paralisar a marcha do progresso? "Não, mas tem, às veze
 
 > "Há o progresso regular e lento, que resulta da força das coisas. Quando, porém, um povo não progride tão depressa quanto deveria, Deus o sujeita, de tempos a tempos, a um abalo físico ou moral que o transforma." (LE, q. 783)
 
-As revoluções morais e sociais "se infiltram nas ideias pouco a pouco; dormitam durante séculos; depois, irrompem subitamente e produzem o desmoronamento do carunchoso edifício do passado" — são "a procela, a tempestade que saneiam a atmosfera" (LE, q. 783, comentário). E mesmo quando "o mal chega ao excesso", isso é necessário "para tornar compreensível a necessidade do bem e das reformas" (LE, q. 784).
+As revoluções morais e sociais "se infiltram nas ideias pouco a pouco; dormitam durante séculos; depois, irrompem subitamente e produzem o desmoronamento do carunchoso edifício do passado" — são "a procela, a tempestade que saneiam a atmosfera" (LE, q. 783, comentário). E mesmo quando o mal chega ao excesso, isso é necessário "para tornar compreensível a necessidade do bem e das reformas" (LE, q. 784).
 
 ## Marcha do progresso
 
@@ -39,21 +39,21 @@ O progresso intelectual gera progresso moral tornando compreensíveis o bem e o 
 
 ## Raças rebeldes ao progresso
 
-"Chegarão, como todas as demais, à perfeição, passando por outras existências. Deus a ninguém deserda" (LE, q. 787). E os povos que parecem decair são, na verdade, novos Espíritos ocupando o lugar deixado pelos que progrediram: "os Espíritos que, encarnados, constituem o povo degenerado não são os que o constituíam ao tempo do seu esplendor. Os de então, tendo-se adiantado, passaram para habitações mais perfeitas" (LE, q. 786). Vivem os povos cujas leis "se harmonizam com as leis eternas do Criador" — morrem aqueles cuja grandeza assenta apenas "na força e na extensão territorial" (LE, q. 788).
+"Chegarão, como todas as demais, à perfeição, passando por outras existências. Deus a ninguém deserda" (LE, q. 787). E os povos que parecem decair são, na verdade, novos Espíritos ocupando o lugar deixado pelos que progrediram: "os Espíritos que, encarnados, constituem o povo degenerado não são os que o constituíam ao tempo do seu esplendor. Os de então, tendo-se adiantado, passaram para habitações mais perfeitas" (LE, q. 786). Vivem os povos cujas leis se harmonizam com as leis eternas do Criador — morrem aqueles cuja grandeza assenta apenas "na força e na extensão territorial" (LE, q. 788).
 
 ## Civilização verdadeira
 
-> "Reconhecê-la-eis pelo desenvolvimento moral." (LE, q. 793)
+> "Reconhecê-lo-eis pelo desenvolvimento moral." (LE, q. 793)
 
-Grandes descobertas e invenções, conforto material — nada disso basta para justificar o título de civilizado, "enquanto não houverdes banido os vícios que [a sociedade] desonram, e quando viverdes como irmãos, praticando a caridade cristã" (LE, q. 793). Até lá, "sois apenas povos esclarecidos, que percorreram a primeira fase da civilização".
+Grandes descobertas e invenções, conforto material — nada disso basta para justificar o título de civilizado, "quando de vossa sociedade houverdes banido os vícios que a desonram, e quando viverdes como irmãos, praticando a caridade cristã" (LE, q. 793). Até lá, sois "apenas povos esclarecidos, que percorreram a primeira fase da civilização".
 
-A civilização legítima, segundo o comentário de Kardec, é aquela em que: há menos egoísmo, cobiça e orgulho; os hábitos são mais intelectuais e morais que materiais; a inteligência se desenvolve livremente; predominam bondade, boa-fé, benevolência e generosidade; preconceitos de casta e nascimento se dissolvem; as leis tratam igualmente o último e o primeiro; a justiça é imparcial; o fraco encontra amparo contra o forte; a vida, as crenças e as opiniões são respeitadas; e "todo homem de boa vontade está certo de não lhe faltar o necessário" (LE, q. 793, comentário).
+A civilização legítima, segundo o comentário de Kardec, é aquela em que: há menos egoísmo, cobiça e orgulho; os hábitos são mais intelectuais e morais que materiais; a inteligência se desenvolve livremente; predominam bondade, boa-fé, benevolência e generosidade; preconceitos de casta e nascimento se dissolvem; as leis tratam igualmente o último e o primeiro; a justiça é imparcial; o fraco encontra amparo contra o forte; a vida, as crenças e as opiniões são respeitadas; e "todo homem de boa vontade esteja certo de lhe não faltar o necessário" (LE, q. 793, comentário).
 
 ## Espiritismo no progresso
 
-O Espiritismo "tornar-se-á crença geral e marcará nova era na história da humanidade, porque está na natureza e chegou o tempo em que ocupará lugar entre os conhecimentos humanos" (LE, q. 798). Sua contribuição opera em três frentes: **destruindo o materialismo** ("uma das chagas da sociedade"), **dissipando a dúvida sobre a vida futura** ("o homem perceberá melhor que, por meio do presente, lhe é dado preparar o seu futuro") e **abolindo os preconceitos de seitas, castas e cores**, ensinando "a grande solidariedade que os há de unir como irmãos" (LE, q. 799).
+O Espiritismo "se tornará crença geral e marcará nova era na história da humanidade, porque está na natureza e chegou o tempo em que ocupará lugar entre os conhecimentos humanos" (LE, q. 798). Sua contribuição opera em três frentes: **destruindo o materialismo** ("uma das chagas da sociedade"), **dissipando a dúvida sobre a vida futura** ("o homem perceberá melhor que, por meio do presente, lhe é dado preparar o seu futuro") e **abolindo os preconceitos de seitas, castas e cores**, ensinando "a grande solidariedade que os há de unir como irmãos" (LE, q. 799).
 
-A marcha será mais rápida que a do Cristianismo "porque o próprio Cristianismo é quem lhe abre o caminho e serve de apoio. O Cristianismo tinha que destruir; o Espiritismo só tem que edificar" (LE, q. 798, comentário). Quanto à pretensão de prodígios espetaculares, Deus "deixa ao homem o mérito de se convencer pela razão" — afinal, nem Cristo, com seus milagres, convenceu os contemporâneos (LE, q. 802).
+A marcha será mais rápida que a do Cristianismo "porque o próprio Cristianismo é quem lhe abre o caminho e serve de apoio. O Cristianismo tinha que destruir; o Espiritismo só tem que edificar" (LE, q. 798, comentário). Quanto à pretensão de prodígios espetaculares, Deus deixa ao homem o mérito de se convencer pela razão — afinal, nem Cristo, com seus milagres, convenceu os contemporâneos (LE, q. 802).
 
 ## Por que nem tudo foi ensinado em todos os tempos
 
@@ -71,15 +71,15 @@ A formulação neotestamentária mais compacta do progresso como **caminhada mor
 
 Três pontos para o estudo espírita:
 
-1. **Recusa explícita da perfeição já alcançada (3:12).** Paulo, no fim da vida e em vésperas de execução, declara expressamente: "não que já a tenha alcançado, ou que seja perfeito". Coerente com LE q. 115 — todos os Espíritos chegam à perfeição **passando por outras existências**; a perfeição é meta, não estado adquirido.
-2. **A imagem da corrida** (gr. *diōkō* — "perseguir", "correr atrás"). A vida moral é **movimento dirigido**, não estado contemplativo. Eco de 1 Co 9:24–27 (corrida no estádio) e de 2 Tm 4:7 ("combati o bom combate, acabei a carreira"). Paralelo direto com ESE cap. XVII (esforço cotidiano do homem de bem) e LE q. 919 (vontade firme).
+1. **Recusa explícita da perfeição já alcançada (3:12).** Paulo, escrevendo da prisão, declara expressamente: "não que já a tenha alcançado, ou que seja perfeito". Coerente com LE q. 115 — todos os Espíritos chegam à perfeição **passando por outras existências**; a perfeição é meta, não estado adquirido.
+2. **A imagem da corrida** (gr. *diōkō* — "perseguir", "correr atrás"). A vida moral é **movimento dirigido**, não estado contemplativo. Eco de 1 Co 9:24–27 (corrida no estádio) e de 2 Tm 4:7 ("combati o bom combate, acabei a carreira"). Paralelo direto com ESE cap. XVII (esforço cotidiano do homem de bem) e LE q. 911 (vontade firme).
 3. **"Esquecendo-me das coisas que atrás ficam"** (3:13) — não é amnésia, é **liberação do peso** dos erros, méritos ou conquistas passados, que poderiam paralisar a marcha. Coerente com a doutrina espírita de que o passado **conta** (lei de causa e efeito; provas escolhidas — LE q. 258), mas não **define** — o livre-arbítrio do encarnado, a cada hora, reabre o caminho à frente.
 
 A passagem é útil em palestra para articular **lei do progresso** com **vida cotidiana do estudante**: não há "estado espiritual chegado"; o progresso é diário, sempre adiante, sempre em movimento.
 
 ## Aplicação prática
 
-A Lei do Progresso fundamenta uma postura de **paciência ativa** diante da história: o avanço é certo, mas lento; podem-se embaraçá-lo, jamais paralisá-lo. Daí o repúdio ao saudosismo do "estado de natureza" e o cuidado em distinguir conforto material de civilização real — "não tereis verdadeiramente o direito de dizer-vos civilizados senão quando viverdes como irmãos, praticando a caridade cristã" (LE, q. 793). Para o estudante espírita, a lei aponta o estudo da doutrina como ferramenta consciente de aceleração: cada Espírito que se esclarece e se reforma encurta o caminho do conjunto.
+A Lei do Progresso fundamenta uma postura de **paciência ativa** diante da história: o avanço é certo, mas lento; pode-se embaraçá-lo, jamais paralisá-lo. Daí o repúdio ao saudosismo do "estado de natureza" e o cuidado em distinguir conforto material de civilização real — "não tereis verdadeiramente o direito de dizer-vos civilizados, senão quando de vossa sociedade houverdes banido os vícios que a desonram, e quando viverdes como irmãos, praticando a caridade cristã" (LE, q. 793). Para o estudante espírita, a lei aponta o estudo da doutrina como ferramenta consciente de aceleração: cada Espírito que se esclarece e se reforma encurta o caminho do conjunto.
 
 ## Páginas relacionadas
 

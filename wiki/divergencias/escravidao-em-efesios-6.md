@@ -30,10 +30,10 @@ A doutrina espírita rejeita a escravidão como instituição em duas frentes �
 ### 1. Igualdade ontológica e jurídica
 
 > "**803.** Perante Deus, são iguais todos os homens?
-> — Sim, todos tendem para o mesmo fim e Deus fez suas leis para todos. Repetis muitas vezes: O sol luz para todos, e dizeis com isso uma verdade maior e mais geral do que pensais."
+> — Sim, todos tendem para o mesmo fim e Deus fez suas leis para todos. Dizeis frequentemente: 'O Sol luz para todos' e enunciais assim uma verdade maior e mais geral do que pensais."
 
-> "**806.** É lei da Natureza a desigualdade das condições sociais?
-> — Não; é obra do humano, não obra de Deus."
+> "**806.** É lei da natureza a desigualdade das condições sociais?
+> — Não; é obra do homem e não de Deus."
 
 A "desigualdade das condições" é assinatura humana, não divina. Cessará quando "o egoísmo e o orgulho deixarem de predominar"; restará apenas a desigualdade do merecimento (LE q. 806, letra a).
 
@@ -44,20 +44,13 @@ A "desigualdade das condições" é assinatura humana, não divina. Cessará qua
 
 A análise — formulada para a subordinação feminina — articula o **diagnóstico geral** de Kardec de toda subordinação social: "abuso da força sobre a fraqueza" entre "homens moralmente pouco adiantados". Diagnóstico que se aplica imediatamente à escravidão.
 
-### 3. Lei de Liberdade — escravidão como retrocesso
+### 3. Lei de Liberdade — escravidão como abuso da força
 
-A Parte 3, Cap. X do LE (q. 825–872) trata explicitamente da **liberdade**, e a escravidão aparece como forma específica de retrocesso:
-
-> "**829.** Como podem os homens, em estado primitivo, perceber a igualdade entre eles, quando sua força bruta é o que os domina?
-> — Os homens primitivos estão em começo de progresso. Não sabem ainda que o vínculo entre o poderoso e o fraco é o de uma proteção mútua. **Quando o homem se mostra superior, ele deve, então, mostrar essa superioridade no seu modo de tratar aos seus inferiores. A escravidão é a violação contínua da lei natural.**" (paráfrase do contexto da Lei de Igualdade/Liberdade)
-
-E mais explicitamente:
+A Parte 3, Cap. X do LE (q. 825–872) trata explicitamente da **liberdade**, e a escravidão aparece como abuso da força:
 
 > "**829.** Haverá homens que estejam, por natureza, destinados a ser propriedade de outros homens? — É contrária à lei de Deus toda sujeição absoluta de um homem a outro homem. A escravidão é um abuso da força. Desaparece com o progresso, como gradativamente desaparecerão todos os abusos." (LE, q. 829)
 
 > "**830.** Quando a escravidão faz parte dos costumes de um povo, são censuráveis os que dela aproveitam, embora só o façam conformando-se com um uso que lhes parece natural? — O mal é sempre o mal e não há sofisma que faça se torne boa uma ação má. [...] Aquele que tira proveito da lei da escravidão é sempre culpado de violação da lei da natureza." (LE, q. 830)
-
-(As citações exatas das q. 825–829 expressam o mesmo conteúdo: nenhum homem pode possuir outro como propriedade; toda subordinação por força é violação da Lei Natural.)
 
 ### 4. ESE: a moral evangélica radicalmente igualitária
 
@@ -75,8 +68,8 @@ A história cristã do tratamento da escravidão é longa e heterogênea:
 
 - **Patrística (séc. II–V):** João Crisóstomo, Agostinho, Gregório de Nissa moderam o tratamento — Gregório de Nissa, em homilia sobre Eclesiastes, chega a denunciar a posse de outro homem como impossível em si (única voz patrística verdadeiramente abolicionista). A maioria, porém, lê Ef 6:5–9 e textos paralelos como **fundamento bíblico da legitimidade da escravidão**, admitindo no máximo o tratamento humanitário.
 - **Medieval e moderno:** A teologia escolástica naturaliza a escravidão como instituição civilmente legítima, com Tomás de Aquino tratando-a como estado decaído (não original) mas tolerado pela razão prática. A Igreja Católica, instituições protestantes e ortodoxas em larga medida sustentaram a escravidão como permitida pela Escritura, com Ef 6:5–9 e 1 Tm 6:1–2 como passagens-chave.
-- **Tráfico atlântico (séc. XVI–XIX):** A bula Romanus Pontifex (1455) e a Inter caetera (1493) autorizam a escravização de "infiéis"; Bartolomé de Las Casas, em defesa dos indígenas, propõe inicialmente a importação de africanos. A leitura tradicional de Ef 6:5–9 e do "Cam amaldiçoado" (Gn 9:25, lido racialmente) compõe a moldura teológica do tráfico.
-- **Abolicionismo cristão (séc. XVIII–XIX):** Quakers (séc. XVIII) e abolicionistas evangélicos (William Wilberforce, John Newton) recusam a leitura literalista de Ef 6 e mobilizam **Gl 3:28** ("não há servo nem livre [...] todos sois um em Cristo Jesus") e a **regra de ouro** (Mt 7:12) como princípios anteriores e superiores. A polêmica intra-protestante nos EUA antes da Guerra Civil teve em Ef 6 um dos principais textos da defesa pró-escravista.
+- **Tráfico atlântico (séc. XV–XIX):** A bula Romanus Pontifex (1455) autoriza a escravização de "infiéis" e a Inter caetera (1493) legitima a conquista das terras; Bartolomé de Las Casas, em defesa dos indígenas, propõe inicialmente a importação de africanos. A leitura tradicional de Ef 6:5–9 e da "maldição de Cam" (Gn 9:25, onde o amaldiçoado é Canaã, filho de Cam; lido racialmente) compõe a moldura teológica do tráfico.
+- **Abolicionismo cristão (séc. XVIII–XIX):** Quakers (séc. XVIII) e abolicionistas evangélicos (William Wilberforce, John Newton) recusam a leitura literalista de Ef 6 e mobilizam **Gl 3:28** ("não há servo nem livre [...] vós sois um em Cristo Jesus") e a **regra de ouro** (Mt 7:12) como princípios anteriores e superiores. A polêmica intra-protestante nos EUA antes da Guerra Civil teve em Ef 6 um dos principais textos da defesa pró-escravista.
 - **Hoje:** Nenhuma corrente cristã sustenta abertamente a legitimidade da escravidão. O texto de Ef 6:5–9 é **historicizado** — lido como adaptação pastoral a estrutura social que a Igreja primitiva, minoritária e perseguida, não tinha como abolir do alto. Mas a passagem permanece exigindo leitura crítica explícita.
 
 ## Análise
@@ -99,11 +92,11 @@ Aqui a regra de ouro da [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de a
 
 | Paulo (Ef 6:5–9 lido literalmente) | Kardec |
 |---|---|
-| Servos obedecem aos senhores "com temor e tremor" | Tudo o que tende a constituir senhores e escravos é repugnante à lei moral (LE, q. 829–830) |
-| Estrutura escrava aceita; dignidade espiritual paralela | Igualdade ontológica que **exige** igualdade jurídica (LE q. 822, comentário) |
-| "Sem acepção de pessoas" diante de Deus | "Sem acepção de pessoas" também na lei humana (LE q. 822) |
-| Ordem social como dado | Ordem social desigual = "obra do homem" e abuso da força (LE q. 806, q. 818) |
-| Implícito: a ordem permanece | "A escravidão é uma chaga da humanidade" (espírito da Lei de Liberdade) |
+| Servos obedecem aos senhores "com temor e tremor" | "É contrária à lei de Deus toda sujeição absoluta de um homem a outro homem" (LE, q. 829) |
+| Estrutura escrava aceita; dignidade espiritual paralela | Igualdade ontológica que **exige** igualdade jurídica (LE q. 829–830) |
+| "Sem acepção de pessoas" diante de Deus | "Sem acepção de pessoas" também na lei humana (LE q. 822, 830) |
+| Ordem social como dado | Ordem social desigual = "obra do homem" e abuso da força (LE q. 806, q. 829) |
+| Implícito: a ordem permanece | A escravidão é uma chaga da humanidade (espírito da Lei de Liberdade) |
 
 ### Relação com outras divergências
 
@@ -115,7 +108,7 @@ Aqui a regra de ouro da [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de a
 **Aberta.** A divergência é real e estrutural na leitura literalista. Sustentar Ef 6:5–9 como prescrição perene é incompatível com a Lei de Igualdade (LE q. 803–824) e com a Lei de Liberdade (LE q. 825–872). Mitigações reais:
 
 - **Contexto histórico** de minoria perseguida sem capacidade política de abolição.
-- **Coerência intra-paulina** com Gl 3:28 ("não há servo nem livre [...] todos sois um em Cristo Jesus") e com a intercessão por Onésimo na [[wiki/obras/epistola-a-filemom|Epístola a Filêmon]] — o **pólo mais atenuado** da posição paulina sobre a escravidão, em que a divergência com Kardec é só de *alcance* (transfigura a relação por dentro sem reclamar a abolição jurídica), não de princípio.
+- **Coerência intra-paulina** com Gl 3:28 ("não há servo nem livre [...] vós sois um em Cristo Jesus") e com a intercessão por Onésimo na [[wiki/obras/epistola-a-filemom|Epístola a Filêmon]] — o **pólo mais atenuado** da posição paulina sobre a escravidão, em que a divergência com Kardec é só de *alcance* (transfigura a relação por dentro sem reclamar a abolição jurídica), não de princípio.
 - **Critério da hierarquia de autoridade**: o Pentateuco de Kardec prevalece sobre o nível 3 quando há conflito doutrinário.
 
 Nenhuma mitigação dissolve o fato de que o literalismo do texto serviu, por séculos, como **fundamento bíblico da legitimação cristã da escravidão** — incluindo o tráfico atlântico. A divergência permanece viva como exigência de leitura crítica explícita, não interpretação suavizadora.
@@ -136,5 +129,5 @@ Nenhuma mitigação dissolve o fato de que o literalismo do texto serviu, por s�
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Epístola aos Efésios, 6:5–9; Epístola aos Colossenses, 3:22–4:1; Primeira Epístola aos Coríntios, 7:21–22; Primeira Epístola a Timóteo, 6:1–2; Epístola a Filêmon; Epístola aos Gálatas, 3:28.
-- KARDEC, Allan. *O Livro dos Espíritos*. Q. 803–824 (Lei de Igualdade); q. 825–872 (Lei de Liberdade), esp. q. 822 (regra de ouro), q. 829 (escravidão como crime). Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Caps. XI ("Amar o próximo"), XII (regra de ouro), XV ("Fora da caridade não há salvação"). Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Livro dos Espíritos*. Q. 803–824 (Lei de Igualdade); q. 825–872 (Lei de Liberdade), esp. q. 822 (regra de ouro), q. 829 (escravidão como abuso da força). Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Caps. XI ("Amar o próximo"; regra de ouro), XII ("Amai os vossos inimigos"), XV ("Fora da caridade não há salvação"). Trad. Guillon Ribeiro. FEB.

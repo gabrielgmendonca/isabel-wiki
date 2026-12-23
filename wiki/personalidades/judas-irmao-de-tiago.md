@@ -33,7 +33,7 @@ A tradição patrística atribui-lhe a curta **Epístola de Judas** (25 versícu
 
 ### Como o Espiritismo o lê
 
-Judas não é citado por Kardec e tem **baixa tração doutrinária**. O interesse espírita da sua carta é (a) o eixo positivo final — *"apiedai-vos de alguns, usando de discernimento"* (Jd 1:22), compaixão temperada por discernimento, exatamente o tom de ESE cap. X e da pedagogia mediúnica (LM caps. XXIII–XXIV); e (b) o uso da carta como **caso-laboratório** de leitura kardecista de linguagem mítico-punitiva (anjos em prisões eternas, fogo eterno, diabo pessoal) — tensões estruturais já tratadas em [[wiki/divergencias/anjos-rebeldes-em-2-pedro-2]], [[wiki/divergencias/penas-eternas-em-apocalipse]] e [[wiki/divergencias/diabo-ontologico-em-apocalipse]]. Ver [[wiki/sinteses/hierarquia-de-autoridade]] — escritos apostólicos como nível 3, citados seletivamente à luz do Pentateuco.
+Em Kardec, Judas aparece só de nome, na transcrição de Mt 13:55 (Gênese, cap. XVII, item 1), e tem **baixa tração doutrinária**. O interesse espírita da sua carta é (a) o eixo positivo final — *"apiedai-vos de alguns, usando de discernimento"* (Jd 1:22), compaixão temperada por discernimento, exatamente o tom de ESE cap. X e da pedagogia mediúnica (LM caps. XXIII–XXIV); e (b) o uso da carta como **caso-laboratório** de leitura espírita de linguagem mítico-punitiva (anjos em prisões eternas, fogo eterno, diabo pessoal) — tensões estruturais já tratadas em [[wiki/divergencias/anjos-rebeldes-em-2-pedro-2]], [[wiki/divergencias/penas-eternas-em-apocalipse]] e [[wiki/divergencias/diabo-ontologico-em-apocalipse]]. Ver [[wiki/sinteses/hierarquia-de-autoridade]] — escritos apostólicos como nível 3, citados seletivamente à luz do Pentateuco.
 
 ## Obras associadas
 
@@ -59,4 +59,4 @@ Judas não é citado por Kardec e tem **baixa tração doutrinária**. O interes
 - *Bíblia Sagrada* (Almeida Corrigida Fiel). Epístola de Judas (capítulo único); Mt 13:55; Mc 6:3 (irmãos de Jesus); Jo 7:5 (incredulidade dos irmãos); At 1:14 (irmãos crentes no cenáculo); Lc 6:16; Jo 14:22; At 1:13 (Judas de Tiago, apóstolo distinto).
 - EUSÉBIO DE CESARÉIA. *História Eclesiástica*, livro III, caps. 19–20 (tradição sobre os netos de Judas, "parentes do Senhor", perante Domiciano).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. X (instruir os ignorantes com brandura); cap. XVII (reforma íntima).
-- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Caps. XXIII–XXIV (discernimento dos Espíritos; controle universal do ensino).
+- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Caps. XXIII–XXIV (obsessão; identidade dos Espíritos).

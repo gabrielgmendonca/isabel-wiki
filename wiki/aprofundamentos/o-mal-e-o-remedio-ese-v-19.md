@@ -87,7 +87,7 @@ Duas precisões impedem que o argumento vire fatalismo ou culpa:
 1. **Escolhe-se o gênero, não o detalhe.** "Escolhestes apenas o gênero das provações. As particularidades são a consequência da posição em que vos achais e, muitas vezes, das vossas próprias ações." (LE, q. 259). A doença crônica pode ter sido pedida; o mau humor com que é carregada, não.
 2. **Nem toda existência é escolhida livremente.** Deus "pode impor certa existência a um Espírito, quando este, pela sua inferioridade ou má vontade, não se mostra apto a compreender o que lhe seria mais benéfico" (LE, q. 262a). Mesmo aí, a imposição visa ao progresso, e a queixa continua sem fundamento.
 
-O custo da murmuração já tinha sido dito por Kardec seis itens antes: se murmurarmos nas aflições, "nova dívida contraímos, que nos faz perder o fruto que devíamos colher do sofrimento" (ESE, cap. V, item 12). Murmurar contra a prova escolhida é, portanto, duplamente incoerente: contradiz a decisão tomada com lucidez e desperdiça o que ela devia produzir.
+O custo da murmuração já tinha sido dito por Kardec sete itens antes: se murmurarmos nas aflições, "nova dívida contraímos, que nos faz perder o fruto que devíamos colher do sofrimento" (ESE, cap. V, item 12). Murmurar contra a prova escolhida é, portanto, duplamente incoerente: contradiz a decisão tomada com lucidez e desperdiça o que ela devia produzir.
 
 ### Por que se murmura o que se pediu: o esquecimento
 
@@ -187,7 +187,7 @@ Em *Fonte Viva*, cap. 86 (Tg 5.15, "E a oração da fé salvará o doente"), Emm
 
 > "O comprimido ajuda, a injeção melhora, entretanto, nunca te esqueças de que os verdadeiros males procedem do coração." (Emmanuel / Chico Xavier, *Fonte Viva*, cap. 86)
 
-No mesmo capítulo, o diagnóstico do mau sofrer — "O desalento, por sua vez, é clima anestesiante, que entorpece e destrói" — e a receita: "Se estás doente, meu amigo, acima de qualquer medicação, aprende a orar e a entender, a auxiliar e a preparar o coração para a Grande Mudança" (*ibid.*). É a leitura equilibrada do "não nos pergunteis qual o remédio para curar tal úlcera": o tratamento do corpo continua legítimo — é lícito abrandar as próprias provas (ESE, cap. V, item 26) —, mas não substitui o remédio da alma.
+No mesmo capítulo, o diagnóstico do mau sofrer — "O desalento, por sua vez, é clima anestesiante, que entorpece e destrói" — e a receita: "Se estás doente, meu amigo, acima de qualquer medicação, aprende a orar e a entender, a auxiliar e a preparar o coração para a Grande Mudança" (*ibid.*). É a leitura equilibrada do "não nos pergunteis, portanto, qual o remédio para curar tal úlcera": o tratamento do corpo continua legítimo — é lícito abrandar as próprias provas (ESE, cap. V, item 26) —, mas não substitui o remédio da alma.
 
 ---
 
@@ -266,7 +266,7 @@ Arco sugerido em perguntas (padrão socrático), pensado para dar sequência à 
 - [[wiki/conceitos/fe]] · [[wiki/conceitos/fe-raciocinada]] — o remédio.
 - [[wiki/conceitos/prece]] — "o apelo ao Céu".
 - [[wiki/conceitos/resignacao]] · [[wiki/conceitos/dor]] · [[wiki/conceitos/provas-e-expiacoes]]
-- [[wiki/conceitos/obsessao]] — "os atacados de obsessões cruéis".
+- [[wiki/conceitos/obsessao]] — os atacados de obsessões cruéis.
 - [[wiki/sinteses/colecao-fonte-viva-emmanuel]] — as coletâneas evangélicas de Emmanuel.
 - [[wiki/personalidades/santo-agostinho]] — o Espírito comunicante.
 
@@ -274,11 +274,11 @@ Arco sugerido em perguntas (padrão socrático), pensado para dar sequência à 
 
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. II, item 5; cap. III, itens 4, 17, 19 (Santo Agostinho, Paris, 1862); cap. V, itens 6, 12, 13, 18, 19 (Santo Agostinho, Paris, 1863), 26; cap. XIX, itens 1, 2, 12. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 258, 259, 262a. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- KARDEC, Allan. *O Céu e o Inferno*. FEB. 2ª parte, cap. VIII ("Marcel", "Sr. Letil", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 2ª parte, cap. VIII ("Marcel", "Sr. Letil", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - *Bíblia Sagrada*. Trad. Almeida Corrigida Fiel. Jó 1:21–22; 2:8. S. Mateus, 5:4; 8:12; 13:42; 17:14–20. S. Marcos, 11:22–23. S. Lucas, 8:22–25; 22:32. Edição: [[raw/biblia-acf/jo/1]].
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Caps. 12–13. Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
-- XAVIER, Francisco Cândido (Emmanuel). *Caminho, Verdade e Vida*. FEB, 1948. Cap. 40. Edição: [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]].
+- XAVIER, Francisco Cândido (Emmanuel). *Caminho, Verdade e Vida*. FEB, 1949. Cap. 40. Edição: [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]].
 - XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*. FEB, 1950. Caps. 75, 159. Edição: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]].
 - XAVIER, Francisco Cândido (Emmanuel). *Vinha de Luz*. FEB, 1952. Caps. 45, 118, 119. Edição: [[raw/mediuns/chico-xavier/emmanuel/vinha-de-luz]].
 - XAVIER, Francisco Cândido (Emmanuel). *Fonte Viva*. FEB, 1956. Cap. 86. Edição: [[raw/mediuns/chico-xavier/emmanuel/fonte-viva]].
-- XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*. FEB, 1964. Cap. 162. Edição: [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]].
+- XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*. FEB, 1965. Cap. 162. Edição: [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]].

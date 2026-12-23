@@ -21,66 +21,68 @@ status: rascunho
 - **Editora:** FEB
 - **Gênero:** romance-relatório do plano espiritual (volume da série André Luiz, em coautoria mediúnica)
 - **Texto integral:** [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Sd/SdP2C05.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Sd/SdP2C05.html)
 
 > [!info] Coautoria mediúnica
-> *Sexo e Destino* foi psicografado em parceria por Chico Xavier e Waldo Vieira no grupo da Comunhão Espírita Cristã, em Uberaba. Integra o ciclo de quatro obras coautoradas pela dupla na série André Luiz: *Evolução em Dois Mundos* (1958), *Mecanismos da Mediunidade* (1959), *Sexo e Destino* (1963) e *Desobsessão* (1964 — não ingerida nesta wiki até a data desta página). Ver [[wiki/personalidades/waldo-vieira]] para o contexto da parceria.
+> *Sexo e Destino* foi psicografado em parceria por Chico Xavier e Waldo Vieira no grupo da Comunhão Espírita Cristã, em Uberaba. Integra o ciclo de quatro obras coautoradas pela dupla na série André Luiz: *Evolução em Dois Mundos* (1959), *Mecanismos da Mediunidade* (1960), *Sexo e Destino* (1963) e *Desobsessão* (1964 — não ingerida nesta wiki até a data desta página). Ver [[wiki/personalidades/waldo-vieira]] para o contexto da parceria.
 
 ## Estrutura
 
-A obra contém **duas partes de 14 capítulos cada**, narradas em primeira pessoa por André Luiz, em sequência cronológica contínua. A Parte 1 acompanha a queda de uma família terrena sob ação de obsessores e paixões desregradas; a Parte 2, o longo arco de reabilitação que se estende até a reencarnação reparadora de um dos protagonistas espirituais.
+A obra contém **duas partes de 14 capítulos cada**, narradas em primeira pessoa por André Luiz, em ordem cronológica. A 1ª parte apresenta as famílias Nogueira e Torres e vai até a queda de Cláudio e o atropelamento de Marita; a 2ª acompanha a reabilitação do grupo até a volta de Félix à carne.
 
 | Parte | Caps. | Arco narrativo |
 |-------|-------|----------------|
-| **I — Queda** | 1–7 | Apresentação dos Nogueira (Cláudio, Márcia, Marina, Marita) e dos Torres (Nemésio, Beatriz em câncer, Gilberto). Marina, secretária de Nemésio, mantém ligação clandestina com o pai do namorado. Marita, filha adotiva, ama Gilberto e é violentada pelo padrasto Cláudio. André Luiz e o "irmão Félix" acompanham, do plano espiritual, a vampirização recíproca do pai e do "obsessor" Moreira. |
-| **I — Atropelamento** | 8–14 | "Possessão partilhada" no quarto de Marita (cap. 8 — passagem-fonte do conceito homônimo). Marita foge à madrugada, é atropelada na Avenida Atlântica, internada em coma terminal. Beatriz Torres morre de câncer; o velório é tumultuado por desencarnados libertinos. Marina parte para Petrópolis com Nemésio, sob o pretexto de "convalescer". |
-| **II — Almas Irmãs** | 1–4 | Marita falece e é acolhida na colônia espiritual "Almas Irmãs", dirigida por Félix. André Luiz visita a colônia e seus institutos de ensino, hospital, manicômio purgatorial. Reencontra Pedro Neves, pai espiritual de Beatriz. Félix prepara o próprio retorno à carne. |
-| **II — Sexualidade nos institutos do "Almas Irmãs"** | 5 | Visita às faculdades dedicadas ao estudo do sexo (matrimônio, maternidade, penalogia). Diálogo doutrinário com Félix sobre sexualidade na hierarquia evolutiva, **e a passagem central sobre homossexualidade** (l. 1186–1196 do raw — ver seção dedicada abaixo). |
-| **II — Reabilitação** | 6–10 | Casamento de Marina e Gilberto. Cláudio adoece e se converte. Nemésio enlouquece progressivamente sob ação dos próprios obsessores cultivados. Doutrinação espiritual contínua dos personagens encarnados. |
-| **II — Reencarnação de Félix** | 11–13 | Despedida de Félix da direção do "Almas Irmãs"; o cargo passa a Régis. Materialização de pétalas luminosas durante a prece de despedida; chegada da Irmã Damiana (mentora histórica de Félix) para receber o instrutor de volta à carne. |
-| **II — Reconciliação na praia** | 14 | Quatro anos depois: Félix renasceu como **Sérgio Cláudio**, neto de Marina e Gilberto. Em praia de Copacabana, a criança ora pela avó alcoolizada e endurecida — Dona Márcia. A prece infantil reata o vínculo. Encerramento da obra. |
+| **1ª** | 1–5 | Pedro Neves pede ajuda a André Luiz: a filha, Beatriz Torres, está gravemente enferma, e o genro, Nemésio, mantém ligação com Marina Nogueira, contratada para assisti-la. Surge o irmão Félix. |
+| **1ª** | 6–10 | O lar dos Nogueira, no Flamengo: Cláudio, Márcia, Marina e a filha adotiva, Marita. Marita ama Gilberto, filho de Nemésio, que também se envolve com Marina. Cláudio age em parceria com o vampirizador Moreira, na cena da "possessão partilhada" (cap. 8). |
+| **1ª** | 11–14 | Cláudio violenta Marita, sem saber que ela é sua filha biológica (cap. 13). Desesperada, ela toma comprimidos junto à praia e é atropelada em Copacabana (cap. 14). |
+| **2ª** | 1–7 | Marita agoniza no hospital por duas semanas. Cláudio se arrepende, lê *O Evangelho segundo o Espiritismo* e se torna espírita; Moreira se converte ao serviço do bem. Beatriz desencarna, e desencarnados desordeiros invadem o velório (cap. 5). Nemésio e Márcia se aproximam. Cláudio confessa tudo à filha, que desencarna (cap. 7). |
+| **2ª** | 8–10 | Márcia deixa Cláudio por Nemésio; Marina está internada, obsidiada (cap. 8). André Luiz visita o "Almas Irmãs", dirigido por Félix, com seus estudos do sexo e **a passagem sobre homossexualidade** (cap. 9). |
+| **2ª** | 11–12 | Marina se recupera, casa-se com Gilberto e engravida de Marita, que volta ao lar. Nemésio, falido e obsidiado, lança o carro contra ela; Cláudio a salva e morre dos ferimentos. |
+| **2ª** | 13 | Nemésio, paralítico e sem fala, é recolhido pelo filho e pela nora. No "Almas Irmãs", a existência anterior de Beatriz explica os laços do grupo: Félix foi Álvaro, cuja deserção arruinou Brites, hoje Márcia. Ele pede para renascer junto dela. |
+| **2ª** | 14 | Félix transmite a direção a Régis; pétalas luminosas caem sobre a assembleia e a Irmã Damiana vem recebê-lo. Quatro anos depois, ele é **Sérgio Cláudio**, filho de Marina e Gilberto; na praia, sua prece comove a avó, Márcia, que volta para junto da família. |
 
 ## Personagens
 
 ### Encarnados
 
-- **Marina Nogueira** — filha biológica de Cláudio e Márcia. Secretária de Nemésio Torres. Vive ligação clandestina com o patrão (pai do próprio namorado). Será o eixo de redenção da Parte 2.
-- **Marita** — filha adotiva dos Nogueira, biológica de Aracélia (suicida há 20 anos). Apaixonada por Gilberto. Violentada por Cláudio. Atropelada e morta em Copacabana (Parte 1, cap. 14). Reencarnará como filha do casal Marina–Gilberto na Parte 2.
-- **Cláudio Nogueira** — bancário. Embriaga-se cronicamente; vampiriza-se com obsessores. Estuprador de Marita. Adoece e se converte na Parte 2.
-- **Dona Márcia Nogueira** — esposa de Cláudio. Cínica, ambiciosa para Marina. Termina alcoolizada e amargurada, reconciliada apenas pelo neto Sérgio Cláudio.
-- **Nemésio Torres** — viúvo recém-feito de Beatriz. Apaixonado por Marina. Termina internado em manicômio purgatorial após desencarnação por loucura.
-- **Gilberto Torres** — filho de Nemésio e Beatriz. Bancário. Casa-se com Marina ao final.
-- **Beatriz Torres** — esposa de Nemésio, em câncer terminal. Desencarna na Parte 1, cap. 5–7. Acolhida no "Almas Irmãs".
-- **Aracélia** — mãe biológica de Marita; suicida há 20 anos por relação com Cláudio. Trabalha desencarnada na assistência à filha.
+- **Marina Nogueira** — filha de Cláudio e Márcia. Mantém ligação com Nemésio e, ao mesmo tempo, com o filho dele, Gilberto, com quem se casará. É mãe de Marita (reencarnada) e de Sérgio Cláudio.
+- **Marita** — filha de Aracélia, criada como adotiva pelos Nogueira; seu pai biológico é Cláudio, que o ignora até violentá-la. Atropelada em Copacabana (1ª parte, cap. 14), desencarna duas semanas depois (2ª parte, cap. 7) e renasce como filha de Marina e Gilberto.
+- **Cláudio Nogueira** — bancário. Bebe e age em sintonia com vampirizadores. Depois do crime contra Marita, arrepende-se, torna-se espírita e morre ao salvar Marina do atropelamento (2ª parte, cap. 12).
+- **Dona Márcia Nogueira** — esposa de Cláudio. Troca-o por Nemésio; doente, entregue à bebida e ao jogo, reconcilia-se com a família pela prece do neto Sérgio Cláudio.
+- **Nemésio Torres** — negociante, marido de Beatriz. Tenta matar Marina com o carro; termina paralítico, aos cuidados do filho, da nora e do Espírito Cláudio. Desencarnado, é internado em manicômio mantido pelo "Almas Irmãs" em região purgatorial.
+- **Gilberto Torres** — filho de Nemésio e Beatriz. Torna-se bancário e casa-se com Marina.
+- **Beatriz Torres** — esposa de Nemésio, filha de Pedro Neves. Desencarna após longa enfermidade (2ª parte, cap. 5) e é acolhida no Plano espiritual, onde André Luiz a revê remoçada (cap. 9).
+- **Aracélia** — mãe biológica de Marita, empregada dos Nogueira; seduzida e desprezada por Cláudio, suicidou-se vinte anos antes, pouco depois do parto.
 
 ### Desencarnados protagonistas
 
 - **André Luiz** — narrador. Médico desencarnado, em missão de socorro junto à família.
-- **Irmão Félix** — diretor da colônia espiritual "Almas Irmãs". Mentor central da Parte 2. Reencarna como Sérgio Cláudio (neto de Marina) ao final.
-- **Pedro Neves** — pai espiritual de Beatriz, ex-advogado. Servidor do Ministério do Auxílio. Companheiro de socorro.
+- **Irmão Félix** — diretor da colônia espiritual "Almas Irmãs". Mentor central da Parte 2. Reencarna como Sérgio Cláudio, filho de Marina e Gilberto, ao final.
+- **Pedro Neves** — pai de Beatriz na última existência, em que foi advogado. Servidor do Ministério do Auxílio. Companheiro de socorro.
 - **Régis** — sucessor de Félix na direção do "Almas Irmãs".
-- **Moreira** — vampirizador desencarnado (alcoólatra) acoplado a Cláudio. Convertido durante o socorro a Marita (Parte 1, cap. 8).
-- **Damiana** — Espírito missionária, mentora histórica de Félix. Recebe-o de volta à carne na Parte 2, cap. 13.
+- **Moreira** — vampirizador desencarnado acoplado a Cláudio. Converte-se durante o socorro a Marita (2ª parte) e passa a servir como enfermeiro espiritual.
+- **Percília** — benfeitora que, ao fim, se revela mãe de Cláudio (2ª parte, cap. 12).
+- **Damiana** — Espírito missionária, mentora histórica de Félix. Vem recebê-lo para o novo renascimento (2ª parte, cap. 14).
 
 ## Temas centrais
 
 - **Sexualidade como construtora de destino.** O desejo sexual mal sublimado fixa o perispírito a faixas vibratórias inferiores, atrai vampirizadores e constrange escolhas reencarnatórias (laços de sangue, casamentos infelizes, dramas familiares prolongados).
 - **[[wiki/conceitos/possessao-partilhada|Possessão partilhada]].** Conceito cunhado por André Luiz na obra (Parte 1, cap. 8): obsessor desencarnado e encarnado se sintonizam por afinidade total ao ponto de constituírem "dois seres num corpo só", compartilhando sensações e responsabilidade.
-- **Sexualidade no escalonamento evolutivo.** "Quanto mais se eleva a criatura, mais se capacita de que o uso do sexo demanda discernimento pelas responsabilidades que acarreta" (Parte 2, cap. 5). O sexo não é "baliza morfológica" — é "atributo divino na individualidade humana".
+- **Sexualidade no escalonamento evolutivo.** "Quanto mais se eleva a criatura, mais se capacita de que o uso do sexo demanda discernimento pelas responsabilidades que acarreta" (Parte 2, cap. 9). O sexo não é "baliza morfológica" — é "atributo divino na individualidade humana".
 - **Casamento e afeto verdadeiro.** Eco direto de [[wiki/conceitos/leis-morais/lei-de-reproducao|LE q. 695, 701]]: o casamento sem afeto é ligação humana, não divina, e abre porta a obsessão e ciclos cármicos prolongados.
-- **Reabilitação por amor encarnado.** Reencarnação como "segundo tempo da partida" (Parte 2, cap. 1): cada vida é uma chance de reescrever os laços do grupo familiar.
+- **Reabilitação por amor encarnado.** Cada vida é uma chance de reescrever os laços do grupo familiar.
 - **Lares espirituais como contraponto ao caos terreno.** O "Almas Irmãs" — colônia socorrista — é cenário recorrente; mostra o plano espiritual organizado por leis de afinidade, trabalho e estudo, em contraste com o desgoverno passional dos encarnados.
 - **Vampirizadores e obsessores como agentes da queda.** A obra distingue claramente vampirização (extração de vitalidade) e obsessão (domínio mental), em continuidade com [[wiki/conceitos/vampirismo-espiritual]] e [[wiki/conceitos/obsessao]].
 
 ## Sexualidade e dignidade humana
 
-A passagem doutrinária mais densa da obra está na **Parte 2, cap. 5**, durante a visita ao instituto de estudos do sexo no "Almas Irmãs". Félix expõe o quadro evolutivo, e Pedro Neves formula uma pergunta direta sobre homossexuais. A resposta é, em 1963, a primeira articulação pastoral abrangente do tema na tradição espírita brasileira — antecede em **sete anos** *Vida e Sexo* de Emmanuel/Chico Xavier (1970).
+A passagem doutrinária mais densa da obra está na **Parte 2, cap. 9**, durante a visita ao instituto de estudos do sexo no "Almas Irmãs". Félix expõe o quadro evolutivo, e Pedro Neves formula uma pergunta direta sobre homossexuais. A resposta, de 1963, antecede em **sete anos** *Vida e Sexo* de Emmanuel/Chico Xavier (1970).
 
 Pontos-chave da fala de Félix:
 
 - "Homens e mulheres podem **nascer homossexuais ou intersexos**, como são suscetíveis de retomar o veículo físico na condição de mutilados ou inibidos em certos campos de manifestação."
 - A reencarnação nessa configuração ocorre por **expiação ou tarefa específica**, "que exigem duras disciplinas por parte daqueles que as solicitam ou que as aceitam".
-- Premissa moral: "a alma reencarna [...] sempre **para melhorar e aperfeiçoar-se** e nunca sob a destinação do mal".
+- Premissa moral: "a alma reencarna [...] circunstância, para melhorar e aperfeiçoar-se e nunca sob a destinação do mal".
 - **Igualdade de dignidade**: "as personalidades humanas tachadas por anormais são consideradas tão carecentes de proteção quanto as outras que desfrutam a existência garantida pelas regalias da normalidade". As faltas dos "normais" são *agravadas* "por menos justificáveis perante acomodações e primazias que usufruem".
 - **Cautela sobre legislação humana**: "os homens não podem efetivamente alterar, de chofre, as leis morais em que se regem, sob pena de precipitar a Humanidade na dissolução, entendendo-se que os Espíritos ainda ignorantes ou animalizados [...] estão invariavelmente decididos a usurpar liberalidades prematuras para converter os valores sublimes do amor em criminalidade e devassidão". O argumento é cauteloso, não restritivo: aponta que a libertação social precisa caminhar com a maturidade moral.
 - **Profecia**: "no mundo porvindouro os irmãos reencarnados, tanto em condições normais quanto em condições julgadas anormais, serão tratados em pé de igualdade, no mesmo nível de dignidade humana, reparando-se as injustiças assacadas, há séculos".
@@ -95,7 +97,7 @@ Pontos-chave da fala de Félix:
 - [[wiki/conceitos/obsessao]] — quadro de Kardec em três graus (LM cap. XXIII)
 - [[wiki/conceitos/vampirismo-espiritual]] — extração de vitalidade
 - [[wiki/conceitos/leis-morais/lei-de-reproducao]] — afeto como fundamento do casamento (LE q. 695, 701)
-- [[wiki/conceitos/reencarnacao]] — segundo tempo da partida; resgate familiar
+- [[wiki/conceitos/reencarnacao]] — resgate familiar
 - [[wiki/conceitos/perispirito]] — substrato da sintonia entre planos
 - [[wiki/conceitos/colonia-espiritual]] — "Almas Irmãs" como instituição socorrista
 - [[wiki/conceitos/planejamento-reencarnatorio]] — Félix programa o próprio retorno
@@ -113,4 +115,4 @@ Pontos-chave da fala de Félix:
 ## Fontes
 
 - XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Sexo e Destino*. Rio de Janeiro: FEB, 1963. Edição: [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Sd/SdP2C05.htm>
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Sd/SdP2C05.html>

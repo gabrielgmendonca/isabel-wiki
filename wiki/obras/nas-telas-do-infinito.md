@@ -21,7 +21,7 @@ status: rascunho
 
 - **Autores espirituais:** [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] (parte I) e Camilo Castelo Branco (parte II)
 - **Médium:** [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]]
-- **Primeira edição:** não confirmada nas fontes consultadas (a obra integra o conjunto póstumo da médium; Yvonne faleceu em 1984 e parte de seu acervo psicográfico foi publicado pela FEB a partir de 2003)
+- **Primeira edição:** posterior a 1955, em vida da médium: ela conta que levou à FEB naquele ano três obras, das quais esta foi "a primeira a ser publicada" (*À Luz do Consolador*)
 - **Edição FEB Editora consultada:** 2003 (reimpressões posteriores em formato FEB OnDemand)
 - **Editora:** FEB Editora (Federação Espírita Brasileira)
 - **ISBN:** 978-85-7328-348-8
@@ -37,14 +37,14 @@ A obra reúne **duas narrativas** independentes que articulam o tema da lei de c
 | Parte | Autor espiritual | Cenário | Eixo |
 |-------|------------------|---------|------|
 | Uma História Triste | [[wiki/personalidades/bezerra-de-menezes\|Bezerra de Menezes]] | Rio de Janeiro, comunidade pobre, séc. XIX | Acompanha a personagem Palmira — espírito que retorna à carne para reparar erros do passado, dignificando-se em testemunhos de renúncia e paciência diante da pobreza e do sofrimento. |
-| Tesouro do Castelo | Camilo Castelo Branco | Portugal, 1640 | Narrativa de época centrada em ambição material e dívidas espirituais contraídas, mostrando como escolhas no plano terreno repercutem em encarnações sucessivas. |
+| Tesouro do Castelo | Camilo Castelo Branco | Portugal, 1640 | Novela de época; segundo a sinopse, mostra que o amor e a bondade são indispensáveis à paz de consciência durante a reforma moral. |
 
 ## Temas centrais
 
 - Lei de causa e efeito como eixo organizador das duas narrativas
-- Reparação espiritual em encarnações sucessivas
+- Reparação, em nova encarnação, de erros do passado (parte I)
 - Resignação e paciência diante de provas duras como caminho de progresso moral
-- Continuidade da responsabilidade individual entre encarnações distantes no tempo e no espaço
+- Amor e bondade como condição da reforma moral (parte II)
 
 ## Conceitos tratados
 
@@ -56,10 +56,11 @@ A obra reúne **duas narrativas** independentes que articulam o tema da lei de c
 
 - [[wiki/personalidades/yvonne-pereira]] — médium
 - [[wiki/personalidades/bezerra-de-menezes]] — autor espiritual da parte I ("Uma História Triste")
-- Camilo Castelo Branco — autor espiritual da parte II ("Tesouro do Castelo"). Romancista português (1825-1890); sem página dedicada na wiki até a data deste stub.
+- [[wiki/personalidades/camilo-castelo-branco|Camilo Castelo Branco]] — autor espiritual da parte II ("Tesouro do Castelo"). Romancista português (1825-1890).
 
 ## Fontes
 
 - PEREIRA, Yvonne do Amaral (Bezerra de Menezes / Camilo Castelo Branco). *Nas Telas do Infinito*. Rio de Janeiro: FEB Editora, 2003. 192 p. ISBN 978-85-7328-348-8. Disponível em: <https://www.febeditora.com.br/prod,idproduto,6470269,nas-telas-do-infinito>. Acesso em: 2026-05-14.
 - FEB Editora. Catálogo "[[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]]". Disponível em: <https://www.febeditora.com.br/listaprodutos.asp?order=0&fil=293892&avancada=true&tfil=Yvonne+do+Amaral+Pereira>. Acesso em: 2026-05-14.
+- Spiritist Group of New York. *On the Canvas of the Infinite* (sinopse da edição em inglês). Disponível em: <https://www.sgny.org/catalog/books/yvonne-pereira/on-canvas-of-infinite>. Acesso em: 2026-12-23.
 - Wikipédia. "[[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]]". Disponível em: <https://pt.wikipedia.org/wiki/Yvonne_do_Amaral_Pereira>. Acesso em: 2026-05-14.

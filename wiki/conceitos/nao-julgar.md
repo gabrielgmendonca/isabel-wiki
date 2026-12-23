@@ -18,37 +18,37 @@ Preceito moral que prescreve a **abstenção do juízo condenatório** sobre o i
 
 Kardec dedica o capítulo X do [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] — "Bem-aventurados os que são misericordiosos" — ao desenvolvimento do preceito. O texto evangélico de partida é Mt 7:1–5:
 
-> "Não julgueis, para que não sejais julgados. Porque com o juízo com que julgardes sereis julgados, e com a medida com que medirdes vos medirão a vós também. E por que reparas tu no argueiro que está no olho do teu irmão, e não vês a trave que está no teu olho? Ou como dirás a teu irmão: Deixa-me tirar o argueiro do teu olho, estando uma trave no teu? Hipócrita, tira primeiro a trave do teu olho, e então cuidarás em tirar o argueiro do olho do teu irmão." (Mt 7:1–5)
+> "Não julgueis, para que não sejais julgados. Porque com o juízo com que julgardes sereis julgados, e com a medida com que tiverdes medido vos hão de medir a vós. E por que reparas tu no argueiro que está no olho do teu irmão, e não vês a trave que está no teu olho? Ou como dirás a teu irmão: Deixa-me tirar o argueiro do teu olho, estando uma trave no teu? Hipócrita, tira primeiro a trave do teu olho, e então cuidarás em tirar o argueiro do olho do teu irmão." (Mt 7:1–5)
 
 Kardec sublinha três aspectos:
 
-1. **Reciprocidade do critério** (item 14 do cap. X). "A medida com que medirdes vos medirão a vós também" — o orgulho julgador escolhe, sem perceber, a medida que será aplicada a si próprio. É **lei de causa e efeito** aplicada à esfera moral do juízo: julgamentos severos atraem julgamentos severos; indulgência atrai indulgência. Convergência com [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] e com a [[wiki/conceitos/parabola-do-credor-incompassivo|parábola do credor incompassivo]] (Mt 18:23–35), em que o credor que não perdoou é por sua vez não perdoado.
+1. **Reciprocidade do critério** (ESE, cap. X, itens 11 e 13). "A medida com que medirdes vos medirão a vós" também — o orgulho julgador escolhe, sem perceber, a medida que será aplicada a si próprio. É **lei de causa e efeito** aplicada à esfera moral do juízo: julgamentos severos atraem julgamentos severos; indulgência atrai indulgência. Convergência com [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] e com a [[wiki/conceitos/parabola-do-credor-incompassivo|parábola do credor incompassivo]] (Mt 18:23–35), em que o credor que não perdoou é por sua vez não perdoado.
 
-2. **A trave e o argueiro** (item 9 do cap. X — "Sede indulgentes"). A imagem de Jesus é hiperbólica e exata: julgar o defeito alheio sem ver o próprio é **ridículo antes de ser injusto**. Kardec amplia: "o homem que com a maior severidade examina a sua própria conduta, é, por toda a parte, indulgente para com a do próximo". A indulgência é fruto natural da **lucidez sobre si**.
+2. **A trave e o argueiro** (ESE, cap. X, itens 9 e 10). A imagem de Jesus é hiperbólica e exata: julgar o defeito alheio sem ver o próprio é **ridículo antes de ser injusto**. Kardec comenta: "Uma das insensatezes da Humanidade consiste em vermos o mal de outrem, antes de vermos o mal que está em nós" (ESE, cap. X, item 10). A indulgência é fruto natural da **lucidez sobre si**.
 
-3. **Maledicência como forma cotidiana do julgamento** (item 18 — "Da maledicência"). "Aquele que se compraz em propalar tudo o que sabe contra os outros, sem ser obrigado a fazê-lo por motivos sérios, é um maldizente." A maledicência é o **veículo social** do juízo condenatório — convergência direta com [[wiki/obras/epistola-de-tiago|Tg]] 3:9–10 ("De uma mesma boca procede bênção e maldição. Meus irmãos, não convém que isto se faça assim").
+3. **Maledicência como forma cotidiana do julgamento** (ESE, cap. X, item 16). "A indulgência não vê os defeitos de outrem, ou, se os vê, evita falar deles, divulgá-los." A maledicência é o **veículo social** do juízo condenatório — convergência direta com [[wiki/obras/epistola-de-tiago|Tg]] 3:9–10 ("De uma mesma boca procede bênção e maldição. Meus irmãos, não convém que isto se faça assim").
 
 ### A mulher adúltera (Jo 8:1–11)
 
 A passagem é o **caso paradigmático** do preceito. Os escribas e fariseus trazem a Jesus uma mulher surpreendida em adultério, lembrando que a Lei de Moisés mandava apedrejá-la (Lv 20:10; Dt 22:22) e perguntam: "Tu, pois, que dizes?" — armadilha que pretendia ou comprometer Jesus com a transgressão da Lei mosaica ou estabelecer-lhe uma posição punitiva incompatível com a misericórdia que ele pregava.
 
-> "E, como insistissem, perguntando-lhe, endireitou-se, e disse-lhes: Aquele que dentre vós está sem pecado seja o primeiro que atire pedra contra ela. E, tornando a inclinar-se para o chão, escrevia na terra. Quando, porém, ouviram isto, redarguidos pela consciência, saíram um a um, a começar pelos mais velhos até aos últimos; ficou só Jesus e a mulher que estava no meio. E, endireitando-se Jesus, e não vendo a ninguém mais além da mulher, disse-lhe: Mulher, onde estão aqueles teus acusadores? Ninguém te condenou? E ela disse: Ninguém, Senhor. E disse-lhe Jesus: Nem eu também te condeno; vai-te, e não peques mais." ([[wiki/biblia/joao/8|Jo 8:7–11]])
+> "E, como insistissem, perguntando-lhe, endireitou-se, e disse-lhes: Aquele que de entre vós está sem pecado seja o primeiro que atire pedra contra ela. E, tornando a inclinar-se, escrevia na terra. Quando ouviram isto, redargüidos da consciência, saíram um a um, a começar pelos mais velhos até aos últimos; ficou só Jesus e a mulher que estava no meio. E, endireitando-se Jesus, e não vendo ninguém mais do que a mulher, disse-lhe: Mulher, onde estão aqueles teus acusadores? Ninguém te condenou? E ela disse: Ninguém, Senhor. E disse-lhe Jesus: Nem eu também te condeno; vai-te, e não peques mais." ([[wiki/biblia/joao/8|Jo 8:7–11]])
 
 A passagem é **lição em três planos**:
 
-- **Crítico** — o veredito não pode ser pronunciado por quem está do mesmo lado da falência moral que o réu. "Aquele que dentre vós está sem pecado" descreve uma posição que **nenhum dos acusadores ocupa**. O retiro silencioso "a começar pelos mais velhos até aos últimos" mostra que o reconhecimento da própria falha é proporcional à idade e à experiência: quanto mais vivido, mais consciente das próprias quedas.
-- **Reconstrutivo** — Jesus **não absolve o adultério**: "vai-te, e não peques mais" mantém o juízo moral sobre a falta. O que ele recusa é o **veredito condenatório da pessoa**. A distinção é decisiva e Kardec a sublinha: censurar o erro, mas não condenar o errante. Convergência com ESE cap. X, item 16: "Indulgência para com os defeitos do próximo, qualquer que seja a posição que ocupe na sociedade".
+- **Crítico** — o veredito não pode ser pronunciado por quem está do mesmo lado da falência moral que o réu. "Aquele que de entre vós está sem pecado" descreve uma posição que **nenhum dos acusadores ocupa**. O retiro silencioso "a começar pelos mais velhos até aos últimos" mostra que o reconhecimento da própria falha é proporcional à idade e à experiência: quanto mais vivido, mais consciente das próprias quedas.
+- **Reconstrutivo** — Jesus **não absolve o adultério**: "vai-te, e não peques mais" mantém o juízo moral sobre a falta. O que ele recusa é o **veredito condenatório da pessoa**. A distinção é decisiva e Kardec a sublinha: censurar o erro, mas não condenar o errante. Convergência com ESE cap. X, item 16: "a indulgência atrai, acalma, ergue, ao passo que o rigor desanima, afasta e irrita".
 - **Cristão e espírita** — a passagem é leitura matriz do **arrependimento sem humilhação**: Jesus não exige confissão pública nem penitência ritualizada, apenas a mudança interior. Convergência com [[wiki/conceitos/arrependimento]] (LE q. 990–1009; C&I 1ª parte cap. VII).
 
 > [!note] Sobre a autenticidade textual
 > A pericopa adulterae (Jo 7:53–8:11) está ausente dos manuscritos gregos mais antigos do Evangelho de João (P66, P75, Sinaítico, Vaticano), o que levou a crítica textual moderna a tratá-la como passagem **transmitida de tradição oral autêntica** mas posteriormente inserida no texto joanino. Para o estudo doutrinário, isso não retira o peso moral da cena: a tradição cristã desde os primeiros séculos a recebeu como genuinamente jesuânica, e Kardec a comenta naturalmente em ESE.
 
-### O direito de censurar (ESE cap. X, item 10)
+### O direito de censurar (cf. ESE cap. X, itens 19–21)
 
 Kardec preserva a distinção entre **julgar** e **censurar**: ninguém é proibido de **chamar atenção** a uma falta, sob risco de transformar a indulgência em conivência. Mas a censura legítima exige três condições:
 
 1. **Lucidez sobre si** — quem censura sem ter examinado os próprios defeitos repete o erro do hipócrita de Mt 7:5.
-2. **Caridade no tom** — a censura é fraterna ou não é. É preciso saber dizer a verdade — quando o caso o exige — sem aspereza (ESE cap. X, item 10).
+2. **Caridade no tom** — a censura é fraterna ou não é. É preciso saber dizer a verdade — quando o caso o exige — sem aspereza (cf. ESE cap. X, itens 19–21).
 3. **Foco no ato, não na pessoa** — censurar a falta sem condenar o errante é exatamente o que Jesus faz com a mulher adúltera.
 
 Confundir a recusa do julgamento condenatório com **omissão moral** é leitura ingênua: a Doutrina espírita pede caridade, não cumplicidade.
@@ -67,7 +67,7 @@ A passagem articula **julgar / condenar / perdoar / dar** como sequência única
 
 [[wiki/personalidades/paulo-de-tarso|Paulo]], em Romanos 14, aplica o preceito ao caso concreto das **questões secundárias** (comer ou não certos alimentos, observar ou não certos dias) que dividiam a comunidade romana:
 
-> "Mas tu, por que julgas a teu irmão? Ou tu, também, por que desprezas a teu irmão? Pois todos havemos de comparecer ante o tribunal de Cristo. [...] Não nos julguemos mais uns aos outros; mas antes julgai isto: não pôr tropeço ou escândalo ao irmão." ([[wiki/biblia/romanos/14|Rm 14:10, 13]], ACF)
+> "Mas tu, por que julgas teu irmão? Ou tu, também, por que desprezas teu irmão? Pois todos havemos de comparecer ante o tribunal de Cristo. [...] Não nos julguemos mais uns aos outros; antes seja o vosso propósito não pôr tropeço ou escândalo ao irmão." ([[wiki/biblia/romanos/14|Rm 14:10, 13]], ACF)
 
 Paulo distingue: **julgar a si mesmo** ("dará conta de si mesmo a Deus", Rm 14:12) é dever; **julgar ao irmão** em matérias indiferentes é usurpação de função divina. A passagem é leitura matriz do **respeito ao livre-arbítrio do outro** em pontos onde a Lei moral propriamente dita não se pronuncia. Ver [[wiki/conceitos/livre-arbitrio]].
 

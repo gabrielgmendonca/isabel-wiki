@@ -21,7 +21,7 @@ status: rascunho
 
 - **Médium:** [[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]]
 - **Orientador espiritual:** [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]]
-- **Espíritos auxiliares:** [[wiki/personalidades/leon-denis|Léon Denis]], Charles e Léon Tolstoi
+- **Espíritos auxiliares:** Charles e Léon Tolstoi (autobiografia da médium, em *[[wiki/obras/a-luz-do-consolador|À Luz do Consolador]]*)
 - **Manuscrito original:** entre 1964 e 1971
 - **Edição FEB Editora:** 2013
 - **Editora:** FEB Editora (coleção "[[wiki/personalidades/yvonne-pereira|Yvonne A. Pereira]]" — obras inéditas póstumas)
@@ -33,9 +33,9 @@ status: rascunho
 
 ## Estrutura
 
-A narrativa acompanha a **família Vasconcelos** — pais e filhos vivendo em harmonia segundo os preceitos da Doutrina Espírita — através de cenas cotidianas que se desdobram em diálogos sobre o Evangelho de [[wiki/personalidades/jesus|Jesus]]. A mesma família aparece também em *A Família Espírita* e em *As Três Revelações da Lei de Deus*, da mesma médium e coleção; *Evangelho aos Simples* funciona como continuação narrativa de *A Família Espírita*, deslocando o foco para a instrução evangélica de crianças e adolescentes.
+A narrativa acompanha a **família Vasconcelos** — pais e filhos vivendo em harmonia segundo os preceitos da Doutrina Espírita — através de cenas cotidianas que se desdobram em diálogos sobre o Evangelho de [[wiki/personalidades/jesus|Jesus]]. A mesma família aparece também em *A Família Espírita* e em *As Três Revelações da Lei de Deus*, da mesma médium e coleção; *Evangelho aos Simples* é volume companheiro de *A Família Espírita*, com foco voltado para a instrução evangélica de crianças e adolescentes.
 
-A obra propõe uma pedagogia evangélica caseira: cada situação familiar abre espaço para que pais conversem com filhos sobre passagens dos Evangelhos canônicos, articulando o cotidiano da casa ao ensino moral de Jesus. Estrutura-se em 13 capítulos com subtópicos, mais apresentação, mensagem aos pais, epílogo e referências — escrita como livro de estudo em forma de romance infantojuvenil.
+A obra propõe uma pedagogia evangélica caseira: cada situação familiar abre espaço para que pais conversem com filhos sobre passagens dos Evangelhos canônicos, articulando o cotidiano da casa ao ensino moral de Jesus. 
 
 Embora dedicada a famílias e a reuniões com crianças e adolescentes, a obra pode servir de base para estudos do [[wiki/conceitos/culto-do-evangelho-no-lar|culto do Evangelho no lar]] com adultos, especialmente em ambientes cujo público alvo é composto por pessoas simples — daí o título.
 
@@ -54,7 +54,6 @@ Embora dedicada a famílias e a reuniões com crianças e adolescentes, a obra p
 
 - [[wiki/personalidades/yvonne-pereira]] — médium
 - [[wiki/personalidades/bezerra-de-menezes]] — orientador espiritual
-- [[wiki/personalidades/leon-denis]] — espírito auxiliar
 - [[wiki/personalidades/jesus]] — figura central dos diálogos
 - Charles e Léon Tolstoi — espíritos auxiliares (sem páginas dedicadas)
 

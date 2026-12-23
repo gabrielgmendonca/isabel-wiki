@@ -29,13 +29,13 @@ Espíritos em graus diversos convivem para que os mais adiantados auxiliem os me
 
 > "É lei da natureza a desigualdade das condições sociais? — Não; é obra do homem e não de Deus." (LE, q. 806)
 
-Essa desigualdade desaparecerá "quando o egoísmo e o orgulho deixarem de predominar". Restará apenas **a desigualdade do merecimento** — pois "só o Espírito é mais ou menos puro e isso não depende da posição social" (LE, q. 806, letra a). Quem abusa da posição para oprimir os fracos "merece anátema! Ai dele! Será, a seu turno, oprimido: renascerá numa existência em que terá de sofrer tudo o que tiver feito sofrer aos outros" (LE, q. 807).
+Essa desigualdade desaparecerá "quando o egoísmo e o orgulho deixarem de predominar". Restará apenas **a desigualdade do merecimento** — pois "só o Espírito é mais ou menos puro e isso não depende da posição social" (LE, q. 806, letra a). Quem abusa da posição para oprimir os fracos "Merecem anátema! Ai deles! Serão, a seu turno, oprimidos: renascerão numa existência em que terão de sofrer tudo o que tiverem feito sofrer aos outros" (LE, q. 807).
 
 ## Desigualdade das riquezas
 
-A desigualdade das riquezas não tem fonte limpa: a velhacaria, o roubo, a herança de origem injusta, e mesmo "a cobiça da riqueza, ainda quando bem adquirida", são todos pesados por Deus, "cujo juízo é mais severo que o dos homens" (LE, q. 808). O herdeiro de fortuna mal adquirida pode reparar a injustiça em nome do antecessor: "se assim o compreende, a ambos será a reparação levada em conta" (LE, q. 809).
+A desigualdade das riquezas pode vir da desigualdade das faculdades, mas nem sempre: a velhacaria, o roubo, a herança de origem injusta, e mesmo "a cobiça da riqueza, ainda quando bem adquirida", são todos pesados por Deus, cujo "juízo é mais severo que o dos homens" (LE, q. 808). O herdeiro de fortuna mal adquirida pode reparar a injustiça em nome do antecessor: "se assim o compreende [...] a ambos será a reparação levada em conta" (LE, q. 809).
 
-A igualdade absoluta das riquezas é impossível — "a isso se opõe a diversidade das faculdades e dos caracteres" (LE, q. 811). Os que dela sonham são "cultores de sistemas, ou ambiciosos cheios de inveja"; o remédio é outro: "combatei o egoísmo, que é a vossa chaga social, e não correis atrás de quimeras". O bem-estar, sim, esse é universalizável — "todos poderiam dele gozar, se se entendessem convenientemente" (LE, q. 812). Quem dispõe de bens responde pelo uso que deles faz: "toda ação produz seus frutos; doces são os das boas ações, amargos sempre os das outras. Sempre" (LE, q. 810). E a sociedade compartilha a culpa pela miséria evitável dos seus, "porque tem de velar pela educação moral dos seus membros" (LE, q. 813).
+A igualdade absoluta das riquezas é impossível — "a isso se opõe a diversidade das faculdades e dos caracteres" (LE, q. 811). Os que dela sonham são "cultores de sistemas, esses tais, ou ambiciosos cheios de inveja"; o remédio é outro: "Combatei o egoísmo, que é a vossa chaga social, e não corrais atrás de quimeras". O bem-estar, sim, esse é universalizável — "todos poderiam dele gozar, se se entendessem convenientemente" (LE, q. 812). Quem dispõe de bens responde pelo uso que deles faz: "toda ação produz seus frutos; doces são os das boas ações, amargos sempre os das outras. Sempre" (LE, q. 810). E a sociedade compartilha a culpa pela miséria evitável dos seus, "tem ela que velar pela educação moral dos seus membros" (LE, q. 813).
 
 ## As provas da riqueza e da miséria
 
@@ -47,7 +47,7 @@ Daí o aviso de Jesus: "mais fácil é passar um camelo por um fundo de agulha d
 
 > "Não outorgou Deus a ambos a inteligência do bem e do mal e a faculdade de progredir?" (LE, q. 817)
 
-A inferioridade social da mulher em muitas regiões "provém do predomínio injusto e cruel que sobre ela assumiu o homem. É resultado das instituições sociais e do abuso da força sobre a fraqueza" (LE, q. 818). A força física maior do homem foi dada "para que proteja [a mulher], não para que a escravize" (LE, q. 820).
+A inferioridade social da mulher em muitas regiões provém "do predomínio injusto e cruel que sobre ela assumiu o homem. É resultado das instituições sociais e do abuso da força sobre a fraqueza" (LE, q. 818). "A força que a um sexo Deus concedeu é para que proteja o outro, não para que o escravize" (LE, q. 820).
 
 Igualdade dos **direitos**, não uniformidade das **funções**: "preciso é que cada um esteja no lugar que lhe compete. […] A lei humana, para ser equitativa, deve consagrar a igualdade dos direitos do homem e da mulher. Todo privilégio a um ou a outro concedido é contrário à justiça. A emancipação da mulher acompanha o progresso da civilização. Sua escravização marcha de par com a barbaria. Os sexos, além disso, só existem na organização física. Visto que os Espíritos podem encarnar num e noutro, sob esse aspecto nenhuma diferença há entre eles" (LE, q. 822, letra a).
 

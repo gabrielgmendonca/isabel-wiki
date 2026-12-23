@@ -31,4 +31,4 @@ Revelou que, cerca de um século e meio antes, fora rico e poderoso senhor daque
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Max". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Max". Trad. Maria Leonor Loureiro. IPEAK.

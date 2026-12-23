@@ -31,4 +31,4 @@ Declarou-se feliz, recompensada por Deus "cheio de amor e de misericórdia." Rev
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Adélaide-Marguerite Gosse". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Adélaide-Marguerite Gosse". Trad. Maria Leonor Loureiro. IPEAK.

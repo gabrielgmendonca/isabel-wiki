@@ -8,11 +8,11 @@ status: rascunho
 
 # Fora da caridade não há salvação
 
-Máxima formulada por Kardec em *O Evangelho Segundo o Espiritismo*, cap. XV, item 5, como síntese absoluta da moral cristã à luz do Espiritismo. É uma das poucas divisas capitalizadas por Kardec no corpo do ESE e reaparece como "senha" universal dos espíritas em *Viagem Espírita em 1862*. Este verbete trata do item pontual onde a máxima é cunhada.
+Máxima formulada por Kardec em *O Evangelho Segundo o Espiritismo*, cap. XV, item 5, como síntese absoluta da moral cristã à luz do Espiritismo. Reaparece como "senha" universal dos espíritas em *Viagem Espírita em 1862*. Este verbete trata do item pontual onde a máxima é cunhada.
 
 ## Contexto doutrinário
 
-O capítulo XV do ESE responde, em uma única divisa, à pergunta central da moral cristã: qual a condição para a salvação segundo o ensino de Jesus? Kardec a cunha no item 5, fechando o raciocínio aberto no item 3 ("toda a moral de Jesus se resume na caridade e na humildade") e fundando-a na resposta de Jesus ao doutor da lei (item 4, Mateus 22:34-40). Este estudo percorre os itens 1–10 do capítulo, a Lei de Justiça, Amor e Caridade no LE (q. 873-919) e a extensão da divisa em *Viagem Espírita em 1862*.
+O capítulo XV do ESE responde, em uma única divisa, à pergunta central da moral cristã: qual a condição para a salvação segundo o ensino de Jesus? Kardec a cunha no item 5, fechando o raciocínio aberto no item 3 ("toda a moral de Jesus se resume na caridade e na humildade") e fundando-a na resposta de Jesus ao doutor da lei (item 4, Mateus 22:34-40). Este estudo percorre os itens 1–10 do capítulo, a Lei de Justiça, Amor e Caridade no LE (q. 873–892) e a extensão da divisa em *Viagem Espírita em 1862*.
 
 ## A máxima — citação literal
 
@@ -54,7 +54,7 @@ Kardec argumenta no item 3: "Desde que coloca a caridade em primeiro lugar, é q
 
 ### Relação com a Lei de Justiça, Amor e Caridade (LE)
 
-No LE, Parte 3, Cap. XI, Kardec já havia estabelecido a lei máxima (q. 873-919) e definido a caridade jesuína: "Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas" (LE, q. 886). A máxima do ESE cap. XV é a **expressão sintética, em forma de divisa**, dessa lei desenvolvida em detalhe no LE. Quem sabe o LE reconhece no ESE cap. XV a condensação prática do que lá foi demonstrado doutrinariamente.
+No LE, Parte 3, Cap. XI, Kardec já havia estabelecido a lei máxima (q. 873–892) e definido a caridade como Jesus a entendia: "Benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas" (LE, q. 886). A máxima do ESE cap. XV é a **expressão sintética, em forma de divisa**, dessa lei desenvolvida em detalhe no LE. Quem sabe o LE reconhece no ESE cap. XV a condensação prática do que lá foi demonstrado doutrinariamente.
 
 ### O juízo pelas obras
 
@@ -62,11 +62,11 @@ O item 1 do capítulo (Mateus 25:31-46, separação de ovelhas e bodes) é propo
 
 ### Por que não é moralismo vazio
 
-A objeção possível — "então basta fazer boa ação, sem crer em nada?" — é antecipada por Paulo no item 10: a caridade exige **ação da vontade**, e a vontade sustentada supõe um *porquê*. Na Doutrina Espírita, esse porquê é o amor a Deus, raiz do amor ao próximo (item 5: "não se pode verdadeiramente amar a Deus sem amar o próximo, nem amar o próximo sem amar a Deus"). A caridade cristã é *consequência* necessária de uma fé viva — não substituto da fé, mas seu fruto visível.
+A objeção possível — *então basta fazer boa ação, sem crer em nada?* — é antecipada por Paulo no item 10: a caridade exige **ação da vontade**, e a vontade sustentada supõe um *porquê*. Na Doutrina Espírita, esse porquê é o amor a Deus, raiz do amor ao próximo (item 5: "não se pode verdadeiramente amar a Deus sem amar o próximo, nem amar o próximo sem amar a Deus"). A caridade cristã é *consequência* necessária de uma fé viva — não substituto da fé, mas seu fruto visível.
 
 ## Síntese
 
-A divisa "fora da caridade não há salvação" condensa em fórmula a Lei de Justiça, Amor e Caridade (LE, q. 873-919): a caridade **praticada** é o critério único e universal da salvação, porque é o amor a Deus traduzido em ato para com o próximo (ESE, cap. XV, item 5). É superior às fórmulas excludentes — "fora da Igreja", "fora da verdade" — por ser inclusiva e ao alcance de todos (item 8); e exige virtude **ativa**, não a mera abstenção do mal (item 10). No juízo retratado em Mateus 25 (item 1), a sentença recai sobre as obras de caridade, não sobre a fé professada.
+A divisa "fora da caridade não há salvação" condensa em fórmula a Lei de Justiça, Amor e Caridade (LE, q. 873–892): a caridade **praticada** é o critério único e universal da salvação, porque é o amor a Deus traduzido em ato para com o próximo (ESE, cap. XV, item 5). É superior às fórmulas excludentes — "fora da Igreja", "fora da verdade" — por ser inclusiva e ao alcance de todos (item 8); e exige virtude **ativa**, não a mera abstenção do mal (item 10). No juízo retratado em Mateus 25 (item 1), a sentença recai sobre as obras de caridade, não sobre a fé professada.
 
 ## Aprofundamento
 
@@ -97,5 +97,5 @@ Para o estudante e o palestrante, a máxima oferece três usos:
 ## Fontes
 
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. XV — "Fora da caridade não há salvação", itens 1–10. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Livro dos Espíritos*. Parte 3, cap. XI (q. 873–919) — "Lei de justiça, de amor e de caridade". Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*. Parte 3, cap. XI (q. 873–892) — "Lei de justiça, de amor e de caridade". Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *Viagem Espírita em 1862*. Instrução particular; Discurso III. Trad. Wallace Leal V. Rodrigues. IDE.

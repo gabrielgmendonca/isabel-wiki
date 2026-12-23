@@ -40,11 +40,11 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 
 ### 1 — Fugas psicológicas
 
-*Causas psicológicas · Danos imediatos e remotos · Soluções.* Mecanismos automáticos de evasão da responsabilidade (mentira infantil, indiferença adulta, transferência, dissociação) lidos como bloqueios do inconsciente que postergam — não anulam — o impositivo da reencarnação. **Alegoria moral central:** o diálogo de Sólon com Creso em Sardes — Sólon recusa nomear o rei como o homem mais feliz, atribuindo o título a Telus de Atenas (que cuidou da mãe e morreu defendendo a cidade) e a dois jovens igualmente martirizados; Creso, derrotado por Ciro, descobre tarde que a felicidade não se confunde com poder. Solução: enfrentamento, autoperdão da culpa, encadeamento de pequenas vitórias.
+*Causas psicológicas · Danos imediatos e remotos · Soluções.* Mecanismos automáticos de evasão da responsabilidade (mentira infantil, indiferença adulta, transferência, dissociação) lidos como bloqueios do inconsciente que postergam — não anulam — o impositivo da reencarnação. **Alegoria moral central:** o diálogo de Sólon com Creso em Sardes — Sólon recusa nomear o rei como o homem mais feliz, atribuindo o título a Telus de Atenas (que cuidou da mãe até a morte dela e dedicou o resto da vida à defesa da cidade) e, em segundo lugar, a dois jovens que se imolaram por ela; Creso, derrotado por Ciro, descobre tarde que a felicidade não se confunde com poder. Solução: enfrentamento, autoperdão da culpa, encadeamento de pequenas vitórias.
 
 ### 2 — Preguiça
 
-*Fatores causais · Transtornos gerados · Terapia.* Catálogo de matrizes (egotismo, autocompaixão, ressentimento, choque emocional não digerido), com leitura **obsessivo-energética**: a preguiça crônica *"atrai Espíritos ociosos, que se comprazem no banquete das energias animais do paciente, tele mentalizado e conduzido às fases mais graves, de forma que prossiga vampirizado"*. Convergente com [[wiki/conceitos/vampirismo-espiritual]]. Terapia: oração + bioenergia + leituras edificantes + psicoterapia + atividade dirigida.
+*Fatores causais · Transtornos gerados · Terapia.* Catálogo de matrizes (egotismo, autocompaixão, ressentimento, choque emocional não digerido), com leitura **obsessivo-energética**: a preguiça crônica *atrai "Espíritos ociosos, que se comprazem no banquete das energias animais do paciente, tele mentalizado e conduzido às fases mais graves, de forma que prossiga vampirizado"*. Convergente com [[wiki/conceitos/vampirismo-espiritual]]. Terapia: oração + bioenergia + leituras edificantes + psicoterapia + atividade dirigida.
 
 ### 3 — Raiva
 
@@ -60,11 +60,11 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 
 ### 6 — Culpa
 
-*A psicologia da culpa · As lamentáveis consequências da culpa não liberada · Processos de libertação.* Cristalização da tese **culpa×perdão**: duas causas (sombra do passado reencarnatório + má-formação educacional infantil), com a fórmula *"a culpa é resultado da raiva que alguém sente contra si mesmo, voltada para dentro"*. Distinção operacional **culpa saudável (= sentido de responsabilidade) × culpa-castigo** — *"Há uma culpa saudável que deve acompanhar os atos humanos quando estes não correspondem aos padrões do equilíbrio e da Ética"* — antecipa em registro clínico a sistematização do **autoperdão** que será mais formalizada em [[wiki/obras/o-despertar-do-espirito]] (2000) cap. 2. **Antídoto único:** *"o antídoto para a culpa é o perdão. Esse perdão que poderá ser direcionado a si mesmo, a quem foi a vítima, à comunidade, à Natureza."* Distinção culpa × vergonha; criminosos seriais como casos limite (culpa inconsciente que se compensa em novos crimes).
+*A psicologia da culpa · As lamentáveis consequências da culpa não liberada · Processos de libertação.* Cristalização da tese **culpa×perdão**: duas causas (sombra do passado reencarnatório + má-formação educacional infantil), com a fórmula *"a culpa é resultado da raiva que alguém sente contra si mesmo, voltada para dentro"*. Distinção operacional **culpa saudável (= sentido de responsabilidade) × culpa-castigo** — *"Há uma culpa saudável que deve acompanhar os atos humanos quando estes não correspondem aos padrões do equilíbrio e da Ética"* — retoma em registro clínico o **autoperdão** já tratado em [[wiki/obras/o-despertar-do-espirito]] (2000) cap. 2. **Antídoto único:** *"o antídoto para a culpa é o perdão. Esse perdão que poderá ser direcionado a si mesmo, a quem foi a vítima, à comunidade, à Natureza."* Distinção culpa × vergonha; criminosos seriais como casos limite (culpa inconsciente que se compensa em novos crimes).
 
 ### 7 — Ciúme
 
-*Psicogênese · Comportamentos doentios · Terapia.* Tratamento sistemático com aparato teórico denso: **Karen Horney** (ansiedade fundamental geradora de busca neurótica do amor); **Anna Freud + Heinz Hartmann + Erik Erikson** (psicologia do ego, com fatores culturais e interpessoais somados à libido); **Maslow** (pirâmide das necessidades). O ciumento é descrito como vítima de imaturidade emocional + culpa inconsciente que precisa ser punida. *"O amor é como um perfume. Espraiase invisível, mas percebido."* Terapia: psicoterapia + ação fraternal (descobrir-se entre os "filhos do Calvário") + amorterapia.
+*Psicogênese · Comportamentos doentios · Terapia.* Tratamento sistemático com aparato teórico denso: **Karen Horney** (ansiedade fundamental geradora de busca neurótica do amor); **Anna Freud + Heinz Hartmann + Erik Erikson** (psicologia do ego, com fatores culturais e interpessoais somados à libido); **Maslow** (pirâmide das necessidades). O ciumento é descrito como vítima de imaturidade emocional + culpa inconsciente que precisa ser punida. *"O amor é como um perfume. Espraia-se invisível, mas percebido."* Terapia: psicoterapia + ação fraternal (descobrir-se entre os "filhos do Calvário") + amorterapia.
 
 ### 8 — Ansiedade
 
@@ -76,7 +76,7 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 
 ### 10 — Violência
 
-*Psicogênese · Desenvolvimento · Terapia libertadora.* Catálogo das violências (doméstica, social, política, sexual, midiática) lidas como sintoma da predominância do ego sobre o Self. Convergente com cap. 7 ("Distúrbios coletivos") de [[wiki/obras/triunfo-pessoal]] sobre terrorismo. Terapia: autopacificação como base da pacificação social — *"contra a violência, a partir da auto pacificação"* (lema da Mansão do Caminho repetido por Divaldo nas praças públicas).
+*Psicogênese · Desenvolvimento · Terapia libertadora.* Catálogo das violências (doméstica, social, política, sexual, midiática) lidas como sintoma da predominância do ego sobre o Self. Convergente com cap. 7 ("Distúrbios coletivos") de [[wiki/obras/triunfo-pessoal]] sobre terrorismo. Terapia: autopacificação como base da pacificação social — *contra "a violência, a partir da auto pacificação"* (lema da Mansão do Caminho repetido por Divaldo nas praças públicas).
 
 ### 11 — Neurastenia
 
@@ -116,7 +116,7 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 
 ### 20 — Morte
 
-*Fisiologia da morte · Inevitabilidade da morte · Libertação pela morte.* Capítulo de fechamento. **Argumento físico:** a **Lei de Entropia** torna inevitável a desorganização molecular ("toda forma organizada marcha para o caos"). **Dados fisiológicos:** ~70 trilhões de células no corpo humano adulto; 30 milhões de hemácias substituídas por segundo; "em cada quinze minutos, uma parte expressiva do corpo cede lugar a outra substituta". Diagnóstico tripartite do medo da morte: atavismo arcaico + receio do desnudamento da consciência + cultura materialista. **Citação direta a Kardec** — diálogo de **Sócrates** com seus juízes ("Se a morte é apenas uma mudança de morada... Mas, é tempo de nos separarmos, eu para morrer, vós para viverdes") com referência explícita: *"(KARDEC, Allan: O Evangelho Segundo o Espiritismo, Introdução.)"*. **Sidharta [[wiki/personalidades/buda|Gautama]]** (os quatro espetáculos) e **Platão** ("o corpo é a sombra") citados como antecedentes espiritualistas. **Psicoterapia preventiva** declarada: educação contínua sobre a morte como parte da vida. *"Livre do medo da morte, o cidadão avança pelos rios do destino na barca da autoconfiança, desbravando os continentes existenciais com alegria, sem qualquer tipo de limite, porque o seu horizonte é o Infinito para onde ruma."*
+*Fisiologia da morte · Inevitabilidade da morte · Libertação pela morte.* Capítulo de fechamento. **Argumento físico:** a **Lei de Entropia** torna inevitável a desorganização molecular ("toda forma organizada marcha para o caos"). **Dados fisiológicos:** ~70 trilhões de células no corpo humano adulto; 30 milhões de hemácias substituídas por segundo; "em cada quinze minutos, uma parte expressiva do corpo cede lugar a outra substituta". Diagnóstico tripartite do medo da morte: atavismo arcaico + receio do desnudamento da consciência + cultura materialista. **Citação direta a Kardec** — diálogo de **Sócrates** com seus juízes ("Se a morte é apenas uma mudança de morada... Mas, é tempo de nos separarmos, eu para morrer, vós para viverdes") com referência explícita: *"(KARDEC, Allan: O Evangelho Segundo o Espiritismo, Introdução.)"*. **Sidharta [[wiki/personalidades/buda|Gautama]]** (os quatro espetáculos) e **Platão** (o corpo é a sombra) citados como antecedentes espiritualistas. **Psicoterapia preventiva** declarada: educação contínua sobre a morte como parte da vida. *"Livre do medo da morte, o cidadão avança pelos rios do destino na barca da autoconfiança, desbravando os continentes existenciais com alegria, sem qualquer tipo de limite, porque o seu horizonte é o Infinito para onde ruma."*
 
 ## Aportes específicos frente à série
 
@@ -124,11 +124,11 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 
 2. **Cristalização da tese medo×amor** (cap. 4) — a fórmula *"a escolha é de cada um: o medo ou o amor, já que os dois não convivem no mesmo espaço emocional"* sintetiza, em uma sentença, a tese amor-terapêutica que se desenvolveu em [[wiki/obras/amor-imbativel-amor]] (1998) e que aqui se cristaliza como antídoto único e operacional. Ver [[wiki/conceitos/medo]].
 
-3. **Cristalização da tese culpa×perdão** (cap. 6) — distinção operacional **culpa saudável (= sentido de responsabilidade) × culpa-castigo**, com perdão direcionado a si, à vítima, à comunidade e à Natureza. Antecede em registro clínico a sistematização do **autoperdão** mais formalizada em [[wiki/obras/o-despertar-do-espirito]] cap. 2. Ver [[wiki/conceitos/culpa]].
+3. **Cristalização da tese culpa×perdão** (cap. 6) — distinção operacional **culpa saudável (= sentido de responsabilidade) × culpa-castigo**, com perdão direcionado a si, à vítima, à comunidade e à Natureza. Retoma em registro clínico o **autoperdão** já tratado em [[wiki/obras/o-despertar-do-espirito]] cap. 2. Ver [[wiki/conceitos/culpa]].
 
 4. **Inversão pedagógica do mandamento de Jesus com declaração explícita de método** (cap. 19) — *"para fins metodológicos, invertemos a ordem apresentada para nova análise"*. Continuidade com [[wiki/obras/amor-imbativel-amor]] cap. 63 e [[wiki/obras/triunfo-pessoal]], agora com a finalidade metodológica nominalizada. **Erich Fromm** é incorporado ao quadro teórico ("orientação para transações"); a **síndrome de Epimeteu** é introduzida como tipologia do amor imaturo.
 
-5. **Citação direta a Kardec no fechamento** (cap. 20) — Sócrates via ESE Introdução. Em uma série que dialoga predominantemente com Jung, Maslow, Frankl e Assagioli, esta referência literal ao Pentateuco no último capítulo do último volume da Série Psicológica (na ordem cronológica até 2005) reafirma a ancoragem em Kardec. A **Lei de Entropia** é articulada como argumento físico para a inevitabilidade da morte.
+5. **Citação direta a Kardec no fechamento** (cap. 20) — Sócrates via ESE Introdução. Em uma série que dialoga predominantemente com Jung, Maslow e Frankl, esta referência literal ao Pentateuco no último capítulo do último volume da Série Psicológica (na ordem cronológica até 2005) reafirma a ancoragem em Kardec. A **Lei de Entropia** é articulada como argumento físico para a inevitabilidade da morte.
 
 6. **Diálogo crítico explícito com a Psicologia Negativa freudiana** (cap. 5) e adoção da **Psicologia Positiva** como matriz terapêutica nomeada. Articulação **Adler (poder) × Freud (prazer) × Frankl (sentido)** com **Spinoza (Ética)** como autoridade ética. Aporte teórico mais granulado do que em volumes anteriores: **Karen Horney**, **Anna Freud + Heinz Hartmann + Erik Erikson** (psicologia do ego), **John Bowlby** (vinculação), **Hans Selye** (1948, definição operacional de estresse), **John Locke** (fobias) e **Erich Fromm** entram explicitamente no quadro.
 
@@ -156,16 +156,16 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 - [[wiki/personalidades/joanna-de-angelis]] — Espírito autora
 - [[wiki/personalidades/divaldo-franco]] — médium psicógrafo
 - [[wiki/personalidades/allan-kardec]] — codificador, citação literal no cap. 20 (ESE Introdução)
-- [[wiki/personalidades/jesus]] — apresentado como "Psicoterapeuta por excelência" (caps. 3, 7, 19)
+- [[wiki/personalidades/jesus]] — apresentado como "Psicoterapeuta por excelência" (caps. 7 e 8)
 
-### Personalidades históricas mencionadas (sem página na wiki)
+### Personalidades históricas mencionadas
 
-- **Antiguidade clássica:** Sócrates (cap. 20, citado via ESE Introdução), Platão (cap. 20, "o corpo é a sombra"), Sólon, Creso, Telus, Ciro, Cambises (cap. 1, alegoria moral)
+- **Antiguidade clássica:** Sócrates (cap. 20, citado via ESE Introdução), Platão (cap. 20, "o corpo é a" sombra), Sólon, Creso, Telus, Ciro, Cambises (cap. 1, alegoria moral)
 - **Tradição cristã:** São Francisco de Assis (cap. 18, "Francisco, dá-me Francisco"), Pedro/Malco (cap. 18, Jo 18:10-11)
 - **Tradição budista:** Sidharta [[wiki/personalidades/buda|Gautama]] (cap. 20, os quatro espetáculos), Patrul Rinpoche e Geshe Ben (cap. 18, autocensura do ego)
 - **Filosofia moderna:** Baruch Spinoza (cap. 5, *Ética*), John Locke (cap. 17, fobias)
 - **Ciência:** Charles Darwin (prefácio, fisionomia humana), Hans Selye (cap. 16, definição de estresse, 1948)
-- **Psicologia profunda:** Sigmund Freud (cap. 5 — crítica explícita da "Psicologia Negativa" — e caps. 7, 19), Carl Gustav Jung (cap. 3, psicastenia; cap. 4, fobias; cap. 7, tipologia)
+- **Psicologia profunda:** Sigmund Freud (cap. 5 — crítica explícita da "Psicologia Negativa" — e caps. 7, 19), [[wiki/personalidades/carl-gustav-jung|Carl Gustav Jung]] (cap. 3, psicastenia; cap. 4, fobias; cap. 7, tipologia)
 - **Psicologia humanista e do ego:** Alfred Adler (cap. 5, sentido do poder), Karen Horney (cap. 7, ansiedade fundamental), Anna Freud, Heinz Hartmann, Erik Erikson (cap. 7, psicologia do ego), Abraham Maslow (cap. 7, pirâmide das necessidades), John Bowlby (cap. 8, vinculação), Erich Fromm (cap. 19, "orientação para transações")
 - **Logoterapia:** Viktor Frankl (cap. 5 e cap. 15, sentido de existir / vazio existencial)
 
@@ -177,7 +177,7 @@ Nenhuma divergência doutrinária com Kardec identificada. A obra cita literalme
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Conflitos Existenciais*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 2005 (1ª ed.). 6. ed., 2014, 240 p. Série Psicológica - Especial vol. 13. ISBN 978-85-8266-057-7. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-conflitos-existenciais/joanna-de-angelis-conflitos-existenciais]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. **Introdução** (diálogo de Sócrates com seus juízes — citado literalmente no cap. 20 da obra).
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Justiniano Quintão. FEB, 1865 (1ª ed. francesa). **Homenagem declarada no prefácio** (140º aniversário em ago/2005).
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK (1ª ed. francesa: 1865). **Homenagem declarada no prefácio** (140º aniversário em ago/2005).
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 919 (Conhece-te a ti mesmo — programa terapêutico subjacente).
 - Bíblia. Mateus 10:28; 1 João 4:18 (paralelos doutrinários da tese medo×amor); João 18:10-11 (Pedro/Malco no cap. 18); Marcos 12:29-31 e ESE caps. XI-XII (mandamento do amor invertido pedagogicamente no cap. 19).
 - Spinoza, Baruch. *Ética*. (Citado no cap. 5: "a emoção que é sofrimento deixa de sê-lo no momento em que dela formarmos uma ideia clara e nítida".)

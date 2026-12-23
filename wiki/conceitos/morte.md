@@ -36,7 +36,7 @@ Após a morte, há um período de **perturbação** em que o Espírito, ainda co
 
 ### Apreensão diante da morte (1ª parte, cap. II)
 
-Kardec analisa por que os homens temem a morte: a incerteza do futuro, o medo do nada e as ameaças de castigo eterno. Mostra que o espírita, por compreender a continuidade da vida e a temporalidade das penas, não se aprende diante da morte — "ela é uma porta de entrada na vida, e não como a porta do nada" (C&I, 1ª parte, cap. II).
+Kardec analisa por que os homens temem a morte: a incerteza do futuro, o medo do nada e as ameaças de castigo eterno. Mostra que o espírita, por compreender a continuidade da vida e a temporalidade das penas, não se apreende diante da morte: ela lhe chega "como a porta da vida, e não como a porta do nada" (C&I, 1ª parte, cap. II).
 
 ### Mecanismo fluídico da passagem (2ª parte, cap. I)
 
@@ -50,7 +50,7 @@ Ver [[wiki/conceitos/perturbacao]] para o estado pós-morte detalhado.
 
 ## Desenvolvimento por Léon Denis
 
-Em *O Grande Enigma* (cap. XV, "A Lei Circular"), Denis descreve a morte como um "segundo nascimento" e traça um paralelo detalhado entre o nascimento terrestre e o despertar no mundo espiritual. O perispírito se desprende gradualmente; a doença efetua em dias ou semanas "o que o lento trabalho da idade havia preparado". Denis insiste na importância de envolver a agonia com "palavras suaves e santas, pensamentos elevados", pois são as últimas impressões que o Espírito carrega para o Além.
+Em *O Grande Enigma* (cap. XV, "A Lei Circular"), Denis descreve a morte como um "segundo nascimento" e traça um paralelo detalhado entre o nascimento terrestre e o despertar no mundo espiritual. O perispírito se desprende gradualmente; a doença efetua em dias ou semanas "o que o lento trabalho da idade havia preparado". Denis insiste na importância de envolver a agonia com "palavras suaves e santas, com pensamentos elevados", pois são as últimas impressões que o Espírito carrega para o Além.
 
 Após a morte, a alma atravessa um "túnel" de transição — período de perturbação análogo ao do recém-nascido que ainda não fixa a luz. "Pouco a pouco a luz se faz; primeiramente, muito pálida, como a aurora inicial que se levanta sobre a crista dos montes" (Léon Denis, *O Grande Enigma*, cap. XV). As almas superiores atravessam essa obscuridade "com a rapidez do trem expresso"; os Espíritos materializados permanecem mais tempo na penumbra. Gradualmente, o quadro das vidas passadas se desvela "como num clichê cinematográfico vibratório", e o Espírito compreende quem é, onde está e o que vale.
 
@@ -79,5 +79,5 @@ Tese clínica: **psicoterapia preventiva** da educação contínua sobre a morte
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*, Parte 2, Cap. III (q. 149–165). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. II; 2ª parte, cap. I. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. II; 2ª parte, cap. I. Trad. Maria Leonor Loureiro. IPEAK.
 - Denis, Léon. *O Grande Enigma*, cap. XV. Trad. Maria Lucia Alcantara de Carvalho. CELD, 2011.

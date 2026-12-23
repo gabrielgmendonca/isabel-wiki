@@ -37,7 +37,7 @@ A reencarnação não é um detalhe doutrinário — é o eixo que sustenta a ju
 
 ### O lugar do Cap. IV no Livro dos Espíritos
 
-Na arquitetura da Parte 2 ("Do mundo espírita ou mundo dos Espíritos"), o Cap. IV vem depois do Cap. III (Volta da vida espírita) e antes do Cap. V (Considerações) e do Cap. VI (Da vida espírita, sobre a erraticidade). A ordem é deliberada: Kardec só apresenta a reencarnação **depois** de ter estabelecido a natureza do Espírito (Cap. I), os elementos do universo (Parte 1, Cap. II), o povoamento da Terra (Parte 1, Cap. III), e o destino do Espírito ao deixar o corpo (Parte 2, Cap. III). A pluralidade das existências entra como solução a um problema já posto.
+Na arquitetura da Parte 2 ("Do mundo espírita ou mundo dos Espíritos"), o Cap. IV vem depois do Cap. III (Volta do Espírito à vida espiritual) e antes do Cap. V (Considerações) e do Cap. VI (Da vida espírita, sobre a erraticidade). A ordem é deliberada: Kardec só apresenta a reencarnação **depois** de ter estabelecido a natureza do Espírito (Cap. I), os elementos do universo (Parte 1, Cap. II), o povoamento da Terra (Parte 1, Cap. III), e o destino do Espírito ao deixar o corpo (Parte 2, Cap. III). A pluralidade das existências entra como solução a um problema já posto.
 
 ### A Terra na escala dos mundos
 
@@ -92,7 +92,7 @@ E mais adiante, no mesmo comentário, Kardec antecipa a objeção sentimental so
 
 A confirmação evangélica do princípio da nova vida está no diálogo de Jesus com Nicodemos: "se um homem não nascer de novo não poderá ver o reino de Deus" (Jo 3:3) — texto que Kardec retoma no fecho do próprio Cap. V e desenvolve no [[wiki/obras/evangelho-segundo-o-espiritismo|*Evangelho Segundo o Espiritismo*]], cap. IV. O retorno de Elias como João Batista (Mt 17:10–13) é citado ainda no encerramento do Cap. V do LE como prova explícita da reencarnação no Evangelho.
 
-[[wiki/personalidades/leon-denis|Léon Denis]], em *Cristianismo e Espiritismo* (cap. VI), mostra que Orígenes e vários Pais da Igreja ensinavam os "castigos medicinais" — existências sucessivas como resgate — e que essa doutrina foi suprimida pelos concílios não por contradizer o Evangelho, mas porque "não inspirava bastante terror ao pecado" e tornava desnecessária a mediação sacerdotal. A linha de força de Denis é a mesma de Kardec: a reencarnação é restauração do ensino original cristão, não invenção espírita. Ver [[wiki/obras/cristianismo-e-espiritismo]].
+[[wiki/personalidades/leon-denis|Léon Denis]], em *Cristianismo e Espiritismo* (cap. VI), mostra que Orígenes e vários Pais da Igreja ensinavam os "castigos medicinais" — existências sucessivas como resgate — e que essa doutrina foi suprimida pelos concílios não por contradizer o Evangelho, mas porque "não inspirava [...] bastante terror ao pecado" e tornava desnecessária a mediação sacerdotal. A linha de força de Denis é a mesma de Kardec: a reencarnação é restauração do ensino original cristão, não invenção espírita. Ver [[wiki/obras/cristianismo-e-espiritismo]].
 
 ---
 
@@ -129,7 +129,7 @@ Não há retrogradação **como Espírito**. O que há é continuação em mundo
 
 > "É fora de dúvida que têm corpos, porque o Espírito precisa estar revestido de matéria para atuar sobre a matéria. Esse envoltório, porém, é mais ou menos material, conforme o grau de pureza a que chegaram os Espíritos. É isso o que assinala a diferença entre os mundos que temos de percorrer, porquanto muitas moradas há na casa de nosso Pai, sendo, conseguintemente, de muitos graus essas moradas." (LE, q. 181.)
 
-A citação evangélica (Jo 14:2, "muitas moradas há na casa de meu Pai") é apropriada por Kardec como descrição cosmológica literal — não metáfora.
+A citação evangélica (Jo 14:2, "muitas moradas na casa de meu Pai") é apropriada por Kardec como descrição cosmológica literal — não metáfora.
 
 ### A nota astronômica de Kardec (pós-q. 188)
 
@@ -259,10 +259,10 @@ O ditado popular é apropriado por Kardec como princípio doutrinário literal: 
 
 ### Aprofundamento
 
-ESE cap. IV item 18 confirma e amplia o princípio da q. 205: longe de destruir os laços de afeição, a pluralidade das existências os fortalece (ESE, cap. IV, item 18). Para casos narrativos da continuidade de afetos através das vidas, ver [[wiki/personalidades/publio-lentulus]] e [[wiki/personalidades/livia]] (ciclo romano em [[wiki/obras/ha-dois-mil-anos]]); [[wiki/personalidades/celia]] na saga romana de [[wiki/obras/50-anos-depois]]; e [[wiki/personalidades/evelina-serpa]] em [[wiki/obras/e-a-vida-continua]] (laços familiares reconfigurados após a desencarnação).
+ESE cap. IV item 18 confirma e amplia o princípio da q. 205: "Os laços de família não sofrem destruição alguma com a reencarnação [...]. Ao contrário, tornam-se mais fortalecidos e apertados" (ESE, cap. IV, item 18). Para casos narrativos da continuidade de afetos através das vidas, ver [[wiki/personalidades/publio-lentulus]] e [[wiki/personalidades/livia]] (ciclo romano em [[wiki/obras/ha-dois-mil-anos]]); [[wiki/personalidades/celia]] na saga romana de [[wiki/obras/50-anos-depois]]; e [[wiki/personalidades/evelina-serpa]] em [[wiki/obras/e-a-vida-continua]] (laços familiares reconfigurados após a desencarnação).
 
 > [!warning] Divergência sobre almas criadas aos pares
-> Léon Denis e Emmanuel afirmam pares predestinados; Kardec nega "união particular e fatal" em LE q. 298 (cap. seguinte). A "afeição que remonta às existências anteriores" descrita em q. 204–205 não implica predestinação aos pares.
+> Léon Denis e Emmanuel afirmam pares predestinados; Kardec nega "união particular e fatal" em LE q. 298 (cap. seguinte). As "afeições anteriores" de que fala a q. 205 (e as ligações que "remontam às vossas existências anteriores", q. 204) não implicam predestinação aos pares.
 > Ver [[wiki/divergencias/almas-irmas-criadas-aos-pares]].
 
 ---
@@ -300,7 +300,7 @@ Kardec inverte o que pretende ser objeção (a antiguidade da doutrina) em prova
 
 ### Aprofundamento
 
-Os antecedentes documentados pela própria codificação — Pitágoras, druidas, brâmanes, e os modernos Charles Fourier, Louis Jourdan, Jean Reynaud — são detalhados na *Revista Espírita* de 1862, com extrato comentado do *Mahabharata* (Pandus e Kurus) e a passagem programática "Aceitamos esse dogma e não o inventamos". Para o quadro completo desses antecedentes, ver [[wiki/conceitos/reencarnacao]] § "Pluralidade das existências na antiguidade" (que reúne a documentação de [[wiki/obras/revista-espirita-1862]] sem que ela precise ser repetida aqui).
+Os antecedentes documentados pela própria codificação — Pitágoras, druidas, brâmanes, e os modernos Charles Fourier, Louis Jourdan, Jean Reynaud — são detalhados na *Revista Espírita* de 1862, com extrato comentado do *Mahabharata* (Pandus e Kurus) e a passagem programática "nós ACEITAMOS esse dogma e não o INVENTAMOS" (RE, fev/1862). Para o quadro completo desses antecedentes, ver [[wiki/conceitos/reencarnacao]] § "Pluralidade das existências na antiguidade" (que reúne a documentação de [[wiki/obras/revista-espirita-1862]] sem que ela precise ser repetida aqui).
 
 [[wiki/personalidades/leon-denis|Léon Denis]], em *O Problema do Ser e do Destino* (caps. 13–19), sistematiza filosoficamente a antiguidade do princípio (druidismo céltico, tradições orientais) e acrescenta as **provas experimentais** modernas: regressão de memória sob hipnose (Albert de Rochas, Colavida, Marata), crianças-prodígio com aptidões inexplicáveis pela educação. As provas experimentais conversam diretamente com a q. 219 ("faculdades extraordinárias dos indivíduos que, sem estudo prévio, parecem ter a intuição de certos conhecimentos"). Ver [[wiki/obras/o-problema-do-ser-e-do-destino]].
 
@@ -308,11 +308,11 @@ Os antecedentes documentados pela própria codificação — Pitágoras, druidas
 
 ## Eixo 7 — Considerações filosóficas (Cap. V)
 
-Após a q. 222, Kardec abre dezenas de páginas de texto autoral sem questões numeradas — o ensaio mais longo do *Livro dos Espíritos* na voz do próprio codificador. É clímax apologético: tendo apresentado a doutrina e seu fundamento (Caps. I–IV), Kardec antecipa e desmonta as objeções uma a uma, abstraindo deliberadamente do ensino dos Espíritos para argumentar em terreno racional.
+Após a q. 222, Kardec abre várias páginas de texto autoral sem questões numeradas — um dos ensaios mais longos do *Livro dos Espíritos* na voz do próprio codificador. É clímax apologético: tendo apresentado a doutrina e seu fundamento (Caps. I–IV), Kardec antecipa e desmonta as objeções uma a uma, abstraindo deliberadamente do ensino dos Espíritos para argumentar em terreno racional.
 
 ### Movimento 1 — "Deus não pediu permissão"
 
-Refutação da objeção emocional ("já me basta uma vida, não quero recomeçar"):
+Refutação da objeção emocional (*já me basta uma vida, não quero recomeçar*):
 
 > "Certas pessoas repelem a ideia da reencarnação pelo só motivo de ela não lhes convir. Dizem que uma existência já lhes chega de sobra (...) Perguntar-lhes-emos apenas se imaginam que **Deus lhes pediu o parecer, ou consultou os gostos, para regular o universo**. Uma de duas: ou a reencarnação existe, ou não existe; se existe, nada importa que os contrarie; terão que a sofrer, sem que para isso lhes peça Deus permissão." (LE, Parte 2, Cap. V, considerações pós-q. 222.)
 
@@ -375,7 +375,7 @@ Seis sub-blocos articulando complementares por afinidade temática. Não substit
 
 ### 1. A reencarnação na origem do Cristianismo
 
-A confirmação evangélica é dupla: Nicodemos (Jo 3:3 — "se um homem não nascer de novo não poderá ver o reino de Deus") e Elias/João Batista (Mt 17:10–13 — "Elias já veio, e eles não o conheceram"). Kardec cita as duas no fecho do Cap. V como prova explícita; [[wiki/personalidades/leon-denis|Léon Denis]], em *Cristianismo e Espiritismo* (caps. III–IV, VI), mostra que Orígenes e vários Pais da Igreja ensinavam os "castigos medicinais" como existências sucessivas, e que a doutrina foi suprimida pelos concílios não por contradizer o Cristo, mas por desnecessitar a mediação sacerdotal. Eixo 1.
+A confirmação evangélica é dupla: Nicodemos (Jo 3:3 — "se um homem não nascer de novo não poderá ver o reino de Deus") e Elias/João Batista (Mt 17:10–13 — "Elias já veio, e eles não o conheceram"). Kardec cita as duas no fecho do cap. V da 2ª parte do LE (q. 222) como prova explícita; [[wiki/personalidades/leon-denis|Léon Denis]], em *Cristianismo e Espiritismo* (caps. III–IV, VI), mostra que Orígenes e vários Pais da Igreja ensinavam os "castigos medicinais" como existências sucessivas, e que a doutrina foi suprimida pelos concílios não por contradizer o Cristo, mas por desnecessitar a mediação sacerdotal. Eixo 1.
 
 ### 2. A escala canônica dos mundos habitados
 
@@ -391,11 +391,11 @@ O argumento da q. 218 (ideias inatas — o Espírito não recomeça do zero) e o
 
 ### 5. Família como reencontro, não como predestinação
 
-ESE cap. IV item 18 — "longe de destruir os laços de afeição, a pluralidade das existências os fortalece" — sustenta o eixo 5 com força evangélica. A divergência sobre almas-irmãs (Denis e Emmanuel afirmam pares predestinados; Kardec nega "união particular e fatal" em LE q. 298) se resolve sob a distinção entre **afinidade** (que Kardec admite e amplia) e **predestinação ao par** (que Kardec recusa). A afeição que remonta às existências anteriores não implica que cada Espírito tenha uma única "alma gêmea". Ver [[wiki/divergencias/almas-irmas-criadas-aos-pares]]. Eixo 5.
+ESE cap. IV item 18 — "tornam-se mais fortalecidos e apertados" — sustenta o eixo 5 com força evangélica. A divergência sobre almas-irmãs (Denis e Emmanuel afirmam pares predestinados; Kardec nega "união particular e fatal" em LE q. 298) se resolve sob a distinção entre **afinidade** (que Kardec admite e amplia) e **predestinação ao par** (que Kardec recusa). A afeição que remonta às existências anteriores não implica que cada Espírito tenha uma única "alma gêmea". Ver [[wiki/divergencias/almas-irmas-criadas-aos-pares]]. Eixo 5.
 
 ### 6. Confissão reencarnatória de Emmanuel — Públio Lêntulus
 
-[[wiki/obras/ha-dois-mil-anos]] (1939) é, ela mesma, um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita — não em registro teórico, mas em primeira pessoa. Emmanuel narra sua trajetória pelo ciclo Públio Lêntulus Sura → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] → Espírito comunicante. O sonho-revelação no capítulo "Dois amigos" (citado integralmente em [[wiki/conceitos/reencarnacao]]) articula em chave narrativa o que LE q. 167 e q. 199 descrevem em chave doutrinária: "viverás numa época de maravilhosos fulgores espirituais, lutando com todas as situações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques tua consciência denegrida". Eixos 1, 3 e 5.
+[[wiki/obras/ha-dois-mil-anos]] (1940) é, ela mesma, um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita — não em registro teórico, mas em primeira pessoa. Emmanuel narra sua trajetória pelo ciclo Públio Lêntulus Sura → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] → Espírito comunicante. O sonho-revelação no capítulo "Dois amigos" (citado integralmente em [[wiki/conceitos/reencarnacao]]) articula em chave narrativa o que LE q. 167 e q. 199 descrevem em chave doutrinária: "Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as provações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques a tua consciência denegrida". Eixos 1, 3 e 5.
 
 ---
 
@@ -473,6 +473,6 @@ A parábola dos dois industriais é autossuficiente. **Sugestão pedagógica**: 
 - Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. I, itens 32–34 (justiça distributiva). Edição: [[raw/kardec/pentateuco/genese]].
 - Denis, Léon. *O Problema do Ser e do Destino*, Parte 2 (caps. 13–19 — defesa filosófica da reencarnação, provas experimentais, antecedentes históricos). Trad. Homero Dias de Carvalho. CELD, 2011.
 - Denis, Léon. *Cristianismo e Espiritismo*, caps. III–IV, VI; nota complementar nº 5 (reencarnação no Cristianismo primitivo). Trad. Albertina Escudeiro Sêco. CELD, 2012.
-- Xavier, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Cap. "Dois amigos" (tribunal espiritual e programa expiatório de Públio Lêntulus). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- Xavier, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Cap. "Dois amigos" (tribunal espiritual e programa expiatório de Públio Lêntulus). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - Xavier, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Caps. 13–15 (planejamento reencarnatório, fecundação assistida, fracasso reencarnatório). Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - Xavier, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. FEB, 1954. Caps. 28–29 (mecânica fluídica da gestação).

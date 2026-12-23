@@ -11,9 +11,9 @@ status: ativo
 
 ## Definição
 
-Segunda lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. II (q. 649–673).
+Primeira lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. II (q. 649–673).
 
-> "Em que consiste a adoração? — Na elevação do pensamento a Deus. Dele, pela adoração, aproxima o homem sua alma." (LE, q. 649)
+> "Em que consiste a adoração? — Na elevação do pensamento a Deus. Deste, pela adoração, aproxima o homem sua alma." (LE, q. 649)
 
 É o primeiro movimento da alma diante de Deus: reconhecimento, aproximação, comunhão.
 
@@ -69,7 +69,7 @@ Para o estudo espírita:
 
 1. **A "ação de graças" (gr. *eucharistia*)** é parte estruturante da prece, não apêndice opcional. Eco direto de LE q. 659 — a prece pode propor-se a "louvar, **pedir**, **agradecer**". Sem o agradecimento, a prece pendinte fica truncada.
 2. **A disciplina mental de Fp 4:8** prepara o solo da adoração. A oração não brota de uma mente entupida de ressentimento, fofoca ou desejo desordenado — brota da atenção dirigida ao bom, ao verdadeiro, ao justo. Para o Espiritismo, é também sintonia mediúnica positiva (LM 2ª parte cap. XX): o pensamento dirigido aos bons Espíritos abre o canal; o pensamento dirigido às misérias do dia a dia o fecha.
-3. **A [[wiki/conceitos/gratidao|gratidão]] é virtude conquistada**, não estado natural. Quem não treina a atenção em direção ao bom não sente espontaneamente o impulso de agradecer. A "ação de graças" é portanto **disciplina**, em paralelo com o contentamento aprendido de Fp 4:11–13 ([[wiki/conceitos/contentamento]]). O tratamento sistemático mais extenso desta articulação na literatura espírita brasileira está em [[wiki/obras/psicologia-da-gratidao]] (Joanna de Ângelis / Divaldo, 2011) — vol. 16 da Série Psicológica.
+3. **A [[wiki/conceitos/gratidao|gratidão]] é virtude conquistada**, não estado natural. Quem não treina a atenção em direção ao bom não sente espontaneamente o impulso de agradecer. A "ação de graças" é portanto **disciplina**, em paralelo com o contentamento aprendido de Fp 4:11–13 ([[wiki/conceitos/contentamento]]). Tratamento monográfico desta articulação em [[wiki/obras/psicologia-da-gratidao]] (Joanna de Ângelis / Divaldo, 2011) — vol. 16 da Série Psicológica.
 
 
 

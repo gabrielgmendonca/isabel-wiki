@@ -18,7 +18,7 @@ Parábola narrada por Jesus em Lucas 15:8–10, integrando a tríade que o evang
 
 ## Ensino de Kardec
 
-Kardec aborda o tema no ESE, cap. XI ("Amar o próximo como a si mesmo"), tratando conjuntamente as três parábolas de Lucas 15. A tríade — ovelha, dracma, filho pródigo — expressa uma única lição modulada em três registros: o céu festeja cada pecador que se arrepende, e a Providência jamais desiste de quem se desviou. A imagem da dona de casa que varre cômodo por cômodo, à luz da candeia, é símbolo da **busca ativa** do Alto: não é o faltoso apenas que retorna — é também o Pai que o procura.
+Kardec não comenta esta parábola no Pentateuco; a leitura a seguir é do estudante, à luz do que ele ensina sobre o arrependimento e a temporalidade das penas (LE, q. 1009; C&I, 1ª parte, cap. VII). A tríade — ovelha, dracma, filho pródigo — expressa uma única lição modulada em três registros: o céu festeja cada pecador que se arrepende, e a Providência jamais desiste de quem se desviou. A imagem da dona de casa que varre cômodo por cômodo, à luz da candeia, é símbolo da **busca ativa** do Alto: não é o faltoso apenas que retorna — é também o Pai que o procura.
 
 A lógica espírita completa a parábola: nenhum Espírito se perde em definitivo. O tempo da misericórdia divina é a eternidade, e as reencarnações sucessivas são as sucessivas "varreduras" da casa, até que a dracma — a alma desviada — seja reencontrada e reintegrada ao tesouro (LE, q. 1009; C&I, 1ª parte, cap. VII). O pastor que busca a ovelha, a mulher que busca a dracma e o pai que acolhe o filho pródigo são três faces da mesma Providência.
 
@@ -31,11 +31,11 @@ Consolida a atitude espírita diante do erro alheio: não há pecador desprezív
 - [[wiki/conceitos/parabola-da-ovelha-perdida]]
 - [[wiki/conceitos/parabola-do-filho-prodigo]]
 - [[wiki/conceitos/arrependimento]]
-- [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. XI
+- [[wiki/obras/ceu-e-inferno]] — 1ª parte, cap. VII
 - [[wiki/obras/evangelho-segundo-lucas]] — cap. 15
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XI. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Livro dos Espíritos*, q. 1009. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). S. Lucas, 15:8–10.

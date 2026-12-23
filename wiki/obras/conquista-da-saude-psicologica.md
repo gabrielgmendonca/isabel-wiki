@@ -35,21 +35,21 @@ Divaldo abre com exemplos históricos para ilustrar como conflitos não resolvid
 
 - **O padre Du Allier** (1ª Guerra Mundial): sacerdote condecorado que atuava nos campos de batalha. Apesar do heroísmo, os psicólogos da época o diagnosticaram com transtorno neurótico — ele havia criado um conflito interior, acreditando que a guerra era resultado do seu desamor, e se autoflagelava para aplacar a angústia.
 - **O amigo de Grieg** (provável referência): jovem apaixonado por uma bailarina que, não logrando o casamento, trancou-se no quarto e mergulhou em depressão profunda.
-- **Franz Liszt** (1811–1886): aos 17 anos, apaixonado, foi rejeitado pelo pai da moça e quis entrar para a vida religiosa. O pastor reconheceu a fuga psicológica e recusou. Liszt ficou prostrado até que a luz do sol, entrando pela janela, o despertou — "o mundo perdeu um apaixonado mas ganhou um excelente compositor."
+- **Franz Liszt** (1811–1886): aos 17 anos, apaixonado, foi rejeitado pelo pai da moça e quis entrar para a vida religiosa. O pastor reconheceu a fuga psicológica e recusou. Liszt ficou prostrado até que a luz do sol, entrando pela janela, o despertou — "o mundo perdeu naturalmente um apaixonado mas ganhou um excelente compositor."
 - **Auguste Comte** (1798–1857): criador do positivismo. Apesar do ceticismo religioso, após a morte de sua amada Clotilde de Vaux, passou a colocar a cadeira dela diante dos discípulos e recitar jaculatórias antes das aulas — comportamento ritualístico que os estudiosos classificaram como transtorno neurótico.
 
 ### 2. Mediunidade como fator ignorado pela ciência
 
-A "santa estática de Caldaro" (provável referência a Teresa Neumann ou Maria von Mörl): mística que durante 21 anos entrava em transe, apresentava estigmas toda sexta-feira, e quase não se alimentava. Os psiquiatras do séc. XIX a diagnosticaram como histérica com tendência esquizofrênica.
+A santa extática de Caldaro (na transcrição, "santa estática de caldara"; provável referência a Maria von Mörl, de Kaltern/Caldaro, no Tirol): mística que durante 21 anos entrava em transe, apresentava estigmas toda sexta-feira, e quase não se alimentava. Os psiquiatras do séc. XIX a diagnosticaram como histérica com tendência esquizofrênica.
 
-Divaldo argumenta que se equivocaram: ela era portadora de uma faculdade parapsíquica que Charles Richet estudou por 40 anos e que Allan Kardec denominou **mediunidade** — "a faculdade que permite o indivíduo estar entre dois pontos, tornando-se intermediário de dois mundos" (cf. LM, 2ª parte, cap. XIV, item 159).
+Divaldo argumenta que se equivocaram: ela era portadora de uma faculdade parapsíquica que Charles Richet estudou por 40 anos e que Allan Kardec denominou **mediunidade** — "a faculdade que permite o indivíduo estar entre dois pontos, tornando-se [...] intermediário de dois mundos" (cf. LM, 2ª parte, cap. XIV, item 159).
 
 ### 3. Freud, melancolia e depressão
 
 Divaldo traça a evolução do conceito:
 
 - **Freud** (~1900): na raiz do conflito neurótico está o distúrbio de natureza sexual (libido). Publicou obra sobre melancolia, distinguindo tristeza normal (até 4 semanas) de patológica (além disso). Melancolia como resultado da "perda" — emprego, objeto, relacionamento, ente querido.
-- **Divaldo contesta a noção de "perda":** "Nós perdemos óculos, telefones celulares, chaves. Pessoas não se perdem — pessoas desencarnam depois de realizar a sua tarefa na jornada terrestre."
+- **Divaldo contesta a noção de "perda":** "pessoas não se perdem, pessoas desencarnam depois de realizar a sua tarefa na jornada terrestre."
 - **Psicose maníaco-depressiva → transtorno bipolar da afetividade**: a evolução diagnóstica que reconheceu o componente afetivo.
 
 ### 4. Depressão: pandemia moderna
@@ -69,23 +69,23 @@ Cita a OMS e o livro *O Demônio do Meio-Dia* de Andrew Solomon: ~50 milhões de
 
 Divaldo apresenta a evolução das estimativas de neurônios cerebrais (5 bilhões → 50 bilhões → 100 bilhões) para argumentar que o envelhecimento mental não é por falta de neurônios, mas por "preguiça mental." Ilustra com a história da senhora francesa de 86 anos estudando antropologia na Universidade de Lyon, que pretendia montar consultório após se formar.
 
-**Tese central:** "O cérebro não produz o pensamento — o cérebro é a organização fisiológica que decodifica o pensamento. A mente dele se serve, mas não é da sua autoria." Quando a mente estimula os neurônios, os axônios produzem dendritos (ramificações) que mantêm as sinapses ativas.
+**Tese central:** "O cérebro que produz o pensamento — o cérebro é a organização fisiológica que decodifica o pensamento. A mente que dele se sentia mas que não é da sua autoria." Quando a mente estimula os neurônios, os axônios produzem dendritos (ramificações) que mantêm as sinapses ativas.
 
 **Mecanismo da depressão:** carência de neuropeptídeos — serotonina, noradrenalina e dopamina. A farmacologia moderna (antidepressivos) age forrando o neurônio com substâncias que restabelecem a neurocomunicação.
 
 ### 6. Lei de causa e efeito
 
-Kardec substituiu o termo "karma" (da tradição indiana/budista, impositivo e fatalista) pela **lei de causa e efeito** — lei da física aplicada à moral: "todo efeito vem de uma causa; todo efeito inteligente vem de uma causa inteligente" (cf. LE, Introdução, item IV).
+Divaldo contrapõe o "karma" (da tradição indiana/budista, impositivo e fatalista, na leitura dele) à **lei de causa e efeito** — lei da física aplicada à moral: "todo efeito vem de uma causa logo todo efeito inteligente vem de uma causa inteligente" (palavras de Divaldo; o axioma, em Kardec: LE, Prolegômenos).
 
 Diferença fundamental: no Espiritismo, doutrina cristã, "pelo bem que eu faço, eu me reabilito do mal que fiz." Não se está na Terra para sofrer, mas para recuperar-se. O perdão reorganiza as leis e liberta devedor e credor.
 
-Chico Xavier (citado por Divaldo): "Se nós estivéssemos sujeitos apenas à lei de justiça, não teríamos a oportunidade de reencarnar por falta de mérito. Mas como Deus é Amor, ele aciona a lei de misericórdia, que nos abre espaço para a reabilitação."
+Chico Xavier (citado por Divaldo): "Se nós estivéssemos sujeitos apenas ali de justiça [...] não teríamos a oportunidade de reencarnar por falta de mérito. Mas como Deus é Amor, ele aciona a lei de misericórdia, que nos abre espaço para a reabilitação."
 
 ### 7. Obsessão espiritual e ondas de Espíritos
 
-Divaldo conecta obsessão à depressão: Espíritos que ofendemos, maltratamos ou traímos em existências passadas, não tendo perdoado, nos atraem por lei de afinidade — "onde está o devedor, logo ao seu lado está o cobrador" (cf. LM, 2ª parte, cap. XXIII, item 245).
+Divaldo conecta obsessão à depressão: Espíritos que ofendemos, maltratamos ou traímos em existências passadas, não tendo perdoado, nos atraem por lei de afinidade — onde "está o devedor, logo ao seu lado está o cobrador" (cf. LM, 2ª parte, cap. XXIII, item 245).
 
-Cita Kardec em *A Gênese* sobre as "ondas de Espíritos" que periodicamente invadem a Terra:
+Cita Kardec em *A Gênese*, que teria falado das tribos bárbaras do passado, e fala por conta própria em "ondas de espíritos" na atualidade. O que a *Gênese* diz é outra coisa, a emigração dos Espíritos que não acompanham o progresso:
 
 > "Havendo chegado o tempo, grande emigração se verifica dos que a habitam: a dos que praticam o mal pelo mal, ainda não tocados pelo sentimento do bem, os quais, já não sendo dignos do planeta transformado, serão excluídos [...]. Substituí-los-ão Espíritos melhores, que farão reinem em seu seio a justiça, a paz e a fraternidade." (Gênese, cap. XVIII, item 27)
 
@@ -97,7 +97,7 @@ Divaldo faz analogia com as invasões bárbaras da Idade Média — hunos, godos
 
 Referenciando a psicanalista alemã Hanna Wolff (*Jesus als Psychotherapeut* / *Jesus Psicoterapeuta*), Divaldo apresenta Jesus como "o mais notável psicoterapeuta da humanidade." Jesus via a causa da enfermidade e iniciava a autocura pela fé:
 
-> "Credes vós que eu posso fazer isso?" (Mateus 9:28)
+> "Credes vós que eu possa fazer isto?" (Mateus 9:28)
 > "Se tu podes crer, tudo é possível ao que crê." (Marcos 9:23)
 
 A pergunta era psicoterapêutica: ao responder "sim", o doente já iniciava a autocura, pois seus neurônios começavam a produzir serotonina, noradrenalina e dopamina pela mudança mental.
@@ -107,7 +107,7 @@ A pergunta era psicoterapêutica: ao responder "sim", o doente já iniciava a au
 Divaldo afirma que pesquisas de Harvard demonstraram que amar e perdoar produzem vibrações que fortalecem o sistema imunológico, enquanto ressentimento e ciúme produzem campos energéticos que desagregam as defesas orgânicas.
 
 > [!note] Sobre a referência científica
-> Não foi possível identificar "dois físicos quânticos de Harvard" que tenham publicado exatamente esse estudo. A afirmação é provavelmente uma conflação popularizada de pesquisas reais:
+> Não foi possível identificar *dois físicos quânticos de Harvard* que tenham publicado exatamente esse estudo. A afirmação é provavelmente uma conflação popularizada de pesquisas reais:
 >
 > - **Candace Pert** (1946–2013): neurocientista do Johns Hopkins/NIMH que descobriu os receptores opioides e demonstrou que neuropeptídeos conectam cérebro, sistema imunológico e glândulas endócrinas. Sua obra *Molecules of Emotion* (1997) popularizou a ideia de que emoções positivas fortalecem a imunidade. Os "64 neuropeptídeos" mencionados por Divaldo são referência provável ao catálogo de Pert.
 > - **Herbert Benson** (1935–2022): cardiologista de Harvard que documentou a "resposta de relaxamento" — benefícios fisiológicos mensuráveis (redução de cortisol, fortalecimento imunológico) da meditação e da prece. Pesquisa real de Harvard, mas sem relação com física quântica.
@@ -124,11 +124,11 @@ Divaldo defende a integração de tratamentos:
 3. **Terapêutica espírita**: passes (fluidoterapia), água fluidificada/magnetizada, palestras doutrinárias, Evangelho-terapia
 4. **Reforma íntima pessoal**: redescobrir o amor, abandonar a queixa, cultivar alegria, orar, tornar-se útil
 
-"Espiritismo me deu os instrumentos para eu administrar os problemas. Os problemas não me perturbam — fazem parte da minha agenda, que eu administro."
+"Espiritismo me deu os instrumentos para eu administrar os problemas então Os problemas não me perturbam — fazem parte da minha agenda, que eu administro."
 
 ### 11. Transição planetária
 
-Encerra vinculando tudo ao momento de transição: "Vivemos o grande momento da nossa transformação moral [...] quando se está construindo a era nova do Espírito Imortal, às vésperas da grande mudança de mundo de provas e de expiação para mundo de regeneração."
+Encerra vinculando tudo ao momento de transição: "Vivemos o grande momento da nossa transformação moral" — e, antes, "quando se está construindo a era nova do Espírito Imortal, às vés da grande mudança de mundo de provas e de expiação para mundo de regeneração."
 
 ## Temas centrais
 
@@ -160,9 +160,9 @@ Encerra vinculando tudo ao momento de transição: "Vivemos o grande momento da 
 - [[wiki/personalidades/allan-kardec]] — codificador, referenciado extensivamente
 - [[wiki/personalidades/jesus]] — modelo de psicoterapeuta
 
-### Personalidades históricas mencionadas (sem página na wiki)
+### Personalidades históricas mencionadas
 
-- Sigmund Freud, Émile Kraepelin, Auguste Comte, Franz Liszt, Charles Richet, Hanna Wolff, Elisabeth Kübler-Ross, Andrew Solomon, Candace Pert (provável), Herbert Benson (provável), Chico Xavier
+- Sigmund Freud, Émile Kraepelin, Auguste Comte, Franz Liszt, [[wiki/personalidades/charles-richet|Charles Richet]], Hanna Wolff, Elisabeth Kübler-Ross, Andrew Solomon, Candace Pert (provável), Herbert Benson (provável), [[wiki/personalidades/chico-xavier|Chico Xavier]]
 
 ## Fontes
 

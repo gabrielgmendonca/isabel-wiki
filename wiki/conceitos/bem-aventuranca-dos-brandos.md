@@ -16,7 +16,7 @@ Terceira bem-aventurança do Sermão da Montanha: *"Bem-aventurados os que são 
 
 ### Brandura como lei
 
-"Por estas máximas, Jesus faz da brandura, da moderação, da mansuetude, da afabilidade e da paciência, uma lei. Condena, por conseguinte, a violência, a cólera e até toda expressão descortês de que alguém possa usar para com seus semelhantes" (ESE, cap. IX, item 4). A recomendação vai muito além do gesto: atinge a palavra e o pensamento. Jesus adverte que até "aquele que se puser em cólera contra seu irmão merecerá condenação" (S. Mateus, 5:22), porque "toda palavra ofensiva exprime um sentimento contrário à lei do amor e da caridade" (ESE, cap. IX, item 4).
+"Por estas máximas, Jesus faz da brandura, da moderação, da mansuetude, da afabilidade e da paciência, uma lei. Condena, por conseguinte, a violência, a cólera e até toda expressão descortês de que alguém possa usar para com seus semelhantes" (ESE, cap. IX, item 4). A recomendação vai muito além do gesto: atinge a palavra e o pensamento. Jesus adverte que até aquele "que se puser em cólera contra seu irmão merecerá condenação" (S. Mateus, 5:22), porque "toda palavra ofensiva exprime um sentimento contrário à lei do amor e da caridade" (ESE, cap. IX, item 4).
 
 ### "Possuirão a Terra" — a Terra regenerada
 
@@ -36,7 +36,7 @@ Os Espíritos esclarecem o risco da aparência. "A educação e a frequentação
 
 ### A cólera como sintoma de orgulho
 
-"O orgulho vos induz a julgar-vos mais do que sois (...). Que é o que vos faz repelir, coléricos, os mais ponderados conselhos, senão o orgulho ferido por uma contradição?" (Espírito protetor, ESE, cap. IX, item 9). A raiz da violência é quase sempre o amor-próprio ferido; a brandura exige, portanto, humildade. E Kardec desfaz a desculpa fisiológica: "O corpo não dá cólera àquele que não na tem. (...) Todas as virtudes e todos os vícios são inerentes ao Espírito" (ESE, cap. IX, item 10).
+"O orgulho vos induz a julgar-vos mais do que sois (...). Que é o que vos faz repelir, coléricos, os mais ponderados conselhos, senão o orgulho ferido por uma contradição?" (Espírito protetor, ESE, cap. IX, item 9). A raiz da violência é quase sempre o amor-próprio ferido; a brandura exige, portanto, humildade. E Hahnemann, em comunicação espiritual, desfaz a desculpa fisiológica: "O corpo não dá cólera àquele que não na tem. (...) Todas as virtudes e todos os vícios são inerentes ao Espírito" (ESE, cap. IX, item 10).
 
 ## Desdobramentos
 
@@ -73,5 +73,5 @@ A prática da bem-aventurança começa no controle da palavra: silenciar a respo
 ## Fontes
 
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. IX ("Bem-aventurados os que são brandos e pacíficos"), itens 1–10.
-- Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. XVIII ("Os tempos chegados"), sobre a transição planetária.
+- Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. XVIII ("São chegados os tempos"), sobre a transição planetária.
 - *Novo Testamento*. S. Mateus 5:5, 21–22.

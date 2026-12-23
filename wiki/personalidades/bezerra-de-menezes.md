@@ -27,7 +27,7 @@ Articulador-chave da consolidação institucional do Espiritismo no Brasil. Sua 
 - **Consolidação da Federação Espírita Brasileira** (1895): em noite memorável de julho desse ano, Bezerra assume a direção de todos os trabalhos de Ismael no Brasil, fixando a FEB como sede tangível do Grupo Ismael e centralizando a Assistência aos Necessitados (fundada em 1890).
 - **Inflexão para a caridade prática**: sob orientação direta de Jesus (cap. 28: *"a caridade valerá mais que todas as ciências e filosofias"*), estrutura a doutrina brasileira em torno da assistência aos necessitados — vertente que diferenciará o Espiritismo no Brasil das vertentes europeias mais experimentais ou filosóficas.
 
-Após sua desencarnação em 1900, Bezerra é considerado, por convenção pacífica do movimento espírita brasileiro, o "**continuador da obra de Kardec no Brasil**".
+Após sua desencarnação em 1900, Bezerra é considerado, por convenção pacífica do movimento espírita brasileiro, o **continuador da obra de Kardec no Brasil**.
 
 ## Obras associadas
 
@@ -36,7 +36,6 @@ Bezerra deixou produção doutrinária encarnada significativa, publicada parcia
 - *A Loucura sob Novo Prisma* (FEB) — estudo médico-espírita da loucura como obsessão.
 - *Estudos Filosóficos* (FEB — coletânea póstuma das colunas em *O País* sob o pseudônimo Max) — 2 volumes.
 - *A Casa Assombrada* (FEB) — romance espírita.
-- *Memórias Póstumas* — psicografia atribuída a Bezerra desencarnado, recebida por diversos médiuns.
 
 Catálogo ativo na loja FEB Editora (scrape em 2026-05-15) — títulos sob o filtro de autor de Bezerra de Menezes, sem página própria em `wiki/obras/`:
 
@@ -52,13 +51,13 @@ Nenhuma página própria na wiki ainda — candidatas a futuro `/ingest`. Lista 
 
 ## Citações relevantes
 
-Da designação de Bezerra em assembleia espiritual, antes do fim do Primeiro Reinado, narrada no cap. 22 de *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo]]* — Ismael dirige-se ao "dedicado e fiel discípulo" escolhido:
+Da designação de Bezerra em assembleia espiritual, antes do fim do Primeiro Reinado, narrada no cap. 22 de *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo]]* — Ismael dirige-se ao dedicado e fiel discípulo escolhido:
 
 > "Descerás às lutas terrestres com o objetivo de concentrar as nossas energias no país do Cruzeiro, dirigindo-as para o alvo sagrado dos nossos esforços. Arregimentarás todos os elementos dispersos com as dedicações do teu espírito, a fim de que possamos criar o nosso núcleo de atividades espirituais, dentro dos elevados propósitos de reforma e regeneração. […] Se a luta vai ser grande, considera que não será menor a compensação do Senhor, dele que é o caminho, a verdade e a vida…"
 
 E, sobre seu chamado ao apostolado em 1885, descrita no cap. 23:
 
-> "Bezerra de Menezes traz consigo a palma da harmonia, serenando todos os conflitos. Estabelece a prudência e a discrição, entre os temperamentos mais veementes e combativos. A obra de Ismael, no que se referia às luzes sublimes do Consolador, estava definitivamente instalada na pátria do Cruzeiro, apesar da precariedade do concurso dos homens."
+> "Bezerra de Menezes traz consigo a palma da harmonia, serenando todos os conflitos. Estabelece a prudência e a discrição, entre os temperamentos mais veementes e combativos. A obra de Ismael, no que se refere às luzes sublimes do Consolador, estava definitivamente instalada na pátria do Cruzeiro, apesar da precariedade do concurso dos homens."
 
 ## Como autor espiritual e orientador de Yvonne Pereira
 

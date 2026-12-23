@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição
 
-**Numinoso** (do latim *numen* — gênio criativo, energia, divindade) é categoria empírica do religioso introduzida pelo teólogo alemão **Rudolf Otto** em *A ideia do Sagrado* (*Das Heilige*, 1917) e adotada por Carl Gustav Jung como descrição do encontro com o sagrado em chave psicológica. Designa a qualidade do que é "mais do que humano" — *mysterium tremendum et fascinans* — apreendida em experiências transpessoais ou imediatas com a transcendência.
+**Numinoso** (do latim *numen* — gênio criativo, energia, divindade) é categoria empírica do religioso introduzida pelo teólogo alemão **Rudolf Otto** em *A ideia do Sagrado* (*Das Heilige*, 1917) e adotada por Carl Gustav Jung como descrição do encontro com o sagrado em chave psicológica. Designa a qualidade do que é *mais do que humano* — *mysterium tremendum et fascinans* — apreendida em experiências transpessoais ou imediatas com a transcendência.
 
 Joanna de Ângelis, em [[wiki/obras/triunfo-pessoal|Triunfo Pessoal]] cap. 11 (2002), apropria o vocabulário de Otto/Jung como **ponto culminante** do processo terapêutico e existencial, equiparando-o operacionalmente ao "encontro com o Deus interno", ao samadhi, ao Reino dos Céus e ao Self pleno:
 
@@ -22,11 +22,11 @@ A experiência numinosa é descrita como **individual, intransferível e enrique
 
 Kardec não usa o termo "numinoso" — é vocabulário do século XX. Mas o **fenômeno** que ele descreve corresponde, no Pentateuco, à **percepção da presença divina na consciência** e à experiência mística autêntica, que Kardec não rejeita — distingue, sim, da dogmatização sectária:
 
-> *"Existe Deus. — Quem prova a existência de Deus? Esta máxima de axioma que aplicais às vossas ciências: 'Não há efeito sem causa.' Procurai a causa de tudo o que não é obra do homem e a vossa razão responderá."* (LE, q. 4)
+> *"Onde se pode encontrar a prova da existência de Deus? — Num axioma que aplicais às vossas ciências: Não há efeito sem causa. Procurai a causa de tudo o que não é obra do homem e a vossa razão responderá."* (LE, q. 4)
 
-> *"A lei de Deus está escrita na consciência."* (LE, q. 621)
+> *"Onde está escrita a lei de Deus? — Na consciência."* (LE, q. 621)
 
-A tradição de Kardec reconhece a **experiência transcendente** como elemento da Quinta Revelação — comunicação espiritual, intuição superior, "iluminação" — distinguindo-a do fanatismo dogmático e do misticismo regressivo. Em [[wiki/obras/genese|A Gênese]] cap. XV, os "milagres" do Antigo e Novo Testamento são relidos como manifestações ordinárias da lei espiritual — não como sobrenatural arbitrário.
+O Espiritismo admite a **experiência transcendente** — comunicação espiritual, intuição, êxtase (LE, q. 439–446) — e a submete ao exame da razão. Em [[wiki/obras/genese|A Gênese]] cap. XV, os "milagres" do Evangelho são relidos como efeitos de leis naturais — não como sobrenatural arbitrário.
 
 ## Desdobramentos — Joanna de Ângelis
 
@@ -52,7 +52,7 @@ A obra encerra com a citação do próprio Jung: *"O homem não muda, na morte, 
 
 ### A meta-síntese em *Em Busca da Verdade* (2009)
 
-Em [[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]] (LEAL, 2009 — Série Psicológica vol. 15), o estado numinoso aparece como **meta-síntese declarada da terapêutica espírito-junguiana**, equiparado a *sukha* (sânscrito = bem-estar pleno) e ao Reino dos Céus, e atingido pela integração ego↔Self e diluição da [[wiki/conceitos/individuacao|sombra]]. A obra é dedicada explicitamente, no prefácio, a "fazer uma ponte de perfeita identificação com a psicologia analítica" de Jung — e o numinoso é o ponto culminante recorrente do programa. Já no cap. 1 a meta é nomeada (*"Sendo o Self o arquétipo básico da vida consciente, o princípio inteligente, ele é o somatório de todas as experiências evolutivas, sempre avançando na direção do estado numinoso"*); o cap. 2 (Filho Pródigo) lê o pai misericordioso como "o estado numinoso que sempre esteve ao alcance"; o cap. 10 fecha articulando o numinoso com a fatalidade da morte (*"o oposto de morte não é vida, mas renascimento"* + LE q. 540 + 1Co 15:55) — o numinoso é o telos da imortalidade, não meta de uma só existência.
+Em [[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]] (LEAL, 2009 — Série Psicológica vol. 15), o estado numinoso aparece como **meta-síntese declarada da terapêutica espírito-junguiana**, equiparado a *sukha* (sânscrito = bem-estar pleno) e ao Reino dos Céus, e atingido pela integração ego↔Self e diluição da [[wiki/conceitos/individuacao|sombra]]. A obra é dedicada explicitamente, no prefácio, a "fazer uma ponte de perfeita identificação com a psicologia analítica" de Jung — e o numinoso é o ponto culminante recorrente do programa. Já no cap. 1 a meta é nomeada (*"Sendo o Self o arquétipo básico da vida consciente, o princípio inteligente, ele é o somatório de todas as experiências evolutivas, sempre avançando na direção do estado numinoso"*); o cap. 2 (Filho Pródigo) lê o pai misericordioso como "o estado numinoso — sempre esteve ao" alcance; o cap. 10 fecha articulando o numinoso com a fatalidade da morte (*"o oposto de morte não é vida, mas renascimento"* + LE q. 540 + 1Co 15:55) — o numinoso é o telos da imortalidade, não meta de uma só existência.
 
 ## Aplicação prática
 
@@ -66,8 +66,8 @@ A **terapêutica orientada para o numinoso** integra três níveis em Joanna:
 
 Não há divergência estrutural com Kardec. Joanna usa o vocabulário do numinoso como **categoria descritiva** da experiência espiritual, integrada à tripartição Espírito-perispírito-matéria. Cuidados pontuais:
 
-- **"Self como Deus interno"** — fórmula que pode resvalar para imanentismo. O Espiritismo preserva a distinção Criador-criatura: o "Deus interno" é a presença de Deus na consciência (LE q. 621), não identidade ontológica entre Espírito-criatura e Criador.
-- **"Inconsciente coletivo como manifestação do numinoso"** — formulação junguiana adotada por Joanna; à luz de Kardec, é o Espírito-criatura que percebe Deus através de sua faculdade própria, não o coletivo da espécie. Ver [[wiki/conceitos/individuacao#A discordância parcial nominal de Jung|individuação — discordância de Jung]].
+- **"O Self, também reconhecido como o Deus em nós"** (*Triunfo Pessoal*) — expressão que pode resvalar para imanentismo. O Espiritismo preserva a distinção Criador-criatura: o "Deus interno" é a presença de Deus na consciência (LE q. 621), não identidade ontológica entre Espírito-criatura e Criador.
+- **"O numinoso se expressa em manifestação do inconsciente coletivo"** (*Triunfo Pessoal*) — formulação junguiana adotada por Joanna; à luz de Kardec, é o Espírito-criatura que percebe Deus através de sua faculdade própria, não o coletivo da espécie. Ver [[wiki/conceitos/individuacao#A discordância parcial nominal de Jung|individuação — discordância de Jung]].
 
 A síntese permanece de Kardec: a experiência numinosa, descrita pela teologia (Otto) e pela psicologia analítica (Jung), corresponde no corpus de Kardec à **percepção viva da Lei de Deus na consciência** (LE q. 621), à **comunicação superior** (LM cap. XX) e à **fé raciocinada** (ESE cap. XIX, Mt 17:20).
 

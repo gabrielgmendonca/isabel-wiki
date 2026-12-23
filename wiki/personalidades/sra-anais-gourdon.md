@@ -35,4 +35,4 @@ Perguntada sobre por que sua linguagem é tão poética, incompatível com o mei
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A Sra. Anais Gourdon". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A Sra. Anais Gourdon". Trad. Maria Leonor Loureiro. IPEAK.

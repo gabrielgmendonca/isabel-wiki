@@ -18,21 +18,21 @@ Conjunto de faculdades superiores inerentes ao Espírito — vontade, consciênc
 
 ### Vontade
 
-A vontade é atributo essencial do Espírito. Kardec ensina que o Espírito age sobre a matéria por meio da vontade: Querendo, o Espírito atua sobre a matéria e pode, dentro de certos limites, modificar-lhe os efeitos (LE, q. 459). A vontade cresce com o adiantamento moral: quanto mais elevado o Espírito, maior o alcance de sua vontade (LE, q. 635).
+A vontade é atributo essencial do Espírito. Kardec ensina que os Espíritos atuam sobre os fluidos "empregando o pensamento e a vontade", que são para eles "o que é a mão para o homem" (Gênese, cap. XIV, item 14).
 
 ### Consciência
 
-Kardec distingue a consciência moral — a lei que Deus gravou no coração do homem (LE, q. 621) — como guia interior. Toda criatura racional traz em si o senso do bem e do mal, independentemente de instrução exterior.
+Kardec distingue a consciência moral — a lei de Deus, escrita "na consciência" (LE, q. 621) — como guia interior. Toda criatura racional traz em si o senso do bem e do mal, independentemente de instrução exterior.
 
 ### Livre-arbítrio
 
-O homem é livre em seus atos. O homem não é fatalmente conduzido ao mal; os atos que pratica não foram de antemão escritos (LE, q. 843). A liberdade cresce com o adiantamento do Espírito e diminui com a ignorância e as paixões (LE, q. 843–872).
+O homem é livre em seus atos. O homem não é fatalmente conduzido ao mal; os atos que pratica não foram previamente determinados (LE, q. 872). A liberdade cresce com o adiantamento do Espírito e diminui com a ignorância e as paixões (LE, q. 843–872).
 
 Ver [[wiki/conceitos/livre-arbitrio]], [[wiki/conceitos/leis-morais/lei-de-liberdade]].
 
 ### Pensamento
 
-O pensamento é atributo do Espírito, não do corpo. O cérebro serve de instrumento para sua manifestação na vida material, mas não o produz (LE, q. 89a).
+O pensamento é atributo do Espírito, não do corpo. O cérebro serve de instrumento para sua manifestação na vida material, mas não o produz: "Os órgãos são os instrumentos da manifestação das faculdades da alma" (LE, q. 369).
 
 ## Desenvolvimento por Léon Denis
 

@@ -22,11 +22,11 @@ A humildade é "ato de submissão a Deus", ao passo que o orgulho "é a revolta 
 
 ### Aquele que se eleva será rebaixado
 
-Jesus reforça o princípio em várias ocasiões: "aquele que se humilhar e se tornar pequeno como esta criança será o maior no reino dos céus" (S. Mateus, 18:4); "todo aquele que se eleva será rebaixado e todo aquele que se abaixa será elevado" (S. Lucas, 14:11). Kardec comenta que o Espiritismo confirma a teoria pelo exemplo: "na posição de grandes no mundo dos Espíritos" encontram-se "os que eram pequenos na Terra; e bem pequenos, muitas vezes, os que na Terra eram os maiores" (ESE, cap. VII, item 6). As virtudes são a única "grandeza que não se perde nunca"; riquezas, títulos e nobreza de nascimento ficam no túmulo.
+Jesus reforça o princípio em várias ocasiões: aquele "que se humilhar e se tornar pequeno como esta criança será o maior no reino dos céus" (S. Mateus, 18:4); "todo aquele que se eleva será rebaixado e todo aquele que se abaixa será elevado" (S. Lucas, 14:11). Kardec comenta que o Espiritismo confirma a teoria pelo exemplo: "na posição de grandes no mundo dos Espíritos" encontram-se "os que eram pequenos na Terra; e bem pequenos, muitas vezes, os que na Terra eram os maiores" (ESE, cap. VII, item 6). As virtudes são a única grandeza que não se perde nunca; riquezas, títulos e nobreza de nascimento ficam no túmulo.
 
 ### Mistérios ocultos aos doutos e aos prudentes
 
-"Graças te rendo, meu Pai, Senhor do céu e da Terra, por haveres ocultado estas coisas aos doutos e aos prudentes e por as teres revelado aos simples e aos pequenos" (S. Mateus, 11:25; ESE, cap. VII, item 7). Kardec explica que "simples e pequenos" são os humildes, "os que se humilham diante de Deus e não se consideram superiores a toda a gente", ao passo que os "doutos e prudentes" são "os orgulhosos, envaidecidos do seu saber mundano" (ESE, cap. VII, item 8). O Espiritismo confirma a regra: os Espíritos preferem ensinar "os que procuram, de boa-fé e com humildade, a luz" (ESE, cap. VII, item 9).
+"Graças te rendo, meu Pai, Senhor do céu e da Terra, por haveres ocultado estas coisas aos doutos e aos prudentes e por as teres revelado aos simples e aos pequenos" (S. Mateus, 11:25; ESE, cap. VII, item 7). Kardec explica que "simples e pequenos" são os humildes, "os que se humilham diante de Deus e não se consideram superiores a toda a gente", ao passo que os "doutos e prudentes" são "os orgulhosos, envaidecidos do seu saber mundano" (ESE, cap. VII, item 8). O Espiritismo confirma a regra: os Espíritos preferem ensinar os "que procuram, de boa-fé e com humildade, a luz" (ESE, cap. VII, item 9).
 
 ### O orgulho como fonte dos vícios
 
@@ -36,11 +36,11 @@ Toda a moral de Jesus, lembra Kardec, "se resume na caridade e na humildade, ist
 
 ### Diferença essencial em relação à leitura tradicional
 
-A incredulidade, lembra Kardec, zombou da máxima "tomando-a à letra" (ESE, cap. VII, item 2). A leitura espírita desfaz o equívoco: Jesus não exalta a ignorância, mas a humildade interior. Saber muito não é obstáculo — envaidecer-se do saber é. Por isso o sábio humilde e o simples sincero estão, ambos, no caminho do Reino; o orgulhoso, por mais instruído que seja, está fora.
+A incredulidade, lembra Kardec, zombou da máxima tomando-a à letra (ESE, cap. VII, item 2). A leitura espírita desfaz o equívoco: Jesus não exalta a ignorância, mas a humildade interior. Saber muito não é obstáculo — envaidecer-se do saber é. Por isso o sábio humilde e o simples sincero estão, ambos, no caminho do Reino; o orgulhoso, por mais instruído que seja, está fora.
 
 ### Base do progresso moral
 
-Como a humildade dispõe a alma a reconhecer suas faltas, ela é a porta de entrada para o progresso. O orgulho, ao contrário, é a fonte de todos os vícios, como a humildade é a fonte de todas as virtudes (ESE, cap. VII, item 5). Os Espíritos superiores, observa Kardec, são invariavelmente humildes; os orgulhosos denunciam-se pela vaidade das comunicações (LM, 2ª parte, cap. XXIV).
+Como a humildade dispõe a alma a reconhecer suas faltas, ela é a porta de entrada para o progresso. Jesus põe a humildade "na categoria das virtudes que aproximam de Deus e o orgulho entre os vícios que dele afastam a criatura" (ESE, cap. VII, item 2). Os Espíritos superiores, observa Kardec, são invariavelmente humildes; os orgulhosos denunciam-se pela vaidade das comunicações (LM, 2ª parte, cap. XXIV).
 
 ### A reencarnação ilustra a regra
 

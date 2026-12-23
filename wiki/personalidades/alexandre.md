@@ -10,9 +10,9 @@ status: rascunho
 
 ## Identificação
 
-Espírito missionário das atividades de **Comunicação** na colônia "Nosso Lar"; foi médico em encarnação anterior — André Luiz o reconhece pela competência técnica em anatomia, fisiologia e patologia que demonstra ao guiá-lo pelos casos clínicos do plano espiritual ao longo de *Missionários da Luz* (1945, 3º volume da série André Luiz). Há nove anos servia, à data da narrativa, num grupo espiritista da Crosta Brasileira (cap. 5). Vive em residência modesta na colônia; ao final do livro é convocado a "Esferas mais altas" em missão temporária e dispensa os sessenta e oito aprendizes diretos com a advertência expressa contra a **idolatria do mestre** (cap. 20).
+Instrutor espiritual que "desempenha elevadas funções em nosso Plano" (cap. 1), "ativo missionário das atividades de comunicação" (cap. 3), orientador de André Luiz em *Missionários da Luz* (1945, 3º volume da série André Luiz). O livro não informa quem foi na Terra nem que profissão exerceu. Há nove anos servia, "com algumas interrupções", à data da narrativa, num grupo espiritista da Crosta Brasileira (cap. 5). Ao final do livro é convocado a "Esferas mais altas" em missão temporária e dispensa os sessenta e oito aprendizes diretos com a advertência expressa contra a **idolatria do mestre** (cap. 20).
 
-Na hierarquia dos orientadores de André Luiz visíveis na série, Alexandre se posiciona ao lado de Aniceto (orientador de *Os Mensageiros*, 1944) e Clarêncio (orientador de *Nosso Lar*, 1944, e *Entre a Terra e o Céu*, 1954), abaixo de Calimério (que supervisiona a sessão de materialização — *Missionários da Luz*, cap. 10). Espírito de "humildade sem servilismo, superioridade sem afetação" (cap. 20).
+Na hierarquia dos orientadores de André Luiz visíveis na série, Alexandre se posiciona ao lado de Aniceto (orientador de *Os Mensageiros*, 1944) e Clarêncio (orientador de *Nosso Lar*, 1944, e *Entre a Terra e o Céu*, 1954), abaixo de Calimério (que supervisiona a sessão de materialização — *Missionários da Luz*, cap. 10). Espírito de humildade sem servilismo, superioridade sem afetação (cap. 20).
 
 ## Papel
 
@@ -23,9 +23,9 @@ Alexandre conduz André pela quase totalidade dos vinte episódios de *Missioná
 A pedagogia tem quatro marcas próprias:
 
 1. **Não doutrinar antes do tempo** — ao ver os obsidiados em cap. 18 sem cooperação ativa, formula a regra: "Apenas o doente convertido voluntariamente em médico de si mesmo atinge a cura positiva".
-2. **Conter o sentimentalismo do discípulo** — no cap. 8, recusa que André "salve" Marcondes de sítio inferior antes da hora: "um minuto de conversação atenciosa com as tentações pode induzir-nos a perder um século".
+2. **Conter o sentimentalismo do discípulo** — no cap. 8, recusa que André "salve" Marcondes de sítio inferior antes da hora: "Um minuto de conversação atenciosa com as tentações provocadoras do Plano inferior pode induzir-nos a perder um século".
 3. **Ausência educadora** — no cap. 20: "Junto do instrutor, o aprendiz, quase sempre, apenas observa. À distância, porém, experimenta e age, vivendo o que aprendeu".
-4. **Educar em vez de julgar** — no cap. 13, diante do desespero de Segismundo às vésperas do retorno, Alexandre o acolhe sem qualquer recriminação. A fórmula condensa o que [[wiki/conceitos/caridade]] de Kardec (ESE, cap. XV) entende por "indulgência para com as imperfeições": *"Espíritos superiores não ficam julgando pessoas, não recriminam — educam, orientam, explicam, chamam a atenção, dão indicativas."* Glosa em palestra por [[wiki/personalidades/haroldo-dutra-dias]] (*O Momento do Recomeço — cap. 13*), que identifica a postura como "o núcleo da caridade genuína".
+4. **Educar em vez de julgar** — no cap. 13, diante do desespero de Segismundo às vésperas do retorno, Alexandre o acolhe sem qualquer recriminação. A fórmula condensa o que [[wiki/conceitos/caridade]] de Kardec (ESE, cap. XV) entende por "indulgência para com as imperfeições". Na glosa de palestra de [[wiki/personalidades/haroldo-dutra-dias]] (*O Momento do Recomeço — cap. 13*): *"Espíritos superiores não ficam julgando pessoas, não julgam nossas atitudes, não recriminam. Eles educam, [...] orientam, explicam, chamam a atenção, dão indicativas, mas jamais recriminam."*
 
 ### A reencarnação de Segismundo (caps. 13–14)
 
@@ -33,12 +33,12 @@ Episódio mais técnico de toda a série André Luiz até 1945. Alexandre dirige
 
 - Preside a **reconciliação noturna** entre Adelino (encarnado) e Segismundo (reencarnante) por mediação do filhinho Joãozinho — o pensamento envenenado de Adelino "destruía a substância da hereditariedade, intoxicando a cromatina dentro da própria bolsa seminal".
 - Lê os **mapas cromossômicos** com Apuleio e os Construtores; verifica o "tubo arterial, na parte a dilatar-se para o mecanismo do coração", e diagnostica a futura cardiopatia que Segismundo terá na idade madura como consequência da falta antiga.
-- Supervisiona a **redução perispiritual** prévia à fecundação: "ao influxo magnético, a forma perispiritual de Segismundo tornava-se reduzida".
-- No instante da fecundação, dirige magneticamente "o elemento masculino mais apto" entre milhões de competidores até o núcleo do óvulo, "presidindo ao trabalho prévio de determinação do sexo do corpo a organizar-se".
+- Supervisiona a **redução perispiritual** prévia à fecundação: "ao influxo magnético [...] a forma perispiritual de Segismundo tornava-se reduzida".
+- No instante da fecundação, dirige magneticamente o elemento masculino mais apto entre milhões de competidores até o núcleo do óvulo, "presidindo ao trabalho prévio de determinação do sexo do corpo a organizar-se".
 
 ### Materialização e doutrinação
 
-No cap. 10, conduz André à sessão supervisionada por Calimério; explica o serviço de **ozonização** preliminar e os limites morais para esses trabalhos: "as sessões aparecem raramente; a homogeneidade aqui deve ser muito mais intensa". No cap. 17, organiza a doutrinação do sacerdote orgulhoso Marinho via Necésio (ex-padre intérprete) e o reencontro com a mãe, instruindo o doutrinador encarnado "diretamente, por intuição".
+No cap. 10, conduz André à sessão supervisionada por Calimério; explica o serviço de **ozonização** preliminar e os limites morais para esses trabalhos: as sessões "aparecem raramente; a homogeneidade aqui deve ser muito mais intensa". No cap. 17, organiza a doutrinação do sacerdote orgulhoso Marinho via Necésio (ex-padre intérprete) e o reencontro com a mãe, instruindo o doutrinador encarnado "diretamente, por intuição".
 
 ### Despedida e advertência contra a idolatria (cap. 20)
 
@@ -46,7 +46,7 @@ A última cena do livro é também o ato pedagógico mais memorável de Alexandr
 
 > "Este servo humilde não deve absorver o lugar que Jesus deve ocupar em suas vidas. É muito difícil descobrir o amor sem jaça e a ele nos entregarmos sem reservas. E porque essa dificuldade é flagrante em todos os caminhos de nossa evolução, quase sempre incidimos no velho erro da idolatria. [...] Respeitemo-nos mutuamente, na qualidade de irmãos congregados para a mesma obra do bem e da verdade, mas combatamos a idolatria." (cap. 20)
 
-A formulação tem matriz evangélica explícita ("não me chameis bom; um só é bom, que é Deus" — Mc 10:18) e ressoa em toda a doutrina do estudo espírita: o orientador é meio, não fim.
+A formulação lembra a resposta de Jesus ("Por que me chamas bom? Ninguém há bom senão um, que é Deus" — Mc 10:18) e ressoa em toda a doutrina do estudo espírita: o orientador é meio, não fim.
 
 ## Citações relevantes
 
@@ -60,11 +60,11 @@ A formulação tem matriz evangélica explícita ("não me chameis bom; um só �
 
 > "Combatamos a idolatria; bem-queiramo-nos uns aos outros, como Jesus nos amou; todavia, cooperemos contra a insuflação do exclusivismo destruidor." (*Missionários da Luz*, cap. 20)
 
-> "Espíritos superiores não ficam julgando pessoas, não recriminam — educam, orientam, explicam, chamam a atenção, dão indicativas." (Alexandre a Segismundo, *Missionários da Luz*, cap. 13 — glosa de [[wiki/personalidades/haroldo-dutra-dias]])
+> "Espíritos superiores não ficam julgando pessoas, não julgam nossas atitudes, não recriminam. Eles educam, [...] orientam, explicam, chamam a atenção, dão indicativas, mas jamais recriminam." ([[wiki/personalidades/haroldo-dutra-dias]], palestra *O Momento do Recomeço*, comentário ao cap. 13; a frase é do expositor, não de Alexandre)
 
 ## Obras associadas
 
-- [[wiki/obras/missionarios-da-luz]] — orientador da semana de aprendizado fenomenológico de André Luiz num grupo espiritista da Crosta; missionário das atividades de Comunicação.
+- [[wiki/obras/missionarios-da-luz]] — orientador do aprendizado de André Luiz num grupo espiritista da Crosta; missionário das atividades de Comunicação.
 
 ## Páginas relacionadas
 

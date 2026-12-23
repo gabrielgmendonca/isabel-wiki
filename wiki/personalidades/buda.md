@@ -15,7 +15,7 @@ status: ativo
 
 ## Identificação
 
-**Buda** (*Buddha*, "o Desperto") — título atribuído a **Siddhartha Gautama** (c. 563 a.C. – c. 483 a.C., segundo a cronologia tradicional), príncipe do clã *Sakya* (daí *Sakyamuni*, "o sábio dos Sakyas") no que hoje é o sopé do Himalaia, na fronteira entre a Índia e o Nepal. Fundador do **Budismo**.
+**Buda** (*Buddha*, "o Desperto") — título atribuído a **Siddhartha Gautama** (c. 563 a.C. – c. 483 a.C., segundo a cronologia tradicional), príncipe do clã *Sakya* (daí *Sakyamuni*, *o sábio dos Sakyas*) no que hoje é o sopé do Himalaia, na fronteira entre a Índia e o Nepal. Fundador do **Budismo**.
 
 Posição na linhagem espírita: **precursor não-cristão** que diagnosticou o sofrimento humano como problema central da existência e prescreveu disciplina ético-meditativa para sua superação. Análogo a [[wiki/personalidades/lao-tseu|Lao-Tseu]] (séc. VI a.C., contemporâneo) e Sócrates como nó da rede de pensadores antigos cuja sabedoria moral antecipa princípios fundamentais que o Espiritismo articulará à luz do Cristo.
 
@@ -30,25 +30,25 @@ Após anos de ascetismo extremo no monastério, Gautama abandonou as práticas d
 3. **O sofrimento pode cessar** — extinção das causas;
 4. **Há um caminho para a cessação** — o Caminho Óctuplo.
 
-[[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]], em [[wiki/obras/plenitude|Plenitude]] (1990), retoma estas Quatro Nobres Verdades como espinha dorsal da obra, lendo-as à luz do amor cristão e do livre-arbítrio kardecista. Para Joanna, *"o Espiritismo, em razão da sua complexa estrutura cultural, científica, moral e religiosa, é a doutrina capaz de equacionar o sofrimento, liberando as suas vítimas"* — completando o diagnóstico budista com a chave da reencarnação que faltava.
+[[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]], em [[wiki/obras/plenitude|Plenitude]] (1991), retoma estas Quatro Nobres Verdades como espinha dorsal da obra, lendo-as à luz do amor cristão e do livre-arbítrio. Para Joanna, *"o Espiritismo, em razão da sua complexa estrutura cultural, científica, moral e religiosa, é a doutrina capaz de equacionar o sofrimento, liberando as suas vítimas"* — completando o diagnóstico budista com a chave da reencarnação que faltava.
 
 ### 2. Caminho Óctuplo — disciplina ético-meditativa
 
-Os oito passos para a libertação do sofrimento — visão correta, intenção correta, fala correta, ação correta, modo de vida correto, esforço correto, atenção correta, concentração correta — são reformulados por Joanna no cap. VIII de [[wiki/obras/plenitude|Plenitude]] como **caminhos para a saúde**: crer, querer, falar, operar, viver, esforçar-se, pensar e meditar **retamente**. A obra cruza explicitamente cada passo budista com elementos cristãos ("a fé tudo pode") e com a caridade kardecista, oferecendo síntese terapêutica tripartite Buda–Jesus–Kardec.
+Os oito passos para a libertação do sofrimento — visão correta, intenção correta, fala correta, ação correta, modo de vida correto, esforço correto, atenção correta, concentração correta — são reformulados por Joanna no cap. VIII de [[wiki/obras/plenitude|Plenitude]] como **caminhos para a saúde**: crer, querer, falar, operar, viver, esforçar-se, pensar e meditar **retamente**. A obra cruza explicitamente cada passo budista com elementos cristãos ("a fé tudo pode") e com a caridade ensinada por Kardec, oferecendo síntese terapêutica tripartite Buda–Jesus–Kardec.
 
 ### 3. Lei do carma — antecipação parcial
 
-A **lei do carma** (causa e efeito moral, com encadeamento entre vidas) é, na leitura espírita, antecipação parcial do princípio kardecista de **causa e efeito moral**, mas faltava ao budismo a **distinção entre Espírito e mecanismo impessoal**. O Espiritismo reposiciona o carma como conjunto de provas e expiações livremente aceitas pelo Espírito antes de reencarnar (ver [[wiki/obras/livro-dos-espiritos|LE]] q. 132 — "para uns é expiação, para outros, missão"), mantendo a **personalidade espiritual** que o budismo Theravada tendia a dissolver no *anatman*.
+A **lei do carma** (causa e efeito moral, com encadeamento entre vidas) é, na leitura espírita, antecipação parcial do princípio de Kardec de **causa e efeito moral**, mas faltava ao budismo a **distinção entre Espírito e mecanismo impessoal**. O Espiritismo reposiciona o carma como conjunto de provas e expiações livremente aceitas pelo Espírito antes de reencarnar (ver [[wiki/obras/livro-dos-espiritos|LE]] q. 258 e q. 132 — "para uns é expiação, para outros, missão"), mantendo a **personalidade espiritual** que o budismo Theravada tendia a dissolver no *anatman*.
 
 ### 4. Posição na *Revista Espírita* e no Pentateuco
 
-Kardec menciona Buda esparsamente no Pentateuco — a *Revista Espírita* não dedica artigo monográfico ao Budismo nos moldes do que Lao-Tseu recebe em [[wiki/obras/revista-espirita-1868|RE outubro/1868]]. As referências aparecem como nó da rede de tradições religiosas antigas que prefiguram a moral espírita. A leitura sistematizada à luz espírita vem dos **complementares consagrados**: Joanna em [[wiki/obras/plenitude|Plenitude]] (1990) e em [[wiki/obras/o-homem-integral|O Homem Integral]] (cap. 33, "Os sofrimentos humanos"); Léon Denis e Emmanuel também o citam como precursor.
+Kardec menciona Buda só de passagem (no Pentateuco, só na *Gênese*) — a *Revista Espírita* não dedica artigo monográfico ao Budismo nos moldes do que Lao-Tseu recebe em [[wiki/obras/revista-espirita-1868|RE outubro/1868]]. A leitura sistematizada à luz espírita vem dos **complementares consagrados**: Joanna em [[wiki/obras/plenitude|Plenitude]] (1991) e em [[wiki/obras/o-homem-integral|O Homem Integral]] (cap. 33, "Os sofrimentos humanos"); Léon Denis e Emmanuel também o citam como precursor.
 
 ## Obras associadas
 
-- **Tripitaka** (*Tipiṭaka*, "três cestos") — cânone budista Theravada em pali; coleção dos discursos atribuídos a Buda. Não há tradução brasileira espírita dedicada.
+- **Tripitaka** (*Tipiṭaka*, "três cestos") — cânone budista Theravada em pali; coleção que inclui os discursos atribuídos a Buda.
 - **Anguttara Nikaya** — coletânea de discursos cuja epígrafe (III, 35ª) abre o cap. XII de [[wiki/obras/plenitude|Plenitude]].
-- **Dhammapada** — antologia de versos atribuídos a Buda, frequentemente citada por Joanna.
+- **Dhammapada** — antologia de versos atribuídos a Buda; citada por Léon Denis em nota de *Depois da Morte*.
 
 ## Citações relevantes
 
@@ -66,4 +66,4 @@ Kardec menciona Buda esparsamente no Pentateuco — a *Revista Espírita* não d
 
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/plenitude|Plenitude]]*. LEAL, 1991. Caps. II–VIII (Quatro Nobres Verdades, Caminho Óctuplo) e cap. XII (epígrafe do *Anguttara Nikaya*).
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/o-homem-integral|O Homem Integral]]*. LEAL, 1990. Cap. 33 ("Os sofrimentos humanos").
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 132 (encarnação como expiação ou missão).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 132, 258 (encarnação como expiação ou missão; escolha das provas).

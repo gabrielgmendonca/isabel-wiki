@@ -20,7 +20,7 @@ Tratado sistematicamente em [[wiki/obras/livro-dos-mediuns]], **2ª parte, cap. 
 
 ### Mecanismo
 
-A cura mediúnica opera pela **combinação do fluido vital do médium com fluidos magnético-espirituais dirigidos por Espíritos curadores**. O médium serve de **canal**: o Espírito orientador indica os remédios, prepara unguentos, dirige passes; o médium executa em estado de vigília. Em casos como o de Désirée Godu, o Espírito orientador instrui o médium previamente em anatomia, propriedades das plantas e eletricidade, através de visões sustentadas durante longo período (LM cap. XIV; RE fev/1860).
+A cura mediúnica opera pela **combinação do fluido vital do médium com fluidos magnético-espirituais dirigidos por Espíritos curadores**. O médium serve de **canal**: o Espírito orientador indica os remédios, prepara unguentos, dirige passes; o médium executa em estado de vigília. Em casos como o de Désirée Godu, o Espírito orientador instrui o médium previamente em anatomia, propriedades das plantas e eletricidade, através de visões sustentadas durante longo período (RE, 1860).
 
 ### Pré-requisito moral: desinteresse
 
@@ -50,11 +50,11 @@ O magnetismo animal (Mesmer, Puységur, depois Braid e o hipnotismo) opera pela 
 | Cura por passes/transe | Cura por passes, prece, indicação de remédios, unguentos |
 | Faculdade exercitável por estudo | Faculdade exige aptidão natural + orientação espiritual |
 
-Na prática, **as duas modalidades convergem** — Kardec considera que todo magnetizador é, em alguma medida, médium curador inconsciente, e que todo médium curador opera sobre base magnética. A diferença é de grau e de consciência da intervenção espiritual.
+Na prática, **as duas modalidades convergem** — Kardec escreve que "os médiuns curadores são todos mais ou menos magnetizadores" (RE, set/1865), pois quase sempre agem juntos o fluido espiritual e o fluido humano. A diferença está na predominância de um ou de outro fluido.
 
 ### Distinção em relação ao charlatanismo / "feiticeiros"
 
-Kardec é firme: *"se o demônio vem à Terra curar os incuráveis, abandonados e indigentes, deve-se concluir que, enfim, o demônio se converteu e tem direito aos nossos agradecimentos"* (Dr. Morhéry, citado em RE abr/1860). O critério de distinção entre cura mediúnica e charlatanismo é tríplice:
+O Dr. Morhéry ironiza a acusação de demonismo: *"se o demônio vem à Terra curar os incuráveis, abandonados e indigentes, deve-se concluir que, enfim, o demônio se converteu e tem direito aos nossos agradecimentos"* (Dr. Morhéry, citado em RE abr/1860). O critério de distinção entre cura mediúnica e charlatanismo é tríplice:
 
 1. **Resultados verificáveis** — submetidos a controle médico independente (modelo Morhéry).
 2. **Desinteresse comprovável** — gratuidade do serviço.
@@ -76,11 +76,11 @@ A cura mediúnica não é universal: há casos em que o Espírito orientador rec
 
 ### Sistematização institucional na *Revista Espírita 1866*
 
-O ano de 1866 traz **três casos novos** que reforçam a sistematização institucional da mediunidade de cura:
+A *Revista* de 1865–1866 volta várias vezes à mediunidade de cura:
 
-- **"Cura de uma fratura - Pela magnetização espiritual"** + **"Da mediunidade curadora"** (RE set/1865) já fixaram a doutrina; em 1866 ela é aplicada em escala mais ampla.
+- **"Cura de uma fratura - Pela magnetização espiritual"** + **"Da mediunidade curadora"** (RE set/1865) fixam a doutrina.
 - **"O zuavo curador do campo de Châlons"** ([[wiki/obras/revista-espirita-1866|RE out/1866]]) — caso de mediunidade curadora militar em ambiente de caserna; comprova que a faculdade é independente de classe social, instrução ou meio cultural.
-- **"Considerações sobre a propagação da mediunidade curadora"** ([[wiki/obras/revista-espirita-1866|RE nov/1866]]) — artigo metodológico-institucional sobre o **crescimento da prática** entre os adeptos e a necessidade de organização cuidadosa para **não cair sob acusação de exercício ilegal da medicina** (preocupação editorial reiterada em "O Espiritismo e a magistratura", RE mar/1866).
+- **"Considerações sobre a propagação da mediunidade curadora"** ([[wiki/obras/revista-espirita-1866|RE nov/1866]]) — artigo metodológico-institucional sobre o **crescimento da prática** entre os adeptos ; nele Kardec sustenta que ela *"escapa completamente à lei sobre o exercício ilegal da medicina, porque não prescreve qualquer tratamento"*.
 - **"O príncipe de Hohenlohe, médium curador"** ([[wiki/obras/revista-espirita-1866|RE dez/1866]]) — caso histórico católico de mediunidade curadora exercida por dignitário eclesiástico, **rebaixada ao estatuto de fenômeno natural** pela leitura espírita. Continuidade da série anti-eclesiástica (Maria d'Agreda, Padre Dégenettes, Thomas Martin) que demonstra a presença de fenômenos mediúnicos autênticos no próprio universo católico.
 
 ### Distinção médium-curador × médium-médico (RE out/1867)
@@ -100,11 +100,11 @@ Tese de futuro: convergência da medicina com a mediunidade — *"haja médicos-
 
 ### Casos públicos de 1867 — frente prática e jurídica
 
-O ano de 1867 documenta **cinco grandes casos públicos** que cristalizam o regime jurídico da mediunidade de cura na *Revista Espírita*:
+O ano de 1867 traz casos de curadores (e um de perseguição a espíritas) que ajudam a fixar o regime jurídico da mediunidade de cura na *Revista Espírita*:
 
 - **[[wiki/personalidades/zuavo-jacob|Zuavo Jacob]]** (RE jul + out + nov/1867) — soldado-médium curador militar; **interdição disciplinar** (não criminal) por perturbação do quartel.
-- **Simonet** (RE ago/1867) — marceneiro do Château du Bel-Air em Bordéus; mil consultas diárias; processo contra os hospedeiros (irmãos Barbier) por exploração comercial; Simonet apenas testemunha, ele próprio não condenado.
-- **Pedreiro Grezelle** de La Certellerie, Eure-et-Loir (RE jul/1867) — apedrejado em Illiers pela campanha do *Journal de Chartres*; investigação independente do Sr. Quômes d'Arras restaura a verdade.
+- **Simonet** (RE ago/1867) — marceneiro do Château du Bel-Air em Bordéus; mil a mil e duzentas visitas diárias, segundo o jornal; processo contra os hospedeiros (irmãos Barbier) por exploração comercial; Simonet apenas testemunha, ele próprio não condenado.
+- **Pedreiro Grezelle** de La Certellerie, Eure-et-Loir (RE jul/1867) — não é curador: presidia reuniões espíritas e foi vaiado e apedrejado em Illiers; investigação independente do Sr. Quômes d'Arras restaura a verdade.
 - **Sr. P...** (ex-cozinheiro autodidata, Paris, RE jul/1867) — detido pela polícia, denunciado por duas damas do bairro Saint-Germain.
 - **Caïd Hassan** (Tripolitânia, RE out/1867) — antigo governador de Ouerchéfâna, cura crianças com fórmula muçulmana ("benção do sangue").
 - **Cura Gassner** (RE nov/1867) — recuperação histórica do padre suábio (1727–1779); paralelo explícito com Hohenlohe e zuavo Jacob.
@@ -117,8 +117,7 @@ A **doutrina jurídica** fixada em "A lei e os médiuns curadores" (RE jul/1867)
 
 A mediunidade de cura recebeu desenvolvimentos extensos em autores pós-Kardec:
 
-- **André Luiz / Chico Xavier** (*Missionários da Luz*, 1945, caps. 7, 19) — sistematização da fenomenologia dos centros de assistência espiritual (Mansão do Caminho, hospitais espirituais), regra dos "10 socorros" do orientador Anacleto.
-- **Bezerra de Menezes / Chico Xavier** — uso terapêutico da água magnetizada e do "passe espírita" como prática institucional nas casas espíritas brasileiras.
+- **André Luiz / Chico Xavier** (*Missionários da Luz*, 1945, caps. 7, 19) — sistematização da fenomenologia da assistência pelos passes, regra dos "10 socorros" do orientador Anacleto.
 - **Joanna de Ângelis / Divaldo Franco** — tratamento da "auto-cura" pelo trabalho da consciência sobre as causas espirituais da doença.
 
 ## Aplicação prática

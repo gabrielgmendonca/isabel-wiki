@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Tiago, **irmão do Senhor** ([[wiki/personalidades/jesus|Jesus]]) — assim Paulo o nomeia em Gl 1:19 ("a nenhum outro dos apóstolos vi, senão a Tiago, irmão do Senhor"). Conhecido também como **Tiago, o Justo** (*Iakobos ho Dikaios*) na tradição patrística (Hegésipo, apud Eusébio, *História Eclesiástica* II.23). Líder da Igreja primitiva de Jerusalém entre o desaparecimento de Pedro da capital e seu próprio martírio em **62 d.C.**, atestado historicamente por **[Flávio Josefo](https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Josefo)** (*Antiguidades Judaicas*, livro 20, cap. 9: lapidação ordenada pelo sumo sacerdote Anano, durante o vácuo de poder entre os procuradores Festo e Albino).
+Tiago, **irmão do Senhor** ([[wiki/personalidades/jesus|Jesus]]) — assim Paulo o nomeia em Gl 1:19 ("a nenhum outro dos apóstolos, senão a Tiago, irmão do Senhor"). Conhecido também como **Tiago, o Justo** (*Iakobos ho Dikaios*) na tradição patrística (Hegésipo, apud Eusébio, *História Eclesiástica* II.23). Líder da Igreja primitiva de Jerusalém entre o desaparecimento de Pedro da capital e seu próprio martírio em **62 d.C.**, atestado historicamente por **[Flávio Josefo](https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Josefo)** (*Antiguidades Judaicas*, livro 20, cap. 9: lapidação ordenada pelo sumo sacerdote Anano, durante o vácuo de poder entre os procuradores Festo e Albino).
 
 > [!important] Não confundir com os outros dois Tiagos do NT
 > O nome "Tiago" (do hebraico *Yaakov* — Jacó — passando pelo grego *Iakobos* e o latim *Iacobus*) era extremamente comum no judaísmo do I século. O NT distingue **três** Tiagos relevantes:
@@ -25,7 +25,7 @@ Tiago, **irmão do Senhor** ([[wiki/personalidades/jesus|Jesus]]) — assim Paul
 
 ### No ministério de Jesus
 
-Durante o ministério público, **não cria** ([[wiki/biblia/joao/7|Jo 7:5]]). Mc 3:21 e 31–35 mostram episódio em que "os seus" (a família) saem para "prendê-lo, pois diziam: Está fora de si" — Tiago provavelmente entre eles. A conversão se dá pelo encontro com o Cristo ressuscitado em aparição específica (1 Co 15:7), distinta das aparições aos onze apóstolos.
+Durante o ministério público, **não cria** ([[wiki/biblia/joao/7|Jo 7:5]]). Mc 3:21 e 31–35 mostram episódio em que "os seus" (a família) saem para prendê-lo, pois diziam: Está fora de si — Tiago provavelmente entre eles. A conversão se dá pelo encontro com o Cristo ressuscitado em aparição específica (1 Co 15:7), distinta das aparições aos onze apóstolos.
 
 ### Líder da Igreja de Jerusalém
 
@@ -38,7 +38,7 @@ Em Atos, sua autoridade emerge gradualmente:
 
 ### Estilo do líder
 
-A tradição patrística (Hegésipo) descreve Tiago como **nazireu**: não bebia vinho, não comia carne, não cortava cabelo nem barba, passava tanto tempo de joelhos no Templo orando pelo povo que "tinha as joelheiras calejadas como as dos camelos". A imagem patrística pode ser hagiográfica em detalhe, mas a substância é coerente com o estilo da carta: **piedade judaica intensa**, **moral exigente**, **caridade prática centrada em viúvas e órfãos** (Tg 1:27).
+A tradição patrística (Hegésipo) descreve Tiago como **nazireu**: não bebia vinho, não comia carne, não cortava cabelo nem barba, passava tanto tempo de joelhos no Templo orando pelo povo que os seus joelhos teriam ficado calejados como os de um camelo. A imagem patrística pode ser hagiográfica em detalhe, mas a substância é coerente com o estilo da carta: **piedade judaica intensa**, **moral exigente**, **caridade prática centrada em viúvas e órfãos** (Tg 1:27).
 
 ### Martírio
 
@@ -46,7 +46,7 @@ A tradição patrística (Hegésipo) descreve Tiago como **nazireu**: não bebia
 
 ## Obras associadas
 
-- [[wiki/obras/epistola-de-tiago]] — única carta canônica atribuída a ele; cinco capítulos de moral judaico-cristã, com paralelos contínuos ao Sermão da Montanha; tese central "a fé sem obras é morta" (Tg 2:17).
+- [[wiki/obras/epistola-de-tiago]] — única carta canônica atribuída a ele; cinco capítulos de moral judaico-cristã, com paralelos contínuos ao Sermão da Montanha; tese central "a fé sem obras é morta" (Tg 2:26).
 - [[wiki/obras/atos-dos-apostolos]] — preside o concílio de At 15; recebe Paulo em At 21.
 
 ## Citações relevantes
@@ -54,11 +54,11 @@ A tradição patrística (Hegésipo) descreve Tiago como **nazireu**: não bebia
 - "Tiago, servo de Deus, e do Senhor Jesus Cristo, às doze tribos que andam dispersas, saúde." (Tg 1:1) — saudação inicial; **não se chama "irmão do Senhor"** apesar de o ser, sinal da humildade que tradição depois sublinhou.
 - "A religião pura e imaculada para com Deus e Pai, é esta: Visitar os órfãos e as viúvas nas suas tribulações, e guardar-se da corrupção do mundo." (Tg 1:27) — definição mínima de religião como caridade prática + integridade moral.
 - "Que aproveita se alguém disser que tem fé, e não tiver as obras? Porventura a fé pode salvá-lo? [...] Assim também a fé, se não tiver as obras, é morta em si mesma." (Tg 2:14, 17)
-- "Por isso, julgo eu que não se deve perturbar aqueles, dentre os gentios, que se convertem a Deus." (At 15:19) — voto decisivo no concílio.
+- "Por isso, julgo que não se deve perturbar aqueles, dentre os gentios, que se convertem a Deus." (At 15:19) — voto decisivo no concílio.
 
-## Como Kardec o lê
+## Leitura espírita
 
-Tiago é referenciado por Kardec sobretudo pelo eixo **fé viva = obras**. A própria divisa "Fora da caridade não há salvação" (ESE cap. XV) é a versão de Kardec, em chave moral universal, do "a fé sem obras é morta" de Tg 2:17. Kardec não cita Tiago tão frequentemente quanto cita Paulo, mas a substância da carta de Tiago **satura** o tom do ESE: caridade prática, recusa da acepção de pessoas, domínio da palavra, humildade, paciência na prova.
+A Epístola de Tiago não é citada no Pentateuco; a convergência está no eixo **fé viva = obras**. A divisa "Fora da caridade não há salvação" (ESE cap. XV) aproxima-se, em chave moral universal, do "a fé sem obras é morta" de Tg 2:26. A substância da carta converge com o tom do ESE: caridade prática, recusa da acepção de pessoas, domínio da palavra, humildade, paciência na prova.
 
 Ver [[wiki/sinteses/hierarquia-de-autoridade]] — escritos apostólicos como nível 3, citados seletivamente por Kardec à luz do Pentateuco.
 

@@ -11,7 +11,7 @@ status: ativo
 
 ## Definição
 
-Terceira lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. III (q. 674–685).
+Segunda lei moral, tratada em O Livro dos Espíritos, Parte 3, Cap. III (q. 674–685).
 
 > "O trabalho é Lei da Natureza, por isso mesmo que constitui uma necessidade, e a civilização obriga o homem a trabalhar mais, porque lhe aumenta as necessidades e os gozos." (LE, q. 674)
 
@@ -25,7 +25,7 @@ O conceito abrange atividade intelectual, moral e espiritual — não se restrin
 
 > "Por ser uma consequência da sua natureza corpórea. É expiação e, ao mesmo tempo, meio de aperfeiçoamento da sua inteligência. Sem o trabalho, o homem permaneceria sempre na infância, quanto à inteligência." (LE, q. 676)
 
-Duas funções conjugadas: **expiação** (consequência da queda na matéria) e **progresso** (desenvolvimento da inteligência e do senso moral). Por isso "seu alimento, sua segurança e seu bem-estar dependem do seu trabalho e da sua atividade" (LE, q. 676).
+Duas funções conjugadas: **expiação** (consequência da natureza corpórea do homem) e **progresso** (desenvolvimento da inteligência e do senso moral). Por isso "seu alimento, sua segurança e seu bem-estar dependem do seu trabalho e da sua atividade" (LE, q. 676).
 
 ## Trabalho do homem e dos animais
 
@@ -59,13 +59,13 @@ O velho tem direito a repousar (LE, q. 685). Quando precisa trabalhar e não pod
 
 ## Cruzamento com o ESE
 
-"Ajuda-te a ti mesmo e o céu te ajudará" (ESE, cap. XXV) traduz no plano moral a Lei do Trabalho: Deus dá o meio, não o resultado pronto. A parábola dos trabalhadores da última hora (ESE, cap. XX) ensina que a recompensa mede-se pelo esforço, não pela duração.
+"Ajuda-te a ti mesmo, que o céu te ajudará" (ESE, cap. XXV, item 2) traduz no plano moral a Lei do Trabalho: Deus dá o meio, não o resultado pronto. A parábola dos trabalhadores da última hora (ESE, cap. XX) ensina que a recompensa mede-se pelo esforço, não pela duração.
 
 ## Trabalho como economia espiritual (André Luiz / *Nosso Lar*)
 
 Em *Nosso Lar* (1944), o sistema do **bônus-hora** (cap. 22) ilustra a Lei do Trabalho em forma narrativa: na colônia espiritual, ninguém é remunerado por título, hierarquia ou afeição — só pelo tempo de serviço útil registrado. Quem só recebe abrigo, alimenta-se do mínimo; quem trabalha conquista casa própria, escolas, intercessão por amados. É a contrapartida cosmológica de LE, q. 678 ("a ociosidade seria um suplício") e LE, q. 679 (riqueza não dispensa do dever de ser útil).
 
-A lição-paradigma vem no diálogo de Clarêncio com a mãe queixosa (cap. 13): ela pede para auxiliar os filhos terrestres, mas só acumulou 304 bônus-hora em mais de seis anos e recusou cinco designações sucessivas. Clarêncio sentencia: "**Os que não cooperam não recebem cooperação. Isso é da lei eterna.**" Aplicação direta do princípio de Kardec de que "o forte deve trabalhar para o fraco" (q. 685a) — mas, simetricamente, quem não semeou, não tem direito de cobrar a colheita alheia. Ver [[wiki/conceitos/bonus-hora]] e [[wiki/obras/nosso-lar]].
+A lição-paradigma vem no diálogo de Clarêncio com a mãe queixosa (cap. 13): ela pede para auxiliar os filhos terrestres, mas só acumulou 304 bônus-hora em mais de seis anos e abandonou quatro designações sucessivas. Clarêncio sentencia: "**Os que não cooperam não recebem cooperação. Isso é da lei eterna.**" Aplicação direta do princípio de Kardec de que "o forte deve trabalhar para o fraco" (q. 685a) — mas, simetricamente, quem não semeou, não tem direito de cobrar a colheita alheia. Ver [[wiki/conceitos/bonus-hora]] e [[wiki/obras/nosso-lar]].
 
 ## Trabalho como adoração — base paulina (Cl 3:23)
 
@@ -74,8 +74,8 @@ A lição-paradigma vem no diálogo de Clarêncio com a mãe queixosa (cap. 13):
 Cl 3:23, junto com o par antecedente Cl 3:17 ("quanto fizerdes por palavras ou por obras, fazei tudo em nome do Senhor Jesus"), é a **formulação neotestamentária mais densa** da universalidade do trabalho como culto. Embora dirigido inicialmente aos servos (3:22), Paulo o universaliza imediatamente ("tudo quanto fizerdes"). Quatro implicações para a Lei do Trabalho de Kardec:
 
 1. **Fim do dualismo sagrado/profano** — qualquer ofício digno realizado com sinceridade de coração é liturgia. Não há atividade "menor" para o aprendizado moral.
-2. **Pureza da intenção como critério** — "como ao Senhor, e não aos homens" exclui o trabalho feito por aparência ou aprovação humana. Articula com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. X, item 7 (pureza da intenção) e cap. XV, item 10 (obras, não rituais).
-3. **Adoração em espírito e verdade** (ESE cap. XVII; Jo 4:24) — a verdadeira adoração não está em local ou rito; o local da reverência é a coerência da ação cotidiana.
+2. **Pureza da intenção como critério** — "como ao Senhor, e não aos homens" exclui o trabalho feito por aparência ou aprovação humana. Articula com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. VIII, item 3 (pureza da intenção) e cap. XV, item 10 (obras, não rituais).
+3. **Adoração em espírito e verdade** (LE, q. 653–654; Jo 4:24) — a verdadeira adoração não está em local ou rito; o local da reverência é a coerência da ação cotidiana.
 4. **Trabalho como espaço da reencarnação** — é onde a Lei do Trabalho se exerce na prática diária, não em momentos litúrgicos extraordinários.
 
 Ver [[wiki/obras/epistola-aos-colossenses]] cap. 3 para o desenvolvimento completo.

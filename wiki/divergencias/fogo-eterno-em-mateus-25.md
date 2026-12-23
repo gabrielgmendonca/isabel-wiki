@@ -51,7 +51,7 @@ A divergência é, portanto, com a tradição dogmática que fixou uma leitura l
 
 **Aberta.** A divergência é estrutural: toca o dogma do inferno eterno. Permanece aberta enquanto houver leituras literalistas em circulação; doutrinariamente, a posição de Kardec é firme e sistemática em C&I.
 
-Quanto a Lc 16:19–31, a parábola do mau rico figura como **epígrafe** (item 5) do cap. XVI do ESE — "Não se pode servir a Deus e a Mamon". O comentário de Kardec ali (itens 7–8) não versa sobre o "inferno" da letra, mas lê a **inversão das posições** — o rico nos tormentos, Lázaro consolado — como a justiça providencial das **provas da riqueza e da pobreza**: "a pobreza é, para os que a sofrem, a prova da paciência e da resignação; a riqueza é, para os outros, a prova da caridade e da abnegação" (ESE, cap. XVI, item 8). O rico é condenado não por ser rico, mas pela ausência de caridade para com Lázaro. As imagens de "chama" e "grande abismo" seguem a mesma chave figurada das demais passagens — sofrimento moral que o Espírito impõe a si mesmo, não fogo material nem topografia eterna (C&I, 1ª parte, caps. IV–VII; LE, q. 1009); o "abismo" não é intransponível em sentido absoluto, cedendo ao arrependimento e ao progresso nas existências sucessivas (LE, q. 1009–1010).
+Quanto a Lc 16:19–31, a parábola do mau rico figura como **epígrafe** (item 5) do cap. XVI do ESE — "Não se pode servir a Deus e a Mamon". O comentário de Kardec ali (itens 7–8) não versa sobre o "inferno" da letra, mas lê a **inversão das posições** — o rico nos tormentos, Lázaro consolado — como a justiça providencial das **provas da riqueza e da pobreza**: "a pobreza é, para os que a sofrem, a prova da paciência e da resignação; a riqueza é, para os outros, a prova da caridade e da abnegação" (ESE, cap. XVI, item 8). O rico é condenado não por ser rico, mas pela ausência de caridade para com Lázaro. As imagens de "chama" e "grande abismo" seguem a mesma chave figurada das demais passagens — sofrimento moral que o Espírito impõe a si mesmo, não fogo material nem topografia eterna (C&I, 1ª parte, caps. IV–VII; LE, q. 1009); o "abismo" não é intransponível em sentido absoluto, cedendo ao arrependimento e ao progresso nas existências sucessivas (LE, q. 1006–1009).
 
 ## Páginas relacionadas
 
@@ -67,6 +67,6 @@ Quanto a Lc 16:19–31, a parábola do mau rico figura como **epígrafe** (item 
 
 ## Fontes
 
-- KARDEC, Allan. *O Céu e o Inferno*, 1ª parte, caps. IV–VII. Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Céu e o Inferno*, 1ª parte, caps. IV–VII. Trad. Maria Leonor Loureiro. IPEAK.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, caps. III, XVI. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). S. Mateus, 25:31–46; S. Lucas, 16:19–31.

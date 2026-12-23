@@ -32,4 +32,4 @@ Declarou-se feliz e devotada àqueles que foram compassivos consigo. Revelou que
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Julienne-Marie". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Julienne-Marie". Trad. Maria Leonor Loureiro. IPEAK.

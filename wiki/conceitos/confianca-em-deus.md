@@ -14,7 +14,7 @@ Sentimento de segurança interior que nasce da compreensão da Providência divi
 
 ### Fundamento
 
-A confiança em Deus se apoia nos atributos divinos — soberanamente justo e bom — e na certeza de que nada acontece sem causa nem sem propósito. Quem compreende a lei de causa e efeito e a [[wiki/conceitos/pluralidade-das-existencias|pluralidade das existências]] encontra razão para confiar: todo sofrimento tem fim, e todo esforço de progresso é recompensado (LE, q. 1, 964; ESE, cap. II).
+A confiança em Deus se apoia nos atributos divinos — soberanamente justo e bom — e na certeza de que nada acontece sem causa nem sem propósito. Quem compreende a lei de causa e efeito e a [[wiki/conceitos/pluralidade-das-existencias|pluralidade das existências]] encontra razão para confiar: todo sofrimento tem fim, e todo esforço de progresso é recompensado (LE, q. 116, 964; ESE, cap. II).
 
 ### Confiança e Providência
 
@@ -22,11 +22,11 @@ Jesus ensina: "Observai os pássaros do céu: não semeiam, não ceifam, nada gu
 
 ### Confiança e prece
 
-A prece sincera é expressão da confiança em Deus. "Crê em Deus e caminha com confiança" é orientação recorrente dos Espíritos superiores (LE, Prolegômenos). A prece não muda a lei divina, mas fortalece a alma e atrai a assistência dos bons Espíritos (ESE, cap. XXVII).
+A prece sincera é expressão da confiança em Deus. "Crê em Deus e caminha com confiança" é o conselho que os Espíritos dão a Kardec (LE, Prolegômenos). A prece não muda a lei divina, mas fortalece a alma e atrai a assistência dos bons Espíritos (ESE, cap. XXVII).
 
 ## Aplicação prática
 
-Nas palestras, a confiança em Deus é tema consolador, mas exige equilíbrio: não é fatalismo ("Deus proverá" sem esforço próprio), nem superstição ("se eu rezar, tudo se resolve"). É a serenidade de quem sabe que, fazendo sua parte, pode confiar que a justiça divina fará a dela.
+Nas palestras, a confiança em Deus é tema consolador, mas exige equilíbrio: não é fatalismo ("Deus proverá" sem esforço próprio), nem superstição (*se eu rezar, tudo se resolve*). É a serenidade de quem sabe que, fazendo sua parte, pode confiar que a justiça divina fará a dela.
 
 ## Páginas relacionadas
 

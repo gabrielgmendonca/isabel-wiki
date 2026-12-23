@@ -16,9 +16,9 @@ Agrupamento humano fundado na união conjugal e na descendência, organizado pel
 
 ### A família como direito natural
 
-A vida em sociedade é, para Kardec, "estado natural" (LE, q. 766) — o homem não foi feito para o isolamento, e o isolamento prolongado é contrário à lei da natureza (LE, q. 768). A família é a primeira e mais íntima dessas associações, fundada na união dos sexos para a reprodução (LE, q. 686-689) e prolongada pela educação dos filhos como dever moral indeclinável (LE, q. 582-583, q. 685).
+A vida social está na natureza (LE, q. 766) — o homem não foi feito para o isolamento, e o isolamento prolongado é contrário à lei da natureza (LE, q. 767). A família é a primeira e mais íntima dessas associações, e os laços de família são lei da natureza (LE, q. 774) e prolongada pela educação dos filhos como dever moral indeclinável (LE, q. 582-583).
 
-A monogamia, embora "não esteja na lei natural propriamente dita" no sentido de necessidade biológica absoluta, é considerada por Kardec **lei superior** porque deflui dos próprios requisitos da vida moral civilizada — a poligamia é tratada como "instituição que tende a desaparecer" à medida que progride a humanidade (LE, q. 696-697).
+A monogamia é a forma conforme à lei da natureza: a igualdade numérica dos sexos é indício da proporção em que devem unir-se (LE, q. 700), e a poligamia "é lei humana cuja abolição marca um progresso social" (LE, q. 701).
 
 ### Os laços de família segundo o Espiritismo
 
@@ -29,13 +29,13 @@ O capítulo XIV de **O Evangelho Segundo o Espiritismo** ("Honrai vosso pai e vo
 
 > "Os laços do sangue não criam forçosamente os liames entre os Espíritos. O corpo procede do corpo, mas o Espírito não procede do Espírito, porquanto o Espírito já existia antes da formação do corpo." (ESE, cap. XIV, item 8)
 
-A consequência prática é dupla: o respeito ao pai e à mãe é dever absoluto da encarnação atual (LE, q. 685), mas os afetos espirituais não se esgotam nem se reduzem aos laços corporais — Jesus declara, em Mt 12:48-50, que "meus irmãos são aqueles que fazem a vontade do meu Pai", afirmação relida por Kardec em ESE cap. XIV como base do parentesco espiritual universal.
+A consequência prática é dupla: o respeito ao pai e à mãe é dever permanente (LE, q. 681; ESE, cap. XIV, itens 2–3), mas os afetos espirituais não se esgotam nem se reduzem aos laços corporais — Jesus declara, em Mt 12:48-50, que são seus irmãos os que fazem a vontade do Pai, afirmação relida por Kardec em ESE cap. XIV como base do parentesco espiritual universal.
 
 ### Reunião familiar como pedagogia reencarnatória
 
-A reencarnação em determinada família **não é casual**. Os Espíritos se reúnem porque se conhecem de existências anteriores, porque têm afinidades a desenvolver ou contas a ajustar — princípio articulado em LE q. 198-205 (sobre os laços de família após a morte) e LE q. 343-345 (sobre a escolha das provas que precede a encarnação).
+A reencarnação em determinada família **não é casual**. Os Espíritos se reúnem porque se conhecem de existências anteriores, porque têm afinidades a desenvolver ou contas a ajustar — princípio articulado em LE q. 203-205 (parentesco e laços de família) e LE q. 258 (escolha das provas antes da encarnação).
 
-Da perspectiva moral, a família é tipicamente **espaço de prova ou de expiação** (LE q. 132-165) para os Espíritos que nela se encontram: as virtudes domésticas (paciência, indulgência, abnegação) são treinadas no convívio com aqueles a quem não escolhemos, e que muitas vezes representam justamente os adversários ou credores de vidas pretéritas (cf. LM cap. XXIII sobre as obsessões familiares).
+Da perspectiva moral, a família é tipicamente **espaço de prova ou de expiação** (LE q. 132) para os Espíritos que nela se encontram: as virtudes domésticas (paciência, indulgência, abnegação) são treinadas no convívio com aqueles a quem não escolhemos, e que muitas vezes representam justamente os adversários ou credores de vidas pretéritas (cf. LM cap. XXIII sobre as obsessões familiares).
 
 ## Desdobramentos
 
@@ -44,21 +44,21 @@ Da perspectiva moral, a família é tipicamente **espaço de prova ou de expiaç
 A família recebe tratamento sistemático em vários autores complementares:
 
 - **André Luiz / Chico Xavier** — em [[wiki/obras/nosso-lar]] e [[wiki/obras/os-mensageiros]] (caps. 33-39, casa de Isidoro e Isabel), a família encarnada é descrita como prolongamento dos vínculos formados nas colônias espirituais; o lar disciplinado pela prece e pelo culto evangélico vira "fortaleza" magnética. Detalhamento em [[wiki/sinteses/lar-como-fortaleza]] e [[wiki/conceitos/culto-do-evangelho-no-lar]].
-- **Neio Lúcio / Chico Xavier — *[[wiki/obras/jesus-no-lar]]*** (FEB, 1950) — narrativa do "primeiro culto cristão do lar" em Cafarnaum; tese central: *"o lar é a escola das almas, o templo onde a sabedoria divina nos habilita ao grande entendimento da Humanidade"* (cap. 2).
+- **Neio Lúcio / Chico Xavier — *[[wiki/obras/jesus-no-lar]]*** (FEB, 1950) — narrativa do "primeiro culto cristão do lar" em Cafarnaum; tese central: *"o lar é a escola das almas, o templo onde a sabedoria divina nos habilita [...] ao grande entendimento da Humanidade"* (cap. 2).
 - **Emmanuel / Chico Xavier** — em [[wiki/obras/vida-e-sexo]] caps. 14-15, o conceito de **vinculação/desvinculação** entre Espíritos reencarnados articula juridicamente os laços conjugais e a parentela espiritual.
-- **Joanna de Ângelis / Divaldo Franco** — em **[[wiki/obras/constelacao-familiar]]** (2008, monografia temática), a família é apresentada como "instituição de inspiração divina", "primeiro educandário do espírito", "santuário". A obra explora a **metáfora astronômica da constelação** (pais como estrelas, filhos como planetas, netos/parentes como satélites — equilíbrio gravitacional do lar) e oferece o programa pedagógico mais completo sobre família na bibliografia da autora, com leitura clínica da rebeldia filial como inversão de papel reencarnatório (cap. 20) e do Evangelho no lar como "psicoterapia de grupo" (cap. 21). Ver também [[wiki/obras/vida-desafios-e-solucoes]] cap. 2 (Édipo/Eletra como vínculos pretéritos a desligar) e [[wiki/obras/encontro-com-a-paz-e-a-saude]] cap. 5 (tipologia das separações conjugais).
+- **Joanna de Ângelis / Divaldo Franco** — em **[[wiki/obras/constelacao-familiar]]** (2008, monografia temática), a família é apresentada como instituição de inspiração divina, "primeiro educandário do espírito", "santuário". A obra explora a **metáfora astronômica da constelação** (pais como estrelas, filhos como planetas, netos/parentes como satélites — equilíbrio gravitacional do lar) e oferece um programa pedagógico sobre a família, com leitura clínica da rebeldia filial como inversão de papel reencarnatório (cap. 20) e do Evangelho no lar como "psicoterapia de grupo" (cap. 21). Ver também [[wiki/obras/vida-desafios-e-solucoes]] cap. 2 (Édipo/Eletra como vínculos pretéritos a desligar) e [[wiki/obras/encontro-com-a-paz-e-a-saude]] cap. 5 (tipologia das separações conjugais).
 
 ### Crise da família contemporânea
 
-A wiki acolhe a leitura crítica de Joanna de Ângelis em [[wiki/obras/constelacao-familiar]] cap. 29: confusão entre libertinagem e liberdade, virtualização das relações domésticas, pais reduzidos a "meros mantenedores econômicos", desautoridade moral. A leitura é convergente com a tese de Kardec em LE q. 775 sobre a fonte do egoísmo como ruína das instituições humanas, e com [[wiki/conceitos/culto-do-evangelho-no-lar]] como antídoto operacional.
+A wiki acolhe a leitura crítica de Joanna de Ângelis em [[wiki/obras/constelacao-familiar]] cap. 29: confusão entre libertinagem e liberdade, virtualização das relações domésticas, pais reduzidos a "meros mantenedores econômicos", desautoridade moral. A leitura é convergente com a tese de Kardec em LE q. 775, segundo a qual o relaxamento dos laços de família traria "Uma recrudescência do egoísmo", e com [[wiki/conceitos/culto-do-evangelho-no-lar]] como antídoto operacional.
 
 ## Aplicação prática
 
 - **Honra ao pai e à mãe** (Êx 20:12; ESE cap. XIV) — dever absoluto da encarnação atual, independente da qualidade moral dos genitores; o reconhecimento da dívida da vida recebida é princípio doutrinário inegociável.
-- **Educação dos filhos** — não é mera obrigação biológica, é **mandato espiritual** (LE q. 582-583, q. 685): "os Espíritos que devem desempenhar o papel de pais procedem com leviandade quando não cumprem para com aqueles aos quais devem servir de guia a missão que lhes foi confiada".
-- **Tolerância nas incompatibilidades familiares** — quando a parentela corporal não coincide com a espiritual, as desavenças domésticas devem ser lidas como prova programada (LE q. 132-133) e não como acidente injusto. *"Aquele familiar que, de certa forma, inspira animosidade [...] solicita, sem o pedir, compaixão e misericórdia"* ([[wiki/obras/constelacao-familiar]] cap. 20).
+- **Educação dos filhos** — não é mera obrigação biológica, é **mandato espiritual** (LE q. 582-583): "É, sem contestação possível, uma verdadeira missão".
+- **Tolerância nas incompatibilidades familiares** — quando a parentela corporal não coincide com a espiritual, as desavenças domésticas devem ser lidas como prova ou expiação (ESE cap. XIV, item 8) e não como acidente injusto. *"Aquele familiar que, de certa forma, inspira animosidade [...] solicita, sem o pedir, compaixão e misericórdia"* ([[wiki/obras/constelacao-familiar]] cap. 20).
 - **Culto evangélico no lar** — prática espírita por excelência da família reunida; ver [[wiki/conceitos/culto-do-evangelho-no-lar]] para estrutura concreta e [[wiki/sinteses/lar-como-fortaleza]] para fenomenologia fluídica.
-- **Monogamia e estabilidade conjugal** — Kardec a defende como expressão superior da Lei de Reprodução (LE q. 696-697); a literatura nível 3 desenvolve o ponto pedagogicamente sem reescrever a doutrina (cf. [[wiki/obras/encontro-com-a-paz-e-a-saude]] cap. 5 sobre separações harmônicas × litigiosas).
+- **Monogamia e estabilidade conjugal** — Kardec a defende como expressão superior da Lei de Reprodução (LE q. 695-696, 700-701), sem por isso admitir a indissolubilidade absoluta, "lei humana muito contrária à da natureza" (LE q. 697); a literatura nível 3 desenvolve o ponto pedagogicamente sem reescrever a doutrina (cf. [[wiki/obras/encontro-com-a-paz-e-a-saude]] cap. 5 sobre separações harmônicas × litigiosas).
 
 ## Divergências
 
@@ -80,6 +80,6 @@ Nenhuma divergência estrutural entre autores nível 2/3 e Kardec sobre família
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*, Parte 3, cap. III (Lei de Reprodução, q. 686-701); cap. VII (Lei de Sociedade, q. 766-775); q. 132-165 (provas e expiações); q. 198-205 (laços de família após a morte); q. 343-345 (escolha das provas); q. 582-583 e q. 685 (educação dos filhos como missão). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XIV ("Honrai vosso pai e vossa mãe — Parentela corporal e parentela espiritual"). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
+- Kardec, Allan. *O Livro dos Espíritos*, Parte 3, cap. III (Lei de Reprodução, q. 686-701); cap. VII (Lei de Sociedade, q. 766-775); q. 132 (objetivo da encarnação); q. 198-205 (laços de família após a morte); q. 258-273 (escolha das provas); q. 582-583 (educação dos filhos como missão). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XIV ("Honrai a vosso pai e a vossa mãe"; "A parentela corporal e a parentela espiritual"). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XXIII (Da obsessão — incluindo obsessões em ambiente familiar). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-mediuns]].

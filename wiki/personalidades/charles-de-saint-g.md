@@ -14,7 +14,7 @@ Jovem idiota de treze anos, incapaz de reconhecer os pais ou de pegar sua própr
 
 ## Situação no mundo espiritual
 
-Ao ser evocado, seu Espírito mostrou-se plenamente lúcido, comparando-se a "um pássaro preso pela pata." Revelou que sua existência anterior fora a de "um jovem libertino sob Henrique III" e que sua condição era punição imposta por Deus, não escolhida (C&I, 2ª parte, cap. VIII, "Charles de Saint-G..., idiota"). Confirmou que via e ouvia tudo ao redor, mas seu corpo nada compreendia. São Luís explicou que a alma de um idiota está ligada ao corpo por laços materiais, mas não espirituais, podendo desprender-se a qualquer momento.
+Ao ser evocado, seu Espírito mostrou-se plenamente lúcido, que se dizia "preso à terra como um pássaro por uma pata". Revelou que sua existência anterior fora a de "um jovem libertino sob Henrique III" e que sua condição era punição imposta por Deus, não escolhida (C&I, 2ª parte, cap. VIII, "Charles de Saint-G..., idiota"). Confirmou que via e ouvia tudo ao redor, mas seu corpo nada compreendia. São Luís explicou que a alma de um idiota está ligada ao corpo por laços materiais, mas não espirituais, podendo desprender-se a qualquer momento.
 
 ## Lições principais
 
@@ -33,4 +33,4 @@ Ao ser evocado, seu Espírito mostrou-se plenamente lúcido, comparando-se a "um
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Charles de Saint-G..., idiota". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Charles de Saint-G..., idiota". Trad. Maria Leonor Loureiro. IPEAK.

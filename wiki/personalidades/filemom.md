@@ -26,8 +26,8 @@ Tradição patrística posterior identifica Filemom como bispo de Colossos e má
 
 ## Citações relevantes
 
-- "A Filemom, amado, e cooperador nosso, e à amada Áfia, e a Arquipo, companheiro de nossa milícia, e à igreja que está em tua casa" (Fm 1:1–2).
-- "Por amor te rogo, sendo eu tal como sou, Paulo o velho, e também agora prisioneiro de Jesus Cristo" (Fm 1:9).
+- "ao amado Filemom, nosso cooperador, E à nossa amada Áfia, e a Arquipo, nosso camarada, e à igreja que está em tua casa" (Fm 1:1–2).
+- "Por amor, sendo eu tal como sou, Paulo o velho, e também agora prisioneiro de Jesus Cristo" (Fm 1:9).
 - "Não já como servo, antes, mais do que servo, como irmão amado, particularmente de mim, e quanto mais de ti, assim na carne como no Senhor?" (Fm 1:16) — o apelo central que Filemom é chamado a acolher.
 
 ## Páginas relacionadas

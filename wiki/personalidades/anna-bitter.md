@@ -14,7 +14,7 @@ Filha única de um pai abastado e profundamente egoísta. Definhava lentamente p
 
 ## Situação no mundo espiritual
 
-O guia espiritual explicou que a doença de Anna servia principalmente como instrumento de provação para o pai, castigado "na única afeição da sua vida, por ter troçado do coração e da confiança daqueles que o cercavam" (C&I, 2ª parte, cap. VIII, "Anna Bitter"). Anna, após a morte, declarou-se feliz e recompensada; sua doença era apenas "um resto de expiação" pouco doloroso. Já o pai, egoísta e incapaz de orar, encontrou-se isolado no mundo espiritual — sem ver a filha que estava perto dele, sem receber palavra de consolo, reproduzindo no além o vazio que criara na Terra.
+O guia espiritual explicou que a doença de Anna servia principalmente como instrumento de provação para o pai, castigado "na única afeição da sua vida, por ter troçado do coração e da confiança daqueles que o" cercavam (C&I, 2ª parte, cap. VIII, "Anna Bitter"). Anna, após a morte, declarou-se feliz e recompensada; sua doença era apenas "um resto de expiação" pouco doloroso. Já o pai, egoísta e incapaz de orar, encontrou-se isolado no mundo espiritual — sem ver a filha que estava perto dele, sem receber palavra de consolo, reproduzindo no além o vazio que criara na Terra.
 
 ## Lições principais
 
@@ -31,4 +31,4 @@ O guia espiritual explicou que a doença de Anna servia principalmente como inst
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Anna Bitter". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Anna Bitter". Trad. Maria Leonor Loureiro. IPEAK.

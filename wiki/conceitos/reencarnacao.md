@@ -12,7 +12,7 @@ status: ativo
 
 Processo pelo qual a alma, para alcançar a perfeição que não atingiu em uma existência, passa por **nova vida corporal** (LE, q. 166). Tratada em profundidade na Parte 2, Cap. IV (q. 166–222).
 
-> "Expiação, melhoramento progressivo da Humanidade. Sem isto, onde a justiça?" (LE, q. 167)
+> "Expiação, melhoria progressiva da humanidade. Sem isto, onde a justiça?" (LE, q. 167)
 
 ## Fundamento: a justiça de Deus
 
@@ -34,11 +34,11 @@ O Espírito escolhe o gênero de prova por que há de passar — nisso consiste 
 
 O cap. IV do ESE retoma a reencarnação sob a perspectiva evangélica. Kardec analisa o diálogo de Jesus com Nicodemos: "Se um homem não nascer de novo, não poderá ver o reino de Deus" (Jo 3:3) — demonstrando que o princípio da pluralidade das existências estava presente no próprio Evangelho (ESE, cap. IV). O texto integral deste diálogo encontra-se em [[wiki/obras/evangelho-segundo-joao]] (cap. 3). Note-se que Jesus acrescenta: "O que é nascido da carne é carne, e o que é nascido do Espírito é espírito" (Jo 3:6) — distinção entre corpo material e Espírito imortal que sustenta a tese da reencarnação.
 
-No mesmo Evangelho, a pergunta dos discípulos sobre o cego de nascença — "Rabi, quem pecou, este ou seus pais, para que nascesse cego?" (Jo 9:2) — pressupõe a possibilidade de pecado antes do nascimento, o que implica existência anterior. A formulação da pergunta mostra que a ideia de vidas anteriores era familiar àquela cultura (ESE, cap. IV).
+No mesmo Evangelho, a pergunta dos discípulos sobre o cego de nascença — "Rabi, quem pecou, este ou seus pais, para que nascesse cego?" (Jo 9:2) — pressupõe a possibilidade de pecado antes do nascimento, o que implica existência anterior. A formulação da pergunta mostra que a ideia de vidas anteriores era familiar àquela cultura (a cura do cego está em Gênese, cap. XV; sobre a crença dos judeus, ESE, cap. IV, item 4).
 
 Outro ponto central é o retorno de Elias como João Batista, com base em S. Mateus 11:14 ("ele mesmo é o Elias que há de vir") e S. Mateus 17:10–13 (a confirmação de Jesus aos discípulos). Kardec observa que, se João Batista era Elias, houve necessariamente reencarnação do Espírito de Elias no corpo de João Batista (ESE, cap. IV).
 
-A reencarnação fortalece os laços de família, ao contrário do que supõem os que a combatem: "longe de destruir os laços de afeição, a pluralidade das existências os fortalece", porque aproxima os seres por vínculos consolidados em múltiplas vidas (ESE, cap. IV, item 18).
+A reencarnação fortalece os laços de família, ao contrário do que supõem os que a combatem: "tornam-se mais fortalecidos e apertados", porque aproxima os seres por vínculos consolidados em múltiplas vidas (ESE, cap. IV, item 18).
 
 Ver [[wiki/obras/evangelho-segundo-o-espiritismo]].
 
@@ -60,19 +60,19 @@ A [[wiki/obras/revista-espirita-1862|*Revista Espírita* de 1862]] traz dois art
 - **Druidas** e **brâmanes** (confirmado pelo extrato do Mahabharata).
 
 A passagem programática:
-> *"Quando ele [o princípio da reencarnação] nos foi revelado, ficamos surpresos, e o acolhemos com hesitação e desconfiança. Nós até mesmo o combatemos, durante algum tempo, até que a evidência nos foi demonstrada. Assim, nós ACEITAMOS esse dogma e não o INVENTAMOS, o que é muito diferente."* (RE, dez/1862)
+> *"Quando ele [o princípio da reencarnação] nos foi revelado, ficamos surpresos, e o acolhemos com hesitação e desconfiança. Nós até mesmo o combatemos, durante algum tempo, até que a evidência nos foi demonstrada. Assim, nós ACEITAMOS esse dogma e não o INVENTAMOS, o que é muito diferente."* (RE, fev/1862, "A reencarnação na América")
 
 Demarcação metodológica decisiva: o Espiritismo é **descobridor**, não inventor da reencarnação.
 
 ## Desenvolvimento por Léon Denis
 
-Denis dedica toda a segunda parte de *O Problema do Ser e do Destino* (caps. 13–19) à defesa e ao aprofundamento da reencarnação: expõe suas leis, compila provas experimentais (regressão de memória sob hipnose — experiências de Rochas, Colavida, Marata), provas por crianças-prodígio, provas históricas (druidismo céltico, tradições orientais) e responde objeções. Apresenta a reencarnação como "condição necessária à educação e aos progressos" da alma (Léon Denis, *O Problema do Ser*, cap. 13).
+Denis dedica toda a segunda parte de *O Problema do Ser e do Destino* (caps. 13–19) à defesa e ao aprofundamento da reencarnação: expõe suas leis, compila provas experimentais (regressão de memória sob hipnose — experiências de Rochas, Colavida, Marata), provas por crianças-prodígio, provas históricas (druidismo céltico, tradições orientais) e responde objeções. Apresenta a reencarnação como condição necessária à educação e aos progressos da alma (Léon Denis, *O Problema do Ser*, cap. 13).
 
 Ver [[wiki/obras/o-problema-do-ser-e-do-destino]].
 
 ### Em *Cristianismo e Espiritismo*
 
-Denis dedica os caps. III–IV e a nota complementar nº 5 à presença da reencarnação no Cristianismo primitivo. Argumenta que Orígenes e vários Pais da Igreja ensinavam os "castigos medicinais" — existências sucessivas da alma para resgate de faltas — e que essa doutrina "ensinada pelos espíritos" foi suprimida pelos concílios porque "não inspirava bastante terror ao pecado e à morte" e tornava desnecessária a mediação sacerdotal: "O homem, podendo resgatar a si mesmo de suas faltas, não tinha necessidade do padre" (Léon Denis, *Cristianismo e Espiritismo*, cap. VI).
+Denis dedica os caps. III–IV e a nota complementar nº 5 à presença da reencarnação no Cristianismo primitivo. Argumenta que Orígenes e vários Pais da Igreja ensinavam os "castigos medicinais" — existências sucessivas da alma para resgate de faltas — e que essa doutrina "ensinada pelos espíritos" foi suprimida pelos concílios porque "não inspirava [...] bastante terror ao pecado e à morte" e tornava desnecessária a mediação sacerdotal: "O homem, podendo resgatar a si mesmo de suas faltas, não tinha necessidade do padre" (Léon Denis, *Cristianismo e Espiritismo*, cap. VI).
 
 Denis reforça a exegese de Kardec (ESE, cap. IV) sobre o diálogo de Jesus com Nicodemos (*João* 3:3) e a identificação de Elias com João Batista (*Mateus* 17:10–13), demonstrando que a reencarnação fazia parte do ensino original do Cristo.
 
@@ -91,21 +91,21 @@ A formulação amplia LE q. 344–345 (união do perispírito com o corpo) sem c
 A obra apresenta descrição detalhada do processo perispirítico da gravidez, coerente com a base de Kardec (LE, q. 344–345) e aprofundando-a em termos fenomenológicos:
 
 - **Reencarnação embriogênica automática.** Para a maioria dos Espíritos, "os princípios embriogênicos funcionam automáticos, cada dia. A lei de causa e efeito executa-se sem necessidade de fiscalização da nossa parte" (cap. 28). Basta o magnetismo dos pais e o desejo do reencarnante.
-- **Reencarnação assistida.** Quando o reencarnante tem missão de envergadura, "forças de ordem superior são fatalmente mobilizadas para a interferência nos cromossomos", ajustando sistema nervoso e estrutura cerebral à tarefa (cap. 28).
-- **O seio materno como refundição.** "O seio maternal é um vaso anímico de elevado poder magnético ou um molde vivo destinado à fundição e refundição das formas" (cap. 28). O perispírito, "constituído à base de princípios químicos semelhantes, em suas propriedades, ao hidrogênio", sofre contração eletromagnética ao ligar-se ao centro genésico feminino; a matéria que não serve à refundição é devolvida ao plano etereal (cap. 29).
-- **Hereditariedade relativa.** "Somos herdeiros de nós mesmos" (cap. 29). Os progenitores fornecem recursos dentro dos limites da afinidade magnética, mas "durante a gravidez, a mente [do reencarnante] permanece associada à mente materna, influenciando a formação do embrião" — a alma reencarnante carrega consigo as enfermidades psíquicas que já portava no plano espiritual. "Na mente reside o comando. A consciência traça o destino, o corpo reflete a alma."
+- **Reencarnação assistida.** Quando o reencarnante tem missão de envergadura, forças de ordem superior seriam fatalmente mobilizadas para a interferência nos cromossomos, ajustando sistema nervoso e estrutura cerebral à tarefa (cap. 28).
+- **O seio materno como refundição.** "É um vaso anímico de elevado poder magnético ou um molde vivo destinado à fundição e refundição das formas" (cap. 28). O perispírito, "constituído à base de princípios químicos semelhantes, em suas propriedades, ao hidrogênio", sofre contração eletromagnética ao ligar-se ao centro genésico feminino; a matéria que não serve à refundição é devolvida ao plano etereal (cap. 29).
+- **Hereditariedade relativa.** "Somos herdeiros de nós mesmos" (cap. 29). Os progenitores fornecem recursos dentro dos limites da afinidade magnética, mas durante a gravidez a mente do reencarnante permanece associada à mente materna, influenciando a formação do embrião — a alma reencarnante carrega consigo as enfermidades psíquicas que já portava no plano espiritual. "Na mente reside o comando. A consciência traça o destino, o corpo reflete a alma."
 
 Ver [[wiki/obras/entre-a-terra-e-o-ceu]].
 
-## Confissão reencarnatória de Emmanuel (Há Dois Mil Anos…, 1939)
+## Confissão reencarnatória de Emmanuel (Há Dois Mil Anos…, 1940)
 
 [[wiki/obras/ha-dois-mil-anos]] é, ela mesma, **um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita** — não em registro teórico, mas em primeira pessoa. Emmanuel narra sua trajetória pessoal pelo ciclo Públio Lêntulus Sura (cônsul ao tempo de Cícero, estrangulado em 63 a.C.) → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] (senador romano contemporâneo de Tibério) → Espírito comunicante.
 
 No capítulo "Dois amigos", Públio relata um sonho-revelação em que comparece, antes do renascimento na gens Cornélia, ante o tribunal de magistrados em togas alvas que fixa o programa expiatório:
 
-> "Públio Lêntulus, a justiça dos deuses, na sua misericórdia, determina tua volta ao turbilhão das lutas do mundo, para que laves as nódoas de tuas culpas nos prantos remissores. Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as situações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques tua consciência denegrida, nas dores que purificam e regeneram!… Determinou-se que sejas poderoso e rico, a fim de que, com o teu desprendimento dos caminhos humanos, no instante preciso, possas ser elemento valioso para os teus mentores espirituais." (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "Dois amigos")
+Públio Lêntulus, a justiça dos deuses, na sua misericórdia, determina tua volta ao turbilhão das lutas do mundo, para que laves as nódoas de tuas culpas nos prantos remissores. Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as situações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques tua consciência denegrida, nas dores que purificam e regeneram!… Determinou-se que sejas poderoso e rico, a fim de que, com o teu desprendimento dos caminhos humanos, no instante preciso, possas ser elemento valioso para os teus mentores espirituais. (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "Dois amigos")
 
-Articula em chave narrativa o que LE q. 258 (escolha das provas) e q. 330 (exame da vida pelos espíritos errantes) descrevem em chave fenomenológica. A "fortuna como prova" (cap. acima) ecoa LE q. 814–822 (riqueza e pobreza como provações). Cf. também [[wiki/conceitos/planejamento-reencarnatorio]].
+Articula em chave narrativa o que LE q. 258 (escolha das provas) e q. 975 (exame da vida pelos espíritos errantes) descrevem em chave fenomenológica. A "fortuna como prova" (cap. acima) ecoa LE q. 814–816 (riqueza e pobreza como provações). Cf. também [[wiki/conceitos/planejamento-reencarnatorio]].
 
 ## Divergências
 
@@ -131,4 +131,4 @@ Articula em chave narrativa o que LE q. 258 (escolha das provas) e q. 330 (exame
 - Denis, Léon. *Cristianismo e Espiritismo*, caps. III–IV, VI; nota complementar nº 5. Trad. Albertina Escudeiro Sêco. CELD, 2012.
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Caps. 13–15 (planejamento reencarnatório, fecundação assistida, fracasso). Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - XAVIER, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. FEB, 1954. Caps. 28–29.
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Cap. "Dois amigos" (tribunal espiritual e programa expiatório). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Cap. "Dois amigos" (tribunal espiritual e programa expiatório). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

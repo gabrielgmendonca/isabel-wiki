@@ -15,7 +15,7 @@ status: ativo
 - **Autor:** [[wiki/personalidades/paulo-de-tarso|Paulo de Tarso]], em colaboração com Timóteo (2 Co 1:1). Escrita provavelmente da Macedônia, por volta de 55–56 d.C., após a chegada de Tito com notícias da reação dos coríntios à "carta severa" (2 Co 7:6–8).
 - **Destinatário:** "À igreja de Deus que está em Corinto, com todos os santos que estão em toda a Acaia" (2 Co 1:1) — a mesma comunidade já endereçada em [[wiki/obras/primeira-epistola-aos-corintios|1 Coríntios]].
 - **Título:** Segunda Epístola do Apóstolo Paulo aos Coríntios (Bíblia ACF — Almeida Corrigida e Fiel).
-- **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** Nível 3 — escrito apostólico (NT canônico não-evangélico). Citada **explicitamente por Kardec na Introdução do ESE** (princípio "a letra mata, o espírito vivifica" — 3:6); lida à luz do Pentateuco.
+- **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** Nível 3 — escrito apostólico (NT canônico não-evangélico). O princípio "a letra mata, o espírito vivifica" (3:6) é evocado por Kardec em ESE, cap. X, item 13; lida à luz do Pentateuco.
 - **Capítulos:** 13
 - **Texto integral:** [[wiki/biblia/2-corintios/1]]
 
@@ -25,14 +25,14 @@ Segunda Coríntios é a **mais autobiográfica** das cartas paulinas: defesa apa
 
 Para o estudo espírita, 2 Coríntios é precioso por oito razões:
 
-1. **"A letra mata, mas o espírito vivifica" (2 Co 3:6)** — princípio hermenêutico **explicitamente citado por Kardec na Introdução do ESE** para justificar a leitura espírita não-literalista das escrituras. Talvez a citação mais consequente de toda 2 Co para o Espiritismo.
+1. **"A letra mata, mas o espírito vivifica" (2 Co 3:6)** — princípio hermenêutico **evocado por Kardec** contra a leitura absoluta do "Não julgueis" (ESE, cap. X, item 13). Talvez a citação mais consequente de toda 2 Co para o Espiritismo.
 2. **Tabernáculo terrestre vs. casa eterna (2 Co 5:1–10)** — formulação paulina da continuidade da vida e da preferência pelo desenlace, em complemento direto a 1 Co 15:44 (corpo natural / corpo espiritual = perispírito).
-3. **Consolação como vocação ministerial (2 Co 1:3–7)** — "Pai das misericórdias e Deus de toda a consolação; que nos consola em toda a nossa tribulação, para que também possamos consolar os que estiverem em alguma tribulação" — paralelo direto com ESE cap. V e com a [[wiki/conceitos/bem-aventuranca-dos-aflitos|bem-aventurança dos aflitos]].
-4. **"Tribulação leve e momentânea... peso eterno de glória" (2 Co 4:17–18)** — primazia do invisível eterno sobre o visível temporal; eco direto de Rm 8:18 e fundamento paulino da utilidade do sofrimento (ESE cap. V).
+3. **Consolação como vocação ministerial (2 Co 1:3–7)** — "Pai das misericórdias e o Deus de toda a consolação; que nos consola em toda a nossa tribulação, para que também possamos consolar os que estiverem em alguma tribulação" — paralelo direto com ESE cap. V e com a [[wiki/conceitos/bem-aventuranca-dos-aflitos|bem-aventurança dos aflitos]].
+4. **"leve e momentânea tribulação produz para nós um peso eterno de glória mui excelente" (2 Co 4:17–18)** — primazia do invisível eterno sobre o visível temporal; eco direto de Rm 8:18 e fundamento paulino da utilidade do sofrimento (ESE cap. V).
 5. **"Tesouro em vasos de barro" (2 Co 4:7)** — a excelência do poder é de Deus, não do instrumento. Aplicação direta à humildade do médium (LM, 2ª parte, cap. XX).
-6. **Arrebatamento ao terceiro céu + "espinho na carne" (2 Co 12:1–10)** — locus classicus do êxtase mediúnico (LM, 2ª parte, cap. XIX; emancipação plena, LE q. 400–418); espinho como prova reparadora ("a minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza", 12:9).
+6. **Arrebatamento ao terceiro céu + "espinho na carne" (2 Co 12:1–10)** — locus classicus do êxtase mediúnico (LE q. 439–446; emancipação da alma, LE q. 400–418); espinho como prova reparadora ("a minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza", 12:9).
 7. **"Satanás se transfigura em anjo de luz" (2 Co 11:14)** — critério paulino do [[wiki/conceitos/discernimento-dos-espiritos|discernimento dos espíritos]]: aparência luminosa não basta; exige-se prova moral. Convergência forte com LM, 2ª parte, cap. XXIV.
-8. **"Cartas vivas de Cristo" (2 Co 3:2–3)** — base bíblica da metáfora retomada por André Luiz em *Os Mensageiros* para o médium-missionário cuja "carta" é a própria vida moral (ver [[wiki/conceitos/cartas-vivas-de-jesus]]).
+8. **Cartas vivas de Cristo (2 Co 3:2–3)** — base bíblica da metáfora retomada por André Luiz em *Os Mensageiros* para o médium-missionário cuja "carta" é a própria vida moral (ver [[wiki/conceitos/cartas-vivas-de-jesus]]).
 
 ## Estrutura e temas por capítulo
 
@@ -50,13 +50,13 @@ A **consolação** paulina não é anestesia: é capacitação para consolar. Qu
 
 **Cap. 3 — Cartas vivas; ministério do espírito; véu sobre o coração.** Capítulo doutrinariamente decisivo. Três blocos:
 
-**(a) Cartas vivas (3:1–3).** "Vós sois a nossa carta, escrita em nossos corações, conhecida e lida por todos os homens. [...] carta de Cristo, ministrada por nós, e escrita, não com tinta, mas com o Espírito do Deus vivo, **não em tábuas de pedra, mas nas tábuas de carne do coração**" (3:2–3). A nova aliança se inscreve nas pessoas convertidas, não em códigos legais. André Luiz, em *Os Mensageiros* (cap. 3), retoma a imagem: o médium-missionário é "carta viva de Jesus para a Humanidade encarnada", cujo conteúdo é a própria vida moral. Ver [[wiki/conceitos/cartas-vivas-de-jesus]].
+**(a) Cartas vivas (3:1–3).** "Vós sois a nossa carta, escrita em nossos corações, conhecida e lida por todos os homens. [...] carta de Cristo, ministrada por nós, e escrita, não com tinta, mas com o Espírito do Deus vivo, **não em tábuas de pedra, mas nas tábuas de carne do coração**" (3:2–3). A nova aliança se inscreve nas pessoas convertidas, não em códigos legais. André Luiz, em *Os Mensageiros* (cap. 3), retoma a imagem: o médium-missionário é carta viva "de Jesus para a Humanidade encarnada", cujo conteúdo é a própria vida moral. Ver [[wiki/conceitos/cartas-vivas-de-jesus]].
 
-**(b) "A letra mata, mas o espírito vivifica" (3:6).** Paulo formula o princípio hermenêutico que **Kardec retoma na Introdução do ESE** para justificar a leitura espírita das escrituras:
+**(b) "A letra mata, mas o espírito vivifica" (3:6).** Paulo formula o princípio hermenêutico que **Kardec evoca** em ESE, cap. X, item 13:
 
 > "[Deus] nos fez também capazes de ser ministros de um novo testamento, **não da letra, mas do espírito; porque a letra mata e o espírito vivifica**." (2 Co 3:6)
 
-Kardec aplica o critério à própria leitura dos Evangelhos: a letra (texto histórico, formulação cultural, alegoria, interpolação) **passa**; o espírito (sentido moral profundo, lei divina inscrita na consciência) **permanece e vivifica**. É o fundamento epistemológico da hermenêutica espírita — sem ele, a Doutrina cairia ou no literalismo dogmático ou no relativismo arbitrário.
+O critério pode ser aplicado à leitura dos Evangelhos: a letra (texto histórico, formulação cultural, alegoria, interpolação) **passa**; o espírito (sentido moral profundo, lei divina inscrita na consciência) **permanece e vivifica**. É o fundamento epistemológico da hermenêutica espírita — sem ele, a Doutrina cairia ou no literalismo dogmático ou no relativismo arbitrário.
 
 **(c) O véu sobre o coração (3:14–18).** "Até hoje o mesmo véu está por levantar na lição do velho testamento, o qual foi por Cristo abolido" (3:14); "quando se converterem ao Senhor, então o véu se tirará" (3:16). Paulo lê **alegoricamente** o véu de Moisés (Êx 34:33–35) como cifra da incompreensão das escrituras enquanto não houver conversão moral. "Ora, o Senhor é o Espírito; e onde está o Espírito do Senhor, aí há liberdade" (3:17) — articulação entre verdade interior, espírito e liberdade, coerente com ESE cap. XIX (fé raciocinada) e com a [[wiki/conceitos/leis-morais/lei-de-liberdade|Lei de Liberdade]] (LE q. 825–872). "**Mas todos nós, com rosto descoberto, refletindo como um espelho a glória do Senhor, somos transformados de glória em glória na mesma imagem, como pelo Espírito do Senhor**" (3:18) — formulação paulina do progresso espiritual ascendente "de glória em glória". Ver [[wiki/biblia/2-corintios/3]].
 - **Conceitos:** [[wiki/conceitos/cartas-vivas-de-jesus]], [[wiki/conceitos/tres-revelacoes]], [[wiki/conceitos/fe-raciocinada]], [[wiki/conceitos/progresso-espiritual]]
@@ -71,14 +71,14 @@ Aplicação espírita direta: o **médium é vaso, não fonte**. A faculdade med
 
 > "Porque a nossa leve e momentânea tribulação produz para nós um peso eterno de glória mui excelente; **não atentando nós nas coisas que se vêem, mas nas que se não vêem; porque as que se vêem são temporais, e as que se não vêem são eternas**." (2 Co 4:17–18)
 
-Eco direto de Rm 8:18 ("aflições não são para comparar com a glória que em nós há de ser revelada") e fundamento paulino da chave de Kardec sobre a **utilidade do sofrimento** (ESE cap. V; LE q. 919–921). Ver [[wiki/biblia/2-corintios/4]].
+Eco direto de Rm 8:18 (aflições "não são para comparar com a glória que em nós há de ser revelada") e fundamento paulino da chave de Kardec sobre a **utilidade do sofrimento** (ESE cap. V; LE q. 133). Ver [[wiki/biblia/2-corintios/4]].
 - **Conceitos:** [[wiki/conceitos/bem-aventuranca-dos-aflitos]], [[wiki/conceitos/dor]], [[wiki/conceitos/expiacao-e-reparacao]], [[wiki/conceitos/cartas-vivas-de-jesus]]
 
 **Cap. 5 — Tabernáculo terrestre e casa eterna; nova criatura; reconciliação.** Capítulo central para a doutrina espírita da continuidade da vida.
 
 > "Porque sabemos que, se a nossa casa terrestre deste tabernáculo se desfizer, **temos de Deus um edifício, uma casa não feita por mãos, eterna, nos céus**. [...] Por isso estamos sempre de bom ânimo, sabendo que, enquanto estamos no corpo, vivemos ausentes do Senhor (porque andamos por fé, e não por vista). **Mas temos confiança e desejamos antes deixar este corpo, para habitar com o Senhor**." (2 Co 5:1, 6–8)
 
-Em chave espírita: o "tabernáculo" (corpo físico) é morada provisória; a "casa eterna" é a vida do Espírito em seu corpo espiritual ([[wiki/conceitos/perispirito|perispírito]]) após o desenlace. Articulação direta com 1 Co 15:44 (corpo natural / corpo espiritual) e com a doutrina de Kardec da morte como libertação (LE q. 165–169; C&I 2ª parte cap. I).
+Em chave espírita: o "tabernáculo" (corpo físico) é morada provisória; a "casa eterna" é a vida do Espírito em seu corpo espiritual ([[wiki/conceitos/perispirito|perispírito]]) após o desenlace. Articulação direta com 1 Co 15:44 (corpo natural / corpo espiritual) e com a doutrina de Kardec da morte como libertação (LE q. 154–155; C&I 2ª parte cap. I).
 
 **"Andamos por fé, e não por vista" (5:7)** — formulação paulina da [[wiki/conceitos/fe-raciocinada|fé raciocinada]] como ação prática mesmo sem evidência sensorial direta. Não é fé cega: é confiança operativa nas leis invisíveis demonstráveis pelos efeitos.
 
@@ -89,7 +89,7 @@ Em chave espírita: o "tabernáculo" (corpo físico) é morada provisória; a "c
 A "nova criatura" paulina é figura do Espírito em **renovação moral progressiva** — sintonizado à moral do Cristo, deixa para trás hábitos viciosos. "Reconciliação" (5:18–20) como ministério apostólico: "somos embaixadores da parte de Cristo". Em chave espírita, **missionariado moral** (ver [[wiki/conceitos/verdadeiro-espirita]]). Ver [[wiki/biblia/2-corintios/5]].
 - **Conceitos:** [[wiki/conceitos/perispirito]], [[wiki/conceitos/morte]], [[wiki/conceitos/vida-futura]], [[wiki/conceitos/fe-raciocinada]], [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]], [[wiki/conceitos/responsabilidade]]
 
-**Cap. 6 — Ministros recomendados pelas aflições; jugo desigual.** Catálogo paulino das marcas do verdadeiro ministério: "muita paciência, aflições, necessidades, angústias, açoites, prisões, tumultos, trabalhos, vigílias, jejuns" (6:4–5) somadas a "pureza, ciência, longanimidade, benignidade, no Espírito Santo, no amor não fingido" (6:6). A **autoridade moral nasce da provação atravessada com retidão** — não dos títulos.
+**Cap. 6 — Ministros recomendados pelas aflições; jugo desigual.** Catálogo paulino das marcas do verdadeiro ministério: muita paciência, aflições, necessidades, angústias, açoites, prisões, tumultos, trabalhos, vigílias, jejuns (6:4–5) somadas a pureza, ciência, longanimidade, benignidade, no Espírito Santo, no amor não fingido (6:6). A **autoridade moral nasce da provação atravessada com retidão** — não dos títulos.
 
 "Não vos prendais a um jugo desigual com os infiéis; porque, que sociedade tem a justiça com a injustiça? E que comunhão tem a luz com as trevas?" (6:14) — princípio das **afinidades espirituais**. Em chave espírita, paralelo com a lei de sintonia que rege as comunicações mediúnicas e as obsessões (cf. LM, 2ª parte, cap. XXIII). Ver [[wiki/biblia/2-corintios/6]].
 
@@ -97,7 +97,7 @@ A "nova criatura" paulina é figura do Espírito em **renovação moral progress
 
 > "**A tristeza segundo Deus opera arrependimento para a salvação, da qual ninguém se arrepende; mas a tristeza do mundo opera a morte**." (2 Co 7:10)
 
-Distinção paulina entre **arrependimento construtivo** (que reconhece a falta, pede reparação e gera renovação moral) e **remorso estéril** (que paralisa, deprime e não corrige). Convergência total com LE q. 994 ("O arrependimento é da alma...") e ESE cap. X (item 7). O arrependimento espírita é da mesma família: ato moral ativo, não autoflagelação. Ver [[wiki/biblia/2-corintios/7]] e [[wiki/aprofundamentos/expiacao-e-arrependimento]].
+Distinção paulina entre **arrependimento construtivo** (que reconhece a falta, pede reparação e gera renovação moral) e **remorso estéril** (que paralisa, deprime e não corrige). Convergência total com LE q. 1008 ("Deus [...] acolhe sempre o arrependimento") e ESE cap. X (item 7). O arrependimento espírita é da mesma família: ato moral ativo, não autoflagelação. Ver [[wiki/biblia/2-corintios/7]] e [[wiki/aprofundamentos/expiacao-e-arrependimento]].
 - **Conceitos:** [[wiki/conceitos/arrependimento]], [[wiki/conceitos/expiacao-e-reparacao]]
 
 ### Coleta para os santos (caps. 8–9)
@@ -112,7 +112,7 @@ Cristo como modelo do **dom desinteressado**.
 
 > "[...] mas para igualdade; neste tempo presente, a vossa abundância supra a falta dos outros, para que também a sua abundância supra a vossa falta, e haja igualdade." (2 Co 8:13–14)
 
-Princípio paulino da **circulação solidária dos bens** — eco direto da [[wiki/conceitos/leis-morais/lei-de-igualdade|Lei de Igualdade]] (LE q. 803–824) e do "tudo lhes era comum" de At 4:32. Não é igualdade rígida nem comunismo de bens, mas **equilíbrio dinâmico** entre comunidades. Ver [[wiki/biblia/2-corintios/8]].
+Princípio paulino da **circulação solidária dos bens** — eco direto da [[wiki/conceitos/leis-morais/lei-de-igualdade|Lei de Igualdade]] (LE q. 803–824) e do "todas as coisas lhes eram comuns" de At 4:32. Não é igualdade rígida nem comunismo de bens, mas **equilíbrio dinâmico** entre comunidades. Ver [[wiki/biblia/2-corintios/8]].
 
 **Cap. 9 — A bênção da semeadura; Deus ama o que dá com alegria.**
 
@@ -124,7 +124,7 @@ Quatro princípios paulinos da caridade autêntica:
 3. **Alegria** (não com tristeza ou por necessidade — caridade resignada não é caridade);
 4. **Liberalidade** (sem cálculo mesquinho).
 
-Convergência total com ESE cap. XIII (item 4 — "Dai gratuitamente o que gratuitamente recebestes") e com LE q. 888–890 (caridade como ato ativo e desinteressado). Ver [[wiki/biblia/2-corintios/9]].
+Convergência total com ESE cap. XIII (a beneficência) e com LE q. 888–890 (caridade como ato ativo e desinteressado). Ver [[wiki/biblia/2-corintios/9]].
 - **Conceitos:** [[wiki/conceitos/caridade]], [[wiki/conceitos/leis-morais/lei-de-igualdade]], [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]]
 
 ### Apologia defensiva (caps. 10–13)
@@ -137,49 +137,49 @@ Mudança de tom: Paulo enfrenta diretamente os opositores que questionavam sua a
 
 > "Porque tais falsos apóstolos são obreiros fraudulentos, transfigurando-se em apóstolos de Cristo. **E não é maravilha, porque o próprio Satanás se transfigura em anjo de luz**. Não é muito, pois, que os seus ministros se transfigurem em ministros da justiça; o fim dos quais será conforme as suas obras." (2 Co 11:13–15)
 
-Formulação paulina decisiva do **critério do discernimento dos espíritos**: **aparência luminosa não basta**. Espíritos inferiores e mistificadores podem revestir-se de fenomenologia impressionante, vocabulário angélico, sinais espetaculares — e ainda assim serem "obreiros fraudulentos". O critério final, à luz de Kardec, é **moral e prática**: "pelos seus frutos os conhecereis" (Mt 7:16; ESE cap. XXI). Convergência total com LM, 2ª parte, cap. XXIV (identificação dos Espíritos) e com ESE cap. XXI ("Haverá falsos cristos e falsos profetas"). Ver [[wiki/conceitos/discernimento-dos-espiritos]].
+Formulação paulina decisiva do **critério do discernimento dos espíritos**: **aparência luminosa não basta**. Espíritos inferiores e mistificadores podem revestir-se de fenomenologia impressionante, vocabulário angélico, sinais espetaculares — e ainda assim serem "obreiros fraudulentos". O critério final, à luz de Kardec, é **moral e prática**: "pelos seus frutos os conhecereis" (Mt 7:20; ESE cap. XXI). Convergência total com LM, 2ª parte, cap. XXIV (identificação dos Espíritos) e com ESE cap. XXI ("Haverá falsos cristos e falsos profetas"). Ver [[wiki/conceitos/discernimento-dos-espiritos]].
 
-O catálogo autobiográfico paulino (11:23–28) — açoites, prisões, naufrágios, fome, sede, perigos no mar e em terra, "a oprimir-me cada dia o cuidado de todas as igrejas" — é prova do princípio de 6:4–10: o ministério verdadeiro **autentica-se pelas aflições atravessadas**, não pelas credenciais ostentadas. Ver [[wiki/biblia/2-corintios/11]].
+O catálogo autobiográfico paulino (11:23–28) — açoites, prisões, naufrágios, fome, sede, perigos no mar e em terra, a oprimir-me cada dia o cuidado de todas as igrejas — é prova do princípio de 6:4–10: o ministério verdadeiro **autentica-se pelas aflições atravessadas**, não pelas credenciais ostentadas. Ver [[wiki/biblia/2-corintios/11]].
 - **Conceitos:** [[wiki/conceitos/discernimento-dos-espiritos]], [[wiki/conceitos/identidade-dos-espiritos]], [[wiki/conceitos/mercantilizacao-da-mediunidade]]
 
 **Cap. 12 — Arrebatamento ao terceiro céu; espinho na carne.** Paulo narra (em terceira pessoa, por humildade) a experiência mais alta de êxtase mediúnico do NT:
 
 > "Conheço um homem em Cristo que há catorze anos (**se no corpo, não sei, se fora do corpo, não sei; Deus o sabe**) foi arrebatado ao terceiro céu. E sei que o tal homem (se no corpo, se fora do corpo, não sei; Deus o sabe) foi arrebatado ao paraíso; e ouviu palavras inefáveis, que ao homem não é lícito falar." (2 Co 12:2–4)
 
-À luz de Kardec, **emancipação plena da alma** (LE q. 400–418) ou êxtase mediúnico (LM, 2ª parte, cap. XIX). A insegurança paulina sobre o estado físico ("se no corpo, não sei, se fora do corpo, não sei") é descrição honesta da fenomenologia: o desdobramento profundo dispensa o aparelho sensorial físico, gerando a impressão de transposição corporal. "Palavras inefáveis, que ao homem não é lícito falar" — a apreensão na erraticidade desborda a tradução em linguagem encarnada (cf. Gênese, cap. XIV, item 18 — irradiação fluídica e percepção espiritual; LE q. 84 — limitação da linguagem humana).
+À luz de Kardec, **emancipação plena da alma** (LE q. 400–418) ou êxtase (LE q. 439–446). A insegurança paulina sobre o estado físico ("se no corpo, não sei, se fora do corpo, não sei") é descrição honesta da fenomenologia: o desdobramento profundo dispensa o aparelho sensorial físico, gerando a impressão de transposição corporal. "Palavras inefáveis, que ao homem não é lícito falar" — a apreensão na erraticidade desborda a tradução em linguagem encarnada (cf. Gênese, cap. XIV, item 18 — irradiação fluídica e percepção espiritual; LE q. 82 — limitação da linguagem humana).
 
 **O espinho na carne (12:7–10).**
 
 > "E, **para que não me exaltasse pela excelência das revelações, foi-me dado um espinho na carne**, a saber, um mensageiro de Satanás para me esbofetear, a fim de não me exaltar. Acerca do qual três vezes orei ao Senhor para que se desviasse de mim. E disse-me: **A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza**. De boa vontade, pois, me gloriarei nas minhas fraquezas, para que em mim habite o poder de Cristo." (2 Co 12:7–9)
 
-Em chave espírita, formulação paulina das **provas reparadoras pedagógicas** (cf. LE q. 257–266 — provas escolhidas; ESE cap. V — utilidade do sofrimento). Três pontos doutrinários convergentes:
+Em chave espírita, formulação paulina das **provas reparadoras pedagógicas** (cf. LE q. 258–266 — provas escolhidas; ESE cap. V — utilidade do sofrimento). Três pontos doutrinários convergentes:
 
-1. **Função pedagógica da prova:** "para que não me exaltasse" — o espinho protege do orgulho, risco real para quem teve "excelência das revelações". Convergência com LE q. 919–921 (sofrimentos como meio de progresso).
-2. **Limites da prece pelo desvio da prova:** Paulo "três vezes orou ao Senhor para que se desviasse" e recebeu como resposta a graça suficiente, não a remoção. A prece não tira a prova quando esta é necessária; **fortalece para atravessá-la**. Eco direto da prece de Jesus em Getsêmani (Mt 26:39).
+1. **Função pedagógica da prova:** "para que não me exaltasse" — o espinho protege do orgulho, risco real para quem teve "excelência das revelações". Convergência com LE q. 920–921 (a vida como prova ou expiação; felicidade relativa).
+2. **Limites da prece pelo desvio da prova:** Paulo "três vezes orei ao Senhor para que se desviasse" e recebeu como resposta a graça suficiente, não a remoção. A prece não tira a prova quando esta é necessária; **fortalece para atravessá-la**. Eco direto da prece de Jesus em Getsêmani (Mt 26:39).
 3. **"O meu poder se aperfeiçoa na fraqueza":** princípio paradoxal espírita — a fraqueza assumida sem revolta abre canal para o auxílio espiritual; o orgulho da força fecha. "Quando estou fraco então sou forte" (12:10) é formulação paulina da humildade ativa.
 
 Ver [[wiki/biblia/2-corintios/12]].
 - **Conceitos:** [[wiki/conceitos/emancipacao-da-alma]], [[wiki/conceitos/provas-e-expiacoes]], [[wiki/conceitos/humildade]], [[wiki/conceitos/prece]]
 
-**Cap. 13 — Examinai-vos; saudação trinitária.** "**Examinai-vos a vós mesmos, se permaneceis na fé; provai-vos a vós mesmos**" (13:5) — reformulação do autoexame paulino de 1 Co 11:28. Convergência direta com LE q. 919 ("Conhece-te a ti mesmo" — Santo Agostinho) e com a prática espírita do exame moral diário (ESE cap. XVII, item 4).
+**Cap. 13 — Examinai-vos; saudação trinitária.** "**Examinai-vos a vós mesmos, se permaneceis na fé; provai-vos a vós mesmos**" (13:5) — reformulação do autoexame paulino de 1 Co 11:28. Convergência direta com LE q. 919 ("Conhece-te a ti mesmo" — Santo Agostinho) e com a prática espírita do exame moral diário (ESE cap. XVII, item 3).
 
-A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que o cristianismo posterior chamaria trinitária: "**A graça do Senhor Jesus Cristo, e o amor de Deus, e a comunhão do Espírito Santo seja com todos vós**". Para o Espiritismo, três aspectos da mesma realidade divina: a misericórdia (graça), o amor essencial (Deus) e a comunhão pela ação espiritual (Espírito Santo, que Kardec lê como o conjunto dos Espíritos elevados a serviço da revelação progressiva — cf. ESE cap. VI). Ver [[wiki/biblia/2-corintios/13]].
+A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que o cristianismo posterior chamaria trinitária: "**A graça do Senhor Jesus Cristo, e o amor de Deus, e a comunhão do Espírito Santo seja com todos vós**". Para o Espiritismo, três aspectos da mesma realidade divina: a misericórdia (graça), o amor essencial (Deus) e a comunhão pela ação espiritual (Espírito Santo, lido aqui como a ação dos Espíritos elevados; é leitura desta wiki, não definição de Kardec). Ver [[wiki/biblia/2-corintios/13]].
 - **Conceitos:** [[wiki/conceitos/perfeicao-moral]], [[wiki/conceitos/fe]]
 
 ## Temas centrais para o estudo espírita
 
-1. **Hermenêutica espírita** — "a letra mata, o espírito vivifica" (3:6) é o **princípio retomado por Kardec na Introdução do ESE** para justificar a leitura não-literalista das escrituras. Sem ele, a Doutrina cairia ou no dogmatismo letrista ou no relativismo arbitrário. É a chave para ler alegoricamente o Pentateuco bíblico, os milagres, as visões apocalípticas — preservando o sentido moral profundo.
+1. **Hermenêutica espírita** — "a letra mata, o espírito vivifica" (3:6) é **evocado por Kardec** em ESE, cap. X, item 13, contra a leitura literal do "Não julgueis". Sem ele, a Doutrina cairia ou no dogmatismo letrista ou no relativismo arbitrário. É a chave para ler alegoricamente o Pentateuco bíblico, os milagres, as visões apocalípticas — preservando o sentido moral profundo.
 2. **Continuidade da vida e perispírito** — 5:1–10 (tabernáculo terrestre / casa eterna não feita por mãos) complementa 1 Co 15:44 e fundamenta a leitura espírita da morte como libertação. "Desejamos antes deixar este corpo, para habitar com o Senhor" (5:8) é convicção paulina da preferência pelo desenlace para os já preparados.
 3. **Consolação como vocação** — 1:3–7 fundamenta o ministério da consolação espírita: ter sofrido habilita a consolar; a aflição partilhada é capital ministerial. Articulação direta com a [[wiki/conceitos/bem-aventuranca-dos-aflitos|bem-aventurança dos aflitos]] e com ESE cap. V.
-4. **Utilidade do sofrimento** — 4:17–18 ("leve e momentânea tribulação produz peso eterno de glória") é o eco paulino mais conciso do que ESE cap. V desenvolve em prosa doutrinária. Ancorado pela máxima visual: o invisível eterno > o visível temporal.
+4. **Utilidade do sofrimento** — 4:17–18 ("leve e momentânea tribulação produz [...] peso eterno de glória") é o eco paulino mais conciso do que ESE cap. V desenvolve em prosa doutrinária. Ancorado pela máxima visual: o invisível eterno > o visível temporal.
 5. **Fé raciocinada como ação prática** — "andamos por fé, e não por vista" (5:7) é formulação paulina da [[wiki/conceitos/fe-raciocinada|fé raciocinada]] como confiança operativa nas leis invisíveis demonstráveis pelos efeitos. Não é fé cega.
-6. **Lei de causa e efeito** — "tribunal de Cristo, segundo o que tiver feito" (5:10) é formulação paulina direta: cada um responde por si, segundo suas obras. Sem juízo por substituição.
+6. **Lei de causa e efeito** — "tribunal de Cristo [...] segundo o que tiver feito" (5:10) é formulação paulina direta: cada um responde por si, segundo suas obras. Sem juízo por substituição.
 7. **Humildade do médium / vasos de barro** — 4:7 ("tesouro em vasos de barro, para que a excelência do poder seja de Deus") é a base bíblica para o critério de Kardec de que **a faculdade não dispensa moralidade**. O médium é instrumento; o poder é de Deus. Articulação com [[wiki/conceitos/cartas-vivas-de-jesus]].
 8. **Discernimento dos espíritos** — "Satanás se transfigura em anjo de luz" (11:14) é o **alerta paulino mais forte do NT** sobre o engano por aparência luminosa. Critério complementar a 1 Jo 4:1 ("provai os espíritos") e a 1 Co 12:10 (dom do discernimento). Convergência total com LM, 2ª parte, cap. XXIV.
-9. **Êxtase e emancipação plena** — 12:1–4 (arrebatamento ao terceiro céu) é o relato neotestamentário mais explícito do **desdobramento profundo**, articulável com LE q. 400–418 e LM, 2ª parte, cap. XIX. A insegurança sobre o estado corporal ("se no corpo, não sei...") é descrição fenomenológica honesta.
+9. **Êxtase e emancipação plena** — 12:1–4 (arrebatamento ao terceiro céu) é o relato neotestamentário mais explícito do **desdobramento profundo**, articulável com LE q. 400–418 e q. 439–446. A insegurança sobre o estado corporal ("se no corpo, não sei...") é descrição fenomenológica honesta.
 10. **Provas reparadoras pedagógicas** — "espinho na carne" (12:7–9) ensina três princípios convergentes com a doutrina espírita: a função pedagógica da prova, os limites da prece pelo desvio, e o paradoxo da força na fraqueza assumida. "Minha graça te basta" como resposta divina ao pedido de remoção da prova.
 11. **Caridade material organizada** — caps. 8–9 elaboram quatro princípios paulinos da caridade autêntica (proporcionalidade, voluntariedade, alegria, liberalidade) e introduzem o ideal de **igualdade dinâmica** entre comunidades (8:13–14). Convergência com a [[wiki/conceitos/leis-morais/lei-de-igualdade|Lei de Igualdade]] e com a parábola do óbolo da viúva.
-12. **Arrependimento construtivo vs. remorso estéril** — 7:10 ("a tristeza segundo Deus opera arrependimento para a salvação, mas a tristeza do mundo opera a morte") distingue o arrependimento espírita (ato moral ativo que pede reparação) do remorso paralisante. Convergência total com LE q. 994 e ESE cap. X.
+12. **Arrependimento construtivo vs. remorso estéril** — 7:10 ("a tristeza segundo Deus opera arrependimento para a salvação [...] mas a tristeza do mundo opera a morte") distingue o arrependimento espírita (ato moral ativo que pede reparação) do remorso paralisante. Convergência total com LE q. 999–1000.
 13. **Cartas vivas de Cristo** — 3:2–3 é a base bíblica direta da metáfora retomada por André Luiz (*Os Mensageiros*, cap. 3) para o médium-missionário cuja "carta" é a própria vida moral. Ver [[wiki/conceitos/cartas-vivas-de-jesus]].
 14. **Renovação interior progressiva** — "ainda que o nosso homem exterior se corrompa, o interior, contudo, se renova de dia em dia" (4:16). Formulação paulina do **progresso moral progressivo**, independente do declínio físico. Articulação com a [[wiki/conceitos/leis-morais/lei-do-progresso|Lei do Progresso]].
 
@@ -188,35 +188,35 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 | Passagem de 2 Coríntios | Pentateuco e correlatos |
 |---|---|
 | 2 Co 1:3–7 — Pai de toda consolação | ESE cap. V (bem-aventurança dos aflitos), itens 12, 18, 26 |
-| 2 Co 1:8–10 — aflição "mais do que podíamos suportar" | LE q. 919–921 (sofrimento como meio de progresso) |
+| 2 Co 1:8–10 — aflição "mais do que podíamos suportar" | LE q. 920–921 (a vida como prova ou expiação; felicidade relativa) |
 | 2 Co 2:11 — "ardis" de Satanás | LM, 2ª parte, caps. XXIII–XXIV (obsessão e identificação) |
 | 2 Co 3:2–3 — cartas vivas | [[wiki/conceitos/cartas-vivas-de-jesus]]; LM, 2ª parte, cap. XX (moralidade do médium) |
-| **2 Co 3:6 — "a letra mata, o espírito vivifica"** | **ESE Introdução** (princípio hermenêutico de Kardec) |
+| **2 Co 3:6 — "a letra mata, o espírito vivifica"** | **ESE cap. X, item 13** |
 | 2 Co 3:14–18 — véu sobre o coração; "de glória em glória" | ESE cap. XIX (fé raciocinada); LE q. 776–800 (Lei do Progresso) |
 | 2 Co 4:7 — tesouro em vasos de barro | LM, 2ª parte, cap. XX (influência moral do médium); humildade do instrumento |
 | 2 Co 4:8–9 — "atribulados, mas não angustiados" | ESE cap. V, itens 12, 18 (resignação ativa) |
 | 2 Co 4:16 — renovação do homem interior | Lei do Progresso (LE q. 776–800) |
-| 2 Co 4:17–18 — "leve e momentânea tribulação... peso eterno de glória" | ESE cap. V; Rm 8:18; LE q. 919–921 |
-| 2 Co 5:1–8 — tabernáculo terrestre / casa eterna | LE q. 150, 165–169 (morte e desencarnação); C&I 2ª parte cap. I (a passagem); Gênese cap. XIV |
-| 2 Co 5:7 — "andamos por fé, e não por vista" | ESE cap. XIX (fé raciocinada); LE q. 169 |
-| 2 Co 5:10 — tribunal de Cristo, segundo o que fez | LE q. 638; ESE cap. XXVII (responsabilidade); lei de causa e efeito |
+| 2 Co 4:17–18 — "leve e momentânea tribulação... peso eterno de glória" | ESE cap. V; Rm 8:18; LE q. 920–921 |
+| 2 Co 5:1–8 — tabernáculo terrestre / casa eterna | LE q. 150, 154–155 (morte e desencarnação); C&I 2ª parte cap. I (a passagem); Gênese cap. XIV |
+| 2 Co 5:7 — "andamos por fé, e não por vista" | ESE cap. XIX (fé raciocinada) |
+| 2 Co 5:10 — tribunal de Cristo, segundo o que fez | LE q. 964; C&I, 1ª parte, cap. VII; lei de causa e efeito |
 | 2 Co 5:17 — nova criatura | ESE cap. XVII (regeneração moral); LE q. 919 (Conhece-te a ti mesmo) |
 | 2 Co 5:18–20 — ministério da reconciliação | ESE cap. X (perdão das ofensas); ESE cap. XV (caridade) |
-| 2 Co 6:4–10 — marcas do verdadeiro ministério | ESE cap. XXIV (o bom pastor); LM, 2ª parte, cap. XX |
-| 2 Co 6:14 — jugo desigual; luz e trevas | LM, 2ª parte, cap. XXIII (sintonia); LE q. 530 (afinidades) |
-| 2 Co 7:10 — tristeza segundo Deus / tristeza do mundo | LE q. 994; ESE cap. X, item 7; [[wiki/aprofundamentos/expiacao-e-arrependimento]] |
+| 2 Co 6:4–10 — marcas do verdadeiro ministério | ESE cap. XXIV (coragem da fé); LM, 2ª parte, cap. XX |
+| 2 Co 6:14 — jugo desigual; luz e trevas | LM, 2ª parte, cap. XXIII (sintonia); LE q. 467 (afinidades) |
+| 2 Co 7:10 — tristeza segundo Deus / tristeza do mundo | LE q. 990–994; [[wiki/aprofundamentos/expiacao-e-arrependimento]] |
 | 2 Co 8:9 — Cristo que de rico se fez pobre | ESE cap. XI, XIII (caridade desinteressada) |
 | 2 Co 8:13–14 — abundância supre falta; igualdade | LE q. 803–824 (Lei de Igualdade); At 4:32 (comunhão de bens) |
 | 2 Co 9:6–7 — "Deus ama o que dá com alegria" | ESE cap. XIII, item 4; LE q. 888–890 (caridade ativa) |
-| 2 Co 10:3–5 — armas espirituais "não carnais" | ESE cap. XII (amor aos inimigos); LE q. 765 (não-violência) |
+| 2 Co 10:3–5 — armas espirituais "não carnais" | ESE cap. XII (amor aos inimigos); LE q. 748 (limites da legítima defesa) |
 | **2 Co 11:13–15 — "Satanás se transfigura em anjo de luz"** | **LM, 2ª parte, cap. XXIV; ESE cap. XXI** (haverá falsos cristos e falsos profetas) |
-| 2 Co 11:23–28 — catálogo das aflições paulinas | ESE cap. V (utilidade do sofrimento); ESE cap. XXIV (autoridade do exemplo) |
-| **2 Co 12:1–4 — arrebatamento ao terceiro céu** | **LE q. 400–418 (emancipação da alma); LM, 2ª parte, cap. XIX (êxtase)** |
-| 2 Co 12:7 — espinho na carne | LE q. 257–266 (provas escolhidas); ESE cap. V |
+| 2 Co 11:23–28 — catálogo das aflições paulinas | ESE cap. V (utilidade do sofrimento); ESE cap. XXIV (coragem da fé; "carregar sua cruz") |
+| **2 Co 12:1–4 — arrebatamento ao terceiro céu** | **LE q. 400–418 (emancipação da alma); LM, 2ª parte, cap. XVI, item 190 (médiuns extáticos)** |
+| 2 Co 12:7 — espinho na carne | LE q. 258–266 (provas escolhidas); ESE cap. V |
 | 2 Co 12:8–9 — três preces e "minha graça te basta" | ESE cap. XXVII (prece); Mt 26:39 (Getsêmani) |
-| 2 Co 12:10 — "quando estou fraco então sou forte" | LE q. 919 (humildade); ESE cap. VII (pobres de espírito) |
+| 2 Co 12:10 — "quando estou fraco então sou forte" | ESE cap. VII (pobres de espírito) |
 | 2 Co 13:5 — "examinai-vos a vós mesmos" | LE q. 919 (Conhece-te a ti mesmo — Santo Agostinho); 1 Co 11:28 |
-| 2 Co 13:14 — graça, amor, comunhão do Espírito | ESE cap. VI (Consolador); leitura de Kardec do "Espírito Santo" como conjunto dos Espíritos reveladores |
+| 2 Co 13:14 — graça, amor, comunhão do Espírito | ESE cap. VI (Consolador) |
 
 ## Conceitos tratados
 
@@ -245,7 +245,7 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 ## Personalidades citadas
 
 - [[wiki/personalidades/paulo-de-tarso]] — autor; carta autobiográfica que narra suas aflições (11:23–28), o arrebatamento ao terceiro céu (12:1–4) e o espinho na carne (12:7–10).
-- [[wiki/personalidades/jesus]] — centro da pregação; "Cristo que sendo rico se fez pobre" (8:9); modelo do não-revoltar-se na fraqueza.
+- [[wiki/personalidades/jesus]] — centro da pregação; "Cristo que sendo rico [...] se fez pobre" (8:9); modelo do não-revoltar-se na fraqueza.
 - Timóteo — co-saudador da carta (1:1); discípulo e cooperador de Paulo. Já citado em 1 Co 4:17 e 16:10.
 - Tito — cooperador-chave; sua chegada da Macedônia trouxe a Paulo a notícia consoladora da reação dos coríntios (7:6–7, 13–15); enviado para organizar a coleta (8:6, 16–17, 23; 12:18).
 - [[wiki/personalidades/silvano|Silvano]] (Silas) — companheiro de pregação em Corinto: "o Filho de Deus, Jesus Cristo, que entre vós foi pregado por nós, isto é, por mim, Silvano e Timóteo" (1:19).
@@ -261,14 +261,14 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 - [[wiki/divergencias/pecado-original-em-romanos-5]] — Rm 5
 - [[wiki/divergencias/predestinacao-em-romanos-8-9]] — Rm 8–9
 
-2 Coríntios é defensivo-pastoral, não polêmico-doutrinário: o Paulo desta carta está reconquistando a comunidade, não fixando teses controversas. Os pontos onde 2 Co toca temas potencialmente divergentes (Satanás como agente personalizado em 11:14; "ministros de Satanás" em 11:15; "deus deste século" em 4:4) seguem o mesmo padrão das outras cartas paulinas, e são lidos pelo Espiritismo em chave alegórica conforme LE q. 131 (não há diabo personalizado; "Satanás" é figura coletiva dos Espíritos imperfeitos).
+2 Coríntios é defensivo-pastoral, não polêmico-doutrinário: o Paulo desta carta está reconquistando a comunidade, não fixando teses controversas. Os pontos onde 2 Co toca temas potencialmente divergentes (Satanás como agente personalizado em 11:14; os ministros de Satanás em 11:15; "deus deste século" em 4:4) seguem o mesmo padrão das outras cartas paulinas, e são lidos pelo Espiritismo em chave alegórica conforme LE q. 131 (não há diabo personalizado; "Satanás" é figura coletiva dos Espíritos imperfeitos).
 
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Segunda Epístola aos Coríntios, caps. 1–13. Texto integral em [[wiki/biblia/2-corintios/1]].
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. Introdução (princípio hermenêutico "a letra mata, o espírito vivifica"); caps. V (utilidade do sofrimento), VI (Consolador), X (perdão das ofensas), XI (caridade desinteressada), XIII (dai gratuitamente), XV (Fora da caridade não há salvação), XVII (regeneração), XIX (fé raciocinada), XXI (Haverá falsos cristos e falsos profetas), XXIV (bom pastor), XXVII (prece).
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 131 (Satanás como figura alegórica), 150 (perispírito após a morte), 165–169 (morte como libertação), 257–266 (provas escolhidas), 400–418 (emancipação da alma), 530 (afinidades), 638 (responsabilidade), 765 (não-violência), 776–800 (Lei do Progresso), 803–824 (Lei de Igualdade), 825–872 (Lei de Liberdade), 888–890 (caridade ativa), 919–921 (sofrimento como meio de progresso), 994 (arrependimento).
-- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. XIX (médium como intérprete; êxtase), cap. XX (influência moral do médium), cap. XXIII (obsessão e sintonia), cap. XXIV (identificação dos Espíritos).
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. V (utilidade do sofrimento), VI (Consolador), X (perdão das ofensas), XI (caridade desinteressada), XIII (fazer o bem sem ostentação), XV (Fora da caridade não há salvação), XVII (regeneração), XIX (fé raciocinada), XXI (Haverá falsos cristos e falsos profetas), XXIV (coragem da fé), XXVII (prece).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 131 (Satanás como figura alegórica), 150 (perispírito após a morte), 154–155 (morte como libertação), 258–266 (provas escolhidas), 400–418 (emancipação da alma), 467 (afinidades), 637 (responsabilidade), 748 (legítima defesa), 776–800 (Lei do Progresso), 803–824 (Lei de Igualdade), 825–872 (Lei de Liberdade), 888–890 (caridade ativa), 920–921 (sofrimento como meio de progresso), 994 (arrependimento).
+- KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. XIX (médium como intérprete), cap. XX (influência moral do médium), cap. XXIII (obsessão e sintonia), cap. XXIV (identificação dos Espíritos).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. XIV (perispírito), itens 7, 10, 18.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. I (a passagem).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. Esp. 2ª parte, cap. I (a passagem).
 - XAVIER, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944, cap. 3 — diálogo de Tobias com André Luiz sobre as "cartas vivas de Jesus" como recepção espírita de 2 Co 3:2–3. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].

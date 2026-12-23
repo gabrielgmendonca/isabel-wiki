@@ -26,7 +26,7 @@ O cap. XIX do ESE trata das condições para que a fé seja verdadeiramente sól
 
 ### A fé que transporta montanhas
 
-Jesus disse: "Se tiverdes fé do tamanho de um grão de mostarda, direis a esta montanha: transporta-te daqui para ali, e ela se transportará" (S. Mateus, 17:20). Kardec lê a promessa "unicamente no sentido moral": as montanhas são as dificuldades, as resistências e a má vontade que barram o caminho de quem trabalha pelo progresso (ESE, cap. XIX, item 2). E o que as remove é a fé firme:
+Jesus disse: "Se tivésseis a fé do tamanho de um grão de mostarda, diríeis a esta montanha: Transporta-te daí para ali, e ela se transportaria" (S. Mateus, 17:20). Kardec lê a promessa "unicamente no sentido moral": as montanhas são as dificuldades, as resistências e a má vontade que barram o caminho de quem trabalha pelo progresso (ESE, cap. XIX, item 2). E o que as remove é a fé firme:
 
 > "A fé robusta dá a perseverança, a energia e os recursos que fazem se vençam os obstáculos, assim nas pequenas coisas, que nas grandes." (ESE, cap. XIX, item 2)
 
@@ -34,7 +34,7 @@ Essa fé não é presunção: "A verdadeira fé se conjuga à humildade" (ESE, c
 
 ### Distinção entre fé humana e fé divina
 
-A fé que dá resultados não é a crença passiva e contemplativa, mas a confiança ativa que impulsiona à ação. Kardec distingue as duas pelo objeto a que se aplicam, não pelo grau de exame:
+A fé que dá resultados não é a crença passiva e contemplativa, mas a confiança ativa que impulsiona à ação. Um Espírito protetor distingue as duas pelo objeto a que se aplicam, não pelo grau de exame:
 
 > "A fé é humana ou divina, conforme o homem aplica suas faculdades à satisfação das necessidades terrenas, ou das suas aspirações celestiais e futuras." (ESE, cap. XIX, item 12)
 
@@ -58,17 +58,17 @@ Paulo, em Colossenses, diante do sincretismo do vale do Lico, formula um critér
 
 > "Tende cuidado, para que ninguém vos faça presa sua, por meio de filosofias e vãs sutilezas, segundo a tradição dos homens, segundo os rudimentos do mundo, e não segundo Cristo." (Cl 2:8, ACF)
 
-A passagem **não é hostil à razão**; o alvo paulino é **filosofia humana sem revelação** — especulação desconectada da experiência espiritual e da moral evangélica. O critério paulino "segundo Cristo" é simétrico ao critério de Kardec: filosofia que não passa pelo teste da moral evangélica é "vã sutileza", mesmo que pareça erudita. A fé raciocinada espírita está, portanto, **na linha paulina** — é razão **iluminada** pela revelação, não razão crua nem fé crua. Cl 2:8 articula com ESE cap. XIX, item 7 ("A fé raciocinada, por se apoiar nos fatos e na lógica, nenhuma obscuridade deixa") e com a recusa de Kardec do fideísmo (LE q. 886).
+A passagem **não é hostil à razão**; o alvo paulino é **filosofia humana sem revelação** — especulação desconectada da experiência espiritual e da moral evangélica. O critério paulino "segundo Cristo" é simétrico ao critério de Kardec: filosofia que não passa pelo teste da moral evangélica é "vã sutileza", mesmo que pareça erudita. A fé raciocinada espírita está, portanto, **na linha paulina** — é razão **iluminada** pela revelação, não razão crua nem fé crua. Cl 2:8 articula com ESE cap. XIX, item 7 ("A fé raciocinada, por se apoiar nos fatos e na lógica, nenhuma obscuridade deixa").
 
 Ver [[wiki/obras/epistola-aos-colossenses]].
 
 ### Estudo metódico pela base — Yvonne Pereira em *[[wiki/obras/a-luz-do-consolador|À Luz do Consolador]]*
 
-A coletânea póstuma [[wiki/obras/a-luz-do-consolador|*À Luz do Consolador*]], de [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]], faz da fé raciocinada o eixo de quase todas as suas crônicas, traduzindo-a em **disciplina de estudo**: aprender o Espiritismo "metodicamente, parcelado, partindo da base da doutrina, ou exposição das leis, e não do coroamento", como "o aluno de uma escola iniciará o curso da primeira série e não da quarta". O risco de não fazê-lo é o **sofisma** — "tão perigoso em assuntos de Espiritismo" —, em que o adepto, sem raciocinar pela base, propaga "falsos conceitos doutrinários originados das nossas ideias pessoais pouco esclarecidas".
+A coletânea póstuma [[wiki/obras/a-luz-do-consolador|*À Luz do Consolador*]], de [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]], faz da fé raciocinada o eixo de quase todas as suas crônicas, traduzindo-a em **disciplina de estudo**: aprender o Espiritismo metodicamente, "parcelado, partindo da base da doutrina, ou exposição das leis, e não do coroamento", como "o aluno de uma escola iniciará o curso da primeira série e não da quarta". O risco de não fazê-lo é o **sofisma** — "tão perigoso em assuntos de Espiritismo" —, em que o adepto, sem raciocinar pela base, propaga "falsos conceitos doutrinários originados das nossas ideias pessoais pouco esclarecidas".
 
 Daí dois critérios práticos que ela repõe a partir de Kardec:
 
-1. **Primado das obras da Codificação sobre as mediúnicas.** As contribuições mediúnicas (sobretudo os romances) são preciosas, mas precisam ser "calcadas sobre os princípios inabaláveis erigidos por Allan Kardec e seus continuadores"; sem conhecer as obras básicas não há como "analisar a perícia da arte literária de além-túmulo" nem escapar "do perigo do sofisma e das opiniões particulares". A advertência do Espírito de Verdade ancora o ponto: "Não mistureis o joio com a boa semente, as utopias com as verdades" (ESE, cap. VI).
+1. **Primado das obras da Codificação sobre as mediúnicas.** As contribuições mediúnicas (sobretudo os romances) são preciosas, mas precisam ser calcadas "sobre os princípios inabaláveis erigidos por Allan Kardec e seus continuadores"; sem conhecer as obras básicas não há como "analisar a perícia da arte literária de além-túmulo" nem escapar do "perigo do sofisma e das opiniões particulares". A advertência do Espírito de Verdade ancora o ponto: "Não mistureis o joio com a boa semente, as utopias com as verdades" (ESE, cap. VI).
 2. **Concordância como aferição.** Ela invoca a regra da Introdução do ESE — "Uma só garantia séria existe para o ensino dos Espíritos: a concordância que haja entre as revelações que eles façam espontaneamente, servindo-se de grande número de médiuns estranhos uns aos outros e em vários lugares" (ESE, Introdução) — para defender obras como as de André Luiz contra a recusa apriorística: não negar gratuitamente, mas "estudar, pesquisar, examinar".
 
 É a mesma fé raciocinada de ESE cap. XIX, aplicada à higiene do movimento espírita: crer porque se compreende, e medir toda produção mediúnica pela Codificação.
@@ -79,7 +79,7 @@ No cap. 11 de [[wiki/obras/jesus-no-lar|*Jesus no Lar*]] (Neio Lúcio / Chico Xa
 
 > "Se não fora homicida vulgar na Terra, era ali identificado como **matador da coragem e da esperança em centenas de irmãos em humanidade**. [...] A fé sem obras é uma lâmpada apagada. Nunca nos esqueçamos de que o ato de desanimar os outros, nas santas aventuras do bem, é um dos maiores pecados diante do Poderoso e Compassivo Senhor." (Neio Lúcio / Chico Xavier, *Jesus no Lar*, cap. 11)
 
-O capítulo é a tradução narrativa de Tg 2:17 ("a fé sem obras é morta") e da máxima de ESE cap. XV. O ponto cortante de Neio Lúcio é a **conversão da omissão em homicídio espiritual**: a devoção paralisante não é apenas estéril — ela mata. A figura do "santo desiludido" funciona como contraposto narrativo da fé raciocinada: enquanto esta opera porque compreende e age, aquela ora e desencoraja, recolhe veneração e adia o Reino. Ver também [[wiki/obras/jesus-no-lar]] e a categoria correlata de [[wiki/conceitos/caridade|caridade]] que age sem dinheiro (cap. 20 da mesma obra).
+O capítulo é a tradução narrativa de Tg 2:26 ("a fé sem obras é morta") e da máxima de ESE cap. XV. O ponto cortante de Neio Lúcio é a **conversão da omissão em homicídio espiritual**: a devoção paralisante não é apenas estéril — ela mata. A figura do "santo desiludido" funciona como contraposto narrativo da fé raciocinada: enquanto esta opera porque compreende e age, aquela ora e desencoraja, recolhe veneração e adia o Reino. Ver também [[wiki/obras/jesus-no-lar]] e a categoria correlata de [[wiki/conceitos/caridade|caridade]] que age sem dinheiro (cap. 20 da mesma obra).
 
 ## Aplicação prática
 
@@ -97,7 +97,7 @@ Na preparação de palestras e estudos, a fé raciocinada deve ser apresentada c
 
 ## Nas Obras Póstumas
 
-No preâmbulo do Credo Espírita, Kardec reforça a necessidade da fé raciocinada: a crença na vida futura só exercerá ação moralizadora "quando satisfizer completamente à razão; quando corresponder à idéia que se faz da sabedoria, da justiça e da bondade de Deus; quando não puder ser desmentida de modo algum pela Ciência" (OPE, "Credo espírita"). A Constituição do Espiritismo repete a máxima: "Não há fé inabalável, senão a que possa encarar face a face a razão" (OPE, "As aristocracias", citando o ESE).
+No preâmbulo do Credo Espírita, Kardec reforça a necessidade da fé raciocinada: a crença na vida futura só exercerá ação moralizadora quando satisfizer "completamente à razão; que corresponda à idéia que se faz da sabedoria, da justiça e da bondade de Deus; que não possa ser desmentida de modo algum pela Ciência" (OPE, "Credo espírita"). A Constituição do Espiritismo repete a máxima: "Não há fé inabalável, senão a que possa encarar face a face a razão" (OPE, "As aristocracias", citando o ESE).
 
 ## Fontes
 

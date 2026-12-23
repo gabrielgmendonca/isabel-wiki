@@ -21,18 +21,18 @@ status: rascunho
 - **Editora:** FEB
 - **Gênero:** romance-relatório do plano espiritual (4º livro da série André Luiz)
 - **Texto integral:** [[raw/mediuns/chico-xavier/andre-luiz/obreiros-da-vida-eterna]]
-- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ove/OvePref.htm)
+- **Fonte original:** [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Ove/OvePref.html)
 
 ## Estrutura
 
-A obra se desdobra em prefácio "Rasgando véus" e 20 capítulos. André é incorporado a uma equipe de socorristas — padre **Hipólito** (interpretação evangélica), enfermeira **Luciana** (clarividência) e o narrador — sob a orientação do **Assistente Jerônimo**, em expedição de aproximadamente trinta dias às zonas inferiores próximas à Crosta Terrestre. A base operacional é a **Casa Transitória de Fabiano**, instituição de socorro errática dirigida pela Irmã **Zenóbia**, situada em pleno campo purgatorial. O livro percorre o ciclo completo do socorro fraternal: prelúdio nas instituições altas (Templo da Paz, Santuário da Bênção), descida aos abismos, atendimento a recém-desencarnados na Crosta, três desencarnações de tipos opostos (Dimas o tuberculoso humilde, Cavalcante o suicida por droga, Adelaide a missionária) e ação de graças ao regressar.
+A obra se desdobra em prefácio "Rasgando véus" e 20 capítulos. André é incorporado a uma equipe de socorristas — padre **Hipólito** (interpretação evangélica), enfermeira **Luciana** (clarividência) e o narrador — sob a orientação do **Assistente Jerônimo**, em expedição de aproximadamente trinta dias às zonas inferiores próximas à Crosta Terrestre. A base operacional é a **Casa Transitória de Fabiano**, instituição de socorro errática dirigida pela Irmã **Zenóbia**, situada em pleno campo purgatorial. O livro percorre o ciclo completo do socorro fraternal: prelúdio nas instituições altas (Templo da Paz, Santuário da Bênção), descida aos abismos, atendimento a recém-desencarnados na Crosta, quatro desencarnações de tipos diferentes (Dimas, médium com cirrose; Fábio, tuberculoso sereno; Cavalcante, católico agarrado ao corpo e vítima de eutanásia; Adelaide, a missionária) e ação de graças ao regressar.
 
 | Bloco | Caps. | Arco narrativo |
 |-------|-------|----------------|
 | Prefácio | — | Rasgando véus (transcrição parcialmente corrompida em raw/) |
 | I — Preparação espiritual | 1–3 | Templo da Paz (preleção de **Albano Metelo** sobre solidariedade) · Santuário da Bênção (Instrutor **Cornélio** sobre o poder do verbo) · sublime visitante na câmara cristalina |
 | II — Casa Transitória e abismo | 4–10 | Chegada e ataque de "monstros" (cap. 4) · Irmão **Gotuzo** e a reencarnação expiatória de ordem inferior (cap. 5) · jornada noturna ao abismo (cap. 6) · **leitura mental** do padre Domênico, conversão pela mãe Ernestina (cap. 7) · evangelização da multidão sofredora (cap. 8) · louvor e gratidão (cap. 9) · fogo etérico / desintegradores (cap. 10) |
-| III — Crosta e desencarnações | 11–18 | Amigos novos na Crosta: Dimas e Carlindo (cap. 11) · excursão de adestramento (cap. 12) · Dimas libertado, defesa em cemitério (cap. 13) · Cavalcante: suicídio por anestesia / hormonioterapia mal aplicada (cap. 14) · aprendizado nos hospitais (cap. 15) · Adelaide, missionária terminal (caps. 16–18) |
+| III — Crosta e desencarnações | 11–18 | Amigos novos na Crosta: Dimas, Fábio, Albina, Cavalcante e Adelaide (cap. 11) · excursão de adestramento (cap. 12) · desencarnação de Dimas (cap. 13) · velório de Dimas (cap. 14) · corte do último laço e cortejo fúnebre (cap. 15) · desencarnação de Fábio (cap. 16) · Albina, cuja partida é adiada (cap. 17) · agonia de Cavalcante e a "injeção compassiva" (cap. 18) |
 | IV — Bezerra e adeus | 19–20 | **Bezerra de Menezes** visita Adelaide; "Lázaro, sai para fora!" como técnica de desprendimento; Zenóbia repreende a idolatria dos cooperadores (cap. 19) · ação de graças e regresso à Esfera superior (cap. 20) |
 
 ## Resumo por eixos
@@ -48,17 +48,17 @@ A obra se desdobra em prefácio "Rasgando véus" e 20 capítulos. André é inco
 - **Barcelos** — Assistente, especialista em loucura e psicanálise. Diálogo no cap. 2 que articula psicoses humanas (paranoia, perversa, mitomaníaca, ciclotímica, hiperemotiva) ao perispírito como repositório de patrimônio mental milenar; aponta lacunas reencarnacionistas em Freud e Lombroso.
 - **Zenóbia** — diretora da Casa Transitória de Fabiano. Mulher madura, "pulso forte", ano sim ano não dirige a casa em rodízio com Galba. Centraliza a obra a partir do cap. 4. Sua palavra final no cap. 19 — repreensão à idolatria dos cooperadores de Adelaide — é a peça doutrinária mais alta do livro.
 - **Heráclio** — assessor que recebe a equipe e apresenta a Casa.
-- **Ananias** — subchefe nos serviços de socorro ao abismo (caps. 6, 8); cuida de "faixas de socorro, redes de defesa e lança-choques".
+- **Ananias** — subchefe nos serviços de socorro ao abismo (caps. 6, 8); cuida de "faixas de socorro, as redes de defesa e os lança-choques".
 - **Gotuzo** — médico desencarnado de cerca de dez anos, ainda preso ao lar terrestre (esposa Marília tomada pelo primo Carlos). Dirige a clínica da Casa Transitória; aprendiz cooperante das reencarnações expiatórias de ordem inferior. Cap. 5 articula a doutrina dos dois regimes reencarnatórios: o **superior** (escolha, cooperação ampla) e o **inferior** (imposição, irresignação).
 - **Hermes** — companheiro de Gotuzo nas tarefas reencarnatórias.
-- **Padre Domênico** — caso paradigmático do cap. 7. Sacerdote envenenado por marido traído, mantém revolta contra Deus por décadas. Luciana lê-lhe quatro crimes graves até a confissão silenciosa.
+- **Padre Domênico** — caso paradigmático do cap. 7. Sacerdote envenenado por marido traído, mantém-se em revolta contra Deus. Luciana lê-lhe cinco faltas graves até a confissão silenciosa.
 - **Ernestina** — mãe desencarnada de Domênico, convocada por Zenóbia. Conduz o filho ao perdão e à reencarnação expiatória.
 - **Bezerra de Menezes** — visita Adelaide na antevéspera do desenlace (cap. 19). Conselho técnico: lembrar "Lázaro, sai para fora!" no instante final, à maneira de âncora meditativa que liberta o perispírito do corpo.
-- **Dimas** — homem humilde, tuberculoso, encarnado. Recebe a passagem livre na Crosta (caps. 11–13).
-- **Carlindo** — outro tuberculoso terminal (cap. 11).
-- **Cavalcante** — médico que recorre a injeção sedativa em alta dose para abreviar a doença; suicídio por anestésico. Acorda na Casa Transitória "como sob choque elétrico", sem reconhecer-se. Caps. 14 e 19.
-- **Adelaide** — missionária da infância desvalida, terminal por enfraquecimento orgânico. Caps. 16–19. Sua reunião final com os cooperadores encarnados expõe a idolatria que retém a desencarnação.
-- **Fábio** — outro recém-liberto, "mais evolvido" que Dimas e Cavalcante.
+- **Dimas** — médium humilde e dedicado, com cirrose; desencarna no cap. 13 e custa a desprender-se da família (caps. 11, 13–16).
+- **Albina** — enferma do coração, com aneurisma; a desencarnação prevista é adiada, em atenção à prece do pequeno João e à criança que vai nascer na família (cap. 17).
+- **Cavalcante** — católico abnegado, abandonado pelos parentes num hospital. Teme a morte e agarra-se ao corpo; o médico aplica-lhe a "injeção compassiva" (eutanásia), sob a desaprovação de Jerônimo. Só é libertado vinte horas depois e chega à Casa Transitória atordoado, sem se reconhecer. Caps. 11, 18 e 19.
+- **Adelaide** — missionária da infância desvalida, em fim de vida. Caps. 11, 12 e 19. Sua reunião final com os cooperadores encarnados expõe a idolatria que retém a desencarnação.
+- **Fábio** — tuberculoso, espiritualista sereno, que preparou a família para a separação; desencarna com facilidade (cap. 16) e se mostra "mais evolvido" que Dimas e Cavalcante. Carlindo é seu filho.
 - **Monsenhor Pardíni**, **Marília**, **Carlos** — figuras do passado mencionadas em retrospectivas.
 
 ### Programa moral da obra: "Convite ao bem" (cap. 1)
@@ -66,7 +66,7 @@ A obra se desdobra em prefácio "Rasgando véus" e 20 capítulos. André é inco
 A preleção de **Albano Metelo** no Templo da Paz funciona como prefácio doutrinário do livro. Articula três teses-chave:
 
 1. **A elevação não pode ser solitária.** "Subiríamos até Deus, num círculo fechado? Como operar o insulamento egoístico e partir a caminho do Pai Amoroso e Leal que acende o Sol para os santos e os criminosos, para os justos e injustos?" — eco direto de Mt 5:45.
-2. **O céu e o inferno são estados internos, não locais externos fixos.** "Hoje, porém, sabemos que, depois do túmulo, há simplesmente continuação da vida. Céu e inferno residem dentro de nós mesmos." A formulação alinha-se a C&I, 1ª parte, cap. III (penas como consequência natural).
+2. **O céu e o inferno são estados internos, não locais externos fixos.** "Hoje, porém, sabemos que, depois do túmulo, há simplesmente continuação da vida. Céu e inferno residem dentro de nós mesmos." A formulação alinha-se a C&I, 1ª parte, cap. III (o céu).
 3. **As comunicações de visitantes não-preparados deformam o relato.** Bernardin de Saint-Pierre teria descrito como Vênus o que era a Crosta vista de outro plano; Huyghens projetou a biologia terrestre nos demais mundos; Teresa d'Ávila descreveu como inferno absoluto uma zona purgatorial; Swedenborg imprimiu predileções pessoais à pintura das "habitações astrais". A crítica é coerente com a relativização de Kardec das comunicações erráticas (LM, 2ª parte, cap. XXIV) — não constitui divergência.
 
 ### O poder do verbo (caps. 2–3)
@@ -74,7 +74,7 @@ A preleção de **Albano Metelo** no Templo da Paz funciona como prefácio doutr
 **Cornélio**, diretor do Santuário da Bênção, formula o tratado mais explícito da série sobre **higiene verbal**. Princípios operativos:
 
 - "Toda conversação prepara acontecimentos de conformidade com a sua natureza" — articulação ostensiva de Pv 25:11 ("a palavra dita a seu tempo é maçã de ouro em cesto de prata").
-- O verbo cria "imagens vivas, que se desenvolvem no terreno mental a que são projetadas". Doutrina das **formas-pensamento** que se mantêm na esfera vibratória do emissor, antecipando em doze anos a sistematização de [[wiki/conceitos/centros-vitais|centros vitais]] em *Evolução em Dois Mundos* (1958).
+- O verbo cria "imagens vivas, que se desenvolvem no terreno mental a que são projetadas". Doutrina das **formas-pensamento** que se mantêm na esfera vibratória do emissor, antecipando em treze anos a sistematização de [[wiki/conceitos/centros-vitais|centros vitais]] em *Evolução em Dois Mundos* (1959).
 - "A administração da casa não recebia mais de vinte expedicionários de cada vez" — o agrupamento por afinidade de tarefa preserva o padrão vibratório do recinto. Princípio operacional citável para sessões mediúnicas e estudos.
 - Registros vibratórios como infraestrutura: "registros vibratórios foram instalados, assinalando a natureza das palavras em movimento", barrando "infratores" da Câmara de Iluminação.
 
@@ -87,7 +87,7 @@ Ataques periódicos por hordas de "Espíritos cruéis" — anunciados por agulha
 A obra distingue claramente os dois regimes reencarnatórios discutidos no cap. 5 por Gotuzo:
 
 - **Reencarnação superior** — pode ser pleiteada com escolha de detalhes, em colaboração com o reencarnante, com longa preparação. Caso paradigmático: Segismundo em *Missionários da Luz*, caps. 13–14.
-- **Reencarnação expiatória de ordem inferior** — para "almas grosseiras e endividadas", imposta pelas autoridades competentes; pais e mães repelem instintivamente o reencarnante, "dão pasto a discórdias sem nome, a antagonismos aparentemente injustificáveis, a moléstias indefiníveis, a abortos criminosos". Domínio operacional da Casa Transitória.
+- **Reencarnação expiatória de ordem inferior** — para "almas grosseiras e endividadas", imposta pelas autoridades competentes; pais e mães repelem instintivamente o reencarnante, dão "pasto a discórdias sem nome, a antagonismos aparentemente injustificáveis, a moléstias indefiníveis, a abortos criminosos". Domínio operacional da Casa Transitória.
 
 ### Especialização do trabalho espiritual (cap. 4)
 
@@ -99,7 +99,7 @@ A doutrina articula três funções da equipe pelas suas faculdades dominantes �
 
 ### Leitura mental: o caso Domênico (cap. 7)
 
-Pico narrativo do livro. Padre **Domênico** está no abismo "há quase dez anos", em estado de revolta contra Deus e contra a Igreja que o "enganou". Luciana, em postura próxima do interrogatório clínico, expõe-lhe quatro crimes recobertos pela aparência sacerdotal:
+Pico narrativo do livro. Padre **Domênico** está no abismo, em estado de revolta contra Deus e contra a Igreja que o "enganou". Luciana, em postura próxima do interrogatório clínico, expõe-lhe cinco faltas recobertos pela aparência sacerdotal:
 
 1. **Sedução de mulher casada** — o marido traído envenena Domênico em vingança; o sacerdote morre na crença de absolvido por Monsenhor Pardíni, mas a confissão sincera da boca não foi pronunciada.
 2. **Sedução de jovem inexperiente** — engravida e suicida-se com formicida ao pedir casamento honrado, ao que Domênico responde com proposta de "casamento apressado e indigno entre a vítima e o último de vossos servos". Cobrir o caso com declaração médica fraudada de "ruptura de vasos do coração".
@@ -129,15 +129,15 @@ Cena curta mas central: **Bezerra de Menezes**, em visita pessoal à Adelaide, e
 
 > "Creia, entretanto, que a lembrança de Jesus, ao pé de Lázaro, foi ajuda certa ao meu coração, em transe igual. Busquei insular-me, cerrar ouvidos aos chamamentos do sangue, algemar os olhos à visão dos interesses terrenos, e a libertação, afinal, deu-se em poucos segundos. Pensei nos ensinamentos do Mestre, ao chamar Lázaro, de novo, à existência, e recordei-lhe as palavras: — 'Lázaro, sai para fora!' Centralizando a atenção na passagem evangélica, afastei-me do corpo grosseiro sem obstáculo algum." (Bezerra de Menezes, cap. 19)
 
-Articula-se à advertência paralela da **mulher de Lot** (Gn 19:26) — não olhar para trás, sob pena de "ficarem longos dias fisgadas ao anzol do incoerente e insatisfeito desejo". Princípio aplicável em palestras sobre a hora da morte e na assistência espiritual a doentes terminais conscientes.
+Articula-se à advertência paralela da **mulher de Lot** (Gn 19:26) — não olhar para trás, sob pena de ficarem "longos dias fisgadas ao anzol do incoerente e insatisfeito desejo". Princípio aplicável em palestras sobre a hora da morte e na assistência espiritual a doentes terminais conscientes.
 
-### Suicídio inconsciente por droga: caso Cavalcante (caps. 14, 19)
+### Eutanásia e perispírito: o caso Cavalcante (caps. 18, 19)
 
-A obra retoma e aprofunda a doutrina do **suicídio inconsciente** introduzida em *Nosso Lar* (cap. 4, autodiagnóstico de André Luiz). Cavalcante, médico em fase terminal, recorre a injeção sedativa em alta dose para abreviar o sofrimento; Jerônimo formula em seguida uma das exposições mais técnicas da série sobre a relação **eletromagnética** entre droga e perispírito:
+Cavalcante, doente do intestino e com medo de morrer, resiste ao desligamento que os benfeitores preparam. O médico decide aliviá-lo e ministra a "injeção compassiva", "ante o gesto de profunda desaprovação" de Jerônimo (cap. 18). A carga do anestésico deixa-o "colado a trilhões de células neutralizadas", e a libertação só é possível vinte horas mais tarde. A decisão é do médico, não do doente: não há suicídio. Jerônimo formula em seguida uma das exposições mais técnicas da série sobre a relação **eletromagnética** entre droga e perispírito:
 
 > "Qualquer droga, no campo infinitesimal dos núcleos celulares, se faz sentir pelas propriedades elétricas específicas. […] todo remédio está saturado de energias electromagnéticas em seu raio de ação. É por isso que o veneno destrói as vísceras e o entorpecente modifica a natureza das células em si, impondo-lhes incapacidade temporária. […] O perispírito, formado à base de matéria rarefeita, mobiliza igualmente trilhões de unidades unicelulares da nossa Esfera de ação, que abandonam o campo físico saturadas da vitalidade que lhe é peculiar. Daí os sofrimentos e angústias de determinadas criaturas, além do decesso. Os suicidas costumam sentir, durante longo tempo, a aflição das células violentamente aniquiladas, enquanto os viciados experimentam tremenda inquietação pelo desejo insatisfeito." (Jerônimo, cap. 19)
 
-A formulação articula explicitamente a doutrina espírita do suicídio (LE q. 944–957; C&I, 2ª parte, cap. V) à eletromagnética celular, sem violar a hierarquia de Kardec. O ponto decisivo: **drogas não chegam apenas ao corpo físico**; suas propriedades elétricas atravessam a interface perispiritual e perduram além do decesso. Aplicação pastoral imediata para o tema da eutanásia ativa, do uso de anestésicos terminais em alta dose e da farmacodependência.
+A formulação aplica-se à eutanásia, que o ESE também reprova (cap. V, item 28), e, quanto aos suicidas que o próprio texto menciona, ao que ensina Kardec (LE, q. 944–957; C&I, 2ª parte, cap. V). O ponto decisivo: **drogas não chegam apenas ao corpo físico**; suas propriedades elétricas atravessam a interface perispiritual e perduram além do decesso. Aplicação pastoral imediata para o tema da eutanásia ativa, do uso de anestésicos terminais em alta dose e da farmacodependência.
 
 ## Temas centrais
 
@@ -150,7 +150,7 @@ A formulação articula explicitamente a doutrina espírita do suicídio (LE q. 
 - **Loucura e psicose como patrimônio perispiritual** (cap. 2) — Barcelos articula as cinco classes de psicose ao perispírito como repositório milenar de complexos; lacunas reencarnacionistas em Freud e Lombroso.
 - **Idolatria do mestre como retenção do desencarnante** (cap. 19) — eco do *Missionários da Luz* cap. 20. Aqui a idolatria não trava o discípulo, mas o **mestre** terminal: as correntes mentais dos cooperadores fixam o perispírito de Adelaide ao corpo doente.
 - **Recordação evangélica como técnica de desprendimento** (cap. 19) — Bezerra ensina a centralizar atenção em "Lázaro, sai para fora!" no instante final; e a advertência da mulher de Lot contra o olhar para trás.
-- **Eletromagnética da droga no perispírito** (cap. 19) — Jerônimo: anestésicos, sedativos e venenos atuam pelas propriedades elétricas que atravessam o corpo perispiritual; suicidas sentem por longo tempo "as células violentamente aniquiladas".
+- **Eletromagnética da droga no perispírito** (cap. 19) — Jerônimo: anestésicos, sedativos e venenos atuam pelas propriedades elétricas que atravessam o corpo perispiritual; suicidas sentem por longo tempo as "células violentamente aniquiladas".
 - **Sequência ordenada do socorro** (caps. 19–20) — agradecimento individual, oração coletiva, hino de encerramento como rito que organiza a despedida e antecipa a ascensão.
 
 ## Conceitos tratados
@@ -170,7 +170,7 @@ A formulação articula explicitamente a doutrina espírita do suicídio (LE q. 
 - [[wiki/personalidades/chico-xavier]] — médium psicógrafo
 - [[wiki/personalidades/jeronimo-assistente]] — orientador da expedição
 
-Personagens secundários sem página própria (mencionados em prosa): Bezerra de Menezes (visita Adelaide na antevéspera do desenlace, cap. 19, e ensina a "técnica de Lázaro"), Hipólito (padre da equipe), Luciana (enfermeira clarividente), Albano Metelo (Instrutor, cap. 1), Cornélio (Santuário da Bênção, caps. 2–3), Barcelos (Assistente especialista em loucura), Zenóbia (diretora da Casa Transitória), Galba (co-diretor em rodízio), Ananias (subchefe de socorro ao abismo), Heráclio (assessor da Casa), Gotuzo (médico desencarnado, cap. 5), Hermes (cooperador reencarnatório), padre Domênico (caso do cap. 7), Ernestina (mãe de Domênico), Monsenhor Pardíni (citado), Dimas (encarnado tuberculoso), Carlindo (encarnado), Cavalcante (suicida por anestesia), Adelaide (missionária terminal), Fábio (recém-liberto). Personalidades históricas citadas: Bernardin de Saint-Pierre, Christiaan Huyghens, Teresa d'Ávila, Emanuel Swedenborg, Plotino, Sigmund Freud, Cesare Lombroso, Fabiano de Cristo (fundador da Casa).
+Personagens secundários sem página própria (mencionados em prosa), além de [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]] (visita Adelaide na antevéspera do desenlace, cap. 19, e ensina a "técnica de Lázaro"), Hipólito (padre da equipe), Luciana (enfermeira clarividente), Albano Metelo (Instrutor, cap. 1), Cornélio (Santuário da Bênção, caps. 2–3), Barcelos (Assistente especialista em loucura), Zenóbia (diretora da Casa Transitória), Galba (co-diretor em rodízio), Ananias (subchefe de socorro ao abismo), Heráclio (assessor da Casa), Gotuzo (médico desencarnado, cap. 5), Hermes (cooperador reencarnatório), padre Domênico (caso do cap. 7), Ernestina (mãe de Domênico), Monsenhor Pardíni (citado), Dimas (médium com cirrose), Carlindo (filho de Fábio), Albina (enferma cuja morte é adiada), Cavalcante (vítima de eutanásia), Adelaide (missionária terminal), Fábio (recém-liberto). Personalidades históricas citadas: Bernardin de Saint-Pierre, Christiaan Huyghens, Teresa d'Ávila, Emanuel Swedenborg, Plotino, Sigmund Freud, Cesare Lombroso, Fabiano de Cristo (fundador da Casa).
 
 ## Citações de Pentateuco e Evangelho mobilizadas
 
@@ -186,14 +186,14 @@ Personagens secundários sem página própria (mencionados em prosa): Bezerra de
 
 ## Páginas relacionadas
 
-- [[wiki/obras/nosso-lar]] — 1º livro da série; introduz o suicídio inconsciente que aqui ressurge no caso Cavalcante
+- [[wiki/obras/nosso-lar]] — 1º livro da série; introduz o suicídio inconsciente, que André volta a mencionar no cap. 13
 - [[wiki/obras/os-mensageiros]] — 2º livro; o "lar como fortaleza" antecipa a Casa Transitória como instituição
 - [[wiki/obras/missionarios-da-luz]] — 3º livro; o cap. 20 (despedida de Alexandre, idolatria do mestre) é matriz direta do cap. 19 desta obra
-- [[wiki/obras/entre-a-terra-e-o-ceu]] — 8º livro; a obsessão por remorso (Zulmira–Odila) é desdobramento do mecanismo aqui visto em Domênico
-- [[wiki/obras/evolucao-em-dois-mundos]] — tratado de 1958 que sistematiza fluídica e centros vitais já operantes aqui
+- [[wiki/obras/entre-a-terra-e-o-ceu]] — 7º livro; a obsessão por remorso (Zulmira–Odila) é desdobramento do mecanismo aqui visto em Domênico
+- [[wiki/obras/evolucao-em-dois-mundos]] — tratado de 1959 que sistematiza fluídica e centros vitais já operantes aqui
 - [[wiki/conceitos/umbral]] · [[wiki/conceitos/obsessao]] · [[wiki/conceitos/perispirito]] · [[wiki/conceitos/reencarnacao]] · [[wiki/conceitos/colonia-espiritual]]
 
 ## Fontes
 
 - XAVIER, Francisco Cândido (André Luiz). *Obreiros da Vida Eterna*. Rio de Janeiro: FEB, 1946. Prefácio "Rasgando véus" e 20 capítulos. Edição: [[raw/mediuns/chico-xavier/andre-luiz/obreiros-da-vida-eterna]].
-- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ove/OvePref.htm>
+- Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ove/OvePref.html>

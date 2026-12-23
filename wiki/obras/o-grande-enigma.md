@@ -96,7 +96,7 @@ Destaque para o cap. IV ("As Harmonias do Espaço"): Denis usa a lei de Bode e o
 
 ### Segunda Parte — O Livro da Natureza (caps. X–XIV)
 
-Seção poética e contemplativa. Denis convida o leitor a buscar Deus no "templo eterno da Natureza" — céu estrelado, florestas, mar, montanhas. Cada paisagem é uma meditação sobre a grandeza do Criador. O cap. XIV ("Elevação") é uma prece em prosa: "É a ti, ó Potência Suprema! que se elevam nossas aspirações, nossa confiança, nosso amor!"
+Seção poética e contemplativa. Denis convida o leitor a buscar Deus no "templo eterno da Natureza" — céu estrelado, florestas, mar, montanhas. Cada paisagem é uma meditação sobre a grandeza do Criador. O cap. XIV ("Elevação") é uma prece em prosa: "É a ti, ó Potência Suprema [...] que se elevam nossas aspirações, nossa confiança, nosso amor!"
 
 ### Terceira Parte — A Lei Circular (caps. XV–XVI)
 
@@ -112,7 +112,7 @@ As notas expandem temas da Primeira Parte com argumentação detalhada: necessid
 
 Catecismo espírita em formato de perguntas e respostas, cobrindo os pontos essenciais da Doutrina: natureza do homem (alma + corpo + perispírito), reencarnação, pluralidade dos mundos habitados (5 classes: rudimentares, expiatórios, regeneradores, felizes, celestes), Deus, doutrina do Espiritismo como ciência + filosofia + moral, prática experimental e consolações. Fiel ao Pentateuco na essência, com linguagem acessível destinada à popularização.
 
-Destaque: Denis afirma que o Sol é "morada de espíritos sublimes que atingiram os mais altos cumes da evolução" e que de lá "fazem irradiar seu pensamento e sua ação sobre os outros mundos" (seção III, q. 40). Ver [[wiki/conceitos/pluralidade-dos-mundos-habitados]].
+Destaque: Denis afirma que o Sol é morada "de espíritos sublimes que atingiram os mais altos cumes da evolução" e que de lá "fazem irradiar seu pensamento e sua ação sobre os outros mundos" (seção III, q. 40). Ver [[wiki/conceitos/pluralidade-dos-mundos-habitados]].
 
 ## Temas centrais
 
@@ -145,7 +145,7 @@ Destaque: Denis afirma que o Sol é "morada de espíritos sublimes que atingiram
 
 ## Divergências
 
-Nenhuma divergência doutrinária real identificada. A afirmação sobre o Sol como morada de Espíritos sublimes (seção III, q. 40) é um aprofundamento da pluralidade dos mundos (LE, q. 55–58; ESE, cap. III), não uma contradição — Kardec reconhece a diversidade dos mundos sem especificar quais astros são habitados por quais categorias de Espíritos.
+Nenhuma divergência doutrinária real identificada. A afirmação sobre o Sol como morada de Espíritos sublimes (seção III, q. 40) retoma a nota de Kardec à q. 188 do LE: segundo os Espíritos, o Sol "não seria mundo habitado por seres corpóreos, mas simplesmente um lugar de reunião dos Espíritos superiores". Denis afirma o que Kardec registra no condicional.
 
 ## Fontes
 

@@ -26,7 +26,7 @@ status: ativo
 - **Tradução brasileira:** edição comentada (notas do tradutor explicam termos franceses e cotejam com a 22ª edição de LE).
 - **Texto integral:** [[raw/kardec/complementares/instrucoes-praticas-manifestacoes-espiritas]]
 - **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** **2 — Kardec complementar** (não-Pentateuco; obra precursora descontinuada após a consolidação de LM).
-- **Estado editorial:** a obra **não foi mais reeditada por Kardec** após a 13ª edição definitiva do LE; o material foi reorganizado e expandido em LM. Permanece valiosa como **testemunho do estado do Espiritismo prático em 1858**.
+- **Estado editorial:** esgotada, a obra **não foi reimpressa por Kardec**, que a declara incompleta e substituída por LM (LM, Introdução). Permanece valiosa como **testemunho do estado do Espiritismo prático em 1858**.
 
 ## Estrutura
 
@@ -52,7 +52,7 @@ A obra organiza-se em **Introdução · Vocabulário espírita** (≈200 verbete
 
 ### Vocabulário espírita
 
-Glossário pré-canônico com termos centrais — **alma**, **anjo**, **aparição** (etérea vs. estereotita), **comunicação espírita** (frívolas, grosseiras, instrutivas, sérias), **emancipação da alma**, **encarnação**, **erraticidade**, **escala espírita**, **espírito**, **espírita** vs. **espiritualista**, **invocação** vs. **evocação**, **médium** (com a glosa "no plural: médiuns, não médiums"), **metempsicose**, **perispírito**, **pneumatofonia** / **pneumatografia**, **psicofonia** / **psicografia**, **sematologia**, **tiptologia**, **vidência**, **vista (segunda)**. É a matriz do Vocabulário do cap. XXXII de LM.
+Glossário pré-canônico com termos centrais — **alma**, **anjo**, **aparição** (etérea vs. estereotita), **comunicação espírita** (frívolas, grosseiras, instrutivas, sérias), **emancipação da alma**, **encarnação**, **erraticidade**, **escala espírita**, **espírito**, **espírita** vs. **espiritualista**, **invocação** vs. **evocação**, **médium** (com nota sobre o plural em português, *médiuns* e não *médiums*), **metempsicose**, **perispírito**, **pneumatofonia** / **pneumatografia**, **psicofonia** / **psicografia**, **sematologia**, **tiptologia**, **vidência**, **vista (segunda)**. É a matriz do Vocabulário do cap. XXXII de LM.
 
 ### Manifestações espíritas (caps. II–III)
 
@@ -93,7 +93,7 @@ A tese central da identificação Espírito-médium aparece já formada: *"As qu
 Em 1858 Kardec já fixa o que será a teoria das reuniões em LM cap. XXIX:
 
 - **Comunhão de pensamento** atrai Espíritos correspondentes; reuniões frívolas atraem Espíritos frívolos.
-- **Regularidade** (dias e horas fixos) — *"os Espíritos por isso mesmo se dispõem e é raro que faltem"*. Alguns "levam a pontualidade ao extremo".
+- **Regularidade** (dias e horas fixos) — *os Espíritos "por isso mesmo se dispõem e é raro que faltem"*. Alguns "levam a pontualidade ao extremo".
 - **Pequenas reuniões íntimas** são preferíveis às grandes — mais homogeneidade.
 - **Não há lugares ou horas fatídicas** — recusa explícita das "horas cabalísticas" e do aparato místico.
 - **Médiuns remunerados** já são repelidos: *"nada se prestaria mais à charlatanice e às peloticas do que semelhante ofício. [...] Como poderíamos supor que um Espírito, por menos elevado que fosse, estivesse continuamente às ordens de um vendedor de consultas?"* — posição que LM cap. XXVIII consolidará. Ver [[wiki/conceitos/mercantilizacao-da-mediunidade]] e [[wiki/conceitos/grupo-mediunico]].
@@ -143,7 +143,7 @@ Duas diferenças notáveis entre esta obra e o estado posterior da codificação
 
 ### Escala espírita: 9 classes (1858) → 10 classes (LE definitiva)
 
-A escala do Cap. I apresenta as três ordens divididas em **9 classes** (Espíritos impuros, levianos, pseudo-sábios, neutros · benévolos, sábios, de sabedoria, superiores · puros). A LE definitiva — a partir da 13ª edição — introduz a **6ª classe (Espíritos batedores e perturbadores)**, totalizando **10 classes**. O próprio tradutor brasileiro anota a diferença em nota de rodapé do Cap. I:
+A escala do Cap. I apresenta as três ordens divididas em **9 classes** (Espíritos impuros, levianos, pseudo-sábios, neutros · benévolos, sábios, de sabedoria, superiores · puros). O texto definitivo do LE traz a mais a **6ª classe (Espíritos batedores e perturbadores)**, totalizando **10 classes**. O próprio tradutor brasileiro anota a diferença em nota de rodapé do Cap. I:
 
 > "Entre as nove classes do presente volume e as dez classes do volume citado a única diferença é o aparecimento da classe dos ESPÍRITOS BATEDORES E PERTURBADORES, que ocupou o 6º lugar. [...] Allan Kardec fez sucessivas ampliações em O LIVRO DOS ESÍRITOS e só lhe deu caráter definitivo, que não mais se alterou, na 13ª edição. Foi antes disso que lançou a presente obra. Mas depois da edição de O LIVRO DOS ESPÍRITOS não mais reeditou As instruções."
 

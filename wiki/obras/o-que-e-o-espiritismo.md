@@ -41,7 +41,7 @@ Através dos diálogos, Kardec responde às objeções mais comuns com método s
 - O Espiritismo não pede fé cega — pede boa-fé e estudo perseverante.
 - A convicção se adquire com o tempo, por série de observações cuidadosas, não por uma ou duas experiências.
 - Os fenômenos espíritas não se produzem à vontade porque seus agentes são inteligências livres.
-- Distinção terminológica: *espírita* designa quem crê na comunicação com os Espíritos; *espiritualista* designa quem admite algo além da matéria, sem necessariamente crer nos Espíritos. "Todo espírita é necessariamente espiritualista, mas nem todos os espiritualistas são espíritas." (OQE, Cap. I, "Espiritismo e espiritualismo")
+- Distinção terminológica: *espírita* designa quem crê na comunicação com os Espíritos; *espiritualista* designa quem admite algo além da matéria, sem necessariamente crer nos Espíritos. "Todo espírita é necessariamente espiritualista; mas, pode-se ser espiritualista sem se ser espírita" (LM, 2ª parte, cap. XXXII, verbete "Espiritualista").
 - A origem empírica do Espiritismo: a ideia dos Espíritos não foi preconcebida — nasceu da observação de fenômenos inteligentes que não se explicavam pelo materialismo.
 - Repúdio ao sobrenatural: "O sobrenatural desaparece à luz do facho da ciência, da filosofia e da razão." (OQE, Cap. I, "O maravilhoso e o sobrenatural")
 - A ciência oficial é incompetente para pronunciar-se sobre os Espíritos porque opera com matéria inerte, enquanto os fenômenos espíritas têm agentes dotados de livre-arbítrio.
@@ -64,7 +64,7 @@ Resumo didático dos fundamentos, em itens numerados (1–104). Seções:
 | Contradições | 97–101 | Divergências nas comunicações explicadas pela diversidade dos Espíritos |
 | Consequências do Espiritismo | 102–104 | Diferença entre *teorias espíritas* e *Espiritismo*; impacto moral e social |
 
-**Afirmação-chave:** "Os Espíritos não são seres à parte, de natureza excepcional e, sim, as almas daqueles que já viveram na Terra, onde deixaram seu invólucro corporal." (OQE, Cap. II, item 7)
+**Afirmação-chave:** Os Espíritos "não são seres à parte, de natureza excepcional e, sim, as almas daqueles que já viveram na Terra, onde deixaram seu invólucro" corporal. (OQE, Cap. II, item 7)
 
 ### Capítulo III — Solução de alguns problemas pela doutrina espírita
 

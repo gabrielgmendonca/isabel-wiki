@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-Espírito de elevada evolução moral, **instrutor do Centro de Mensageiros** no Ministério da Comunicação da colônia "Nosso Lar". Orientador de André Luiz e Vicente em *Os Mensageiros* (1944), 2º livro da série André Luiz. André o descreve à primeira vista como homem de "calma refletida" e "energia no rosto", cuja característica central é a "energia e humildade em tão belo consórcio" (cap. 14). Vive em casa cercada de roseiral e arvoredo, na companhia de cinco antigos discípulos da existência terrestre — não se consorciou em Nosso Lar, ao contrário dos colegas casados.
+Espírito de elevada evolução moral, **instrutor do Centro de Mensageiros** no Ministério da Comunicação da colônia "Nosso Lar". Orientador de André Luiz e Vicente em *Os Mensageiros* (1944), 2º livro da série André Luiz. André o descreve à primeira vista como homem de "calma refletida" e "energia no rosto", cuja característica central é a "energia e a humildade em tão belo consórcio" (cap. 14). Vive em casa cercada de roseiral e arvoredo, na companhia de cinco antigos discípulos da existência terrestre — não se consorciou em Nosso Lar, ao contrário dos colegas casados.
 
 ## Papel
 
@@ -26,7 +26,7 @@ A regra de admissão é estrita: o departamento "aceita somente os cooperadores 
 
 ### Em viagem com André e Vicente (caps. 14–51)
 
-Aniceto guia uma semana de aprendizado pela Crosta. Antes de sair, leva os dois ao **Gabinete de Auxílio Magnético às Percepções** — pede oração que seja "compromisso de testemunhos, esforço e dedicação", não súplica fanática (cap. 14). Na rota, escolhe a passagem mais difícil em vez do vau seguro, "por devotamento à missão de ensinar" (cap. 14): podendo voltar quando quisesse, faz-se peregrino para acompanhar os aprendizes.
+Aniceto guia uma semana de aprendizado pela Crosta. Antes de sair, leva os dois ao **Gabinete de Auxílio Magnético às Percepções** — pede oração que seja "compromisso de testemunho, esforço e dedicação", não súplica fanática (cap. 14). Na rota, escolhe a passagem mais difícil em vez do vau seguro, "por devotamento à missão de ensinar" (cap. 14): podendo voltar quando quisesse, faz-se peregrino para acompanhar os aprendizes.
 
 Na sequência, atua em três registros distintos:
 
@@ -34,13 +34,13 @@ Na sequência, atua em três registros distintos:
 - **No lar de Isidoro e Isabel no Rio** (caps. 33–39) — assiste ao culto doméstico semanal e formula a síntese-chave da obra: "O Evangelho dá equilíbrio ao coração" (cap. 36); "**O homem que ora traz consigo inalienável couraça. O lar que cultiva a prece transforma-se em fortaleza**" (cap. 37). Repreende com firmeza Vieira e Hildegardo por trazerem parentes desencarnados sem preparo à reunião evangélica — "Não é falta de caridade, é compreensão do dever" (cap. 39).
 - **Em três desencarnações** (caps. 48–50) — administra o desligamento de Cremilda do cadáver via passe magnético, amplia (pondo a mão sobre a fronte de André) a visão da máquina celular do leucêmico, e desliga o cordão fluídico de Fernando começando pelos calcanhares.
 
-Acompanha a despedida lendo Provérbios 2 e exortando os cooperadores a "ratificar compromissos de trabalho e testemunho".
+Acompanha a despedida lendo Provérbios 2 e exortando os cooperadores a ratificar compromissos de trabalho e testemunho.
 
 ## Citações relevantes
 
-> "Aqui, todavia, André, a oração é compromisso da criatura para com Deus, compromisso de testemunhos, esforço e dedicação aos superiores desígnios. Toda prece, entre nós, deve significar, acima de tudo, fidelidade do coração." (*Os Mensageiros*, cap. 14)
+> "Aqui, todavia, André, a oração é compromisso da criatura para com Deus, compromisso de testemunho, esforço e dedicação aos superiores desígnios. Toda prece, entre nós, deve significar, acima de tudo, fidelidade do coração." (*Os Mensageiros*, cap. 14)
 
-> "Aqui, toda a nossa bagagem é a do coração. Na Terra, malas, bolsas, embrulhos; mas, agora, devemos conduzir propósitos, energias, conhecimentos e, acima de tudo, disposição sincera de servir." (*Os Mensageiros*, cap. 14)
+> "jocosamente, — toda a nossa bagagem é a do coração. Na Terra, malas, bolsas, embrulhos; mas, agora, devemos conduzir propósitos, energias, conhecimentos e, acima de tudo, disposição sincera de servir." (*Os Mensageiros*, cap. 14)
 
 > "Façamos todos o bem, sem qualquer ansiedade. Semeemo-lo sempre e em toda a parte, mas não estacionemos na exigência de resultados." (*Os Mensageiros*, cap. 25)
 

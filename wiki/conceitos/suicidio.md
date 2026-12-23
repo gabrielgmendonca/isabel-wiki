@@ -14,7 +14,7 @@ Ato de abreviar voluntariamente a própria vida. Na doutrina espírita, é sempr
 
 ### Princípio geral
 
-"A religião, a moral, todas as filosofias condenam o suicídio como contrário às leis da natureza" (LE, q. 957, comentário). A contribuição específica do Espiritismo é demonstrar, "pelo exemplo dos que sucumbiram, que o suicídio não somente é uma falta, por constituir infração de uma lei moral, mas também um ato estúpido, pois que nada ganha quem o pratica, antes o contrário é o que se dá" (LE, q. 957, comentário).
+"A religião, a moral, todas as filosofias condenam o suicídio como contrário às leis da natureza" (LE, q. 957, comentário). A contribuição específica do Espiritismo é demonstrar, "pelo exemplo dos que sucumbiram, que o suicídio não somente é uma falta, por constituir infração de uma lei moral [...] mas também um ato estúpido, pois que nada ganha quem o pratica, antes o contrário é o que se dá" (LE, q. 957, comentário).
 
 ### Consequências espirituais
 
@@ -29,7 +29,7 @@ Efeitos comuns à morte violenta (LE, q. 957, comentário):
 
 ### Material casuístico em RE 1862
 
-O volume da [[wiki/obras/revista-espirita-1862|Revista Espírita de 1862]] traz três artigos articulados sobre suicídio, em julho:
+O volume da [[wiki/obras/revista-espirita-1862|Revista Espírita de 1862]] traz, em julho, dois artigos sobre suicídio e um terceiro, "Hereditariedade moral", que ajuda a entendê-los:
 
 - **"Estatística de suicídios"** — argumento sociológico: o suicídio cresce no séc. XIX em paralelo com o avanço do materialismo, prova de que a recusa da vida futura desespera o homem.
 - **"Hereditariedade moral"** — refutação da tese materialista de hereditariedade do vício; tese alternativa: *"Espíritos semelhantes se atraem"* (comunicações de Erasto e São Luís); a aparência de hereditariedade moral é simpatia entre Espíritos afins, não transmissão biológica.
@@ -37,7 +37,7 @@ O volume da [[wiki/obras/revista-espirita-1862|Revista Espírita de 1862]] traz 
 
 ### Reunir-se aos entes queridos
 
-Quem se mata na esperança de juntar-se a pessoa falecida "muito diferente do que espera é o resultado que colhe. Em vez de se reunirem ao que era objeto de suas afeições, dele se afastam por mais longo tempo" (LE, q. 956).
+Quem se mata na esperança de juntar-se a pessoa falecida "muito diferente do que esperam é o resultado que colhem. Em vez de se reunirem ao que era objeto de suas afeições, dele se afastam por mais longo tempo" (LE, q. 956).
 
 ### Casos atenuados
 
@@ -45,11 +45,11 @@ Não há culpabilidade "quando não há intenção ou consciência clara da prá
 
 ### Sacrifício da vida
 
-Há distinção entre suicídio e sacrifício: quem arrisca a vida para salvar a de outro, ou por uma causa nobre, não comete suicídio (LE, q. 953, paráfrase). A intenção é o critério decisivo.
+Há distinção entre suicídio e sacrifício: quem arrisca a vida para salvar a de outro, ou por uma causa nobre, não comete suicídio (LE, q. 951, paráfrase). A intenção é o critério decisivo.
 
 ### Suicídio moral — abreviar a vida pelos excessos
 
-Categoria distinta do suicídio voluntário direto. Quem perece vítima de paixões "que sabia lhe haviam de apressar o fim, porém a que já não podia resistir, por havê-las o hábito mudado em verdadeiras necessidades físicas" comete **suicídio moral** (LE, q. 952). Resposta dos Espíritos:
+Categoria distinta do suicídio voluntário direto. Quem perece vítima de paixões que "sabia lhe haviam de apressar o fim, porém a que já não podia resistir, por havê-las o hábito mudado em verdadeiras necessidades físicas" comete **suicídio moral** (LE, q. 952). Resposta dos Espíritos:
 
 > "É um suicídio moral. Não percebeis que, nesse caso, o homem é duplamente culpado? Há nele então falta de coragem e bestialidade, acrescidas do esquecimento de Deus." (LE, q. 952)
 
@@ -64,7 +64,7 @@ Mais grave que o suicídio por desespero, segundo a sequência da própria quest
 
 ### No ESE
 
-O cap. V do ESE retoma o tema do suicídio nos itens 14–16, abordando especificamente o **suicídio e a loucura**. Kardec reforça que o suicídio consiste em fugir das provas em vez de aceitá-las — e que essa fuga é ilusória, pois o Espírito reencontrará as mesmas dificuldades que procurou evitar. A **resignação** diante das provas é apresentada como o verdadeiro caminho: aceitar com coragem as tribulações é o meio de progredir, ao passo que abreviar a vida é retroceder na jornada (ESE, cap. V, itens 14–16).
+O cap. V do ESE retoma o tema nos itens 14–17, sobre **o suicídio e a loucura**. "A calma e a resignação hauridas da maneira de considerar a vida terrestre e da confiança no futuro" são "o melhor preservativo contra a loucura e o suicídio" (item 14); "a incredulidade, a simples dúvida sobre o futuro, as ideias materialistas" são "os maiores incitantes ao suicídio" (item 16). E quem abrevia seus dias "chega, precisamente, a resultado oposto ao que esperava": liberta-se de um mal "para incorrer num mal pior, mais longo e mais terrível" (item 17).
 
 Ver [[wiki/obras/evangelho-segundo-o-espiritismo]].
 
@@ -82,7 +82,7 @@ Todos os relatos confirmam o princípio do LE: o suicídio não liberta, aprisio
 **Suicídio moral em C&I.** Os 9 casos do cap. V são todos suicídios voluntários diretos; nenhum é tipificado como suicídio moral da q. 952. A dinâmica de vida materializada que esse conceito pressupõe aparece, contudo, em dois Espíritos sofredores do cap. IV — embora Kardec não os classifique tecnicamente como suicidas:
 
 - **[[wiki/personalidades/auguste-michel]]** — "moço rico, estroina, gozando à larga e exclusivamente da vida material" (C&I, 2ª parte, cap. IV, "Auguste Michel"). A morte foi por acidente (queda de carro), não consequência médica direta dos excessos; o paralelo com o suicídio moral está na materialidade da existência e na perturbação prolongada que daí decorre.
-- **[[wiki/personalidades/arrependimento-de-um-dissoluto]]** — vida sacrificada aos instintos brutais e aos gozos materiais (C&I, 2ª parte, cap. IV). Causa da morte não especificada; o relato ilustra o que LE q. 952 chama de "bestialidade acrescida do esquecimento de Deus".
+- **[[wiki/personalidades/arrependimento-de-um-dissoluto]]** — vida sacrificada aos instintos brutais e aos gozos materiais (C&I, 2ª parte, cap. IV). Causa da morte não especificada; o relato ilustra o que LE q. 952 chama de bestialidade acrescida do esquecimento de Deus.
 
 ## Desdobramentos
 
@@ -112,13 +112,13 @@ Três anos depois de *Nosso Lar*, André Luiz, na voz de Calderaro, estende a ca
 
 A formulação articula três pontos:
 
-1. **Quase metade da loucura é etiologicamente moral.** "Quase podemos afirmar que noventa em cem dos casos de loucura, excetuados aqueles que se originam da incursão microbiana sobre a matéria cinzenta, começam nas consequências das faltas graves que praticamos, com a impaciência ou com a tristeza, isto é, por intermédio de atitudes mentais que imprimem deploráveis deflexões ao caminho daqueles que as acolhem e alimentam." A "loucura química" (sífilis cerebral, infecções, lesão) é minoria; a maioria é fuga moral da prova retificadora.
-2. **Cumulação inter-existencial.** "Esta por vezes perdura, não só numa existência, mas em várias delas, até que o interessado se disponha, com fidelidade, a valer-se das bênçãos divinas." A alienação herdada do berço é, em geral, sequela de descida mental cultivada em encarnações anteriores — coerente com a casuística de C&I cap. V (suicidas que reencarnam imperfeitos).
-3. **Mapa anatômico — descida na "casa mental".** Cf. [[wiki/conceitos/casa-mental]]: o suicídio dissimulado pela loucura é "rolar do terceiro andar" (superconsciente, lobos frontais) "para o primeiro" (subconsciente, gânglios basais), abandonando o esforço da vida atual. O quadro estende a doutrina de LE q. 952 ("falta de coragem e bestialidade, acrescidas do esquecimento de Deus") ao território da psiquiatria.
+1. **A grande maioria dos casos de loucura teria causa moral.** "Quase podemos afirmar que noventa em cem dos casos de loucura, excetuados aqueles que se originam da incursão microbiana sobre a matéria cinzenta, começam nas consequências das faltas graves que praticamos, com a impaciência ou com a tristeza, isto é, por intermédio de atitudes mentais que imprimem deploráveis deflexões ao caminho daqueles que as acolhem e alimentam." A "loucura química" (sífilis cerebral, infecções, lesão) é minoria; a maioria é fuga moral da prova retificadora.
+2. **Cumulação inter-existencial.** "Esta por vezes perdura, não só numa existência, mas em várias delas, até que o interessado se disponha, com fidelidade, a valer-se das bênçãos divinas." A alienação herdada do berço é, em geral, sequela de descida mental cultivada em encarnações anteriores — coerente com a casuística de C&I, 2ª parte, cap. V (suicidas que reencarnam imperfeitos).
+3. **Mapa anatômico — descida na "casa mental".** Cf. [[wiki/conceitos/casa-mental]]: o suicídio dissimulado pela loucura é queda do terceiro andar (superconsciente, lobos frontais) para o primeiro (subconsciente, gânglios basais), abandonando o esforço da vida atual. O quadro estende a doutrina de LE q. 952 ("falta de coragem e bestialidade, acrescidas do esquecimento de Deus") ao território da psiquiatria.
 
-Os casos visitados no manicômio terrestre exemplificam: a velha "marquesa" travada em fantasias de existência anterior, o esquizofrênico autômato sob hipnose vingativa de antigas vítimas, os velhinhos atoleimados que regrediram à infância pelo abandono do esforço espiritual. Em todos, "a alienação mental começa a 'descida da alma às zonas inferiores da morte'" (cap. 16) — fórmula que articula loucura, suicídio moral e [[wiki/conceitos/morte-espiritual]].
+Os casos visitados no manicômio terrestre exemplificam: a velha "marquesa" travada em fantasias de existência anterior, o esquizofrênico autômato sob hipnose vingativa de antigas vítimas, os velhinhos atoleimados que regrediram à infância pelo abandono do esforço espiritual. Em todos, a "alienação mental começa a 'descida da alma às zonas inferiores da morte'" (cap. 16) — fórmula que articula loucura, suicídio moral e [[wiki/conceitos/morte-espiritual]].
 
-Não há divergência com Kardec: o cap. 16 estende a casuística empírica de LE q. 952 e ESE cap. V para um quadro que Kardec não tratou clinicamente, mas para o qual a doutrina já estava preparada (LE q. 472 sobre alienação por causa moral). Ver [[wiki/obras/no-mundo-maior]].
+Não há divergência com Kardec: o cap. 16 estende a casuística empírica de LE q. 952 e ESE cap. V para um quadro que Kardec não tratou clinicamente, mas para o qual a doutrina já estava preparada (LE q. 944, a, sobre o louco que se mata). Ver [[wiki/obras/no-mundo-maior]].
 
 ### Deformidades congênitas como consequência (Chico Xavier, *Pinga-Fogo*, 1971)
 
@@ -129,7 +129,7 @@ Respondendo a um pastor evangélico, Chico enumera casos em que o suicida retorn
 A referência clássica da literatura mediúnica brasileira sobre o tema. Recebida por [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] do Espírito [[wiki/personalidades/camilo-castelo-branco|Camilo Castelo Branco]] e **refeita doutrinariamente** pelo Espírito [[wiki/personalidades/leon-denis|Léon Denis]], a obra narra em primeira pessoa, do abismo à reabilitação, a trajetória de um suicida — o próprio Camilo, que se matou cego no século XIX. Não acrescenta doutrina nova: é **amplificação narrativa** das teses de LE q. 957, em quatro eixos:
 
 1. **O suicídio não liberta.** Camilo desperta lúcido, cego e atado ao corpo em decomposição — a "repercussão do estado do corpo no Espírito" de LE q. 957 dramatizada cena a cena: "Destruístes o corpo material […]. No entanto, nem desaparecestes, como desejáveis, nem vos libertastes dos dissabores que vos desesperavam. Viveis! Viveis ainda!".
-2. **O Vale dos Suicidas é estágio temporário, não inferno eterno.** Labirinto autocriado pelo pensamento e adensado por obsessores que fingem ser juízes infernais; sobre ele paira a misericórdia do "Pai que não quer a morte do pecador, mas que ele viva e se arrependa". A permanência dura, em regra, "o tempo que ainda lhes restava para conclusão do compromisso da existência que prematuramente cortaram" — leitura do "expiam… outros em nova existência" de LE q. 957. Ver [[wiki/conceitos/umbral]].
+2. **O Vale dos Suicidas é estágio temporário, não inferno eterno.** Labirinto autocriado pelo pensamento e adensado por obsessores que fingem ser juízes infernais; sobre ele paira a misericórdia do Pai "que não quer a morte do pecador, mas que ele viva e se arrependa". A permanência dura, em regra, "o tempo que ainda lhes restava para conclusão do compromisso da existência que prematuramente cortaram" — leitura do "expiam… outros em nova existência" de LE q. 957. Ver [[wiki/conceitos/umbral]].
 3. **A reencarnação como retomada da prova.** Concluída a instrução, o suicida renasce para repassar "provações semelhantes ou absolutamente idênticas às que pretendera arredar", inclusive a tentação do mesmo suicídio — exatamente a tese de LE q. 957 ("submetido voluntariamente a novas provas, para tentarem suportá-las com mais resignação").
 4. **A causa pregressa (lei de causa e efeito).** No capítulo "A causa de minha cegueira no século XIX", Camilo descobre que a cegueira que o levou ao suicídio era ela mesma expiação de delitos de uma existência anterior (jesuíta inquisidor no século XVII) — e que o suicídio apenas multiplicou o débito. O capítulo "A cada um segundo suas obras" articula expressamente a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]] (eco de Mateus 16,27).
 
@@ -137,15 +137,15 @@ O socorro é **organizado e gradual** — Legião dos Servos de Maria, Hospital 
 
 ### *[[wiki/obras/a-luz-do-consolador|À Luz do Consolador]]* — não há "motivos nobres" para o suicídio (Yvonne Pereira)
 
-Em *O estranho mundo dos suicidas* ([[wiki/obras/a-luz-do-consolador|*À Luz do Consolador*]]), [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] responde, a partir de cinco décadas de atendimento mediúnico a suicidas, à pergunta de um missivista: "um suicida por *motivos nobres* sofre os mesmos tormentos? Não haverá para ele uma *misericórdia especial*?". Três pontos consolidam o ensino de Kardec sem dele divergir:
+Em *O estranho mundo dos suicidas* ([[wiki/obras/a-luz-do-consolador|*À Luz do Consolador*]]), [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] responde, a partir de cinco décadas de atendimento mediúnico a suicidas, à pergunta de um missivista: "um suicida por *motivos nobres* sofre os mesmos tormentos [...] Não haverá para ele uma *misericórdia especial*?". Três pontos consolidam o ensino de Kardec sem dele divergir:
 
-1. **Não há motivo nobre que justifique** — diferente do sacrifício da vida por outrem (LE, q. 953), o que o suicida supõe "honroso ou nobre" pode ser "falso conceito, sofisma"; pode haver atenuantes pela sinceridade, "mas não justificativa ou isenção de responsabilidade".
+1. **Não há motivo nobre que justifique** — diferente do sacrifício da vida por outrem (LE, q. 951), o que o suicida supõe "honroso ou nobre" pode ser "falso conceito, sofisma"; pode haver atenuantes pela sinceridade, "mas não justificativa ou isenção de responsabilidade".
 2. **Consequência é efeito natural, não castigo** — os males "não decorrerão como castigo enviado por Deus ao infrator, mas como *efeito natural de uma causa desarmonizada com as leis da vida e da morte*". Articula-se com LE q. 957 (penas sempre proporcionais às causas) e com a fenomenologia perispiritual (traumatismo da morte violenta).
 3. **Misericórdia não é "especial"** — estende-se sobre todos os suicidas sem predileção, no concurso dos bons Espíritos e na possibilidade de reabilitação por reencarnações futuras. O conselho dos próprios suicidas que se comunicam: suportar todos os males terrenos, porque "ainda será preferível ao que de melhor se possa atingir pelos desvios do suicídio".
 
 ### *[[wiki/obras/recordacoes-da-mediunidade|Recordações da Mediunidade]]* — o trauma perispiritual carregado à reencarnação (Yvonne Pereira)
 
-A autobiografia de [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] oferece um testemunho de primeira pessoa do que Kardec descreve em terceira: a própria médium relata ter sido, em existência anterior, **suicida no rio Tejo** (Lisboa), e atribui a essa causa o trauma que a acompanhou desde o berço — a "morte aparente" aos 29 dias de nascida e as crises ao longo da vida. Reforça-se, com isso, a tese da **persistência do laço Espírito-corpo** (LE, q. 957) levada de uma existência à outra: "a primeira manifestação ostensiva certamente que se verificou no primeiro mês de minha presente existência". A obra evoca ainda o "vale dos suicidas" de *Memórias de um Suicida* como estado alucinatório obsessivo comum aos que carregam esse agravo.
+A autobiografia de [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] oferece um testemunho de primeira pessoa do que Kardec descreve em terceira: a própria médium relata ter sido, em existência anterior, **suicida no rio Tejo** (Lisboa), e atribui a essa causa o trauma que a acompanhou desde o berço — a "morte aparente" aos 29 dias de nascida e as crises ao longo da vida. Reforça-se, com isso, a tese da **persistência do laço Espírito-corpo** (LE, q. 957) levada de uma existência à outra: a "primeira manifestação ostensiva certamente que se verificou no primeiro mês de minha presente existência". A obra evoca ainda o "vale dos suicidas" de *Memórias de um Suicida* como estado alucinatório obsessivo comum aos que carregam esse agravo.
 
 A obra acrescenta o **princípio da reciprocidade no socorro**: tendo sido socorrida como suicida no passado, a médium é chamada pela lei a socorrer outros suicidas (caso do suicida Guilherme, em Petrópolis) — "uma face de tais imperativos é a necessidade do socorro aos companheiros de infortúnio, até que a consciência se liberte do opróbrio que a macula". Coerente com o socorro como caridade-resgate, não anistia. Ver [[wiki/personalidades/yvonne-pereira]] e [[wiki/conceitos/perispirito]].
 
@@ -176,7 +176,7 @@ O tema é central em palestras espíritas sobre prevenção e acolhimento. A abo
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 4, cap. I — "Das penas e gozos terrestres", q. 943–957 (q. 952 = suicídio moral); também Parte 3, cap. V — "Lei de conservação", q. 702–727.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V, itens 14–16 — "Suicídio e loucura". Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V — "Suicidas"; cap. IV — "Auguste Michel" e "Arrependimento de um dissoluto". FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V — "Suicidas"; cap. IV — "Auguste Michel" e "Arrependimento de um dissoluto". Trad. Maria Leonor Loureiro. IPEAK.
 - Xavier, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944. Caps. 1–4 (suicida inconsciente; diagnóstico perispiritual). Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
 - Xavier, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 16 (alienação mental como suicídio dissimulado). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
 - PEREIRA, Yvonne do Amaral (Camilo Castelo Branco / Léon Denis). *Memórias de um Suicida*. Rio de Janeiro: FEB, 1955. Referência mediúnica clássica sobre o tema (Vale dos Suicidas; reencarnação como retomada da prova; causa pregressa). Ver [[wiki/obras/memorias-de-um-suicida]].

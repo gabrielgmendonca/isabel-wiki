@@ -24,7 +24,7 @@ Na leitura espírita, o ensino articula-se em três planos:
 
 1. **Progresso do Espírito.** Uma vez implantada a semente moral na consciência (pelo Evangelho, pela prece, pelo sofrimento que esclarece), ela continua a trabalhar no íntimo mesmo quando o indivíduo não percebe avanço imediato. O crescimento do bem é lei (LE, q. 776–800 — lei do progresso), e essa lei opera com ou sem consciência plena do encarnado.
 
-2. **Difusão silenciosa da Doutrina.** Kardec observa que o Espiritismo "se propaga por si mesmo", não por coação ou propaganda ruidosa, mas pela força intrínseca da verdade que repousa no coração preparado (cf. ESE, cap. XVIII, item 2 — sobre o grão de mostarda e o fermento). A semente que cresce por si é o complemento natural dessa metáfora: não basta crescer pequeno até grande; o crescimento se dá **sem que o semeador saiba como**.
+2. **Difusão silenciosa da Doutrina.** O Espiritismo se propaga não por coação ou propaganda ruidosa, mas pela força intrínseca da verdade que repousa no coração preparado. A semente que cresce por si é o complemento natural dessa metáfora: não basta crescer pequeno até grande; o crescimento se dá **sem que o semeador saiba como**.
 
 3. **Pedagogia da paciência.** O semeador dorme e se levanta; a natureza do Reino exige confiança nas leis divinas. O impacientar-se — arrancar a planta para ver se tem raiz — destrói o trabalho. Coerente com ESE, cap. XVII (reforma íntima lenta e sincera) e com a advertência contra as reformas aparentes e súbitas.
 
@@ -45,5 +45,5 @@ Na leitura espírita, o ensino articula-se em três planos:
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). S. Marcos, 4:26–29.
-- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, caps. XVII–XVIII. Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. XVII. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 776–800 (lei do progresso). Trad. Guillon Ribeiro. FEB.
