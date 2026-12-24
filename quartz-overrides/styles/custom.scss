@@ -1,4 +1,5 @@
 @use "./base.scss";
+@use "./variables.scss" as *;
 
 // ── IsAbel design system overrides ─────────────────────────────────────────
 // Refinos sobre a paleta/tipografia que o quartz.config.ts já injeta.
@@ -150,4 +151,192 @@ iframe.external-embed.youtube.clip {
   aspect-ratio: 16 / 9;
   margin: 0.5rem 0 1.25rem;
   border-radius: 6px;
+}
+
+// ── Coluna do texto ───────────────────────────────────────────────────────
+// Nos três layouts do Quartz a coluna central é `auto`: cresce até a largura
+// mínima da maior tabela e o texto inteiro sai cortado (era assim em ~20% das
+// páginas no celular e no tablet). Com minmax(0, 1fr) a página fica na tela e
+// só a tabela rola para o lado.
+.page > #quartz-body {
+  grid-template-columns: #{$sidePanelWidth} minmax(0, 1fr) #{$sidePanelWidth};
+
+  // as margens `auto` do Quartz tiram o <main> do stretch: sem largura
+  // explícita ele volta a se medir pelo conteúdo e ignora a coluna
+  & .center {
+    width: 100%;
+    min-width: 0;
+  }
+
+  @media all and ($desktop) {
+    grid-template-columns: #{$sidePanelWidth} minmax(0, 1fr);
+
+    & .sidebar.right > * {
+      min-width: 0;
+    }
+  }
+  @media all and ($mobile) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// ── Celular ───────────────────────────────────────────────────────────────
+// Escala de fonte e entrelinha vivem em components/styles/typography.scss; o
+// sumário, em components/styles/mobiletoc.scss.
+@media all and ($mobile) {
+  .page > #quartz-body {
+    // cabeçalho: uma linha, alvos de toque de pelo menos 40px
+    & .sidebar.left {
+      gap: 0.4rem;
+      padding-top: 1rem;
+
+      .page-title svg {
+        width: 92px;
+      }
+      .spacer,
+      .fontsize-label {
+        display: none;
+      }
+      .search {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: none;
+      }
+      .search-button {
+        height: 2.5rem;
+
+        > p {
+          padding: 0 0 0 0.6rem;
+          font-size: 0.85rem;
+
+          // telefones estreitos: só a lupa, em vez de "Pesqu…"
+          @media (max-width: 385px) {
+            display: none;
+          }
+        }
+        > svg {
+          margin: 0 auto;
+        }
+      }
+      .darkmode {
+        flex: none;
+        width: 40px;
+        height: 40px;
+        margin: 0;
+
+        svg {
+          left: calc(50% - 10px);
+        }
+      }
+      .fontsize-toggle {
+        flex: none;
+        margin: 0;
+
+        button {
+          min-width: 40px;
+          min-height: 40px;
+          padding: 0;
+        }
+      }
+    }
+
+    // "Links para esta página" em coluna, não lado a lado
+    & .sidebar.right {
+      flex-direction: column;
+    }
+  }
+
+  // Busca: o Quartz só desliga a prévia no tablet; no celular ela espremia os
+  // resultados em 30% da largura.
+  .search > #search-container > #search-space {
+    width: 94%;
+    margin-top: 1rem;
+
+    > * {
+      margin-bottom: 0.75rem;
+    }
+    > #search-layout {
+      > #preview-container {
+        display: none !important;
+      }
+      &[data-preview] > #results-container,
+      > #results-container {
+        flex: 0 0 100%;
+        height: auto;
+        max-height: 80vh;
+        max-height: calc(100dvh - 6rem);
+      }
+      .result-card {
+        line-height: 1.4;
+      }
+    }
+  }
+
+  // a home repete o logo que já está no cabeçalho
+  body[data-slug="index"] article > p:first-child:has(> img[src*="logo-isabel"]) {
+    display: none;
+  }
+
+  // a última migalha só repete o título logo abaixo (e em forma de slug)
+  .breadcrumb-element:last-child:not(:first-child),
+  .breadcrumb-element:nth-last-child(2) > p {
+    display: none;
+  }
+
+  .article-title {
+    margin-top: 1rem;
+    font-size: 1.6rem;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  // tags numa linha que rola, em vez de até cinco linhas antes do texto
+  .page-header .tags {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    font-size: 0.85rem;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  article blockquote {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 4px 0 4px 14px;
+  }
+
+  article ul,
+  article ol {
+    padding-left: 1.4rem;
+  }
+
+  .table-container {
+    margin: 1rem 0;
+
+    > table {
+      margin: 0;
+      padding: 0;
+      font-size: 0.92rem;
+
+      > * {
+        line-height: 1.45;
+      }
+      th,
+      td {
+        padding: 0.5rem 0.6rem;
+        vertical-align: top;
+      }
+      th:first-child,
+      td:first-child {
+        padding-left: 0;
+      }
+      // 3+ colunas: melhor rolar do que espremer a uma palavra por linha
+      tr:has(> :nth-child(3)) > * {
+        min-width: 7.5rem;
+      }
+    }
+  }
 }

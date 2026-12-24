@@ -2,7 +2,7 @@
 """Pré-processa páginas da wiki envolvendo termos do dicionário em <abbr>.
 
 Lê `data/dicionario.json` e, para cada termo, envolve a **primeira ocorrência
-por página** em `<abbr data-tooltip="definição" aria-label="definição">termo</abbr>`.
+por página** em `<abbr tabindex="0" data-tooltip="definição" aria-label="definição">termo</abbr>`.
 `data-tooltip` alimenta o tooltip CSS (instantâneo, sem o delay nativo do
 `title=`); `aria-label` mantém a leitura por screen readers. Não toca:
 
@@ -87,7 +87,7 @@ def wrap_first_in_segment(segment: str, term: str, definicao: str) -> tuple[str,
             continue
         original = m.group(0)
         replacement = (
-            f'<abbr data-tooltip="{tooltip}" aria-label="{tooltip}">{original}</abbr>'
+            f'<abbr tabindex="0" data-tooltip="{tooltip}" aria-label="{tooltip}">{original}</abbr>'
         )
         return segment[:m.start()] + replacement + segment[m.end():], True
     return segment, False

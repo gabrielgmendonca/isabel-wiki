@@ -51,3 +51,20 @@ article abbr[data-tooltip] {
     opacity: 1;
   }
 }
+
+// Celular e tablet: ancorado no termo, o balão sai pela borda da tela (e, mesmo
+// invisível, alarga a página). Vira um painel fixo no rodapé, aberto por toque
+// (scripts/mobile.inline.ts).
+@media (max-width: 1200px) {
+  article abbr[data-tooltip]::after {
+    position: fixed;
+    inset: auto 0.75rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    transform: none;
+    width: auto;
+    max-width: none;
+    padding: 0.8em 1em;
+    border-radius: 8px;
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+}

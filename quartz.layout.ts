@@ -2,6 +2,7 @@ import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import FontSize from "./quartz/components/FontSize"
 import DraftNotice from "./quartz/components/DraftNotice"
+import MobileToc from "./quartz/components/MobileToc"
 
 // Componentes compartilhados entre todas as páginas
 export const sharedPageComponents: SharedLayout = {
@@ -30,6 +31,7 @@ export const defaultContentPageLayout: PageLayout = {
     DraftNotice(),
     Component.ContentMeta(),
     Component.TagList(),
+    MobileToc(),
   ],
   left: [
     Component.PageTitle(),
@@ -40,7 +42,8 @@ export const defaultContentPageLayout: PageLayout = {
     Component.DesktopOnly(Component.Explorer()),
   ],
   right: [
-    Component.Graph(),
+    // no celular o grafo ocupa meia tela e prende o gesto de rolagem
+    Component.DesktopOnly(Component.Graph()),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
