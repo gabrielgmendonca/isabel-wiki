@@ -16,7 +16,7 @@ Conjunto dos fenômenos psíquicos produzidos com **cooperação consciente ou i
 
 ## Origem do conceito
 
-O termo "animismo", no sentido aqui usado, foi consolidado pelo pesquisador russo **Alexandre Aksakof** em *Animisme et Spiritisme* (1890), defendendo que parte significativa dos fenômenos do magnetismo e da mediunidade pode ser explicada pela ação da própria alma do sensitivo em desdobramento — sem precisar invocar a comunicação com desencarnados. Aksakof não pretendia negar o Espiritismo: queria proteger a hipótese espírita de ser confundida com fenomenologia anímica genuína.
+O termo "animismo", no sentido aqui usado, foi consolidado pelo pesquisador russo **Alexandre Aksakof** em *Animismo e Espiritismo* (original alemão de 1890), defendendo que parte significativa dos fenômenos do magnetismo e da mediunidade pode ser explicada pela ação da própria alma do sensitivo em desdobramento — sem precisar invocar a comunicação com desencarnados. Aksakof não pretendia negar o Espiritismo: queria proteger a hipótese espírita de ser confundida com fenomenologia anímica genuína.
 
 A história da recepção do termo, porém, foi a história de seu **uso polêmico** contra o Espiritismo: o "tudo é animismo" virou bandeira cética, ignorando que o próprio Aksakof mantinha a comunicação espiritual como fenômeno real distinto.
 
@@ -58,7 +58,7 @@ Como o encarnado conserva — em estado potencial — as faculdades já adquirid
 
 ### Animismo e hipnose (cap. 23)
 
-A analogia operativa é a hipnose regressiva. Um sensitivo conduzido pelo magnetizador a uma encarnação pretérita declara-se a personalidade invocada, "entrando em conflito com a realidade objetiva, mas não deixaria, por isso, de ser ele mesmo sob controle da ideia que o domina" (cap. 23). Em obsessão prolongada o quadro é análogo: o médium pode personificar entidades outras, quando, na realidade, exprime a si mesmo, a emergir da subconsciência nos trajes mentais em que se externava noutras épocas, sob o fascínio constante dos desencarnados que o subjugam.
+A analogia operativa é a hipnose regressiva. Um sensitivo conduzido pelo magnetizador a uma encarnação pretérita declara-se a personalidade invocada, "entrando em conflito com a realidade objetiva, mas não deixaria, por isso, de ser ele mesmo sob controle da ideia que o domina" (cap. 23). Em obsessão prolongada o quadro é análogo: o médium pode personificar entidades outras, mas é a si mesmo que exprime: a personalidade de outras épocas que emerge da subconsciência, sob o fascínio dos desencarnados que o subjugam (cap. 23).
 
 ### A advertência de Calderaro contra o animismo convertido "em Cérbero" (*No Mundo Maior*, cap. 9)
 
@@ -78,7 +78,7 @@ Implicação operativa decisiva para reuniões de [[wiki/conceitos/obsessao|deso
 
 1. **Não usar "animismo" como veredito de exclusão.** Médium que mistura conteúdo próprio à comunicação não é mistificador — é aprendiz. Doutrinação fraterna burila o instrumento.
 2. **Animismo e mediunidade convivem na mesma sessão.** A regra paulina do julgamento coletivo (1 Co 14:29) é o filtro adequado: o grupo discerne, página por página, o que é Espírito comunicante e o que é eco do médium.
-3. **Sintomas anímicos persistentes pedem exame moral, não eletroconvulsoterapia.** Na *No Mundo Maior* cap. 8 (caso Marcelo, epilepsia perispiritual) e cap. 14 (Antídio, alcoolismo dipsomaníaco), André Luiz mostra que muitos quadros classificados pela psiquiatria como puro automatismo nervoso têm raiz em sintonia mediúnica desordenada — solúvel por conversão moral e socorro espiritual.
+3. **Sintomas anímicos persistentes pedem também exame moral.** Em *No Mundo Maior* cap. 8, os "fenômenos epileptóides" de Marcelo são "recordações" e "remanescentes dos dramas vividos no passado", ações reflexas da própria alma, e o remédio indicado a ele é a fé positiva e o esforço no bem. O instrutor ressalva que não dispensa a psiquiatria: não afirma "que todos os doentes, sem exceção, possam dispensar o concurso dos choques renovadores". O caso de Antídio (cap. 14) é outro: alcoolismo com vampirismo de quatro desencarnados. Nada disso substitui o tratamento médico.
 4. **A maturidade do médium é critério de fiabilidade.** Quanto maior o "investimento cultural" e a "higiene espiritual" do instrumento, menor a interferência anímica involuntária na comunicação. Estudo, prece, vida ética — pré-requisitos do bom intercâmbio.
 
 ## Páginas relacionadas
@@ -102,6 +102,6 @@ Implicação operativa decisiva para reuniões de [[wiki/conceitos/obsessao|deso
 
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XVI (item 187), cap. XIX (item 223), cap. XXIV. FEB.
 - XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. Cap. 23 (Animismo). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
-- XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 9 (crítica ao "Cérbero animista", caso Eulália). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
-- AKSAKOF, Alexandre. *Animisme et Spiritisme* (1890). Referência histórica do termo.
+- XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 9 (crítica ao animismo convertido em "Cérbero", caso Eulália). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
+- AKSAKOF, Alexandre. *Animismo e Espiritismo* (original alemão: *Animismus und Spiritismus*, 1890). Referência histórica do termo.
 - Flammarion, Camille. *As Casas Mal-Assombradas* (1923), cap. XIII (o "dinamógeno"; Aksakof; teoria do poltergeist de Barrett). Edição: [[raw/autores/camille-flammarion/as-casas-mal-assombradas/as-casas-mal-assombradas]].

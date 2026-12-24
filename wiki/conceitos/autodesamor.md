@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição curta
 
-**Autodesamor** é a condição patológica de animosidade contra si mesmo — a inversão da auto-estima sadia que o programa de Kardec do *"Conhece-te a ti mesmo"* (LE q. 919) e do mandamento de Jesus *"amarás ao teu próximo como a ti mesmo"* (Mt 22:39) **pressupõem como pré-requisito**. Sistematizado por [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] no cap. 3 de [[wiki/obras/encontro-com-a-paz-e-a-saude]] como **categoria-mãe** que articula três sub-formas: **autocondenação**, **autopiedade** e **autoconsciência** (esta como antídoto).
+**Autodesamor** é a condição patológica de animosidade contra si mesmo — a inversão da auto-estima sadia que o programa de Kardec do *"Conhece-te a ti mesmo"* (LE q. 919) e do mandamento de Jesus *"amarás o teu próximo como a ti mesmo"* (Mt 22:39) **pressupõem como pré-requisito**. Sistematizado por [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] no cap. 3 de [[wiki/obras/encontro-com-a-paz-e-a-saude]] como **categoria-mãe** que articula três sub-formas: **autocondenação**, **autopiedade** e **autoconsciência** (esta como antídoto).
 
 Não se confunde com humildade nem com balanço moral diário (LE q. 919, comentário de Santo Agostinho) — é o oposto enfermiço dessa prática: onde o autoexame de Kardec é sereno e dirigido à correção, o autodesamor é flagelante, paralisante e somatizante.
 
@@ -24,7 +24,7 @@ A consciência de si é, portanto, a **condição da liberdade moral** — sem e
 
 A questão complementar é **LE, q. 919** (já discutida em [[wiki/conceitos/autoconhecimento]]): o autoconhecimento é o "meio prático mais eficaz" de melhorar — mas pressupõe um sujeito *capaz* de se conhecer com lucidez, sem o filtro distorcido da auto-rejeição.
 
-E em **Mt 22:39** está o critério evangélico: *"amarás ao teu próximo como a ti mesmo"*. O auto-amor é a **medida** do amor ao próximo. Quem não se ama transfere a hostilidade para fora (sadismo, exigência inclemente sobre o parceiro) ou para dentro (somatização, autopunição). Joanna registra: *"Sucede, porém, que os valores da vida são de natureza positiva, jamais se expressando por métodos perturbadores e afligentes. A lei que vige no Universo é a de amor, porque procede da Divindade."*
+E em **Mt 22:39** está o critério evangélico: *"amarás o teu próximo como a ti mesmo"*. O auto-amor é a **medida** do amor ao próximo. Quem não se ama transfere a hostilidade para fora (sadismo, exigência inclemente sobre o parceiro) ou para dentro (somatização, autopunição). Joanna registra: *"Sucede, porém, que os valores da vida são de natureza positiva, jamais se expressando por métodos perturbadores e afligentes. A lei que vige no Universo é a de amor, porque procede da Divindade."*
 
 ## Desdobramentos
 

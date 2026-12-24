@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Sacerdote católico em Ávila, tio e tutor de **Carlos Clenaghan**, filho de sua irmã Emília com um irlandês descendente de espanhóis lá domiciliados após o desastre da Invencível Armada; Emília, viúva e inconsolável, determinou por testamento que o filho fosse internado num seminário romano. Personagem secundária estruturante de [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1944), Damiano é o **expositor catequético** das teses doutrinárias da obra: pluralidade de existências, prece como transformação interior, lar como primeiro santuário, crítica ao Santo Ofício, posição matizada sobre a Reforma protestante.
+Sacerdote católico em Ávila, tio e tutor de **Carlos Clenaghan**, filho de sua irmã Emília com um irlandês descendente de espanhóis lá domiciliados após o desastre da Invencível Armada; Emília, viúva e inconsolável, determinou por testamento que o filho fosse internado num seminário romano. Personagem secundária estruturante de [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1943 ou 1944), Damiano é o **expositor catequético** das teses doutrinárias da obra: pluralidade de existências, prece como transformação interior, lar como primeiro santuário, crítica ao Santo Ofício, posição matizada sobre a Reforma protestante.
 
 Fixa-se em Ávila como cura da igreja de São Vicente. Adoece de tísica em Paris, onde acompanha a família Vilamil em viagem (2ª parte, cap. 2), e morre lá sem realizar o velho desejo de viajar à América. Seu rastro biográfico cruza **três décadas da formação espiritual de [[wiki/personalidades/alcione-vilamil|Alcíone]]**, da infância em Ávila à mocidade parisiense.
 
@@ -56,7 +56,7 @@ Na 1ª parte, cap. 6, a pequena Alcíone pergunta: *"Padre Damiano, onde é agor
 
 ## Obras associadas
 
-- [[wiki/obras/renuncia]] — Emmanuel/Chico Xavier (1944): mentor evangélico de Alcíone; portador da exposição doutrinária central da obra.
+- [[wiki/obras/renuncia]] — Emmanuel/Chico Xavier (1943 ou 1944): mentor evangélico de Alcíone; portador da exposição doutrinária central da obra.
 
 ## Páginas relacionadas
 
@@ -67,4 +67,4 @@ Na 1ª parte, cap. 6, a pequena Alcíone pergunta: *"Padre Damiano, onde é agor
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1944. Caps. II-1, II-2, I-5, I-6, II-7. Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].
+- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1943 ou 1944. Caps. II-1, II-2, I-5, I-6, II-7. Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].

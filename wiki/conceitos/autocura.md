@@ -39,7 +39,7 @@ Quando ódio, mágoa, ciúme, vingança ou medo se insinuam, substituir por comp
 
 ## Ancoragem em Kardec
 
-O capítulo IX de [[wiki/obras/plenitude|Plenitude]] encerra com **citação textual de [[wiki/obras/livro-dos-mediuns|O Livro dos Médiuns]], cap. XXIII, itens 249, 252 e 254**, com a tese de que o ascendente sobre a obsessão (e por extensão, sobre o sofrimento que ela engendra) está na razão direta da superioridade moral do enfermo. A autocura é, portanto, o trabalho moral interno que torna o paciente *mais* do que sua doença.
+Entre os capítulos IX e X de [[wiki/obras/plenitude|Plenitude]], como epígrafe da "Terapia Desobsessiva", vem a **citação textual de [[wiki/obras/livro-dos-mediuns|O Livro dos Médiuns]], cap. XXIII, itens 249, 252 e 254**, com a tese de que o ascendente sobre a obsessão (e por extensão, sobre o sofrimento que ela engendra) está na razão direta da superioridade moral do enfermo. A autocura é, portanto, o trabalho moral interno que torna o paciente *mais* do que sua doença.
 
 > "As imperfeições morais do obsidiado constituem, frequentemente, um obstáculo à sua libertação..." (LM, cap. XXIII, item 252, citado em Plenitude IX)
 

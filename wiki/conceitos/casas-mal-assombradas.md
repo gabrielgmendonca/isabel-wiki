@@ -42,7 +42,7 @@ Os Espíritos responsáveis são, em regra, **atrasados, levianos ou turbulentos
 ## Aplicação prática
 
 1. **Substituir o terror pela compreensão.** "Casa mal-assombrada" não é maldição de lugar: é Espírito perturbado pedindo socorro, geralmente com um instrumento humano presente. O medo alimenta o fenômeno; a serenidade e a prece o desarmam.
-2. **Procurar o médium involuntário.** O fenômeno costuma seguir uma pessoa (adolescente, enfermo, pessoa em crise), não as paredes. Identificar e esclarecer essa pessoa — sem culpá-la — é o passo prático (paralelo à crítica de André Luiz ao "Cérbero animista", ver [[wiki/conceitos/animismo]]).
+2. **Procurar o médium involuntário.** O fenômeno costuma seguir uma pessoa (adolescente, enfermo, pessoa em crise), não as paredes. Identificar e esclarecer essa pessoa — sem culpá-la — é o passo prático (paralelo à crítica de André Luiz ao animismo convertido em "Cérbero", ver [[wiki/conceitos/animismo]]).
 3. **Tratar como desobsessão.** O agente é Espírito sofredor: esclarecimento fraterno, prece, doutrinação — o protocolo de [[wiki/conceitos/obsessao]], não exorcismo nem mudança de imóvel.
 4. **Avaliar o relato com método.** Distinguir objetivo de subjetivo, esgotar fraude/ilusão/coincidência antes de concluir ação espiritual — a "escada de hipóteses" de Flammarion aplicada pastoralmente (ver [[wiki/conceitos/prova-experimental-da-sobrevivencia]]).
 

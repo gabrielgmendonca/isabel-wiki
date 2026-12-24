@@ -47,7 +47,7 @@ O conceito-chave que a palestra explicita: **fé genuína não é crença cega, 
 
 ### Revelações progressivas
 
-O crescimento espiritual é coletivo, não apenas individual. As revelações são **progressivas**, compatíveis com o grau de avanço da humanidade em cada momento. A Doutrina Espírita não é "última palavra" — é etapa atual do desenvolvimento, e novas etapas virão à medida que a humanidade as comportar.
+O crescimento espiritual é coletivo, não apenas individual. As revelações são **progressivas**, compatíveis com o grau de avanço da humanidade em cada momento. A palestra para aí; em Kardec, o caráter progressivo da própria Doutrina Espírita está em (Gênese, cap. I, item 55).
 
 ### A raridade dos verdadeiros tarefeiros
 

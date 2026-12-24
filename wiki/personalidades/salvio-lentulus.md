@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Pretor romano, tio de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]], marido de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] e pai de [[wiki/personalidades/aurelia|Aurélia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). É o anfitrião da família de Públio na chegada a Jerusalém, em 32, e morre em Roma antes do ano 50.
+Pretor romano, tio de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]], marido de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] e pai de [[wiki/personalidades/aurelia|Aurélia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). É o anfitrião da família de Públio na chegada a Jerusalém, em 32, e morre em Roma antes do ano 50.
 
 ## Papel
 
@@ -36,5 +36,5 @@ Sálvio não pratica nenhum dos crimes do romance, e o narrador não o acusa de 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. II, III e X; 2ª parte, caps. I e IV. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. II, III e X; 2ª parte, caps. I e IV. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 642. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

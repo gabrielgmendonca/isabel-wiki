@@ -40,7 +40,7 @@ A doutrina cosmológica de 1945 fundamenta também a **regulação da hereditari
 
 ### 0.5. Diálogo com a psicanálise reencarnacionista (*No Mundo Maior*, 1947, cap. 11)
 
-Dois anos após a formulação cosmológica de *Missionários da Luz* e onze anos antes da anatomia de *Evolução em Dois Mundos*, André Luiz registra em [[wiki/obras/no-mundo-maior|*No Mundo Maior*]] (cap. 11) uma **preleção sistemática sobre sexo** num "centro de estudos" para colaboradores socorristas. É a peça intermediária do arco temporal — e nela o instrutor discute nominalmente **Freud** e "duas correntes distintas de seus colaboradores", que o texto não nomeia e que a descrição permite reconhecer como as de Adler e Jung.
+Dois anos após a formulação cosmológica de *Missionários da Luz* e doze anos antes da anatomia de *Evolução em Dois Mundos*, André Luiz registra em [[wiki/obras/no-mundo-maior|*No Mundo Maior*]] (cap. 11) uma **preleção sistemática sobre sexo** num "centro de estudos" para colaboradores socorristas. É a peça intermediária do arco temporal — e nela o instrutor discute nominalmente **Freud** e "duas correntes distintas de seus colaboradores", que o texto não nomeia e que a descrição permite reconhecer como as de Adler e Jung.
 
 A tese de abertura situa o sexo no centro da psiquiatria espírita:
 

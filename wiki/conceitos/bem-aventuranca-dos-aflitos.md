@@ -25,7 +25,7 @@ Segunda bem-aventurança do Sermão da Montanha: *"Bem-aventurados os que choram
 Kardec divide as vicissitudes em duas ordens (ESE, cap. V, itens 4 e seguintes):
 
 - **Causas na vida presente** — consequência natural do caráter e do proceder do próprio homem: imprevidência, orgulho, ambição, intemperança, uniões de interesse, falta de moderação. "A quem, então, há de o homem responsabilizar por todas essas aflições, senão a si mesmo?" (ESE, cap. V, item 4).
-- **Causas fora desta vida** — provas ou expiações decorrentes de faltas em existências anteriores, que o Espírito aceitou livremente antes de reencarnar (LE, q. 258–261; ESE, cap. V, itens 6–11). Daí o espírita poder ler, em sofrimentos aparentemente imerecidos, o resgate de uma dívida antiga.
+- **Causas fora desta vida** — expiações de faltas de existências anteriores ou provas escolhidas para adiantar-se. O Espírito em geral as escolhe (LE, q. 258–261), mas elas podem ser impostas aos "endurecidos, ou extremamente ignorantes" (ESE, cap. V, item 8; LE, q. 262, a). O sofrimento aparentemente imerecido pode ser resgate de falta antiga, mas nem todo sofrimento decorre de uma falta determinada: "a expiação serve sempre de prova, mas nem sempre a prova é uma expiação" (ESE, cap. V, item 9).
 
 ### O sentido positivo da aflição
 
@@ -81,7 +81,7 @@ Esta bem-aventurança sustenta a fala do expositor diante de lutos, doenças e i
 
 ## Estudos contemporâneos
 
-- "Felizes os aflitos" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/felizes-os-aflitos-eelde]]. Apresenta as aflições como provas de causa justa, decorrentes do uso indevido do livre-arbítrio em vidas pretéritas, e sustenta que só a reencarnação explica a desigualdade do sofrimento — sem a certeza das compensações futuras, a máxima evangélica seria "um engano".
+- "Felizes os aflitos" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/felizes-os-aflitos-eelde]]. Apresenta as aflições como provas de causa justa, decorrentes do uso indevido do livre-arbítrio em vidas pretéritas ou na atual, e sustenta que só a reencarnação explica a desigualdade do sofrimento — sem a certeza das compensações futuras, a máxima evangélica seria "um engano".
 
 ## Páginas relacionadas
 

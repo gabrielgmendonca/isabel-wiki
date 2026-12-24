@@ -98,7 +98,7 @@ Chico não condena nem prescreve. Pede que não se adote o vegetarianismo "de um
 
 ### O jogo é imoral? Bezerra de Menezes
 
-**Pergunta** (Almir Guimarães, *Pinga-Fogo II*, 2:59:09): Segundo o relato lido no programa, Bezerra de Menezes teria respondido, por D'Angelo Neto, que "legalizado ou não, o jogo é imoral". Chico concorda?
+**Pergunta** (Almir Guimarães, *Pinga-Fogo II*, 2:59:09): Segundo o relato lido no programa, Bezerra de Menezes, consultado por D'Angelo Neto por intermédio de Chico, teria respondido que "legalizado ou não, o jogo é imoral". Chico concorda?
 
 > [!quote] Chico Xavier, *Pinga-Fogo II*, 3:00:16
 > "Gostaria de futuramente reconsiderar o assunto. Não estudo mais pormenorizado, porque o assunto é dependente de deliberações legais daqueles que nos governam, que nós precisamos tratar com máximo respeito."

@@ -118,7 +118,7 @@ Três eixos atravessam o Sermão e o conectam aos pilares da codificação:
 
 ## Estudos contemporâneos
 
-- "O Sermão da Montanha" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/sermao-da-montanha-estudo-do-evangelho-a-luz-da-doutrina-espirita]]. Palestra de abertura da série EELDE: leitura panorâmica do Sermão como síntese da lei do amor dirigida aos discípulos, com o simbolismo da montanha como imagem da ascensão evolutiva — subir é vencer obstáculos, descer é amparar quem ficou.
+- "O Sermão da Montanha" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/sermao-da-montanha-estudo-do-evangelho-a-luz-da-doutrina-espirita]]. Abertura dos estudos do autor sobre o Sermão: leitura panorâmica do Sermão como síntese da lei do amor dirigida aos discípulos, com o simbolismo da montanha como imagem da ascensão evolutiva — subir é vencer obstáculos, descer é amparar quem ficou.
 
 ## Páginas referenciadas
 

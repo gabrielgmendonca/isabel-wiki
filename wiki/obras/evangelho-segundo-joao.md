@@ -78,7 +78,7 @@ Bloco exclusivo de João — os capítulos mais ricos para a leitura espírita.
 
 "Eu sou o caminho, e a verdade e a vida; ninguém vem ao Pai, senão por mim" (Jo 14:6) — leitura espírita: o caminho é a prática da moral do Cristo, não exclusivismo religioso.
 
-"Meu Pai é maior do que eu" (Jo 14:28) — Kardec cita como prova direta da subordinação de Jesus ao Pai (OPE, §IV).
+"Meu Pai é maior do que eu" (Jo 14:28) — Kardec cita como prova direta da subordinação de Jesus ao Pai (OPE, §III e §IV).
 - **Conceitos:** [[wiki/conceitos/pluralidade-dos-mundos-habitados]], [[wiki/conceitos/tres-revelacoes]]
 
 **Cap. 15 — A videira e os ramos.** "Eu sou a videira, vós as varas; quem está em mim, e eu nele, esse dá muito fruto" (Jo 15:5) — parábola desenvolvida em [[wiki/conceitos/parabola-da-videira-verdadeira]]: permanência vital na moral do Cristo, Pai como lavrador que poda, ramo seco vs. ramo frutífero. "Ninguém tem maior amor do que este, de dar alguém a sua vida pelos seus amigos" (Jo 15:13) — caridade suprema. "Isto vos mando: Que vos ameis uns aos outros" (Jo 15:17) — reiteração do mandamento novo. "Quando vier o Consolador [...] aquele Espírito de verdade, que procede do Pai, ele testificará de mim" (Jo 15:26) — segunda promessa do Consolador.
@@ -87,7 +87,7 @@ Bloco exclusivo de João — os capítulos mais ricos para a leitura espírita.
 **Cap. 16 — O Espírito de Verdade.** "Quando vier aquele Espírito de verdade, ele vos guiará em toda a verdade; porque não falará de si mesmo, mas dirá tudo o que tiver ouvido, e vos anunciará o que há de vir" (Jo 16:13) — terceira e mais detalhada promessa do Consolador. Kardec reconhece no Espiritismo "todas as condições do Consolador que Jesus prometeu": "não é uma doutrina individual, nem de concepção humana", e sim "fruto do ensino coletivo dos Espíritos, ensino a que preside o Espírito de Verdade" (Gênese, cap. XVII, item 40; cf. ESE, cap. VI, item 4).
 - **Conceito:** [[wiki/conceitos/tres-revelacoes]]
 
-**Cap. 17 — Oração sacerdotal.** "E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre Deus ("único Deus verdadeiro") e ele próprio ("a quem enviaste"), confirmando a posição espírita sobre a natureza do Cristo (OPE, §IV). "Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti" (Jo 17:21) — a unidade pedida por Jesus para todos os discípulos é a mesma que declara ter com o Pai — portanto é unidade moral, não ontológica.
+**Cap. 17 — Oração sacerdotal.** "E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre Deus ("único Deus verdadeiro") e ele próprio ("a quem enviaste"), confirmando a posição espírita sobre a natureza do Cristo (OPE, §III). "Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti" (Jo 17:21) — a unidade pedida por Jesus para todos os discípulos é a mesma que declara ter com o Pai — portanto é unidade moral, não ontológica.
 
 ### Paixão e ressurreição (caps. 18–21)
 

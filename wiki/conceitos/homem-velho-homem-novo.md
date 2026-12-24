@@ -76,7 +76,7 @@ A reforma íntima é **pressuposto** da armadura. O homem velho não tem armadur
 
 Três usos típicos do conceito em estudos espíritas:
 
-1. **Auto-exame matinal.** Pergunta cotidiana: Que peça do homem velho ainda visto? Que peça do homem novo ainda não revesti? — adaptado de ESE cap. XVII, item 4. Eficácia depende de **especificidade** (não basta querer "ser melhor"; é preciso identificar pendor concreto e estabelecer postura concreta).
+1. **Auto-exame matinal.** Pergunta cotidiana: Que peça do homem velho ainda visto? Que peça do homem novo ainda não revesti? É sugestão desta wiki, no espírito do exame de consciência de LE, q. 919a. Eficácia depende de **especificidade** (não basta querer "ser melhor"; é preciso identificar pendor concreto e estabelecer postura concreta).
 2. **Roteiro de palestra.** Estudo conjugado de Rm 6, Ef 4 e Cl 3 dá material para palestra de reforma íntima com paralelo direto a ESE cap. XVII e LE q. 909, 919. Padrão socrático: *O que é o homem velho? O que é o homem novo? Como se faz a passagem?*
 3. **Apoio em casos de obsessão.** Em desobsessão, a reforma íntima do obsidiado é condição da libertação (LM 2ª parte cap. XXIII, item 252). A imagem paulina dá vocabulário acessível para quem ainda se assusta com termos técnicos — *trocar o homem velho pelo homem novo* comunica antes de *elevar a sintonia vibratória*.
 

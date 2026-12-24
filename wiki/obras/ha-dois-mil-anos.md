@@ -17,7 +17,7 @@ status: ativo
 - **Autor espiritual:** Emmanuel
 - **Médium:** [[wiki/personalidades/chico-xavier|Francisco Cândido Xavier]] (Chico Xavier)
 - **Recepção:** 24/10/1938 a 09/02/1939, em Pedro Leopoldo–MG
-- **Primeira edição:** 1940 (mensagens datadas de 1938–1939)
+- **Primeira edição:** 1939 (mensagens datadas de 1938–1939)
 - **Editora:** FEB
 - **Gênero:** romance histórico psicografado — confissão reencarnatória de Emmanuel
 - **Texto integral:** [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]]
@@ -154,5 +154,5 @@ A obra tem continuação narrativa direta em [[wiki/obras/50-anos-depois]] (Emma
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - Disponível em: <https://bibliadocaminho.com/ocaminho/TX/Ha/HaIntrod.html>

@@ -14,7 +14,7 @@ status: rascunho
 
 # Loucura e Obsessão
 
-> **Página provisória.** Ingestão completa do texto integral será feita em passe dedicado. Os dados abaixo são reconstituídos a partir do **estudo derivado** conduzido por [[wiki/personalidades/suely-caldas-schubert|Suely Caldas Schubert]] e seu Grupo de Estudos na web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]] — 12 sessões em vídeo cobrindo os caps. 16–21 (T7:E31–E42, ~2025).
+> **Página provisória.** Ingestão completa do texto integral será feita em passe dedicado. Os dados abaixo são reconstituídos a partir do **estudo derivado** do Grupo de Estudos [[wiki/personalidades/suely-caldas-schubert|Suely Caldas Schubert]] (criado por ela e já sem a sua presença física nesses episódios, em que é lembrada como mentora espiritual) na web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]] — 12 sessões em vídeo cobrindo os caps. 16–21 (T7:E31–E42, ~2026).
 
 ## Dados bibliográficos
 
@@ -44,7 +44,7 @@ Capítulos 1–15 fora do escopo do material baixado nesta primeira passada — 
 
 (A partir dos caps. 16–21. Entrarão em desenvolvimento sistemático na ingestão completa.)
 
-- **Processo desobsessivo em três planos articulados** — atendimento mediúnico (sessão doutrinária com presença de mentores como [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]]), terapia de amor (reconciliação afetiva entre vítima e algoz através da reconstituição da história espiritual) e educação consciente do espírito atendido (a luta redentora se faz consciente após o socorro).
+- **Atendimento desobsessivo** (cap. 16, resumo do ep. 31) — em sessão com [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]], o Espírito perseguidor, José Manuel, é levado a recuar no tempo e rever a história que o liga a Carlos, e reencontra ali a própria esposa. Em outro caso do capítulo, Lício e Nicomedes passam a travar de maneira consciente a sua "luta redentora".
 - **Persistência de tendências viciosas após o socorro** (cap. 16) — Manoel Philomeno faz Lício e Nicomedes constatarem melhora *parcial* no dia seguinte ao atendimento: a volúpia mórbida diminui, mas as inclinações persistem. A reencarnação não suprime hábitos viciados; oferece campo para sua reorientação.
 - **"A doutrinação, amigo Miranda, é uma terapia de amor"** (cap. 16, Emerenciana) — crítica explícita aos longos discursos mediúnicos exibicionistas, que "às vezes servem apenas para exibição de cultura e habilidade verbal, raramente para esclarecer e liberar os que se sentem lesados".
 - **Distinção liberdade × libertinagem** (cap. 16, reflexão de Miranda sobre a busca desenfreada do prazer, que Laudelino comenta e liga à frase de Madame Roland) — *"liberação em vez de educação, vivência do desequilíbrio em vez de reajustamento"* como crítica ao anarquismo existencial moderno; convergente com ESE cap. XVII.
@@ -53,7 +53,7 @@ Capítulos 1–15 fora do escopo do material baixado nesta primeira passada — 
 
 ## Estudo derivado — Grupo Suely Schubert
 
-12 sessões na web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]] (temporada 7, episódios 31–42, ~2025). Comentaristas recorrentes nas sessões disponíveis: Vânia (resumo do capítulo), Ângela e Laudelino (comentários doutrinários).
+12 sessões na web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]] (temporada 7, episódios 31–42, ~2026: o ep. 33 diz que Divaldo, desencarnado em maio de 2025, partira "há quase um ano"). Os comentaristas variam de sessão a sessão: Vânia resume capítulos em mais de um episódio; Ângela e Laudelino comentam o cap. 16.
 
 Material em [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-t7-e31-cap-16-libertacao-pelo-amor-parte-1]] até [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-t7-e42-cap-21-comentarios-preciosos-parte-2]].
 
@@ -70,8 +70,8 @@ Material em [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-
 
 - [[wiki/personalidades/manoel-philomeno-de-miranda]] — autor espiritual
 - [[wiki/personalidades/divaldo-franco]] — médium psicógrafo
-- [[wiki/personalidades/bezerra-de-menezes]] — comparece em sessão doutrinária (cap. 16)
-- [[wiki/personalidades/suely-caldas-schubert]] — coordenadora do grupo de estudos derivado
+- [[wiki/personalidades/bezerra-de-menezes]] — comparece em sessão doutrinária (cap. 16) e acompanha os casos dos caps. 19–20
+- [[wiki/personalidades/suely-caldas-schubert]] — criadora do grupo de estudos que leva o seu nome
 - [[wiki/personalidades/mansao-do-caminho]] — instituição produtora do estudo
 
 ## Divergências
@@ -83,4 +83,4 @@ Revisão completa após ingestão integral.
 ## Fontes
 
 - Miranda, Manoel Philomeno de / Franco, Divaldo Pereira (psicografia). *Loucura e Obsessão*. Salvador: LEAL — Livraria Espírita Alvorada. Ano e ISBN a confirmar.
-- Grupo de Estudos Suely Caldas Schubert. *Estudo da Obra — Loucura e Obsessão*, temporada 7, episódios 31–42. Web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], ~2025. 12 sessões disponíveis em [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-t7-e31-cap-16-libertacao-pelo-amor-parte-1]] até [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-t7-e42-cap-21-comentarios-preciosos-parte-2]].
+- Grupo de Estudos Suely Caldas Schubert. *Estudo da Obra — Loucura e Obsessão*, temporada 7, episódios 31–42. Web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], ~2026. 12 sessões disponíveis em [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-t7-e31-cap-16-libertacao-pelo-amor-parte-1]] até [[raw/palestras/mansao-do-caminho/estudo-da-obra-loucura-e-obsessao-t7-e42-cap-21-comentarios-preciosos-parte-2]].

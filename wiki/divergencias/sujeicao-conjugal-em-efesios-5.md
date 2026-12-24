@@ -41,9 +41,9 @@ A doutrina espírita afirma a **igualdade ontológica e jurídica dos sexos** (L
 > "**822.** Sendo iguais perante a lei de Deus, devem os homens ser iguais também perante as leis humanas?
 > — O primeiro princípio de justiça é este: não façais aos outros o que não quereríeis que vos fizessem."
 
-E o comentário de Kardec à q. 822:
+E, à pergunta complementar, se a legislação justa deve consagrar a igualdade dos direitos do homem e da mulher:
 
-> "Assim sendo, uma legislação, para ser perfeitamente justa, deve consagrar a igualdade dos direitos do homem e da mulher? [...] Todo privilégio a um ou a outro concedido é contrário à justiça. A emancipação da mulher acompanha o progresso da civilização. Sua escravização marcha de par com a barbaria." (LE, q. 822a)
+> "Dos direitos, sim; das funções, não. [...] A lei humana, para ser equitativa, deve consagrar a igualdade dos direitos do homem e da mulher. Todo privilégio a um ou a outro concedido é contrário à justiça. A emancipação da mulher acompanha o progresso da civilização. Sua escravização marcha de par com a barbaria." (LE, q. 822a)
 
 A diagnose mais ampla, em LE q. 818, articula a subordinação histórica como "predomínio injusto e cruel [...] resultado das instituições sociais e do abuso da força sobre a fraqueza. Entre homens moralmente pouco adiantados, a força faz o direito".
 

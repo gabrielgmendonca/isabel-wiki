@@ -72,10 +72,11 @@ Ver [[wiki/obras/evangelho-segundo-o-espiritismo]].
 
 A 2ª parte, cap. V de *O Céu e o Inferno* apresenta **nove relatos de Espíritos suicidas** evocados após a morte — a demonstração empírica mais extensa do Pentateuco sobre o tema. Os casos ilustram:
 
-- **Persistência do laço corpo-perispírito** — o suicida da Samaritaine sente-se ainda preso ao corpo, experimentando as sensações da morte violenta (C&I, 2ª parte, cap. V).
-- **Agravamento pela responsabilidade sobre outros** — uma mãe que se suicidou levando o filho consigo carrega culpa redobrada (C&I, 2ª parte, cap. V, "Uma mãe e seu filho").
-- **Incredulidade agravante** — um ateu que negava a vida futura encontra perturbação mais intensa por não compreender seu novo estado (C&I, 2ª parte, cap. V, "Um ateu").
-- **Nenhuma circunstância justifica** — miséria, tédio, paixão amorosa: em todos os casos o suicídio agrava a situação do Espírito.
+- **Persistência do laço corpo-perispírito** — o suicida da Samaritaine sente-se ainda preso ao corpo: asfixia no caixão e sente os vermes que o roem (C&I, 2ª parte, cap. V, "O suicida da Samaritaine").
+- **Separação em vez de reencontro** — uma mãe se enforca logo após a morte do filho, para segui-lo, e a pena é justamente não o encontrar no mundo espiritual (C&I, 2ª parte, cap. V, "Uma mãe e seu filho").
+- **A intenção atenua, mas não absolve** — o pai que se mata para livrar o filho do serviço militar terá a punição "menos longa", mas "a ação praticada não é menos má" (C&I, 2ª parte, cap. V, "O pai e o recruta", q. 3).
+- **Incredulidade desmentida** — um ateu que se matou por "tédio da vida sem esperança" sofre por ser "obrigado a crer em tudo que negava" (C&I, 2ª parte, cap. V, "Um ateu", q. 5 e 7).
+- **Nenhuma circunstância justifica** — miséria, tédio, paixão amorosa: em nenhum dos casos o suicídio alivia o Espírito.
 
 Todos os relatos confirmam o princípio do LE: o suicídio não liberta, aprisiona. Ver as entidades individuais em [[wiki/obras/ceu-e-inferno]].
 

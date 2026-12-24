@@ -37,9 +37,9 @@ Jung é citado nominalmente em pelo menos **duas obras espíritas de primeira li
 
 #### Joanna de Ângelis / Divaldo Franco — *[[wiki/obras/plenitude|Plenitude]]* (1991)
 
-**Cap. III — Origens do Sofrimento.** Cita carta de Jung em *Letters* (Princeton, 1973, vol. I, p. 236):
+**Epígrafe do cap. IV — Cessação do Sofrimento.** Cita carta de Jung em *Letters* (Princeton, 1973, vol. I, p. 236):
 
-> *"O homem tem de lutar com o problema do sofrimento. O oriental que livrar-se do sofrimento, expulsando-o; o ocidental procura suprimi-lo com remédios. Mas o sofrimento precisa ser superado, e o único meio de superá-lo é suportando-o. Aprendemos isso somente com Ele (o Cristo Crucificado)."* (Jung, citado em Plenitude III)
+> *"O homem tem de lutar com o problema do sofrimento. O oriental que livrar-se do sofrimento, expulsando-o; o ocidental procura suprimi-lo com remédios. Mas o sofrimento precisa ser superado, e o único meio de superá-lo é suportando-o. Aprendemos isso somente com Ele (o Cristo Crucificado)."* (Jung, citado em *Plenitude*, epígrafe do cap. IV)
 
 **Cap. XIV — Libertação do Sofrimento.** Joanna avalia: *"Carl Gustav Jung foi possivelmente quem melhor penetrou a realidade do sofrimento, propondo a sua elucidação e cura. Enquanto a preocupação geral se baseava nos resultados físicos, no bem-estar emocional, sob a angulação médica, ele recorreu a dois métodos para encontrar-lhe a gênese e a solução: os sonhos e a imaginação."* Reconhece-lhe os métodos terapêuticos — sonhos, imaginação ativa, individuação, marcha para o numinoso — como *"valiosos mecanismos terapêuticos"*. A obra fecha posicionando o Espiritismo como complemento que faltava: *"a promoção moral proposta pelo Espiritismo e a contribuição extraordinária que dá, pelo fato de ser a alma imortal [...] e da reencarnação — em cujos renascimentos o ser espiritual se depura — [...] constituem terapias irrecusáveis"*.
 
@@ -83,7 +83,7 @@ Em síntese: Jung é interlocutor valioso no diagnóstico e no método (inconsci
 Títulos de Jung úteis para o diálogo com o Espiritismo:
 
 - **Memórias, Sonhos, Reflexões** (1962, póstuma) — autobiografia espiritual; passagens sobre reencarnação, encontros com Filemon, hipóteses sobre a pós-vida.
-- **Letters** (Princeton, 1973, 2 vols.) — fonte da citação em *[[wiki/obras/plenitude|Plenitude]]* cap. III.
+- **Letters** (Princeton, 1973, 2 vols.) — fonte da citação em *[[wiki/obras/plenitude|Plenitude]]*, epígrafe do cap. IV.
 - **O Eu e o Inconsciente** (*Die Beziehungen zwischen dem Ich und dem Unbewussten*, 1928) — individuação e função transcendente.
 - **Tipos Psicológicos** (1921) — extroversão/introversão e quatro funções.
 - **Resposta a Jó** (*Antwort auf Hiob*, 1952) — leitura do Antigo Testamento à luz do numinoso.

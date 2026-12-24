@@ -60,7 +60,7 @@ Kardec vislumbra o efeito moral e social dessa compreensão:
 
 ### Ilustração narrativa — o ciclo Antero → [[wiki/personalidades/antero-de-oviedo|Robbie]] em [[wiki/obras/renuncia|Renúncia]]
 
-Em [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1944), o caso de [[wiki/personalidades/antero-de-oviedo|Antero de Oviedo]] é uma das ilustrações mais explícitas na literatura emanueliana da **correspondência reparadora ato↔órgão**. Antero, sobrinho-adotivo dos Vilamil, separa por fraude a prima Madalena do marido (cada um é levado a crer na morte do outro), dedica-se ao tráfico negreiro e suicida-se com veneno em Madrid. Após dois anos no umbral, em meio a remorsos cruéis, recebe a visita da mãe espiritual D. Margarida, que expõe a doutrina como **renovação do ensejo**, não absolvição mecânica:
+Em [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1943 ou 1944), o caso de [[wiki/personalidades/antero-de-oviedo|Antero de Oviedo]] é uma das ilustrações mais explícitas na literatura emanueliana da **correspondência reparadora ato↔órgão**. Antero, sobrinho-adotivo dos Vilamil, separa por fraude a prima Madalena do marido (cada um é levado a crer na morte do outro), dedica-se ao tráfico negreiro e suicida-se com veneno em Madrid. Após dois anos no umbral, em meio a remorsos cruéis, recebe a visita da mãe espiritual D. Margarida, que expõe a doutrina como **renovação do ensejo**, não absolvição mecânica:
 
 > *"Jesus perdoa, não com as fórmulas verbais, tão fáceis de enunciar, mas com a renovação do ensejo de purificação. […] Somente na Terra, meu filho, onde imprimiste tão negro cunho aos próprios erros, encontrarás meios de regenerar a saúde espiritual, pervertida no crime."* ([[wiki/obras/renuncia|Renúncia]], 1ª parte, cap. 6)
 
@@ -91,4 +91,4 @@ Para o estudo pessoal, o conceito convida à reflexão sobre as provas da vida p
 ## Fontes
 
 - Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII — "Código penal da vida futura", itens 16-17. Trad. Maria Leonor Loureiro. IPEAK.
-- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1944. 1ª parte, cap. 6 (ciclo Antero → [[wiki/personalidades/antero-de-oviedo|Robbie]] como ilustração narrativa da correspondência reparadora ato↔órgão e do reencontro reparador no mesmo lar). Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].
+- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1943 ou 1944. 1ª parte, cap. 6 (ciclo Antero → [[wiki/personalidades/antero-de-oviedo|Robbie]] como ilustração narrativa da correspondência reparadora ato↔órgão e do reencontro reparador no mesmo lar). Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].

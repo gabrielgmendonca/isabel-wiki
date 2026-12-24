@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Filho mais moço de [[wiki/personalidades/flaminio-severus|Flamínio Severus]] e de [[wiki/personalidades/calpurnia|Calpúrnia]], irmão de [[wiki/personalidades/agripa-severus|Agripa]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Oficial do exército romano, escultor e pintor nas horas de recolhimento, marido de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]]. Trata [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] como pai. Não confundir com o escritor histórico [[wiki/personalidades/plinio-o-moco|Plínio, o Moço]].
+Filho mais moço de [[wiki/personalidades/flaminio-severus|Flamínio Severus]] e de [[wiki/personalidades/calpurnia|Calpúrnia]], irmão de [[wiki/personalidades/agripa-severus|Agripa]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Oficial do exército romano, escultor e pintor nas horas de recolhimento, marido de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]]. Trata [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] como pai. Não confundir com o escritor histórico [[wiki/personalidades/plinio-o-moco|Plínio, o Moço]].
 
 ## Papel
 
@@ -40,6 +40,6 @@ O romance usa para Plínio a mesma expressão do ESE. Nas instruções do Espír
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, caps. I, II, IV, V, VII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, caps. I, II, IV, V, VII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. IX, item 6. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, item 17. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].

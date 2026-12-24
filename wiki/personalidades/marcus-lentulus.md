@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Filho caçula de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e de [[wiki/personalidades/livia|Lívia]], irmão de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Raptado ainda bebê em Cafarnaum por [[wiki/personalidades/andre-de-gioras|André de Gioras]], cresce como servo na Judeia sem saber quem é. Em 70, sob o nome de **Ítalo**, é o executor encarregado de cegar o próprio pai, e morre em seguida, apunhalado por um legionário.
+Filho caçula de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e de [[wiki/personalidades/livia|Lívia]], irmão de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Raptado ainda bebê em Cafarnaum por [[wiki/personalidades/andre-de-gioras|André de Gioras]], cresce como servo na Judeia sem saber quem é. Em 70, sob o nome de **Ítalo**, é o executor encarregado de cegar o próprio pai, e morre em seguida, apunhalado por um legionário.
 
 ## Papel
 
@@ -42,6 +42,6 @@ Em *50 anos depois*, Emmanuel registra que "Flávia e Márcus Lêntulus" estavam
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. V, VI e X; 2ª parte, caps. I, VIII e IX. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. V, VI e X; 2ª parte, caps. I, VIII e IX. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, item 13. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].

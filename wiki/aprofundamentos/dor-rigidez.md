@@ -152,13 +152,13 @@ Paulo descreve em primeira pessoa a luta interior que sobrevive mesmo após a co
 
 ### A rigidez cristalizada — Espíritos endurecidos em C&I e em André Luiz
 
-A 2ª parte de *O Céu e o Inferno* dedica o cap. VII inteiro aos **Espíritos endurecidos** — casos em que a paixão já não é dor evolutiva mas obstinação cristalizada (cf. [[wiki/obras/ceu-e-inferno]]). O capítulo apresenta cinco relatos (Lapommeray, Angèle, "Um Espírito aborrecido", Rainha de Oude, Xumène); três têm página própria nesta wiki e funcionam como demonstrações diretas do diagnóstico de Hammed:
+A 2ª parte de *O Céu e o Inferno* dedica o cap. VII inteiro aos **Espíritos endurecidos** — casos em que a paixão já não é dor evolutiva mas obstinação cristalizada (cf. [[wiki/obras/ceu-e-inferno]]). O capítulo apresenta cinco relatos (Lapommeray, Angèle, "Um Espírito aborrecido", Rainha de Oude, Xumène); todos têm página própria nesta wiki, e três funcionam como demonstrações diretas do diagnóstico de Hammed:
 
 - **[[wiki/personalidades/lapommeray]]** — assassino sem remorso, comunicação espontânea logo após a execução. A obstinação no mal prolonga indefinidamente o sofrimento até que "a sua vontade, por fim vencida, se curvar sob o aperto pungente do remorso" (Erasto, em C&I, 2ª parte, cap. VII).
 - **[[wiki/personalidades/rainha-de-oude]]** — orgulho régio cristalizado. Poder terreno nada vale no além — comprovação empírica de q. 762 (a rigidez institucional é ignorância, não virtude).
 - **[[wiki/personalidades/angele]]** — nulidade moral; vida inútil como falta grave. "Não basta abster-vos das faltas: é preciso praticar as virtudes que lhes são opostas" (Monod, em C&I, 2ª parte, cap. VII) — formulação que ecoa diretamente a tese de Hammed sobre **substituição** (não repressão) como saída da rigidez.
 
-Os outros dois casos do capítulo — "Um Espírito aborrecido" (tédio que paralisa a vontade por 180 anos) e Xumène (endurecido que aceita prece mas recusa o trabalho íntimo) — ainda não têm página própria, mas são igualmente pertinentes: o primeiro como retrato da **rigidez como apatia** (espelho doentio da preocupação do tema 7), o segundo como **rigidez recalcitrante** que só cede pela persistência da caridade (cf. observação final de Kardec ao capítulo: "não há tamanhos culpados que não se possa reconduzir pela persuasão e pelo exemplo").
+Os outros dois casos do capítulo — [[wiki/personalidades/espirito-aborrecido|"Um Espírito aborrecido"]] (tédio que paralisa a vontade por 180 anos) e [[wiki/personalidades/xumene|Xumène]] (endurecido que aceita prece mas recusa o trabalho íntimo) — são igualmente pertinentes: o primeiro como retrato da **rigidez como apatia** (espelho doentio da preocupação do tema 7), o segundo como **rigidez recalcitrante** que só cede pela persistência da caridade (cf. a instrução do guia do médium no caso de Xumène: "não há tamanhos culpados que não se possa reconduzir pela persuasão e pelo exemplo").
 
 A escala se gradua para os **Espíritos sofredores** do cap. IV — não tão endurecidos, mas presos a paixão dominante:
 

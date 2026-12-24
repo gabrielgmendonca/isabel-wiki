@@ -16,7 +16,7 @@ Agrupamento humano fundado na união conjugal e na descendência, organizado pel
 
 ### A família como direito natural
 
-A vida social está na natureza (LE, q. 766) — o homem não foi feito para o isolamento, e o isolamento prolongado é contrário à lei da natureza (LE, q. 767). A família é a primeira e mais íntima dessas associações, e os laços de família são lei da natureza (LE, q. 774) e prolongada pela educação dos filhos como dever moral indeclinável (LE, q. 582-583).
+A vida social está na natureza (LE, q. 766) — o homem não foi feito para o isolamento, e o insulamento absoluto é contrário à lei da natureza (LE, q. 767). A família é a primeira e mais íntima dessas associações, e os laços de família são lei da natureza (LE, q. 774) e prolongada pela educação dos filhos como dever moral indeclinável (LE, q. 582-583).
 
 A monogamia é a forma conforme à lei da natureza: a igualdade numérica dos sexos é indício da proporção em que devem unir-se (LE, q. 700), e a poligamia "é lei humana cuja abolição marca um progresso social" (LE, q. 701).
 
@@ -35,7 +35,7 @@ A consequência prática é dupla: o respeito ao pai e à mãe é dever permanen
 
 A reencarnação em determinada família **não é casual**. Os Espíritos se reúnem porque se conhecem de existências anteriores, porque têm afinidades a desenvolver ou contas a ajustar — princípio articulado em LE q. 203-205 (parentesco e laços de família) e LE q. 258 (escolha das provas antes da encarnação).
 
-Da perspectiva moral, a família é tipicamente **espaço de prova ou de expiação** (LE q. 132) para os Espíritos que nela se encontram: as virtudes domésticas (paciência, indulgência, abnegação) são treinadas no convívio com aqueles a quem não escolhemos, e que muitas vezes representam justamente os adversários ou credores de vidas pretéritas (cf. LM cap. XXIII sobre as obsessões familiares).
+Da perspectiva moral, a família é tipicamente **espaço de prova ou de expiação** (LE q. 132) para os Espíritos que nela se encontram: as virtudes domésticas (paciência, indulgência, abnegação) são treinadas no convívio com aqueles a quem não escolhemos, e que muitas vezes representam justamente os adversários ou credores de vidas pretéritas (cf. ESE, cap. XIV, item 8: Espíritos afastados "por antipatias igualmente anteriores", cujo antagonismo "lhes serve de provação").
 
 ## Desdobramentos
 
@@ -80,6 +80,6 @@ Nenhuma divergência estrutural entre autores nível 2/3 e Kardec sobre família
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*, Parte 3, cap. III (Lei de Reprodução, q. 686-701); cap. VII (Lei de Sociedade, q. 766-775); q. 132 (objetivo da encarnação); q. 198-205 (laços de família após a morte); q. 258-273 (escolha das provas); q. 582-583 (educação dos filhos como missão). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
+- Kardec, Allan. *O Livro dos Espíritos*, Parte 3, cap. IV (Lei de Reprodução, q. 686-701); cap. VII (Lei de Sociedade, q. 766-775); q. 132 (objetivo da encarnação); q. 198-205 (laços de família após a morte); q. 258-273 (escolha das provas); q. 582-583 (educação dos filhos como missão). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XIV ("Honrai a vosso pai e a vossa mãe"; "A parentela corporal e a parentela espiritual"). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XXIII (Da obsessão — incluindo obsessões em ambiente familiar). Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-mediuns]].

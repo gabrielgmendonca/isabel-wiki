@@ -11,11 +11,11 @@ status: ativo
 ## Identificação
 
 - **Nome:** Louis Desnoyers
-- **Nascimento:** 1802, Replonges, Ain, França
+- **Nascimento:** 1802, Replonges, Ain, França (algumas fontes dão 1805)
 - **Desencarnação:** 1868, Paris, França (aos ~66 anos)
-- **Profissão:** Jornalista, romancista, dramaturgo. Co-fundador do jornal *Le Siècle* (1836); um dos fundadores da Sociedade dos Homens de Letras (1838).
+- **Profissão:** Jornalista, romancista, dramaturgo. Redator de longa data do jornal *Le Siècle*, de que algumas fontes o dão como fundador (1836); um dos fundadores da Sociedade dos Homens de Letras (1838).
 
-Jornalista francês de prestígio em meados do século XIX. Co-fundador de **Le Siècle** (1836-1932), órgão liberal que se tornou um dos maiores jornais de Paris no Segundo Império. Autor da coletânea *Les Aventures de Jean-Paul Choppart* (1834) — clássico da literatura juvenil francesa que circulou abundantemente no séc. XIX. **Espírito incrédulo** em vida, posicionado dentro do meio jornalístico que caçoava do Espiritismo — sua comunicação pós-morte é peça-modelo de **conversão tardia**.
+Jornalista francês de prestígio em meados do século XIX. Ligado até a morte a **Le Siècle** (1836-1932), órgão liberal que se tornou um dos maiores jornais de Paris no Segundo Império. Autor da coletânea *Les Aventures de Jean-Paul Choppart* (1834) — clássico da literatura juvenil francesa que circulou abundantemente no séc. XIX. **Espírito incrédulo** em vida, posicionado dentro do meio jornalístico que caçoava do Espiritismo — sua comunicação pós-morte é peça-modelo de **conversão tardia**.
 
 Desencarnação em **1868** — no ano da publicação de *A Gênese*. Dá duas comunicações em fevereiro-março de 1869 pela Sociedade Espírita de Paris (médium **Pierre-Gaëtan Leymarie**) que constituem **caso doutrinário paradigmático de estado confusional pós-morte** — registradas em [[wiki/obras/revista-espirita-1869|RE abr/1869]] sob o título "**O despertar do Sr. Louis**".
 
@@ -67,7 +67,7 @@ A peça de RE abr/1869 saiu no fascículo que Kardec deixou pronto ao morrer (31
 - *Les Aventures de Jean-Paul Choppart* (1834) — clássico da literatura juvenil francesa.
 - *Les béotiens de Paris* (1840).
 - *Aventures de Robert-Robert et de son fidèle compagnon Toussaint Lavenette* (1839-1842).
-- Co-fundação do jornal **Le Siècle** (1836) — órgão liberal de grande tiragem no Segundo Império.
+- Colaboração duradoura no jornal **Le Siècle** (fundado em 1836) — órgão liberal de grande tiragem no Segundo Império.
 - Co-fundação da **Sociedade dos Homens de Letras** (1838) — junto com Honoré de Balzac, Alexandre Dumas, Victor Hugo.
 
 ## Páginas relacionadas

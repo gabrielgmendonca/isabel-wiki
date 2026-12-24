@@ -62,22 +62,24 @@ A doutrina espírita da Lei de Igualdade (LE q. 803–824) afirma inequívoca e 
 > "**822.** Sendo iguais perante a lei de Deus, devem os homens ser iguais também perante as leis humanas?
 > — O primeiro princípio de justiça é este: não façais aos outros o que não quereríeis que vos fizessem."
 
-Com comentário direto de Kardec:
+E, à pergunta se uma legislação perfeitamente justa deve consagrar a igualdade dos direitos do homem e da mulher, os Espíritos respondem:
 
-> "Assim sendo, uma legislação, para ser perfeitamente justa, deve consagrar **a igualdade dos direitos do homem e da mulher**." (LE q. 822, a)
+> "Dos direitos, sim; das funções, não. Preciso é que cada um esteja no lugar que lhe compete. Ocupe-se do exterior o homem e do interior a mulher, cada um de acordo com a sua aptidão. **A lei humana, para ser equitativa, deve consagrar a igualdade dos direitos do homem e da mulher.** Todo privilégio a um ou a outro concedido é contrário à justiça. A emancipação da mulher acompanha o progresso da civilização. Sua escravização marcha de par com a barbaria." (LE q. 822, a)
+
+A igualdade afirmada é, portanto, de **direitos**; a mesma resposta mantém a distinção de funções.
 
 A doutrina de Kardec, portanto:
 
 1. **Afirma a igualdade ontológica** — ambos criados com inteligência do bem/mal e faculdade de progredir.
 2. **Denuncia a subordinação histórica** como "predomínio injusto e cruel" — o "abuso da força sobre a fraqueza".
-3. **Reconhece diferenças funcionais** (força física, sensibilidade, função materna) sem hierarquizá-las como superioridade/inferioridade.
-4. **Exige igualdade jurídica** — devem "ser iguais também perante as leis humanas".
+3. **Mantém diferenças funcionais** (força física, sensibilidade, função materna; "Ocupe-se do exterior o homem e do interior a mulher", q. 822, a) sem hierarquizá-las como superioridade/inferioridade.
+4. **Exige igualdade jurídica** — "Todo privilégio a um ou a outro concedido é contrário à justiça" (LE q. 822, a).
 
-Não há, em Kardec, sombra de texto que prescreva silêncio, véu ou subordinação ritual às mulheres. Ao contrário: o Espírito Erasto comunicou-se também por médium mulher (Sra. Costel, RE jul/1862), e na *Viagem Espírita em 1862* Kardec escreve que "excluir as mulheres seria injuriar sua capacidade de julgamento".
+Não há, em Kardec, sombra de texto que prescreva silêncio, véu ou subordinação ritual às mulheres. Ao contrário: a *Revista Espírita* publica regularmente comunicações recebidas por médiuns mulheres na Sociedade de Paris, como a Sra. Costel (RE, jun/1861, "Ocupações dos espíritos"; dez/1863), e na *Viagem Espírita em 1862* Kardec escreve que "excluir as mulheres seria injuriar sua capacidade de julgamento".
 
 Há mais: em **Atos 2:17**, citando Joel no Pentecostes, Pedro anuncia:
 
-> "Derramarei do meu Espírito sobre toda a carne; **e os vossos filhos e as vossas filhas profetizarão**."
+> "[...] do meu Espírito derramarei sobre toda a carne; **E os vossos filhos e as vossas filhas profetizarão** [...]" (At 2:17, ACF)
 
 A profecia feminina — falar em público sob inspiração espiritual — é explicitamente incluída no programa pentecostal. Paulo mesmo, em 1 Co 11:5, **reconhece que mulheres profetizam** ("toda a mulher que ora ou profetiza com a cabeça descoberta") — tornando o silêncio absoluto de 1 Co 14:34 internamente incoerente com o próprio capítulo 11.
 

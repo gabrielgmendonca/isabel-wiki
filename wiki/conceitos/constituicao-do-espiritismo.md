@@ -109,7 +109,7 @@ A versão de [[wiki/obras/obras-postumas|*Obras Póstumas*]], redigida nos últi
 
 ### Não realização em vida
 
-Kardec morre em 31/03/1869, **quatro meses após** a publicação da Constituição Transitória. O Comitê Central de 12 membros não foi instituído por ele em vida. O movimento espírita pós-1869 desenvolveu-se sem essa estrutura institucional formal — a SPEE seguiu com outra diretoria; a viúva, **Amélie-Gabrielle Boudet**, cuidou da obra editorial; a *Revue Spirite* foi continuada por colaboradores; nenhuma autoridade central comparable foi estabelecida.
+Kardec morre em 31/03/1869, **quatro meses após** a publicação da Constituição Transitória. O Comitê Central de 12 membros não foi instituído por ele em vida. O movimento espírita pós-1869 desenvolveu-se sem essa estrutura institucional formal — a SPEE seguiu com outra diretoria; a viúva, **Amélie-Gabrielle Boudet**, cuidou da obra editorial; a *Revue Spirite* foi continuada por colaboradores; nenhuma autoridade central comparável foi estabelecida.
 
 A ausência de um Comitê Central executivo é, em retrospecto, um dos fatores que permitiu a **multiplicidade de tradições espíritas** que se desenvolveram no século XX (FEB, USE, UEM, CEI, etc.) sem que houvesse uma instância internacional de arbitragem doutrinária. O que Kardec previu como problema (cismas) tornou-se, em parte, a forma efetiva de propagação.
 

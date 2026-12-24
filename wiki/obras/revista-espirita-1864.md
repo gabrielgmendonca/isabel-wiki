@@ -92,7 +92,7 @@ Passagens-chave:
 - *"A união da alma, do perispírito e do corpo material constitui o homem. A alma e o perispírito, separados do corpo, constituem o ser chamado Espírito."* (item 5) — fórmula canônica da tríplice constituição.
 - *"As manifestações espíritas, sejam de que natureza forem, nada têm de sobrenatural ou maravilhoso. São fenômenos que se produzem em virtude da lei que rege as relações entre o mundo visível e o invisível, lei tão natural quanto as da eletricidade, da gravitação, etc."* (item 15)
 - *"O Espiritismo é a ciência que nos dá a conhecer essa lei, como a mecânica nos dá a conhecer as do movimento e a óptica as da luz."* (item 15)
-- *"As reuniões desse gênero [futíleis e levianas] sempre fazem mais mal do que bem, porque afastam da doutrina mais gente do que atraem."* (item 21)
+- *"As reuniões desse gênero [fúteis e levianas] sempre fazem mais mal do que bem, porque afastam da doutrina mais gente do que atraem."* (item 21)
 
 ### 4. Polêmica com Renan — Vida de Jesus (mai + jun/1864)
 

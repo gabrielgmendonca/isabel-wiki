@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Personagem central de [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1940). Filha de Helvídio Lucius e Alba Lucínia, neta do venerando Cneio Lucius e do censor Fábio Cornélio, irmã mais nova de Helvídia. Cristã desde a primeira juventude. Emmanuel a apresenta como **"sublime coração feminino que se divinizou no sacrifício e na abnegação"** e a identifica explicitamente, na "Carta ao leitor" da obra, com tradição preservada nos arquivos da Igreja Romana — leitura natural: a virgem-monge **Santa Marina** (de Antioquia/Bitínia), com datas e nomes deslocados pelo "dedo viciado dos humanos narradores".
+Personagem central de [[wiki/obras/50-anos-depois]] (Emmanuel / Chico Xavier, 1940). Filha de Helvídio Lucius e Alba Lucínia, neta do venerando Cneio Lucius e do censor Fábio Cornélio, irmã mais nova de Helvídia. Cristã desde a primeira juventude. Emmanuel a apresenta como **"sublime coração feminino que se divinizou no sacrifício e na abnegação"** e a identifica explicitamente, na "Carta ao leitor" da obra, com tradição preservada nos arquivos da Igreja Romana — sem dizer o nome da santa; por inferência desta wiki, a virgem-monge **Santa Marina**, com datas e nomes deslocados pelo "dedo viciado dos humanos narradores".
 
 ## Papel
 

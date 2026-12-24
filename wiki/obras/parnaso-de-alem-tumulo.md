@@ -57,7 +57,7 @@ O texto é **anterior a *[[wiki/obras/boa-nova|Boa Nova]]*** (1941) e funciona c
 
 Tema recorrente, independente da escola literária, embora não universal: cerca de metade dos 55 capítulos nomeia Jesus como referência redentora; outros falam só de Deus, e alguns tratam da dor, da morte e da sobrevivência sem nomear nenhum dos dois. Abel Gomes (cap. 1) fixa o eixo: *"Mas vós tendes Jesus em cada dia. / Trabalhemos na dor ou na alegria, / Na conquista de luz da Vida Eterna."* Alberto de Oliveira (cap. 3): *"E no escuro bulcão só Jesus persevera, / Como a luz imortal do amor que nunca morre."* Valado Rosas (cap. 55), fechando a obra: *"Feliz quem pode na dor terrestre / Seguir o Mestre com sua cruz."*
 
-A monotonia temática (apontada por críticos parnasianos como objeção à autenticidade) é resposta ela própria à doutrina: a vida no Além converge naturalmente para Jesus como [[wiki/personalidades/jesus|Diretor angélico do orbe]] (cf. [[wiki/obras/o-consolador]], q. 283), não há contradição em que vozes diversas falem do mesmo centro.
+A recorrência do tema pode ser lida à luz da própria doutrina (leitura desta wiki): a vida no Além converge naturalmente para Jesus como [[wiki/personalidades/jesus|Diretor angélico do orbe]] (cf. [[wiki/obras/o-consolador]], q. 283), não há contradição em que vozes diversas falem do mesmo centro.
 
 ### Reencarnação como redenção pedagógica — o caso "Um Desconhecido" (cap. 54)
 
@@ -71,7 +71,7 @@ Peça didática: reencarnação como **inversão de papéis para reaprendizagem 
 
 - **Sobrevivência consciente da personalidade** (Albérico Lobo, cap. 2: *"Viajor vacilante e extenuado / Depois de atravessar a sombra imensa, / Encontrei o país abençoado / Onde vive a celeste recompensa"*).
 - **Dor como pedagogia** (Alfredo Nora, cap. 4: *"É natural que padeça / A minha pobre cabeça / Perante a Luz, face a face"*; Valado Rosas, cap. 55: *"Graça divina de haver sofrido, / De ser vencido no mundo vão"*).
-- **Prece e perseverança** (Souza Caldas, cap. 53; Augusto dos Anjos pós-conversão, cap. 15).
+- **Prece e arrependimento** (Souza Caldas, cap. 53).
 - **Lar e afetos como vínculos persistentes** (recorrente em quase todos os autores que deixaram família encarnada).
 - **Convocação à ação e auxílio aos vivos** (eixo "De pé, os mortos!" replicado em vários poetas).
 

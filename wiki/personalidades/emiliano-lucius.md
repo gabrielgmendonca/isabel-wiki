@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Oficial romano, marido de [[wiki/personalidades/aurelia|Aurélia]] e genro de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Suicida-se em Roma sob Nero, depois de descobrir a traição da esposa.
+Oficial romano, marido de [[wiki/personalidades/aurelia|Aurélia]] e genro de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Suicida-se em Roma sob Nero, depois de descobrir a traição da esposa.
 
 ## Papel
 
@@ -34,5 +34,5 @@ Emiliano recusa o duelo, mas não resiste ao desespero. Os Espíritos são claro
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, caps. II, IV e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, caps. II, IV e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 944 e 957. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

@@ -52,7 +52,7 @@ Quadro das atitudes possíveis diante da prova, apoiado na etimologia latina. A 
 | **Aceitação** | *capere* (receber) | Não fechar a porta ao que a vida apresenta |
 | **Resignação** | *resignare* (assinar de novo) | Adesão ativa à realidade, com fé na justiça divina |
 | **Resiliência** | *resilire* (saltar de volta) | Voltar transformado, não ao estado original |
-| **Acomodação** | *acomodare* (conformar-se) | **Ponto de atenção** — sentar e parar de questionar |
+| **Acomodação** | *accommodare* (conformar-se) | **Ponto de atenção** — sentar e parar de questionar |
 
 A sequência operativa é: **aceitar → resignar → ser resiliente**. Acomodação é desvio.
 
@@ -108,7 +108,7 @@ O antídoto proposto em toda a série não é autoindulgência, mas **autoeduca�
 
 > "O antídoto para a culpa é o perdão. [...] Desde que a paz e a culpa não podem conviver juntas, porque uma elimina a presença da outra." (*Conflitos Existenciais*, cap. 6)
 
-Convergente com [[wiki/conceitos/autodesamor]] como categoria-mãe (sistematizada em *Encontro com a Paz e a Saúde* cap. 3 — autocondenação, autopiedade, autoconsciência como antídoto). A reparação mais eficiente é ajudar quem se prejudicou; quando isso não é possível, **atuar no tema sensível de forma construtiva** (se há questão com maternidade, cuidar de crianças; se há questão com injustiça, trabalhar por justiça).
+Convergente com [[wiki/conceitos/autodesamor]] como categoria-mãe (sistematizada em *Encontro com a Paz e a Saúde* cap. 3 — autocondenação, autopiedade, autoconsciência como antídoto). A reparação mais eficiente é ajudar quem se prejudicou; quando isso não é possível, **atuar no tema sensível de forma construtiva** (se há questão com maternidade, exercitá-la cuidando de outras pessoas ou seres, exemplo de Beira em T10:E09; se há questão com injustiça, trabalhar por justiça).
 
 ### 7. Quando o sofrimento não transforma — "cabeça dura"
 
@@ -118,17 +118,17 @@ A expressão "cabeça dura" é de Cristiane Beira (T10:E14), não de Joanna. O e
 
 > "... basto-me a mim mesmo e saberei lutar contra esta odiosa luz." (C&I, 2ª parte, cap. VII)
 
-E o caso de Ângele, que viveu vida de tédio e omissão e ao ser questionada sobre o que fez de errado responde "nada" — Kardec usa o caso para fixar que **não fazer nada quando se poderia fazer o bem é escolha pelo mal**.
+E o caso de Angèle, que viveu vida de tédio e omissão e, perguntada sobre o que fizera na última existência, responde "Nada" — o guia do médium conclui que essa vida "foi inútil para o bem e por isso mesmo culpada, pois **o mal nasce do bem negligenciado**" (C&I, 2ª parte, cap. VII).
 
 **Léon Denis — "A ação misteriosa da dor em nós"** (*[[wiki/obras/o-problema-do-ser-e-do-destino|O Problema do Ser, do Destino e da Dor]]*, cap. 26). A mão que dirige o cinzel é a de um artista incomparável, que *"não se cansa de agir, até que as arestas de nosso caráter tenham sido aparadas, polidas, suavizadas"*. Para uns, derruba a arrogância; para outros, dissolve a moleza ou a dureza. E *"voltará a atuar, enquanto for necessário"* — não como punição, mas como chamado reiterado para a lição.
 
 **Cristiane Beira — "cabeça dura" como mente impermeável.** É cristalizar-se no próprio ponto de vista sem abertura para ampliar a própria verdade. O crescimento exige absorver outros pontos de vista, misturá-los com o que já se sabe, enxergar progressivamente o que antes não se via. Distinção rigorosa com **firmeza de caráter**: não abrir mão de um princípio moral conquistado (honestidade, paciência, amor) não é enrijecimento — é fidelidade. *"Virtudes são inegociáveis"* (Beira, T10:E14). A cabeça dura é a recusa de crescer por comodidade.
 
-A advertência sintética — atribuída por Cristiane Beira a Jung — fecha o eixo: *aquilo que você evita ver vai aparecer na sua vida em algum momento, e você vai chamar de destino.* O "destino", nessa leitura, é frequentemente o acúmulo de evitações.
+A advertência sintética — que Cristiane Beira atribui a Jung, "nas minhas palavras" (T10:E06) — fecha o eixo: *aquilo que você evita ver vai aparecer na sua vida em algum momento, e você vai chamar de destino.* O "destino", nessa leitura, é frequentemente o acúmulo de evitações.
 
 ### 8. Aprofundamento contemporâneo: virtude irradiante e poética da dor
 
-Duas conferências da Mansão do Caminho (~2025) estendem o eixo da pedagogia do sofrimento em direções complementares à articulação joanniana, mantendo a ancoragem em Léon Denis cap. 26.
+Duas conferências publicadas pela Mansão do Caminho (mar/2026) estendem o eixo da pedagogia do sofrimento em direções complementares à articulação joanniana, mantendo a ancoragem em Léon Denis cap. 26.
 
 **Artur Valadares — *A dor e as potências da alma*.** Articula a tese da **virtude como "potência irradiante", não como retórica**, a partir do episódio dos filhos de Seva (At 19) — os exorcistas que tentam expulsar espíritos imundos *"por Jesus a quem Paulo prega"* e são vencidos pela resposta: *"Conheço a Jesus, e bem sei quem é Paulo; mas vós quem sois?"* (At 19:13–15). Valadares chama isso de **"carteirada espiritual que não existe"**: nenhuma autoridade emprestada substitui a potência que brota da vivência real. A formulação dialoga com [[wiki/personalidades/andre-luiz|André Luiz]] (*"a virtude não é uma voz que fala e, sim, um poder que irradia"* — *Agenda Cristã*) e com Paulo (1 Co 4:20 — *"o reino de Deus não consiste em palavras, mas em poder"*). A ancoragem doutrinária é **LE q. 893**:
 
@@ -215,5 +215,5 @@ A doutrina é coerente com Kardec em substância (LE q. 614, q. 919; ESE caps. V
 - Kardec, Allan. *O Céu e o Inferno*, 2ª parte, cap. VII (Espíritos endurecidos). Trad. Maria Leonor Loureiro. IPEAK.
 - Denis, Léon. *O Problema do Ser, do Destino e da Dor*, cap. 26. Trad. Homero Dias de Carvalho. CELD, 2011.
 - Beira, Cristiane (apresentadora). *A Cultura do Sofrimento Evitado*, web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], temporada 10, episódios 5–15, ~2025. 11 sessões disponíveis em [[raw/palestras/mansao-do-caminho/a-cultura-do-sofrimento-evitado-t10-e05-perguntas-e-respostas]] até [[raw/palestras/mansao-do-caminho/a-cultura-do-sofrimento-evitado-t10-e15-perguntas-e-respostas]].
-- Valadares, Artur. *A dor e as potências da alma*. Palestra oral, web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], ~2025. Transcrição: [[raw/palestras/mansao-do-caminho/artur-valadares-a-dor-e-as-potencias-da-alma]].
+- Valadares, Artur. *A dor e as potências da alma*. Palestra oral, 28ª Conferência Estadual Espírita do Paraná, mar/2026 (evento inferido das referências cruzadas entre as palestras), publicada pela web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]]. Transcrição: [[raw/palestras/mansao-do-caminho/artur-valadares-a-dor-e-as-potencias-da-alma]].
 - Della Pola, Sandra. *A dor e os caminhos para a regeneração*. Conferência na 28ª Conferência Estadual Espírita do Paraná, Curitiba-PR, mar/2026 (em homenagem aos 180 anos de Léon Denis). Transcrição: [[raw/palestras/mansao-do-caminho/sandra-della-pola-a-dor-e-os-caminhos-para-a-regeneracao]].

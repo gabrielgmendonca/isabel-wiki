@@ -110,7 +110,7 @@ O valor está na hierarquia de nível 3 (consagrados): leitura **complementar e 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, cap. VI ("Alvoradas do Reino do Senhor"). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, cap. VI ("Alvoradas do Reino do Senhor"). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. VI, itens 1, 3 e 4 (O Cristo Consolador / advento do Espírito de Verdade); cap. III, item 1 (muitas moradas). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 934-936 (dor pelos entes queridos, comunicação e reunião); q. 298-299 (recusa das almas criadas aos pares). Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - *Novo Testamento*. S. João, 14:1-3, 15-17, 26; S. Mateus, 11:28-30.

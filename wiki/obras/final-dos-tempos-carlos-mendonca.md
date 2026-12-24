@@ -46,7 +46,7 @@ O ponto de partida é a classificação dos mundos em cinco categorias (ESE cap.
 
 ### O Sermão Profético — texto subutilizado
 
-O palestrante destaca que o Sermão Profético (também chamado **Sermão do Monte das Oliveiras**, presente em Mt 24, Mc 13 e Lc 21) é "pouco estudado e pouco conhecido" mesmo dentro do movimento espírita. Kardec dedicou sua obra principalmente aos princípios morais das escrituras, deixando as profecias em segundo plano. O Espiritismo, no entanto, oferece "muitas chaves para compreendermos inúmeros pontos até hoje mal interpretados" desse material — passagens que parecem alegóricas ou confusas e que por isso são desconsideradas.
+O palestrante destaca que o Sermão Profético (também chamado **Sermão do Monte das Oliveiras**, presente em Mt 24, Mc 13 e Lc 21) é "pouco estudado e pouco conhecido", e que a Bíblia às vezes é desconsiderada no próprio movimento espírita. Kardec dedicou sua obra principalmente aos princípios morais das escrituras, deixando as profecias em segundo plano. O Espiritismo, no entanto, oferece "muitas chaves para compreendermos inúmeros pontos até hoje mal interpretados" desse material — passagens que parecem alegóricas ou confusas e que por isso são desconsideradas.
 
 ### "Juízo Final" como alegoria — não cataclismo
 
@@ -60,7 +60,7 @@ A diferença mais nítida entre a expectativa espírita e a leitura literal das 
 
 Kardec aborda o tema em profundidade nos capítulos 17 e 18 de [[wiki/obras/genese|*A Gênese*]]. O capítulo 18 trata especificamente dos **sinais dos tempos** — os grandes acontecimentos que sucederão para a regeneração da humanidade. A resposta dos Espíritos a Kardec é categórica: a Terra **não** será transformada por nenhum cataclismo que aniquile subitamente uma geração inteira; a geração atual desaparecerá gradativamente, como todas as outras, sucedida por novas gerações sem que a ordem natural das coisas seja alterada.
 
-A pandemia é citada como ilustração contemporânea desse padrão: dominou o mundo sem aniquilar subitamente uma geração — exatamente o tipo de transformação gradual descrita por Kardec.
+A pandemia é mencionada nesse passo, mas a transcrição está truncada e não deixa claro o argumento.
 
 ### Estamos no momento final de um longo período
 

@@ -48,7 +48,7 @@ A obra contém duas páginas iniciais (a mensagem de André Luiz e o prefácio d
 
 ### Personagens
 
-- **André Luiz** — narrador. Médico, com quinze anos de clínica, desencarnado por oclusão intestinal causada por sífilis e excessos; classificado pelos benfeitores como **suicida inconsciente**. Identidade terrena nunca revelada por Chico Xavier.
+- **André Luiz** — narrador. Médico, com quinze anos de clínica, desencarnado por oclusão intestinal causada por sífilis e excessos; classificado pelos benfeitores como **suicida inconsciente**. A obra não revela sua identidade terrena.
 - **Clarêncio** — Ministro do Auxílio. Acolhe André no Umbral por intercessão da mãe e de ex-pacientes beneficiados; orientador do percurso completo na colônia.
 - **Lísias** — visitador dos serviços de saúde do Auxílio; instrutor de André nos primeiros meses; depois anfitrião quando a hospitalização termina.
 - **Henrique de Luna** — médico-chefe do parque hospitalar; diagnostica em André as marcas perispirituais da própria conduta terrena.

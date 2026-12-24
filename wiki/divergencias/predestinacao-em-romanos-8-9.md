@@ -69,7 +69,7 @@ A cadeia paulina *predestinou → chamou → justificou → glorificou* pode ser
 >
 > "Não; todos se tornarão perfeitos." (LE, q. 116)
 
-Kardec ensina a **progressividade universal**: todos os Espíritos progridem, nenhum é irredimivelmente perdido. o progresso é "uma condição da natureza humana" (LE, q. 781); todos chegarão à perfeição, mais ou menos demoradamente (LE q. 115–117). A doutrina das penas eternas é incompatível com a justiça infinita de Deus ([[wiki/conceitos/penas-eternas]]; C&I 1ª parte cap. VII).
+Kardec ensina a **progressividade universal**: todos os Espíritos progridem, nenhum é irremediavelmente perdido. O progresso é "uma condição da natureza humana" (LE, q. 781); todos chegarão à perfeição, mais ou menos demoradamente (LE q. 115–117). A doutrina das penas eternas é incompatível com a justiça infinita de Deus ([[wiki/conceitos/penas-eternas]]; C&I 1ª parte cap. VI).
 
 Se todos são salvos ao fim, a "eleição" paulina — lida à letra como exclusão dos não-eleitos — perde sentido. Só faz sentido se lida como **chamamento a um tempo determinado** (Israel chamado primeiro, os gentios enxertados depois — Rm 11), não como decreto absoluto e definitivo.
 
@@ -159,4 +159,4 @@ Kardec prevalece: livre-arbítrio como fundamento da responsabilidade moral (LE 
 - *Bíblia Sagrada* (ACF). Epístola aos Romanos, 8:28–30; 9:1–33; 11:1–36; Epístola aos Efésios, 1:3–14.
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 115, 121, 258–262, 780, 843–872 (esp. q. 843, 851, 861), 1006–1009. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V — "Bem-aventurados os aflitos", itens 4–9 (causas atuais e anteriores das aflições). Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII (penas eternas — refutação). Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VI (doutrina das penas eternas — refutação). Trad. Maria Leonor Loureiro. IPEAK.

@@ -58,7 +58,7 @@ No caminho, em visão, o avô lhe revela que o enjeitado é **Ciro**, que cumpri
 
 Três anos depois, Brunehilda, filha do estalajadeiro Menênio Túlio, grávida de um soldado romano, atribui a paternidade ao [[wiki/personalidades/celia|Irmão Marinho]]. Célia não se defende: aceita "com resignação as penas" e pede apenas para morar no casebre junto ao horto, onde cria o pequeno — que também morrerá, alguns anos depois —, atende os doentes, explica o Evangelho e ensina crianças. Com hemoptises, desencarna cercada pelos alunos, que lhe cantam o "Hino do Entardecer". Ao prestar-lhe as últimas homenagens, os monges descobrem que era mulher e virgem; Brunehilda perde a razão diante do cadáver, e Epiphanio se prosterna em arrependimento com os demais (2ª parte, caps. 4, 6 e 7).
 
-A leitura é hagiográfica — Emmanuel propõe a Célia como **a personagem histórica preservada na tradição da Santa Marina, virgem-monge** dos arquivos da Igreja Romana, com datas e nomes deslocados (o dedo viciado dos humanos narradores). A wiki registra o paralelo sem assumi-lo doutrinariamente.
+A leitura é hagiográfica — Emmanuel afirma, na carta de abertura, que a Igreja Romana guarda as tradições de Célia em seus arquivos, com datas e nomes confusos "pelo dedo viciado dos humanos narradores". Ele não diz o nome da santa. A aproximação com **Santa Marina, a virgem-monge**, é inferência desta wiki, a partir do nome "Irmão Marinho" e do enredo.
 
 ### Helvídio Lucius — a queda da casa e a conversão tardia
 
@@ -88,7 +88,7 @@ A cena também inclui dois episódios menores doutrinariamente significativos:
 - **Sacrifício em chave evangélica** — Célia oferece-se em lugar de outrem tanto pelo nome da mãe (expulsa do lar) quanto pela honra de Brunehilda (acolhendo a calúnia de paternidade). Não há valor sacrificial no sentido do Cordeiro "que tira o pecado do mundo" (Jo 1:29) — é virtude moral em chave de imitação de Cristo.
 - **Reencarnação como reparação política rebaixada** — Adriano renasce como filho de escrava; Cláudia será reapanhada por Cneio como filha; Lólio abraçado por Helvídio e Alba como irmão. Aplicação direta de LE q. 166–170 e ESE cap. XII (Amai os vossos inimigos).
 - **Perdão "setenta vezes sete" como gate da reencarnação coletiva** — o grupo só desce à Terra quando o mentor confirma que perdoaram suficientemente (Mt 18:22).
-- **Hagiografia espírita de Santa Marina** — releitura da virgem-monge de Antioquia/Bitínia à luz de Kardec, deslocando datas para o séc. II.
+- **Paralelo com a hagiografia** — o enredo lembra o da virgem-monge Santa Marina (inferência da wiki; a obra não a nomeia).
 - **O Cristianismo sob Adriano e Antonino** — o pano de fundo difere do de *Há Dois Mil Anos* (Tibério/[[wiki/personalidades/poncio-pilatos|Pilatos]]/Nero): o narrador descreve Adriano como "morigerado e tolerante", empenhado em "evitar os atritos religiosos", o que torna excepcional o suplício no circo (1ª parte, cap. 7).
 - **Espírito protetor que visita o moribundo** — o "anjo ou mulher" junto a Nestório no circo continua a linha de Lívia em *Há Dois Mil Anos*.
 

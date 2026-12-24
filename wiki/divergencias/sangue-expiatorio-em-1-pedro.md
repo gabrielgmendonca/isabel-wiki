@@ -115,7 +115,7 @@ A leitura espírita de Kardec **converge** com essa exegese crítica em recusar 
 | Leitura literalista (satisfação / penal substitutiva) | Kardec |
 |---|---|
 | Pecado cria **dívida infinita** diante de Deus | Pecado cria **falta proporcional** diante da [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]]; reparação proporcional sempre disponível (LE q. 1009) |
-| Cristo paga a dívida por **substituição vicária** ("preço do sangue", 1Pe 1:18–19) | Cristo é **modelo, guia e auxiliar fluídico**; cada Espírito repara as próprias faltas (LE q. 999–1000; C&I, 1ª parte, cap. VII, item 21) |
+| Cristo paga a dívida por **substituição vicária** ("precioso sangue", 1Pe 1:19) | Cristo é **modelo, guia e auxiliar fluídico**; cada Espírito repara as próprias faltas (LE q. 999–1000; C&I, 1ª parte, cap. VII, item 21) |
 | Levou "nossos pecados sobre o madeiro" como **transferência** das faltas | Levou "em seu corpo os nossos pecados" como **demonstração moral suprema** que rompe o ciclo do mal mostrando o caminho contrário (cf. 2:24, para que [...] vivessem para a justiça) |
 | "O justo pelos injustos" como **substituição penal** | "O justo pelos injustos" como **disponibilidade radical** do Cristo a alcançar os Espíritos faltosos onde estão (cf. 3:18b–19, "no qual também foi e pregou aos espíritos em prisão" — ação contínua, não apaga reparação) |
 | Apropriação por **fé confessional** que recebe o mérito alheio | "Salvação" se opera pelo **arrependimento + expiação + reparação (C&I, 1ª parte, cap. VII, item 16; LE q. 999–1002)**; fé é **adesão moral ativa** (cf. 1Pe 1:14–17) |

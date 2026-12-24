@@ -54,7 +54,7 @@ Para o estudo espírita, a carta é preciosa por **seis eixos**:
 
 6. **Mediunidade como dom-mordomia, não vaidade (4:10–11)** — "cada um administre aos outros o dom como o recebeu, como bons despenseiros da multiforme graça de Deus. Se alguém falar, fale segundo as palavras de Deus; se alguém administrar, administre segundo o poder que Deus dá; para que em tudo Deus seja glorificado por Jesus Cristo". Eco petrino do catálogo paulino dos dons (1 Co 12:8–10) — o dom é **encargo de serviço aos irmãos**, não privilégio pessoal. Convergência direta com [[wiki/obras/livro-dos-mediuns|LM]] 2ª parte cap. XIX (médium como intérprete) e cap. XXVIII (médiuns interesseiros — o "torpe ganho" rejeitado em 1Pe 5:2). Cruza com a crítica de [[wiki/obras/os-mensageiros|*Os Mensageiros*]] à mediunidade mercantilizada (caso Acelino). Ver [[wiki/conceitos/mediunidade]].
 
-Passagens-chave para o estudo espírita: **1Pe 1:6–7** (prova da fé como o fogo prova o ouro); **1Pe 1:17** (julga segundo a obra de cada um); **1Pe 1:18–19** (resgate pelo precioso sangue de Cristo — leitura sob divergência); **1Pe 1:22** (amor fraternal não fingido); **1Pe 2:1** (deixar malícia, engano, fingimentos, invejas, murmurações); **1Pe 2:11** (concupiscências carnais que combatem contra a alma); **1Pe 2:21–25** (Cristo modelo de não-revolta); **1Pe 3:8–12** (não tornar mal por mal); **1Pe 3:18–22** (pregação aos espíritos em prisão); **1Pe 4:6** (evangelho pregado aos mortos); **1Pe 4:8** (o amor cobre a multidão de pecados); **1Pe 4:10–11** (dom como mordomia); **1Pe 4:12–19** (ardente prova; participar das aflições de Cristo); **1Pe 5:2–3** (apascentar sem torpe ganância, servindo de exemplo); **1Pe 5:5–7** (humildade; lançar sobre Deus toda a ansiedade); **1Pe 5:8** (diabo, leão que ruge — leitura alegórica).
+Passagens-chave para o estudo espírita: **1Pe 1:6–7** (prova da fé como o fogo prova o ouro); **1Pe 1:17** (julga segundo a obra de cada um); **1Pe 1:18–19** (resgate pelo precioso sangue de Cristo — leitura sob divergência); **1Pe 1:22** (amor fraternal não fingido); **1Pe 2:1** (deixar malícia, engano, fingimentos, invejas, murmurações); **1Pe 2:11** (concupiscências carnais que combatem contra a alma); **1Pe 2:21–25** (Cristo modelo de não-revolta); **1Pe 3:8–12** (não tornar mal por mal); **1Pe 3:18–22** (pregação aos espíritos em prisão); **1Pe 4:6** (evangelho pregado aos mortos); **1Pe 4:8** (o amor cobre a multidão de pecados); **1Pe 4:10–11** (dom como mordomia); **1Pe 4:12–19** (ardente prova; participar das aflições de Cristo); **1Pe 5:2–3** (apascentar sem torpe ganância, servindo de exemplo); **1Pe 5:5–7** (humildade; lançar sobre Deus toda a ansiedade); **1Pe 5:8** (diabo "bramando como leão" — leitura alegórica).
 
 ## Estrutura e temas por capítulo
 
@@ -248,7 +248,7 @@ A escatologia das comunidades cristãs do I século pressupunha **retorno físic
 
 A leitura de Kardec é outra: em *A Gênese*, cap. XVII, itens 45–46, Jesus anuncia o seu segundo advento, "mas não diz que voltará à Terra com um corpo carnal, nem que personificará o Consolador", e a promessa se refere "ao futuro reinado do Cristo, isto é, ao tempo em que a sua doutrina, mais bem compreendida, for lei universal". Não é evento cosmológico catastrófico; é **processo gradual** de transformação moral da humanidade terrestre. Tema também tratado em [[wiki/obras/epistola-de-tiago|Tiago 5:7–8]] e [[wiki/obras/primeira-epistola-de-joao|1 João 2:18]]; aqui apenas remete-se.
 
-### "O diabo, leão que ruge" (1Pe 5:8)
+### O diabo, "bramando como leão" (1Pe 5:8)
 
 > "Sede sóbrios; vigiai; porque **o diabo, vosso adversário, anda em derredor, bramando como leão, buscando a quem possa tragar; ao qual resisti firmes na fé**" (5:8–9).
 
@@ -297,7 +297,7 @@ Não se abre divergência específica sobre 5:8 — o tratamento é **nota de re
 | 1Pe 4:12–19 | "Ardente prova"; participar "das aflições de Cristo" | **ESE cap. V**; cap. XII; LE q. 258–273; [[wiki/conceitos/provas-e-expiacoes]] |
 | 1Pe 5:2–3 | Pastorear sem torpe ganância | LM 2ª parte cap. XXVIII (médiuns interesseiros); [[wiki/obras/viagem-espirita-em-1862]]; [[wiki/obras/os-mensageiros]] (caso Acelino) |
 | 1Pe 5:5–7 | Humildade; "lançando sobre ele toda a vossa ansiedade" | ESE cap. VII (pobres de espírito); cap. XXVII ([[wiki/conceitos/prece]]); Tg 4:6 |
-| 1Pe 5:8 | Diabo, "leão que ruge" | LE q. 131 (rejeição do diabo ontológico); LM 2ª parte cap. XXIII ([[wiki/conceitos/obsessao]]); [[wiki/conceitos/demonios]]; ver nota interpretativa |
+| 1Pe 5:8 | Diabo, "bramando como leão" | LE q. 131 (rejeição do diabo ontológico); LM 2ª parte cap. XXIII ([[wiki/conceitos/obsessao]]); [[wiki/conceitos/demonios]]; ver nota interpretativa |
 | 1Pe 5:13 | "Babilônia" como Roma; saudação de Marcos | [[wiki/personalidades/marcos-evangelista]]; [[wiki/obras/evangelho-segundo-marcos]] |
 
 ## Conceitos tratados

@@ -30,7 +30,7 @@ Ao mesmo tempo, há em Paulo pontos que o Pentateuco não acompanha — a predes
 A leitura literalista vê **contradição** entre Rm 3:28 ("o homem é justificado pela fé sem as obras da lei") e Tg 2:24 ("o homem é justificado pelas obras, e não somente pela fé"). A leitura espírita harmoniza:
 
 - **Paulo** ataca a justificação pelas **obras da Lei** (circuncisão, sábado, dietas) que pretendem **substituir** a fé. Sua polêmica é contra o **legalismo judaizante**, não contra a caridade. A fé que Paulo louva em [[wiki/personalidades/abraao|Abraão]] (Rm 4) é **fé viva**, não assentimento intelectual.
-- **Tiago** ataca a fé como **mero assentimento intelectual** que se dispensa de produzir obras — daí "também os demônios crêem" (Tg 2:19). Sua polêmica é contra o **fideísmo desencarnado**, não contra a fé.
+- **Tiago** ataca a fé como **mero assentimento intelectual** que se dispensa de produzir obras — daí "também os demônios o crêem" (Tg 2:19). Sua polêmica é contra o **fideísmo desencarnado**, não contra a fé.
 
 Ambos louvam o mesmo Abraão como modelo (Rm 4 / Tg 2:21–23). Lutero, ao classificar Tiago como "epístola de palha", agudizou polemicamente uma tensão que o texto não tem. Kardec resolve naturalmente em ESE cap. XIX, item 7: **fé verdadeira é a que produz ato**; sem ato, não é fé verdadeira — qualquer que seja o vocabulário com que se a chame. Ver [[wiki/obras/epistola-de-tiago]] · [[wiki/conceitos/fe]].
 

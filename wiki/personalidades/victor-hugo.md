@@ -38,7 +38,7 @@ Segundo relato de Divaldo Franco, Victor Hugo apareceu-lhe pela primeira vez em 
 
 A primeira sessão de psicografia durou das **9h da noite às 3h da madrugada**, em papel pardo de embrulhar pão improvisado como caderno. Hugo exigiu que o primeiro romance fosse concluído em **20 dias — 408 páginas** (corpo 8). A história narrava três reencarnações de um duque de Siena (Itália), incluindo detalhes verificáveis: um pórtico com inscrição em latim que Divaldo confirmou pessoalmente ao visitar Siena.
 
-Hugo escreveu os capítulos **fora de ordem** (15, 35, 20, 8, 10...) para que Divaldo não interferisse na narrativa com suas emoções — Divaldo confessa que torcia pelos personagens e tentava influenciar o enredo mentalmente. Hugo o repreendeu: "Isso aconteceu em 1748 e o senhor quer salvá-lo em 1970?"
+No segundo livro, Hugo passou a escrever os capítulos **fora de ordem** (15, 35, 20, 8, 10...) para que Divaldo não interferisse na narrativa com suas emoções — Divaldo confessa que torcia pelos personagens e tentava influenciar o enredo mentalmente. Hugo o repreendeu: "Isso aconteceu em 1748 e o senhor quer salvá-lo em 1970?"
 
 ### Estilo literário
 
@@ -46,7 +46,7 @@ Divaldo distingue os Espíritos pelo estilo, critério recomendado por Kardec (L
 
 ### Obra psicografada
 
-Até a data da palestra (~2023), Victor Hugo havia psicografado **11 romances** através de Divaldo. O primeiro ultrapassou 100.000 exemplares. Os livros passaram por revisão da FEB: historiadores verificaram dados históricos, revisores checaram a língua portuguesa, e a editoria avaliou o potencial do texto.
+Até a data da palestra (~2023), o Espírito Victor Hugo havia ditado **11 romances** pela psicografia de Divaldo. O primeiro ultrapassou 100.000 exemplares. Os livros passaram por revisão da FEB: historiadores verificaram dados históricos, revisores checaram a língua portuguesa, e a editoria avaliou o potencial do texto.
 
 ## Obras associadas (na wiki)
 

@@ -25,7 +25,7 @@ status: ativo
 
 ## Cabeçalho
 
-Estudo de Mateus 13:24-30 à luz da Doutrina Espírita: o homem que semeia boa semente no campo enquanto o inimigo, durante o sono, semeia joio. O proprietário ordena o **crescimento simultâneo** de joio e trigo até a colheita, quando os ceifeiros os separarão. A leitura de Kardec identifica cada elemento e responde por que **o mal coexiste com o bem no planeta** — condição pedagógica do estado evolutivo da Terra.
+Estudo de Mateus 13:24-30 à luz da Doutrina Espírita: o homem que semeia boa semente no campo enquanto o inimigo, durante o sono, semeia joio. O proprietário ordena o **crescimento simultâneo** de joio e trigo até a colheita, quando os ceifeiros os separarão. A palestra identifica cada elemento e responde por que **o mal coexiste com o bem no planeta** — condição pedagógica do estado evolutivo da Terra.
 
 ## Estrutura
 
@@ -42,8 +42,9 @@ A palestra organiza-se em quatro eixos:
 
 - **Semeador** = Jesus, o "filho do homem", confirmado pela própria explicação que ele dá aos discípulos.
 - **Campo** = a humanidade inteira.
-- **Boa semente** = os Espíritos evangelizados e os homens de bem.
-- **Joio** = ações alimentadas pelo mal e Espíritos atrasados.
+- **Boa semente** = os ensinamentos do Evangelho; também os "filhos do reino", isto é, os homens de bem e os Espíritos evangelizados.
+- **Joio** = as interpretações capciosas dos textos evangélicos e as ações alimentadas pelo mal.
+- **Inimigo que semeou** = os Espíritos atrasados, que plantam as desarmonias no mundo (o "diabo" do versículo, tomado como símbolo).
 - **Ceifeiros** = Espíritos mais esclarecidos moral e intelectualmente, incumbidos de dar destinação final a cada um.
 
 ### A tolerância como tese pedagógica
@@ -52,7 +53,7 @@ O eixo mais distintivo da leitura espírita está na justificativa do **crescime
 
 > "Quando Jesus recomendou o crescimento simultâneo do joio e do trigo, não quis senão demonstrar a sublime tolerância celeste, no quadro das experiências da vida." (Emmanuel / Chico Xavier, *Vinha de Luz*, cap. 107; lido na palestra sem o crédito)
 
-Não se trata de indiferença ao mal — trata-se de reconhecer que **arrancar o joio antes da hora arrancaria o trigo junto**. À luz de Kardec: julgamento e separação prematuros violam a Lei de Justiça (LE q. 873-892) e supõem onisciência que o juiz humano não possui.
+Não se trata de indiferença ao mal — trata-se de reconhecer que **arrancar o joio antes da hora arrancaria o trigo junto**. Por aproximação da wiki (a palestra não o cita), a espera casa com a advertência contra julgar os outros (ESE, cap. X, itens 11–13).
 
 ### Por que o mal coexiste com o bem
 

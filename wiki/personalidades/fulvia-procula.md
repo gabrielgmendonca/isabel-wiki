@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Patrícia romana, esposa do pretor [[wiki/personalidades/salvio-lentulus|Sálvio Lentulus]] — tio de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] — e mãe de [[wiki/personalidades/aurelia|Aurélia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Irmã de [[wiki/personalidades/claudia-procula|Cláudia]], mulher de [[wiki/personalidades/poncio-pilatos|Pilatos]], e, segundo o narrador, "uma antítese da irmã" (1ª parte, cap. III). Autora da calúnia contra [[wiki/personalidades/livia|Lívia]] que separa o casal por vinte e cinco anos. Morre em Roma, envenenada pela própria filha.
+Patrícia romana, esposa do pretor [[wiki/personalidades/salvio-lentulus|Sálvio Lentulus]] — tio de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] — e mãe de [[wiki/personalidades/aurelia|Aurélia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Irmã de [[wiki/personalidades/claudia-procula|Cláudia]], mulher de [[wiki/personalidades/poncio-pilatos|Pilatos]], e, segundo o narrador, "uma antítese da irmã" (1ª parte, cap. III). Autora da calúnia contra [[wiki/personalidades/livia|Lívia]] que separa o casal por vinte e cinco anos. Morre em Roma, envenenada pela própria filha.
 
 ## Papel
 
@@ -39,6 +39,6 @@ Fúlvia é uma das criaturas que o Espírito Lázaro descreve como as que "têm 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. II, III, IV e IX; 2ª parte, caps. II, III e IV. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. II, III, IV e IX; 2ª parte, caps. II, III e IV. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. IX, item 6. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, item 16. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].

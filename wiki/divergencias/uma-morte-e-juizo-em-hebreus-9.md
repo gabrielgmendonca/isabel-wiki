@@ -62,9 +62,9 @@ A função do verso é **suportar a unicidade do sacrifício de Cristo** por ana
 
 Lido sob essa chave, **"morrer uma vez" é compatível com morrer uma vez por existência corporal**. O que o texto nega é a repetição do sacrifício de Cristo, não a sucessão das vidas humanas.
 
-### 2. "Juízo" em Hebreus não significa sentença final irreversível
+### 2. "Juízo" em Hebreus não precisa significar sentença final irreversível
 
-O vocabulário de Hebreus para "juízo" (*krisis*) é usado em outros pontos do NT para descrever a discriminação moral contínua exercida pela palavra de Deus sobre os "pensamentos e intenções do coração" (Hb 4:12–13). O "juízo" após a morte é a **retomada de consciência** do Espírito diante do que foi feito — diagnóstico moral, não decreto metafísico.
+Hb 9:27 diz apenas "o juízo" (*krisis*), sem defini-lo como sentença final. A própria carta usa termo da mesma raiz (*kritikos*) para o discernimento moral que a palavra de Deus exerce sobre os "pensamentos e intenções do coração" (Hb 4:12), embora em 10:27 *krisis* tenha tom de ameaça. Em chave espírita, o "juízo" após a morte é a **retomada de consciência** do Espírito diante do que foi feito — diagnóstico moral, não decreto metafísico.
 
 Há paralelo em LE q. 975 e em C&I 1ª parte cap. VII: na vida espírita, o Espírito vê-se diante de si mesmo, avalia suas faltas e disposições, e a partir desse "juízo" interior prepara as próximas etapas de sua trajetória. A formulação espírita preserva a seriedade do juízo — cada vida importa e cada ato é pesado — **sem** reduzir a trajetória do Espírito a uma só chance com sentença única.
 
@@ -114,7 +114,7 @@ A doutrina espírita não precisa de Hb 9:27 como inimigo. Pode reconhecer a pas
 - [[wiki/obras/epistola-aos-hebreus]] — cap. 9
 - [[wiki/obras/livro-dos-espiritos]] — q. 166–222, 1006–1009
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. IV (reencarnação no evangelho); cap. V (bem-aventurados os aflitos)
-- [[wiki/obras/ceu-e-inferno]] — 1ª parte caps. II (erraticidade), VI–VII (penas temporárias)
+- [[wiki/obras/ceu-e-inferno]] — 1ª parte caps. VI–VII (penas temporárias); 2ª parte cap. I (a passagem)
 - [[wiki/conceitos/reencarnacao]]
 - [[wiki/conceitos/pluralidade-das-existencias]]
 - [[wiki/conceitos/erraticidade]]
@@ -130,4 +130,4 @@ A doutrina espírita não precisa de Hb 9:27 como inimigo. Pode reconhecer a pas
 - *Bíblia Sagrada* (ACF). Epístola aos Hebreus, 9:27–28; 10:1–14; 11:5, 13, 16; 12:22–23. Evangelhos: Jo 3:3–7; 9:1–3; Mt 11:14; 17:10–13; 16:13–14. Tiago 3:6.
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 166–173 (reencarnação), 222 (pluralidade nas tradições antigas), 1006–1009 (universalismo). Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. IV — "Ninguém poderá ver o reino de Deus se não nascer de novo" (itens 1–26). Cap. V — "Bem-aventurados os aflitos". Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. II (erraticidade), VI–VII (penas temporárias e reparadoras). Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII (penas temporárias e reparadoras); 2ª parte, cap. I (a passagem). Trad. Maria Leonor Loureiro. IPEAK.

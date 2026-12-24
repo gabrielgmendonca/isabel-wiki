@@ -13,7 +13,7 @@ status: ativo
 - **Nome:** Nicolas-Toussaint Charlet (1792–1845)
 - **Origem:** Paris, França.
 - **Vida:** Pintor, desenhista, gravador e litógrafo. Aluno de Antoine-Jean Gros. Famoso pela representação heroica e popular da epopeia napoleônica nas suas litografias militares ("croquis lithographiques")
-- **Obra:** mais de 1.100 litografias e centenas de desenhos. Tema dominante: o soldado raso da Grande Armée, e o povo francês comum.
+- **Obra:** cerca de 1.100 litografias e centenas de desenhos. Tema dominante: o soldado raso da Grande Armée, e o povo francês comum.
 - **Morte:** 1845, Paris
 
 ## Papel

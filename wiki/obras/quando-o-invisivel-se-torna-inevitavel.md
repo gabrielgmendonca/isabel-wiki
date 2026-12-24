@@ -67,7 +67,7 @@ Divaldo conta que foi **excomungado** pelo cardeal-arcebispo na catedral de Salv
 
 Uma senhora chamada **dona Nanã** identificou Divaldo como médium: "Meu filho, você é médium. [...] Uma pessoa que está no meio é o médium. Qual é o médium da lavoura? É o que pega a enxada e trabalha. A lavoura é o recurso, a enxada é o instrumento, e a dedicação é a vontade. E o dono da seara, o dono do chão, é Deus. É trabalhar no chão, semear luz. E Deus toma conta."
 
-Até então, Divaldo interpretava tudo pelo prisma católico — "Eu acreditava que era demônio. [...] Até o dia que eu briguei com Deus [...] Eu não entendo o Senhor. O Senhor não aguenta com o diabo e acha que eu aguento?'" O ateísmo de Divaldo "durou dois dias."
+Até então, Divaldo interpretava tudo pelo prisma católico — "Eu acreditava que era demônio. [...] Até o dia que eu briguei com Deus [...] Eu não entendo o Senhor. O Senhor não aguenta com o diabo e acha que eu aguento?" O ateísmo de Divaldo "durou dois dias."
 
 ### 5. Psicografia com Victor Hugo
 
@@ -81,7 +81,7 @@ Das 9h da noite às 3h da madrugada, Divaldo psicografou a história da morte de
 
 Victor Hugo exigiu que o livro fosse terminado em **20 dias — 408 páginas** em corpo 8. A obra narra três reencarnações desse duque. Foi enviada à **Federação Espírita Brasileira (FEB)**, onde passou por revisão de historiadores (verificação de dados históricos), revisão ortográfica e avaliação editorial. Ultrapassou 100.000 exemplares.
 
-Ao longo dos anos, **Victor Hugo psicografou 11 romances** através de Divaldo. Divaldo distingue o estilo dos Espíritos: Victor Hugo era minudente — descrever esta mesa, gasta duas páginas. Joanna de Ângelis descreve esta sala em duas frases, sintética. Marco Prisco é ainda mais sintético. A distinção de estilo é um dos critérios de identificação dos Espíritos (cf. LM, 2ª parte, cap. XXIV).
+Ao longo dos anos, **Victor Hugo psicografou 11 romances** através de Divaldo. Divaldo distingue o estilo dos Espíritos: Victor Hugo era minudente e gastaria duas páginas para descrever uma mesa; Joanna de Ângelis, sintética, descreve uma sala em duas frases; Marco Prisco é ainda mais sintético. A distinção de estilo é um dos critérios de identificação dos Espíritos (cf. LM, 2ª parte, cap. XXIV).
 
 Divaldo visitou a **Place des Vosges** em Paris, onde Hugo viveu. Fotografou clandestinamente o retrato de Hugo no museu — com a cumplicidade do guarda — para usar como capa do livro. A foto saiu torta, e acabou comprando uma na loja do museu.
 
@@ -97,7 +97,7 @@ Arnaldo foi armado de descrença e de cólera. Na mesa, Chico pegou o maço de p
 
 Divaldo relata que há cerca de 3 anos sofreu uma lesão no nervo ciático por erro médico durante uma terapia para hérnia. O médico, sem consultar os exames, aplicou uma injeção que rompeu o ciático, causando **pé equino** (o dedo polegar esquerdo caiu, e Divaldo tropeça e cai). Já caiu 12 vezes.
 
-A reação de Divaldo foi de **resignação sem rancor**: telefonou ao médico e disse: Estou aleijado, o senhor é responsável. Não vou denunciar o senhor. Eu só quero lhe pedir que aja com dignidade para atender sua vasta clientela. Não faça de qualquer jeito como fez comigo.
+A reação de Divaldo foi de **resignação sem rancor**: telefonou ao médico, disse-lhe que estava aleijado e que ele era o responsável, mas que não iria denunciá-lo; só lhe pedia que agisse com dignidade para com a clientela, que era vasta, e não fizesse com outros de qualquer jeito, como fizera com ele.
 
 > "Só nos acontece o que nós devemos a Deus. Se eu não devesse, não acontecia." (Divaldo Franco, *Quando o Invisível se Torna Inevitável*)
 
@@ -117,7 +117,7 @@ Divaldo enfatiza a **dignidade na mediunidade**: nunca aceitou remuneração. Co
 
 ### 9. Caridade como finalidade do Espiritismo
 
-Encerra pedindo humildade e perdão: "Muita coisa é nossa visão errada. Tenhamos a humildade de reconhecer que nós também erramos — e que o outro reage. Só há o verbo reagir porque há o verbo" agir.
+Ao falar da assistência aos idosos, do socorro a quem pensa em suicídio e dos passes, Divaldo diz que "esta é a função" precípua do Espiritismo. Encerra pedindo humildade: "Muita coisa é nossa visão errada. Tenhamos a humildade de reconhecer que nós também erramos — e que o outro reage. Só há o verbo reagir porque há o verbo" agir.
 
 ## Temas centrais
 

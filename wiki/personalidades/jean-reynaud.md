@@ -60,7 +60,7 @@ Descreveu o despertar como uma admiração imensa diante dos esplendores celeste
 ## Obras associadas
 
 - *Terre et Ciel* (1854) — obra principal; defesa intuicionista da pluralidade das existências e dos mundos; antecedente direto da reencarnação espírita; condenada e posta no Index pela cúria de Roma.
-- *Encyclopédie Nouvelle* (com Pierre Leroux, 1836–1843) — obra colaborativa, ficou inacabada.
+- *Encyclopédie Nouvelle* (com Pierre Leroux, a partir de meados da década de 1830) — obra colaborativa, ficou inacabada.
 - *Essai sur la doctrine du progrès continu* (publicado na *Revue Encyclopédique*, dirigida com Pierre Leroux e Hippolyte Carnot).
 - "Infinité des Cieux" — germe filosófico de *Terre et Ciel*.
 

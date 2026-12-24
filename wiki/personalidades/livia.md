@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Esposa de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e mãe de Flávia Lentúlia e Márcus Lêntulus. Personagem central de *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1940). Caluniada injustamente por Fúlvia Prócula no gabinete de [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]] durante a permanência da família na Palestina, é afastada afetivamente do marido por 25 anos e converte-se ao cristianismo pelo apostolado de Ana e do velho Simeão da Samaria. Morre no Circo Máximo sob Nero, em 58 d.C. (2ª parte, caps. IV-VII)
+Esposa de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] e mãe de Flávia Lentúlia e Márcus Lêntulus. Personagem central de *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1939). Caluniada injustamente por Fúlvia Prócula no gabinete de [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]] durante a permanência da família na Palestina, é afastada afetivamente do marido por 25 anos e converte-se ao cristianismo pelo apostolado de Ana e do velho Simeão da Samaria. Morre no Circo Máximo sob Nero, em 58 d.C. (2ª parte, caps. IV-VII)
 
 ## Papel
 
@@ -44,4 +44,4 @@ Após a desencarnação, Lívia é recebida no Plano espiritual por Simeão e po
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

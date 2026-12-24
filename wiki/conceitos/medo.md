@@ -71,7 +71,7 @@ Joanna de Ângelis opera, em vários volumes, a articulação **medo ↔ culpa �
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Introdução; Parte 3, lei de conservação (q. 702–727); Parte 4, cap. III Trânsito "da vida corporal à vida espiritual" (q. 957–959).
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Introdução; Parte 3, lei de conservação (q. 702–727); Parte 4, cap. I (q. 941, temor da morte) e cap. II (q. 959, intuição da vida futura).
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. II "Meu reino não é deste mundo"; cap. V "Bem-aventurados os aflitos"; cap. XXV "Buscai e achareis" (confiança em Deus).
 - Bíblia. Mateus 10:28; 1 João 4:18; João 14:27.
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/conflitos-existenciais|Conflitos Existenciais]]*. LEAL, 2005. Cap. 4 (Medo); cap. 17 (Fobias); cap. 18 (Coragem); cap. 20 (Morte).

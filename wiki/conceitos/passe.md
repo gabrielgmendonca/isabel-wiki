@@ -20,7 +20,7 @@ A base doutrinária está em três lugares principais.
 
 A condição operatória é dupla: **vontade firme** do passista de fazer o bem, e **fé sincera**. A intenção é parte da técnica.
 
-**Gênese, cap. XIV — Os fluidos.** Kardec sistematiza o fundamento físico: o universo é constituído de uma matéria-mãe (fluido cósmico universal) que se modifica em fluidos espirituais, vitais e magnéticos. Os Espíritos, encarnados ou não, atuam sobre essa matéria pelo pensamento e pela vontade — os fluidos espirituais [...] tomam a impressão de seu pensamento (Gênese, cap. XIV, item 14). O passe é, no idioma da Gênese, **emissão fluídica modulada pela qualidade moral do emissor**.
+**Gênese, cap. XIV — Os fluidos.** Kardec sistematiza o fundamento físico: o universo é constituído de uma matéria-mãe (fluido cósmico universal) que se modifica em fluidos espirituais, vitais e magnéticos. Os Espíritos, encarnados ou não, atuam sobre essa matéria pelo pensamento e pela vontade — que são para eles "o que é a mão para o homem" (Gênese, cap. XIV, item 14). O passe é, no idioma da Gênese, **emissão fluídica modulada pela qualidade moral do emissor**.
 
 **ESE, cap. XXVIII — Coletânea de preces.** Inclui prece pelos doentes, cujo prefácio lembra que "as doenças fazem parte das provas e das vicissitudes da vida terrena" (item 77), e remete o tratamento dos enfermos à articulação entre prece, fé e auxílio espiritual.
 

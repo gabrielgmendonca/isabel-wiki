@@ -73,7 +73,7 @@ Ver [[wiki/obras/o-grande-enigma]].
 
 [[wiki/obras/atos-dos-apostolos|Atos]] é o compêndio neotestamentário mais rico em fenomenologia mediúnica coletiva e individual. Três pontos estruturais:
 
-1. **Pentecostes como anúncio programático (At 2:1–21).** A descida do Espírito sobre os discípulos, com línguas de fogo e xenoglossia coletiva, é apresentada como **cumprimento de Joel**: "derramarei do meu Espírito sobre toda a carne; e os vossos filhos e as vossas filhas profetizarão" (At 2:17). Pedro cita a profecia para afirmar o que Kardec reafirmará dezenove séculos depois (LM, 2ª parte, cap. XIV, item 159): a mediunidade é **inerente ao homem**, não privilégio sacerdotal ou hereditário.
+1. **Pentecostes como anúncio programático (At 2:1–21).** A descida do Espírito sobre os discípulos, com línguas de fogo e xenoglossia coletiva, é apresentada como **cumprimento de Joel**: "do meu Espírito derramarei sobre toda a carne; e os vossos filhos e as vossas filhas profetizarão" (At 2:17). Pedro cita a profecia para afirmar o que Kardec reafirmará dezenove séculos depois (LM, 2ª parte, cap. XIV, item 159): a mediunidade é **inerente ao homem**, não privilégio sacerdotal ou hereditário.
 
 2. **Repertório fenomenológico apostólico.** Atos documenta praticamente toda a tipologia mediúnica catalogada em LM, cap. XVI:
    - *Aparições tangibilizadas e visões*: Jesus a Paulo em Damasco (At 9), Corinto (At 18:9) e Jerusalém (At 23:11); Cornélio e Pedro (At 10); varão macedônico (At 16:9); anjo no navio (At 27:23).
@@ -152,7 +152,7 @@ A obra apresenta também **caso clínico de cada faculdade**: psicografia (caps.
 
 Ver [[wiki/obras/missionarios-da-luz]].
 
-## Mediunidade contra o "Cérbero animista" (André Luiz, *No Mundo Maior*, 1947, cap. 9)
+## Mediunidade contra o animismo convertido em "Cérbero" (André Luiz, *No Mundo Maior*, 1947, cap. 9)
 
 Dois anos depois do manifesto de *Missionários da Luz*, o Assistente Calderaro retoma o tema com ângulo distinto: a **crítica ao uso inquisitorial da hipótese animista**. André Luiz pergunta se os reflexos condicionados de Pavlov (estudados no caso de epilepsia perispiritual de Marcelo, cap. 8) não explicariam as "mistificações inconscientes" que perturbam os círculos espíritas — e Calderaro reconhece a base de verdade da tese animista, mas denuncia seu uso como veto a candidatos:
 
@@ -253,7 +253,7 @@ Três diretrizes condensam os capítulos, coerentes com a universalidade de LM, 
 - Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Caps. XIV–XXII (itens 159–236).
 - Denis, Léon. *O Grande Enigma*, cap. VII; notas complementares 4–6. Trad. Maria Lucia Alcantara de Carvalho. CELD, 2011.
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. Rio de Janeiro: FEB, 1945. Caps. 1–2, 9, 16–19. Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
-- XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 9 (crítica ao "Cérbero animista", contraste Moisés × Jesus, caso Eulália). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
+- XAVIER, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 9 (crítica ao animismo convertido em "Cérbero", contraste Moisés × Jesus, caso Eulália). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
 - XAVIER, Francisco Cândido (André Luiz). *Nos Domínios da Mediunidade*. Rio de Janeiro: FEB, 1955. Caps. 1, 2, 16, 30 (tese da mente, psicoscópio, mandato, mediunidade ontológica universal). Edição: [[raw/mediuns/chico-xavier/andre-luiz/nos-dominios-da-mediunidade]].
 - XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Mecanismos da Mediunidade*. Rio de Janeiro: FEB, 1960. 26 capítulos (fisiologia sutil, onda mental, ideoplastia, psicometria, desdobramento, mediunidade curativa, animismo, Jesus e mediunidade). Edição: [[raw/mediuns/chico-xavier/andre-luiz/mecanismos-da-mediunidade]].
 - VIEIRA, Waldo (André Luiz). *Conduta Espírita*. Rio de Janeiro: FEB, 1960. Caps. "Do Médium", "Perante a Mediunidade" (ética do medianeiro). Edição: [[raw/mediuns/chico-xavier/andre-luiz/conduta-espirita]].

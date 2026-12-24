@@ -12,7 +12,7 @@ status: ativo
 
 # O Livro dos Espíritos
 
-Primeira obra da codificação de Kardec e **marco fundador do Espiritismo**. Publicado em Paris em 18 de abril de 1857 por Allan Kardec, apresenta os princípios da Doutrina Espírita em forma de 1.019 perguntas feitas aos Espíritos, com respostas por eles ditadas e comentários do codificador.
+Primeira obra da codificação de Kardec e **marco fundador do Espiritismo**. Publicado em Paris em 18 de abril de 1857 por Allan Kardec, apresenta os princípios da Doutrina Espírita em forma de perguntas (501 na 1ª edição, 1.019 na definitiva, de 1860) feitas aos Espíritos, com respostas por eles ditadas e comentários do codificador.
 
 > "Os princípios da doutrina espírita sobre a imortalidade da alma, a natureza dos Espíritos e suas relações com os homens, as leis morais, a vida presente, a vida futura e o porvir da humanidade — segundo os ensinos dados por Espíritos superiores com o concurso de diversos médiuns." — subtítulo da obra.
 
@@ -85,7 +85,7 @@ Natureza dos Espíritos, encarnação, morte, reencarnação, vida espiritual, r
 - "Os Espíritos são os seres inteligentes da criação. Povoam o universo, fora o mundo material" (LE, q. 76).
 - Criação permanente dos Espíritos: "Deus jamais deixou de criar" (LE, q. 80).
 - Perispírito: envoltório semimaterial do Espírito, elo entre alma e corpo (LE, q. 93).
-- Escala espírita: três ordens — impuros, bons e puros (LE, q. 100–113).
+- Escala espírita: três ordens — imperfeitos, bons e puros (LE, q. 100–113).
 - Objetivo da encarnação: "Deus lhes impõe a encarnação com o fim de fazê-los chegar à perfeição" (LE, q. 132).
 - Esquecimento do passado como condição da encarnação (LE, q. 392–399).
 - Emancipação da alma: sono, sonhos, sonambulismo, êxtase, dupla vista (LE, q. 400–455).
@@ -128,7 +128,7 @@ Penas e gozos no presente e no porvir; suicídio, expiação, arrependimento; pa
 
 **Destaques:**
 - Felicidade relativa e resignação: "Pode o homem gozar de completa felicidade na Terra?" — "Não, pois a vida lhe foi dada como prova ou expiação"; mas depende dele ser tão feliz quanto possível na Terra (LE, q. 920–921).
-- Suicídio: sempre uma falta; "o desapontamento" é consequência inevitável (LE, q. 957).
+- Suicídio: o voluntário é "transgressão da lei divina", mas "o louco que se mata não sabe o que faz" (LE, q. 944); "o desapontamento" é consequência inevitável (LE, q. 957).
 - Penas e gozos futuros são morais, não materiais: "mil vezes mais vivos do que os que experimentais na Terra, porque o Espírito, uma vez liberto, é mais impressionável" (LE, q. 965).
 - Eternidade das penas rejeitada: "Deus não criou seres tendo por destino permanecerem votados perpetuamente ao mal" (LE, q. 1006).
 - Ressurreição da carne como alegoria da reencarnação (LE, q. 1010).

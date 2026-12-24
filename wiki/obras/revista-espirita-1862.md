@@ -94,7 +94,7 @@ Princípio reaproveitado em todos os volumes seguintes e em *Obras Póstumas* �
 
 ### 4. Caso Sanson — modelo de discurso fúnebre espírita
 
-[[wiki/personalidades/sr-sanson|Sanson]], membro da SPEE, morre em 21/04/1862 após mais de um ano de sofrimentos cruéis. Em 27/08/1860 ele havia escrito à Sociedade pedindo que, após sua morte, meditassem com cuidado [a sua experiência] em proveito de uma teoria que se baseia em fatos. As exéquias inauguram **três precedentes**:
+[[wiki/personalidades/sr-sanson|Sanson]], membro da SPEE, morre em 21/04/1862 após mais de um ano de sofrimentos cruéis. Em 27/08/1860 ele havia escrito à Sociedade renovando o pedido de que, após sua morte, lhe evocassem o Espírito o mais imediatamente possível e tantas vezes quantas julgassem conveniente, para dar "os meios de estudar fase por fase" o que se segue à morte — uma "espécie de autópsia espiritual" (RE, mai/1862). As exéquias inauguram **três precedentes**:
 
 **a) Discurso fúnebre espírita.** O texto pronunciado por Kardec à beira da cova serve de modelo de discurso fúnebre espírita. A passagem central:
 

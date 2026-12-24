@@ -48,4 +48,4 @@ A preencher em futura ingestão (recomendado começar por *Diálogo com as Sombr
 ## Fontes
 
 - FEB Editora. Catálogo "Hermínio Corrêa de Miranda". Disponível em: <https://www.febeditora.com.br/listaprodutos.asp?fil=293830&avancada=true&tfil=Hermínio+Corrêa+de+Miranda>. Acesso em: 2026-05-15.
-- FEB. "Efeméride: Desencarnação de Hermínio C. Miranda" (data de desencarnação). Disponível em: <https://www.febnet.org.br/blog/geral/noticias/ultimas-noticias-noticias/efemeride-desencarnacao-de-herminio-c-miranda/>. Localizado por busca em 2026-12-23.
+- Wikipédia. "Hermínio C. Miranda" (datas e locais de nascimento e desencarnação). Disponível em: <https://pt.wikipedia.org/wiki/Hermínio_C._Miranda>. Acesso em: 2026-12-24.

@@ -38,7 +38,7 @@ Os oito passos para a libertação do sofrimento — visão correta, intenção 
 
 ### 3. Lei do carma — antecipação parcial
 
-A **lei do carma** (causa e efeito moral, com encadeamento entre vidas) é, na leitura espírita, antecipação parcial do princípio de Kardec de **causa e efeito moral**, mas faltava ao budismo a **distinção entre Espírito e mecanismo impessoal**. O Espiritismo reposiciona o carma como conjunto de provas e expiações livremente aceitas pelo Espírito antes de reencarnar (ver [[wiki/obras/livro-dos-espiritos|LE]] q. 258 e q. 132 — "para uns é expiação, para outros, missão"), mantendo a **personalidade espiritual** que o budismo Theravada tendia a dissolver no *anatman*.
+A **lei do carma** (causa e efeito moral, com encadeamento entre vidas) é, na leitura espírita, antecipação parcial do princípio de Kardec de **causa e efeito moral**, mas faltava ao budismo a **distinção entre Espírito e mecanismo impessoal**. O Espiritismo reposiciona o carma como conjunto de provas e expiações, em geral escolhidas pelo Espírito antes de reencarnar e às vezes impostas (ver [[wiki/obras/livro-dos-espiritos|LE]] q. 258, q. 262, a, e q. 132 — "para uns é expiação, para outros, missão"), mantendo a **personalidade espiritual** que o budismo Theravada tendia a dissolver no *anatman*.
 
 ### 4. Posição na *Revista Espírita* e no Pentateuco
 

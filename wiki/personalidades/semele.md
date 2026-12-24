@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Criada da casa de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] na Palestina, em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Cúmplice de [[wiki/personalidades/andre-de-gioras|André de Gioras]] no rapto do pequeno [[wiki/personalidades/marcus-lentulus|Márcus]], em Cafarnaum, é depois envenenada por ele para não revelar o segredo.
+Criada da casa de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] na Palestina, em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Cúmplice de [[wiki/personalidades/andre-de-gioras|André de Gioras]] no rapto do pequeno [[wiki/personalidades/marcus-lentulus|Márcus]], em Cafarnaum, é depois envenenada por ele para não revelar o segredo.
 
 ## Papel
 
@@ -36,5 +36,5 @@ Sêmele não concebe o crime; executa o plano de outro. Os Espíritos distinguem
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. IV, VI e X; 2ª parte, cap. VIII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. IV, VI e X; 2ª parte, cap. VIII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 639. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

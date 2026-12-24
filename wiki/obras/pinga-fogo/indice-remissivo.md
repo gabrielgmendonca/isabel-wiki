@@ -55,11 +55,11 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 3:17:24](https://www.youtube.com/watch?v=GNaG1qijyp0&t=11844s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#Ciência na Lua, amor ainda por praticar|Sociedade e moral]])
 - **Augusto dos Anjos**: Poeta cujo espírito, segundo Chico, ditou o poema Vozes de uma Sombra, episódio contado ao falar de André Luiz.
   - I [▶ 1:20:12](https://www.youtube.com/watch?v=v5waIS1qedA&t=4812s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Os livros técnicos de André Luiz e a poesia no alho|Mediunidade e psicografia]])
-- **aura**: Emanação ao redor do corpo, citada ao ilustrar as consequências do aborto no corpo espiritual.
+- **aura**: Emanação ao redor do corpo; Freitas Nobre a associa ao perispírito, e Chico contrasta a auréola dos santos com as sombras dos Espíritos inferiores.
   - II [▶ 1:36:07](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5767s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Planejar a família em vez de abortar|Sexualidade e família]])
 - **autoeducação**: Programa de aperfeiçoamento pessoal que, segundo os Espíritos, continua além desta vida pela misericórdia de Deus. Ver [[wiki/conceitos/progresso-espiritual]].
   - I [▶ 0:17:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=1060s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Planos e subplanos, e a continuidade do estudo|Morte e vida espiritual]])
-- **autógrafo**: Pedido de assinatura de Chico por pessoa que desistiu por humildade, episódio que leva ao recado de Hebe Camargo.
+- **autógrafo**: Assinatura que Vicente Leporace hesita em pedir, para não ferir a humildade de Chico, e acaba obtendo no próprio programa.
   - II [▶ 2:55:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10522s) ([[wiki/obras/pinga-fogo/vida-de-chico|Chico por ele mesmo]])
 - **automação**: Mecanização do trabalho que, para Emmanuel, aliviará o trabalho rude em troca do preço da paz e nos faz viver o futuro.
   - I [▶ 1:11:17](https://www.youtube.com/watch?v=v5waIS1qedA&t=4277s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#O período de transformação|Sociedade e moral]]) · II [▶ 0:31:08](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1868s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A máquina e a presença do futuro|Sociedade e moral]])
@@ -80,7 +80,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 3:08:30](https://www.youtube.com/watch?v=GNaG1qijyp0&t=11310s) ([[wiki/obras/pinga-fogo/vida-de-chico#"A dor Xavier não é maior que a dor Almeida"|Chico por ele mesmo]])
 - **bom samaritano**: Parábola de Jesus citada por Chico para sustentar que os condenados são doentes a tratar, na resposta sobre a pena de morte. Ver [[wiki/conceitos/parabola-do-bom-samaritano]].
   - II [▶ 1:18:49](https://www.youtube.com/watch?v=GNaG1qijyp0&t=4729s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A pena de morte e o bom samaritano|Sociedade e moral]])
-- **Brasil**: País cuja situação política Chico considera digna e que homenageia em poema; pede oração e vigilância por ele.
+- **Brasil**: País cuja situação política Chico considera digna e que é louvado no poema psicografado no Programa II; pede oração e vigilância por ele.
   - II [▶ 0:37:04](https://www.youtube.com/watch?v=GNaG1qijyp0&t=2224s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A posição do Brasil e a ordem|Sociedade e moral]]) · II [▶ 3:34:25](https://www.youtube.com/watch?v=GNaG1qijyp0&t=12865s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#O poema ao Brasil, no fim do segundo programa|Mediunidade e psicografia]])
 - **Brasil para Cristo**: Movimento religioso evangélico ligado a Manoel de Melo, citado na pergunta sobre Caim e Abel.
   - I [▶ 0:48:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=2896s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina#Caim, Abel e a terra de Nod|Reencarnação e justiça divina]])
@@ -137,9 +137,9 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:43:50](https://www.youtube.com/watch?v=v5waIS1qedA&t=6230s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Reprodução assistida: o "tubo de ensaio"|Ciência e Espiritismo]])
 - **Comunhão Espírita Cristã**: Instituição espírita de Uberaba ligada a Chico Xavier, mencionada na apresentação inicial do Programa I.
   - I [▶ 0:05:47](https://www.youtube.com/watch?v=v5waIS1qedA&t=347s)
-- **comunicação dos mortos**: Comunicação de desencarnados por médiuns; Chico explica por que seu pai, falecido em 1938, aparentemente nunca se manifestou. Ver [[wiki/conceitos/manifestacoes-espiritas]].
+- **comunicação dos mortos**: Comunicação de desencarnados por médiuns; Chico explica por que o pai do entrevistador Vicente Leporace, falecido em 1938, aparentemente nunca se manifestou. Ver [[wiki/conceitos/manifestacoes-espiritas]].
   - II [▶ 2:25:20](https://www.youtube.com/watch?v=GNaG1qijyp0&t=8720s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#O pai que nunca se manifestou|Morte e vida espiritual]])
-- **Comunidade do Embu**: Comunidade artesanal de São Paulo citada na pergunta sobre os hippies brasileiros.
+- **Comunidade do Embu**: Comunidade artesanal da Grande São Paulo que Chico diz ter visitado, ao responder sobre os hippies brasileiros.
   - II [▶ 1:46:48](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6408s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#Os hippies e o trabalho que oferecem|Sociedade e moral]])
 - **conformismo**: Atitude que, segundo Chico, o Espiritismo não prega; pede paciência e cooperação com as leis.
   - I [▶ 1:14:37](https://www.youtube.com/watch?v=v5waIS1qedA&t=4477s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#O Espiritismo não prega o conformismo|Sociedade e moral]])
@@ -173,7 +173,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:25:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=5140s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#A Lua, a corrida espacial e a pluralidade dos mundos|Ciência e Espiritismo]])
 - **culpa**: Sentimento que, nos complexos de culpa, prende o Espírito a estados inferiores, segundo Chico, após a morte. Ver [[wiki/conceitos/culpa]].
   - II [▶ 1:58:38](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7118s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#A morte suave e a responsabilidade do tamanho do conhecimento|Morte e vida espiritual]])
-- **cura**: Alívio de enfermidades, perguntada sobre os espíritos da Umbanda; Chico diz respeitar o trabalho curativo, sem estudá-lo.
+- **cura**: Alívio de enfermidades, perguntada sobre os espíritos da Umbanda; Chico pede respeito pela demora das curas, que pode ocorrer em nosso benefício.
   - I [▶ 1:47:11](https://www.youtube.com/watch?v=v5waIS1qedA&t=6431s) ([[wiki/obras/pinga-fogo/jesus-e-as-religioes#Respeito à Umbanda (Programa I)|Jesus e as religiões]])
 
 ## D
@@ -186,7 +186,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 0:37:04](https://www.youtube.com/watch?v=GNaG1qijyp0&t=2224s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A posição do Brasil e a ordem|Sociedade e moral]])
 - **desdobramento**: Saída parcial do Espírito durante o corpo em repouso; na criogenia, o espírito poderia até exercer tarefas em desdobramento. Ver [[wiki/conceitos/desdobramento]].
   - II [▶ 1:28:20](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5300s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Criogenia: onde fica o Espírito|Ciência e Espiritismo]])
-- **desdobramento pelo sono**: Socorro espiritual durante o sono, segundo relato do Dr. Fritz sobre o auxílio a Chico enquanto dormia. Ver [[wiki/conceitos/desdobramento]].
+- **desdobramento pelo sono**: Socorro espiritual durante o sono, segundo a fala do Dr. Fritz relatada por Chico sobre o auxílio que os encarnados recebem enquanto dormem. Ver [[wiki/conceitos/desdobramento]].
   - I [▶ 0:41:46](https://www.youtube.com/watch?v=v5waIS1qedA&t=2506s) ([[wiki/obras/pinga-fogo/vida-de-chico#A doença dos olhos como "bênção"|Chico por ele mesmo]])
 - **desencarnação** (também: desencarnado): Passagem do Espírito deixando o corpo físico; Chico fala da violenta e da suave, e dos desencarnados que se comunicam. Ver [[wiki/conceitos/morte]].
   - I [▶ 0:20:38](https://www.youtube.com/watch?v=v5waIS1qedA&t=1238s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina#Mediunidade não dá privilégio, e a morte violenta|Reencarnação e justiça divina]]) · I [▶ 0:24:08](https://www.youtube.com/watch?v=v5waIS1qedA&t=1448s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia|Mediunidade e psicografia]]) · I [▶ 0:43:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=2620s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Cremação no Programa I: 72 horas de expectação|Morte e vida espiritual]]) · I [▶ 1:42:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=6136s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Lágrimas de saudade e de revolta|Morte e vida espiritual]]) · II [▶ 0:19:25](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1165s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Médicos desencarnados e o retorno à Terra|Morte e vida espiritual]]) · II [▶ 1:57:06](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7026s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Cremação no Programa II: o plano espiritual admite?|Morte e vida espiritual]]) · II [▶ 2:25:20](https://www.youtube.com/watch?v=GNaG1qijyp0&t=8720s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#O pai que nunca se manifestou|Morte e vida espiritual]])
@@ -233,7 +233,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 2:44:59](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9899s) ([[wiki/obras/pinga-fogo/vida-de-chico#"Eu também sou corintiano"|Chico por ele mesmo]])
 - **Estação da Luz**: Estação ferroviária de São Paulo onde, segundo Chico, Hebe Camargo distribuía cobertores aos necessitados.
   - II [▶ 2:55:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10522s) ([[wiki/obras/pinga-fogo/vida-de-chico|Chico por ele mesmo]])
-- **Euryclides Zerbini**: Cirurgião brasileiro de transplantes cardíacos, citado na pergunta de Chico sobre a rejeição.
+- **Euryclides Zerbini**: Cirurgião brasileiro de transplantes cardíacos, citado na pergunta de Saulo Gomes sobre os transplantes.
   - II [▶ 1:53:28](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6808s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Transplantes de coração e rejeição|Ciência e Espiritismo]])
 - **Evangelho**: Mensagem de Jesus citada por Chico no Natal e como caminho de uma morte tranquila.
   - II [▶ 1:58:38](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7118s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#A morte suave e a responsabilidade do tamanho do conhecimento|Morte e vida espiritual]]) · II [▶ 3:41:01](https://www.youtube.com/watch?v=GNaG1qijyp0&t=13261s) ([[wiki/obras/pinga-fogo/jesus-e-as-religioes#A despedida: o Natal nos três templos|Jesus e as religiões]])
@@ -248,7 +248,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 0:31:08](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1868s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A máquina e a presença do futuro|Sociedade e moral]]) · II [▶ 2:47:35](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10055s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Homossexualidade e mudança de sexo entre encarnações|Sexualidade e família]]) · II [▶ 2:57:47](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10667s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#O amor livre e as "represas"|Sexualidade e família]])
 - **Fátima**: Santuário católico citado na pergunta sobre milagres da Igreja e santos que deixam mensagens.
   - II [▶ 2:01:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7282s) ([[wiki/obras/pinga-fogo/jesus-e-as-religioes#As hóstias abençoadas na infância|Jesus e as religiões]])
-- **fecundidade espiritual**: Expressão de Emmanuel citada por Chico ao falar de quem não tem filhos pela carne e produz amor e serviço.
+- **fecundidade espiritual**: Expressão de Chico para a transmissão dos valores do espírito, a que toda criatura é chamada além da fecundidade física.
   - I [▶ 1:38:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=5896s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#As "condições da alma humana"|Sexualidade e família]])
 - **fertilização in vitro**: Bebê de proveta; Chico diz que a reencarnação no tubo de ensaio poderá ocorrer com menos traumas.
   - I [▶ 1:43:50](https://www.youtube.com/watch?v=v5waIS1qedA&t=6230s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Reprodução assistida: o "tubo de ensaio"|Ciência e Espiritismo]])
@@ -264,7 +264,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 0:10:48](https://www.youtube.com/watch?v=GNaG1qijyp0&t=648s) · II [▶ 2:32:26](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9146s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#O desquite como carro sem motor|Sexualidade e família]]) · II [▶ 3:45:33](https://www.youtube.com/watch?v=GNaG1qijyp0&t=13533s)
 - **Freud** (também: Sigmund Freud): Criador da psicanálise, citado na discussão de complexos e da educação dos filhos.
   - I [▶ 1:43:50](https://www.youtube.com/watch?v=v5waIS1qedA&t=6230s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Reprodução assistida: o "tubo de ensaio"|Ciência e Espiritismo]]) · II [▶ 1:07:52](https://www.youtube.com/watch?v=GNaG1qijyp0&t=4072s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Os jovens como "nossos continuadores"|Sexualidade e família]])
-- **frustração afetiva**: Fome da alma que, segundo Chico, está por trás de condições sexuais inversivas, pedindo respeito e legislação humana.
+- **frustração afetiva**: Tipo de fome que, segundo Chico, aflige milhões de pessoas, lota sanatórios e gera obsessão; ele pede respeito e leis que a evitem.
   - II [▶ 2:47:35](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10055s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Homossexualidade e mudança de sexo entre encarnações|Sexualidade e família]])
 
 ## G
@@ -279,7 +279,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 2:51:02](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10262s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina|Reencarnação e justiça divina]])
 - **governador espiritual da Terra**: Expressão associada a Jesus como guia espiritual do planeta, citada na resposta sobre conquistas e armas.
   - II [▶ 3:17:24](https://www.youtube.com/watch?v=GNaG1qijyp0&t=11844s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#Ciência na Lua, amor ainda por praticar|Sociedade e moral]])
-- **gratuidade da mediunidade**: Princípio de que a mediunidade é desinteressada; Chico o explica ao pai, e os livros pertencem a obras de caridade. Ver [[wiki/conceitos/mercantilizacao-da-mediunidade]].
+- **gratuidade da mediunidade**: Princípio de que a mediunidade é desinteressada; Chico explica ao pai que os livros são dos Espíritos e não podem ser vendidos em proveito próprio. Ver [[wiki/conceitos/mercantilizacao-da-mediunidade]].
   - II [▶ 2:12:08](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7928s) ([[wiki/obras/pinga-fogo/vida-de-chico#"Vender o trabalho dos bons espíritos, isso não é possível"|Chico por ele mesmo]])
 - **guerra do Vietnã**: Conflito citado na pergunta sobre a violência atual, que Emmanuel vê como sinal de um período de transformação.
   - I [▶ 1:11:17](https://www.youtube.com/watch?v=v5waIS1qedA&t=4277s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#O período de transformação|Sociedade e moral]])
@@ -302,7 +302,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:38:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=5896s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#As "condições da alma humana"|Sexualidade e família]]) · II [▶ 2:47:35](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10055s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Homossexualidade e mudança de sexo entre encarnações|Sexualidade e família]])
 - **Humberto de Campos**: Escritor desencarnado cujo livro sobre Judas é lembrado por Almir antes do primeiro intervalo. Ver [[wiki/personalidades/humberto-de-campos]].
   - I [▶ 0:34:39](https://www.youtube.com/watch?v=v5waIS1qedA&t=2079s)
-- **humildade**: Virtude com que Chico se declara sem qualidades para o lugar que ocupa e recusa o autógrafo e o papel de mestre. Ver [[wiki/conceitos/humildade]].
+- **humildade**: Virtude com que Chico se declara sem qualidades para o lugar que ocupa e dispensa títulos de tratamento. Ver [[wiki/conceitos/humildade]].
   - I [▶ 0:05:47](https://www.youtube.com/watch?v=v5waIS1qedA&t=347s) · I [▶ 0:24:08](https://www.youtube.com/watch?v=v5waIS1qedA&t=1448s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia|Mediunidade e psicografia]]) · II [▶ 0:17:05](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1025s) ([[wiki/obras/pinga-fogo/vida-de-chico#"Apenas Chico e já é demais"|Chico por ele mesmo]]) · II [▶ 2:55:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10522s) ([[wiki/obras/pinga-fogo/vida-de-chico|Chico por ele mesmo]]) · II [▶ 3:01:51](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10911s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#A renúncia a escrever em nome próprio e a revisão de Emmanuel|Mediunidade e psicografia]])
 - **humor**: Traço de Chico nos programas, presente no episódio do avião, na loteria esportiva e na história do pai.
   - I [▶ 1:31:30](https://www.youtube.com/watch?v=v5waIS1qedA&t=5490s) ([[wiki/obras/pinga-fogo/vida-de-chico#O avião de 1959|Chico por ele mesmo]]) · I [▶ 1:37:27](https://www.youtube.com/watch?v=v5waIS1qedA&t=5847s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A loteria esportiva e o Pelé|Sociedade e moral]]) · II [▶ 2:23:23](https://www.youtube.com/watch?v=GNaG1qijyp0&t=8603s) ([[wiki/obras/pinga-fogo/vida-de-chico#"Ganhamos por outra loteria"|Chico por ele mesmo]]) · II [▶ 2:44:59](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9899s) ([[wiki/obras/pinga-fogo/vida-de-chico#"Eu também sou corintiano"|Chico por ele mesmo]])
@@ -317,7 +317,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 1:43:30](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6210s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Transcomunicação: da mediunidade à ciência|Ciência e Espiritismo]]) · II [▶ 1:58:38](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7118s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#A morte suave e a responsabilidade do tamanho do conhecimento|Morte e vida espiritual]])
 - **inconsciente**: Hipótese de que a psicografia viria do inconsciente do médium, discutida a partir dos mais de 400 autores que assinam suas obras.
   - I [▶ 0:37:13](https://www.youtube.com/watch?v=v5waIS1qedA&t=2233s) ([[wiki/obras/pinga-fogo/vida-de-chico#Três empregos, e nenhum tempo para ler 400 autores|Chico por ele mesmo]]) · I [▶ 1:01:24](https://www.youtube.com/watch?v=v5waIS1qedA&t=3684s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#"Eles escreveram à maneira deles": a hipótese do inconsciente|Mediunidade e psicografia]])
-- **incorporação**: Manifestação do Espírito pelo organismo do médium; Chico duvida que o doutor Fritz se integre simultaneamente a vários médiuns. Ver [[wiki/conceitos/mediunidade]].
+- **incorporação**: Manifestação do Espírito pelo organismo do médium; Chico acha difícil a integração do doutor Fritz com outro médium e pede estudo in loco. Ver [[wiki/conceitos/mediunidade]].
   - II [▶ 0:56:09](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3369s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#O doutor Fritz depois de Arigó|Mediunidade e psicografia]])
 - **Irmão X**: Autor espiritual citado por Chico entre os que assinam livros por ele psicografados.
   - I [▶ 0:14:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=880s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia|Mediunidade e psicografia]])
@@ -356,7 +356,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
 
 - **lágrimas**: Choro pela perda de filho; as de gratidão e saudade fazem bem ao desencarnado, as de revolta o prejudicam.
   - I [▶ 1:42:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=6136s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Lágrimas de saudade e de revolta|Morte e vida espiritual]])
-- **Liba Friedman**: Jornalista da bancada do Programa II; pergunta por que as grandes conquistas humanas viram armas de extermínio.
+- **Liba Friedman**: Jornalista presente ao Programa II, representando uma revista; pergunta por que as grandes conquistas humanas viram armas de extermínio.
   - II [▶ 3:17:24](https://www.youtube.com/watch?v=GNaG1qijyp0&t=11844s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#Ciência na Lua, amor ainda por praticar|Sociedade e moral]])
 - **liberdade**: Valor que Chico defende em Jesus Cristo contra ideologias desagregadoras, ao falar da situação do Brasil. Ver [[wiki/conceitos/leis-morais/lei-de-liberdade]].
   - II [▶ 0:37:04](https://www.youtube.com/watch?v=GNaG1qijyp0&t=2224s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A posição do Brasil e a ordem|Sociedade e moral]])
@@ -374,7 +374,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 2:01:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7282s) ([[wiki/obras/pinga-fogo/jesus-e-as-religioes#As hóstias abençoadas na infância|Jesus e as religiões]])
 - **Lua**: Satélite onde, segundo Emmanuel, poderá haver cidades de vidro e bases científicas, se não houver guerra de extermínio.
   - I [▶ 1:25:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=5140s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#A Lua, a corrida espacial e a pluralidade dos mundos|Ciência e Espiritismo]])
-- **Luiz Gallon**: Pessoa do auditório do Programa II citada após o intervalo, quando Saulo escolhe alguém para perguntar.
+- **Luiz Gallon**: Diretor de TV do Programa II, a quem Almir pede fundo musical e que avisa das trocas de fita.
   - II [▶ 0:50:53](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3053s)
 - **luto**: Dor pela morte de um ente querido, tema da pergunta sobre se lágrimas prejudicam o filho desencarnado.
   - I [▶ 1:42:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=6136s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Lágrimas de saudade e de revolta|Morte e vida espiritual]])
@@ -387,9 +387,9 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 0:48:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=2896s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina#Caim, Abel e a terra de Nod|Reencarnação e justiça divina]])
 - **Manuel da Nóbrega**: Jesuíta fundador de São Paulo, cuja personalidade Chico confirma que Emmanuel foi em vida, por testemunho do próprio Emmanuel.
   - II [▶ 1:24:47](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5087s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Emmanuel e o padre Manuel da Nóbrega|Mediunidade e psicografia]])
-- **Marcel Proust**: Escritor citado entre autores cujo estilo aparece em comunicações psicografadas, na discussão sobre a hipótese do inconsciente.
+- **Marcel Proust**: Escritor citado por Scantimburgo como exemplo de estilo imitado conscientemente, na discussão sobre a hipótese do inconsciente.
   - I [▶ 1:01:24](https://www.youtube.com/watch?v=v5waIS1qedA&t=3684s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#"Eles escreveram à maneira deles": a hipótese do inconsciente|Mediunidade e psicografia]])
-- **materialização**: Fenômeno em que Espíritos se tornam visíveis em sessão; Chico explica por que ele os via e o amigo não. Ver [[wiki/conceitos/aparicoes]].
+- **materialização**: Fenômeno em que Espíritos se tornam visíveis em sessão; Chico explica por que o professor Beni os viu e o amigo não. Ver [[wiki/conceitos/aparicoes]].
   - I [▶ 0:20:38](https://www.youtube.com/watch?v=v5waIS1qedA&t=1238s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina#Mediunidade não dá privilégio, e a morte violenta|Reencarnação e justiça divina]]) · II [▶ 2:09:53](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7793s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Por que uns veem a materialização e outros não|Mediunidade e psicografia]])
 - **Mecanismos da Mediunidade**: Livro de André Luiz psicografado por Chico com Waldo Vieira, de conteúdo técnico, citado ao contar como o escreveu. Ver [[wiki/obras/mecanismos-da-mediunidade]].
   - I [▶ 1:20:12](https://www.youtube.com/watch?v=v5waIS1qedA&t=4812s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Os livros técnicos de André Luiz e a poesia no alho|Mediunidade e psicografia]])
@@ -401,7 +401,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 2:05:39](https://www.youtube.com/watch?v=v5waIS1qedA&t=7539s) ([[wiki/obras/pinga-fogo/vida-de-chico#A mãe que ensinou a orar|Chico por ele mesmo]])
 - **medo da morte**: Receio que Chico confessa no voo de 1959, quando Emmanuel o aconselha a morrer com educação. Ver [[wiki/conceitos/medo]].
   - I [▶ 1:31:30](https://www.youtube.com/watch?v=v5waIS1qedA&t=5490s) ([[wiki/obras/pinga-fogo/vida-de-chico#O avião de 1959|Chico por ele mesmo]])
-- **Meimei**: Espírito poeta citado por Chico entre os autores de livros psicografados. Ver [[wiki/personalidades/meimei]].
+- **Meimei**: Espírito que, segundo Chico, foi uma jovem professora mineira, citado entre os autores de livros psicografados. Ver [[wiki/personalidades/meimei]].
   - I [▶ 0:14:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=880s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia|Mediunidade e psicografia]])
 - **mente**: Segundo Chico, a mente não depende do cérebro, ideia ligada ao corpo espiritual modelador do físico.
   - II [▶ 1:03:36](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3816s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Kirlian, bioplasma e o perispírito como "mediador da vida"|Ciência e Espiritismo]])
@@ -417,7 +417,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 1:58:38](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7118s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#A morte suave e a responsabilidade do tamanho do conhecimento|Morte e vida espiritual]])
 - **mortes coletivas**: Mortes em guerras e catástrofes, que Chico explica como provações coletivas e resgate de débitos contraídos em grupo.
   - II [▶ 1:56:00](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6960s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina#Mortes coletivas|Reencarnação e justiça divina]])
-- **movimento hippie**: Movimento juvenil que Chico diz não conhecer pelo nome, sem julgá-lo, respeitando o trabalho artesanal dos hippies brasileiros.
+- **movimento hippie**: Movimento juvenil cuja palavra Chico diz não conhecer etimologicamente; não o julga e respeita o trabalho artesanal dos hippies brasileiros.
   - II [▶ 1:46:48](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6408s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#Os hippies e o trabalho que oferecem|Sociedade e moral]])
 - **mundo espiritual**: Plano em que vivem os desencarnados, onde, por exemplo, Kennedy continuaria trabalhando pela fraternidade entre os povos. Ver [[wiki/conceitos/vida-espirita]].
   - I [▶ 0:40:25](https://www.youtube.com/watch?v=v5waIS1qedA&t=2425s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual|Morte e vida espiritual]])
@@ -439,7 +439,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 1:07:52](https://www.youtube.com/watch?v=GNaG1qijyp0&t=4072s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Os jovens como "nossos continuadores"|Sexualidade e família]]) · II [▶ 1:36:07](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5767s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Planejar a família em vez de abortar|Sexualidade e família]])
 - **O Livro dos Médiuns**: Obra de Allan Kardec sobre a prática mediúnica, citada por Chico ao tratar de formas de vida em outros mundos. Ver [[wiki/obras/livro-dos-mediuns]].
   - I [▶ 0:14:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=880s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia|Mediunidade e psicografia]]) · II [▶ 1:00:24](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3624s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Que forma terão os habitantes de outros mundos|Ciência e Espiritismo]])
-- **O Manuscrito do Purgatório**: Obra citada por Chico entre os exemplos de comunicações de além-túmulo na discussão sobre o inconsciente do médium.
+- **O Manuscrito do Purgatório**: Livro citado por Herculano Pires como exemplo de psicografia no meio católico, na discussão sobre o inconsciente do médium.
   - I [▶ 1:01:24](https://www.youtube.com/watch?v=v5waIS1qedA&t=3684s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#"Eles escreveram à maneira deles": a hipótese do inconsciente|Mediunidade e psicografia]])
 - **obsessão**: Influência de Espíritos sobre pessoas, citada por Chico ao responder sobre homossexualidade e transexualidade. Ver [[wiki/conceitos/obsessao]].
   - II [▶ 2:47:35](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10055s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Homossexualidade e mudança de sexo entre encarnações|Sexualidade e família]])
@@ -447,7 +447,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:31:30](https://www.youtube.com/watch?v=v5waIS1qedA&t=5490s) ([[wiki/obras/pinga-fogo/vida-de-chico#O avião de 1959|Chico por ele mesmo]]) · I [▶ 2:05:39](https://www.youtube.com/watch?v=v5waIS1qedA&t=7539s) ([[wiki/obras/pinga-fogo/vida-de-chico#A mãe que ensinou a orar|Chico por ele mesmo]]) · II [▶ 0:37:04](https://www.youtube.com/watch?v=GNaG1qijyp0&t=2224s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A posição do Brasil e a ordem|Sociedade e moral]]) · II [▶ 3:08:30](https://www.youtube.com/watch?v=GNaG1qijyp0&t=11310s) ([[wiki/obras/pinga-fogo/vida-de-chico#"A dor Xavier não é maior que a dor Almeida"|Chico por ele mesmo]])
 - **origem do espírito**: Pergunta sobre de onde vêm os espíritos com o crescimento da população, no contexto da reencarnação. Ver [[wiki/conceitos/principio-inteligente]].
   - II [▶ 2:43:30](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9810s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina|Reencarnação e justiça divina]])
-- **Oscar Wilde**: Escritor citado entre comunicantes que escreveriam à sua maneira, no debate sobre o inconsciente do médium.
+- **Oscar Wilde**: Escritor cuja obra Trevor Smith teria psicografado, caso citado por Scantimburgo no debate sobre o inconsciente do médium.
   - I [▶ 1:01:24](https://www.youtube.com/watch?v=v5waIS1qedA&t=3684s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#"Eles escreveram à maneira deles": a hipótese do inconsciente|Mediunidade e psicografia]])
 
 ## P
@@ -464,7 +464,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 1:24:47](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5087s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Emmanuel e o padre Manuel da Nóbrega|Mediunidade e psicografia]])
 - **Paulo de Tarso**: Apóstolo cuja exortação a Tito 3:1-2, transmitida de Emmanuel, Chico lê no início do Programa II. Ver [[wiki/personalidades/paulo-de-tarso]].
   - II [▶ 0:06:58](https://www.youtube.com/watch?v=GNaG1qijyp0&t=418s) ([[wiki/obras/pinga-fogo/jesus-e-as-religioes#Abertura: Tito 3:1-2, transmitido de Emmanuel|Jesus e as religiões]])
-- **Paulo e Estêvão**: Romance de Emmanuel psicografado por Chico, sobre o qual ele afirma ter visto as cenas como num cinema. Ver [[wiki/obras/paulo-e-estevao]].
+- **Paulo e Estêvão**: Romance de Emmanuel psicografado por Chico, que Herculano Pires considera a obra-prima de sua mediunidade no romance. Ver [[wiki/obras/paulo-e-estevao]].
   - I [▶ 0:29:33](https://www.youtube.com/watch?v=v5waIS1qedA&t=1773s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Os romances romanos: a mente serena e a visão como de cinema|Mediunidade e psicografia]])
 - **pecuária**: Criação de animais que Chico vê como necessidade ainda por alguns milênios, apesar de sua vergonha de matar para comer.
   - II [▶ 2:43:30](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9810s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina|Reencarnação e justiça divina]])
@@ -478,8 +478,6 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 1:18:49](https://www.youtube.com/watch?v=GNaG1qijyp0&t=4729s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#A pena de morte e o bom samaritano|Sociedade e moral]])
 - **perispírito** (também: corpo espiritual): Corpo espiritual que liga o Espírito ao físico; discutido nas operações plásticas, no bebê de proveta e na fotografia Kirlian. Ver [[wiki/conceitos/perispirito]].
   - I [▶ 1:43:50](https://www.youtube.com/watch?v=v5waIS1qedA&t=6230s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Reprodução assistida: o "tubo de ensaio"|Ciência e Espiritismo]]) · II [▶ 0:53:10](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3190s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Cirurgia plástica e perispírito|Ciência e Espiritismo]]) · II [▶ 1:03:36](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3816s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Kirlian, bioplasma e o perispírito como "mediador da vida"|Ciência e Espiritismo]]) · II [▶ 1:28:20](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5300s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Criogenia: onde fica o Espírito|Ciência e Espiritismo]]) · II [▶ 1:36:07](https://www.youtube.com/watch?v=GNaG1qijyp0&t=5767s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#Planejar a família em vez de abortar|Sexualidade e família]])
-- **perturbação**: Estado de desorientação do Espírito após a morte, citado ao explicar por que seu pai ainda não se comunicou. Ver [[wiki/conceitos/perturbacao]].
-  - II [▶ 2:25:20](https://www.youtube.com/watch?v=GNaG1qijyp0&t=8720s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#O pai que nunca se manifestou|Morte e vida espiritual]])
 - **Pinga-Fogo**: Programa de entrevistas da TV Tupi em que Chico Xavier respondeu à bancada e ao público em 1971; títulos das duas edições.
   - I [▶ 0:05:47](https://www.youtube.com/watch?v=v5waIS1qedA&t=347s) · I [▶ 1:29:43](https://www.youtube.com/watch?v=v5waIS1qedA&t=5383s) · I [▶ 2:11:02](https://www.youtube.com/watch?v=v5waIS1qedA&t=7862s) · II [▶ 0:01:00](https://www.youtube.com/watch?v=GNaG1qijyp0&t=60s) · II [▶ 0:25:19](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1519s) · II [▶ 0:50:53](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3053s) · II [▶ 1:16:05](https://www.youtube.com/watch?v=GNaG1qijyp0&t=4565s) · II [▶ 2:52:52](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10372s) · II [▶ 3:38:54](https://www.youtube.com/watch?v=GNaG1qijyp0&t=13134s)
 - **Piratininga**: Nome antigo do planalto de São Paulo, citado na resposta sobre Emmanuel e Manuel da Nóbrega.
@@ -492,7 +490,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:25:40](https://www.youtube.com/watch?v=v5waIS1qedA&t=5140s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#A Lua, a corrida espacial e a pluralidade dos mundos|Ciência e Espiritismo]]) · II [▶ 1:00:24](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3624s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Que forma terão os habitantes de outros mundos|Ciência e Espiritismo]])
 - **poesia mediúnica** (também: poema psicografado): Poema recebido por Chico ao vivo e lido no programa, em louvor ao Brasil e ao novo milênio. Ver [[wiki/conceitos/psicografia]].
   - I [▶ 2:02:23](https://www.youtube.com/watch?v=v5waIS1qedA&t=7343s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#O soneto de Ciro Costa, no fim do primeiro programa|Mediunidade e psicografia]]) · II [▶ 3:34:25](https://www.youtube.com/watch?v=GNaG1qijyp0&t=12865s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#O poema ao Brasil, no fim do segundo programa|Mediunidade e psicografia]])
-- **Praça da República**: Praça paulistana associada, na pergunta, aos hippies e à feira de artesanato.
+- **Praça da República**: Praça paulistana que Chico diz visitar com frequência, ao responder sobre os hippies e seu artesanato.
   - II [▶ 1:46:48](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6408s) ([[wiki/obras/pinga-fogo/sociedade-e-moral#Os hippies e o trabalho que oferecem|Sociedade e moral]])
 - **predestinação**: Ideia de que Judas cumpria um programa; Chico responde que somos responsáveis por resistir às tendências.
   - I [▶ 1:52:21](https://www.youtube.com/watch?v=v5waIS1qedA&t=6741s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina#Judas e a predestinação|Reencarnação e justiça divina]])
@@ -520,7 +518,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:54:56](https://www.youtube.com/watch?v=v5waIS1qedA&t=6896s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia|Mediunidade e psicografia]])
 - **psiquiatria**: Ciência médica que, segundo Chico, ajudará a educar o amor e a lidar com complexos de Édipo e Electra.
   - I [▶ 1:43:50](https://www.youtube.com/watch?v=v5waIS1qedA&t=6230s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Reprodução assistida: o "tubo de ensaio"|Ciência e Espiritismo]])
-- **Psychic News**: Publicação inglesa de pesquisa psíquica citada na pergunta sobre fotografia Kirlian e perispírito.
+- **Psychic News**: Jornal londrino citado por Chico, na resposta sobre a fotografia Kirlian e o perispírito.
   - II [▶ 1:03:36](https://www.youtube.com/watch?v=GNaG1qijyp0&t=3816s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Kirlian, bioplasma e o perispírito como "mediador da vida"|Ciência e Espiritismo]])
 
 ## R
@@ -539,11 +537,11 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - II [▶ 3:01:51](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10911s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#A renúncia a escrever em nome próprio e a revisão de Emmanuel|Mediunidade e psicografia]])
 - **respeito às religiões**: Atitude de Chico ao tratar da Umbanda, da Igreja Católica e do ecumenismo, vendo todos como uma só família.
   - I [▶ 1:47:11](https://www.youtube.com/watch?v=v5waIS1qedA&t=6431s) ([[wiki/obras/pinga-fogo/jesus-e-as-religioes#Respeito à Umbanda (Programa I)|Jesus e as religiões]])
-- **responsabilidade**: Dever de resistir às tendências inferiores e de responder pelas imagens que passam pelo médium, segundo Chico. Ver [[wiki/conceitos/responsabilidade]].
+- **responsabilidade**: Dever de resistir às tendências inferiores e de responder pelas imagens que criamos na mente dos outros, segundo Chico. Ver [[wiki/conceitos/responsabilidade]].
   - I [▶ 1:52:21](https://www.youtube.com/watch?v=v5waIS1qedA&t=6741s) ([[wiki/obras/pinga-fogo/reencarnacao-e-justica-divina#Judas e a predestinação|Reencarnação e justiça divina]]) · II [▶ 2:21:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=8482s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#"Responsáveis pelas imagens que criamos na mente dos nossos irmãos"|Mediunidade e psicografia]])
 - **ressurreição de Jesus**: Acontecimento citado na resposta sobre comunicação eletrônica e imortalidade, com a civilização cristã.
   - II [▶ 1:43:30](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6210s) ([[wiki/obras/pinga-fogo/ciencia-e-espiritismo#Transcomunicação: da mediunidade à ciência|Ciência e Espiritismo]]) · II [▶ 1:58:38](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7118s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#A morte suave e a responsabilidade do tamanho do conhecimento|Morte e vida espiritual]])
-- **revista Realidade**: Revista citada nos programas; Chico a menciona ao tratar das receitas homeopáticas e da obra não psicografada.
+- **revista Realidade**: Revista citada pelo reitor Domingos Pimentel de Ulhoa nas perguntas sobre as receitas homeopáticas e a obra não psicografada.
   - II [▶ 0:46:40](https://www.youtube.com/watch?v=GNaG1qijyp0&t=2800s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Receitas homeopáticas, alívio e proselitismo|Mediunidade e psicografia]]) · II [▶ 3:01:51](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10911s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#A renúncia a escrever em nome próprio e a revisão de Emmanuel|Mediunidade e psicografia]])
 - **revolta**: Estado de rebeldia diante da morte que, segundo Chico, prejudica tanto o desencarnado quanto o encarnado.
   - I [▶ 1:42:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=6136s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Lágrimas de saudade e de revolta|Morte e vida espiritual]])
@@ -554,7 +552,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:01:24](https://www.youtube.com/watch?v=v5waIS1qedA&t=3684s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#"Eles escreveram à maneira deles": a hipótese do inconsciente|Mediunidade e psicografia]])
 - **Santa Clara de Montefalco**: Santa citada por Chico, com Santa Brígida, como exemplo de fenômenos de natureza mediúnica na história.
   - I [▶ 1:01:24](https://www.youtube.com/watch?v=v5waIS1qedA&t=3684s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#"Eles escreveram à maneira deles": a hipótese do inconsciente|Mediunidade e psicografia]])
-- **Santa Teresinha de Lisieux**: Santa católica citada na pergunta sobre santos que enviam mensagens pelo Espiritismo.
+- **Santa Teresinha de Lisieux**: Santa católica de cujo altar, em Pedro Leopoldo, Chico relata ter visto partirem rosas trazidas por desencarnados.
   - II [▶ 2:01:22](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7282s) ([[wiki/obras/pinga-fogo/jesus-e-as-religioes#As hóstias abençoadas na infância|Jesus e as religiões]])
 - **Santos**: Time de futebol de Pelé, citado na pergunta bem-humorada sobre esportes e sofrimento do Corinthians.
   - II [▶ 2:44:59](https://www.youtube.com/watch?v=GNaG1qijyp0&t=9899s) ([[wiki/obras/pinga-fogo/vida-de-chico#"Eu também sou corintiano"|Chico por ele mesmo]])
@@ -564,7 +562,7 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
   - I [▶ 1:42:16](https://www.youtube.com/watch?v=v5waIS1qedA&t=6136s) ([[wiki/obras/pinga-fogo/morte-e-vida-espiritual#Lágrimas de saudade e de revolta|Morte e vida espiritual]])
 - **Saulo Gomes**: Jornalista da bancada nos dois programas; no Programa II escolhe perguntas do auditório e tem sua despedida da televisão anotada.
   - I [▶ 0:09:33](https://www.youtube.com/watch?v=v5waIS1qedA&t=573s) · II [▶ 0:10:48](https://www.youtube.com/watch?v=GNaG1qijyp0&t=648s) · II [▶ 2:52:52](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10372s) · II [▶ 3:45:33](https://www.youtube.com/watch?v=GNaG1qijyp0&t=13533s)
-- **sessão mediúnica**: Reunião em que Chico presenciou materialização, citada para explicar diferenças de percepção entre os presentes. Ver [[wiki/conceitos/grupo-mediunico]].
+- **sessão mediúnica**: Reunião em que o professor Beni presenciou materialização, citada para explicar diferenças de percepção entre os presentes. Ver [[wiki/conceitos/grupo-mediunico]].
   - II [▶ 2:09:53](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7793s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Por que uns veem a materialização e outros não|Mediunidade e psicografia]])
 - **sexo**: Terreno em que o amor, para Chico citando Emmanuel, deve ser responsável, com lei, compromisso e monogamia.
   - II [▶ 2:57:47](https://www.youtube.com/watch?v=GNaG1qijyp0&t=10667s) ([[wiki/obras/pinga-fogo/sexualidade-e-familia#O amor livre e as "represas"|Sexualidade e família]])
@@ -626,12 +624,12 @@ Nomes, obras e conceitos que aparecem nas respostas de Chico Xavier nos dois pro
 
 - **Waldo Vieira**: Médium a quem Chico enviava pelo correio os capítulos de livros de André Luiz psicografados em parceria. Ver [[wiki/personalidades/waldo-vieira]].
   - I [▶ 1:20:12](https://www.youtube.com/watch?v=v5waIS1qedA&t=4812s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Os livros técnicos de André Luiz e a poesia no alho|Mediunidade e psicografia]])
-- **Weaker Batista**: Pessoa citada no episódio do pai de Chico, cambista de loteria doente em 1939.
+- **Weaker Batista**: Amigo de Uberaba que comprou para Chico cinco tiras do bilhete da Loteria Federal.
   - II [▶ 2:12:08](https://www.youtube.com/watch?v=GNaG1qijyp0&t=7928s) ([[wiki/obras/pinga-fogo/vida-de-chico#"Vender o trabalho dos bons espíritos, isso não é possível"|Chico por ele mesmo]])
 
 ## Z
 
-- **Zilda Gama**: Escritora citada por Chico ao tratar dos romances romanos e da leitura que lhe seria atribuída. Ver [[wiki/personalidades/zilda-gama]].
+- **Zilda Gama**: Médium cujos romances mediúnicos, segundo Chico, despertaram nele o desejo de também receber romances. Ver [[wiki/personalidades/zilda-gama]].
   - I [▶ 0:29:33](https://www.youtube.com/watch?v=v5waIS1qedA&t=1773s) ([[wiki/obras/pinga-fogo/mediunidade-e-psicografia#Os romances romanos: a mente serena e a visão como de cinema|Mediunidade e psicografia]])
 
 ## Fontes

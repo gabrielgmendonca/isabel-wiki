@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Personagem de [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1944). A página cobre as duas existências da mesma alma narradas no romance:
+Personagem de [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1943 ou 1944). A página cobre as duas existências da mesma alma narradas no romance:
 
 | Existência | Nome | Cap. | Estado |
 |------|------|------|--------|
@@ -63,7 +63,7 @@ A trajetória **Antero → Robbie** é, na literatura de Emmanuel, uma das ilust
 
 ## Obras associadas
 
-- [[wiki/obras/renuncia]] — Emmanuel/Chico Xavier (1944): a mesma alma em duas existências, Antero e Robbie; reencarnação reparadora alcançada por intercessão materna.
+- [[wiki/obras/renuncia]] — Emmanuel/Chico Xavier (1943 ou 1944): a mesma alma em duas existências, Antero e Robbie; reencarnação reparadora alcançada por intercessão materna.
 
 ## Páginas relacionadas
 
@@ -74,4 +74,4 @@ A trajetória **Antero → Robbie** é, na literatura de Emmanuel, uma das ilust
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1944. Caps. I-2, I-4, I-5, I-6 (Antero); I-7, II-1, II-2, II-5 (Robbie). Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].
+- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1943 ou 1944. Caps. I-2, I-4, I-5, I-6 (Antero); I-7, II-1, II-2, II-5 (Robbie). Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].

@@ -128,7 +128,7 @@ Chico transmite o que os "amigos desencarnados" dizem: as lágrimas de gratidão
 
 ### O pai que nunca se manifestou
 
-**Pergunta** (Vicente Leporace, *Pinga-Fogo II*, 2:24:02): por que seu pai, desencarnado em 1938, nunca se manifestou por médium? Que "crivo" um espírito precisa passar para ser evocado?
+**Pergunta** (Vicente Leporace, *Pinga-Fogo II*, 2:24:02): por que o pai dele, Leporace, desencarnado em 1938, nunca se manifestou por médium? Que "crivo" um espírito precisa passar para ser evocado?
 
 > [!quote] Chico Xavier, *Pinga-Fogo II*, 2:25:21
 > "(...) a ausência aparente do senhor seu pai não implica numa falta de elevação. Ele estará continuando a dispensar aos familiares a mesma ternura de sempre e terá se elevado muito, mas provavelmente ele não terá encontrado ainda os recursos à manifestação no plano físico."

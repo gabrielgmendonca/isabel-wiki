@@ -91,7 +91,7 @@ Hernani cita as pesquisas de Ian Stevenson e propõe o nome "transexualidade" pa
 
 Chico trata os irmãos "em condições inversivas do ponto de vista de sexo", que realizam "tarefas muito edificantes" ou estão "em caminho de redenção", com muito respeito, e espera que a legislação do futuro os acolha na família sem abalar as bases dela. Compara a frustração afetiva a uma fome capaz de "superlotar os nossos sanatórios e engendrar os mais obscuros processos de obsessão" (2:49:14), e conclui que "o caráter impere acima dos sinais morfológicos".
 
-**Nas obras de Chico Xavier.** A expressão "sinais morfológicos" é de Emmanuel (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21). André Luiz profetiza que, no mundo futuro, quem renasce em condições "normais" ou "julgadas anormais" será, no mundo futuro, tratado "em pé de igualdade, no mesmo nível de dignidade humana" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 9).
+**Nas obras de Chico Xavier.** A expressão "sinais morfológicos" é de Emmanuel (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 21). André Luiz profetiza que, no mundo futuro, quem renasce em condições "normais" ou "julgadas anormais" será tratado "em pé de igualdade, no mesmo nível de dignidade humana" (André Luiz / Chico Xavier, *Sexo e Destino*, 2ª parte, cap. 9).
 
 **No Pentateuco.** Kardec não trata do reconhecimento civil dessas uniões. A família, para ele, repousa na união permanente, que é "um progresso na marcha da humanidade" (LE, q. 695), e o amor entre os que se unem é o que a sanciona "aos olhos de Deus" (ESE, cap. XXII, item 3). A ligação entre frustração afetiva e obsessão vem da prática mediúnica de Chico, não do Pentateuco. Ver [[wiki/conceitos/obsessao]].
 

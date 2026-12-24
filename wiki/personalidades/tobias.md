@@ -31,7 +31,7 @@ Personagem-aprofundamento: enquanto Clarêncio acolhe e Lísias introduz, Tobias
 
 ## Citações relevantes
 
-São contrabandistas na vida eterna. Acreditavam que as mercadorias propriamente terrestres teriam o mesmo valor nos Planos do Espírito. [...] Esqueceram de cambiar as posses materiais em créditos espirituais. (Tobias a André Luiz sobre os internados das Câmaras, *Nosso Lar*, cap. 27)
+> "São contrabandistas na vida eterna. [...] Acreditavam que as mercadorias propriamente terrestres teriam o mesmo valor nos Planos do Espírito. [...] Esqueceram de cambiar as posses materiais em créditos espirituais." (Tobias a André Luiz sobre os internados das Câmaras, *Nosso Lar*, cap. 27)
 
 > "Os casos dessa natureza são resolvidos nos alicerces da fraternidade legítima, reconhecendo-se que o verdadeiro casamento é de almas e essa união ninguém poderá quebrantar." (Tobias a André Luiz, *Nosso Lar*, cap. 38)
 

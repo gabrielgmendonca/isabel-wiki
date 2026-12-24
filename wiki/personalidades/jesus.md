@@ -52,7 +52,7 @@ Em *Obras Póstumas*, Kardec dedica um extenso estudo em 9 seções à questão 
 
 6. **"Filho de Deus" não implica igualdade.** Jesus é "Filho bem-amado de Deus" por ter alcançado a perfeição; chama-se "Filho único" não por ser o único perfeito, mas por ser o único predestinado àquela missão na Terra. A qualificação "Filho do homem", usada com insistência por Jesus, lembra que ele pertence à Humanidade (OPE, §IX).
 
-7. **O dogma da divindade é obra dos homens.** Surgiu gradualmente; foi adotado no Concílio de Nicéia (séc. IV) sob pressão política de Constantino. "Semelhante dogma resultou, pois, de decisão dos homens e não de uma revelação divina" (OPE, §VIII).
+7. **O dogma da divindade é obra dos homens.** Surgiu gradativamente e só no século IV foi adotado, em princípio, por uma parte da Igreja: "Semelhante dogma resultou, pois, de decisão dos homens e não de uma revelação divina" (OPE, §VIII). O símbolo de Niceia deveu-se à pressão do imperador Constantino (OPE, §IX).
 
 Esta análise é coerente com a posição do LE (q. 625: Jesus como tipo da perfeição moral) e de *A Gênese* (cap. XV: superioridade da natureza de Jesus explicada pelos fluidos).
 
@@ -60,7 +60,7 @@ Esta análise é coerente com a posição do LE (q. 625: Jesus como tipo da perf
 
 O quarto Evangelho é a principal fonte sobre os discursos longos de Jesus e suas declarações "Eu sou". João registra passagens capitais para a doutrina espírita:
 
-- **Subordinação ao Pai:** "O Filho por si mesmo não pode fazer coisa alguma" (Jo 5:19); "Meu Pai é maior do que eu" (Jo 14:28); "A ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre si e Deus, confirmando a posição de Kardec (OPE, §IV).
+- **Subordinação ao Pai:** "O Filho por si mesmo não pode fazer coisa alguma" (Jo 5:19); "Meu Pai é maior do que eu" (Jo 14:28); "A ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste" (Jo 17:3) — Jesus distingue claramente entre si e Deus, confirmando a posição de Kardec (OPE, §III e §IV).
 - **Unidade moral, não ontológica:** "Eu e o Pai somos um" (Jo 10:30) — mas pede a mesma unidade para todos os discípulos: "Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti" (Jo 17:21).
 - **"Sois deuses":** Jesus cita o Salmo 82 para mostrar que a filiação divina é questão de grau, não de natureza exclusiva (Jo 10:34-36).
 - **"Meu Pai e vosso Pai":** Após a ressurreição, Jesus declara: "eu subo para meu Pai e vosso Pai, meu Deus e vosso Deus" (Jo 20:17) — a filiação divina é compartilhada.
@@ -122,7 +122,7 @@ Ver [[wiki/obras/a-caminho-da-luz]].
 
 ## O encontro com Públio Lêntulus em Cafarnaum (Há Dois Mil Anos…)
 
-Em [[wiki/obras/ha-dois-mil-anos]] (1940), Emmanuel narra, em terceira pessoa, um diálogo direto com Jesus à margem do lago de Genesaré, vivido na encarnação como o senador romano [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] (1ª parte, cap. 5; o romance o situa entre o ano 32 e a Páscoa de 33). Cena que articula doutrinariamente a **soteriologia do livre-arbítrio na hora da Graça**:
+Em [[wiki/obras/ha-dois-mil-anos]] (1939), Emmanuel narra, em terceira pessoa, um diálogo direto com Jesus à margem do lago de Genesaré, vivido na encarnação como o senador romano [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] (1ª parte, cap. 5; o romance o situa entre o ano 32 e a Páscoa de 33). Cena que articula doutrinariamente a **soteriologia do livre-arbítrio na hora da Graça**:
 
 > "Senador, porque me procuras? […] Pastor das almas humanas, desde a formação deste planeta, há muitos milênios venho procurando reunir as ovelhas tresmalhadas, tentando trazer-lhes ao coração as alegrias eternas do reinado de Deus e de sua justiça!" (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "O Messias de Nazaret")
 
@@ -184,4 +184,4 @@ A cura simultânea da filha leprosa Flávia opera não pelo merecimento do pai, 
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Tradução de Guillon Ribeiro. FEB.
 - KARDEC, Allan. *Obras Póstumas*, "Estudo sobre a natureza do Cristo". Tradução de Guillon Ribeiro. FEB.
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939.
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

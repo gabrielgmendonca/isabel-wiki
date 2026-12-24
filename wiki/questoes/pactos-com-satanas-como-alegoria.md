@@ -26,7 +26,7 @@ A questão anterior já havia preparado o terreno:
 
 ### A leitura das "fábulas": chave hermenêutica
 
-A primeira linha da resposta é metodológica e vale para toda a relação da doutrina com o folclore religioso: **"Todas as fábulas encerram um ensinamento e um sentido moral. O vosso erro consiste em tomá-las ao pé da letra."** É o mesmo princípio que, em *A Gênese* (cap. XII, "Gênese moisaica"), Kardec aplica à narrativa do Éden, da serpente e do tentador, lendo-as como alegoria — palavras que comportam sentido material, moral e alegórico, próprio e figurado (Gênese, cap. XII, item 16) — e não como descrição factual. O símbolo alegórico veste uma verdade moral em roupagem figurada; o erro está em confundi-lo com narrativa literal.
+A primeira linha da resposta é metodológica e vale para toda a relação da doutrina com o folclore religioso: **"Todas as fábulas encerram um ensinamento e um sentido moral. O vosso erro consiste em tomá-las ao pé da letra."** É o mesmo princípio que, em *A Gênese* (cap. XII, "Gênese moisaica"), Kardec aplica à narrativa do Éden, da serpente e do tentador, lendo-as como alegoria e não como descrição factual: tomadas ao pé da letra, as figuras "seriam tão absurdas" quanto os diálogos dos animais nas fábulas (Gênese, cap. XII, item 16). O símbolo alegórico veste uma verdade moral em roupagem figurada; o erro está em confundi-lo com narrativa literal.
 
 A lenda do pacto com o diabo é símbolo. O que ela traduz é real, mas não nos termos do folclore.
 

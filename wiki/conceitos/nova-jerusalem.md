@@ -26,7 +26,7 @@ Kardec não cita a passagem na [[wiki/obras/genese|Gênese]]. A aproximação co
 
 A leitura literalista clássica (paterismo medieval, milenarismo dispensacionalista, certas vertentes pentecostais modernas) entende a "nova Jerusalém" como **cidade física** que descerá literalmente do céu para o monte Sião num evento futuro. A medida em "doze mil estádios" (21:16 — c. 2200 km) e os "muros de jaspe" (21:18) são tomados como descrição técnica.
 
-A leitura espírita, coerente com Gênese cap. XVIII e com [[wiki/personalidades/emmanuel|Emmanuel]] em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] caps. 24–25, é firmemente **alegórica**:
+A leitura desta wiki, coerente com a renovação moral de Gênese cap. XVIII, é firmemente **alegórica**. Kardec não comenta os símbolos abaixo; a correspondência é proposta de estudo:
 
 - A "cidade" = a **humanidade regenerada** organizada em sociedade moralmente madura.
 - A "**descida do céu**" = a **infusão da influência espiritual elevada** sobre a humanidade encarnada — a [[wiki/conceitos/geracao-nova|geração nova]] de Espíritos mais adiantados que substituem gradualmente os endurecidos no mal (LE q. 1019; Gênese cap. XVIII, item 27).
@@ -60,14 +60,14 @@ A ausência de "noite" (22:5 — *"ali não haverá mais noite, e não necessita
 
 ### Convergência com Emmanuel (*A Caminho da Luz*)
 
-Emmanuel, em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] caps. 24–25, retoma as imagens do Apocalipse e as articula como descrição da **transição planetária**:
+Emmanuel, em [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] caps. 24–25, trata da **transição planetária**. Ele não comenta a "nova Jerusalém": do Apocalipse, esses capítulos só mencionam os "últimos 'ais'" (cap. 25), e a leitura que ele faz do livro de João, no cap. 14, é outra (a besta como a igreja transviada de Roma). O que se pode aproximar da imagem é:
 
-- A "nova Jerusalém" é a humanidade que se forma sob a direção do **governo espiritual da Terra** (Comunidade dos Espíritos Puros sob direção de Jesus).
-- O processo é **gradual** — não cataclismo súbito (cf. Gênese cap. XVIII, item 27): *a Terra "alijará todos os Espíritos rebeldes e galvanizados no crime, que não souberam aproveitar a dádiva de numerosos milênios"* (cap. 24).
-- A geração nova (cf. [[wiki/conceitos/geracao-nova]]) protagoniza a edificação da nova era.
+- Ficarão no mundo "os que puderem compreender a lição do amor e da fraternidade sob a égide de Jesus" (cap. 24).
+- Há seleção dos Espíritos, numa luta maior que o autor diz não vir longe: o planeta *"alijará todos os Espíritos rebeldes e galvanizados no crime, que não souberam aproveitar a dádiva de numerosos milênios"* (cap. 24).
+- O quadro é de crise, não de passagem suave: "uma tempestade de amarguras varrerá toda a Terra" (cap. 25). A substituição gradual das gerações é de Kardec (Gênese, cap. XVIII, item 27; cf. [[wiki/conceitos/geracao-nova]]).
 - O Espiritismo é **força moral indispensável** à transição (cap. 24).
 
-A "descida do céu" da nova Jerusalém é, na leitura que aproxima Kardec e Emmanuel, **a chegada coletiva dos Espíritos mais adiantados** que reencarnam progressivamente para substituir os obstinados no mal.
+A "descida do céu" da nova Jerusalém é, na leitura desta wiki apoiada em Kardec, **a chegada coletiva dos Espíritos mais adiantados** que reencarnam progressivamente para substituir os obstinados no mal.
 
 ## Desdobramentos
 
@@ -108,7 +108,7 @@ Em estudos e palestras, a "nova Jerusalém" é instrumento útil para:
 - [[wiki/conceitos/emigracoes-e-imigracoes-dos-espiritos]] — mecanismo de troca de populações na transição.
 - [[wiki/obras/apocalipse]] — passagem-fonte (caps. 21–22).
 - [[wiki/obras/genese]] — cap. XVIII, renovação moral da Terra (sem citar Ap 21).
-- [[wiki/obras/a-caminho-da-luz]] — caps. 24–25, desenvolvimento por Emmanuel.
+- [[wiki/obras/a-caminho-da-luz]] — caps. 24–25, a transição planetária em Emmanuel (sem comentar a nova Jerusalém).
 - [[wiki/obras/evangelho-segundo-o-espiritismo]] — cap. III (transição planetária).
 - [[wiki/obras/viagem-espirita-em-1862]] — Discurso III (renovação moral, não cataclísmica).
 

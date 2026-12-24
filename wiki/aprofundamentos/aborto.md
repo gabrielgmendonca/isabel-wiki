@@ -142,11 +142,11 @@ Kardec não casuístiza, mas os princípios fixados em q. 344-360 e q. 750-751 p
 
 A doutrina de Kardec sobre o aborto se articula em **seis princípios**:
 
-1. **A união alma-corpo começa na concepção** por laço fluídico, e só se completa com a respiração ao nascimento (LE q. 344).
+1. **A união alma-corpo começa na concepção** por laço fluídico, e só se completa por ocasião do nascimento (LE q. 344).
 2. **O feto não tem alma plena, mas está ligado à alma que virá a possuir** — não é coisa, não é pessoa completa (LE q. 353).
 3. **O aborto provocado é crime "em qualquer período da gestação"**, porque impede uma alma de passar pelas provas a que serviria de instrumento o corpo em formação (LE q. 358).
 4. **Risco real à vida da mãe é exceção autorizada** — "preferível é se sacrifique o ser que ainda não existe a sacrificar-se o que já existe" (LE q. 359).
-5. **Existem corpos sem Espírito designado** — natimortos previstos, gestações inviáveis (LE q. 356) — categoria que enquadra parte dos casos de inviabilidade fetal grave moderna.
+5. **Existem corpos sem Espírito designado** — entre os natimortos, alguns "a cujos corpos nunca nenhum Espírito esteve destinado"; um ser assim pode às vezes chegar a termo, "mas não vive" (LE q. 356). O LE não diz como reconhecer esses casos na gestação.
 6. **A consequência para o Espírito reencarnante é "existência nula", não condenação** (LE q. 357); a culpa recai sobre quem provoca (q. 358), e a misericórdia evangélica permanece aberta — "é possível renovar o destino todos os dias" (André Luiz).
 
 A doutrina é **conservadora em substância** (não relativiza o crime, não autoriza interrupção por conveniência), **operacionalmente realista** (admite risco materno e corpos inviáveis), **pastoralmente acolhedora** (insiste na cláusula de misericórdia, recusa estigma sobre quem reparou). Em tudo, prevalece a hierarquia: Pentateuco fixa princípio; nível 3 amplia fenomenologia; aplicação fina depende do estudante e da casa espírita, com discernimento e sem juízo apressado.

@@ -68,7 +68,7 @@ Relacionamentos sociais (16) e familiares (17), mediunidade na família (18), tr
 
 **Cap. 21 — Presença do Evangelho no lar** sistematiza o culto familiar como **"psicoterapia de grupo"** — vocabulário clínico contemporâneo aplicado a uma prática kardecista clássica:
 
-- Reunião semanal com prece, leitura, comentário, água magnetizada, eventuais passes (estrutura idêntica à de André Luiz em [[wiki/obras/os-mensageiros]] caps. 33-39).
+- Reunião semanal com prece, leitura, comentário, água magnetizada, eventuais passes (estrutura semelhante à do culto doméstico em [[wiki/obras/os-mensageiros]] caps. 33-39, onde não há passes).
 - *"Essas reuniões transformam-se em verdadeiros recursos de psicoterapia de grupo, quando se pode abrir o coração e falar abertamente a respeito dos conflitos e das desconfianças, das dificuldades e dos sofrimentos internos, recebendo-se o apoio geral."* — formulação distintiva da releitura clínica.
 - **Jesus como "Educador por excelência"** que iniciou o método nas casas dos discípulos (Simão Pedro em Cafarnaum, Zaqueu): *"foi Jesus, o Educador por excelência, quem iniciou esse método, quando, na residência de Simão Pedro [...] reunia os amigos e com eles falava a respeito dos planos em torno do Reino dos Céus"* — convergente direto com [[wiki/obras/jesus-no-lar]] (Neio Lúcio / Chico Xavier).
 - O Evangelho no lar é apresentado como alternativa à dispersão da TV durante refeições e à fuga adolescente — antídoto contemporâneo, não devocional.
@@ -132,6 +132,6 @@ A posição do **cap. 15 sobre a homossexualidade nos filhos** é tratada na bib
 ## Fontes
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Constelação Familiar*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 1ª edição, 2008 (assinatura Natal de 2007). Obra publicada em homenagem ao Sesquicentenário da *Revista Espírita* (1858–2008). Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-constelacao-familiar/joanna-de-angelis-constelacao-familiar]].
-- Kardec, Allan. *O Livro dos Espíritos*, Parte 3, cap. III (Lei de Reprodução, q. 686-701); cap. VII (Lei de Sociedade, q. 766-775); q. 93-95 (perispírito); q. 203-206 (laços de família); q. 200 (sexos nos espíritos). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, Parte 3, cap. IV (Lei de Reprodução, q. 686-701); cap. VII (Lei de Sociedade, q. 766-775); q. 93-95 (perispírito); q. 203-206 (laços de família); q. 200 (sexos nos espíritos). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XIV (Honrai vosso pai e vossa mãe — laços de família corporais e espirituais). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XXIII (Da obsessão). Trad. Guillon Ribeiro. FEB.

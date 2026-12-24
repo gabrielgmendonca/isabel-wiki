@@ -24,9 +24,9 @@ Kardec lista entre as variedades de médiuns os **sensitivos** (sensíveis à pr
 
 ### Atmosferas fluídicas (OPE)
 
-Cada indivíduo possui um fluido próprio que o envolve como atmosfera. [...] O pensamento cria imagens fluídicas no perispírito, como fotografias, permitindo que videntes e Espíritos leiam pensamentos alheios. (OPE, "Fotografia e telegrafia do pensamento")
+Cada um de nós tem "o seu fluido próprio, que o envolve e acompanha em todos os movimentos, como a atmosfera acompanha cada planeta" (OPE, "Introdução ao estudo da fotografia e da telegrafia do pensamento"). E, criando imagens fluídicas, "o pensamento se reflete no envoltório perispirítico como num espelho", de modo que "uma alma pode ler noutra alma como num livro" (OPE, "Fotografia e telegrafia do pensamento").
 
-A doutrina de Kardec das atmosferas fluídicas é o substrato: objetos manuseados longamente por uma pessoa **impregnam-se de sua emanação perispiritual**; um sensitivo extrovertido capta a impressão como se lesse uma fotografia. O fenômeno se aproxima das simpatias e antipatias instintivas (LE, q. 386–391).
+Kardec não trata da psicometria de objetos; a doutrina das atmosferas fluídicas oferece-lhe, porém, um substrato, do qual se pode deduzir que objetos manuseados longamente por uma pessoa **impregnam-se de sua emanação perispiritual**; um sensitivo extrovertido capta a impressão como se lesse uma fotografia. O fenômeno se aproxima das simpatias e antipatias instintivas (LE, q. 386–391).
 
 ## Desdobramento em André Luiz (*Mecanismos da Mediunidade*, cap. 20)
 

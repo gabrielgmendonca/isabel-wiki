@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Mulher de [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]], procurador da Judeia. O Evangelho de Mateus não lhe dá o nome; registra apenas o recado que ela manda ao marido durante o julgamento de Jesus (Mt 27:19). A tradição cristã posterior a chama Cláudia Prócula. Em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940) é chamada só Cláudia, irmã de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] e cunhada do pretor [[wiki/personalidades/salvio-lentulus|Sálvio Lentulus]].
+Mulher de [[wiki/personalidades/poncio-pilatos|Pôncio Pilatos]], procurador da Judeia. O Evangelho de Mateus não lhe dá o nome; registra apenas o recado que ela manda ao marido durante o julgamento de Jesus (Mt 27:19). A tradição cristã posterior a chama Cláudia Prócula. Em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939) é chamada só Cláudia, irmã de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]] e cunhada do pretor [[wiki/personalidades/salvio-lentulus|Sálvio Lentulus]].
 
 ## No Evangelho
 
@@ -43,5 +43,5 @@ O sonho de Cláudia tem leitura direta na Codificação. Durante o sono, o Espí
 ## Fontes
 
 - BÍBLIA. Novo Testamento. Mateus 27:19. Edição: [[wiki/biblia/mateus/27]].
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, caps. II, III, IV, VIII e IX; 2ª parte, cap. II. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, caps. II, III, IV, VIII e IX; 2ª parte, cap. II. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 402. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

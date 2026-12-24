@@ -10,7 +10,7 @@ status: rascunho
 
 ## Identificação
 
-**Waldo Vieira** (Monte Carmelo–MG, 12/04/1932 — Foz do Iguaçu–PR, 02/07/2015), médico e médium mineiro. Mudou-se para Uberaba ainda jovem. Conviveu com [[wiki/personalidades/chico-xavier|Chico Xavier]] no grupo da Comunhão Espírita Cristã a partir de meados da década de 1950, atuando como médium colaborador em sessões de psicografia. É na wiki o caso central de **coautoria mediúnica** registrado em páginas de obra.
+**Waldo Vieira** (Monte Carmelo–MG, 12/04/1932 — Foz do Iguaçu–PR, 02/07/2015), médico e médium mineiro. Mudou-se para Uberaba ainda jovem. Conviveu com [[wiki/personalidades/chico-xavier|Chico Xavier]] a partir de meados da década de 1950 e atuou no grupo da Comunhão Espírita Cristã, em Uberaba (desde 1959), como médium colaborador em sessões de psicografia. É na wiki o caso central de **coautoria mediúnica** registrado em páginas de obra.
 
 ## Papel
 

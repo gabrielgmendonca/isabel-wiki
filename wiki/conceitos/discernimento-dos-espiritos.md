@@ -137,7 +137,7 @@ João oferece critério cristológico:
 
 > "Nisto conhecereis o Espírito de Deus: todo o espírito que confessa que Jesus Cristo veio em carne é de Deus; e todo o espírito que não confessa que Jesus Cristo veio em carne não é de Deus." (1 Jo 4:2–3)
 
-Kardec preserva a **substância moral** desse critério: é Espírito de Deus quem reconhece a missão redentora do Cristo e se alinha à sua moral. Não importa a confissão ritual ou a assinatura — importa o alinhamento com a moral evangélica (ESE, cap. XXI, itens 9–10).
+A Codificação aplica o critério pelas **obras**: "são as obras que deveis examinar" (ESE, cap. XXI, item 8). O verdadeiro missionário justifica sua missão pelas virtudes e pela influência moralizadora, e os Espíritos que se apropriam de nomes venerados reconhecem-se passando seus sistemas pelo crivo da razão (ESE, cap. XXI, itens 9–10). Não importa a assinatura, mas a conformidade com a moral evangélica.
 
 A figura do **espírito da verdade vs. espírito do erro** (1 Jo 4:6) que João formula em seguida — "Nisto conhecemos nós o espírito da verdade e o espírito do erro" — retoma o vocabulário de Jo 14:16–17, onde o Espírito de Verdade é prometido como Consolador; é também o nome de um dos signatários dos Prolegômenos do LE. Kardec lê o Espiritismo como cumprimento da promessa joanina (ESE, cap. VI) (cf. [[wiki/conceitos/tres-revelacoes]]; [[wiki/personalidades/espiritos-reveladores]]).
 

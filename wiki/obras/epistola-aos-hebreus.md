@@ -264,7 +264,7 @@ Ver [[wiki/biblia/hebreus/13]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 1 (Deus como causa primária), 128 (anjos são Espíritos puros), 166–222 (reencarnação e pluralidade das existências), 258 (escolha das provas), 459–466 (relações entre mundo visível e invisível), 621 (lei na consciência), 625 (Jesus como tipo da perfeição moral), 686–701 (lei de reprodução), 843 (livre-arbítrio), 132 (progresso como finalidade), 964 (retribuição pelas obras), 1006–1009 (universalismo da salvação).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. XI, item 28 (os Espíritos chegados ao ponto culminante do progresso).
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. Esp. 1ª parte caps. II (erraticidade / juízo pós-morte), III (mundos de expiação), VI–VII (penas temporárias e reparadoras; rejeição das penas eternas), VIII (anjos segundo a Igreja e segundo o Espiritismo).
-- KARDEC, Allan. *Obras Póstumas*. §III — "Estudo sobre a natureza do Cristo".
+- KARDEC, Allan. *Obras Póstumas*. "Estudo sobre a natureza do Cristo", §III.
 - [Verbete "Epístola aos Hebreus"](https://pt.wikipedia.org/wiki/Ep%C3%ADstola_aos_Hebreus) — Wikipédia em português (panorama historiográfico sobre autoria, datação e destino).
 - JOHNSON, Luke Timothy. *Hebrews: A Commentary*. Louisville: Westminster John Knox, 2006. (Panorama crítico moderno sobre autoria e contexto).
 - EUSÉBIO de Cesareia. *História Eclesiástica*, VI.25.14 — Orígenes sobre a autoria incerta de Hebreus.

@@ -395,7 +395,7 @@ ESE cap. IV item 18 — "tornam-se mais fortalecidos e apertados" — sustenta o
 
 ### 6. Confissão reencarnatória de Emmanuel — Públio Lêntulus
 
-[[wiki/obras/ha-dois-mil-anos]] (1940) é, ela mesma, um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita — não em registro teórico, mas como história do próprio autor espiritual, contada em terceira pessoa. Emmanuel narra sua trajetória pelo ciclo Públio Lêntulus Sura → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] → Espírito comunicante. O sonho-revelação no capítulo "Dois amigos" (citado integralmente em [[wiki/conceitos/reencarnacao]]) articula em chave narrativa o que LE q. 167 e q. 199 descrevem em chave doutrinária: "Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as provações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques a tua consciência denegrida". Eixos 1, 3 e 5.
+[[wiki/obras/ha-dois-mil-anos]] (1939) é, ela mesma, um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita — não em registro teórico, mas como história do próprio autor espiritual, contada em terceira pessoa. Emmanuel narra sua trajetória pelo ciclo Públio Lêntulus Sura → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] → Espírito comunicante. O sonho-revelação no capítulo "Dois amigos" (citado integralmente em [[wiki/conceitos/reencarnacao]]) articula em chave narrativa o que LE q. 167 e q. 199 descrevem em chave doutrinária: "Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as provações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques a tua consciência denegrida". Eixos 1, 3 e 5.
 
 ---
 
@@ -473,6 +473,6 @@ A parábola dos dois industriais é autossuficiente. **Sugestão pedagógica**: 
 - Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. I, itens 32–34 (justiça distributiva). Edição: [[raw/kardec/pentateuco/genese]].
 - Denis, Léon. *O Problema do Ser e do Destino*, Parte 2 (caps. 13–19 — defesa filosófica da reencarnação, provas experimentais, antecedentes históricos). Trad. Homero Dias de Carvalho. CELD, 2011.
 - Denis, Léon. *Cristianismo e Espiritismo*, caps. III–IV, VI; nota complementar nº 5 (reencarnação no Cristianismo primitivo). Trad. Albertina Escudeiro Sêco. CELD, 2012.
-- Xavier, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Cap. "Dois amigos" (tribunal espiritual e programa expiatório de Públio Lêntulus). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- Xavier, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Cap. "Dois amigos" (tribunal espiritual e programa expiatório de Públio Lêntulus). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - Xavier, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Caps. 13–15 (planejamento reencarnatório, fecundação assistida, fracasso reencarnatório). Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - Xavier, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. FEB, 1954. Caps. 28–29 (mecânica fluídica da gestação).

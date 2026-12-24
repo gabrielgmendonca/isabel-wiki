@@ -57,7 +57,7 @@ A imagem das "árvores do jardim" é rara em Kardec pelo traço polêmico: há p
 A questão 583 é indispensável. Sem ela, a doutrina pareceria determinista — como se o fracasso moral do filho fosse sempre culpa dos pais. Kardec separa com precisão:
 
 - Pais **negligentes cujo filho transvia** → responsabilidade pelo desvio (LE, q. 582).
-- Pais **diligentes cujo filho transvia** → nenhuma culpa; mérito agravado pela dificuldade (LE, q. 583).
+- Pais **diligentes cujo filho transvia** → nenhuma culpa; quanto piores as propensões do filho, maior o mérito, "se conseguirem desviá-lo do mau caminho" (LE, q. 583).
 - Pais **negligentes cujo filho se torna homem de bem** → "Deus é justo" (LE, q. 583 a) — não se apropriam do bem que não produziram.
 
 Cada Espírito conserva seu livre-arbítrio; os pais respondem pelo que **fizeram ou deixaram de fazer**, não pelo resultado final, que depende também da vontade do próprio filho.

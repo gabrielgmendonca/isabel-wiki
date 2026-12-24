@@ -37,7 +37,7 @@ Além de figurar em *Nosso Lar* e de ser lembrada de passagem em *Os Mensageiros
 
 > "O pensamento é a base das relações espirituais dos seres entre si, mas não olvidemos que somos milhões de almas dentro do Universo, algo insubmissas ainda às leis universais. [...] Toda a nossa energia, nesse particular, tem sido empregada por nós, em milênios sucessivos, nas criações mentais destrutivas ou prejudiciais a nós mesmos." (Veneranda, *Nosso Lar*, cap. 37)
 
-Uma ideia criminosa produzirá gerações mentais da mesma natureza; um princípio elevado obedecerá à mesma lei. [...] Conservemos a água com os detritos da terra e faremos habitação de micróbios destruidores. (Veneranda sobre a permanência das criações mentais, *Nosso Lar*, cap. 37)
+> "Uma ideia criminosa produzirá gerações mentais da mesma natureza; um princípio elevado obedecerá à mesma lei. [...] Após elevar-se às alturas, a água volta purificada [...]; conservemo-la com os detritos da terra e faremos habitação de micróbios destruidores." (Veneranda sobre a permanência das criações mentais, *Nosso Lar*, cap. 37)
 
 > "Compreendamos a grandiosidade das leis do pensamento e submetamo-nos a elas, desde hoje." (Veneranda à assembleia, *Nosso Lar*, cap. 37)
 

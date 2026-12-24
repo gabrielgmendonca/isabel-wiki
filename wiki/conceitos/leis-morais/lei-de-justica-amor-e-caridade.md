@@ -73,7 +73,7 @@ A mesma lei retorna em **Efésios** em dois pontos sintéticos, que articulam o 
 
 > "Sede, pois, imitadores de Deus, como filhos amados; e andai em amor, como também Cristo vos amou, e se entregou a si mesmo por nós [...]." (Ef 5:1–2)
 
-**Ef 4:32** é formulação paulina compacta de **ESE cap. XII** ("Amai os vossos inimigos") e da [[wiki/conceitos/parabola-do-credor-incompassivo|parábola do credor incompassivo]] (Mt 18:23–35): o perdão fraterno é **espelho recíproco** do perdão divino — quem retém o perdão obstrui o canal pelo qual o próprio é perdoado. **Ef 5:1–2** é fórmula gêmea de "Sede perfeitos como o vosso Pai celestial é perfeito" (Mt 5:48; ESE cap. XVII): "imitar Deus" é conformação progressiva do caráter ao caráter divino lido em Cristo (LE q. 625; [[wiki/conceitos/perfeicao-moral]]). Ver [[wiki/obras/epistola-aos-efesios]].
+**Ef 4:32** é formulação paulina compacta de **ESE cap. XII** ("Amai os vossos inimigos") e da [[wiki/conceitos/parabola-do-credor-incompassivo|parábola do credor incompassivo]] (Mt 18:23–35): o perdão fraterno é **espelho recíproco** do perdão divino — quem retém o perdão obstrui o canal pelo qual o próprio é perdoado. **Ef 5:1–2** é fórmula gêmea de "Sede vós pois perfeitos, como é perfeito o vosso Pai que está nos céus" (Mt 5:48; ESE cap. XVII): "imitar Deus" é conformação progressiva do caráter ao caráter divino lido em Cristo (LE q. 625; [[wiki/conceitos/perfeicao-moral]]). Ver [[wiki/obras/epistola-aos-efesios]].
 
 ## Lei real e lei da liberdade em Tiago
 

@@ -34,7 +34,7 @@ Vinte capítulos numerados, mais dois capítulos de abertura sem número ("Apelo
 |-------|-------|----------------|
 | Abertura | s/n | "Apelo cristão" — preleção do Instrutor **Eusébio** a cristãos católicos e protestantes sobre o sectarismo como traição à essência do Evangelho · "Na jornada evolutiva" (corrompido) |
 | I — Encontro e fundamentos | 1–4 | André pede a Calderaro uma semana de adestramento em "psiquiatria iluminada" (cap. 1) · 2ª preleção de Eusébio (cap. 2) · introdução à **casa mental**: cérebro em três andares (cap. 3) · estudo do cérebro intoxicado em duplo encarnado/desencarnado (cap. 4) |
-| II — Casos clínicos progressivos | 5–10 | "O poder do amor": **Cipriana** redime Pedro (homicida) e Camilo (vítima obsessora) (cap. 5) · Cândida desencarnando deixa filha (cap. 6) · processo redentor (cap. 7) · Marcelo: epilepsia como reflexo condicionado perispiritual (cap. 8) · mediunidade contra o "Cérbero animista" (cap. 9) · dolorosa perda (cap. 10) |
+| II — Casos clínicos progressivos | 5–10 | "O poder do amor": **Cipriana** redime Pedro (homicida) e Camilo (vítima obsessora) (cap. 5) · Cândida desencarnando deixa filha (cap. 6) · processo redentor (cap. 7) · Marcelo: epilepsia como reflexo condicionado perispiritual (cap. 8) · mediunidade contra o animismo convertido em "Cérbero" (cap. 9) · dolorosa perda (cap. 10) |
 | III — Sexo e psicoses | 11–14 | Preleção sobre sexo: Freud e as duas correntes de seus colaboradores à luz da reencarnação (cap. 11) · estranha enfermidade (cap. 12) · psicose afetiva (cap. 13) · caso Antídio: alcoolismo, vampirismo dipsomaníaco e nevrose cardíaca induzida (cap. 14) |
 | IV — Alienação e cavernas | 16–20 | Visita ao hospício terrestre: marquesa fantasma, esquizofrênico hipnotizado por antigas vítimas (cap. 16) · expedição com Cipriana ao Baixo Umbral: um uxoricida, avarentos abraçados a punhados de lama (cap. 17) · reencontro com o avô Cláudio (cap. 18) · visita à reencarnada Ismênia em Bangu (cap. 19) · "Lar de Cipriana", instituto regenerativo nas zonas inferiores (cap. 20) |
 
@@ -94,7 +94,7 @@ Marcelo é jovem encarnado de família espírita, com crises epilépticas desenc
 
 Princípio terapêutico: a cura não está nos hipnóticos (que deslocam "os males sem os combater nas origens") mas no refúgio na "residência dos princípios nobres" — a região mais alta da personalidade, pelo hábito da oração, do entendimento fraterno e da prática do bem. Marcelo é "médico de si mesmo, única fórmula em que o enfermo encontrará a própria cura" (cap. 8).
 
-### Mediunidade contra o "Cérbero animista" (cap. 9)
+### Mediunidade contra o animismo convertido em "Cérbero" (cap. 9)
 
 Calderaro recusa o uso inquisitorial da hipótese animista — "milhares de companheiros fogem ao trabalho, amedrontados, recuam ante os percalços da iniciação mediúnica, porque o animismo se converteu em Cérbero". Reposicionamento em três pontos:
 

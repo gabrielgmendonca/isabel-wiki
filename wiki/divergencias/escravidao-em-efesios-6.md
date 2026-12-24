@@ -94,7 +94,7 @@ Aqui a regra de ouro da [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de a
 |---|---|
 | Servos obedecem aos senhores "com temor e tremor" | "É contrária à lei de Deus toda sujeição absoluta de um homem a outro homem" (LE, q. 829) |
 | Estrutura escrava aceita; dignidade espiritual paralela | Igualdade ontológica que **exige** igualdade jurídica (LE q. 829–830) |
-| "Sem acepção de pessoas" diante de Deus | "Sem acepção de pessoas" também na lei humana (LE q. 822, 830) |
+| "Sem acepção de pessoas" diante de Deus | A igualdade perante Deus deve valer também na lei humana (LE q. 822, 830) |
 | Ordem social como dado | Ordem social desigual = "obra do homem" e abuso da força (LE q. 806, q. 829) |
 | Implícito: a ordem permanece | A escravidão é uma chaga da humanidade (espírito da Lei de Liberdade) |
 

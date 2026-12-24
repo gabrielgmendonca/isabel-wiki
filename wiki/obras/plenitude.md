@@ -42,11 +42,11 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 **Cap. II — Análise dos Sofrimentos.** Apresenta as três formas budistas: *sofrimento do sofrimento* (físico/mental, doenças), *sofrimento da impermanência* (perdas, transitoriedade) e *sofrimento dos condicionamentos* (apegos, ilusões). Buda como "o jovem [[wiki/personalidades/buda|Gautama]]" que afastou-se do ascetismo cruel, meditou e formulou as Quatro Nobres Verdades.
 
-**Cap. III — Origens do Sofrimento.** Catálogo das raízes psicológicas: ambição desmedida, frustração, ilusão, ignorância, desamor, complexo de culpa. **Primeira citação a Jung**: trecho das cartas (*Letters*, Princeton, 1973, vol. I, p. 236) — *"o sofrimento precisa ser superado, e o único meio de superá-lo é suportando-o. Aprendemos isso somente com Ele [o Cristo Crucificado]"*. O amor é o "antídoto para todas as causas".
+**Cap. III — Origens do Sofrimento.** Catálogo das raízes psicológicas: ambição desmedida, frustração, ilusão, ignorância, desamor, complexo de culpa. **Primeira citação a Jung**, na epígrafe do cap. IV: trecho das cartas (*Letters*, Princeton, 1973, vol. I, p. 236) — *"o sofrimento precisa ser superado, e o único meio de superá-lo é suportando-o. Aprendemos isso somente com Ele [o Cristo Crucificado]"*. O amor é o "antídoto para todas as causas".
 
 ### Arco II — Cessação e caminhos (cap. IV–VIII)
 
-**Cap. IV — Cessação do Sofrimento.** Cura real exige extirpação das causas. Educação do pensamento, autoperdão, perdão para faltas alheias. Capítulo encerra com **citação textual de [[wiki/obras/livro-dos-espiritos|LE]] q. 132** (encarnação como expiação ou missão).
+**Cap. IV — Cessação do Sofrimento.** Cura real exige extirpação das causas. Educação do pensamento, autoperdão, perdão para faltas alheias. A epígrafe do capítulo seguinte (V) é a **citação textual de [[wiki/obras/livro-dos-espiritos|LE]] q. 132** (encarnação como expiação ou missão).
 
 **Cap. V — Caminhos para a Cessação do Sofrimento.** Núcleo positivo: ver no próximo a "imagem materna", descobrir a bondade que dorme em todos os seres, exercitar compaixão (que não é piedade descoroçoadora), cultivar a paixão pelo bem como caridade.
 
@@ -58,7 +58,7 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 ### Arco III — Aplicação prática (cap. IX–XI)
 
-**Cap. IX — Processo de Autocura.** Técnica em **4 passos** sistematizada: (1) observar o pensamento e desejar saúde com fervor (concentrar-se na saúde, visualizá-la); (2) manter sintonia mental com a Fonte do Poder via oração; (3) cuidar do descanso, dieta, higiene e ordem nas atividades; (4) canalizar pensamentos e emoções para amor, compaixão, justiça, equanimidade e paz. Capítulo encerra com **citação textual de [[wiki/obras/livro-dos-mediuns|LM]], cap. XXIII, itens 249, 252 e 254** (combate à obsessão pela superioridade moral). Ver [[wiki/conceitos/autocura]].
+**Cap. IX — Processo de Autocura.** Técnica em **4 passos** sistematizada: (1) observar o pensamento e desejar saúde com fervor (concentrar-se na saúde, visualizá-la); (2) manter sintonia mental com a Fonte do Poder via oração; (3) cuidar do descanso, dieta, higiene e ordem nas atividades; (4) canalizar pensamentos e emoções para amor, compaixão, justiça, equanimidade e paz. A epígrafe do capítulo seguinte (X) é a **citação textual de [[wiki/obras/livro-dos-mediuns|LM]], cap. XXIII, itens 249, 252 e 254** (combate à obsessão pela superioridade moral). Ver [[wiki/conceitos/autocura]].
 
 **Cap. X — Terapia Desobsessiva.** Alinhada e ancorada em LM cap. XXIII. Define obsessão como imantação mútua de débito moral entre encarnado e desencarnado; o amor é o primeiro medicamento; a mediunidade é a oportunidade de identificação e cura. Reforça Kardec como "primeiro investigador a penetrar-lhe as causas". Sem divergência substantiva.
 
@@ -69,11 +69,11 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 
 ### Arco IV — Continuidade além-túmulo (cap. XII–XIV)
 
-**Cap. XII — Sofrimento ante a Morte.** Apego à forma transitória como causa do desespero diante da morte; ilusão da "eternidade carnal"; posições firmes contra suicídio e eutanásia. Capítulo encerra com **citação textual do comentário de Kardec à LE q. 165** (perturbação após morte como névoa que se dissipa proporcionalmente à identificação prévia com o estado futuro).
+**Cap. XII — Sofrimento ante a Morte.** Apego à forma transitória como causa do desespero diante da morte; ilusão da "eternidade carnal"; posições firmes contra suicídio e eutanásia. A epígrafe do capítulo seguinte (XIII) é a **citação textual do comentário de Kardec à LE q. 165** (perturbação após morte como névoa que se dissipa proporcionalmente à identificação prévia com o estado futuro).
 
 **Cap. XIII — Sofrimento no Além-Túmulo.** As religiões ortodoxas estancaram a justiça em penas eternas — desnecessário, porque a consciência mesma cobra pelo automatismo das leis de Deus. O desencarnado prossegue com as mesmas paixões, ideoplastias e necessidades cultivadas; a morte transfere de posição, não altera o ser. Suicidas constatam que a morte não os extingue; sofrem dilacerações no perispírito. Tema convergente com [[wiki/obras/no-mundo-maior|No Mundo Maior]] (André Luiz/Chico, 1947) e [[wiki/obras/nosso-lar|Nosso Lar]] (1944).
 
-**Cap. XIV — Libertação do Sofrimento.** Síntese final. **Segunda citação a Jung**: *"foi possivelmente quem melhor penetrou a realidade do sofrimento"* — sonhos e imaginação como vias para o numinoso, "individualização" e "marcha na direção do numinoso" como mecanismos terapêuticos. Mas só o Espiritismo, com **alma imortal + reencarnação + livre-arbítrio**, eliminação completa porque atinge as causas que a psicologia profunda só descortina parcialmente. Encerra com Tiago 5:10-11 ("eis que temos por bem-aventurados os que sofreram").
+**Cap. XIV — Libertação do Sofrimento.** Síntese final. **Segunda citação a Jung**: *"foi possivelmente quem melhor penetrou a realidade do sofrimento"* — sonhos e imaginação como vias para o numinoso, "individualização" e "marcha na direção do numinoso" como mecanismos terapêuticos. Mas só o Espiritismo, com **alma imortal + reencarnação + livre-arbítrio**, eliminação completa porque atinge as causas que a psicologia profunda só descortina parcialmente. A epígrafe é Tiago 5:10-11 ("eis que temos por bem-aventurados os que sofreram").
 
 ## Temas centrais
 
@@ -90,7 +90,7 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 - [[wiki/conceitos/plenitude]] — estado de saúde integral pós-libertação do sofrimento (conceito-título da obra).
 - [[wiki/conceitos/autocura]] — técnica em 4 passos do cap. IX.
 - [[wiki/conceitos/dor]] — releitura como "doença da alma"; consolida tratamento do sofrimento na bibliografia da wiki.
-- [[wiki/conceitos/expiacao]] — citação textual de LE q. 132 no cap. IV.
+- [[wiki/conceitos/expiacao]] — citação textual de LE q. 132 na epígrafe do cap. V.
 - [[wiki/conceitos/obsessao]] — cap. X ancorado em LM cap. XXIII.
 - [[wiki/conceitos/dores-da-alma]] — irmã conceitual da "doença da alma", já mapeada em [[wiki/obras/as-dores-da-alma|As Dores da Alma]] (Joanna).
 
@@ -119,7 +119,7 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 - [[wiki/obras/o-ser-consciente]] — sucessora (1993); sistematiza a Quarta Força em Psicologia que Plenitude apenas aflora.
 - [[wiki/obras/as-dores-da-alma]] — irmã conceitual no tratamento da dor moral.
 - [[wiki/obras/conquista-da-saude-psicologica]] — desdobra a tese da autocura em chave psicossomática.
-- [[wiki/obras/livro-dos-mediuns]] — fundamento de Kardec citado textualmente no cap. IX e cap. X (obsessão).
+- [[wiki/obras/livro-dos-mediuns]] — fundamento de Kardec citado textualmente na epígrafe do cap. X (obsessão).
 
 ## Fontes
 
@@ -128,5 +128,5 @@ A divisão em 14 capítulos segue, em primeiro arco, as Quatro Nobres Verdades; 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 132 (encarnação como expiação); q. 165 e comentário (perturbação após morte).
 - Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Cap. XXIII, itens 249, 252, 254 (combate à obsessão).
 - Bíblia. Tiago 5:10-11 (epígrafe do cap. XIV); Mateus 8:20 (Filho do Homem); Mateus 19:21 (jovem rico).
-- Jung, Carl Gustav. *Letters*. Princeton: Princeton University Press, 1973, vol. I, p. 236 (citado no cap. III).
+- Jung, Carl Gustav. *Letters*. Princeton: Princeton University Press, 1973, vol. I, p. 236 (epígrafe do cap. IV).
 - Upanishads (epígrafe do prólogo); *Anguttara-Nikāya*, III, 35ª (epígrafe do cap. XII).

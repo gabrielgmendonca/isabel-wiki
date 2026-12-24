@@ -63,7 +63,7 @@ Passagens-chave aproveitadas pelo Espiritismo: **1:8–9** (persuasão pelo amor
 | Fm 1:15 — "para que o retivesses para sempre" | ESE cap. V (bem-aventurados os aflitos); [[wiki/conceitos/provas-e-expiacoes|provação com sentido]] |
 | Fm 1:16 — "mais do que servo, como irmão amado" | LE q. 803–824 ([[wiki/conceitos/leis-morais/lei-de-igualdade|Lei de Igualdade]]); ESE cap. XI (amar o próximo) |
 | Fm 1:16, 1:18–19 — escravidão; fiança fraterna | **Divergência (alcance)**: LE q. 829–832 (escravidão contra a lei natural). Ver [[wiki/divergencias/escravidao-em-efesios-6]] |
-| Fm 1:17–19 — "põe isso à minha conta; eu [...] o pagarei" | LE q. 625 (Jesus modelo: resgate moral, não vicário); cap. XV (fora da caridade não há salvação) |
+| Fm 1:17–19 — "põe isso à minha conta; eu [...] o pagarei" | LE q. 625 (Jesus modelo: resgate moral, não vicário); ESE cap. XV (fora da caridade não há salvação) |
 
 ## Conceitos tratados
 

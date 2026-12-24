@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Filha única do pretor [[wiki/personalidades/salvio-lentulus|Sálvio Lentulus]] e de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]], prima de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Amante de [[wiki/personalidades/plinio-severus|Plínio Severus]] antes e depois do casamento dele com Flávia; esposa de [[wiki/personalidades/emiliano-lucius|Emiliano Lucius]]. Morre apunhalada em Antium.
+Filha única do pretor [[wiki/personalidades/salvio-lentulus|Sálvio Lentulus]] e de [[wiki/personalidades/fulvia-procula|Fúlvia Prócula]], prima de [[wiki/personalidades/flavia-lentulia|Flávia Lentúlia]], em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Amante de [[wiki/personalidades/plinio-severus|Plínio Severus]] antes e depois do casamento dele com Flávia; esposa de [[wiki/personalidades/emiliano-lucius|Emiliano Lucius]]. Morre apunhalada em Antium.
 
 ## Papel
 
@@ -42,5 +42,5 @@ Aurélia é o espelho de Flávia (ver [[wiki/sinteses/chamado-do-cristo-em-ha-do
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, caps. II, III, IV e VII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, caps. II, III, IV e VII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 298-299, 554 e 908. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

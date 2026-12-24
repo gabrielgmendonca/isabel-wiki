@@ -58,7 +58,7 @@ Paulo formula em **Efésios 5:1–2** a fórmula compacta da perfeição moral c
 
 > "Sede, pois, imitadores de Deus, como filhos amados; e andai em amor, como também Cristo vos amou, e se entregou a si mesmo por nós [...]." (Ef 5:1–2)
 
-Gêmea de "Sede perfeitos como o vosso Pai celestial é perfeito" (Mt 5:48; ESE cap. XVII), a "imitação" paulina é **conformação progressiva** do caráter ao caráter divino — não cópia exterior, e tampouco estado adquirido em uma só encarnação. Articula-se ao [[wiki/conceitos/homem-velho-homem-novo|homem novo]] de Ef 4:22–24 ("criado em verdadeira justiça e santidade") como dois movimentos do mesmo trabalho: despojar do velho, revestir do novo, **andar em amor**.
+Gêmea de "Sede vós pois perfeitos, como é perfeito o vosso Pai que está nos céus" (Mt 5:48; ESE cap. XVII), a "imitação" paulina é **conformação progressiva** do caráter ao caráter divino — não cópia exterior, e tampouco estado adquirido em uma só encarnação. Articula-se ao [[wiki/conceitos/homem-velho-homem-novo|homem novo]] de Ef 4:22–24 ("criado em verdadeira justiça e santidade") como dois movimentos do mesmo trabalho: despojar do velho, revestir do novo, **andar em amor**.
 
 ## Páginas relacionadas
 

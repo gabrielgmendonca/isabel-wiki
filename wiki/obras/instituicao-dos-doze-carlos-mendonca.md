@@ -39,7 +39,7 @@ Texto-base: Marcos 3:13-21. Jesus sobe ao monte, chama os que queria e constitui
 - Ao instituir doze apóstolos, Jesus estabelece correspondência deliberada com essa estrutura — funda o que o palestrante chama de **"Novo Israel"**.
 - A diferença essencial frente ao antigo: o Novo Israel **não delimita a relação especial de Deus a um povo** — congrega pessoas de todas as nações, sem distinção entre judeus e gentios.
 
-A heterogeneidade deliberada do colégio apostolar reforça essa universalidade: quatro pescadores (Pedro, André, João e Tiago), um cobrador de impostos (Mateus/Levi), um zelote (Simão), procedências e aptidões completamente diversificadas. Sobre o apelido "filhos do Trovão" dado a Tiago e João, Mendonça descarta a leitura popular de que se devia a impulsividade — nomes divinamente inspirados são associados a características recomendáveis; o apelido reflete provavelmente a **energia espiritual** dos dois. Iscariotes significaria "de Queriot", localidade ao sul do Monte Hebrom.
+O colégio apostolar é heterogêneo: quatro pescadores (Pedro, André, João e Tiago), um cobrador de impostos (Mateus/Levi), um zelote (Simão), procedências e aptidões completamente diversificadas. Sobre o apelido "filhos do Trovão" dado a Tiago e João, Mendonça descarta a leitura popular de que se devia a impulsividade — nomes divinamente inspirados são associados a características recomendáveis; o apelido reflete provavelmente a **energia espiritual** dos dois. Iscariotes significaria "de Queriot", localidade ao sul do Monte Hebrom.
 
 ### Parte 2 — Quem eram e a missão apostólica
 
@@ -81,7 +81,7 @@ A palestra recusa qualquer leitura acidental da escolha de 12. A correspondênci
 
 ### A diversidade do colégio como tese universalizante
 
-Não foi por descuido que Jesus escolheu pescadores, cobrador de impostos e zelota. A heterogeneidade é **deliberada e teológica** — significa que a mensagem é universalizante desde a própria composição simbólica do grupo. Pescadores e cobradores conviveriam em um colégio sustentado por Jesus, prefigurando a comunidade cristã sem distinções de classe ou tribo.
+A palestra registra que os doze eram "pessoas muito diferentes entre si", com aptidões e procedências diversas. A wiki lê nisso um sinal de que a mensagem é universalizante desde a própria composição simbólica do grupo. Pescadores e cobradores conviveriam em um colégio sustentado por Jesus, prefigurando a comunidade cristã sem distinções de classe ou tribo.
 
 ### Apóstolos não eram modelos prontos
 
@@ -94,7 +94,7 @@ A síntese tirada de *Boa Nova* converte o relato narrativo em **norma operacion
 ## Conceitos tratados
 
 - [[wiki/conceitos/livre-arbitrio]] — respeito à recusa do interlocutor (princípio 7)
-- [[wiki/conceitos/kenose-de-cristo]] — esvaziamento prévio do Mestre que escolhe pescadores e cobradores
+- [[wiki/conceitos/kenose-de-cristo]] — aproximação da wiki; a palestra não trata do tema
 
 ## Personalidades citadas
 

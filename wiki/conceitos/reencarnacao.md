@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição
 
-Processo pelo qual a alma, para alcançar a perfeição que não atingiu em uma existência, passa por **nova vida corporal** (LE, q. 166). Tratada em profundidade na Parte 2, Cap. IV (q. 166–222).
+Processo pelo qual a alma, para alcançar a perfeição que não atingiu em uma existência, passa por **nova vida corporal** (LE, q. 166). Tratada em profundidade na Parte 2, Caps. IV e V (q. 166–222).
 
 > "Expiação, melhoria progressiva da humanidade. Sem isto, onde a justiça?" (LE, q. 167)
 
@@ -97,13 +97,13 @@ A obra apresenta descrição detalhada do processo perispirítico da gravidez, c
 
 Ver [[wiki/obras/entre-a-terra-e-o-ceu]].
 
-## Confissão reencarnatória de Emmanuel (Há Dois Mil Anos…, 1940)
+## Confissão reencarnatória de Emmanuel (Há Dois Mil Anos…, 1939)
 
 [[wiki/obras/ha-dois-mil-anos]] é, ela mesma, **um dos documentos doutrinários mais explícitos da pluralidade das existências na literatura espírita** — não em registro teórico, mas como história do próprio autor espiritual, contada em terceira pessoa. Emmanuel narra sua trajetória pessoal pelo ciclo Públio Lêntulus Sura (cônsul ao tempo de Cícero, estrangulado em 63 a.C.) → [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] (senador romano contemporâneo de Tibério) → Espírito comunicante.
 
 No capítulo "Dois amigos", Públio relata um sonho-revelação em que comparece, antes do renascimento na gens Cornélia, ante o tribunal de magistrados em togas alvas que fixa o programa expiatório:
 
-Públio Lêntulus, a justiça dos deuses, na sua misericórdia, determina tua volta ao turbilhão das lutas do mundo, para que laves as nódoas de tuas culpas nos prantos remissores. Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as situações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres, a fim de que edifiques tua consciência denegrida, nas dores que purificam e regeneram!… Determinou-se que sejas poderoso e rico, a fim de que, com o teu desprendimento dos caminhos humanos, no instante preciso, possas ser elemento valioso para os teus mentores espirituais. (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "Dois amigos")
+> "Públio Lentulus, a justiça dos deuses, na sua misericórdia, determina a tua volta ao turbilhão das lutas do mundo, para que laves as nódoas de tuas culpas nos prantos remissores. Viverás numa época de maravilhosos fulgores espirituais, lutando com todas as provações e dificuldades, não obstante o berço de ouro que te receberá ao renasceres [...]. Hemos determinado que serás poderoso e rico, para que o teu desprendimento dos caminhos humanos seja mais valioso para os teus mentores espirituais, no instante preciso." (Emmanuel / Chico Xavier, *Há Dois Mil Anos…*, cap. "Dois amigos")
 
 Articula em chave narrativa o que LE q. 258 (escolha das provas) e q. 975 (exame da vida pelos espíritos errantes) descrevem em chave fenomenológica. A "fortuna como prova" (cap. acima) ecoa LE q. 814–816 (riqueza e pobreza como provações). Cf. também [[wiki/conceitos/planejamento-reencarnatorio]].
 
@@ -125,10 +125,10 @@ Articula em chave narrativa o que LE q. 258 (escolha das provas) e q. 975 (exame
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*, Parte 2, Cap. IV (q. 166–222). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, Parte 2, Caps. IV e V (q. 166–222). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. IV — "Ninguém poderá ver o reino de Deus se não nascer de novo". Trad. Guillon Ribeiro. FEB.
 - Denis, Léon. *O Problema do Ser e do Destino*, Parte 2 (caps. 13–19). Trad. Homero Dias de Carvalho. CELD, 2011.
 - Denis, Léon. *Cristianismo e Espiritismo*, caps. III–IV, VI; nota complementar nº 5. Trad. Albertina Escudeiro Sêco. CELD, 2012.
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Caps. 13–15 (planejamento reencarnatório, fecundação assistida, fracasso). Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - XAVIER, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. FEB, 1954. Caps. 28–29.
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Cap. "Dois amigos" (tribunal espiritual e programa expiatório). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Cap. "Dois amigos" (tribunal espiritual e programa expiatório). Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

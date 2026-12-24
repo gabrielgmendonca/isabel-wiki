@@ -14,7 +14,7 @@ Três passagens da [[wiki/obras/primeira-epistola-de-joao|Primeira Epístola de 
 
 > "Mas, se andarmos na luz, como ele na luz está, temos comunhão uns com os outros, e **o sangue de Jesus Cristo, seu Filho, nos purifica de todo o pecado**." (1 Jo 1:7, ACF)
 
-> "Filhinhos, estas coisas vos escrevo, para que não pequeis; e, se alguém pecar, temos um Advogado para com o Pai, Jesus Cristo, o justo. **E ele é a propiciação pelos nossos pecados**, e não somente pelos nossos, mas também pelos de todo o mundo." (1 Jo 2:1–2)
+> "Meus filhinhos, estas coisas vos escrevo, para que não pequeis; e, se alguém pecar, temos um Advogado para com o Pai, Jesus Cristo, o justo. **E ele é a propiciação pelos nossos pecados**, e não somente pelos nossos, mas também pelos de todo o mundo." (1 Jo 2:1–2)
 
 > "Nisto está o amor, não em que nós tenhamos amado a Deus, mas em que ele nos amou a nós, **e enviou seu Filho para propiciação pelos nossos pecados**." (1 Jo 4:10)
 
@@ -104,7 +104,7 @@ A própria carta **subordina** a linguagem expiacionista ao critério da prátic
 
 > "Se alguém diz: Eu amo a Deus, e odeia a seu irmão, é mentiroso." (1 Jo 4:20 — critério é caridade, não confissão)
 
-Quando se lê 1:7 e 4:10 dentro do **conjunto da carta**, o "sangue" e a "propiciação" aparecem como linguagem cultualmente herdada que descreve o Cristo como **caminho da reabilitação moral**, não como pagamento de dívida que dispensa o caminho. A própria carta encerra exortando o crente a purificar-"se a si mesmo" (3:3) — gesto que seria redundante se o sangue do Cristo já tivesse purificado por substituição.
+Quando se lê 1:7 e 4:10 dentro do **conjunto da carta**, o "sangue" e a "propiciação" aparecem como linguagem cultualmente herdada que descreve o Cristo como **caminho da reabilitação moral**, não como pagamento de dívida que dispensa o caminho. A própria carta exorta o crente a purificar-"se a si mesmo" (3:3) — gesto que seria redundante se o sangue do Cristo já tivesse purificado por substituição.
 
 ### 3. Convergência da leitura crítica moderna
 

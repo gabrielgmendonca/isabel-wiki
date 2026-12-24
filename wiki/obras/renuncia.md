@@ -149,7 +149,7 @@ Nenhuma divergência estrutural com Kardec identificada. Pontos sensíveis verif
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1944. Prefácio "Velhas recordações" datado em Pedro Leopoldo, 11/01/1942. Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].
+- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1943 ou 1944. Prefácio "Velhas recordações" datado em Pedro Leopoldo, 11/01/1942. Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 132, q. 223-224, q. 256-262, q. 400-418, q. 658-661, q. 685+. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*, cap. V (bem-aventurados os aflitos), cap. XVII (sede perfeitos), cap. XXVII (instruções sobre a prece). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *A Gênese*, cap. XIV (fluidos espirituais e cura magnética). Edição: [[raw/kardec/pentateuco/genese]].

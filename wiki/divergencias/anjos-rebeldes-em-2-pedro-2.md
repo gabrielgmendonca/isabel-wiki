@@ -76,7 +76,7 @@ A divergência é **estrutural** porque toca a **ontologia** (natureza dos seres
 
 A leitura espírita pode **conservar a passagem** como advertência moral pela seguinte releitura:
 
-1. **"Anjos" como linguagem do I século para Espíritos em estado moral elevado**. No vocabulário judaico-cristão antigo, "anjo" (gr. *angelos*, "mensageiro") cobre o que o Espiritismo descreve como Espíritos das ordens superiores (LE q. 100–113). Não há, na semântica do I século, a distinção ontológica que a teologia medieval consolidou.
+1. **"Anjos" como linguagem do I século para Espíritos em estado moral elevado**. No vocabulário judaico-cristão antigo, "anjo" (gr. *angelos*, "mensageiro") designa mensageiros celestes, que o Espiritismo identifica com Espíritos das ordens superiores (LE q. 100–113; q. 128). É releitura espírita: a hierarquia angélica sistematizada é posterior, mas os autores da época podiam entender os anjos como seres distintos dos homens.
 
 2. **"Anjos que pecaram" como Espíritos ainda imperfeitos que persistiram no mal. Em chave espírita, é possível ler 2 Pe 2:4 como referência a Espíritos intelectualmente adiantados, mas moralmente atrasados, que perderam a morada que ocupavam. Não são Espíritos puros decaídos: o Espírito "pode permanecer estacionário, mas não retrograda" (LE, q. 118).** Cf. [[wiki/obras/a-caminho-da-luz|*A Caminho da Luz*]] de Emmanuel/Chico Xavier sobre os **Espíritos exilados de Capela** (cap. III): seres que, num mundo mais adiantado, recusaram seguir a marcha evolutiva e foram redirigidos à Terra como **[[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]]**. Não é "queda angélica" no sentido medieval, mas mudança de morada por atraso moral, sem perda do progresso já feito (LE, q. 118).
 
@@ -116,6 +116,5 @@ Em chave histórica: a doutrina dos anjos caídos foi consolidada por **Agostinh
 - *1 Enoque* 6–10 (texto judaico apocalíptico do III–II a.C.; fonte literária comum a 2 Pe 2:4 e Jd 6, citado explicitamente em Jd 14–15).
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. **Q. 115** (criação dos Espíritos simples e ignorantes); **q. 128–131** (anjos e demônios); q. 100–113 (escala espírita).
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte cap. IX ("Os demônios")**, itens 4–21 — refutação sistemática da doutrina dos anjos caídos; 1ª parte caps. VI–VII (penas temporárias e medicinais).
-- KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo" (refutação do dualismo metafísico).
 - BAUCKHAM, Richard. *Jude, 2 Peter*. Word Biblical Commentary 50. Waco: Word, 1983. (Análise crítica clássica da relação 2 Pe 2 ≈ Jd e da dependência comum de 1 Enoque.)
 - XAVIER, Francisco Cândido (médium); EMMANUEL (espírito). *A Caminho da Luz*. FEB, 1939. Cap. 3 (o exílio dos Espíritos de Capela).

@@ -129,9 +129,9 @@ Convergência com André Luiz em [[wiki/conceitos/onda-mental]] — a tese de Ka
 
 ### Conceitos sem página (backlog para criação futura via Query)
 
-A obra tem aporte significativo em conceitos que ainda não têm página própria na wiki — listados aqui como sinalização para passes futuros:
+A obra tem aporte significativo em conceitos psicológicos; só a individuação já tem página própria na wiki, e os demais ficam como sinalização para passes futuros:
 
-- **Individuação** (Jung) — cap. 7. Joanna integra ao "despertar do Si" e à conquista da identidade plena via reencarnações.
+- **[[wiki/conceitos/individuacao|Individuação]]** (Jung) — cap. 7. Joanna integra ao "despertar do Si" e à conquista da identidade plena via reencarnações.
 - **Arquétipos** — cap. 7, com aporte joanniano explícito sobre **raiz reencarnacionista**, complementando (sem substituir) o inconsciente coletivo junguiano.
 - **Inteligência emocional / cérebro emocional × racional** — cap. 11.1, em vocabulário próximo ao de Goleman (1995).
 - **Hierarquia de necessidades / metanecessidades** — cap. 10, com 1Ts 5:16 como mandamento da metanecessidade.
@@ -141,7 +141,7 @@ A obra tem aporte significativo em conceitos que ainda não têm página própri
 
 - [[wiki/personalidades/joanna-de-angelis]] — Espírito autor.
 - [[wiki/personalidades/divaldo-franco]] — médium psicógrafo.
-- [[wiki/personalidades/jesus]] — episódios evangélicos relidos: Lázaro como catalepsia (cap. 7), Pedro e o cantar do galo como figuração do inconsciente que desperta (cap. 8), Sermão da Montanha pano de fundo da metanecessidade (cap. 10).
+- [[wiki/personalidades/jesus]] — episódios evangélicos relidos: Lázaro como catalepsia (cap. 8), Pedro e o cantar do galo como figuração do inconsciente que desperta (cap. 8).
 - [[wiki/personalidades/allan-kardec]] — citado na nota da editora (homenagem ao 140º de *O Livro dos Espíritos*).
 - [[wiki/personalidades/leon-denis]] — cap. 8 (citação textual: "o psiquismo dorme no mineral, sonha no vegetal, sente no animal, pensa no homem").
 - [[wiki/personalidades/paulo-de-tarso]] — Romanos 13:11 e Efésios 5:14 (cap. 8); 1Tessalonicenses 5:16 (cap. 10); II Pedro 1:13 (cap. 8 — Pedro retomando a proposta paulina do despertamento).
@@ -152,7 +152,7 @@ A obra tem aporte significativo em conceitos que ainda não têm página própri
 - **Patrística e medieval**: Philo Judaeus, Irineu de Lyon (sobre arquétipos como Imago Dei), São Kevin (cap. 8 — paciência exemplar), São Francisco de Assis (referência indireta à reencarnação anterior de Joanna).
 - **Psicólogos**: Sigmund Freud (Pai da Psicanálise — cap. 2), [[wiki/personalidades/carl-gustav-jung|Carl Jung]] (cap. 7 — análise sistemática com discordância parcial nominal), Alfred Binet e Théodore Simon (cap. 11 — escala métrica da inteligência).
 - **Mitologia**: Sísifo (cap. 3 — fábula como alegoria moral central da obra).
-- **Figura bíblica**: Lázaro de Betânia (cap. 7 — leitura espírita).
+- **Figura bíblica**: Lázaro de Betânia (cap. 8 — leitura espírita).
 
 ## Divergências com Kardec
 
@@ -160,7 +160,7 @@ Nenhuma divergência estrutural identificada. Pontos sensíveis avaliados como *
 
 - **Releitura reencarnacionista de Édipo/Eletra** (cap. 2) — extensão do princípio de Kardec de retorno em mesmos núcleos familiares (LE q. 205; ESE cap. XIV item 8). Não contradiz Freud, situa-o em moldura espírita; convergente com Emmanuel em [[wiki/obras/vida-e-sexo]] caps. 14-15.
 - **Discordância parcial de Jung** (cap. 7) — diálogo interdisciplinar dentro do quadro de Kardec. A tese — arquétipos como herança também reencarnacionista — é desdobramento natural da preexistência do Espírito (cf. LE q. 218, sobre o que o Espírito conserva das existências anteriores).
-- **Lázaro como catalepsia** (cap. 7) — convergente com a interpretação de Kardec de morte aparente (Gênese, cap. XV, itens 39–40; LE q. 422–424).
+- **Lázaro como catalepsia** (cap. 8) — convergente com a interpretação de Kardec de morte aparente (Gênese, cap. XV, itens 39–40; LE q. 422–424).
 - **Meditação não-sectária como terapia** (cap. 11) — alinhada à postura de Kardec sobre prece individual e ato pessoal (ESE cap. XXVII), sem importar esoterismo.
 - **Pensamento bem-direcionado com aporte de neurociência** (cap. 11.3) — extensão científica da tese de Kardec do pensamento como força (Gênese, cap. XIV, itens 14 e 15).
 
@@ -170,4 +170,4 @@ Nenhuma divergência estrutural identificada. Pontos sensíveis avaliados como *
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 73 (instinto e inteligência), q. 78-79 (preexistência do Espírito), q. 202-203 (laços familiares e mudança de sexo), q. 459-462 (pensamento como força), q. 919 (auto-conhecimento) como ancoragem das releituras reencarnacionistas e neurocientíficas.
 - Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIII (obsessão), como ancoragem do eixo mediúnico.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. XIV item 8 (filhos como vínculos pretéritos), cap. XXVII ("Pedi e obtereis" — prece como ato pessoal).
-- Bíblia. João 11:11 (Lázaro — cap. 7); Mateus 26:34 (cantar do galo — cap. 8); Romanos 13:11 e Efésios 5:14 (Paulo, despertamento — cap. 8); 1Tessalonicenses 5:16 (Paulo, regozijo — cap. 10); II Pedro 1:13 (cap. 8). Lucas 8:3 (referência à reencarnação anterior de Joanna como Joana de Cusa, na nota biográfica).
+- Bíblia. João 11:11 (Lázaro — cap. 8); Mateus 26:34 (cantar do galo — cap. 8); Romanos 13:11 e Efésios 5:14 (Paulo, despertamento — cap. 8); 1Tessalonicenses 5:16 (Paulo, regozijo — cap. 10); II Pedro 1:13 (cap. 8). Lucas 8:3 (referência à reencarnação anterior de Joanna como Joana de Cusa, na nota biográfica).

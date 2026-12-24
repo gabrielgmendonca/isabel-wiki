@@ -333,7 +333,7 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 
 ### Casos espíritas (C&I, 2ª parte)
 
-- **[[wiki/personalidades/lisbeth]]** (Bordeaux, 13/02/1862) — o caso paradigmático do arrependimento estéril × produtivo. Mulher rica, nobre, orgulhosa, que persiste no orgulho mesmo desencarnada. Sua comunicação contém a definição canônica usada no corpo desta página (q. 997). A chegada recente de um Espírito protetor ilustra "Deus nunca os abandona" (C&I, 1ª parte, cap. VII, item 20). Narrativa muito viva para a palestra.
+- **[[wiki/personalidades/lisbeth]]** (Bordeaux, 13/02/1862) — o caso paradigmático do arrependimento estéril × produtivo. Mulher rica, nobre, orgulhosa, que persiste no orgulho mesmo desencarnada. É da sua comunicação a definição de arrependimento estéril e arrependimento produtivo (C&I, 2ª parte, cap. IV, "Lisbeth") citada nesta página junto da q. 997. A chegada recente de um Espírito protetor ilustra "Deus nunca os abandona" (C&I, 1ª parte, cap. VII, item 20). Narrativa muito viva para a palestra.
 - **[[wiki/personalidades/arrependimento-de-um-dissoluto]]** (Bordeaux, 19/04/1862) — contraponto a Lisbeth: Espírito já no caminho do arrependimento, acrescentando à dor interior o conselho aos vivos — sinal de progresso real. Frase central: "As paixões terrestres vos despojam antes de vos deixarem, e chegais ao Senhor nus, inteiramente nus." Ilustra q. 994 e a transição do arrependimento estéril para a reparação indireta.
 
 ### Referências complementares (nível 3)
@@ -341,7 +341,7 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 - **Emmanuel / Chico Xavier, *O Consolador*** — sistematiza a ação da prece pelos desencarnados sofredores e a economia espiritual da reparação (alinhado a LE q. 997). Útil para fechar o tema da caridade pelos que sofrem no além.
 - **André Luiz / Chico Xavier** (*Nosso Lar*, *Os Mensageiros*, *Ação e Reação*) — testemunhos mediúnicos da justiça restaurativa descrita em C&I, 1ª parte, cap. V, item 6: o Espírito reencontra aqueles a quem ofendeu, em "meios análogos" ao dano cometido. *Ação e Reação* é particularmente pertinente para ilustrar q. 991 (reencarnação como reparação) com casos concretos.
 - **Léon Denis, *O Problema do Ser, do Destino e da Dor*** — desenvolve a "pedagogia da dor" em chave filosófica, complementando a metáfora médica de C&I (item 30). Bom para a abertura da palestra ao tratar do sofrimento como remédio.
-- **Divaldo Franco** (palestras) — aplicação pastoral e cotidiana. Em *Lições da Vida* e *A Conquista da Saúde Psicológica*, palestras transcritas em `raw/palestras/`, articula reparação, perdão e libertação de obsessões como desdobramento prático das q. 995–997.
+- **Divaldo Franco** (palestras) — aplicação pastoral e cotidiana. Em *A Conquista da Saúde Psicológica*, palestra transcrita em `raw/palestras/`, articula reparação, perdão e libertação de obsessões; a aproximação com as q. 995–997 é da wiki.
 
 > [!note] Critério de uso
 > Sempre abrir pelo Pentateuco (LE/C&I/ESE/Gênese) e só então trazer o complementar como ilustração ou aprofundamento. Se citar André Luiz ou Emmanuel, indicar explicitamente "Emmanuel/Chico Xavier" e a obra — conforme §3 do CLAUDE.md.

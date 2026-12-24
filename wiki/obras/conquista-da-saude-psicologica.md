@@ -33,8 +33,8 @@ status: ativo
 
 Divaldo abre com exemplos históricos para ilustrar como conflitos não resolvidos produzem transtornos neuróticos:
 
-- **O padre Du Allier** (1ª Guerra Mundial): sacerdote condecorado que atuava nos campos de batalha. Apesar do heroísmo, os psicólogos da época o diagnosticaram com transtorno neurótico — ele havia criado um conflito interior, acreditando que a guerra era resultado do seu desamor, e se autoflagelava para aplacar a angústia.
-- **O amigo de Grieg** (provável referência): jovem apaixonado por uma bailarina que, não logrando o casamento, trancou-se no quarto e mergulhou em depressão profunda.
+- **Um padre francês** (1ª Guerra Mundial; a transcrição automática grafa o nome de três formas: "do Além", "do Allen", "Duarte"): sacerdote condecorado que atuava nos campos de batalha. Apesar do heroísmo, os psicólogos da época o diagnosticaram com transtorno neurótico — ele havia criado um conflito interior, acreditando que a guerra era resultado do seu desamor, e se autoflagelava para aplacar a angústia.
+- **Um jovem** (nome ininteligível na transcrição: "um jovem chamado crime"): apaixonado por uma bailarina que, não logrando o casamento, trancou-se no quarto e mergulhou em depressão profunda.
 - **Franz Liszt** (1811–1886): aos 17 anos, apaixonado, foi rejeitado pelo pai da moça e quis entrar para a vida religiosa. O pastor reconheceu a fuga psicológica e recusou. Liszt ficou prostrado até que a luz do sol, entrando pela janela, o despertou — "o mundo perdeu naturalmente um apaixonado mas ganhou um excelente compositor."
 - **Auguste Comte** (1798–1857): criador do positivismo. Apesar do ceticismo religioso, após a morte de sua amada Clotilde de Vaux, passou a colocar a cadeira dela diante dos discípulos e recitar jaculatórias antes das aulas — comportamento ritualístico que os estudiosos classificaram como transtorno neurótico.
 
@@ -48,7 +48,7 @@ Divaldo argumenta que se equivocaram: ela era portadora de uma faculdade paraps�
 
 Divaldo traça a evolução do conceito:
 
-- **Freud** (~1900): na raiz do conflito neurótico está o distúrbio de natureza sexual (libido). Publicou obra sobre melancolia, distinguindo tristeza normal (até 4 semanas) de patológica (além disso). Melancolia como resultado da "perda" — emprego, objeto, relacionamento, ente querido.
+- **Freud** (~1900): na raiz do conflito neurótico está o distúrbio de natureza sexual (libido). Segundo a palestra, publicou nesse mesmo ano obra sobre a melancolia (o ensaio *Luto e melancolia* é, na verdade, de 1917), distinguindo tristeza normal (até 4 semanas) de patológica (além disso). Melancolia como resultado da "perda" — emprego, objeto, relacionamento, ente querido.
 - **Divaldo contesta a noção de "perda":** "pessoas não se perdem, pessoas desencarnam depois de realizar a sua tarefa na jornada terrestre."
 - **Psicose maníaco-depressiva → transtorno bipolar da afetividade**: a evolução diagnóstica que reconheceu o componente afetivo.
 
@@ -67,11 +67,11 @@ Cita a OMS e o livro *O Demônio do Meio-Dia* de Andrew Solomon: ~50 milhões de
 
 ### 5. Neurociência e a mente espiritual
 
-Divaldo apresenta a evolução das estimativas de neurônios cerebrais (5 bilhões → 50 bilhões → 100 bilhões) para argumentar que o envelhecimento mental não é por falta de neurônios, mas por "preguiça mental." Ilustra com a história da senhora francesa de 86 anos estudando antropologia na Universidade de Lyon, que pretendia montar consultório após se formar.
+Divaldo apresenta a evolução das estimativas de neurônios cerebrais (5 bilhões → 50 bilhões → 100 bilhões) para argumentar que o envelhecimento mental não é por falta de neurônios, mas por "preguiça mental." Ilustra com a história da senhora francesa que dizia ter 81 anos (Divaldo lhe dava 86) e estudava antropologia na Universidade de Lyon, que pretendia montar consultório após se formar.
 
-**Tese central:** "O cérebro que produz o pensamento — o cérebro é a organização fisiológica que decodifica o pensamento. A mente que dele se sentia mas que não é da sua autoria." Quando a mente estimula os neurônios, os axônios produzem dendritos (ramificações) que mantêm as sinapses ativas.
+**Tese central:** "não é o cérebro que produz o pensamento[;] o cérebro é a organização fisiológica que decodifica o pensamento". Quando a mente estimula os neurônios, os axônios produzem dendritos (ramificações) que mantêm as sinapses ativas.
 
-**Mecanismo da depressão:** carência de neuropeptídeos — serotonina, noradrenalina e dopamina. A farmacologia moderna (antidepressivos) age forrando o neurônio com substâncias que restabelecem a neurocomunicação.
+**Mecanismo da depressão:** carência de neurotransmissores — serotonina, noradrenalina e dopamina. A farmacologia moderna (antidepressivos) age forrando o neurônio com substâncias que restabelecem a neurocomunicação.
 
 ### 6. Lei de causa e efeito
 
@@ -119,8 +119,8 @@ Divaldo afirma que pesquisas de Harvard demonstraram que amar e perdoar produzem
 
 Divaldo defende a integração de tratamentos:
 
-1. **Psiquiatria**: farmacologia (antidepressivos para restaurar neuropeptídeos)
-2. **Psicoterapia**: busca do sentido da vida, logoterapia
+1. **Psiquiatria**: farmacologia (antidepressivos para restaurar os neurotransmissores)
+2. **Psicoterapia**: busca do sentido da vida
 3. **Terapêutica espírita**: passes (fluidoterapia), água fluidificada/magnetizada, palestras doutrinárias, Evangelho-terapia
 4. **Reforma íntima pessoal**: redescobrir o amor, abandonar a queixa, cultivar alegria, orar, tornar-se útil
 

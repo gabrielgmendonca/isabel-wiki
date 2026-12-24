@@ -24,7 +24,7 @@ url: https://www.febeditora.com.br/listaprodutos.asp?order=0&fil=293892&avancada
 - **Nível na hierarquia da wiki:** 3 — Complementar aprovado
 
 > [!note] Divergência de data de nascimento
-> A autobiografia que a própria médium redigiu para a FEB (1973, revista 1981; reproduzida em *À Luz do Consolador*) afirma nascimento em **24/12/1906**, em Valença/RJ. Registros secundários divergem (alguns indicam 1900, Vassouras). O apêndice biográfico da edição FEB de *[[wiki/obras/recordacoes-da-mediunidade|Recordações da Mediunidade]]* (1968) também adota a data secundária (24/12/1900; desencarnação em 09/03/1984). A wiki adota a fonte primária — o relato autobiográfico (1906; desencarnação 19/03/1984) — registrando a divergência.
+> A autobiografia que a própria médium redigiu para a FEB (1973, revista 1981; reproduzida em *À Luz do Consolador*) afirma nascimento em **24/12/1906**, em Valença/RJ. Registros secundários divergem (alguns indicam 1900, Vassouras). O apêndice biográfico da edição FEB de *[[wiki/obras/recordacoes-da-mediunidade|Recordações da Mediunidade]]* (1968) também adota a data secundária (24/12/1900; desencarnação em 09/03/1984). A wiki adota, para o nascimento, a fonte primária — o relato autobiográfico (1906) — registrando a divergência. Para a desencarnação, que a autobiografia não pode informar, segue as notas biográficas da FEB (9 de março de 1984); a nota do editor de *À Luz do Consolador* traz 19 de março.
 
 ## Papel
 

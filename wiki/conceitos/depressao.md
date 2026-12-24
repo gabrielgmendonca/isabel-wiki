@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição
 
-Transtorno afetivo caracterizado pela perda do interesse pela vida, apatia, angústia e carência de neuropeptídeos (serotonina, noradrenalina, dopamina). À luz espírita, não é apenas doença neurológica — é manifestação de um Espírito doente, frequentemente agravada por obsessão espiritual e por débitos de existências passadas.
+Transtorno afetivo caracterizado pela perda do interesse pela vida, apatia, angústia e carência de neurotransmissores (serotonina, noradrenalina, dopamina). À luz espírita, não é apenas doença neurológica — é manifestação de um Espírito doente, frequentemente agravada por obsessão espiritual e por débitos de existências passadas.
 
 ## Ensino de Kardec
 
@@ -44,7 +44,7 @@ Na palestra *A conquista da saúde psicológica* (~2009), Divaldo Pereira Franco
 - Fatores exógenos (psicossociais, socioeconômicos, afetivos)
 - Fatores espirituais (obsessão, débitos reencarnatórios, afinidade vibratória)
 
-**Mecanismo neurológico:** carência de serotonina, noradrenalina e dopamina — substâncias produzidas pelos neurônios para as sinapses cerebrais. A mente (Espírito) comanda o cérebro, não o inverso: O cérebro não produz o pensamento — decodifica o pensamento. A mente dele se serve.
+**Mecanismo neurológico:** carência de serotonina, noradrenalina e dopamina — substâncias produzidas pelos neurônios para as sinapses cerebrais. A mente (Espírito) comanda o cérebro, não o inverso: segundo Divaldo, o cérebro não produz o pensamento; apenas o decodifica, a serviço da mente.
 
 **Ansiedade como gatilho:** viver fora do momento presente, querer estar em toda parte, medo da morte — fatores que desencadeiam a depressão (Divaldo Franco, *A conquista da saúde psicológica*).
 
@@ -52,7 +52,7 @@ Na palestra *A conquista da saúde psicológica* (~2009), Divaldo Pereira Franco
 
 O Espiritismo não exclui a medicina — complementa-a:
 
-1. **Psiquiatria**: farmacologia para restaurar o equilíbrio dos neuropeptídeos
+1. **Psiquiatria**: farmacologia para restaurar o equilíbrio dos neurotransmissores
 2. **Psicoterapia**: busca do sentido da vida, tratamento das causas profundas
 3. **Terapêutica espírita**: passes (fluidoterapia), água fluidificada, palestras doutrinárias, Evangelho-terapia, desobsessão
 4. **Reforma íntima**: redescobrir o amor, abandonar a queixa e o ressentimento, cultivar a alegria, tornar-se útil, orar

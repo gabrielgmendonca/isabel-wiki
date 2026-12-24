@@ -25,7 +25,7 @@ O Pentateuco trata o desdobramento sob o nome de **emancipação da alma** (LE, 
 3. **Sonho como reflexo (parcial) das experiências do desdobramento.** "Os sonhos são efeito da emancipação da alma, que mais independente se torna pela suspensão da vida ativa e de relação" (LE, q. 402, comentário); o corpo "tem dificuldade em conservar as impressões que o Espírito recebeu" (q. 403).
 4. **Atividade efetiva no plano espiritual.** O Espírito desprendido visita lugares, pessoas, instrutores; a memória do que viu volta filtrada e fragmentada (LE, q. 402–403).
 5. **Sonambulismo natural e provocado.** Estados em que a emancipação se aprofunda — o sonâmbulo natural fala e age conforme o que percebe fora do corpo; o sonambulismo provocado (magnético) explora artificialmente o mesmo fenômeno (LE, q. 425–426; LM, 2ª parte, cap. XIV).
-6. **Êxtase.** Forma extrema de emancipação: no êxtase, o despreendimento da alma do corpo é mais completo que durante o sonambulismo (LE, q. 439). Frequente em místicos (Teresa d'Ávila, José de Copertino, Swedenborg).
+6. **Êxtase.** Forma extrema de emancipação: no êxtase, o desprendimento da alma do corpo é mais completo que durante o sonambulismo (LE, q. 439). Frequente em místicos (Teresa d'Ávila, José de Copertino, Swedenborg).
 
 ### A natureza fluídica do perispírito (Gênese, cap. XIV)
 

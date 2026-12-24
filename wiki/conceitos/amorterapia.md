@@ -75,7 +75,7 @@ A novidade do cap. 60 é a **ancoragem psiconeuroimunológica direta**: o pensam
 
 ### Subpersonalidades × superpersonalidades (*Amor, Imbatível Amor*, 1998, cap. 61)
 
-O cap. 61 acrescenta o vocabulário de **subpersonalidades** (qualidades morais inferiores — inveja, ciúme, malquerença, raiva, ódio) e **superpersonalidades** (qualidades elevadas), apoiando-se nominalmente em **Roberto Assagioli** (Psicossíntese) e **Robin Kasarjian** (estudos sobre o ressentimento). A imagem clínica do ressentimento é decisiva:
+O cap. 61 acrescenta o vocabulário de **subpersonalidades** (qualidades morais inferiores — inveja, ciúme, malquerença, raiva, ódio) e **superpersonalidades** (qualidades elevadas), apoiando-se nominalmente em **Robin Kasarjian** (estudos sobre o ressentimento). A imagem clínica do ressentimento é decisiva:
 
 > "Essa atitude pode ser comparada à condução de 'uma brasa para ser atirada no adversário que, apesar disso, enquanto não é lançada queima a mão daquele que a carrega'."
 
@@ -85,7 +85,7 @@ O ressentimento é, portanto, autodestrutivo antes de ser ofensivo. O **amor-per
 
 A amorterapia opera em três campos:
 
-1. **Cura individual** — substituir pensamentos de ressentimento, ódio e desejo de revide por compaixão lúcida. Não é repressão sentimental — é redirecionamento da energia vital. Convergente com a [[wiki/conceitos/autocura]] em 4 passos sistematizada em [[wiki/obras/plenitude]]. Em chave Assagioli/Kasarjian (cf. *Amor, Imbatível Amor* cap. 61), corresponde à **transmutação das subpersonalidades em superpersonalidades** — não anulando o sentimento inferior pela repressão, mas pela elevação do registro vibratório que torna o ressentimento incaptável.
+1. **Cura individual** — substituir pensamentos de ressentimento, ódio e desejo de revide por compaixão lúcida. Não é repressão sentimental — é redirecionamento da energia vital. Convergente com a [[wiki/conceitos/autocura]] em 4 passos sistematizada em [[wiki/obras/plenitude]]. Em chave de Kasarjian (cf. *Amor, Imbatível Amor* cap. 61), corresponde à **transmutação das subpersonalidades em superpersonalidades** — não anulando o sentimento inferior pela repressão, mas pela elevação do registro vibratório que torna o ressentimento incaptável.
 
 2. **Reparação social** — recusar o circuito violência → revide → violência. Tratar o criminoso como doente que precisa de educação, sem deixar de extirpar o crime. Articulação com a Lei de Igualdade (LE q. 803-824) e a Lei de Liberdade (LE q. 825-872): nenhum ser humano é descartável.
 

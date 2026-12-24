@@ -109,7 +109,7 @@ Passagens-chave para a leitura espírita (convergência nossa; Kardec não as ci
 
 **Cap. 24 — Defesa diante de Félix.** "confesso-te isto que, conforme aquele caminho que chamam seita, assim sirvo ao Deus de nossos pais, crendo tudo quanto está escrito na lei e nos profetas. Tendo esperança em Deus [...] de que há de haver ressurreição de mortos, assim dos justos como dos injustos" (At 24:14–15). Ver [[wiki/biblia/atos/24]].
 
-**Cap. 25 — Diante de Festo; apelo a César.** "Para César apelo" (At 25:11) — direito de cidadão romano. Ver [[wiki/biblia/atos/25]].
+**Cap. 25 — Diante de Festo; apelo a César.** "Apelo para César" (At 25:11) — direito de cidadão romano. Ver [[wiki/biblia/atos/25]].
 
 **Cap. 26 — Defesa diante de Agripa.** Terceiro e mais polido relato da conversão. "Não fui desobediente à visão celestial" (At 26:19). Agripa: "Por pouco me queres persuadir a que me faça cristão" (At 26:28). Ver [[wiki/biblia/atos/26]].
 

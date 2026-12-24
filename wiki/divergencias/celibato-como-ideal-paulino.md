@@ -66,7 +66,7 @@ A Lei de Reprodução (LE q. 686–701) é apresentada, portanto, como **favorá
 A tradição cristã majoritária, especialmente a patrística latina (Jerônimo, Agostinho) e a teologia escolástica, aprofundou e sistematizou a preferência paulina:
 
 - O celibato consagrado é lido como **estado de maior perfeição evangélica**, imitação da vida virginal de Cristo e da Virgem Maria.
-- A virgindade consagrada é "via mais excelente" que o matrimônio (Concílio de Trento, Sessão XXIV, cânon 10).
+- A virgindade ou o celibato são tidos por estado melhor e mais feliz que o matrimônio (Concílio de Trento, Sessão XXIV, cânon 10, em paráfrase).
 - O celibato obrigatório do clero latino (consolidado nos séculos XI–XII) tem fundamento patrístico e paulino.
 - O texto de 1 Co 7 é citado recorrentemente como apoio escritural desta hierarquia.
 

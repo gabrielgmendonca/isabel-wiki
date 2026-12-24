@@ -25,7 +25,7 @@ Palestrante de registro pastoral-doutrinário com duas características editoria
 
 ## Palestras registradas
 
-### *Para onde caminha a humanidade?* (~2025)
+### *Para onde caminha a humanidade?* (mar/2026)
 
 Conferência sobre [[wiki/conceitos/transicao-planetaria|transição planetária]] organizada em torno de quatro obstáculos contemporâneos identificados em chave alegórica a partir do Sermão Profético de Jesus (via Amélia Rodrigues, *Quando Voltar a Primavera*):
 
@@ -34,7 +34,7 @@ Conferência sobre [[wiki/conceitos/transicao-planetaria|transição planetária
 3. **Religiões desfiguradas pela ausência do amor** (guetos de salvação exclusiva; teologia da prosperidade);
 4. **Filosofias esdrúxulas** disseminadas nas redes ("Você merece ser feliz. Seja feliz a qualquer custo", desvalorização da família).
 
-Articula essas forças com a categoria **normose** (obsessão coletiva por imitação massificada) de Manuel Filomeno de Miranda (*No Rumo do Mundo de Regeneração*). Recupera *Os Mensageiros* (cap. 18, fala de Ismália) para a leitura do presente — "somos ainda aquela Jerusalém escravizada ao erro" —, com convocação a cada espírita para se reconhecer em qual personagem do drama do Calvário (César, [[wiki/personalidades/poncio-pilatos|Pilatos]], fariseus, Anás e Caifás) ainda permanece. Encerramento com a pergunta-exercício: *"Para onde eu caminho?"*
+Articula essas forças com a pergunta de Manuel Filomeno de Miranda sobre a "volúpia massificadora e desordenada" (*No Rumo do Mundo de Regeneração*), que Viana aproxima do que "alguns chamam de **normose**" — o termo é do palestrante, não de Miranda. Recupera *Os Mensageiros* (cap. 18, fala de Ismália) para a leitura do presente — "somos ainda aquela Jerusalém escravizada ao erro" —, com convocação a cada espírita para se reconhecer em qual personagem do drama do Calvário (César, [[wiki/personalidades/poncio-pilatos|Pilatos]], fariseus, Anás e Caifás) ainda permanece. Encerramento com a pergunta-exercício: *"Para onde eu caminho?"*
 
 Aporte sistematizado em [[wiki/conceitos/transicao-planetaria]], seção "Diagnóstico contemporâneo dos obstáculos à transição (Alessandro Viana)". Transcrição: [[raw/palestras/mansao-do-caminho/alessandro-viana-para-onde-caminha-a-humanidade]].
 
@@ -43,7 +43,7 @@ Aporte sistematizado em [[wiki/conceitos/transicao-planetaria]], seção "Diagn�
 Conferência da 28ª Conferência Estadual Espírita do Paraná (Curitiba, Teatro Positivo, mar/2026), em homenagem aos **180 anos do nascimento de [[wiki/personalidades/leon-denis|Léon Denis]]** (1846–2026). Eixos:
 
 - **Reconstituição biográfica do encontro Denis × Kardec em Tours (1867)** — Denis aos 21 anos, missionário desde então; fidelidade à codificação após a desencarnação de Kardec; *O Problema do Ser, o Destino e a Dor* como obra-eixo do "problema do ser" (inércias, rotinas seculares, pulsões não resolvidas trazidas de encarnação a encarnação).
-- **Contraste com Freud** (*O Mal-Estar na Civilização*, 1930) — onde Freud diagnostica pulsões semelhantes mas conclui pela impossibilidade da felicidade e pela função meramente anestésica da arte/religião/autoconhecimento, o Espiritismo lê as mesmas atividades como vias reais de **sublimação e cristianização**.
+- **Contraste com Freud** (*O Mal-Estar na Civilização*, 1930) — onde Freud diagnostica pulsões semelhantes mas conclui pela impossibilidade da felicidade e pela função meramente paliativa da arte/religião/autoconhecimento, o Espiritismo lê as mesmas atividades como vias reais de **sublimação e cristianização**.
 - **Manifestações práticas na casa espírita** — pulsões não resolvidas (misoginia, traumas, medos) produzem "comunicações viciosas" nas reuniões mediúnicas (cf. *Intercâmbio Mediúnico*, Divaldo Franco / João Cléofas); o médium ou dirigente inconsciente das próprias sombras as projeta na tarefa.
 - **A "grande psicoterapia do Cristo"** — em vez de medicalização anestésica, integração das vias evangélicas: "melhor viver, melhor agir e melhor morrer" (Denis) + vida em abundância (João 10:10).
 - **Diagnóstico contemporâneo de Joanna em *Vidas Vazias*** — falta-nos maturidade moral para lidar com a tecnologia sem que ela roube o tempo da reencarnação.
@@ -64,5 +64,5 @@ Transcrição: [[raw/palestras/mansao-do-caminho/alessandro-viana-as-questoes-co
 
 ## Fontes
 
-- VIANA, Alessandro. *Para onde caminha a humanidade?* Palestra oral, web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], ~2025. Transcrição: [[raw/palestras/mansao-do-caminho/alessandro-viana-para-onde-caminha-a-humanidade]].
+- VIANA, Alessandro. *Para onde caminha a humanidade?* Palestra oral, 28ª Conferência Estadual Espírita do Paraná, mar/2026 (evento inferido das referências cruzadas entre as palestras), publicada pela web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]]. Transcrição: [[raw/palestras/mansao-do-caminho/alessandro-viana-para-onde-caminha-a-humanidade]].
 - VIANA, Alessandro. *As questões complexas do Espírito e a contribuição do Espiritismo*. Conferência na 28ª Conferência Estadual Espírita do Paraná, Teatro Positivo, Curitiba-PR, mar/2026 (comemorativa dos 180 anos de Léon Denis). Transcrição: [[raw/palestras/mansao-do-caminho/alessandro-viana-as-questoes-complexas-do-espirito-e-a-contribuicao-do-espiritismo]].

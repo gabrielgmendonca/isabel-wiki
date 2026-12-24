@@ -252,7 +252,7 @@ Arco sugerido em perguntas (padrão socrático):
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 997. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 2ª parte, cap. II ("Samuel Philippe", "Sixdeniers"); cap. VII ("Lapommeray", "Angèle", "Um Espírito aborrecido", "A rainha de Oude", "Xumène"); cap. VIII ("Marcel", "Szymel Slizgol", "Julienne-Marie", "Sr. Letil", "Adélaïde-Marguerite Gosse", "Clara Rivier", "Anna Bitter", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - *Novo Testamento*. S. Mateus, 4:23–25; 5:1–4, 10. S. Lucas, 6:17–21.
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*. FEB, 1950. Caps. 89, 130. Edição: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]].
 - XAVIER, Francisco Cândido (Emmanuel). *Vinha de Luz*. FEB, 1952. Cap. 17. Edição: [[raw/mediuns/chico-xavier/emmanuel/vinha-de-luz]].

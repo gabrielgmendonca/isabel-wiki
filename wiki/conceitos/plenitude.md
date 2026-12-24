@@ -26,7 +26,7 @@ A obra apresenta caminhos cumulativos, não excludentes:
 
 1. **Conhecer-se** — *"Conhece-te a ti mesmo"* (LE, q. 919), ancoragem de toda a psicologia espírita de Joanna.
 2. **Amar e perdoar** — perdão das faltas alheias e autoperdão, antídotos contra remorso e complexo de culpa (cap. IV).
-3. **Praticar a caridade** — máxima de Kardec *"Fora da caridade não há salvação"* (ESE, cap. XV, item 10), reposicionada como tese terapêutica.
+3. **Praticar a caridade** — máxima de Kardec *"Fora da caridade não há salvação"* (ESE, cap. XV, item 5), reposicionada como tese terapêutica.
 4. **Trilhar o Caminho Óctuplo retamente** — releitura espírita dos oito passos budistas em chave moral cristã (cap. VIII de [[wiki/obras/plenitude|Plenitude]]).
 5. **Praticar a [[wiki/conceitos/autocura|autocura]]** — técnica em 4 passos do cap. IX, que canaliza pensamento e emoção para a Fonte do Poder.
 6. **Libertar-se da obsessão** — terapia desobsessiva (cap. X), ancorada em (LM, cap. XXIII, item 252).

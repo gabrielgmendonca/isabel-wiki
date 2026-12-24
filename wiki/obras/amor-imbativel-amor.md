@@ -58,7 +58,7 @@ A obra se organiza em treze partes desiguais. As partes 1–3 fundamentam o conc
 
 ### Eixo 2 — Hedonismo, vazio e busca de sentido (cap. 7–15)
 
-Os capítulos 7–15 percorrem a busca do prazer (poder, fuga da dor, afeições conflitivas), o **hedonismo** (cap. 12) como redução do existir ao gozo imediato, a **dualidade Bem/Mal** (cap. 14 — releitura do Decálogo + regra de ouro como "terapia do Bem"), e a **busca da realização** (cap. 15 — reedição da técnica de regressão psicológica à luz de Kardec, com Mt 18:3-4 nominalmente atribuído por Joanna como nota da própria autora espiritual).
+Os capítulos 7–15 percorrem a busca do prazer (poder, fuga da dor, afeições conflitivas), o **hedonismo** (cap. 12) como redução do existir ao gozo imediato, a **dualidade Bem/Mal** (cap. 14 — a "terapia do Bem" como eleição de valores éticos que dão paz de consciência), e a **busca da realização** (cap. 15 — "progressivas regressões" à juventude e à infância sob terapia, com Mt 18:3-4 identificado em nota da autora espiritual).
 
 ### Eixo 3 — Mecanismos conflitivos e feridas da infância (cap. 16–25)
 
@@ -73,7 +73,7 @@ Catálogo da quarta e quinta partes. Destaques:
 
 ### Eixo 4 — Tormentos modernos, despersonalização, doenças da alma (cap. 26–58)
 
-Da sexta à décima-segunda partes. Joanna percorre **objetivos conflitivos** (sucesso/fracasso, **astúcia × inteligência** no cap. 28 — eco direto da fábula de Sísifo do Vol. 8, cap. 3), **individualismo** (cap. 30), **massificação** (cap. 32) e perda do senso de humor (cap. 33). O cap. 34 — **Comportamentos autodestrutivos** — trata da fuga pelos alcoólicos, pelo tabaco, pelo sexo e pelas drogas, com raiz na culpa e no estresse da vida moderna. A leitura obsessivo-reencarnacionista de anorexia e bulimia vem no cap. 58 (**Impulsos doentios perversos**): as "interferências obsessivas compartilhadas" descrevem antigas vítimas que "hipnoticamente, a princípio, e depois, subjugadoramente, apossam-se-lhe do controle mental e corporal".
+Da sexta à décima-segunda partes. Joanna percorre **objetivos conflitivos** (sucesso/fracasso, **astúcia × criatividade** no cap. 28), **individualismo** (cap. 30), **massificação** (cap. 32) e perda do senso de humor (cap. 33). O cap. 34 — **Comportamentos autodestrutivos** — trata da fuga pelos alcoólicos, pelo tabaco, pelo sexo e pelas drogas, com raiz na culpa e no estresse da vida moderna. A leitura obsessivo-reencarnacionista de anorexia e bulimia vem no cap. 58 (**Impulsos doentios perversos**): as "interferências obsessivas compartilhadas" descrevem antigas vítimas que "hipnoticamente, a princípio, e depois, subjugadoramente, apossam-se-lhe do controle mental e corporal".
 
 A décima parte (cap. 45–49 — **Doenças da alma**) trata mau humor, suspeitas infundadas, **síndrome de pânico** (cap. 48) e sede de vingança como entidades psicológicas autônomas, cada uma com etiologia, dinâmica e proposta terapêutica. A décima-segunda parte (cap. 55–58) aborda os **transtornos contemporâneos**: perda do Si, ausência de alegria, impulsos doentios perversos. O fio condutor é a constatação:
 
@@ -132,7 +132,7 @@ A inversão é explicitamente pedagógica, não doutrinária — Joanna a aprese
 
 ### Personalidades históricas mencionadas (sem página na wiki)
 
-- **Psicologia clínica:** Wilhelm Reich (Bioenergética, Teoria dos Anéis — criticado no cap. 3); Robin Kasarjian (estudos sobre ressentimento); Viktor Frankl (logoterapia, referência implícita no cap. 22).
+- **Psicologia clínica:** Wilhelm Reich (Bioenergética, Teoria dos Anéis — criticado no cap. 3); Robin Kasarjian (estudos sobre ressentimento); Viktor Frankl (logoterapia, citado nominalmente nos caps. 10, 19 e 22).
 - **Cultura e história:** Goethe (citado no cap. 3 sobre prazer como dádiva); figuras imperiais romanas (Honório) na narrativa do prefácio sobre o fim das lutas de gladiadores em 404 d.C.
 
 ## Divergências

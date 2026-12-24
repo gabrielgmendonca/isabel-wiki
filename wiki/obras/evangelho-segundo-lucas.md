@@ -95,7 +95,7 @@ Bloco narrativo próprio de Lucas com parábolas exclusivas.
 
 ### Conflito em Jerusalém (caps. 20–21)
 
-**Cap. 20 — Autoridade; lavradores maus; tributo a César; ressurreição.** Parábola dos lavradores maus (Lc 20:9–19). "Dai a César o que é de César, e a Deus o que é de Deus" (Lc 20:25). Debate sobre a ressurreição (Lc 20:27–40) — "são iguais aos anjos... Ora, Deus não é Deus de mortos, mas de vivos; porque para ele vivem todos" (Lc 20:36, 38) — afirmação da imortalidade (LE, q. 149). Ver [[wiki/biblia/lucas/20]].
+**Cap. 20 — Autoridade; lavradores maus; tributo a César; ressurreição.** Parábola dos lavradores maus (Lc 20:9–19). "Dai, pois, a César o que é de César, e a Deus o que é de Deus" (Lc 20:25). Debate sobre a ressurreição (Lc 20:27–40) — "são iguais aos anjos... Ora, Deus não é Deus de mortos, mas de vivos; porque para ele vivem todos" (Lc 20:36, 38) — afirmação da imortalidade (LE, q. 149). Ver [[wiki/biblia/lucas/20]].
 - **Conceito:** [[wiki/conceitos/parabola-dos-lavradores-maus]]
 
 **Cap. 21 — Óbolo da viúva; discurso escatológico.** Óbolo da viúva (Lc 21:1–4) — valor moral da intenção sobre a quantia. Sinais dos tempos (Lc 21:5–36) — Kardec comenta o discurso pelos paralelos de Mateus e Marcos (Gênese, cap. XVII). "Vigiai, pois, em todo o tempo" (Lc 21:36). Ver [[wiki/biblia/lucas/21]].

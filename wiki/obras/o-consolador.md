@@ -24,7 +24,7 @@ status: ativo
 
 ## Estrutura
 
-Obra de Emmanuel/Chico Xavier posterior a *Emmanuel* (1938), *A Caminho da Luz* (1939), *Há Dois Mil Anos…* e *Cinquenta Anos Depois* (1940), construída em **411 perguntas e respostas** nos moldes do Pentateuco de Kardec. A obra é dividida em três grandes partes:
+Obra de Emmanuel/Chico Xavier posterior a *Emmanuel* (1938), *A Caminho da Luz* (1939), *Há Dois Mil Anos…* (1939) e *Cinquenta Anos Depois* (1940), construída em **411 perguntas e respostas** nos moldes do Pentateuco de Kardec. A obra é dividida em três grandes partes:
 
 | Parte | Eixo | Descrição |
 |-------|------|-----------|

@@ -36,7 +36,7 @@ Volume monográfico dedicado ao **tratamento sistemático da gratidão como inst
 
 > *"A psicologia da gratidão torna-se um instrumento hábil no eixo ego/Self, devendo ser vivenciada em todos os momentos da existência corporal como roteiro de segurança para a conquista da sua realidade. Filha do amadurecimento psicológico, enriquece de paz e de alegria todo aquele que a cultiva."* (prefácio)
 
-A obra rompe com a leitura ingênua da gratidão como retribuição mercadológica e a relê como **estado interior maduro do Self** — psicoterapia em si, não apenas virtude. O grato não espera resposta, não negocia, e por isso nunca "experimenta nenhum tipo de decepção ou queixa" (cap. 1). A ingratidão é diagnosticada como "filha inditosa da soberba", "síndrome de atraso moral e de perturbação emocional" (cap. 9), e o ingrato como "alguém que perdeu o endereço da felicidade" (cap. 3).
+A obra rompe com a leitura ingênua da gratidão como retribuição mercadológica e a relê como **estado interior maduro do Self** — psicoterapia em si, não apenas virtude. O grato não espera resposta, não negocia, e por isso nunca "experimenta nenhum tipo de decepção ou queixa" (cap. 1). A ingratidão é diagnosticada como "filha inditosa da soberba" (cap. 1), "síndrome de atraso moral e de perturbação emocional" (cap. 9), e o ingrato como "alguém que perdeu o endereço da felicidade" (cap. 3).
 
 A continuidade com a Série é nítida: o aparato junguiano sombra/eixo ego-Self/anima-animus/persona/individuação/numinoso, consolidado em vols. 11 (*[[wiki/obras/jesus-e-o-evangelho-a-luz-da-psicologia-profunda|Jesus e o Evangelho à Luz da Psicologia Profunda]]*) e 15 (*[[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]]*), é **reaplicado especificamente à gratidão**. **Aporte distintivo deste vol. 16:** a gratidão é tratada como o **caminho privilegiado** para a [[wiki/conceitos/individuacao|individuação]] (cap. 11) — *"a gratidão é, portanto, um momento de individuação, quando o ser humano recorda o passado com alegria, considerando os trechos do caminho mais difíceis que foram vencidos"*.
 
@@ -86,7 +86,7 @@ Abertura com o **mito de Perseu** — modelo padrão da Série de iniciar pela n
 
 ### 10 — Técnicas da gratidão
 
-*Gratidão a curto e a longo prazo · Gratidão como norma de conduta · Gratidão e alegria de viver.* Conta a parábola do **Mahatma Gandhi e o pai indiano** (educar uma criança órfã paquistanesa como forma de redenção do filho assassinado). Tese: *"um gênero de gratidão desconhecido é o perdão real"*. Cita **Kierkegaard** (*"ninguém pode dar a fé a outrem"*) e **Nietzsche** (*"Ninguém pode construir em teu lugar as pontes que precisardes passar para atravessar o rio. Ninguém, exceto tu!"*) como modelos da intransferibilidade da experiência. Apresenta a **imaginação ativa** junguiana como técnica concreta para vivenciar simbolicamente as aspirações reprimidas, integrando o inconsciente. Conclui: *"A gratidão envolve-se em força estimuladora para todos os empreendimentos vitais, tornando-se uma forma, uma norma de conduta."*
+*Gratidão a curto e a longo prazo · Gratidão como norma de conduta · Gratidão e alegria de viver.* Conta a parábola do **Mahatma Gandhi e o pai indiano** (educar uma criança órfã paquistanesa como se fosse seu filho, para resgatar o próprio crime: o homem, que perdera o filho assassinado, havia matado em represália). Tese: *"um gênero de gratidão desconhecido é o perdão real"*. Cita **Kierkegaard** (*"ninguém pode dar a fé a outrem"*) e **Nietzsche** (*"Ninguém pode construir em teu lugar as pontes que precisardes passar para atravessar o rio. Ninguém, exceto tu!"*) como modelos da intransferibilidade da experiência. Apresenta a **imaginação ativa** junguiana como técnica concreta para vivenciar simbolicamente as aspirações reprimidas, integrando o inconsciente. Conclui: *"A gratidão envolve-se em força estimuladora para todos os empreendimentos vitais, tornando-se uma forma, uma norma de conduta."*
 
 ### 11 — Gratidão como caminho para a individuação
 
@@ -158,7 +158,7 @@ Encerra com a parábola moderna do **carneiro e o menino em Boston** — Eduardo
 - **Heródoto / Sólon / Creso / Ciro** — diálogo da efemeridade (cap. 5).
 - **Jó** — modelo bíblico de gratidão na perda (cap. 5).
 - **Mahatma Gandhi** — parábola do indiano e da criança paquistanesa (cap. 10).
-- **Santa Tereza d'Ávila, São João da Cruz, Michelangelo, [[wiki/personalidades/santo-agostinho|Santo Agostinho]] (citado via ESE)** — momentos de individuação (cap. 11).
+- **Santa Tereza d'Ávila, São João da Cruz, Michelangelo, [[wiki/personalidades/santo-agostinho|Santo Agostinho]] (citado via ESE)** — os três primeiros como momentos de individuação (cap. 11); Santo Agostinho, sobre a aceitação das provas (cap. 2).
 - **Rudyard Kipling** — Bozo o elefante (cap. 1).
 - **Eduardo Baer / Dr. Carlos Mors** — parábola do carneiro em Boston (cap. 11).
 - **Paul Tillich, Rollo May** — Psicologia Existencial (cap. 3).
@@ -170,7 +170,7 @@ Encerra com a parábola moderna do **carneiro e o menino em Boston** — Eduardo
 - **Confúcio "Aja com bondade, mas não espere gratidão"** (cap. 2) — convergente com a renúncia à expectativa retributiva ensinada por Jesus em Mt 6:1-4 e [[wiki/obras/evangelho-segundo-o-espiritismo|ESE]] cap. XIII.
 - **Livro de Enoque tido por herético a partir do Concílio de Niceia (325)** (cap. 5) — não-doutrinal; alinha com a posição de Kardec de que cânones eclesiásticos posteriores não fixam autoridade sobre a Doutrina dos Espíritos.
 - **Reencarnação como psicoterapia divina** (caps. 6, 11) — alinhada com [[wiki/obras/livro-dos-espiritos|LE]] q. 132 e q. 166–170, e [[wiki/conceitos/reencarnacao]].
-- **Equivalência operacional Self ≈ princípio inteligente** (cap. 11) — mesma posição já fixada em *[[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]]* (cf. LE q. 23); não há identificação ontológica entre Self e Deus.
+- **Self como expressão do Espírito** (cap. 11: a "indestrutibilidade do Espírito, expressando-se como o Self") — próxima da equivalência Self ≈ princípio inteligente, formulada em *[[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]]* (cf. LE q. 23); não há identificação ontológica entre Self e Deus.
 - **Aparato junguiano** (sombra/anima-animus/persona/individuação) usado **operacionalmente**, sem trair o tripé Espírito-perispírito-corpo nem a hierarquia de Kardec.
 - **Citação direta de Santo Agostinho via ESE cap. XIV item 9** (cap. 2) — ancoragem de Kardec explícita.
 

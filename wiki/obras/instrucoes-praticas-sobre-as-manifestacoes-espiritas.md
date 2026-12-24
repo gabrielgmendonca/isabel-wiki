@@ -30,7 +30,7 @@ status: ativo
 
 ## Estrutura
 
-A obra organiza-se em **Introdução · Vocabulário espírita** (≈200 verbetes em ordem alfabética) **· onze capítulos** numerados em algarismos romanos.
+A obra organiza-se em **Introdução · Vocabulário espírita** (cerca de 110 verbetes em ordem alfabética) **· onze capítulos** numerados em algarismos romanos.
 
 | Cap. | Título | Núcleo |
 |------|--------|--------|
@@ -46,7 +46,7 @@ A obra organiza-se em **Introdução · Vocabulário espírita** (≈200 verbete
 | VIII | Das relações com os Espíritos | Das reuniões; do local; das evocações; Espíritos que podem ser evocados; linguagem a manter; perguntas a dirigir; médiuns remunerados. |
 | IX | Assuntos de estudo | O mundo espírita como objeto de observação tão variado quanto a humanidade. |
 | X | Conselhos aos novatos | **Recomendação programática:** começar pela teoria (LE + esta *Instrução* + RE), depois pela prática. |
-| XI | Influência do Espiritismo | Defesa pública contra a acusação de loucura e contra o argumento de que tudo seria obra do diabo. |
+| XI | Influência do Espiritismo | Defesa pública contra as acusações de produzir loucura e de arruinar a religião. |
 
 ## Resumo por eixos
 
@@ -84,7 +84,7 @@ Sobre a transição: *"Como todas as outras ciências, a ciência espírita prog
 Variedades formalizadas em 1858 — base do quadro sinótico de LM cap. XVI:
 - **Médiuns de influência física** — naturais (sem consciência) e facultativos (à vontade).
 - **Médiuns escreventes** / psicógrafos — desenvolvimento por vontade paciente, recolhimento, regularidade.
-- **Médiuns excitadores** — pessoas que despertam a faculdade em outros (terminologia depois substituída por *médiuns comunicantes* em LM; ver Nota histórica abaixo).
+- **Médiuns excitadores** — pessoas que despertam a faculdade em outros ("excitadores" é escolha do tradutor; o original de 1858 traz *médiums communicateurs*; ver nota histórica abaixo).
 
 A tese central da identificação Espírito-médium aparece já formada: *"As qualidades morais do médium têm uma influência capital sobre a natureza dos Espíritos que por seu intermédio se comunicam"* (Cap. VI). É a matriz de LM cap. XX. Ver [[wiki/conceitos/educacao-mediunica]].
 
@@ -149,9 +149,9 @@ A escala do Cap. I apresenta as três ordens divididas em **9 classes** (Espíri
 
 Ver [[wiki/conceitos/escala-espirita]] para a forma definitiva.
 
-### "Médiuns excitadores" (1858) → "médiuns comunicantes" (LM)
+### *Médiums communicateurs* (1858) → "médiuns excitadores" (LM)
 
-A categoria dos médiuns que despertam a faculdade em outros recebe em 1858 o nome de **médiuns excitadores**. Em LM, Kardec adota *médiuns communicateurs* (comunicantes); o tradutor brasileiro manteve "excitadores" por argumentar que a função "é antes estimulante e auxiliar para vencer a inércia ou a distonia vibratória entre o médium e o Espírito" (nota do tradutor, Cap. V).
+A categoria dos médiuns que despertam a faculdade em outros recebe, no original de 1858, o nome de *médiums communicateurs* (médiuns comunicantes). O tradutor brasileiro preferiu "excitadores", que é também o termo de *O Livro dos Médiuns* (LM, 2ª parte, cap. XVI), por argumentar que a função "é antes estimulante e auxiliar para vencer a inércia ou a distonia vibratória entre o médium e o Espírito" (nota do tradutor, Cap. V).
 
 ## Fontes
 

@@ -74,7 +74,7 @@ Para o estudante e para a palestra, a q. 385 oferece três deslocamentos de leit
 - [[wiki/conceitos/reencarnacao]] — por que cada criança traz um passado que a inocência vela (LE, q. 379–385).
 - [[wiki/conceitos/livre-arbitrio]] — a responsabilidade que o véu adia, mas não suprime (o castigo exclusivamente sobre elas recai).
 - [[wiki/questoes/paternidade-como-missao]] — o dever educativo como missão de que os pais prestam contas (LE, q. 582–583).
-- [[wiki/questoes/esquecimento-do-passado]] — o véu sobre o passado, de que a inocência infantil é a face etária (LE, q. 392; cf. remissão a q. 319).
+- [[wiki/questoes/esquecimento-do-passado]] — o véu sobre o passado, de que a inocência infantil é a face etária (LE, q. 392).
 - [[wiki/conceitos/pluralidade-dos-mundos-habitados]] — os "mundos" de onde vêm os Espíritos que o tamis da infância integra.
 - [[wiki/conceitos/progresso-espiritual]] — fim a que a reforma do caráter na infância se ordena.
 

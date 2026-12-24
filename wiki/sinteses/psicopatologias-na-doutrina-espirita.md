@@ -82,7 +82,7 @@ Em [[wiki/obras/conquista-da-saude-psicologica|*A conquista da saúde psicológi
 1. **Causas multifatoriais** — hereditariedade (30-70% conforme histórico parental) + fatores endógenos (doenças infectocontagiosas e sequelas) + fatores exógenos (psicossociais, socioeconômicos, afetivos) + fatores espirituais (obsessão, débitos reencarnatórios, afinidade vibratória).
 2. **Mecanismo neurológico declarado** — depressão como carência de serotonina, noradrenalina e dopamina nas sinapses cerebrais. Mas com inversão da causalidade clássica: não é o cérebro que produz o pensamento; ele apenas o decodifica, a serviço da mente. A mente (Espírito) comanda o cérebro, não o inverso.
 3. **Ansiedade como gatilho** — viver fora do momento presente, querer estar em toda parte, medo da morte: fatores que disparam o ciclo depressivo.
-4. **Amor como prescrição médica** — *"Amar proporciona saúde — não é uma questão religiosa, é uma questão médica."* A formulação articula a tese amor-terapêutica de Joanna ([[wiki/obras/amor-imbativel-amor]], 1998) à evidência neurobiológica do efeito do vínculo afetivo sobre serotonina e oxitocina.
+4. **Amor como prescrição médica** — *"Amar proporciona saúde — não é uma questão religiosa, é uma questão médica."* A formulação articula a tese amor-terapêutica de Joanna ([[wiki/obras/amor-imbativel-amor]], 1998) ao efeito que Divaldo atribui ao amor sobre os neuropeptídeos cerebrais e a imunidade.
 
 Para palestras kardecistas em casas espíritas, a fórmula de Divaldo é o **manifesto operacional**: psiquiatria não é incompatível com Espiritismo — é instrumento da mesma terapêutica integrada que Joanna sistematizou e que Kardec inauguraria, mutatis mutandis, ao acrescentar "loucura obsessiva" às variedades de loucura patológica.
 
@@ -94,7 +94,7 @@ Os quatro eixos compõem-se numa única tese operacional com duas faces:
 
 | Eixo | Substrato | Diagnóstico de | Tratável por |
 |------|-----------|----------------|--------------|
-| **Orgânico** | cérebro, neuropeptídeos, hereditariedade, sequelas perinatais | psiquiatria, neurologia | farmacologia |
+| **Orgânico** | cérebro, neurotransmissores, hereditariedade, sequelas perinatais | psiquiatria, neurologia | farmacologia |
 | **Psicossocial** | eventos de vida, lar, cultura, traumas | psicologia, psicoterapia | terapia psicológica (cognitivo-comportamental, eriksoniana, bioenergética) |
 | **Reencarnatório-obsessivo** | dívidas pretéritas, ondas mentais viciadas, sintonia com obsessores | doutrina espírita, mediunidade lúcida | reforma íntima + prece + passe + desobsessão + Evangelho-terapia |
 
@@ -102,7 +102,7 @@ Em casos clínicos reais, **os três eixos convivem**. Não há diagnóstico pur
 
 **Face terapêutica** — a fórmula integrada é declarada por Divaldo, sistematizada por Joanna e ancorada em Kardec:
 
-1. **Encaminhamento médico/psiquiátrico** sem hesitação — farmacologia para restaurar o equilíbrio dos neuropeptídeos.
+1. **Encaminhamento médico/psiquiátrico** sem hesitação — farmacologia para restaurar o equilíbrio dos neurotransmissores.
 2. **Psicoterapia** — busca do sentido da vida, tratamento das causas profundas (Freud, Jung, Frankl, Adler, Rogers, Bowlby, Erickson — todos integrados por Joanna).
 3. **Terapêutica espírita** — passes (fluidoterapia), água fluidificada, palestras doutrinárias, [[wiki/conceitos/culto-do-evangelho-no-lar|culto do Evangelho no lar]], grupos de desobsessão.
 4. **Reforma íntima** — redescobrir o amor (cap. 19 de *Conflitos Existenciais*), abandonar a queixa e o ressentimento, cultivar a alegria, tornar-se útil, orar.
@@ -124,7 +124,7 @@ A única tensão registrada — e tratada como **observação textual**, não di
 
 O Espiritismo **não compete** com a psiquiatria nem com a psicologia — articula-se com elas pela ampliação do quadro etiológico. Onde a psiquiatria detecta carência de serotonina, o Espiritismo acrescenta o **fator obsessivo** que pode estar agravando a carência; onde a psicologia detecta trauma de infância, o Espiritismo acrescenta a **dívida reencarnatória** que pode estar predispondo o trauma a reaparecer.
 
-A tese fundadora é de Kardec: ao lado das loucuras patológicas, há **loucura obsessiva** — categoria distinta, com etiologia espiritual, que não cede à medicação vulgar (RE 1862). André Luiz fenomenologiza o mecanismo: ondas mentais viciadas pós-morte consolidam a obsessão, e os manicômios e penitenciárias estão **repletos de obsidiados que recapitulam dívidas de existências passadas** (*Mecanismos*, 1960, cap. 24). Joanna taxonomiza a clínica: 20 conflitos no manual de *Conflitos Existenciais*, três transtornos profundos no cap. 6 de *Triunfo Pessoal*, releitura das obsessões de Kardec em *Encontro com a Paz e a Saúde* — sempre sob o padrão **psicogênese → transtornos → terapia**. Divaldo integra: amar é prescrição médica.
+A tese fundadora é de Kardec: ao lado das loucuras patológicas, há **loucura obsessiva** — categoria distinta, com etiologia espiritual, que não cede à medicação vulgar (RE 1862). André Luiz fenomenologiza o mecanismo: ondas mentais viciadas pós-morte consolidam a obsessão, e os manicômios e penitenciárias estão **repletos de obsidiados que recapitulam dívidas de existências passadas** (*Mecanismos*, 1960, caps. 23–24). Joanna taxonomiza a clínica: 20 conflitos no manual de *Conflitos Existenciais*, três transtornos profundos no cap. 6 de *Triunfo Pessoal*, releitura das obsessões de Kardec em *Encontro com a Paz e a Saúde* — sempre sob o padrão **psicogênese → transtornos → terapia**. Divaldo integra: amar é prescrição médica.
 
 Para o trabalhador espírita atendendo um paciente em quadro depressivo, esquizofrênico, ansioso ou compulsivo, a fórmula prática é simples e exigente:
 

@@ -21,7 +21,7 @@ Kardec não usa o vocabulário "psicoterapia" (séc. XX), mas a leitura está im
 - **A fé transporta montanhas** (ESE, cap. XIX) — a fé como condição psicossomática do milagre, não credulidade.
 - **Coleção de preces espíritas** (ESE, cap. XXVIII) — a prece como técnica terapêutica, não como petição mágica.
 
-[[wiki/obras/livro-dos-espiritos|*O Livro dos Espíritos*]] ancora essa leitura em (LE, q. 919) — *"Conhece-te a ti mesmo"* — máxima socrática que Kardec eleva à *terapia constitutiva* da progressão espiritual, e em (LE, q. 625), que dá Jesus como guia e modelo.
+[[wiki/obras/livro-dos-espiritos|*O Livro dos Espíritos*]] ancora essa leitura em (LE, q. 919) — *"Conhece-te a ti mesmo"* — máxima de "um sábio da antiguidade" que o Espírito Santo Agostinho desenvolve ali como exame diário da consciência, e em (LE, q. 625), que dá Jesus como guia e modelo.
 
 [[wiki/obras/livro-dos-mediuns|*O Livro dos Médiuns*]] trata dos médiuns curadores (LM, 2ª parte, cap. XIV, item 175), e *A Gênese* explica a cura pela ação do fluido, na razão da sua pureza e da energia da vontade (Gênese, cap. XIV, item 31). Jesus, porém, não curava como médium: agia "por si mesmo, em virtude do seu poder pessoal" (Gênese, cap. XV, item 2).
 

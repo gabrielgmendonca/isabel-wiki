@@ -48,7 +48,7 @@ Posiciona a obra como homenagem aos 140 anos de [[wiki/obras/ceu-e-inferno|O Cé
 
 ### 3 — Raiva
 
-*Raiva e primarismo · Raiva e transtorno emocional · Terapia.* Distinção entre **raiva ancestral** (procedente de existência pregressa, com soberba e desrespeito não reparados) e **raiva atual** (educacional, decorrente de pais coercitivos ou negligentes). A **psicastenia** (Jung) é citada como fraqueza psíquica constitucional alternada com cólera. *"Na raiz psicológica do sentimento de raiva existe um tipo qualquer de medo inconsciente que a desencadeia"* — articulação com cap. 4. Aporte da terapia: o **toque curador de Jesus** descrito como uso superior das "sublimes energias" do Mestre.
+*Raiva e primarismo · Raiva e transtorno emocional · Terapia.* Distinção entre **raiva ancestral** (procedente de existência pregressa, com soberba e desrespeito não reparados) e **raiva atual** (educacional, decorrente de pais coercitivos ou negligentes). A **psicastenia** (termo que a obra atribui a Jung, mas associado antes a Pierre Janet, que o tomou como diagnóstico em *Les obsessions et la psychasthénie*, 1903) é citada como fraqueza psíquica constitucional alternada com cólera. *"Na raiz psicológica do sentimento de raiva existe um tipo qualquer de medo inconsciente que a desencadeia"* — articulação com cap. 4. Aporte da terapia: o **toque curador de Jesus** descrito como uso superior das "sublimes energias" do Mestre.
 
 ### 4 — Medo
 

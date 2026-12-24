@@ -38,7 +38,7 @@ O título toma a metáfora joanina/sinóptica da **vinha** (Jo 15; parábola dos
 | **Vinha de Luz** | 1952 |
 | *Fonte Viva* | 1956 |
 
-Em relação a *Pão Nosso* — sucessora imediata, com a qual divide a estrutura formal (180 capítulos, versículo + comentário) —, *Vinha de Luz* desloca o eixo. *Pão Nosso* organizara-se em torno do **trabalho-serviço** com forte primazia paulina; *Vinha de Luz* equilibra a distribuição Jesus/apóstolos (mais epígrafes diretas dos sinópticos e de João, ao lado das paulinas) e tem como tônica a **hermenêutica correta do Evangelho** — o modo do discípulo ler, vigiar, atender. O prólogo enuncia o programa: *"Para os companheiros que esperam a vida renovada em Cristo, famintos de claridade eterna, foram escritas as páginas deste livro despretensioso. (…) Não é exortação, nem profecia. É apenas convite. Convite ao trabalho santificante, planificado no Código do Amor Divino."*
+Em relação a *Pão Nosso* — a coletânea imediatamente anterior, com a qual divide a estrutura formal (180 capítulos, versículo + comentário) —, *Vinha de Luz* desloca o eixo. *Pão Nosso* organizara-se em torno do **trabalho-serviço** com forte primazia paulina; *Vinha de Luz* mantém quase a mesma distribuição de epígrafes (78 paulinas, contra 80; 70 dos quatro Evangelhos, contra 72), mas tem como tônica a **hermenêutica correta do Evangelho** — o modo do discípulo ler, vigiar, atender. O prólogo enuncia o programa: *"Para os companheiros que esperam a vida renovada em Cristo, famintos de claridade eterna, foram escritas as páginas deste livro despretensioso. (…) Não é exortação, nem profecia. É apenas convite. Convite ao trabalho santificante, planificado no Código do Amor Divino."*
 
 ## Resumo por eixos
 

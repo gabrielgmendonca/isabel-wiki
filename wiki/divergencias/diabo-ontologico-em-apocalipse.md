@@ -38,9 +38,9 @@ A refutação detalhada está em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*
 
 3. **A presciência divina** torna o problema ainda mais grave: Deus sabia que esses anjos cairiam, e os criou assim mesmo "para sua perda" irremediável (C&I 1ª parte cap. IX, item 11).
 
-4. **Os demônios como agentes provocadores** invertem a justiça: a vítima é punida eternamente, o agente provocador goza de liberdade. *"Que se diria, na terra, de um juiz que fizesse isso para povoar as prisões?"* (C&I 1ª parte cap. IX, item 15).
+4. **Os demônios como agentes provocadores** invertem a justiça: a vítima é punida eternamente por ter cedido a um tentador que age "com a permissão de Deus". *"O que se diria, na terra, de um juiz que fizesse isso para povoar as prisões?"* (C&I 1ª parte cap. IX, item 15).
 
-5. **A inutilidade do arrependimento** demonstrada pela doutrina tradicional (Satanás não pode se arrepender, dizem) destrói o princípio evangélico do perdão e da regeneração: *"E em nome de Jesus Cristo, daquele que não pregou senão o amor, a caridade e o perdão, que se ensinam semelhantes doutrinas!"* (C&I 1ª parte cap. IX, item 15).
+5. **A inutilidade do arrependimento** demonstrada pela doutrina tradicional (Satanás não pode se arrepender, dizem) destrói o princípio evangélico do perdão e da regeneração: *"E é em nome de Jesus Cristo, daquele que não pregou senão o amor, a caridade e o perdão, que se ensinam semelhantes doutrinas!"* (C&I 1ª parte cap. IX, item 15).
 
 A síntese de Kardec (C&I 1ª parte cap. IX, itens 20–21):
 
@@ -69,7 +69,7 @@ A divergência é com a **tradição dogmática** que fixou a leitura literal �
 
 ### Leitura espírita das passagens
 
-1. **"o dragão, a antiga serpente, que é o Diabo e Satanás" (12:9; 20:2)** — em chave espírita, **alegoria coletiva** dos Espíritos endurecidos no mal ([[wiki/conceitos/demonios|demônios]] em sentido figurado). Os múltiplos nomes (dragão = besta primordial; antiga serpente = retomada de Gn 3; Diabo = "acusador" em grego; Satanás = "adversário" em hebraico) **não nomeiam uma entidade única** — descrevem **funções** e **estados morais** que Espíritos atrasados encarnam coletivamente. A serpente do Gênesis é **alegoria do erro** que conduziu à queda moral ([[wiki/conceitos/origem-do-mal]]; Gênese cap. III); Satanás como "acusador" no AT (Jó 1; Zc 3) é figura literária da consciência acusadora ou da prova moral, não pessoa; a confluência dos quatro nomes em Ap 12:9 é **mosaico simbólico**, não certidão de identidade ontológica.
+1. **"o dragão, a antiga serpente, que é o Diabo e Satanás" (12:9; 20:2)** — em chave espírita, **alegoria coletiva** dos Espíritos endurecidos no mal ([[wiki/conceitos/demonios|demônios]] em sentido figurado). Os múltiplos nomes (dragão = besta primordial; antiga serpente = retomada de Gn 3; Diabo = "acusador" em grego; Satanás = "adversário" em hebraico) **não nomeiam uma entidade única** — descrevem **funções** e **estados morais** que Espíritos atrasados encarnam coletivamente. A serpente do Gênesis é **alegoria do erro** que conduziu à queda moral ([[wiki/conceitos/origem-do-mal]]; Gênese, cap. XII, itens 16–17); Satanás como "acusador" no AT (Jó 1; Zc 3) é figura literária da consciência acusadora ou da prova moral, não pessoa; a confluência dos quatro nomes em Ap 12:9 é **mosaico simbólico**, não certidão de identidade ontológica.
 
 2. **"Batalha no céu" entre Miguel e o dragão (12:7–8)** — alegoria da **ação pedagógica organizada dos Espíritos elevados** contra a influência dos atrasados sobre a humanidade encarnada. **Miguel** (heb. *Mîkhā'ēl*, *quem é como Deus?*) é, na leitura espírita, figura coletiva de Espíritos puros que agem em coordenação para proteger a humanidade — não arcanjo ontologicamente distinto. O "céu" da batalha = plano espiritual elevado; "precipitar na terra" = circunscrever a influência dos Espíritos atrasados ao plano terrestre, onde podem ser confrontados.
 
@@ -113,7 +113,6 @@ Companheira inseparável de [[wiki/divergencias/penas-eternas-em-apocalipse]]: o
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Apocalipse 2:9, 13, 24; 3:9; 12:7–9, 17; 20:2–3, 7, 10.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. **Q. 131** ("Há demônios, no sentido que se dá a esta palavra?"); q. 100–113 (escala espírita); q. 1–13 (atributos divinos; monoteísmo unitário).
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte cap. IX** ("Os demônios"), itens 4–21 — refutação sistemática; 1ª parte cap. X (manifestações modernas e o demônio).
-- KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo" (refutação do dualismo metafísico).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte cap. XXIII (obsessão); cap. XXVIII (charlatanismo e embuste).
 - AUNE, David E. *Revelation 6–16*. Word Biblical Commentary 52B. Dallas: Word, 1998. (Identificação histórica de 666 com Nero Caesar; leitura do dragão como composição simbólica.)
 - BAUCKHAM, Richard. *The Climax of Prophecy: Studies on the Book of Revelation*. Edinburgh: T&T Clark, 1993. (Análise da cosmologia simbólica do Apocalipse.)

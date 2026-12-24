@@ -95,7 +95,7 @@ Eixo organizador da obra. Cada cena dramatizada retoma um ou mais trechos dos Ev
 
 - [[wiki/personalidades/jesus]] — figura organizadora; aparece em todos os 30 capítulos.
 - **Maria, mãe de Jesus** — caps. 2 (visitação a Isabel), 30 (cena ao pé da cruz; vida em Éfeso com João). Sem página dedicada na wiki até a data desta ingestão.
-- **João Batista** — cap. 2 (Precursor: peles, mel selvagem, "voz que clama no deserto", decapitação por Salomé). Sem página dedicada na wiki até a data desta ingestão.
+- **João Batista** — cap. 2 (Precursor: peles, mel selvagem, "voz clamante do deserto", degolado "em testemunho à Verdade"; Salomé como símbolo da futilidade do mundo). Sem página dedicada na wiki até a data desta ingestão.
 - [[wiki/personalidades/pedro-apostolo]] — protagonista dos caps. 3 (chamado), 10 (70×7), 18 (Pai-Nosso), 21 (vigilância), 22 (mulher e ressurreição), 26 (negação), 29 (chefia em Cafarnaum pós-ressurreição).
 - [[wiki/personalidades/joao-apostolo]] — caps. 4 (Zebedeu), 13 (mulher adúltera — interlocutor), 19 (comunhão com Deus), 27 (Horto), 30 (cuidador de Maria em Éfeso).
 - **Maria de Magdala** — caps. 20 (conversão em casa de Pedro), 22 (primeira a ver o Cristo ressuscitado), 26 e 29 (referências). Trajetória de pecadora arrependida a evangelizadora em meio a leprosos é dramatizada com extensão notável. Sem página dedicada na wiki até a data desta ingestão.

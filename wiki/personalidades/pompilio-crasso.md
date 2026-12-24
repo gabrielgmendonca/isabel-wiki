@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Senador romano, amigo e "irmão de destino" de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Morto na destruição de Jerusalém, em 70, por ordem de [[wiki/personalidades/andre-de-gioras|André de Gioras]]. Reencarna no séc. II como [[wiki/personalidades/helvidio-lucius|Helvídio Lucius]], pai de [[wiki/personalidades/celia|Célia]], em [[wiki/obras/50-anos-depois]].
+Senador romano, amigo e "irmão de destino" de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Morto na destruição de Jerusalém, em 70, por ordem de [[wiki/personalidades/andre-de-gioras|André de Gioras]]. Reencarna no séc. II como [[wiki/personalidades/helvidio-lucius|Helvídio Lucius]], pai de [[wiki/personalidades/celia|Célia]], em [[wiki/obras/50-anos-depois]].
 
 ## Papel
 
@@ -38,5 +38,5 @@ A "Carta ao leitor" de *50 anos depois* o apresenta como o único personagem de 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, caps. VIII e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, caps. VIII e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].

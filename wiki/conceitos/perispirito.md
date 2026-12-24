@@ -104,7 +104,7 @@ Ver [[wiki/conceitos/perturbacao]] e [[wiki/conceitos/morte]].
 
 ## Na palestra de Divaldo Franco (~2023)
 
-Divaldo explica o perispírito ao público como o intermediário entre o Espírito e o corpo físico, usando linguagem acessível: é o que o povo chama de corpo astral; Kardec dá o nome de perispírito — é semimaterial, é uma matéria semiespiritual. No contexto da palestra, o perispírito aparece como o **mecanismo da obsessão**: o ex-namorado desencarnado de sua prima Baby mantinha ligação com ela pelo perispírito, causando afonia sem causa orgânica (cf. LM, 2ª parte, cap. XXIII, item 245). Ver [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]].
+Divaldo explica o perispírito ao público como o intermediário entre o Espírito e o corpo físico, usando linguagem acessível: é o que o povo conhece como corpo astral e Kardec denomina perispírito, de natureza semimaterial. No contexto da palestra, o perispírito aparece como o **mecanismo da obsessão**: o ex-namorado desencarnado de sua prima Baby mantinha ligação com ela pelo perispírito, causando afonia sem causa orgânica (cf. LM, 2ª parte, cap. XXIII, item 245). Ver [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]].
 
 ## Galeria multimilenar dos nomes (Joanna, *[[wiki/obras/o-homem-integral|O Homem Integral]]*, cap. 38)
 

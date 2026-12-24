@@ -53,7 +53,7 @@ A bem-aventurança impede a acomodação. Quem se cala diante da iniquidade fami
 
 ## Estudos contemporâneos
 
-- "Felizes os que têm fome e sede de justiça" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/felizes-os-que-tem-fome-eelde]]. Identifica amor e justiça como inseparáveis e enquadra a justiça divina como lei de compensação cósmica — "a cada um segundo suas obras" — que opera na pluralidade das existências, apoiando-se em Amélia Rodrigues (*Luz do Mundo*) sobre a vigilância das nascentes íntimas dos sentimentos.
+- "Felizes os que têm fome e sede de justiça" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/felizes-os-que-tem-fome-eelde]]. Identifica amor e justiça como inseparáveis e enquadra a justiça divina como lei de compensação — "a cada um segundo suas obras" — que alcança no mundo espiritual o que a justiça humana deixa escapar (com Eliseu Rigonatti, *O Evangelho dos Humildes*), apoiando-se ainda em Amélia Rodrigues (*Luz do Mundo*) sobre a vigilância das nascentes íntimas dos sentimentos.
 
 ## Páginas relacionadas
 

@@ -39,7 +39,7 @@ Chico abre o programa pelo avesso do que a apresentação lhe atribuiu: diz que 
 
 ![Pinga-Fogo II, 0:17:05](https://www.youtube.com/watch?v=GNaG1qijyp0&t=1025s)
 
-A resposta é de uma frase e fecha a conversa de protocolo com Leporace: "de mineiro para mineiro" (0:17:08). Mais adiante no mesmo programa, Leporace desiste de pedir um autógrafo para não ferir "a sua humildade" (2:53:28). A recusa de títulos acompanha a recusa de ser tratado como figura à parte.
+A resposta é de uma frase e fecha a conversa de protocolo com Leporace: "de mineiro para mineiro" (0:17:08). Mais adiante no mesmo programa, Leporace hesita em pedir um autógrafo para não ferir "a sua humildade" (2:53:28), mas acaba por obtê-lo. A recusa de títulos acompanha a recusa de ser tratado como figura à parte.
 
 **Nas obras de Chico Xavier.** Em *Entrevistas*, Chico se descreve como o "animal desconhecido que sempre fui", que Emmanuel vai transformando "numa criatura mais ou menos humana" (Emmanuel / Chico Xavier, *Entrevistas*). O tom autodepreciativo é recorrente e deve ser lido como forma de gratidão a Emmanuel, não como descrição de si.
 

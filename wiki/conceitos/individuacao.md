@@ -82,7 +82,7 @@ Em [[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]] (LEAL, 2009 — vol. 1
 
 A **terapia da individuação** integra três planos para Joanna:
 
-1. **Conscientização das heranças reencarnatórias** — através de psicoterapia, sonhos, imaginação ativa (recursos junguianos clássicos), aplicados sob a moldura de que os conteúdos do inconsciente individual são memória do próprio Espírito (LE q. 919).
+1. **Conscientização das heranças reencarnatórias** — através de psicoterapia, sonhos, imaginação ativa (recursos junguianos clássicos), aplicados sob a moldura de que os conteúdos do inconsciente individual são memória do próprio Espírito; o exame de si mesmo tem paralelo em LE q. 919.
 2. **Diluição dos arquétipos perturbadores** — sombra individual, anima/animus mal-integrados, complexos — por mudança de atitude moral, não apenas catarse.
 3. **Reintegração religiosa** — a fé libertadora (cf. [[wiki/obras/triunfo-pessoal|Triunfo Pessoal]] cap. 10) como suporte para o "vir a ser" eterno, em distinção da fé castradora dogmática.
 

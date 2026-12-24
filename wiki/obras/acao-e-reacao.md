@@ -61,7 +61,7 @@ A teoria moral é apresentada em comentários durante reuniões com internados (
 
 Druso explica a **amnésia espiritual** do Umbral pela imagem do **lago turvo**: as faculdades mnemônicas se assemelham a películas fotográficas que se inutilizam quando expostas em condições impróprias; o lodo do remorso impede que a luz do firmamento se retrate na mente (cap. 2).
 
-Os caps. 3–7 desdobram casos individuais — recém-desencarnados, almas enfermiças, círculos de oração — e detalham a **intervenção magnética** sobre o córtex encefálico de internados em desespero. O cap. 8 prepara o retorno à carne: o Espírito reencarnante carrega "uma réstia do Céu que sonha conquistar e um vasto manto do inferno que plasmou para si mesmo" (Druso, cap. 2).
+Os caps. 3–7 desdobram casos individuais — recém-desencarnados, almas enfermiças, círculos de oração — e detalham a **intervenção magnética** sobre o córtex encefálico de internados em desespero. O cap. 8 abre o "processo Antônio Olímpio" junto dos encarnados. Sobre o retorno à carne, Druso já dissera que o Espírito endividado carrega "uma réstia do Céu que sonha conquistar e um vasto manto do inferno que plasmou para si mesmo" (Druso, cap. 2).
 
 ### Bloco II — A história de Silas (caps. 9–17)
 
@@ -129,7 +129,7 @@ Druso renunciará à direção da casa para reencarnar primeiro; depois a esposa
 - **Tipologia tríplice da dor** — dor-evolução, dor-expiação, dor-auxílio (cap. 19), uma das contribuições conceituais mais sistemáticas de André Luiz.
 - **Regime de sanções pedido pelo próprio Espírito** — deficiências congeniais como vacina contra recidiva, não punição.
 - **Resgates coletivos** — tragédias coletivas (acidentes de transporte, catástrofes) reúnem cúmplices de delitos pretéritos sob mesmo destino reparador; pais cúmplices recebem filhos imolados ao progresso.
-- **Pais e filhos como ex-cúmplices** — a família consanguínea é santuário expiatório; saudade e angústia educam mais que prazer (cap. 20 fecha esse arco).
+- **Pais e filhos como ex-cúmplices** — a família consanguínea é santuário expiatório; saudade e angústia ensinam o respeito ao instituto da família (cap. 18).
 - **Memória e amnésia espiritual** — no Umbral, o Espírito acessa apenas causas próximas; o lodo do remorso turva o lago da memória (cap. 2).
 - **Conversão pela identificação, não pela doutrinação** — Silas converte os obsessores confessando-se devedor maior que eles (caps. 9–10).
 - **Mecânica psicossomática** — centros perispirituais ↔ glândulas endócrinas ↔ órgãos físicos; mente comanda, consciência traça o destino, corpo reflete a alma (cap. 19).

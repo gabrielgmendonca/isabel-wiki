@@ -58,4 +58,4 @@ Na vida prática, o desapego manifesta-se na generosidade, na simplicidade de co
 ## Fontes
 
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. XVI ("Não se pode servir a Deus e a Mamon"), itens 1–13.
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 3, cap. VII (q. 803–824) — "Lei de igualdade"; q. 711 — uso dos bens da Terra.
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 3, cap. IX (q. 803–824) — "Lei de igualdade"; q. 711 — uso dos bens da Terra.

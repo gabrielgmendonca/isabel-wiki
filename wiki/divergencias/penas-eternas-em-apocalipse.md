@@ -95,7 +95,7 @@ A divergência companheira em cap. 12 e 20 sobre o **diabo nomeado como entidade
 ## Páginas relacionadas
 
 - [[wiki/obras/apocalipse]] — passagens-fonte (caps. 14, 19, 20, 21).
-- [[wiki/obras/ceu-e-inferno]] — refutação sistemática das penas eternas (1ª parte caps. VI–VIII).
+- [[wiki/obras/ceu-e-inferno]] — refutação sistemática das penas eternas (1ª parte caps. VI–VII).
 - [[wiki/conceitos/penas-e-gozos-futuros]] — tratamento doutrinário positivo das penas e gozos.
 - [[wiki/conceitos/penas-eternas]] — conceito específico, refutação.
 - [[wiki/conceitos/inferno]] — inferno como estado, não lugar.
@@ -105,12 +105,12 @@ A divergência companheira em cap. 12 e 20 sobre o **diabo nomeado como entidade
 - [[wiki/divergencias/fogo-eterno-em-mateus-25]] — divergência companheira sobre Mt 25:41, 46.
 - [[wiki/divergencias/recaida-sem-arrependimento-em-hebreus]] — divergência companheira sobre Hb 6:4–6 e 10:26–27.
 - [[wiki/divergencias/uma-morte-e-juizo-em-hebreus-9]] — divergência companheira sobre Hb 9:27.
-- [[wiki/divergencias/diabo-ontologico-em-apocalipse]] — divergência cristológica vinculada (Ap 12, 20).
+- [[wiki/divergencias/diabo-ontologico-em-apocalipse]] — divergência vinculada (Ap 12, 20).
 
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Apocalipse 14:10–11; 19:20; 20:6, 10, 14–15; 21:8.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte caps. VI–VIII** (refutação das penas eternas; cessação das penas futuras; código penal da vida futura); 2ª parte caps. IV–VII (relatos de Espíritos sofredores).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte caps. VI–VII** (refutação das penas eternas; código penal da vida futura); 2ª parte caps. IV–VII (relatos de Espíritos sofredores).
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 100–113 (escala espírita); q. 964 (as leis de Deus regem todas as ações); **q. 1009**; q. 116 (universalidade do progresso).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. V (bem-aventurados os aflitos); cap. XVII (sede perfeitos).
 - AUNE, David E. *Revelation 17–22*. Word Biblical Commentary 52C. Dallas: Word, 1998. (Análise da linguagem apocalíptica de juízo; *aiōnios*; tradição de Daniel e 1 Enoque.)

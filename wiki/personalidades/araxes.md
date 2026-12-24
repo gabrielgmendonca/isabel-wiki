@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Feiticeiro egípcio com loja de mercadorias exóticas perto do Esquilino, em Roma, em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Vende "filtros milagrosos do amor, da enfermidade e da morte" à aristocracia romana. Atende [[wiki/personalidades/fulvia-procula|Fúlvia]], [[wiki/personalidades/aurelia|Aurélia]] e [[wiki/personalidades/saul-de-gioras|Saul de Gioras]], a quem acaba matando.
+Feiticeiro egípcio com loja de mercadorias exóticas perto do Esquilino, em Roma, em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Vende "filtros milagrosos do amor, da enfermidade e da morte" à aristocracia romana. Atende [[wiki/personalidades/fulvia-procula|Fúlvia]], [[wiki/personalidades/aurelia|Aurélia]] e [[wiki/personalidades/saul-de-gioras|Saul de Gioras]], a quem acaba matando.
 
 ## Papel
 
@@ -37,5 +37,5 @@ O episódio de Araxes reproduz, em forma de romance, o que *O Livro dos Espírit
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 2ª parte, caps. III, IV e VII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 2ª parte, caps. III, IV e VII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 298-299 e 552-554. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

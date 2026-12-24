@@ -96,7 +96,7 @@ Sobre **perda pela morte**: "o próprio verbo perder, nessa conceituação, enco
 
 ### Cap. 11 — Os sentimentos: amigos ou adversários?
 
-O amor (do "queixo para baixo" — fisiológico, sensorial — ao "queixo para cima" — psicológico, idealístico), os sofrimentos (físicos, morais, emocionais, espirituais — com tipologia explícita), **estar e ser**, abnegação e humildade.
+O amor (que o cap. 3 já distinguira entre "do queixo para baixo", fisiológico, e "do queixo para cima", psicológico), os sofrimentos (físicos, morais, emocionais, espirituais — com tipologia explícita), **estar e ser**, abnegação e humildade.
 
 A distinção **estar × ser** é chave terapêutica: "O que se *está,* deixa-se, passa; o que se *é,* permanece. Pode-se nascer enfermo ou sadio, o que significaria *ser*. Não obstante, através de uma boa programação mental, o ser doente pode transformar-se em apenas *estar* por um período". Crítica explícita ao masoquismo religioso (cilícios, jejuns injustificáveis, macerações) lido como "sadismo cruel" — Jesus jejuou para preparar "o organismo para bem suportar os testemunhos morais", "Ele encontrava beleza e prazer nos *lírios do campo*, nas *aves do céu*", "jamais se reportou à busca do sofrimento como recurso de salvação".
 
@@ -104,7 +104,7 @@ A distinção **estar × ser** é chave terapêutica: "O que se *está,* deixa-s
 
 **Infância psicológica** (criança interior reativa que governa o adulto), **conquista do Si**, **libertação pessoal**.
 
-A *infância psicológica* é o sintoma central do adulto não amadurecido emocionalmente: "A *criança* insegura, que permanece no subconsciente do ser adulto, dele faz um infeliz, porque o impele a comportamentos ambivalentes, instáveis, ilógicos. No íntimo ele teme, e exterioriza agressividade; sente necessidade de carinho, e desvela raiva, ódio". A terapia é o reencontro consciente com essa criança — "amorosamente, deve-se retornar ao pensamento inicial motivador da experiência".
+A *infância psicológica* é o sintoma central do adulto não amadurecido emocionalmente: "A *criança* insegura, que permanece no subconsciente do ser adulto, dele faz um infeliz, porque o impele a comportamentos ambivalentes, instáveis, ilógicos. No íntimo ele teme, e exterioriza agressividade; sente necessidade de carinho, e desvela raiva, ódio". A terapia é o reencontro consciente com essa criança.
 
 A **conquista do Si** culmina na interrogação de Kardec aos mensageiros nobres (LE), respondida com a fórmula "Espírito bem-aventurado; puro Espírito". Joanna recorre ao Mahabharata (pândavas vs. kauravas) como alegoria do "campo de batalha da consciência: as virtudes (poucas) e os vícios (muitos), em sucessivas pelejas até o momento da vitória dos primeiros".
 

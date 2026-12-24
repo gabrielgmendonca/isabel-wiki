@@ -103,7 +103,7 @@ Releitura terapêutica de [[wiki/conceitos/planejamento-reencarnatorio]] e da es
 - [[wiki/conceitos/medico-interno]] — sistema autorreparador comandado pela mente (cap. 20).
 - [[wiki/conceitos/dor]] — tipologia funcional-pedagógica dor-elevação/dor-conquista/dor-resgate (cap. 21).
 - [[wiki/conceitos/depressao]] — um dos três inimigos com terapia pela prece (cap. 7).
-- [[wiki/conceitos/jesus-psicoterapeuta]] — Jesus como Modelo Ideal e síntese ânima/ânimus (cap. 1).
+- [[wiki/conceitos/jesus-psicoterapeuta]] — Jesus como Modelo Ideal (prefácio) e síntese ânima/ânimus (cap. 1).
 - [[wiki/conceitos/planejamento-reencarnatorio]] — programa pré-encarnatório como antídoto à autocompaixão (cap. 6).
 - [[wiki/conceitos/provas-e-expiacoes]] — sofrimento como técnica educativa, não punição (cap. 17).
 - [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — base doutrinária da amorterapia.

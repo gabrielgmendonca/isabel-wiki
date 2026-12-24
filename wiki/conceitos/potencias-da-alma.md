@@ -40,7 +40,7 @@ Denis organiza sistematicamente o que Kardec ensina de forma distribuída ao lon
 
 1. **Vontade (cap. 20):** Apresenta a vontade como "o maior de todos os poderes" e motor da evolução. Compara-a a um ímã: "A vontade de viver, de desenvolver em si a vida, atrai para nós novos recursos vitais." A vontade age tanto sobre o corpo fluídico quanto sobre o físico — daí os fenômenos de cura mental (*mind-cure*) e estigmatização (Léon Denis, *O Problema do Ser*, cap. 20).
 
-2. **Consciência e sentido íntimo (cap. 21):** Distingue dois centros na alma — um exterior (personalidade terrena, paixões, mutabilidade) e outro interior, profundo, imutável (sede da consciência, templo de Deus em nós). A vida espiritual começa quando o centro interior domina o exterior.
+2. **Consciência e sentido íntimo (caps. 20–21):** Distingue dois centros na alma (cap. 20) — um exterior (personalidade terrena, paixões, mutabilidade) e outro interior, profundo, imutável (sede da consciência, templo de Deus em nós). A vida espiritual começa quando o centro interior domina o exterior. O cap. 21 trata do sentido íntimo, ou intuição, que é preciso despertar para refinar a percepção espiritual.
 
 3. **Livre-arbítrio (cap. 22):** Reafirma o ensino de Kardec sobre a liberdade crescente do Espírito.
 

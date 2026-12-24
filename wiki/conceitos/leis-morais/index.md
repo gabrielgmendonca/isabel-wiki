@@ -38,7 +38,7 @@ Kardec organiza a lei moral em dez categorias, que constituem os capítulos da P
 
 ### Lei moral e lei humana
 
-A lei humana é imperfeita e mutável; a lei moral é perfeita e imutável. Quando a lei dos homens contradiz a lei de Deus, é a primeira que deve ceder. A lei moral é o padrão pelo qual toda legislação terrena deve ser julgada (LE, q. 795).
+"A lei natural é imutável e a mesma para todos; a lei humana é variável e progressiva" (LE, q. 795, comentário). As leis humanas tornam-se mais estáveis "à medida que se aproximam da verdadeira justiça", isto é, à medida que "se identificam com a lei natural" (LE, q. 795).
 
 ## Aplicação prática
 

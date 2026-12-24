@@ -37,7 +37,8 @@ Leis e costumes humanos que criem obstáculos artificiais à reprodução são, 
 
 ## Casamento como progresso
 
-> "Será contrário à Lei da Natureza o casamento [...] É um progresso na marcha da humanidade." (LE, q. 695)
+> **695.** "Será contrário à lei da natureza o casamento, isto é, a união permanente de dois seres?
+> — É um progresso na marcha da humanidade." (LE, q. 695)
 
 A abolição do casamento seria "regressão à vida dos animais" (LE, q. 696). A união livre e fortuita dos sexos é o estado de natureza bruto; o casamento "constitui um dos primeiros atos de progresso nas sociedades humanas, porque estabelece a solidariedade fraterna" (LE, q. 696, nota).
 

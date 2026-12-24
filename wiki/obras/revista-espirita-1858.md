@@ -58,7 +58,7 @@ Os três primeiros artigos do ano estabelecem o vocabulário e o método:
 
 ### 2. Escala Espírita publicada antes do LE definitivo (fevereiro)
 
-Em "Diferentes ordens de Espíritos" e "Escala Espírita", Kardec apresenta a classificação em **três ordens (impuros, bons, puros)** subdividida em **nove classes**. O texto definitivo do LE (q. 100–113) acrescenta a décima, a dos Espíritos batedores e perturbadores. A nota metodológica é importante: "Não inventamos os Espíritos nem seus caracteres. Vimos e observamos; julgamo-los por suas palavras e atos, depois os classificamos por suas similitudes" (RE, fev/1858, "Diferentes ordens de Espíritos"). Detalhamento doutrinário em [[wiki/conceitos/escala-espirita]].
+Em "Diferentes ordens de Espíritos" e "Escala Espírita", Kardec apresenta a classificação em **três ordens (imperfeitos, bons, puros)** subdividida em **nove classes**. O texto definitivo do LE (q. 100–113) acrescenta a décima, a dos Espíritos batedores e perturbadores. A nota metodológica é importante: "Não inventamos os Espíritos nem seus caracteres. Vimos e observamos; julgamo-los por suas palavras e atos, depois os classificamos por suas similitudes" (RE, fev/1858, "Diferentes ordens de Espíritos"). Detalhamento doutrinário em [[wiki/conceitos/escala-espirita]].
 
 ### 3. Fenomenologia (fev–jul, casos repetidos)
 

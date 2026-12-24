@@ -16,7 +16,7 @@ Agrupamento organizado de Espíritos desencarnados em **zona de transição** vi
 
 Kardec não usa o termo "colônia espiritual" e não descreve cidades organizadas no plano espiritual. Mas a base doutrinária está dada:
 
-- **Espíritos errantes** habitam o espaço enquanto não estão encarnados (LE, q. 223). Instruem-se observando os lugares aonde vão e ouvindo os Espíritos mais elevados (LE, q. 227); a duração da erraticidade varia (LE, q. 224) e a condição nela depende dos méritos do Espírito (LE, q. 231).
+- **Espíritos errantes** são os que não estão encarnados e ainda têm de reencarnar (LE, q. 226). Instruem-se observando os lugares aonde vão e ouvindo os Espíritos mais elevados (LE, q. 227); a duração da erraticidade varia (LE, q. 224) e a condição nela depende dos méritos do Espírito (LE, q. 231).
 - A **escala dos Espíritos** classifica três grandes ordens (puros, bons, imperfeitos), cada uma subdividida (LE, q. 100–113); os da mesma categoria se reúnem por uma espécie de afinidade (LE, q. 278).
 - **A Terra** é mundo de expiação e provas (ESE, cap. III, item 14), o que justifica a presença, em torno da crosta, de Espíritos em situação intermediária — sofredores, atrasados, recém-desencarnados ainda perturbados.
 - A **comunhão entre os mundos** é princípio explícito — "todos os mundos são solidários" (LE, q. 176): os Espíritos não estão isolados; trabalham em conjunto sob direção da Providência.

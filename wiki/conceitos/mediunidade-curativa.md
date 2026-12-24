@@ -89,7 +89,7 @@ Combinando Kardec, André Luiz e a tradição espírita brasileira:
 ### Para o médium passista
 
 1. **Vida ética é técnica.** "Hábitos nobres e atividades limpas, com a simplicidade e a humildade por alicerces" (cap. 22). O passe é continuação da vida cotidiana — não compensação dela.
-2. **Estudo doutrinário.** Embora não seja médico, recomenda-se ao aluno de enfermagem a aquisição de conhecimentos do corpo em si (cap. 22). Ler LE, LM, ESE; conhecer o quadro de mecanismos.
+2. **Estudo doutrinário.** O estudo da constituição humana é aconselhável ao médium passista, tal como ao aluno de enfermagem, "embora não seja médico, se recomenda a aquisição de conhecimentos do corpo em si" (cap. 22). Ler LE, LM, ESE; conhecer o quadro de mecanismos.
 3. **Prece antes, durante, depois.** Passe sem oração é magnetismo humano simples — útil, mas estreito.
 4. **Não se atribuir a cura.** O médium é canal; a cura vem do Plano superior, da Lei e da fé do paciente em sua confluência.
 

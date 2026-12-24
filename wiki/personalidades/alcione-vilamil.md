@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Protagonista de [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1944). **Espírito adiantado**, no momento da narrativa cooperando com benfeitores da arte musical em uma Esfera no sistema de Sírius — *"portentosa Esfera"* com *"três sóis rutilantes"* descrita na 1ª parte, cap. 1. Aceita interromper essas tarefas para retornar à carne em **missão de assistência redentora** ao amado Pólux, que reencarna para o sacerdócio, e à família que outrora a auxiliou em sua trajetória evolutiva.
+Protagonista de [[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1943 ou 1944). **Espírito adiantado**, no momento da narrativa cooperando com benfeitores da arte musical em uma Esfera no sistema de Sírius — *"portentosa Esfera"* com *"três sóis rutilantes"* descrita na 1ª parte, cap. 1. Aceita interromper essas tarefas para retornar à carne em **missão de assistência redentora** ao amado Pólux, que reencarna para o sacerdócio, e à família que outrora a auxiliou em sua trajetória evolutiva.
 
 Nasce em Paris, em 1663, durante a epidemia de varíola, filha de Madalena Vilamil e Cirilo Davenport (irlandês emigrado para a América, a quem uma trama de Susana e Antero faz crer que a esposa morreu). Cresce em Ávila, em chácara modesta, educada por Madalena e por [[wiki/personalidades/padre-damiano|Padre Damiano]] — sacerdote católico de orientação evangélica genuína. Aos dezessete anos (2ª parte, cap. 1, ambientado em 1681) já fala latim, francês e inglês, é primeira voz no coro da catedral de Ávila e compõe ao cravo. Ama o sobrinho de Damiano, o padre **Carlos Clenaghan**, mas lhe pede que não abandone os deveres sacerdotais; e recusa pretendentes por convicção de que o casamento exige amor espontâneo, não conveniência ("uma necessidade atendida pode abrir caminho a outras maiores ao passo que o sentimento é patrimônio de nossa alma eterna"; 2ª parte, cap. 1).
 
@@ -20,7 +20,7 @@ Em Paris, serve incógnita na casa do próprio pai. Depois das mortes de Damiano
 
 ## Papel
 
-### Em [[wiki/obras/renuncia|Renúncia]] (1944)
+### Em [[wiki/obras/renuncia|Renúncia]] (1943 ou 1944)
 
 **Vetor doutrinário central.** Cada cena de Alcíone é um exemplum vivo da tese de Kardec de que **a missão consciente exige renúncia do conforto**, mas **não renúncia da participação no mundo**. A obra organiza-se em torno de quatro modos de exemplificação:
 
@@ -49,7 +49,7 @@ A obra apresenta Alcíone como **alma com longa história de devotamento** — P
 
 ## Obras associadas
 
-- [[wiki/obras/renuncia]] — Emmanuel/Chico Xavier (1944): protagonista; vinda de Sírius para missão de assistência redentora; martírio carmelita em Madrid.
+- [[wiki/obras/renuncia]] — Emmanuel/Chico Xavier (1943 ou 1944): protagonista; vinda de Sírius para missão de assistência redentora; martírio carmelita em Madrid.
 
 ## Páginas relacionadas
 
@@ -60,4 +60,4 @@ A obra apresenta Alcíone como **alma com longa história de devotamento** — P
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1944. Caps. II-1, I-1, II-3, I-5, I-6, II-7. Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].
+- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1943 ou 1944. Caps. II-1, I-1, II-3, I-5, I-6, II-7. Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].

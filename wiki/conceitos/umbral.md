@@ -16,7 +16,7 @@ Faixa vibratória **logo acima da crosta terrestre**, povoada por desencarnados 
 
 Kardec não usa o termo, mas descreve com precisão a condição que André Luiz nomearia "Umbral":
 
-- **Espíritos imperfeitos** ainda dominados pela matéria; seus sofrimentos são "proporcionais ao grau de inferioridade" (LE, q. 970). A terceira ordem inclui os impuros, levianos, neutros, pseudosábios e outras classes que rondam a Terra (LE, q. 101–106).
+- **Espíritos imperfeitos** ainda dominados pela matéria; seus sofrimentos são "proporcionais ao grau de inferioridade" (LE, q. 970). A terceira ordem inclui os impuros, levianos, neutros, pseudossábios e batedores (LE, q. 101–106).
 - **Após a morte**, o Espírito sofredor permanece em estado de perturbação por tempo proporcional à dureza moral em que viveu (LE, q. 165, 257; C&I, 2ª parte, cap. I). Os exemplos da 2ª parte de *O Céu e o Inferno* — sobretudo cap. IV (sofredores) e cap. V (suicidas) — descrevem precisamente almas presas à crosta, à própria sepultura, aos antigos prazeres ou à dor que recusam abandonar.
 - **Vizinhança vibratória** — o Espírito atrai e é atraído por sintonia: "Toda alma é um ímã" (princípio que André Luiz formula em *Nosso Lar*; coerente com LE, q. 467, sobre os Espíritos que se apegam a quem os atrai pelos desejos e pensamentos).
 - **Não há fixidez** — a permanência na zona é proporcional ao trabalho de reparação que o próprio Espírito realiza; o Pai não condena, o Espírito condena-se "a si mesmo" (C&I, 1ª parte, cap. VII).

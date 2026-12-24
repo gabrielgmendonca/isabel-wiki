@@ -119,7 +119,7 @@ A estrutura operacional descrita por Joanna no cap. 21 é idêntica à de André
 
 ## Estudos contemporâneos
 
-- "Evangelho no Lar" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/evangelho-no-lar-estudo-do-evangelho-a-luz-da-doutrina-espirita]]. Fundamenta a prática em "onde dois ou três estiverem reunidos em meu nome" (Mt 18:20) e em [[wiki/obras/jesus-no-lar]] (Neio Lúcio / Chico Xavier), apresentando-a não como ritual espírita novo, mas como resgate de um hábito do próprio Jesus — antídoto ao distanciamento familiar contemporâneo.
+- "Evangelho no Lar" (Carlos Mendonça, EELDE) — [[raw/palestras/centro-espirita-bezerra-de-menezes-estacio/evangelho-no-lar-estudo-do-evangelho-a-luz-da-doutrina-espirita]]. Fundamenta a prática em "onde estiverem dois ou três reunidos em meu nome" (Mt 18:20) e em [[wiki/obras/jesus-no-lar]] (Neio Lúcio / Chico Xavier), apresentando-a não como ritual espírita novo, mas como resgate de um hábito do próprio Jesus — antídoto ao distanciamento familiar contemporâneo.
 
 ## Páginas relacionadas
 

@@ -89,7 +89,7 @@ Conrado conduz Clara e Henrique. Passe é "**transfusão de energias, alterando 
 
 ### Fascinação (cap. 23)
 
-Caso da fascinação extrema: dama controlada por hipnotizador desencarnado conduz à **licantropia deformante** ("uivando, à semelhança de loba ferida, gritava a debater-se no piso da sala"). Manifesta-se em **xenoglossia** — antigo dialeto da velha Toscana, séc. X — porque obsessor e médium foram cúmplices no parricídio da época, na corte do duque Ugo. Áulus distingue: "Em mediunidade há também o problema da sintonia no tempo." A xenoglossia exige preexistência da experiência cultural na médium. Solução adiada: nascerá filho da médium.
+Caso da fascinação extrema: dama controlada por hipnotizador desencarnado conduz à **licantropia deformante** ("uivando, à semelhança de loba ferida, gritava a debater-se no piso da sala"). Manifesta-se em **xenoglossia** — antigo dialeto da velha Toscana, séc. X — porque ali se prendeu o vínculo entre os dois: legionário de Ugo, duque da Provença, ele matou os próprios pais para satisfazê-la. Áulus distingue: "Em mediunidade há também o problema da sintonia no tempo." A xenoglossia exige preexistência da experiência cultural na médium. Solução adiada: nascerá filho da médium.
 
 ### Mediunidade ontológica universal (cap. 30)
 

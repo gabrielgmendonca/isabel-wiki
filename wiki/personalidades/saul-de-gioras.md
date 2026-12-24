@@ -12,7 +12,7 @@ status: ativo
 
 ## Identificação
 
-Filho primogênito do judeu [[wiki/personalidades/andre-de-gioras|André de Gioras]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1940). Preso na estrada de Jerusalém pelo lictor [[wiki/personalidades/sulpicio-tarquinius|Sulpício Tarquínius]] e mandado às galeras por ordem de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]], é vendido como escravo em Roma à casa de [[wiki/personalidades/flaminio-severus|Flamínio Severus]], que o liberta. Enriquece no comércio em Massília. Morre envenenado em Roma, em 58, pelo feiticeiro [[wiki/personalidades/araxes|Araxes]].
+Filho primogênito do judeu [[wiki/personalidades/andre-de-gioras|André de Gioras]] em *Há Dois Mil Anos…* (Emmanuel / Chico Xavier, 1939). Preso na estrada de Jerusalém pelo lictor [[wiki/personalidades/sulpicio-tarquinius|Sulpício Tarquínius]] e mandado às galeras por ordem de [[wiki/personalidades/publio-lentulus|Públio Lêntulus]], é vendido como escravo em Roma à casa de [[wiki/personalidades/flaminio-severus|Flamínio Severus]], que o liberta. Enriquece no comércio em Massília. Morre envenenado em Roma, em 58, pelo feiticeiro [[wiki/personalidades/araxes|Araxes]].
 
 ## Papel
 
@@ -42,7 +42,7 @@ Em *50 anos depois*, Emmanuel informa que "Saul e André de Gioras" estavam enca
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. 1ª parte, cap. II; 2ª parte, caps. I, II, III, IV e VII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. 1ª parte, cap. II; 2ª parte, caps. I, II, III, IV e VII. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Cap. XII, item 9. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. q. 553. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

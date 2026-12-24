@@ -10,7 +10,7 @@ status: ativo
 
 ## Definição curta
 
-Designação atribuída ao Brasil pela tradição espírita brasileira como **solo escolhido por Jesus para a regeneração evangélica da humanidade** — território cuja missão coletiva é abrigar e irradiar a vivência cristã restaurada pelo Espiritismo. A formulação canônica é dada por *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo, Pátria do Evangelho]]* (Humberto de Campos / Chico Xavier, 1938) e ecoada por *[[wiki/obras/a-caminho-da-luz|A Caminho da Luz]]* (Emmanuel / Chico Xavier, *A Caminho da Luz*, caps. 24-25), onde a América — e o Brasil em particular — é apresentada como destino da civilização futura.
+Designação atribuída ao Brasil pela tradição espírita brasileira como **solo escolhido por Jesus para a regeneração evangélica da humanidade** — território cuja missão coletiva é abrigar e irradiar a vivência cristã restaurada pelo Espiritismo. A formulação canônica é dada por *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo, Pátria do Evangelho]]* (Humberto de Campos / Chico Xavier, 1938) e ecoada por *[[wiki/obras/a-caminho-da-luz|A Caminho da Luz]]* (Emmanuel / Chico Xavier, *A Caminho da Luz*, caps. 20 e 23–25), onde a América é apresentada como destino da civilização futura (caps. 24–25) e o Brasil, como o seu "coração", que "detém as primícias dos poderes espirituais" (cap. 20).
 
 ## Ensino de Kardec
 
@@ -73,7 +73,7 @@ Nenhuma identificada. O conceito é aditivo a Kardec, opera nos eixos doutrinár
 ## Fontes
 
 - XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo]], Pátria do Evangelho*. Rio de Janeiro: FEB, 1938.
-- XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. Rio de Janeiro: FEB, 1939 — caps. 24-25.
+- XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. Rio de Janeiro: FEB, 1939 — caps. 20 e 23–25.
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 776-800 — lei do progresso.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. III — pluralidade dos mundos habitados.
 - KARDEC, Allan. *A Gênese*, cap. XVIII — transição planetária.

@@ -121,7 +121,7 @@ A mecânica é coerente com LE q. 263–273 (escolha das provas): o que *Ação 
 
 ### 11. Intercessão materna direta no umbral — caso Antero/[[wiki/personalidades/antero-de-oviedo|Robbie]] em [[wiki/obras/renuncia|Renúncia]]
 
-[[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1944) acrescenta uma face complementar do regime de sanções: a **intercessão direta de uma mãe espiritual** que obtém de Jesus a oportunidade reparadora. [[wiki/personalidades/antero-de-oviedo|Antero de Oviedo]] suicida-se com veneno depois de separar por fraude a prima Madalena do marido e dedicar-se ao tráfico negreiro. Após dois anos no umbral em "noite infinda", percebendo a destra atrofiada e o pé ressequido como manifestações perispiríticas das faltas, Antero ora a Jesus pedindo a presença materna. D. Margarida desce em halo de luz e expõe a mecânica da sanção:
+[[wiki/obras/renuncia|Renúncia]] (Emmanuel/Chico Xavier, 1943 ou 1944) acrescenta uma face complementar do regime de sanções: a **intercessão direta de uma mãe espiritual** que obtém de Jesus a oportunidade reparadora. [[wiki/personalidades/antero-de-oviedo|Antero de Oviedo]] suicida-se com veneno depois de separar por fraude a prima Madalena do marido e dedicar-se ao tráfico negreiro. Após dois anos no umbral em "noite infinda", percebendo a destra atrofiada e o pé ressequido como manifestações perispiríticas das faltas, Antero ora a Jesus pedindo a presença materna. D. Margarida desce em halo de luz e expõe a mecânica da sanção:
 
 > *"Jesus perdoa, não com as fórmulas verbais, tão fáceis de enunciar, mas com a renovação do ensejo de purificação. […] Somente na Terra, meu filho, onde imprimiste tão negro cunho aos próprios erros, encontrarás meios de regenerar a saúde espiritual, pervertida no crime."* (D. Margarida, 1ª parte, cap. 6)
 
@@ -155,7 +155,7 @@ A intercessão materna não dispensa o programa reparador — apenas o **organiz
 - [[wiki/personalidades/alexandre]] — orientador do caso paradigmático
 - [[wiki/personalidades/druso]] — Instrutor expositor do regime de sanções
 - [[wiki/personalidades/antero-de-oviedo]] — caso narrativo Antero → [[wiki/personalidades/antero-de-oviedo|Robbie]] em [[wiki/obras/renuncia|Renúncia]] (intercessão materna no umbral; corpo deficitário aceito em consciência)
-- [[wiki/obras/renuncia]] — formulação narrativa de 1944, anterior em treze anos a [[wiki/obras/acao-e-reacao|Ação e Reação]]
+- [[wiki/obras/renuncia]] — formulação narrativa de 1943 ou 1944, mais de uma década anterior a [[wiki/obras/acao-e-reacao|Ação e Reação]]
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]] — economia moral subjacente
 
 ## Fontes
@@ -165,4 +165,4 @@ A intercessão materna não dispensa o programa reparador — apenas o **organiz
 - XAVIER, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. Rio de Janeiro: FEB, 1954. Cap. 28. Edição: [[raw/mediuns/chico-xavier/andre-luiz/entre-a-terra-e-o-ceu]].
 - XAVIER, Francisco Cândido (André Luiz). *Ação e Reação*. Rio de Janeiro: FEB, 1957. Caps. 18–19. Edição: [[raw/mediuns/chico-xavier/andre-luiz/acao-e-reacao]].
 - XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Evolução em Dois Mundos*. Rio de Janeiro: FEB, 1959. Parte II, caps. 13–14. Edição: [[raw/mediuns/chico-xavier/andre-luiz/evolucao-em-dois-mundos]].
-- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1944 (prefácio em Pedro Leopoldo, 11/01/1942). 1ª parte, cap. 6 (intercessão materna de D. Margarida no umbral; corpo deficitário em correspondência ato↔órgão). Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].
+- XAVIER, Francisco Cândido (Emmanuel). *Renúncia*. Rio de Janeiro: FEB, 1943 ou 1944 (prefácio em Pedro Leopoldo, 11/01/1942). 1ª parte, cap. 6 (intercessão materna de D. Margarida no umbral; corpo deficitário em correspondência ato↔órgão). Edição: [[raw/mediuns/chico-xavier/emmanuel/renuncia]].

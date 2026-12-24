@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-**Maria Lacerda de Moura** (Manhuaçu–MG, 16/05/1887 — Rio de Janeiro, 20/03/1945). Escritora, educadora e ensaísta brasileira, formada em pedagogia (Escola Normal de Barbacena, 1903). Professora pública em Minas Gerais nas décadas de 1910-20; em 1921 transfere-se para São Paulo; nos últimos anos vive em retiro estudioso. Autora de ensaios sobre educação, condição feminina, militância pacifista e espiritualismo livre, com atividade pública intensa nos anos 1920-30.
+**Maria Lacerda de Moura** (Manhuaçu–MG, 16/05/1887 — Rio de Janeiro, 20/03/1945). Escritora, educadora e ensaísta brasileira, normalista pela Escola Normal Municipal de Barbacena (1904). Professora pública em Minas Gerais nas décadas de 1910-20; em 1921 transfere-se para São Paulo; nos últimos anos vive em retiro estudioso. Autora de ensaios sobre educação, condição feminina, militância pacifista e espiritualismo livre, com atividade pública intensa nos anos 1920-30.
 
 Figura **encarnada e externa ao movimento espírita organizado** — frequentava círculos espiritualistas heterodoxos (anarquismo individualista, teosofia, livre-pensamento), aproximando-se nos últimos anos do estudo dos fenômenos mediúnicos sem aderir formalmente à Doutrina Espírita kardecista. Posições políticas e doutrinárias **fora da hierarquia de autoridade** desta wiki (CLAUDE.md §2); aparece aqui exclusivamente como **destinatária histórica** de uma das crônicas de Humberto de Campos.
 

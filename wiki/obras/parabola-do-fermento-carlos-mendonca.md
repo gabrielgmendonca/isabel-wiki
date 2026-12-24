@@ -58,7 +58,7 @@ A mensagem é direta: o conhecimento doutrinário e moral precisa ser **misturad
 
 A parábola conecta-se diretamente à vida social: cada cidadão, **no exercício profissional, religioso ou em qualquer representação, tem amplo alcance na esfera do coletivo**. Um pouco de fermento leveda a massa toda — significa que a conduta de cada pessoa **ressoa muito além do seu círculo imediato**. Não há gesto neutro: a vida do cristão é fermentação contínua do ambiente.
 
-Articula-se ao [[wiki/conceitos/culto-do-evangelho-no-lar|culto do Evangelho no lar]] (irradiação fluídica do lar que ora — André Luiz em *Os Mensageiros* cap. 37) e, em chave clínica, à tese de Joanna de Ângelis em *Constelação Familiar* cap. 21 da reunião como "fermento" de transformação familiar.
+Articula-se ao [[wiki/conceitos/culto-do-evangelho-no-lar|culto do Evangelho no lar]] (irradiação fluídica do lar que ora — André Luiz em *Os Mensageiros* cap. 37) e, em chave clínica, à tese de Joanna de Ângelis em *Constelação Familiar* (cap. 21) do Evangelho no lar como "psicoterapia de grupo".
 
 ## Conceitos tratados
 

@@ -13,7 +13,7 @@ status: ativo
 
 ## Identificação
 
-Senador romano da **gens Cornélia**, comissionado na província da Palestina ao tempo de Tibério, Cláudio e Nero — encarnação narrada do Espírito **Emmanuel** segundo *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1940). Descendente de **Públio Lêntulus Sura**, cônsul ao tempo de Cícero envolvido na conspiração de Catilina e estrangulado em 63 a.C. Casado com Lívia, pai de Flávia Lentúlia e Márcus Lêntulus.
+Senador romano da **gens Cornélia**, comissionado na província da Palestina ao tempo de Tibério, Cláudio e Nero — encarnação narrada do Espírito **Emmanuel** segundo *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1939). Descendente de **Públio Lêntulus Sura**, cônsul ao tempo de Cícero envolvido na conspiração de Catilina e estrangulado em 63 a.C. Casado com Lívia, pai de Flávia Lentúlia e Márcus Lêntulus.
 
 ## Papel
 
@@ -56,4 +56,4 @@ A obra explicita, no sonho do capítulo "O Messias de Nazaret" (1ª parte, cap. 
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

@@ -44,7 +44,7 @@ Kardec **não trata diretamente de Melquisedeque** — a figura não aparece nom
 
 A existência de um sacerdote do Deus Altíssimo antes de Abraão, fora de Israel, é coerente com a **universalidade da Revelação** afirmada pelo Espiritismo:
 
-A verdade moral é de todos os tempos e de todos os lugares. A moral do Cristo não é senão a formulação mais pura e mais completa de uma lei que existe desde a origem da humanidade. Onde há homem, há consciência; onde há consciência, há noção do bem e do mal; onde há essa noção, há comunicação com a Divindade. (síntese de [[wiki/obras/livro-dos-espiritos|LE]] q. 617–625; ver [[wiki/conceitos/lei-natural]])
+a harmonia do universo moral "se funda em leis estabelecidas por Deus desde toda a eternidade" ([[wiki/obras/livro-dos-espiritos|LE]], q. 616), e a lei de Deus está escrita "na consciência" (LE, q. 621), de todo homem, portanto, e não de um só povo. Ver [[wiki/conceitos/lei-natural]].
 
 Melquisedeque pode ser lido, em chave espírita, como **Espírito adiantado** encarnado antes da codificação mosaica, que trouxe para sua comunidade o conhecimento de Deus e a prática da justiça e da paz (significados dos seus títulos), antes e independentemente do projeto abraâmico. Exemplo concreto de que a comunicação com Deus **antecede e transcende** os limites étnicos e históricos de Israel — tema de At 10:34 ("Deus não faz acepção de pessoas").
 

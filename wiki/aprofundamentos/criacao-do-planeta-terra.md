@@ -100,7 +100,7 @@ Para a vida, Kardec não invoca uma criação à parte, mas a apropriação de u
 
 Quando, no decorrer do resfriamento, "as condições de existência" se realizam, o princípio vital — universalmente difundido — dá origem à vida por geração espontânea (cap. X, "Geração espontânea"; cf. LE, q. 60–75). Ver [[wiki/conceitos/principio-vital]].
 
-A escala dos seres orgânicos sobe progressivamente: Apenas pelos séculos de séculos pôde a humanidade subir do limo primitivo até a estatura do homem corpóreo (paráfrase do conjunto cap. X). A inteligência (princípio espiritual, irredutível ao vital) só intervém quando o tipo orgânico está pronto — questão tratada no cap. XI.
+A escala dos seres orgânicos sobe progressivamente: "desde o líquen até a árvore e desde o zoófito até o homem, há uma cadeia que se eleva gradativamente, sem solução de continuidade" (Gênese, cap. X, item 28). A inteligência (princípio espiritual, irredutível ao vital) só intervém quando o tipo orgânico está pronto — questão tratada no cap. XI.
 
 ### 6. Aprofundamento de Emmanuel: Jesus e a Comunidade dos Espíritos Puros
 

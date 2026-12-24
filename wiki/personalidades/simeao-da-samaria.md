@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Apóstolo cristão samaritano septuagenário do vale de Siquém, contemporâneo direto de Jesus — afirma ter ouvido o Mestre nas pregações da Galileia e ter assistido à crucificação. Personagem do romance *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1940) e mártir crucificado pelo lictor Sulpício Tarquínius por se recusar a entregar [[wiki/personalidades/livia|Lívia]] e Ana, suas hóspedes em fuga. Tio e protetor de Ana, a serva-irmã que acompanha Lívia.
+Apóstolo cristão samaritano septuagenário do vale de Siquém, contemporâneo direto de Jesus — afirma ter ouvido o Mestre nas pregações da Galileia e ter assistido à crucificação. Personagem do romance *Há Dois Mil Anos…* (Emmanuel/Chico Xavier, 1939) e mártir crucificado pelo lictor Sulpício Tarquínius por se recusar a entregar [[wiki/personalidades/livia|Lívia]] e Ana, suas hóspedes em fuga. Tio e protetor de Ana, a serva-irmã que acompanha Lívia.
 
 ## Papel
 
@@ -39,4 +39,4 @@ Após o martírio na cruz, recebe Lívia no Plano espiritual quando ela mesma de
 
 ## Fontes
 
-- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
+- XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].

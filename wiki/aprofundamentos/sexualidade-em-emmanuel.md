@@ -162,7 +162,7 @@ Os dois autores são **complementares, não contraditórios**. Emmanuel oferece 
 
 - **Joanna de Ângelis / Divaldo Franco** — sistematização psicológica e neurobiológica em diálogo com a Psicologia Profunda e Transpessoal, ancorada no Pentateuco. Posição explícita sobre homossexualidade não-patológica (com caução da OMS), distinção amor × Eros, releitura reencarnacionista de Édipo/Eletra. Ver [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]].
 - **[[wiki/personalidades/hammed|Hammed]] / Francisco do Espírito Santo Neto** — *Renovando Atitudes: sublimação como caminho prático.
-- **[[wiki/personalidades/leon-denis|Léon Denis]]** — *O Problema do Ser e do Destino*, cap. 13: tratamento mais filosófico, com viés conservador francês — diametralmente oposto a Emmanuel sobre homossexualidade. Ver [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
+- **[[wiki/personalidades/leon-denis|Léon Denis]]** — *O Problema do Ser e do Destino*, cap. 13: tratamento mais filosófico, com viés conservador francês. Denis não fala de homossexualidade: considera a mudança de sexo entre encarnações "inútil e perigosa" e chama de "anormais" as pessoas que a teriam vivido, posição oposta à de Emmanuel. Ver [[wiki/divergencias/mudanca-de-sexo-reencarnacao]].
 
 **Pontos para a casa espírita** (compatíveis com o tom de Kardec e com a cláusula final de Emmanuel — "abstende-vos de censura e condenação"):
 

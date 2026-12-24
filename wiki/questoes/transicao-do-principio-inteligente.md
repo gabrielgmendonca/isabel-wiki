@@ -55,7 +55,7 @@ Ou seja: o **fato** de Espíritos se encarregarem da alma do animal depois da mo
 Autores de nível 3 retomam o tema desenvolvendo a fenomenologia, sem contradizer o eixo de Kardec:
 
 - **[[wiki/personalidades/leon-denis|Léon Denis]]** (*Depois da Morte*, cap. XI) ensina que a alma se elabora "no seio dos organismos rudimentares", está no animal "em estado embrionário" e no homem adquire o conhecimento; não trata de onde se dá o salto.
-- **[[wiki/personalidades/andre-luiz|André Luiz]] / Chico Xavier e Waldo Vieira** (*[[wiki/obras/evolucao-em-dois-mundos|Evolução em Dois Mundos]]*, 1959, Parte I caps. 1, 19) descreve a evolução do princípio inteligente do [[wiki/conceitos/fluido-cosmico-universal|fluido cósmico]] até o homem responsável em dois planos, o físico e o espiritual, sob a orientação de Arquitetos Espirituais.
+- **[[wiki/personalidades/andre-luiz|André Luiz]] / Chico Xavier e Waldo Vieira** (*[[wiki/obras/evolucao-em-dois-mundos|Evolução em Dois Mundos]]*, 1959, Parte I caps. 1, 3 e 4) descreve a evolução do princípio inteligente do [[wiki/conceitos/fluido-cosmico-universal|fluido cósmico]] até o homem responsável em dois planos, o físico e o espiritual, sob a orientação de Inteligências superiores ("Ministros Angélicos", "Gênios Construtores").
 
 O desenvolvimento de André Luiz aprofunda LE q. 600 e q. 607 — mas a *mecânica* da hominização permanece descritiva e não tem o caráter de ensino controlado pela concordância que Kardec exige (RE mar/1864). Para palestra ou estudo, citá-los **com consciência do nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]**: são desenvolvimentos coerentes, não fechamento dogmático da questão que Kardec deixou em aberto.
 

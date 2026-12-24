@@ -39,7 +39,7 @@ A palestra organiza-se em três eixos:
 
 ### Ensinar com autoridade
 
-O palestrante esclarece que "ensinar com autoridade" significa ensinar com **conhecimento e domínio do conteúdo**, falando em nome da verdade — não por cargo hierárquico, suposição ou opinião pessoal. Jesus contrastava com os escribas, que ensinavam pela tradição formal sem vivência do que transmitiam. A autoridade moral de Jesus decorre de sua perfeição espiritual (LE, q. 625).
+O palestrante esclarece que "ensinar com autoridade" significa ensinar com **conhecimento e domínio do conteúdo**, falando em nome da verdade — não por suposição ou opinião pessoal. O contraste com os escribas é do próprio texto (S. Marcos, 1:22). Em Kardec, Jesus é o tipo mais perfeito oferecido ao homem como guia e modelo (LE, q. 625).
 
 ### Espírito impuro = obsessor
 
@@ -55,12 +55,12 @@ O espírito obsessor provocou Jesus durante a pregação: "Ah! que temos contigo
 
 ### O sábado como dia sagrado
 
-O evento ocorreu num sábado — dia dedicado exclusivamente à oração na tradição judaica. A atuação de Jesus nesse dia reforça que a caridade e o socorro ao próximo não conhecem dia nem hora.
+O evento ocorreu num sábado — dia dedicado exclusivamente à oração na tradição judaica. A palestra só registra o fato; que é lícito fazer o bem no sábado, Jesus o diz em outra passagem (S. Mateus, 12:12).
 
 ## Conceitos tratados
 
 - [[wiki/conceitos/obsessao]] — definição espírita de "espírito impuro", graus de obsessão
-- [[wiki/conceitos/mediunidade]] — o homem da sinagoga como médium inconsciente sob domínio obsessivo
+- [[wiki/conceitos/mediunidade]] — o homem da sinagoga como obsidiado (a palestra não o chama de médium)
 - [[wiki/conceitos/progresso-espiritual]] — a autoridade moral como fruto da perfeição espiritual
 
 ## Personalidades citadas
