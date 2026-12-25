@@ -102,7 +102,7 @@ Em *O Grande Enigma*, Léon Denis lê na natureza a mesma lei. A floresta "nos f
 
 Em *Evolução em Dois Mundos*, André Luiz descreve o princípio inteligente como trazendo em si "o arquétipo a que se destina, qual a bolota de carvalho encerrando em si a árvore veneranda que será de futuro". Ele não evolui só no plano físico, "porquanto, através do nascimento e morte da forma, sofre constantes modificações nos dois Planos em que se manifesta" (André Luiz / Chico Xavier, *Evolução em Dois Mundos*, 1ª parte, cap. 3, item 6). É o desenvolvimento da expressão da q. 728a, o princípio inteligente que "se elabora nas metamorfoses diversas por que passa". André Luiz resume: além da ciência das formas, "há também uma genealogia do Espírito" (*Evolução em Dois Mundos*, 1ª parte, cap. 6, item 7).
 
-O acréscimo de André Luiz é a etapa extrafísica: entre uma forma e outra, a "consciência fragmentária" prossegue "elaborando o seu veículo sutil" nas regiões espirituais (cap. 3, item 6). Kardec não detalha essa etapa para os seres inferiores. Ver [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]].
+O acréscimo de André Luiz é a etapa extrafísica: entre uma forma e outra, a "consciência fragmentária" prossegue "elaborando o seu veículo sutil" nas regiões espirituais (cap. 3, item 6). Kardec não detalha essa etapa para os seres inferiores. Ver [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]].
 
 ### Gabriel Delanne: destruição e renovação no organismo
 
@@ -130,7 +130,7 @@ Na abertura de *Transição Planetária*, Manoel Philomeno de Miranda resume a l
 - [[wiki/questoes/destruicao-alem-da-necessidade]]
 - [[wiki/questoes/transicao-do-principio-inteligente]]
 - [[wiki/questoes/alma-dos-animais]]
-- [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]]
+- [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]]
 - [[wiki/pentateuco/livro-dos-espiritos/parte-3-cap-vi]] · [[wiki/pentateuco/genese/cap-iii]] · [[wiki/pentateuco/genese/cap-xviii]]
 - [[wiki/obras/livro-dos-espiritos]] · [[wiki/obras/genese]] · [[wiki/obras/o-grande-enigma]] · [[wiki/obras/evolucao-em-dois-mundos]]
 - [[wiki/personalidades/leon-denis]] · [[wiki/personalidades/andre-luiz]] · [[wiki/personalidades/manoel-philomeno-de-miranda]] · [[wiki/personalidades/divaldo-franco]]

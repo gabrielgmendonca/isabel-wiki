@@ -72,9 +72,9 @@ A origem comum no princípio inteligente **não** consagra a metempsicose (LE, q
 - **Para situar o homem na criação** — o conceito mostra que a hierarquia dos seres não é linear, mas marcada por saltos qualitativos (vida → pensamento → consciência moral). Útil em palestra sobre a [[wiki/conceitos/escala-espirita|escala dos seres]].
 - **Disciplina de vocabulário** — distinguir "princípio vital", "princípio inteligente" e "Espírito" evita o erro comum de tratar a alma humana como simples animal mais desenvolvido.
 
-## Divergências
+## Do animal ao homem: duas teorias
 
-A questão de **se o princípio inteligente ascende pelos reinos inferiores até o estado humano** (sistema 1) ou de **se o Espírito do homem sempre pertenceu à raça humana** (sistema 2) é deixada **em aberto** por Kardec em LE q. 613, que chama o segundo de "mais conforme à dignidade do homem" e reconhece no primeiro a vantagem de dar um alvo ao futuro dos animais. O primeiro é o ensino dos Espíritos na q. 607, a, e na comunicação de *A Gênese*, cap. VI, item 19; Kardec volta a ele, sem decidir, em *A Gênese*, cap. XI, item 23. Autores de nível 3 (Léon Denis, André Luiz) o tomam como leitura assentada — tensão registrada em [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]] (status: aberta): Kardec expôs os dois sistemas e reservou a questão.
+O princípio inteligente se elabora nos reinos inferiores até tornar-se Espírito (sistema 1), ou o Espírito do homem pertenceu sempre à humanidade (sistema 2)? Kardec propõe as duas teorias e deixa a questão em aberto (LE, q. 613; Gênese, cap. XI, item 23). O ensino dos Espíritos reforça a primeira (LE, q. 540, 607 e 607, a; Gênese, cap. VI, item 19), e os autores posteriores a desenvolvem. Não é divergência com Kardec, nem certeza absoluta: a origem do Espírito está entre os pontos "de que Deus guarda o segredo" (LE, q. 613). Estudo completo em [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]].
 
 ## Páginas relacionadas
 
@@ -87,7 +87,7 @@ A questão de **se o princípio inteligente ascende pelos reinos inferiores até
 - [[wiki/conceitos/escala-espirita]] — gradação dos seres conscientes na criação.
 - [[wiki/conceitos/reencarnacao]] — marcha ascendente; recusa da metempsicose retrogressiva.
 - [[wiki/conceitos/fluido-cosmico-universal]] — substância-mãe de que o elemento material e o vital são modificações; o princípio inteligente, não.
-- [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]] — divergência sobre a ascensão do princípio inteligente ao homem.
+- [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]] — as duas teorias de Kardec e o que dizem os Espíritos e autores posteriores.
 - [[wiki/obras/livro-dos-espiritos]] — q. 23–24 (Espírito e matéria); q. 71–73 (princípio vital e inteligência); q. 597–613 (os animais).
 - [[wiki/obras/genese]] — cap. XI, item 6 (os dois princípios constitutivos do universo).
 

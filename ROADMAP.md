@@ -91,7 +91,7 @@ A tentativa de julho (`/preparo`: dossiê HTML e contenção automática) foi ab
 - [ ] **★ Conferir por amostra e promover** — `raca-adamica` já decidida pelo Gabriel (2026-12-25). os itens fechados pela auditoria foram resolvidos pelo Claude, não por pessoa, e promover tira o aviso de rascunho do site. Ler uma amostra e só então rodar o `/dreno`. **Os `[x]` só podem ser arquivados depois da promoção**: sem eles, o `/dreno` lê a página como "rastro perdido". **Motivo:** é a revisão humana; se o Claude a fizesse, a promoção perderia o sentido.
 - [ ] **Tirar o §11 do ROADMAP** — a fila em arquivo de dados (`data/diferidos.json` ou frontmatter) elimina o parse frágil de markdown. **Motivo:** depende da promoção; migrar antes levaria ~100 itens que vão sumir.
 
-**Hook que mostra o item aberto ao tocar a página: não fazer** — resta 1 item aberto. Reabrir só se a fila voltar a crescer.
+**Hook que mostra o item aberto ao tocar a página: não fazer** — não resta item aberto. Reabrir só se a fila voltar a crescer.
 
 ### Itens
 
@@ -158,12 +158,13 @@ A lista não é copiada aqui porque envelhece: `uv run python .claude/skills/dre
 
 ### Abertos
 
-- [ ] **continuidade-do-principio-inteligente-ate-o-homem** (edit; 1) — classificação "não é divergência estrutural, é adoção de um dos dois sistemas". **Motivo:** a própria página reserva essa classificação ao revisor; é decisão doutrinária do Gabriel.
+Nenhum.
 
 ### Fechados, aguardando promoção
 
 > O `[x]` é o que autoriza o `/dreno` a promover a página: **não arquivar antes disso**. "Auditoria de afirmações falsas" = resolvido pelo Claude em dez/2026, sem revisão humana item a item. Conferir uma amostra antes de promover (§5).
 
+- [x] **wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem** (edit; 1) — classificação. · DECIDIDO pelo Gabriel em 2026-12-25: não é divergência; Kardec propõe as duas teorias, os Espíritos reforçam a primeira, sem certeza absoluta. Página refeita e movida de `divergencias/`.
 - [x] **morte-de-ananias-e-safira** (edit,tag; 2) — enquadramento crítico-textual (Formgeschichte) co-igual à divergência doutrinária. · RESOLVIDO 2026-12-25 (pelo Claude; entra na amostra): a análise doutrinária passou a vir primeiro; a crítica textual virou nota auxiliar.
 - [x] **unicidade-do-espirito** (tag; 1) — "individualidade" como termo central sem conceito (≠ `individuacao`). · NOTA 2026-06-17: sem alvo (individualidade não existe, ≠ individuacao); requer criar página ou decidir não-linkar — diferido. · RESOLVIDO 2026-12-25 (pelo Claude; entra na amostra): resíduo só de `tag`, sai da fila pela decisão por classe (2).
 - [x] **wiki/conceitos/mundos-regeneradores** (eixo 3, 2026-06-10) — desdobramento 'transição da Terra a mundo regenerador' atribuído a 'muitos espíritas' sem âncora citável; opcional ancorar em Gênese cap. XVIII · evidência: Gênese cap. XVIII · relatório: reports/critica/2026-06-10-0949 · RESOLVIDO 2026-12-25 (pelo Claude; entra na amostra): ancorado em ESE, cap. III, item 19 e Gênese, cap. XVIII, itens 27–28.

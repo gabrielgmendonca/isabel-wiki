@@ -158,6 +158,7 @@ O significado dos termos espíritas em uma linha, com link para a página comple
 ### S
 
 - **Sonambulismo** — estado em que a alma se liberta do corpo mais do que no sonho (LE, q. 425). Ver [[wiki/conceitos/emancipacao-da-alma]].
+- **Solução de continuidade** — interrupção, quebra na sequência; "sem solução de continuidade" é o mesmo que "sem interrupção". Expressão antiga, usada por Kardec (LE, q. 613). Ver [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]].
 - **Sonho** — lembrança do que o Espírito viu durante o sono (LE, q. 402). Ver [[wiki/conceitos/sonhos]].
 - **Suicídio** — "transgressão da lei divina" quando voluntário (LE, q. 944). Ver [[wiki/conceitos/suicidio]].
 

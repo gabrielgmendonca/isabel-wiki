@@ -124,7 +124,7 @@ A conclusão desta página é que, com a alimentação e a medicina de hoje, a c
 > Que a constatação da q. 723 seja histórica, e não um princípio doutrinário, é leitura desta página, apoiada na Gênese, cap. I, item 55, e nos dados científicos acima. O texto da q. 723 permanece citado na íntegra. A tensão com *O Consolador* fica registrada como divergência de letra que se dissolve pela regra do progresso, e não como erro de Emmanuel ou de Kardec.
 
 > [!note] A ascensão animal
-> Cairbar ("despontarão na Humanidade", *Gênese da Alma*, cap. XXXVIII) e Emmanuel ("chegarão, um dia, ao chamado reino hominal", *O Consolador*) afirmam que os animais chegarão um dia ao reino humano. Kardec não fixa essa ascensão: expõe dois sistemas e suspende o juízo (LE, q. 613). O argumento contra a caça por prazer não depende dessa tese. Ver [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]].
+> Cairbar ("despontarão na Humanidade", *Gênese da Alma*, cap. XXXVIII) e Emmanuel ("chegarão, um dia, ao chamado reino hominal", *O Consolador*) afirmam que os animais chegarão um dia ao reino humano. Kardec não fixa essa ascensão: expõe dois sistemas e suspende o juízo (LE, q. 613). O argumento contra a caça por prazer não depende dessa tese. Ver [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]].
 
 ## Aplicação prática
 
@@ -142,7 +142,7 @@ A conclusão desta página é que, com a alimentação e a medicina de hoje, a c
 - [[wiki/conceitos/responsabilidade]]
 - [[wiki/conceitos/vampirismo-espiritual]]
 - [[wiki/questoes/alma-dos-animais]]
-- [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]]
+- [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]]
 - [[wiki/pentateuco/livro-dos-espiritos/parte-3-cap-vi]]
 - [[wiki/obras/livro-dos-espiritos]] · [[wiki/obras/o-consolador]] · [[wiki/obras/missionarios-da-luz]] · [[wiki/obras/os-mensageiros]] · [[wiki/obras/pinga-fogo]]
 

@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-25] estudo | Do princípio inteligente ao homem: as duas teorias
+
+Decisão do Gabriel: não é divergência. A página saiu de `divergencias/` e virou [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]], com busca ampliada em Denis, Delanne, Cairbar, Emmanuel, André Luiz, Joanna de Ângelis e Philomeno de Miranda, e com a ressalva de Kardec e do próprio Emmanuel. Entrou a q. 540 do LE, que faltava. "Solução de continuidade" foi para o dicionário de termos (explicação ao passar o mouse). A frase "a alma dorme na pedra", atribuída a Léon Denis, não foi localizada nas obras dele em `raw/`.
+
 ## [2026-12-25] setup | Regra "Kardec e a ciência"
 
 Aprovada pelo Gabriel: diante da ciência consolidada, aplica-se Gênese, cap. I, item 55. Registrada em `CLAUDE.md`, `.claude/regras/regra-divergencia.md` e [[wiki/sinteses/hierarquia-de-autoridade]]. Também decidida a questão de [[wiki/conceitos/raca-adamica]]: fica a versão nova, sem divergência formal.

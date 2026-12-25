@@ -64,8 +64,8 @@ Os reinos se comunicam na economia geral da criação, mas não por trânsito di
 
 A expressão "a vida inteligente lhe permanece em estado latente" (LE, q. 598) tem alcance doutrinário, mas também marca o limite do que Kardec fixou. Alguns leem nela uma **continuidade do princípio inteligente** que, atravessando a escala dos seres, alcançaria por fim o estado humano — não por migração direta, mas por elaboração progressiva. É o que os Espíritos respondem na q. 607, a: nos seres inferiores o princípio inteligente "se elabora, se individualiza pouco a pouco e se ensaia para a vida", até que "sofre uma transformação e se torna Espírito". No comentário à q. 613, porém, Kardec expõe dois sistemas concorrentes e suspende o juízo.
 
-> [!warning] Divergência com Kardec
-> Os Espíritos ensinam a elaboração do princípio inteligente nos seres inferiores (LE, q. 607, a; Gênese, cap. VI, item 19), mas Kardec, pessoalmente, **não fixa** que o princípio inteligente animal ascenda ao estado humano. Em LE q. 613 ele expõe **dois sistemas concorrentes** e suspende o juízo ("Tudo isso são mistérios que seria inútil querer devassar"): o primeiro "apresenta a vantagem de assinar um alvo ao futuro dos animais"; o segundo "é mais conforme à dignidade do homem". Autores de nível 3 (Léon Denis, André Luiz) tomam a ascensão contínua como assentada. Ver [[wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem]].
+> [!note] Dois sistemas, um mistério
+> Kardec propõe duas teorias e não escolhe: o Espírito se elaborou nos seres inferiores, ou pertenceu sempre à humanidade (LE, q. 613). O ensino dos Espíritos reforça a primeira (LE, q. 540, 607 e 607, a; Gênese, cap. VI, item 19), assim como Léon Denis, Emmanuel, André Luiz e Joanna de Ângelis. Não há certeza absoluta: a origem do Espírito "está nos segredos de Deus" (LE, q. 613). Ver [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]].
 
 Isso permite conciliar:
 - A origem comum do princípio inteligente no "elemento inteligente universal" (LE, q. 606).
