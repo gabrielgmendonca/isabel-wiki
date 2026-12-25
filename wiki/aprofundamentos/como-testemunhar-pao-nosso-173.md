@@ -13,7 +13,7 @@ Análise do capítulo 173 de [[wiki/obras/pao-nosso|*Pão Nosso*]] (Emmanuel / [
 O título é uma pergunta prática disfarçada de afirmação. Emmanuel não discute *se* devemos testemunhar — Atos 1.8 já decidiu isso — e sim **por que meio**. A resposta do capítulo é integralmente negativa até a última linha: testemunhar não é ter título religioso, não é pregar bem, não é escrever bem, não é simpatizar. Só no fecho aparece o critério positivo, e ele é moral, não verbal.
 
 > [!note] Nota de método
-> A edição impressa da FEB traz o capítulo em parágrafos corridos. A numeração de sentenças (1 a 8) usada abaixo vem da transcrição de [[raw/mediuns/chico-xavier/emmanuel/pao-nosso|Bíblia do Caminho]] em `raw/`, e serve apenas de referência interna a esta análise — **não** é numeração da obra. Citar em palestra como `(Emmanuel / Chico Xavier, *Pão Nosso*, cap. 173)`, sem número de sentença.
+> A edição impressa da FEB traz o capítulo em parágrafos corridos. A numeração de sentenças (1 a 8) usada abaixo vem da transcrição de [[raw/mediuns/chico-xavier/emmanuel/pao-nosso|Bíblia do Caminho]] e serve apenas de referência interna a esta análise — **não** é numeração da obra. Citar em palestra como `(Emmanuel / Chico Xavier, *Pão Nosso*, cap. 173)`, sem número de sentença.
 
 ---
 
@@ -421,7 +421,7 @@ Dois recursos de reserva, conforme o tempo e a plateia: o caso do **Nobel** de C
 - XAVIER, Francisco Cândido (Emmanuel). *Pão Nosso*, cap. 173 ("Como testemunhar"). Rio de Janeiro: FEB, 1950. Edição consultada: [[raw/mediuns/chico-xavier/emmanuel/pao-nosso]]. Transcrição online: [Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TX/Pn/Pn173.html). Obra protegida (detentor: FEB) — citações curtas, análise majoritariamente em paráfrase; aquisição em [FEB Editora](https://www.febeditora.com.br/pao-nosso--brochura-).
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*, cap. 22. Rio de Janeiro: FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]].
 - XAVIER, Francisco Cândido (Emmanuel). *Paulo e Estêvão*, 2ª parte, cap. 2 ("O tecelão"). Rio de Janeiro: FEB, 1942. Edição: [[raw/mediuns/chico-xavier/emmanuel/paulo-e-estevao]].
-- XAVIER, Francisco Cândido (Emmanuel). *O Consolador*. Rio de Janeiro: FEB, 1941. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]]. **Citada sem número de questão** — a transcrição em `raw/` perdeu a numeração da maioria das 411 questões; conferir na edição impressa antes de fixar número em slide.
+- XAVIER, Francisco Cândido (Emmanuel). *O Consolador*. Rio de Janeiro: FEB, 1941. Edição: [[raw/mediuns/chico-xavier/emmanuel/o-consolador]]. **Citada sem número de questão** — conferir na edição impressa antes de fixar número em slide.
 - XAVIER, Francisco Cândido (André Luiz). *Nosso Lar*, caps. 4 e 13. Rio de Janeiro: FEB, 1944. Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
 - XAVIER, Francisco Cândido (Humberto de Campos). *Brasil, Coração do Mundo, Pátria do Evangelho*. Rio de Janeiro: FEB, 1938. Edição: [[raw/mediuns/chico-xavier/humberto-de-campos/brasil-coracao-do-mundo-patria-do-evangelho]].
 - XAVIER, Francisco Cândido. *Entender Conversando*, caps. 8 e 9. Compilação de 22 entrevistas concedidas entre 1950 e 1983. Edição: [[raw/mediuns/chico-xavier/emmanuel/entender-conversando]]. **As falas citadas são do próprio Chico Xavier**, em voz própria — não de Emmanuel.

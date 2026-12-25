@@ -33,7 +33,7 @@ Em *Evolução em Dois Mundos*, o próprio André Luiz explica: "nos utilizamos 
 - [[wiki/obras/mecanismos-da-mediunidade]] — André Luiz / Chico Xavier + Waldo Vieira (1960). Coautoria mediúnica.
 - [[wiki/obras/conduta-espirita]] — André Luiz / Waldo Vieira (1960). **Psicografia solo**; epítome de conduta em 47 capítulos, prefácio de Emmanuel.
 - [[wiki/obras/sexo-e-destino]] — André Luiz / Chico Xavier + Waldo Vieira (1963). Coautoria mediúnica.
-- *Desobsessão* (FEB, 1964) — André Luiz / Chico Xavier + Waldo Vieira. Não ingerida até a data desta página; candidata a `/ingest`.
+- *Desobsessão* (FEB, 1964) — André Luiz / Chico Xavier + Waldo Vieira. Ainda sem página própria na wiki.
 
 - [[wiki/obras/pinga-fogo|Pinga-Fogo]] — Chico descreve em 1971 o método de recepção de *Evolução em Dois Mundos*: capítulos alternados recebidos por ele (Pedro Leopoldo) e por Waldo (Uberaba) em dias convencionados, trocados pelo correio, sem que um soubesse o que o outro recebera (Chico Xavier, *Pinga-Fogo I*, 1:21:58).
 

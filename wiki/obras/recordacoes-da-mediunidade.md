@@ -25,7 +25,7 @@ O fio que costura os dez capítulos é a **subordinação rigorosa de toda exper
 - **Concluída:** Rio de Janeiro, 29 de junho de 1966 (data da Introdução)
 - **1ª edição:** Rio de Janeiro: FEB (Federação Espírita Brasileira), 1968
 - **Gênero:** autobiografia mediúnica + exposição doutrinária
-- **Texto integral:** [[raw/autores/yvonne-pereira/recordacoes-da-mediunidade]] (em `raw/`, excluído do build público — obra protegida)
+- **Texto integral:** [[raw/autores/yvonne-pereira/recordacoes-da-mediunidade]] (obra protegida; o texto não é publicado aqui)
 
 ## Estrutura
 

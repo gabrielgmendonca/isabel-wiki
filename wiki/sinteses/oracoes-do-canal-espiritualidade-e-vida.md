@@ -20,7 +20,7 @@ Esta página é **índice**, não enciclopédia. As 17 orações abaixo não rec
 
 1. **Formato sem unidade de estudo.** Cada peça é leitura curta de um único poema ou parágrafo mediúnico — não há desenvolvimento doutrinário, comentário ou estrutura argumentativa que demandasse análise por capítulo.
 2. **Tier doutrinário.** Quando uma oração específica vier a ser usada como âncora de palestra ou conceito (ex.: a partir de "Tua Lâmpada" cunhar página sobre fé operante), promove-se a página própria de obra ou conceito. Até lá, o material é fonte de citação ad hoc.
-3. **Direitos.** Os textos originais pertencem majoritariamente à FEB (psicografias de Chico Xavier). Este índice não reproduz os textos integrais — só lista, contextualiza e aponta para a transcrição em `raw/palestras/` (excluída do build público).
+3. **Direitos.** Os textos originais pertencem majoritariamente à FEB (psicografias de Chico Xavier). Este índice não reproduz os textos integrais — só lista, contextualiza e aponta para a transcrição.
 
 ### Catálogo (18 peças)
 
@@ -79,5 +79,5 @@ Como usar este catálogo no estudo:
 ## Fontes
 
 - Canal **Espiritualidade e Vida** (FEB). Disponível em: <https://www.youtube.com/@EspiritualidadeeVida-Haroldo>.
-- Transcrições integrais e summaries das 17 peças em `raw/palestras/espiritualidade-e-vida/` — wikilinks individuais na seção "Catálogo" acima. Cada peça tem dois arquivos: a transcrição (`<slug>.md`) e o resumo executivo (`summary-<slug>.md`).
+- Transcrições integrais e summaries das 17 peças, listadas na seção "Catálogo" acima.
 - XAVIER, Francisco Cândido. Médium das psicografias dos 17 textos. Direitos autorais cedidos à FEB; cf. tabela em `.claude/regras/convencoes-direitos.md`.

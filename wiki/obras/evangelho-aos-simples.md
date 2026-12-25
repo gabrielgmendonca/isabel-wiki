@@ -28,7 +28,7 @@ status: rascunho
 - **ISBN-13:** 978-85-7328-825-4
 - **Páginas:** 104
 - **Gênero:** narrativa familiar didático-doutrinária — Evangelho no lar
-- **Texto integral:** não disponível em `raw/` — publicação comercial ativa (adquirir via FEB Editora)
+- **Texto integral:** à venda pela FEB Editora
 - **Fonte original:** [Catálogo FEB Editora — Evangelho aos Simples](https://www.febeditora.com.br/evangelho-aos-simples)
 
 ## Estrutura

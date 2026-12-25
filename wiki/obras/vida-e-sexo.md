@@ -25,7 +25,7 @@ status: ativo
 
 ## Estrutura
 
-A obra reúne 26 capítulos breves (cerca de 600 palavras cada), antecedidos de um prefácio assinado em Uberaba (jun/1970). Cada capítulo abre com uma **epígrafe do Pentateuco** — LE ou ESE (as duas epígrafes ilegíveis no `raw/`, caps. 23 e 25, ficam sem indicação na tabela) — que ancora o tema na Codificação. Recurso editorial deliberado, alinhado à autodescrição da obra como "reformulação" dos ensinos de Kardec.
+A obra reúne 26 capítulos breves (cerca de 600 palavras cada), antecedidos de um prefácio assinado em Uberaba (jun/1970). Cada capítulo abre com uma **epígrafe do Pentateuco** — LE ou ESE (as duas epígrafes ilegíveis na edição consultada, caps. 23 e 25, ficam sem indicação na tabela) — que ancora o tema na Codificação. Recurso editorial deliberado, alinhado à autodescrição da obra como "reformulação" dos ensinos de Kardec.
 
 | Cap. | Título | Tema central | Ancoragem |
 |------|--------|--------------|-----------|

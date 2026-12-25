@@ -29,7 +29,7 @@ A obra se desdobra em prefácio "Rasgando véus" e 20 capítulos. André é inco
 
 | Bloco | Caps. | Arco narrativo |
 |-------|-------|----------------|
-| Prefácio | — | Rasgando véus (transcrição parcialmente corrompida em raw/) |
+| Prefácio | — | Rasgando véus |
 | I — Preparação espiritual | 1–3 | Templo da Paz (preleção de **Albano Metelo** sobre solidariedade) · Santuário da Bênção (Instrutor **Cornélio** sobre o poder do verbo) · sublime visitante na câmara cristalina |
 | II — Casa Transitória e abismo | 4–10 | Chegada e ataque de "monstros" (cap. 4) · Irmão **Gotuzo** e a reencarnação expiatória de ordem inferior (cap. 5) · jornada noturna ao abismo (cap. 6) · **leitura mental** do padre Domênico, conversão pela mãe Ernestina (cap. 7) · evangelização da multidão sofredora (cap. 8) · louvor e gratidão (cap. 9) · fogo etérico / desintegradores (cap. 10) |
 | III — Crosta e desencarnações | 11–18 | Amigos novos na Crosta: Dimas, Fábio, Albina, Cavalcante e Adelaide (cap. 11) · excursão de adestramento (cap. 12) · desencarnação de Dimas (cap. 13) · velório de Dimas (cap. 14) · corte do último laço e cortejo fúnebre (cap. 15) · desencarnação de Fábio (cap. 16) · Albina, cuja partida é adiada (cap. 17) · agonia de Cavalcante e a "injeção compassiva" (cap. 18) |

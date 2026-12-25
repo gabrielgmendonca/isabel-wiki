@@ -188,4 +188,4 @@ Formato padrão desta wiki:
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. [Edição em `raw/kardec/pentateuco/livro-dos-espiritos.md`]
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

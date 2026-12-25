@@ -57,7 +57,7 @@ A obra contém Antelóquio, Introdução, 25 capítulos e Conclusão:
 | 25 | O Evangelho e o Futuro | Transição planetária, seleção espiritual, nova era |
 
 > [!note] Origem dos títulos
-> O texto em `raw/` traz os capítulos só numerados. Os títulos acima vêm do índice da 1ª edição (FEB, 1939).
+> Os títulos acima vêm do índice da 1ª edição (FEB, 1939).
 
 ## Resumo geral
 

@@ -16,7 +16,7 @@ A wiki tem dois mapas que tocam de perto este tema: [[wiki/sinteses/sermao-do-mo
 
 ## O corpus
 
-Levantamento feito por grep direto sobre as epígrafes (formato `> — Jesus, MATEUS, X.Y` ou `> — Jesus, LUCAS, 6.Y` nos arquivos `raw/mediuns/chico-xavier/emmanuel/*.md`). Localizados **52 capítulos** com epígrafe extraída de Mt 5–7 ou Lc 6:20–49 (Sermão da Planície), distribuídos assim:
+Levantamento feito pelas epígrafes que abrem os capítulos de Emmanuel. Localizados **52 capítulos** com epígrafe extraída de Mt 5–7 ou Lc 6:20–49 (Sermão da Planície), distribuídos assim:
 
 | Obra | Ano | Capítulos com epígrafe do Sermão |
 |------|-----|----------------------------------|

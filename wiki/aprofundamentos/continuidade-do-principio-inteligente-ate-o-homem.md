@@ -51,12 +51,18 @@ Duas ideias ficam fora de dúvida em qualquer dos sistemas:
 
 ### Os continuadores de Kardec
 
-- **Léon Denis**: "A alma elabora-se no seio dos organismos rudimentares. No animal está apenas em estado embrionário; no homem, adquire o conhecimento, e não mais pode retrogradar" (*Depois da Morte*, cap. XI). Em outra obra: "Na planta, a inteligência dorme; no animal, ela sonha; só no homem, ela desperta" (*O Problema do Ser, do Destino e da Dor*, cap. IX).
+- **Léon Denis**: "A alma elabora-se no seio dos organismos rudimentares. No animal está apenas em estado embrionário; no homem, adquire o conhecimento, e não mais pode retrogradar" (*Depois da Morte*, cap. XI). Em *O Problema do Ser, do Destino e da Dor*, usa a imagem do sono e do despertar, citada na nota abaixo.
 - **Gabriel Delanne** argumenta pela justiça divina: se o princípio inteligente dos animais ficasse para sempre nessa condição, "Deus não seria justo, com o favorecer o homem em detrimento de outras criaturas" (*A Evolução Anímica*, "A gradação dos seres"). Ele descreve o princípio inteligente "que passa pela série dos reinos inferiores, para chegar ao homem e elevar-se mais tarde a outros destinos" (*A Reencarnação*, "Onde e como o perispírito pôde adquirir suas propriedades funcionais").
 - **Cairbar Schutel** resume o ensino de *O Livro dos Espíritos* dizendo que os animais "passarão um dia, do reino animal, para o reino hominal" (*Gênese da Alma*, "Princípios espíritas").
 
-> [!note] "A alma dorme na pedra..."
-> A frase "A alma dorme na pedra, sonha no vegetal, agita-se no animal e acorda no homem" circula como sendo de Léon Denis. Joanna de Ângelis também lhe atribui uma versão: "O psiquismo dorme no mineral, sonha no vegetal, sente no animal, pensa no homem" (*Vida: Desafios e Soluções*, cap. 8). Nas obras de Denis que esta wiki tem em arquivo, o texto encontrado é o citado acima, que começa na planta e não menciona a pedra. Ao citar Denis em palestra, prefira esse texto.
+> [!note] "A alma dorme na pedra...": o que Léon Denis escreveu
+> No capítulo IX de *O Problema do Ser, do Destino e da Dor*, "Evolução e Finalidade da Alma", Denis descreve a cadeia das espécies e diz:
+>
+> "Mas, na escala da evolução, o pensamento, a consciência, a liberdade só aparecem depois de muitos degraus. Na planta, a inteligência dorme; no animal, ela sonha; só no homem, ela desperta, se reconhece, se possui e se torna consciente."
+>
+> A frase que circula com o nome dele, "A alma dorme na pedra, sonha no vegetal, agita-se no animal e acorda no homem", é uma paráfrase. Há duas diferenças: Denis começa pela planta, sem falar da pedra, e fala da "inteligência", não da "alma". Joanna de Ângelis, ao resumir o pensamento dele, também inclui o mineral: "o psiquismo dorme no mineral, sonha no vegetal, sente no animal, pensa no homem" (*Vida: Desafios e Soluções*, cap. 8).
+>
+> A ideia de que a cadeia começa no mineral também é de Denis, mas está em outra obra: "Uma cadeia ascendente e contínua liga todas as criações, o mineral ao vegetal, o vegetal ao animal, e este ao ente humano" (*Depois da Morte*, cap. XI).
 
 ### Pela mediunidade de Chico Xavier
 
@@ -67,8 +73,6 @@ Duas ideias ficam fora de dúvida em qualquer dos sistemas:
 
 - **Joanna de Ângelis**: o psiquismo vai "desde o sono, na força aglutinadora das moléculas, no mineral; à sensibilidade, no vegetal; ao instinto, no animal; e à inteligência, à razão, no homem" (*O Homem Integral*, cap. 39).
 - **Manoel Philomeno de Miranda**: o psiquismo "começou a evoluir, atravessando os reinos mineral, vegetal, animal, hoje hominal e amanhã angélico" (*Trilhas da Libertação*, "Sexo e responsabilidade").
-
-Na busca feita em `raw/`, nenhum desses autores defende o sistema 2.
 
 ## A ressalva: um mistério de Deus
 

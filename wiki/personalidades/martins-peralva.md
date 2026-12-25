@@ -9,7 +9,7 @@ url: https://www.febeditora.com.br/listaprodutos.asp?fil=298585&avancada=true&tf
 
 # Martins Peralva
 
-> Stub — página criada a partir do catálogo da loja FEB Editora (scrape em 2026-05-15). Biografia, papel e citações a preencher em ingestões futuras. Há material correspondente em `raw/autores/martins-peralva/` — conferir e cruzar na ingestão.
+> Página em construção: faltam biografia, papel e citações.
 
 ## Identificação
 

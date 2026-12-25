@@ -233,4 +233,4 @@ Preces gerais (Oração dominical, reuniões espíritas, para médiuns). Preces 
 
 ## Fontes
 
-KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Tradução de Guillon Ribeiro. 1ª ed. francesa: 1864. Disponível em: `raw/kardec/pentateuco/evangelho-segundo-o-espiritismo.md`.
+KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Tradução de Guillon Ribeiro. 1ª ed. francesa: 1864. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].

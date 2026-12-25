@@ -78,7 +78,7 @@ Sofrer bem é, portanto: **não fugir** da prova, **não aumentá-la** artificia
 
 ### O eco em Emmanuel: "Raros, porém, desejam-nas"
 
-As cinco coletâneas da [[wiki/sinteses/colecao-fonte-viva-emmanuel|Coleção Fonte Viva]] **não têm capítulo com Mt 5:4 por epígrafe** (verificado na transcrição das cinco obras em `raw/`). O comentário de Emmanuel mais próximo de "poucos sofrem bem" está em *Pão Nosso*, cap. 89, "Bem-aventuranças" (Lc 6.22), que chega à mesma conclusão de Lacordaire:
+As cinco coletâneas da [[wiki/sinteses/colecao-fonte-viva-emmanuel|Coleção Fonte Viva]] **não têm capítulo com Mt 5:4 por epígrafe**. O comentário de Emmanuel mais próximo de "poucos sofrem bem" está em *Pão Nosso*, cap. 89, "Bem-aventuranças" (Lc 6.22), que chega à mesma conclusão de Lacordaire:
 
 > "Ofereceu Jesus muitas bem-aventuranças. Raros, porém, desejam-nas. É por isto que existem muitos pobres e muitos aflitos que podem ser grandes necessitados no mundo, mas que ainda não são benditos no Céu." (Emmanuel / Chico Xavier, *Pão Nosso*, cap. 89)
 

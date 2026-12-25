@@ -158,4 +158,4 @@ Formato padrão desta wiki:
 
 ## Fontes
 
-- Kardec, Allan. *A Gênese, os Milagres e as Predições Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. [Edição em `raw/kardec/pentateuco/genese.md`]
+- Kardec, Allan. *A Gênese, os Milagres e as Predições Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Edição: [[raw/kardec/pentateuco/genese]].

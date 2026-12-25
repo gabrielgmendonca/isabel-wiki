@@ -30,7 +30,7 @@ Contribuições espirituais de Humberto de Campos psicografadas por Chico Xavier
 - [[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho]] — Humberto de Campos / Chico Xavier (FEB, 1938). Narrativa histórico-providencial do Brasil como solo de revelação evangélico-espírita; 30 capítulos cobrindo do séc. XIV à Proclamação da República, articulada em torno da figura de [[wiki/personalidades/ismael|Ismael]] e da designação espiritual de [[wiki/personalidades/bezerra-de-menezes|Bezerra de Menezes]]. Obra-irmã de [[wiki/obras/a-caminho-da-luz|A Caminho da Luz]] (Emmanuel/Chico, 1939) e ressonância forte na geração FEB dos anos 30. Sistematiza em registro narrativo-providencial o que *Crônicas* já antecipara em registro de crônica jornalística.
 - [[wiki/obras/boa-nova]] — Humberto de Campos / Chico Xavier (psicografia em Pedro Leopoldo, 09/11/1940; FEB 1941). Trinta episódios narrativos do folclore espiritual do Cristianismo, cada um articulado a um trecho específico do Evangelho. **Primeira psicografia em registro evangélico-pastoral** da parceria Humberto/Chico, após o ciclo histórico-providencial de *Brasil, Coração do Mundo*. No prefácio "Na Escola do Evangelho", o autor avisa que "os meus temas não são os mesmos".
 
-Obras de Humberto de Campos atribuídas a recepção mediúnica de Chico Xavier mas **ainda sem página própria** na wiki (candidatas a futuro `/ingest`):
+Obras de Humberto de Campos atribuídas a recepção mediúnica de Chico Xavier mas **ainda sem página própria** na wiki:
 
 - *Novas Mensagens* (FEB, 1940) — sequência das *Crônicas*.
 

@@ -184,4 +184,4 @@ Formato padrão desta wiki:
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. [Edição em `raw/kardec/pentateuco/livro-dos-mediuns.md`]
+- Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Edição: [[raw/kardec/pentateuco/livro-dos-mediuns]].

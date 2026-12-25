@@ -38,7 +38,7 @@ status: ativo
 Onde [[wiki/obras/pao-nosso|Pão Nosso]] organizou-se em torno do **trabalho-serviço** com forte primazia paulina, e [[wiki/obras/vinha-de-luz|Vinha de Luz]] em torno da **hermenêutica-vigilância**, *Fonte Viva* organiza-se em torno da **renovação interior contínua** — eixo paulino de Rm 12.2 e 2 Co 4.16 sustenta o livro inteiro. O capítulo de fechamento (180 — *Natal*, sobre Lc 2.14) inverte o tom do *"Depois…"* grave que fechara *Vinha de Luz* e retoma chave natalina serena, completando o ciclo de oito anos do quarteto evangélico em registro pascal-natalino.
 
 > [!note] Anomalia da transcrição
-> Na transcrição online da Bíblia do Caminho, o capítulo **77 — *Pai Nosso*** aparece duplicado idêntico (linhas 1872 e 1898 do `raw/`). É artefato da transcrição não-oficial; a edição impressa da FEB tem 180 capítulos contínuos.
+> Na transcrição online da Bíblia do Caminho, o capítulo **77 — *Pai Nosso*** aparece duplicado idêntico. É artefato da transcrição não-oficial; a edição impressa da FEB tem 180 capítulos contínuos.
 
 ## Resumo por eixos
 

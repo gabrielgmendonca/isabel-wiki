@@ -201,4 +201,4 @@ Formato padrão desta wiki:
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno ou A Justiça Divina Segundo o Espiritismo*. 1ª ed. 1865, 4ª ed. 1869. [Edição em `raw/kardec/pentateuco/ceu-e-inferno.md`]
+- Kardec, Allan. *O Céu e o Inferno ou A Justiça Divina Segundo o Espiritismo*. 1ª ed. 1865, 4ª ed. 1869. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].

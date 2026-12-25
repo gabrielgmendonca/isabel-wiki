@@ -45,7 +45,7 @@ Catálogo ativo na loja FEB Editora (scrape em 2026-05-15) — títulos sob o fi
 - *História de um sonho* — [FEB](https://www.febeditora.com.br/historia-de-um-sonho)
 - *Uma carta de Bezerra de Menezes* — [FEB](https://www.febeditora.com.br/uma-carta-de-bezerra-de-menezes)
 
-Nenhuma página própria na wiki ainda — candidatas a futuro `/ingest`. Lista de download em `tracking/aquisicao-feb.md`.
+Ainda sem página própria na wiki.
 
 - [[wiki/obras/pinga-fogo|Pinga-Fogo]] — lembrado em 1971 pela mensagem psicografada por Chico em 18 de junho de 1968, após o transplante de Zerbini (*Bezerra, Chico e Você*, cap. 58), que Saulo Gomes recorda como contrária aos transplantes, embora o texto valorize o corpo e recuse o comércio de órgãos; e pelo parecer "legalizado ou não, o jogo é imoral"; Chico pondera que os transplantes "merecem a nossa consideração e devemos prosseguir" (Chico Xavier, *Pinga-Fogo II*, 1:51:50–1:55:37; 2:59:09).
 

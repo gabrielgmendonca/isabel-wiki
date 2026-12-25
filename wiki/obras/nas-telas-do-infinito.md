@@ -27,7 +27,7 @@ status: rascunho
 - **ISBN:** 978-85-7328-348-8
 - **Páginas:** 192 (brochura, 15,5 × 23 cm)
 - **Gênero:** novela mediúnica em duas partes
-- **Texto integral:** não disponível em `raw/` — publicação comercial ativa (adquirir via FEB Editora)
+- **Texto integral:** à venda pela FEB Editora
 - **Fonte original:** [Catálogo FEB Editora — Nas Telas do Infinito](https://www.febeditora.com.br/prod,idproduto,6470269,nas-telas-do-infinito)
 
 ## Estrutura

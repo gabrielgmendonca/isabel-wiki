@@ -27,7 +27,7 @@ A obra não é psicografia stricto sensu, e a própria médium o esclarece: "est
 - **Introdução da médium:** Rio de Janeiro, 18 de maio de 1954
 - **1ª edição:** Rio de Janeiro: FEB (Federação Espírita Brasileira), 1955 (o exemplar digitalizado traz © 1954; a autobiografia da médium diz "em princípios de 1956")
 - **Gênero:** romance mediúnico / relato doutrinário sobre o suicídio
-- **Texto integral:** [[raw/autores/yvonne-pereira/memorias-de-um-suicida]] (em `raw/`, excluído do build público — obra protegida)
+- **Texto integral:** [[raw/autores/yvonne-pereira/memorias-de-um-suicida]] (obra protegida; o texto não é publicado aqui)
 
 ## Estrutura
 

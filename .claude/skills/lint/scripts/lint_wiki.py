@@ -1977,6 +1977,41 @@ def check_mundos_habitados_naming(pages: list[Path]) -> dict:
     return {"severity": "info", "count": len(items), "items": items}
 
 
+# ─── check_referencia_interna ──────────────────────────────────────────────
+
+# Bastidor do projeto que não diz nada ao leitor do site.
+_INTERNO_RE = re.compile(
+    r"\braw/|(?<![\w/.])(?:scripts|tracking|reports)/\w|\bcite\.py\b|\bROADMAP\b|\bqmd\b"
+    r"|(?<![\w/])/(?:ingest|critica|autocritica|dreno|lint|palestra|slides)\b|\bgrep\b"
+)
+# Páginas geradas que descrevem a própria máquina da wiki.
+_INTERNO_ISENTAS = {"estatisticas-da-wiki"}
+
+
+def check_referencia_interna(pages: list[Path]) -> dict:
+    """Texto do leitor não cita diretórios, scripts ou skills do projeto.
+
+    Wikilink `[[raw/…]]` é válido (vira referência no build), assim como
+    comentário HTML (não é publicado) e URL.
+    """
+    items: list[dict] = []
+    for page in pages:
+        if page.stem in _INTERNO_ISENTAS:
+            continue
+        text = page.read_text(encoding="utf-8")
+        vazio = lambda m: "\n" * m.group(0).count("\n")  # preserva nº de linha
+        text = re.sub(r"\A---\n.*?\n---\n", vazio, text, count=1, flags=re.DOTALL)
+        text = re.sub(r"<!--.*?-->", vazio, text, flags=re.DOTALL)
+        text = re.sub(r"\[\[raw/[^\]]*\]\]", "", text)  # rótulo é traduzido no build
+        text = re.sub(r"\[\[[^\]|]*", "", text)
+        text = re.sub(r"https?://\S+|\]\([^)]*\)", "", text)
+        for i, line in enumerate(text.splitlines(), 1):
+            m = _INTERNO_RE.search(line)
+            if m:
+                items.append({"path": str(page), "line": i, "termo": m.group(0)})
+    return {"severity": "error", "count": len(items), "items": items}
+
+
 # ─── check_kardequiano ──────────────────────────────────────────────────────
 # Formas adjetivais proibidas derivadas de "Kardec" (§13 do ROADMAP). Lidas do
 # registro data-driven data/terminologia.json (vocabulário 'derivados-de-kardec'
@@ -2530,6 +2565,7 @@ CHECK_REGISTRY = {
     "canonical_names": check_canonical_names,
     "mundos_habitados_naming": check_mundos_habitados_naming,
     "kardequiano": check_kardequiano,
+    "referencia_interna": check_referencia_interna,
     "skills_consistency": check_skills_consistency,
     "alt_text": check_alt_text,
     "raw_excluded": check_raw_excluded,
@@ -2566,6 +2602,7 @@ SINGLE_FILE_CHECKS = (
     "quote_proportion",
     "mundos_habitados_naming",
     "kardequiano",
+    "referencia_interna",
     "alt_text",
 )
 

@@ -28,7 +28,7 @@ Os dois programas *Pinga-Fogo* da TV Tupi (Canal 4, São Paulo) em que [[wiki/pe
 - **Edição impressa de referência:** *Pinga-Fogo com Chico Xavier*, org. Saulo Gomes (InterVida, 2009)
 - **Fonte original:** [YouTube — Pinga-Fogo I](https://www.youtube.com/watch?v=v5waIS1qedA) · [YouTube — Pinga-Fogo II](https://www.youtube.com/watch?v=GNaG1qijyp0)
 
-**Como citar:** `(Chico Xavier, *Pinga-Fogo I*, H:MM:SS)`, com o tempo do vídeo indicado na transcrição. Para trecho literal, prefira a transcrição do áudio. O livro EDICEL diverge do áudio em vários pontos, todos registrados nas notas de revisão de cada transcrição. O tempo exato de qualquer trecho sai de `uv run python scripts/pinga_fogo.py tempo I "<trecho>"`.
+**Como citar:** `(Chico Xavier, *Pinga-Fogo I*, H:MM:SS)`, com o tempo do vídeo indicado na transcrição. Para trecho literal, prefira a transcrição do áudio. O livro EDICEL diverge do áudio em vários pontos, todos registrados nas notas de revisão de cada transcrição.
 
 ![Pinga-Fogo I](https://www.youtube.com/watch?v=v5waIS1qedA)
 

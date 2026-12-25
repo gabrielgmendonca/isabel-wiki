@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-25] setup | Sem bastidor do projeto no texto do leitor
+
+Pedido do Gabriel: a wiki não cita pastas nem ferramentas internas. Cerca de 40 trechos reescritos e lint `referencia_interna` criado. Na página do princípio inteligente, a nota sobre "a alma dorme na pedra" passou a trazer o texto literal de Léon Denis, com obra e capítulo.
+
 ## [2026-12-25] estudo | Do princípio inteligente ao homem: as duas teorias
 
 Decisão do Gabriel: não é divergência. A página saiu de `divergencias/` e virou [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]], com busca ampliada em Denis, Delanne, Cairbar, Emmanuel, André Luiz, Joanna de Ângelis e Philomeno de Miranda, e com a ressalva de Kardec e do próprio Emmanuel. Entrou a q. 540 do LE, que faltava. "Solução de continuidade" foi para o dicionário de termos (explicação ao passar o mouse). A frase "a alma dorme na pedra", atribuída a Léon Denis, não foi localizada nas obras dele em `raw/`.

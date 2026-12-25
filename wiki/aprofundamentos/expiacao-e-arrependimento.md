@@ -341,7 +341,7 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 - **Emmanuel / Chico Xavier, *O Consolador*** — sistematiza a ação da prece pelos desencarnados sofredores e a economia espiritual da reparação (alinhado a LE q. 997). Útil para fechar o tema da caridade pelos que sofrem no além.
 - **André Luiz / Chico Xavier** (*Nosso Lar*, *Os Mensageiros*, *Ação e Reação*) — testemunhos mediúnicos da justiça restaurativa descrita em C&I, 1ª parte, cap. V, item 6: o Espírito reencontra aqueles a quem ofendeu, em "meios análogos" ao dano cometido. *Ação e Reação* é particularmente pertinente para ilustrar q. 991 (reencarnação como reparação) com casos concretos.
 - **Léon Denis, *O Problema do Ser, do Destino e da Dor*** — desenvolve a "pedagogia da dor" em chave filosófica, complementando a metáfora médica de C&I (item 30). Bom para a abertura da palestra ao tratar do sofrimento como remédio.
-- **Divaldo Franco** (palestras) — aplicação pastoral e cotidiana. Em *A Conquista da Saúde Psicológica*, palestra transcrita em `raw/palestras/`, articula reparação, perdão e libertação de obsessões; a aproximação com as q. 995–997 é da wiki.
+- **Divaldo Franco** (palestras) — aplicação pastoral e cotidiana. Em *A Conquista da Saúde Psicológica*, palestra, articula reparação, perdão e libertação de obsessões; a aproximação com as q. 995–997 é da wiki.
 
 > [!note] Critério de uso
 > Sempre abrir pelo Pentateuco (LE/C&I/ESE/Gênese) e só então trazer o complementar como ilustração ou aprofundamento. Se citar André Luiz ou Emmanuel, indicar explicitamente "Emmanuel/Chico Xavier" e a obra — conforme §3 do CLAUDE.md.

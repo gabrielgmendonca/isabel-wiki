@@ -21,7 +21,7 @@ status: ativo
 - **Data:** 2002 (1ª ed., ©2002 Centro Espírita Caminho da Redenção); ed. consultada — 7ª ed., 2013, 188 p., ISBN 978-85-61879-93-8
 - **Estrutura:** prefácio "Triunfo Pessoal" + 11 capítulos com 3 subseções cada
 - **Nível:** 3 — Complementar aprovado
-- **Posição na série:** **vol. 12 da Série Psicológica** de Joanna de Ângelis, sucessor de [[wiki/obras/o-despertar-do-espirito]] (vol. 10, 2000) e [[wiki/obras/jesus-e-o-evangelho-a-luz-da-psicologia-profunda]] (Especial vol. 11, 2000). O CIP do livro registra explicitamente "Série Psicológica, volume 12" — apesar do filename em `raw/` usar `dpf-ja-13`, a numeração canônica é a do CIP.
+- **Posição na série:** **vol. 12 da Série Psicológica** de Joanna de Ângelis, sucessor de [[wiki/obras/o-despertar-do-espirito]] (vol. 10, 2000) e [[wiki/obras/jesus-e-o-evangelho-a-luz-da-psicologia-profunda]] (Especial vol. 11, 2000). O CIP do livro registra explicitamente "Série Psicológica, volume 12".
 - **Texto integral:** [[raw/mediuns/divaldo-franco/joanna-de-angelis/dpf-ja-13-triunfo-pessoal/dpf-ja-13-triunfo-pessoal]]
 
 ## Tese central

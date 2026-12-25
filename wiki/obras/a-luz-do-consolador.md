@@ -26,7 +26,7 @@ Diferente dos romances psicografados da autora (*Memórias de um Suicida*, *Nas 
 - **Origem do material:** crônicas em *Reformador* (FEB), anos 1960–80; dados biográficos extraídos das edições de *Reformador* de janeiro e fevereiro de 1982
 - **1ª edição:** Rio de Janeiro: FEB, 1997 (apresentação da Editora datada de 14 de julho de 1997)
 - **Gênero:** autobiografia mediúnica + coletânea de crônicas doutrinárias
-- **Texto integral:** [[raw/autores/yvonne-pereira/a-luz-do-consolador]] (em `raw/`, excluído do build público — obra protegida)
+- **Texto integral:** [[raw/autores/yvonne-pereira/a-luz-do-consolador]] (obra protegida; o texto não é publicado aqui)
 
 ## Estrutura
 
@@ -83,7 +83,7 @@ Nenhuma divergência doutrinária identificada. A obra subordina explicitamente 
 
 ## Fontes
 
-- PEREIRA, Yvonne do Amaral ([[wiki/personalidades/yvonne-pereira|Frederico Francisco]]). *À Luz do Consolador*. Rio de Janeiro: FEB, 1997. Edição: [[raw/autores/yvonne-pereira/a-luz-do-consolador]] (texto integral em `raw/`, excluído do build público — obra protegida).
+- PEREIRA, Yvonne do Amaral ([[wiki/personalidades/yvonne-pereira|Frederico Francisco]]). *À Luz do Consolador*. Rio de Janeiro: FEB, 1997. Edição: [[raw/autores/yvonne-pereira/a-luz-do-consolador]] (obra protegida; o texto não é publicado aqui).
 - Aquisição: catálogo "[[wiki/personalidades/yvonne-pereira|Yvonne do Amaral Pereira]]" na FEB Editora. Disponível em: <https://www.febeditora.com.br/listaprodutos.asp?order=0&fil=293892&avancada=true&tfil=Yvonne+do+Amaral+Pereira>.
 - Dados biográficos: *Reformador* (FEB), edições de janeiro e fevereiro de 1982 (autobiografia redigida pela autora em 1973, revista em 1981).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução; cap. V, itens 4–5; cap. VI; caps. XXVII–XXVIII.

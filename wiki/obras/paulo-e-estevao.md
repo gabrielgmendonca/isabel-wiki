@@ -28,8 +28,7 @@ status: ativo
 
 Prefácio "Breve notícia", assinado por Emmanuel em Pedro Leopoldo, 08/07/1941, e **duas partes de dez capítulos cada**, numeradas de 1 a 10 dentro de cada parte. A narrativa é **cronológica e contínua** — não há arcos paralelos alternados. A **primeira parte** (Corinto, ano 34 → estrada de Damasco) conduz duas trajetórias que convergem em Jerusalém: a de Jeziel, filho do judeu Jochedeb, que se tornará o mártir Estêvão, e a de Saulo de Tarso, doutor da Lei em ascensão no Sinédrio. A **segunda parte** (Damasco → martírio em Roma, c. 67) narra a vida do convertido, do exílio no deserto à decapitação na Via Ápia.
 
-> [!note] Como o texto integral está organizado em `raw/`
-> O arquivo [[raw/mediuns/chico-xavier/emmanuel/paulo-e-estevao]] **intercala** os capítulos das duas partes: cada marcador `## N` aparece duas vezes, na ordem 1ª parte / 2ª parte, 1ª parte / 2ª parte… Os capítulos em posição ímpar formam a primeira parte; os em posição par, a segunda. Lido na ordem em que está no arquivo, o texto sugere uma alternância entre dois arcos que a obra não tem.
+<!-- Nota de manutenção: O arquivo [[raw/mediuns/chico-xavier/emmanuel/paulo-e-estevao]] **intercala** os capítulos das duas partes: cada marcador `## N` aparece duas vezes, na ordem 1ª parte / 2ª parte, 1ª parte / 2ª parte… Os capítulos em posição ímpar formam a primeira parte; os em posição par, a segunda. Lido na ordem em que está no arquivo, o texto sugere uma alternância entre dois arcos que a obra não tem. -->
 
 ### Primeira parte — de Corinto à estrada de Damasco (34-c. 37)
 

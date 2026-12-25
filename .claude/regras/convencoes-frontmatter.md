@@ -23,6 +23,8 @@ revisao_humana: YYYY-MM-DD  # opcional — só uma pessoa preenche, depois de le
 
 **Links**: estilo Obsidian, sem `.md` — `[[wiki/conceitos/reencarnacao]]`. Referência a `raw/` também é wikilink (`[[raw/kardec/pentateuco/genese]]`), nunca caminho em backticks. Slugs: minúsculas, sem acento, hífen.
 
+**Texto para o leitor**: nada de bastidor do projeto na prosa (diretórios como `raw/`, scripts, skills, ROADMAP, "na busca feita…"). Dizer a obra e o capítulo; limite da pesquisa vai para `log.md`. Lint `referencia_interna` (error).
+
 **Estrutura por tipo** — é **guia, não norma**: seção ausente, extra ou com outro nome não é defeito e não vira achado da `/critica` (decisão de 2026-12-25). Só `## Fontes` é obrigatória.
 - **obras/**: Cabeçalho · Dados bibliográficos (`**Texto integral:** [[raw/<caminho>]]` se existir em raw; `**Fonte original:** [YouTube](url)` + embed `![](url)` se houver mídia) · Estrutura · Resumo por parte · Temas centrais · Conceitos tratados · Personalidades citadas · Divergências · Fontes (`Edição: [[raw/<caminho>]].` ou `Disponível em: <url>`).
 - **conceitos/**: Definição curta · Ensino de Kardec · Desdobramentos · Aplicação prática · Divergências · Páginas relacionadas · Fontes.

@@ -28,7 +28,7 @@ status: rascunho
 - **ISBN-10:** 8573289198
 - **Páginas:** 160 (brochura, 15,5 × 23 cm)
 - **Gênero:** coletânea de contos didático-doutrinários (4 contos)
-- **Texto integral:** não disponível em `raw/` — publicação comercial ativa (adquirir via FEB Editora)
+- **Texto integral:** à venda pela FEB Editora
 - **Fonte original:** [Catálogo FEB Editora](https://www.febeditora.com.br/contos-amigos)
 
 ## Estrutura

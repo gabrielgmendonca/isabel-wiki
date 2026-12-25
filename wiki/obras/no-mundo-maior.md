@@ -28,7 +28,7 @@ Quinto volume da série, situado entre [[wiki/obras/obreiros-da-vida-eterna]] (1
 
 ## Estrutura
 
-Vinte capítulos numerados, mais dois capítulos de abertura sem número ("Apelo cristão" e "Na jornada evolutiva" — este último com transcrição parcialmente corrompida em `raw/`). A numeração salta do 14 para o 16 (cap. 15 ausente).
+Vinte capítulos numerados, mais dois capítulos de abertura sem número ("Apelo cristão" e "Na jornada evolutiva"). A numeração salta do 14 para o 16 (cap. 15 ausente).
 
 | Bloco | Caps. | Arco narrativo |
 |-------|-------|----------------|
