@@ -7,9 +7,9 @@ atualizado_em: 2026-06-05
 status: ativo
 ---
 
-# Pentateuco — texto integral
+# Kardec na íntegra
 
-Cópia derivada das cinco obras da Codificação, com âncora por questão/item para link interno. Fonte: `raw/kardec/pentateuco/` (intocada).
+Os cinco livros que fundam a Doutrina Espírita, em texto integral. Em conjunto, são chamados de Pentateuco ou de Codificação. A ordem abaixo é a de publicação e também a sugerida para leitura.
 
 - [[wiki/pentateuco/livro-dos-espiritos/index|O Livro dos Espíritos]]
 - [[wiki/pentateuco/livro-dos-mediuns/index|O Livro dos Médiuns]]

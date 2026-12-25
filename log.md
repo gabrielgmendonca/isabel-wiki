@@ -4,6 +4,12 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-24] refactor | Experiência de quem visita a wiki pela primeira vez
+
+- **Textos de entrada**: home, índices de seção e [[wiki/trilhas/primeiros-passos]] reescritos para o leitor; cada passo da trilha traz a ideia principal com citação conferida no `cite.py`. Criado [[wiki/biblia/index]]; [[wiki/sinteses/glossario]] passou de 17 para 34 termos.
+- **Site**: menu fixo, navegação anterior/continuar em trilhas e livros integrais, listas de A a Z, assuntos no fim da página, página de erro com caminhos de volta.
+- **Build**: `scripts/prepare_reader.py` troca slugs por títulos, usa `atualizado_em` como data e resolve os links para `raw/`, que levavam a uma página inexistente. O markdown-fonte continua com as convenções de sempre.
+
 ## [2026-12-23] critica | Auditoria de afirmações falsas, 2ª rodada — sobras de aspas, paráfrases e links da *Revista*
 
 Continuação da auditoria de 22/dez, por código e leitura, sem agentes. As 18.785 aspas com 14 caracteres ou mais foram recomparadas com `raw/`; as 672 sem correspondência, as 78 curtas e as 306 paráfrases que a 1ª rodada deixara sem ler foram lidas.

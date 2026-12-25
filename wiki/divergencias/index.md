@@ -3,17 +3,15 @@ title: "Divergências"
 tipo: sintese
 fontes: [meta]
 tags: [meta, indice]
-atualizado_em: 2026-05-04
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
 # Divergências
 
-Pontos em que fontes de nível 2/3/4 (complementares de Kardec, apóstolos, autores consagrados) tensionam o Pentateuco — ou em que o Pentateuco tensiona a leitura literal dos Evangelhos.
+Pontos em que outros autores, ou a leitura literal de um texto bíblico, se afastam do que Kardec ensina.
 
-Cada página registra: posição de Kardec (com citação), posição da fonte divergente (com citação), análise (divergência real / mudança de ênfase / aprofundamento / erro de interpretação) e status (`aberta` ou `concluída`). Quando Kardec já fixou interpretação, ela prevalece — a divergência é registrada, nunca apagada.
-
-Critério editorial em `regra-divergencia.md` (carregada como rule). Quadro completo em [[wiki/sinteses/hierarquia-de-autoridade]].
+Cada página cita as duas posições e analisa a diferença: contradição real, mudança de ênfase ou erro de leitura. Quando Kardec já fixou a interpretação, ela prevalece; a divergência fica registrada, nunca apagada. O critério está na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de fontes]].
 
 ## Fontes
 

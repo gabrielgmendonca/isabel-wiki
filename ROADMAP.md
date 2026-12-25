@@ -51,8 +51,9 @@ Frente contínua, sem itens fixos: entra o que o `/lint` ou a `/critica` apontar
 - [~] **Glossário navegável** — `wiki/sinteses/glossario.md` ainda curto; meta ≥100 termos, uma linha cada.
 - [~] **Tags `tema/*`** — taxonomia e lint prontos (`check_tag_taxonomy`, `check_tag_coverage`). Falta: auditar os 12 valores canônicos (sobreposição, granularidade — ex.: `mediunidade` × `obsessao`) e revisar os falsos positivos da marcação em massa (commit `5629049`).
 - [~] **Acessibilidade para leitores de tela** — landmarks `<nav>/<main>/<aside>` no SSR já entregues (`quartz-overrides/components/renderPage.tsx`). Falta: (a) validar com VoiceOver/NVDA reais; (b) alt text nos embeds do YouTube + `check_alt_text`; (c) callouts sem `role`; (d) `aria-live` nos botões `A+`/`A−`. Um skip-link via JS foi tentado e descartado em mai/2026 — com o `<main>` real no SSR, pode ser revisitado.
-- [ ] **Título da aba/OG/busca/breadcrumb/backlinks ainda vem do slug** — o leitor vê "reencarnacao" em vez de "Reencarnação" nos resultados da busca e nos backlinks, em qualquer tela (reobservado em 2026-12-24, na revisão para celular). O override `ArticleTitle.tsx` corrigiu só o `<h1>` visível. Fix completo: transformer que preencha `title:` a partir do H1 na origem. À parte: wikilinks sem rótulo no corpo (`[[penas-eternas-em-apocalipse]]`) também exibem o slug, e o transformer sozinho pode não os cobrir — conferir.
-- [ ] **Notas de rodapé do Pentateuco publicado** — os marcadores `[[1]](#_ftnref1)` herdados do raw renderizam como wikilink quebrado em `wiki/pentateuco/**`. Limpar só na apresentação, sem alterar o texto doutrinário.
+- [ ] **Asteriscos soltos nas notas do LE publicado** — a nota dos editores na q. 3 sai com `**` à vista, herdado do raw. Limpar só na apresentação (`scripts/prepare_reader.py`).
+- [ ] **Assuntos (tags) ainda em forma de slug** — agora ficam no fim da página, mas o leitor vê `autor/leon-denis`. Falta um rótulo legível por tag.
+- [ ] **Divergência do gerador do Pentateuco** — `publish_pentateuco.py` já não reproduz os caps. XXV e XXVI da 2ª parte do LM publicados (perde âncoras de item). Investigar antes de regenerar os capítulos.
 
 ---
 
@@ -368,6 +369,8 @@ Revisar a cada trimestre.
 - Título visível a partir do H1, sem `<h1>` duplicado (`ArticleTitle.tsx`, 2026-06-17).
 - Trilhas da home preenchidas (2026-06-17).
 - Home revisada: compromissos, acervo, destaques, leitura de citações (2026-10).
+- Primeira visita (2026-12-24): home e índices reescritos para quem lê; menu fixo (`SiteNav.tsx`), também no celular; anterior/continuar em trilhas e livros integrais (`SequenceNav.tsx`); seções de A a Z com resumo (`PageList.tsx`); tags no fim da página; glossário com 34 termos.
+- Etapa final do build `scripts/prepare_reader.py`: título em vez de slug na aba, busca, listas e links; data real de revisão; links para `raw/` viram página pública, vídeo ou texto; notas de rodapé do Pentateuco.
 
 **§3 — Síntese e estudo**
 - 10 Leis Morais como página completa (2026-04-30); `sexualidade-em-andre-luiz.md` com *Sexo e Destino* (2026-05-04).

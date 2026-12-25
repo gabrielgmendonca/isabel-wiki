@@ -285,16 +285,21 @@ def _obra_index(sigla: str, obra_nome: str, obra_slug: str, chapters: list[Chapt
             "",
         ]
     )
-    links = [
-        f"- [[{WIKI_PREFIX}/{obra_slug}/{c.filename()[:-3]}|Cap. {c.roman} — {c.title}]]"
-        for c in chapters
-    ]
+    links = []
+    part = None
+    for c in chapters:
+        name = c.filename()[:-3]
+        m = re.match(r"parte-(\d+)-", name)
+        if m and m.group(1) != part:  # sem isto, "Cap. I" aparece uma vez por parte
+            part = m.group(1)
+            links += [*([""] if links else []), f"### {part}ª parte", ""]
+        links.append(f"- [[{WIKI_PREFIX}/{obra_slug}/{name}|Cap. {c.roman} — {c.title}]]")
     body = [
         f"# {obra_nome}",
         "",
-        f"Texto integral de **{obra_nome}** ({sigla}) com âncora por questão/item, "
-        "para citação e link interno. Análise e leitura kardecista da obra em "
-        f"[[wiki/obras/{obra_slug}]].",
+        f"Texto integral. Para saber do que a obra trata e como se organiza, veja a "
+        f"[[wiki/obras/{obra_slug}|apresentação]]. Nas referências desta wiki, a sigla é "
+        f"**{'Gênese' if sigla == 'Genese' else sigla}**.",
         "",
         "## Capítulos",
         "",
@@ -321,10 +326,11 @@ def _top_index() -> str:
     )
     links = [f"- [[{WIKI_PREFIX}/{slug}/index|{nome}]]" for slug, _, nome, _ in OBRAS]
     body = [
-        "# Pentateuco — texto integral",
+        "# Kardec na íntegra",
         "",
-        "Cópia derivada das cinco obras da Codificação, com âncora por questão/item "
-        "para link interno. Fonte: `raw/kardec/pentateuco/` (intocada).",
+        "Os cinco livros que fundam a Doutrina Espírita, em texto integral. Em conjunto, "
+        "são chamados de Pentateuco ou de Codificação. A ordem abaixo é a de publicação e "
+        "também a sugerida para leitura.",
         "",
         *links,
         "",

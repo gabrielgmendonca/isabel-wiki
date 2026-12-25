@@ -1,19 +1,17 @@
 ---
-title: "Obras"
+title: "Livros e palestras"
 tipo: sintese
 fontes: [meta]
 tags: [meta, indice]
-atualizado_em: 2026-05-04
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
-# Obras
+# Livros e palestras
 
-Páginas dedicadas a livros, palestras e fontes primárias citadas pela wiki. Cada página de obra reúne dados bibliográficos, estrutura, resumo por parte, temas centrais, conceitos tratados, divergências e fontes — incluindo, quando disponível, link para a edição em `raw/`.
+Uma página por livro ou palestra: do que trata, como se organiza, os temas centrais e em que ponto difere de Kardec, quando difere. São apresentações, não o texto dos livros.
 
-A coleção cobre o Pentateuco de Kardec, complementares (RE, OPE, OQE, Viagem Espírita), Evangelhos canônicos, escritos apostólicos e obras de nível 3 (Léon Denis, Chico Xavier, Divaldo, etc.). Página de obra protegida por direitos autorais traz callout explícito — ver `convencoes-direitos.md`.
-
-Para navegação por nível doutrinário, ver [[wiki/sinteses/catalogo]].
+Para ler o texto completo, vá a [[wiki/pentateuco/index|Kardec na íntegra]] ou ao [[wiki/biblia/index|Novo Testamento]]. Para saber por onde começar, veja a [[wiki/trilhas/leitura-livre|ordem de leitura sugerida]].
 
 ## Fontes
 

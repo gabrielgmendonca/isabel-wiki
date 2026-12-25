@@ -10,14 +10,19 @@ status: ativo
 
 # O Livro dos Médiuns
 
-Texto integral de **O Livro dos Médiuns** (LM) com âncora por questão/item, para citação e link interno. Análise e leitura kardecista da obra em [[wiki/obras/livro-dos-mediuns]].
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/livro-dos-mediuns|apresentação]]. Nas referências desta wiki, a sigla é **LM**.
 
 ## Capítulos
+
+### 1ª parte
 
 - [[wiki/pentateuco/livro-dos-mediuns/parte-1-cap-i|Cap. I — Há Espíritos?]]
 - [[wiki/pentateuco/livro-dos-mediuns/parte-1-cap-ii|Cap. II — Do maravilhoso e do sobrenatural]]
 - [[wiki/pentateuco/livro-dos-mediuns/parte-1-cap-iii|Cap. III — Do método]]
 - [[wiki/pentateuco/livro-dos-mediuns/parte-1-cap-iv|Cap. IV — Dos sistemas]]
+
+### 2ª parte
+
 - [[wiki/pentateuco/livro-dos-mediuns/parte-2-cap-i|Cap. I — Da ação dos Espíritos sobre a matéria]]
 - [[wiki/pentateuco/livro-dos-mediuns/parte-2-cap-ii|Cap. II — Das manifestações físicas. Das mesas girantes.]]
 - [[wiki/pentateuco/livro-dos-mediuns/parte-2-cap-iii|Cap. III — Das manifestações inteligentes]]

@@ -10,7 +10,7 @@ status: ativo
 
 # A Gênese
 
-Texto integral de **A Gênese** (Genese) com âncora por questão/item, para citação e link interno. Análise e leitura kardecista da obra em [[wiki/obras/genese]].
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/genese|apresentação]]. Nas referências desta wiki, a sigla é **Gênese**.
 
 ## Capítulos
 

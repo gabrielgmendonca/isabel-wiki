@@ -3,17 +3,15 @@ title: "Personalidades"
 tipo: sintese
 fontes: [meta]
 tags: [meta, indice]
-atualizado_em: 2026-05-04
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
 # Personalidades
 
-Espíritos comunicantes citados na codificação, médiuns, codificadores, autores nível 2/3, apóstolos, santos e personagens evangélicos relevantes para o estudo doutrinário.
+Quem é quem: autores, médiuns, Espíritos que se comunicaram, apóstolos e personagens do Evangelho. Cada página diz quem foi, que papel teve e onde aparece nas obras.
 
-Cada página registra: identificação, papel, obras associadas, citações relevantes, páginas relacionadas e fontes. Personalidades-âncora (citadas em 5+ páginas) recebem cobertura ampliada com biografia, método, e cruzamentos doutrinários. Aliases canônicos seguem `convencoes-aliases.md`.
-
-Para navegação por linhagem (apóstolos, codificação, médiuns, espíritos comunicantes), ver [[wiki/sinteses/catalogo]].
+Comece por [[wiki/personalidades/allan-kardec|Allan Kardec]], [[wiki/personalidades/jesus|Jesus]] ou [[wiki/personalidades/chico-xavier|Chico Xavier]].
 
 ## Fontes
 

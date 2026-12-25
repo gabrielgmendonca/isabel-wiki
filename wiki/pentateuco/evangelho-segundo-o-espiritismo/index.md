@@ -10,7 +10,7 @@ status: ativo
 
 # O Evangelho segundo o Espiritismo
 
-Texto integral de **O Evangelho segundo o Espiritismo** (ESE) com âncora por questão/item, para citação e link interno. Análise e leitura kardecista da obra em [[wiki/obras/evangelho-segundo-o-espiritismo]].
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/evangelho-segundo-o-espiritismo|apresentação]]. Nas referências desta wiki, a sigla é **ESE**.
 
 ## Capítulos
 

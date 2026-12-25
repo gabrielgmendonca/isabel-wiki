@@ -2,15 +2,13 @@
 tipo: sintese
 fontes: [ESE]
 tags: [trilha, palestras, oratoria, parabolas, obra/ese, autor/kardec]
-atualizado_em: 2026-05-05
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
 # Preparação de palestras
 
-## Pergunta motivadora
-
-Um expositor precisa preparar uma palestra em casa espírita. Que recursos da wiki ajudam na escolha do tema, na estrutura do discurso e no levantamento de citações? Esta trilha organiza os pontos de partida.
+Para quem vai falar em uma casa espírita: por onde escolher o tema, montar a palestra e levantar as citações.
 
 ---
 
@@ -55,18 +53,6 @@ Palestras transcritas de oradores consagrados, úteis como modelo de estrutura e
 - [[wiki/obras/jesus-ensina-em-cafarnaum-carlos-mendonca]]
 
 ---
-
-## Geração de slides
-
-A wiki tem uma ferramenta interna (`/slides <página>`) que gera apresentação Marp no padrão socrático Q&A — capa, perguntas/respostas com citação, parábola, síntese, fontes. Útil para transformar uma página em deck em minutos.
-
-Ver tema customizado em `slides/themes/isabel.css`.
-
----
-
-## Páginas referenciadas
-
-Todas as páginas linkadas acima.
 
 ## Fontes
 

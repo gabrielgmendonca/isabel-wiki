@@ -2,15 +2,13 @@
 tipo: sintese
 fontes: [LE, ESE, LM]
 tags: [trilha, esde, evangelizacao, grupos-de-estudo, obra/le, obra/ese, obra/lm, autor/kardec, lei/adoracao, lei/conservacao, lei/destruicao, lei/igualdade, lei/justica-amor-caridade, lei/liberdade, lei/progresso, lei/reproducao, lei/sociedade, lei/trabalho]
-atualizado_em: 2026-05-05
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
 # Estudos doutrinários — ESDE e evangelização
 
-## Pergunta motivadora
-
-Um trabalhador espírita precisa preparar um módulo do ESDE (Estudo Sistematizado da Doutrina Espírita) ou uma aula de evangelização infantojuvenil. Que páginas da wiki apoiam diretamente esse trabalho? Esta trilha organiza os conceitos por eixo pedagógico.
+Para quem prepara um módulo do ESDE (Estudo Sistematizado da Doutrina Espírita) ou uma aula de evangelização infantojuvenil: as páginas da wiki que apoiam esse trabalho, por eixo de estudo.
 
 ---
 
@@ -83,10 +81,6 @@ Jesus ensinou por parábolas — elas são ferramenta didática de primeira orde
 - [[wiki/sinteses/parabolas-de-jesus]] — 29 parábolas agrupadas por tema, com tabela evangelho × capítulo do ESE.
 
 ---
-
-## Páginas referenciadas
-
-Todas as páginas linkadas acima, organizadas pelos cinco eixos de estudo.
 
 ## Fontes
 

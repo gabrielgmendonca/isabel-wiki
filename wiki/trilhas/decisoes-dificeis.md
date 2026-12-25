@@ -2,15 +2,13 @@
 tipo: sintese
 fontes: [ESE, LE, NT]
 tags: [trilha, decisao, prece, livre-arbitrio, providencia, intuicao, obra/ese, obra/le, autor/kardec, lei/adoracao, lei/liberdade]
-atualizado_em: 2026-05-05
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
 # Decisões de vida difíceis
 
-## Pergunta motivadora
-
-Você está num momento em que precisa decidir algo importante e difícil — qual carreira seguir, se trocar de emprego, se casar com aquela pessoa, se romper uma união, se ter filhos, como cuidar de um pai doente. Quer entender o que a Doutrina Espírita oferece para iluminar esse tipo de escolha. Por onde começar? Esta trilha organiza uma sequência curta de leitura, do mais imediato ao mais sistemático.
+Você está num momento em que precisa decidir algo importante e difícil — qual carreira seguir, se trocar de emprego, se casar com aquela pessoa, se romper uma união, se ter filhos, como cuidar de um pai doente. Quer entender o que a Doutrina Espírita oferece para iluminar esse tipo de escolha. Esta trilha é uma sequência curta de leitura, do mais imediato ao mais sistemático.
 
 ---
 
@@ -50,7 +48,7 @@ Resignação espírita é aceitação ativa do que escapa à vontade própria, c
 
 ### 7. Estudo aprofundado e aplicação a casos típicos
 Leitura final: o método inteiro articulado, com aplicação a seis decisões reais (carreira, emprego, casamento, separação, filhos, cuidado de dependente).
-- [[wiki/aprofundamentos/decisoes-de-vida-e-providencia]] — peça-mãe.
+- [[wiki/aprofundamentos/decisoes-de-vida-e-providencia]] — o método completo.
 
 ---
 
@@ -70,10 +68,6 @@ Concluída a trilha, há aprofundamentos opcionais que ampliam o horizonte:
 - [[wiki/aprofundamentos/sexualidade-em-emmanuel]] — sistematização doutrinária de *Vida e Sexo*.
 
 ---
-
-## Páginas referenciadas
-
-Todas as páginas linkadas acima, em ordem de leitura.
 
 ## Fontes
 

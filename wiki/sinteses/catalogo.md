@@ -2,19 +2,19 @@
 tipo: sintese
 fontes: [meta]
 tags: [catalogo, meta, indice, lei/adoracao, lei/conservacao, lei/destruicao, lei/igualdade, lei/justica-amor-caridade, lei/liberdade, lei/progresso, lei/reproducao, lei/sociedade, lei/trabalho]
-atualizado_em: 2026-04-29
+atualizado_em: 2026-12-24
 status: ativo
 index: false
 ---
 
 # Catálogo completo da wiki
 
-> Página utilitária. Para navegação orientada, ver a [home](../../index.md); para achar um termo específico, use a busca no topo ou o [[wiki/sinteses/glossario]]. Este catálogo serve como panorama textual e referência para checagens de cobertura.
+> Todas as páginas da wiki, por tipo. É uma lista longa: se está começando, prefira os [[wiki/trilhas/primeiros-passos|primeiros passos]]; para achar um termo, use a busca ou o [[wiki/sinteses/glossario|glossário]].
 
-## Mapas de seção
+## Seções
 
-Cada pasta-raiz tem `index.md` com propósito, padrão de uso e ponteiros para o catálogo. Servem de destino dos breadcrumbs do Quartz e como landing page de cada tipo:
-
+- [[wiki/pentateuco/index|Kardec na íntegra]] — os cinco livros da Codificação em texto integral
+- [[wiki/biblia/index|Novo Testamento]] — os 27 livros em texto integral
 - [[wiki/conceitos]] — definições doutrinárias, com sub-cluster [[wiki/conceitos/leis-morais|Leis Morais]]
 - [[wiki/obras]] — livros e fontes primárias
 - [[wiki/sinteses]] — páginas panorâmicas e meta-índices

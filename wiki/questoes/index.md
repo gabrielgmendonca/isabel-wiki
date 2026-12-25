@@ -1,19 +1,17 @@
 ---
-title: "Questões"
+title: "Perguntas"
 tipo: sintese
 fontes: [meta]
 tags: [meta, indice]
-atualizado_em: 2026-05-04
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
-# Questões
+# Perguntas
 
-Q&A direto ancorado em **uma única questão ou item pontual** do Pentateuco — uma questão numerada de LE/LM/OQE com sua resposta dos Espíritos, ou um item específico de C&I/ESE/Gênese.
+Cada página responde a **uma única pergunta**, a partir de uma questão ou item das obras de Kardec: a resposta dos Espíritos, o comentário de Kardec e o que ela quer dizer.
 
-Estrutura: pergunta (literal da obra ou reformulada pelo estudante) · citação literal · comentário de Kardec · análise · conceitos relacionados · fontes. Para tratamento panorâmico de múltiplas questões/itens em torno de um tema, ver [[wiki/aprofundamentos]].
-
-Material adequado para flashcards, revisão pontual e respostas a dúvidas pontuais que ainda não justificam um aprofundamento completo.
+Se você está começando, experimente [[wiki/questoes/o-que-e-deus|O que é Deus?]], [[wiki/questoes/objetivo-da-encarnacao|Objetivo da encarnação dos Espíritos]] ou [[wiki/questoes/esquecimento-do-passado|Esquecimento do passado]]. Para um tema visto por inteiro, vá aos [[wiki/aprofundamentos/index|aprofundamentos]].
 
 ## Fontes
 

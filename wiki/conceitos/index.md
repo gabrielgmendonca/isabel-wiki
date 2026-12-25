@@ -1,19 +1,17 @@
 ---
-title: "Conceitos"
+title: "Temas"
 tipo: sintese
 fontes: [meta]
 tags: [meta, indice]
-atualizado_em: 2026-05-04
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
-# Conceitos
+# Temas
 
-Páginas-base da doutrina espírita: definições, ensino de Kardec, desdobramentos e aplicação prática. Cada conceito termina em `## Páginas relacionadas` e `## Fontes` com citação obrigatória do Pentateuco.
+Os temas da Doutrina Espírita, um por página: o que é, o que Kardec ensina, como outros autores desenvolvem o assunto e o que isso muda na vida prática.
 
-São 177 páginas hoje, organizadas em torno dos eixos doutrinários canônicos (Deus, Espíritos, encarnação, mediunidade, moral, vida futura). Clusters densos têm sub-pasta — ver [[wiki/conceitos/leis-morais]] para as 10 leis morais do LE Parte 3.
-
-Para navegação completa por seção, ver [[wiki/sinteses/catalogo]].
+Boas portas de entrada: [[wiki/conceitos/deus|Deus]], [[wiki/conceitos/espirito|Espírito]], [[wiki/conceitos/reencarnacao|reencarnação]], [[wiki/conceitos/leis-morais/index|leis morais]], [[wiki/conceitos/caridade|caridade]], [[wiki/conceitos/prece|prece]] e [[wiki/conceitos/mediunidade|mediunidade]]. Para uma sequência guiada, siga os [[wiki/trilhas/primeiros-passos|primeiros passos]].
 
 ## Fontes
 

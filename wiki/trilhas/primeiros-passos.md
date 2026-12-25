@@ -2,83 +2,86 @@
 tipo: sintese
 fontes: [LE, ESE, OQE]
 tags: [trilha, introducao, iniciante, obra/le, obra/ese, obra/oqe, autor/kardec, lei/justica-amor-caridade]
-atualizado_em: 2026-05-05
+atualizado_em: 2026-12-24
 status: ativo
 ---
 
 # Primeiros passos no Espiritismo
 
-## Pergunta motivadora
-
-Alguém nunca estudou Espiritismo e quer entender do que se trata. Por onde começar? Que conceitos precisa assimilar antes de abrir o *Livro dos Espíritos*? Esta trilha oferece uma sequência curta e comentada para fundar a visão geral.
-
----
+Para quem nunca estudou o Espiritismo e quer saber do que se trata. São oito passos, nesta ordem, cada um com a ideia principal e uma ou mais páginas para ler.
 
 ## Como usar esta trilha
 
-Cada passo abaixo aponta para uma ou duas páginas da wiki. Leia na ordem. Em cada página, consulte o bloco "Ensino de Kardec" primeiro; depois, se quiser aprofundar, as seções seguintes. Ao final, você terá o arcabouço mínimo para ler o *Livro dos Espíritos* com proveito.
+Se tiver só cinco minutos, leia esta página: o resumo de cada passo já dá a visão geral. Se tiver mais tempo, abra as páginas indicadas. No fim de cada uma, o botão **Continuar** leva à seguinte. Nelas, a definição e o ensino de Kardec vêm no começo; o resto pode ficar para depois.
 
----
+As referências entre parênteses mostram de onde vem cada ensino: `(LE, q. 1)` é a questão 1 de *O Livro dos Espíritos*.
 
 ## Sequência recomendada
 
-### 1. O que é Espiritismo
-Antes de qualquer conceito, entender o que a Doutrina se propõe a ser — ciência de observação e doutrina filosófica de consequências morais (OQE, Preâmbulo), não seita nem culto.
-- [[wiki/obras/o-que-e-o-espiritismo]] — livro-introdução de Kardec em formato de diálogos (1859).
+### 1. O que é o Espiritismo
 
-### 2. Deus e os atributos divinos
-A causa primária de tudo. Sem compreender o conceito espírita de Deus, o resto perde o chão.
-- [[wiki/conceitos/deus]]
-- [[wiki/questoes/o-que-e-deus]] — primeira pergunta do LE.
+Allan Kardec, educador francês, reuniu e organizou no século XIX os ensinos dos Espíritos. Ele define o Espiritismo como "uma ciência de observação e uma doutrina filosófica", com consequências morais (OQE, Preâmbulo).
+
+- [[wiki/obras/o-que-e-o-espiritismo]]: o livro que Kardec escreveu para principiantes, em forma de diálogos
+
+### 2. Deus
+
+A primeira pergunta de *O Livro dos Espíritos*, e a base de tudo o que vem depois: "Deus é a inteligência suprema, causa primária de todas as coisas" (LE, q. 1).
+
+- [[wiki/questoes/o-que-e-deus]]: a pergunta e a resposta, em detalhe
+- [[wiki/conceitos/deus]]: as provas da existência e os atributos de Deus
 
 ### 3. Espírito, alma e perispírito
-A tríade antropológica da Doutrina.
+
+Alma e Espírito são o mesmo ser: a alma é "um Espírito encarnado" (LE, q. 134). O perispírito é o envoltório semimaterial que o reveste (LE, q. 93).
+
 - [[wiki/conceitos/espirito]]
 - [[wiki/conceitos/alma]]
 - [[wiki/conceitos/perispirito]]
 
-### 4. Reencarnação e pluralidade das existências
-A explicação para a desigualdade aparente e o mecanismo do progresso.
-- [[wiki/conceitos/reencarnacao]]
-- [[wiki/conceitos/pluralidade-das-existencias]]
+### 4. Reencarnação
 
-### 5. Lei de causa e efeito
-Toda ação produz consequência proporcional, no plano físico e moral. Base da justiça divina.
+O Espírito volta ao corpo muitas vezes para se aperfeiçoar. O que não pôde fazer ou concluir numa existência, pode realizar em outra (LE, q. 166 e q. 171, comentário).
+
+- [[wiki/conceitos/reencarnacao]]
+- [[wiki/questoes/esquecimento-do-passado]]: por que não nos lembramos das outras vidas
+
+### 5. Causa e efeito
+
+Deus não pune ato por ato: "tem suas leis a regerem todas as vossas ações", e colhemos as consequências do que fazemos (LE, q. 964). Nem toda dor vem de outra vida: muitas têm causa na vida presente (ESE, cap. V, item 4).
+
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]]
 
 ### 6. As leis morais
-O núcleo prático: o que Deus espera do homem.
-- [[wiki/conceitos/leis-morais]] — panorama das 10 leis.
-- [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] — a lei que resume todas.
 
-### 7. Jesus, modelo moral
-A Doutrina reconhece em Jesus o tipo mais perfeito oferecido ao homem. Seus ensinos morais são a fundação sobre a qual Kardec construiu o ESE.
-- [[wiki/personalidades/jesus]]
+A lei de Deus está escrita na consciência (LE, q. 621). Kardec a estuda em dez partes; a última, de justiça, amor e caridade, "resume todas as outras" (LE, q. 648).
+
+- [[wiki/conceitos/leis-morais]]: visão geral das dez leis
+- [[wiki/conceitos/caridade]]: "benevolência para com todos, indulgência para as imperfeições dos outros, perdão das ofensas" (LE, q. 886)
+
+### 7. Jesus, guia e modelo
+
+À pergunta sobre o tipo mais perfeito que Deus ofereceu ao homem como guia e modelo, os Espíritos responderam com uma palavra: "Jesus" (LE, q. 625).
+
 - [[wiki/questoes/jesus-tipo-mais-perfeito]]
+- [[wiki/personalidades/jesus]]
 
-### 8. Prece
-A prática que amarra tudo: comunicação da alma com Deus.
+### 8. A prece
+
+"Orar a Deus é pensar nele; é aproximar-se dele; é pôr-se em comunicação com ele" (LE, q. 659). É a prática que qualquer pessoa pode começar hoje.
+
 - [[wiki/conceitos/prece]]
-
----
+- [[wiki/questoes/o-que-devemos-pedir-na-prece]]
 
 ## Próximos passos
 
-Terminada a trilha, o leitor está pronto para:
-
-- Ler integralmente *O Livro dos Espíritos* — ver [[wiki/obras/livro-dos-espiritos]].
-- Seguir para a trilha [[wiki/trilhas/leitura-livre]] com a ordem recomendada do Pentateuco.
-- Consultar o [[wiki/sinteses/glossario]] para revisar termos.
-- Se for participar de grupo de estudo, ver [[wiki/trilhas/esde]].
-
----
-
-## Páginas referenciadas
-
-Todas as páginas linkadas acima, em ordem de leitura.
+- **Ler o livro fundador:** [[wiki/pentateuco/livro-dos-espiritos/index|O Livro dos Espíritos na íntegra]], ou antes a [[wiki/obras/livro-dos-espiritos|apresentação da obra]].
+- **Saber em que ordem ler os outros:** [[wiki/trilhas/leitura-livre]].
+- **Tirar dúvidas avulsas:** [[wiki/questoes/index|perguntas e respostas]] e [[wiki/sinteses/glossario]].
+- **Estudar em grupo:** [[wiki/trilhas/esde]].
 
 ## Fontes
 
-- Kardec, Allan. *O Que é o Espiritismo*. 1859.
-- Kardec, Allan. *O Livro dos Espíritos*. 2ª edição, 1860.
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. 1864.
+- Kardec, Allan. *O que é o Espiritismo*. 1859. Preâmbulo.
+- Kardec, Allan. *O Livro dos Espíritos*. 2ª edição, 1860. Questões 1, 93, 134, 166, 171, 621, 625, 648, 659, 886 e 964.
+- Kardec, Allan. *O Evangelho segundo o Espiritismo*. 1864. Cap. V, item 4.
