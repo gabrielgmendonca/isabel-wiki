@@ -180,6 +180,84 @@ iframe.external-embed.youtube.clip {
   }
 }
 
+// ── Home: cartões de entrada ──────────────────────────────────────────────
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0 1.5rem;
+
+  .card {
+    position: relative;
+    padding: 0.9rem 1.1rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 6px;
+
+    &:hover {
+      border-color: var(--secondary);
+    }
+    p {
+      margin: 0;
+      line-height: 1.45;
+    }
+    p:first-child {
+      margin-bottom: 0.2rem;
+      font-size: 1.08rem;
+    }
+    a.internal {
+      padding: 0;
+      background: none;
+
+      // o cartão inteiro é clicável, não só o título
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+    }
+  }
+  .card-main {
+    grid-column: 1 / -1;
+    border-color: var(--secondary);
+    background: var(--highlight);
+
+    p:first-child {
+      font-size: 1.25rem;
+    }
+  }
+}
+
+// `wiki/` é detalhe do repositório: a migalha "Wiki" não diz nada ao leitor
+.breadcrumb-element:nth-child(2):has(> a[href$="/wiki/"], > a[href="../"]):not(:last-child) {
+  display: none;
+}
+
+// Coluna direita: o sumário tem prioridade; as páginas que citam esta rolam
+.sidebar.right .toc {
+  flex: 0 0 auto;
+  max-height: 45vh;
+
+  // uma barra de rolagem só: a de fora
+  #toc-content > .overflow {
+    max-height: none;
+    overflow: visible;
+
+    &::after {
+      display: none;
+    }
+  }
+}
+.sidebar.right .backlinks {
+  flex: 0 1 auto;
+  min-height: 6rem;
+}
+
+// Assuntos no fim da página: discretos
+.page-footer .tags {
+  justify-content: flex-start;
+  font-size: 0.85rem;
+}
+
 // ── Celular ───────────────────────────────────────────────────────────────
 // Escala de fonte e entrelinha vivem em components/styles/typography.scss; o
 // sumário, em components/styles/mobiletoc.scss.
@@ -187,6 +265,7 @@ iframe.external-embed.youtube.clip {
   .page > #quartz-body {
     // cabeçalho: uma linha, alvos de toque de pelo menos 40px
     & .sidebar.left {
+      flex-wrap: wrap; // o menu (SiteNav) ocupa a segunda linha
       gap: 0.4rem;
       padding-top: 1rem;
 

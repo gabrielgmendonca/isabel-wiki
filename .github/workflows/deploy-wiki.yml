@@ -54,6 +54,7 @@ jobs:
           cp quartz.layout.ts /tmp/quartz/quartz.layout.ts
           cp -r quartz-overrides/components/* /tmp/quartz/quartz/components/
           cp quartz-overrides/styles/custom.scss /tmp/quartz/quartz/styles/custom.scss
+          cp quartz-overrides/i18n/locales/pt-BR.ts /tmp/quartz/quartz/i18n/locales/pt-BR.ts
 
       - name: Link inline citations
         run: |
@@ -68,6 +69,9 @@ jobs:
 
       - name: Inject copyright notices
         run: python3 scripts/inject_copyright.py --apply /tmp/quartz/content/wiki
+
+      - name: Prepare titles, summaries and links for readers (keep last)
+        run: python3 scripts/prepare_reader.py --apply /tmp/quartz/content
 
       - name: Build
         run: cd /tmp/quartz && npx quartz build

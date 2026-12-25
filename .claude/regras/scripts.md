@@ -15,4 +15,5 @@ paths:
   - `.pdf` escaneado (sem camada de texto; o `convert_pdf_to_md.sh` recusa com exit 2) → `./scripts/ocr_pdf_to_md.sh <arquivo.pdf> <idioma> "<H1>" "<cabeçalho>"` (OCR Vision do macOS, paralelo; cabeçalho registra que é OCR sem revisão).
   - `.epub` → `uv run python scripts/convert_epub_to_md.py <arquivo-ou-dir>`; depois `scripts/normalize_raw_layout.py` para o layout de `raw/`.
   - YouTube → `/yt` ou `/yt-bulk`, nunca conversor genérico.
+- **Texto para o leitor**: título, rótulo de wikilink, data e links para `raw/` são ajustados no build por `scripts/prepare_reader.py` (última etapa de `deploy-wiki.yml` e `serve-local.sh`) — não corrigir isso à mão no markdown. As trilhas em sequência dependem do formato `## Sequência recomendada` + `### N. Título` + links em lista.
 - **Lint em automação** (hooks, loops, `/land`): o script `.claude/skills/lint/scripts/lint_wiki.py`, nunca a skill `/lint` (que usa LLM).

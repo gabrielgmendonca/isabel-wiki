@@ -11,9 +11,8 @@
 //      a duplicata. A árvore (`tree`) é compartilhada por referência e o beforeBody
 //      renderiza antes do Content, então o splice se reflete no corpo renderizado.
 //
-// Limite conhecido: corrige o <h1> VISÍVEL. O título da aba/OG/busca/breadcrumb ainda
-// vem de `frontmatter.title` (Head e Breadcrumbs renderizam antes deste componente) —
-// para corrigi-los também seria preciso um transformer que preencha `title:` na origem.
+// No build, scripts/prepare_reader.py já preenche `title:` com o texto do H1 (é o que
+// corrige aba, busca, breadcrumb e listas); aqui o papel principal passa a ser (b).
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { classNames } from "../util/lang"
 
@@ -23,6 +22,12 @@ function textOf(node: any): string {
   if (node.type === "text") return node.value ?? ""
   if (Array.isArray(node.children)) return node.children.map(textOf).join("")
   return ""
+}
+
+// compara só letras e números: o corpo já passou pelas aspas tipográficas, o `title:` não
+function sameText(a: string, b: string): boolean {
+  const norm = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+  return norm(a) === norm(b)
 }
 
 const ArticleTitle: QuartzComponent = ({ fileData, tree, displayClass }: QuartzComponentProps) => {
@@ -48,7 +53,7 @@ const ArticleTitle: QuartzComponent = ({ fileData, tree, displayClass }: QuartzC
   const title = explicit ? fmTitle : h1text || fmTitle
 
   // remove o H1 líder se ele apenas repete o título exibido (evita <h1> duplicado)
-  if (h1idx >= 0 && h1text && title && h1text.toLowerCase() === String(title).toLowerCase()) {
+  if (h1idx >= 0 && h1text && title && sameText(h1text, String(title))) {
     root.children.splice(h1idx, 1)
   }
 

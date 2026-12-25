@@ -10,7 +10,7 @@
 
 set -euo pipefail
 
-QUARTZ_DIR="/tmp/quartz"
+QUARTZ_DIR="${QUARTZ_DIR:-/tmp/quartz}"
 QUARTZ_VERSION="v4.4.0"
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 
@@ -45,6 +45,7 @@ cp "$REPO_ROOT/quartz.config.ts" "$QUARTZ_DIR/quartz.config.ts"
 cp "$REPO_ROOT/quartz.layout.ts" "$QUARTZ_DIR/quartz.layout.ts"
 cp -r "$REPO_ROOT/quartz-overrides/components/"* "$QUARTZ_DIR/quartz/components/"
 cp "$REPO_ROOT/quartz-overrides/styles/custom.scss" "$QUARTZ_DIR/quartz/styles/custom.scss"
+cp "$REPO_ROOT/quartz-overrides/i18n/locales/pt-BR.ts" "$QUARTZ_DIR/quartz/i18n/locales/pt-BR.ts"
 
 echo "==> Aplicando link_citations.py"
 uv run python "$REPO_ROOT/scripts/link_citations.py" --apply "$QUARTZ_DIR/content/wiki"
@@ -58,6 +59,9 @@ uv run python "$REPO_ROOT/scripts/embed_youtube_clips.py" --apply "$QUARTZ_DIR/c
 
 echo "==> Injetando avisos de direitos autorais"
 uv run python "$REPO_ROOT/scripts/inject_copyright.py" --apply "$QUARTZ_DIR/content/wiki"
+
+echo "==> Títulos, resumos e links para o leitor (sempre a última etapa)"
+uv run python "$REPO_ROOT/scripts/prepare_reader.py" --apply "$QUARTZ_DIR/content"
 
 if [[ "$MODE" == "--build" ]]; then
   echo "==> Build (sem serve)"

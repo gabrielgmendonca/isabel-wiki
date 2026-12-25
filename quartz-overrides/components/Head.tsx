@@ -9,13 +9,15 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 // no logo, em blockquotes e em citações cerimoniais — carregamos via
 // <link> aqui em vez de @import url(...) no SCSS porque o bundler do
 // Quartz concatena estilos e quebra a regra "imports must precede all
-// rules". Esta é a única customização desta cópia do Head.tsx do v4.4.0.
+// rules". A outra customização desta cópia do Head.tsx do v4.4.0 é o <title>.
 const EB_GARAMOND_HREF =
   "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;700&display=swap"
 
 export default (() => {
   const Head: QuartzComponent = ({ cfg, fileData, externalResources }: QuartzComponentProps) => {
-    const title = fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title
+    const pageTitle = fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title
+    // aba e link compartilhado dizem de que site é a página
+    const title = fileData.slug === "index" ? cfg.pageTitle : `${pageTitle} · IsAbel`
     const description =
       fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description
     const { css, js } = externalResources
