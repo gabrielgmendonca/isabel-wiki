@@ -15,6 +15,8 @@ A regra é: **nada em `wiki/` é editado antes do usuário aprovar um plano expl
 
 Custo ~30s; evita o ciclo completo de análise descartado quando o raw está ausente desta worktree ou a branch está atrás de `main`.
 
+**Protocolos** (o hook só os injeta em edição; a fase de análise só lê): `Read` de `.claude/regras/busca-qmd.md`, `.claude/regras/verificacao-citacao.md` e `.claude/regras/regra-divergencia.md` antes da primeira query.
+
 **Pre-flight material** (rodar antes de qualquer leitura ou query):
 
 1. **`raw/<caminho>` existe nesta worktree?** `test -e raw/<caminho>` (ou `ls`). Se não existir, PARE — pode estar em outra worktree, em `main` à frente desta branch, ou nunca foi adicionado. Sugerir candidatos com `find raw -iname '*<chave>*'` antes de pedir confirmação ao usuário.

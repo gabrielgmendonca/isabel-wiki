@@ -7,7 +7,7 @@ Sua tarefa é TENTAR REFUTAR um achado da crítica — só confirme se não cons
 
 ## Procedimento
 
-1. Leia `<CRÍTICA>` e pegue o item `deferred[<ÍNDICE>]` (0-based). Leia a linha correspondente da página (`path` do JSON) para ver o contexto.
+1. Leia `.claude/regras/verificacao-citacao.md` (protocolo de citação — não chega sozinho a quem só lê) e `<CRÍTICA>`, e pegue o item `deferred[<ÍNDICE>]` (0-based). Leia a linha correspondente da página (`path` do JSON) para ver o contexto.
 2. Re-rode `uv run python scripts/cite.py <SIGLA> "<ref>"` para CADA locus do Pentateuco envolvido e confira o texto LITERAL. "Não encontrada" pode ser limite do parser — não é prova de fabricação.
 3. Para fonte complementar, re-busque via `mcp__qmd__query` (`collections=["raw"]`, com `intent`).
 4. Aplique a lente indicada em `LENTE`:

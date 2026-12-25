@@ -189,6 +189,20 @@ def _load_rule_body(rules_dir: Path, name: str) -> str | None:
     return body.strip()
 
 
+def find_root(event: dict, tool_name: str, tool_input: dict) -> str:
+    """Primeiro ancestral com `.claude/regras/`; fallback: $CLAUDE_PROJECT_DIR, cwd."""
+    cwd = event.get("cwd") or os.getcwd()
+    starts = []
+    if tool_name in ("Edit", "Write", "MultiEdit") and tool_input.get("file_path"):
+        starts.append(Path(os.path.join(cwd, tool_input["file_path"])).parent)
+    starts.append(Path(cwd))
+    for start in starts:
+        for p in (start, *start.parents):
+            if (p / ".claude" / "regras").is_dir():
+                return str(p)
+    return os.environ.get("CLAUDE_PROJECT_DIR") or cwd
+
+
 def main() -> int:
     try:
         event = json.load(sys.stdin)
@@ -202,7 +216,14 @@ def main() -> int:
 
     tool_name = event.get("tool_name") or ""
     tool_input = event.get("tool_input") or {}
-    cwd = event.get("cwd") or os.getcwd()
+    # Raiz = pasta que contém .claude/regras, subindo a partir do arquivo
+    # editado (ou do cwd). O cwd do evento muda com `cd`, e sem esta busca um
+    # `cd slides` deixava toda edição em ../wiki sem rule — silenciosamente.
+    if tool_input.get("file_path"):
+        ev_cwd = event.get("cwd") or os.getcwd()
+        tool_input = {**tool_input,
+                      "file_path": os.path.normpath(os.path.join(ev_cwd, tool_input["file_path"]))}
+    cwd = find_root(event, tool_name, tool_input)
 
     rel = derive_rel(tool_name, tool_input, cwd)
     bash_cmd = tool_input.get("command") or "" if tool_name == "Bash" else ""

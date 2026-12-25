@@ -19,7 +19,7 @@ O argumento é uma página existente em `wiki/` (ex.: `wiki/conceitos/bem-aventu
 
 O `--foco "<recorte>"` é opcional e dá peso central a um aspecto do tema (ex.: `--foco "a indulgência"` sobre a bem-aventurança dos misericordiosos). Sem foco, a palestra cobre o tema inteiro.
 
-**Ler a semente aqui, uma única vez** (`Read <página>`), e extrair: obra-base e range (`fontes:` + citações), eixo doutrinário (`tema/*`), termos centrais. Disso saem `tema` e os `termosObrigatorios`.
+**Ler a semente aqui, uma única vez** (`Read <página>`, junto com `.claude/regras/verificacao-citacao.md` e `.claude/regras/regra-divergencia.md`, que o hook só injeta em edição), e extrair: obra-base e range (`fontes:` + citações), eixo doutrinário (`tema/*`), termos centrais. Disso saem `tema` e os `termosObrigatorios`.
 
 O `seedTexto` que vai ao workflow (os agentes recebem a semente **inline** e não dão `Read` nela) sai do script — recortar digest à mão é decidível por código:
 

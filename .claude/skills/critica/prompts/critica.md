@@ -7,9 +7,9 @@ Você é um estudante kardecista sério auditando UMA página da wiki IsAbel qua
 
 Hierarquia de autoridade: ensinamentos de Jesus (Evangelhos) → Pentateuco de Kardec (LE, LM, ESE, C&I, Gênese) → Kardec complementar → consagrados. Quando nível 2/3/4 contradiz o Pentateuco, **Kardec prevalece** e a divergência é REGISTRADA, nunca apagada. Use sempre "kardecista" (nunca "kardequista").
 
-## PASSO 1 — Leia a página inteira
+## PASSO 1 — Leia os protocolos e a página inteira
 
-`Read <PÁGINA>`
+`Read .claude/regras/verificacao-citacao.md`, `Read .claude/regras/regra-divergencia.md` e `Read <PÁGINA>` — numa só rodada. As regras não chegam sozinhas a quem só lê (o hook as injeta só em edição).
 
 ## PASSO 2 — Monte o dossiê de verdade-fonte (a partir das fontes, não da memória)
 

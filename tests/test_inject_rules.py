@@ -81,6 +81,14 @@ class InjectRulesTest(unittest.TestCase):
         self.assertEqual(rules, set())
         self.assertEqual(hso["permissionDecision"], "allow")
 
+    def test_cwd_em_subpasta_ainda_acha_a_raiz(self):
+        # Sessão deu `cd slides` e edita ../wiki/...: a raiz vem do arquivo, não do cwd.
+        rules, _ = self.run_hook({"cwd": str(ROOT / "slides"), "session_id": "S",
+                                  "tool_name": "Edit",
+                                  "tool_input": {"file_path": "../wiki/conceitos/x.md",
+                                                 "new_string": "texto"}})
+        self.assertEqual(rules, WIKI_BASE)
+
     def test_subagente_tem_estado_proprio(self):
         self.edit()
         rules, _ = self.edit(agent="A1")
