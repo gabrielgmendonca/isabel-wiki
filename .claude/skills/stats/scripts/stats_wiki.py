@@ -23,6 +23,8 @@ import nltk
 
 # Acessar módulo compartilhado em .claude/skills/_lib/
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
+from kardec_structure import LE_MAX_QUESTAO, load_structures  # noqa: E402
 from _lib.wiki_utils import (  # noqa: E402
     INDEX_PATH,
     LOG_PATH,
@@ -58,16 +60,15 @@ TEMPLATE_SECTION_RE = re.compile(
 
 SPARK = "▁▂▃▄▅▆▇█"
 
-# Denominadores canônicos do Pentateuco, usados para % de cobertura.
-# LM tem 3 caps na 1ª parte (teórica) e 33 na 2ª (prática); contabilizamos a 2ª,
-# que concentra o grosso do ensino sobre médiuns.
-# C&I soma 11 caps da 1ª parte (doutrina) + 7 da 2ª (exemplos) = 18.
+# Denominadores do Pentateuco, lidos da estrutura da obra — não de tabela à mão
+# (o C&I tinha 18 capítulos aqui e 19 no livro, e a cobertura passava de 100%).
+_CAPS = {sigla: st.chapters for sigla, st in load_structures().items()}
 PENTATEUCO_TOTAIS: dict[str, tuple[str, int]] = {
-    "LE": ("questões", 1019),
-    "LM": ("capítulos da 2ª parte", 33),
-    "ESE": ("capítulos", 28),
-    "C&I": ("capítulos", 18),
-    "Gênese": ("capítulos", 18),
+    "LE": ("questões", LE_MAX_QUESTAO),
+    "LM": ("capítulos", len(_CAPS["LM"])),
+    "ESE": ("capítulos", len(_CAPS["ESE"])),
+    "C&I": ("capítulos", len(_CAPS["C&I"])),
+    "Gênese": ("capítulos", len(_CAPS["Genese"])),
 }
 
 LE_CITATION_RE = re.compile(r"\(LE,\s*q\.\s*(\d+)")
@@ -213,7 +214,7 @@ def collect_citations(pages: list[Path]) -> dict[str, set]:
     genese_caps: set[str] = set()
     genese_refs: set[str] = set()
     lm_refs: set[str] = set()
-    lm_caps_p2: set[str] = set()
+    lm_caps: set[str] = set()
     ci_refs: set[str] = set()
     ci_caps: set[str] = set()
     for p in pages:
@@ -234,22 +235,22 @@ def collect_citations(pages: list[Path]) -> dict[str, set]:
         for m in LM_CITATION_RE.finditer(text):
             parte, cap = m.group(1), m.group(2)
             lm_refs.add(f"P{parte or '?'}/{cap}")
-            if parte == "2":
-                lm_caps_p2.add(cap)
+            lm_caps.add(f"{parte}:{cap}")
         for m in CI_CITATION_RE.finditer(text):
             parte, cap = m.group(1), m.group(2)
             key = f"P{parte or '?'}/{cap}"
             ci_refs.add(key)
-            ci_caps.add(key)
+            ci_caps.add(f"{parte}:{cap}")
     return {
         "LE_questions": le_q,
         "ESE_chapters": ese_caps,
         "ESE_refs": ese_refs,
         "Genese_chapters": genese_caps,
         "Genese_refs": genese_refs,
-        "LM_chapters_p2": lm_caps_p2,
+        "LM_chapters": lm_caps & _CAPS["LM"],
         "LM_refs": lm_refs,
-        "CI_chapters": ci_caps,
+        # Sem a parte, "cap. I" é ambíguo (existe nas duas): não conta.
+        "CI_chapters": ci_caps & _CAPS["C&I"],
         "CI_refs": ci_refs,
     }
 
@@ -453,16 +454,11 @@ def render(pages: list[Path]) -> str:
     lines.append("")
     lines.append("| Obra | Unidade | Citadas | Total | Cobertura |")
     lines.append("|------|---------|--------:|------:|----------:|")
-    le_n = len(citations["LE_questions"])
-    lines.append(f"| LE | questões | {le_n} | 1019 | {100 * le_n / 1019:.1f}% |")
-    ese_n = len(citations["ESE_chapters"])
-    lines.append(f"| ESE | capítulos | {ese_n} | 28 | {100 * ese_n / 28:.1f}% |")
-    gen_n = len(citations["Genese_chapters"])
-    lines.append(f"| Gênese | capítulos | {gen_n} | 18 | {100 * gen_n / 18:.1f}% |")
-    lm_n = len(citations["LM_chapters_p2"])
-    lines.append(f"| LM | capítulos da 2ª parte | {lm_n} | 33 | {100 * lm_n / 33:.1f}% |")
-    ci_n = len(citations["CI_chapters"])
-    lines.append(f"| C&I | capítulos | {ci_n} | 18 | {100 * ci_n / 18:.1f}% |")
+    for sigla, chave in (("LE", "LE_questions"), ("ESE", "ESE_chapters"), ("Gênese", "Genese_chapters"),
+                         ("LM", "LM_chapters"), ("C&I", "CI_chapters")):
+        unidade, total = PENTATEUCO_TOTAIS[sigla]
+        n = len(citations[chave])
+        lines.append(f"| {sigla} | {unidade} | {n} | {total} | {100 * n / total:.1f}% |")
     lines.append("")
     lines.append(
         f"Referências `cap./item` únicas: ESE **{len(citations['ESE_refs'])}**, "
@@ -652,7 +648,7 @@ def render(pages: list[Path]) -> str:
     lines.append("- Corpus analisado: `wiki/**/*.md`, `log.md`, `raw/**/*.md`.")
     lines.append("- Dependências: `networkx` (grafo, PageRank), `nltk` (stopwords PT-BR).")
     lines.append("- Filtros: meta-páginas (`tipo: sintese` + tag `meta`) são excluídas de grafo, vocabulário, tamanho, cobertura doutrinária e wikilinks quebrados; seções-template (`## Fontes`, `## Páginas relacionadas`, `## Páginas referenciadas`, `## Conceitos relacionados`) são removidas antes da tokenização.")
-    lines.append("- Cobertura doutrinária: regex sobre citações inline `(LE, q. N)`, `(ESE, cap. X, item Y)`, `(Gênese, cap. X, item Y)`, `(LM, Nª parte, cap. X)`, `(C&I, Nª parte, cap. X)`. Totais canônicos: LE=1019q; ESE=28c; Gênese=18c; LM=33c (2ª parte); C&I=18c (11 + 7).")
+    lines.append("- Cobertura doutrinária: regex sobre citações inline `(LE, q. N)`, `(ESE, cap. X, item Y)`, `(Gênese, cap. X, item Y)`, `(LM, Nª parte, cap. X)`, `(C&I, Nª parte, cap. X)`. Totais lidos da estrutura das obras (`scripts/kardec_structure.py`).")
     lines.append("")
 
     return "\n".join(lines)

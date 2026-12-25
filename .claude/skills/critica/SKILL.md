@@ -50,7 +50,7 @@ SAÍDA: <arquivo-de-saída do plan>
 DRYRUN: <true|false>
 ```
 
-Cada subagente lê a página, monta o dossiê (`cite.py`, qmd, lint, `data/terminologia.json`), critica os 3 eixos, aplica **só** correções seguras na própria página via `critica_apply.py replace-text` e grava `{path, tipo, summary, applied[], deferred[]}` em `SAÍDA`. Não toca arquivo compartilhado.
+Cada subagente lê a página, monta o dossiê (`cite.py`, qmd), critica os 3 eixos, aplica **só** correções seguras na própria página via `critica_apply.py replace-text` e grava `{path, tipo, summary, applied[], deferred[]}` em `SAÍDA`. Não toca arquivo compartilhado.
 
 ## Passo 4 — Verificação adversarial: 1 cético por achado de eixo 1/2
 

@@ -15,6 +15,7 @@
 // corrige aba, busca, breadcrumb e listas); aqui o papel principal passa a ser (b).
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { classNames } from "../util/lang"
+import { tagLabel } from "./tagLabels"
 
 // concatena o texto de um nó hast (texto de todos os descendentes)
 function textOf(node: any): string {
@@ -50,7 +51,13 @@ const ArticleTitle: QuartzComponent = ({ fileData, tree, displayClass }: QuartzC
     }
   }
 
-  const title = explicit ? fmTitle : h1text || fmTitle
+  // página de assunto: "Assunto: autor/leon-denis" → "Assunto: Léon Denis"
+  const tag = fileData.slug?.match(/^tags\/(?!index$)(.+)$/)?.[1]
+  const title = tag
+    ? String(fmTitle).replace(tag, tagLabel(tag))
+    : explicit
+      ? fmTitle
+      : h1text || fmTitle
 
   // remove o H1 líder se ele apenas repete o título exibido (evita <h1> duplicado)
   if (h1idx >= 0 && h1text && title && sameText(h1text, String(title))) {

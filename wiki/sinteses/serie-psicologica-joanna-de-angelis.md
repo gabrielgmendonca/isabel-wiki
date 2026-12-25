@@ -109,7 +109,7 @@ A correspondência operacional, em forma sinótica:
 | Perispírito (LE q. 93, q. 135) | Inconsciente individual (registros) | Substrato dos arquivos psíquicos da personalidade |
 | Heranças reencarnatórias e paixões inferiores | Sombra individual e coletiva (Jung) | Conteúdos rejeitados ou ainda não integrados |
 | Polaridade sexual alternada em vidas sucessivas | Anima/Animus (Jung) | Polaridade interna a integrar para a totalidade |
-| Progresso espiritual (LE q. 776-800) | [[wiki/conceitos/individuacao\|Individuação]] (Jung) | Caminho da fragmentação à totalidade |
+| Progresso espiritual (LE q. 776-802) | [[wiki/conceitos/individuacao\|Individuação]] (Jung) | Caminho da fragmentação à totalidade |
 | Reino dos Céus (Jesus) | [[wiki/conceitos/numinoso\|Numinoso]] (Otto via Jung); peak experience (Maslow); samadhi | Estado de plenitude e sintonia última |
 | Hierarquia das virtudes (LE Parte 3) | Hierarquia + metanecessidades (Maslow) | Estágios escalonados do progresso pessoal |
 | Conhecimento de si (LE q. 919) | Autoconhecimento clínico | Mandato operacional comum |

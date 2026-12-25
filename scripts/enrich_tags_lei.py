@@ -25,7 +25,10 @@ SLUG_TO_LEI = {
     "lei-de-justica-amor-e-caridade": "lei/justica-amor-caridade",
 }
 
-# Faixas de questões LE para cada lei moral
+# Faixas de questões LE para cada lei moral = capítulos da 3ª parte. A exceção é
+# a última: a Lei de Justiça, Amor e Caridade termina na q. 892, e o cap. XII (Da
+# perfeição moral, q. 893-919) recebe a tag por extensão temática — não tem lei
+# própria. Não citar "q. 873-919" como intervalo da lei.
 LEI_RANGES = {
     "lei/adoracao": (649, 673),
     "lei/trabalho": (674, 685),
@@ -33,7 +36,7 @@ LEI_RANGES = {
     "lei/conservacao": (702, 727),
     "lei/destruicao": (728, 765),
     "lei/sociedade": (766, 775),
-    "lei/progresso": (776, 800),
+    "lei/progresso": (776, 802),
     "lei/igualdade": (803, 824),
     "lei/liberdade": (825, 872),
     "lei/justica-amor-caridade": (873, 919),

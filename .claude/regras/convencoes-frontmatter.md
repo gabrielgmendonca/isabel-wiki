@@ -13,14 +13,17 @@ tags: [reencarnacao, moral]
 url: https://...          # opcional — fonte original
 atualizado_em: YYYY-MM-DD
 status: rascunho | ativo | revisar
+revisao_humana: YYYY-MM-DD  # opcional — só uma pessoa preenche, depois de ler a página inteira
 ---
 ```
+
+`revisao_humana:` muda o rodapé público ("revisado por pessoa em…"). **Nenhum agente o cria nem atualiza**: aprovar um PR ou promover pelo `/dreno` não é ler a página. Página editada depois dessa data (`atualizado_em` maior) volta sozinha a "sem revisão".
 
 `tipo: obra` exige também o bloco `direitos:` (rule carregada em `wiki/obras/**`); `personalidade`/`obra` aceitam `aliases:`.
 
 **Links**: estilo Obsidian, sem `.md` — `[[wiki/conceitos/reencarnacao]]`. Referência a `raw/` também é wikilink (`[[raw/kardec/pentateuco/genese]]`), nunca caminho em backticks. Slugs: minúsculas, sem acento, hífen.
 
-**Estrutura por tipo**:
+**Estrutura por tipo** — é **guia, não norma**: seção ausente, extra ou com outro nome não é defeito e não vira achado da `/critica` (decisão de 2026-12-25). Só `## Fontes` é obrigatória.
 - **obras/**: Cabeçalho · Dados bibliográficos (`**Texto integral:** [[raw/<caminho>]]` se existir em raw; `**Fonte original:** [YouTube](url)` + embed `![](url)` se houver mídia) · Estrutura · Resumo por parte · Temas centrais · Conceitos tratados · Personalidades citadas · Divergências · Fontes (`Edição: [[raw/<caminho>]].` ou `Disponível em: <url>`).
 - **conceitos/**: Definição curta · Ensino de Kardec · Desdobramentos · Aplicação prática · Divergências · Páginas relacionadas · Fontes.
 - **personalidades/**: Identificação · Papel · Obras associadas · Citações relevantes · Páginas relacionadas · Fontes.

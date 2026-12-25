@@ -9,7 +9,7 @@ paths:
 - **Namespaces fechados** (ASCII, sem acento): só os valores abaixo.
 - `obra/*`: derivada de `fontes:` por `scripts/enrich_tags_obra.py` — **não editar à mão**.
 
-**`lei/`** (LE, 3ª parte) — quando a página trata da lei moral: `adoracao` (q. 649-673) · `trabalho` (674-685) · `reproducao` (686-701) · `conservacao` (702-727) · `destruicao` (728-765) · `sociedade` (766-775) · `progresso` (776-800) · `igualdade` (803-824) · `liberdade` (825-872) · `justica-amor-caridade` (873-919).
+**`lei/`** (LE, 3ª parte) — quando a página trata da lei moral: `adoracao` (q. 649-673) · `trabalho` (674-685) · `reproducao` (686-701) · `conservacao` (702-727) · `destruicao` (728-765) · `sociedade` (766-775) · `progresso` (776-802) · `igualdade` (803-824) · `liberdade` (825-872) · `justica-amor-caridade` (873-892; o cap. XII, "Da perfeição moral", q. 893-919, recebe a mesma tag por extensão temática). Os intervalos são os capítulos do LE e o lint os confere (`le_ranges`).
 
 **`grau/`** — `introdutorio` (definições, questões simples, parábolas) · `intermediario` (conceitos estruturais, leitura de obra, nível ESDE) · `avancado` (aprofundamentos, sínteses, divergências, cruzamentos). Default por tipo via `scripts/enrich_tags_grau.py`: questao→introdutorio; parabola/personalidade/conceito→intermediario; aprofundamento/sintese/divergencia→avancado. `tipo: obra` e trilhas **não** recebem `grau/*`.
 

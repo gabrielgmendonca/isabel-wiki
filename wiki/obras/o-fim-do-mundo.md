@@ -133,7 +133,7 @@ O fechamento filosófico fora da narrativa formula a lei do progresso em chave c
 
 O choque de dois sóis extintos engendra uma nova nebulosa: *"E foi, assim, um recomeço do mundo, uma gênese que futuros Moisés e Laplace haveriam de recordar. [...] Para outras criações, outros seres e outros pensamentos. E sempre, sempre o espaço infinito permaneceu repleto de mundos e de estrelas, de almas e de sóis. Nem nunca deixou de haver eternidade."*
 
-Convergência integral com (LE q. 776–800, Lei do Progresso) e com a moldura kardecista da **criação contínua e progressiva** ([[wiki/obras/genese|*A Gênese*]], caps. VI–VII; ver [[wiki/conceitos/progresso-espiritual]]). A imagem do universo-cadinho onde se elabora o "mundo psíquico, único real e definitivo" é uma das formulações mais explícitas de Flammarion sobre a primazia ontológica do espírito sobre a matéria — paralela ao aforismo 19 do testamento de Spero em *Urânia*, mas aqui em registro narrativo de fechamento e não de testamento programático.
+Convergência integral com (LE q. 776–802, Lei do Progresso) e com a moldura kardecista da **criação contínua e progressiva** ([[wiki/obras/genese|*A Gênese*]], caps. VI–VII; ver [[wiki/conceitos/progresso-espiritual]]). A imagem do universo-cadinho onde se elabora o "mundo psíquico, único real e definitivo" é uma das formulações mais explícitas de Flammarion sobre a primazia ontológica do espírito sobre a matéria — paralela ao aforismo 19 do testamento de Spero em *Urânia*, mas aqui em registro narrativo de fechamento e não de testamento programático.
 
 ### 6. Crítica social satírica (Parte I; Parte II, cap. III)
 
@@ -180,7 +180,7 @@ Personalidades **históricas tangenciais** (não geram página): Khéops (faraó
 
 - **Para palestras kardecistas sobre pluralidade dos mundos e reencarnação interplanetária**: o **cap. VII da Parte II** (aparição de Khéops) é a passagem mais citável — concentra em meio capítulo as três teses (imortalidade, reencarnação como expiação, migração entre mundos) em diálogo direto e dramatizado. Funciona como apólogo narrativo para introduzir LE q. 167, q. 173 e q. 222.
 - **Para palestra sobre crítica espírita à imprensa mercantilista e à guerra**: a Parte I (caps. I–III, VII) e o cap. I da Parte II ("As etapas futuras", trecho sobre a liga feminina contra o militarismo) oferecem citação direta. Convergência com (ESE cap. XII; LE q. 743).
-- **Para estudo sistemático doutrinário**: o **diálogo Omégar/Eva no cap. VII** (eixo 4 — realidade do invisível, imortalidade como força psíquica) é citável lado a lado com LE q. 23–24, q. 76–83, q. 150–152. O epílogo (eixo 5 — progresso eterno) cruza com LE q. 776–800 e (Gênese, caps. VI–VII).
+- **Para estudo sistemático doutrinário**: o **diálogo Omégar/Eva no cap. VII** (eixo 4 — realidade do invisível, imortalidade como força psíquica) é citável lado a lado com LE q. 23–24, q. 76–83, q. 150–152. O epílogo (eixo 5 — progresso eterno) cruza com LE q. 776–802 e (Gênese, caps. VI–VII).
 - **Para apresentação ao estudante iniciante**: a obra é **menos acessível** que *Urânia* e *Estela* — a primeira parte é tecnicamente densa (cálculos astronômicos, física do óxido de carbono, geologia) e a segunda parte exige paciência com a longa exposição do "apogeu". Recomendar como **segunda ou terceira leitura de Flammarion**, depois de *Urânia* (mais lírica) ou *Estela* (mais romanesca).
 - **Cuidado especial com**: (a) o estereótipo antissemita do "judeu americano" — nomear e desautorizar; (b) o trecho do "apogeu" sobre Jesus equiparado a Júpiter/Maomé — descartar especificamente sem rejeitar o eixo doutrinário onde aparece; (c) a sátira do Concílio do Vaticano — discernir do alvo real (imprensa mercantilista).
 
@@ -199,7 +199,7 @@ Personalidades **históricas tangenciais** (não geram página): Khéops (faraó
 ## Fontes
 
 - Flammarion, Camille. *O Fim do Mundo* (*La Fin du Monde*, Paris, 1893). Tradução brasileira. Rio de Janeiro: FEB. Edição: [[raw/autores/camille-flammarion/o-fim-do-mundo/o-fim-do-mundo]].
-- Kardec, Allan. *O Livro dos Espíritos*, q. 23–24, q. 76–83, q. 150–152, q. 167, q. 173, q. 222, q. 625, q. 743, q. 776–800. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 23–24, q. 76–83, q. 150–152, q. 167, q. 173, q. 222, q. 625, q. 743, q. 776–802. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. I, II, III, V, XII. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, caps. VI–VII, XIV, XVIII. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. XIV (médiuns audientes, falantes e videntes). Trad. Guillon Ribeiro. FEB.

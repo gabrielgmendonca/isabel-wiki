@@ -745,6 +745,18 @@ def extract_capitulo(sigla: str, ref: str) -> tuple[str, str]:
 
 # Siglas aceitas pelo helper programático — formas que o KARDEC_RE do
 # link_citations captura ("Gênese"/"Genese"). C&I/LE/LM/ESE passam direto.
+@lru_cache(maxsize=1)
+def le_chapter_questions() -> tuple[tuple[str, int, int], ...]:
+    """`(título, primeira questão, última)` de cada capítulo do LE."""
+    lines = _read_lines(PENTATEUCO_DIR / "livro-dos-espiritos.md")
+    indice = (PENTATEUCO_DIR / "livro-dos-espiritos.index.md").read_text(encoding="utf-8")
+    out = []
+    for m in re.finditer(r"\*\*Capítulo [IVXLC]+ — (.+?)\*\* \(linhas (\d+)–(\d+)\)", indice):
+        qs = [int(q.group(1)) for ln in lines[int(m[2]) - 1:int(m[3])] if (q := _ITEM_LEM_RE.match(ln))]
+        out.append((re.sub(r"^\d+\. ", "", m[1]), qs[0], max(qs)))
+    return tuple(out)
+
+
 _HELPER_SIGLA_NORM = {"GÊNESE": "Genese", "GENESE": "Genese"}
 
 

@@ -1,0 +1,5 @@
+{
+  "_": "Referência de scripts/check_site.py. segundos = duração do passo Build no CI (run de 2026-12-25); acima de 1,5× o deploy avisa. base = prefixo do site no GitHub Pages.",
+  "segundos": 38,
+  "base": "isabel-wiki"
+}

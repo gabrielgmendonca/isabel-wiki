@@ -785,9 +785,6 @@ morte, recobram toda a sua lucidez.
 ## item 283
 
 **283. Evocações dos animais.**
-
-## item 36
-
 36.a. Pode evocar-se o espírito de um animal?
 “Depois da morte do animal, o princípio inteligente que
 nele havia se acha em estado latente e é logo utilizado, por

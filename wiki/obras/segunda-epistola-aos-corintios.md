@@ -192,10 +192,10 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 | 2 Co 2:11 — "ardis" de Satanás | LM, 2ª parte, caps. XXIII–XXIV (obsessão e identificação) |
 | 2 Co 3:2–3 — cartas vivas | [[wiki/conceitos/cartas-vivas-de-jesus]]; LM, 2ª parte, cap. XX (moralidade do médium) |
 | **2 Co 3:6 — "a letra mata e o espírito vivifica"** | **ESE cap. X, item 13** |
-| 2 Co 3:14–18 — véu sobre o coração; "de glória em glória" | ESE cap. XIX (fé raciocinada); LE q. 776–800 (Lei do Progresso) |
+| 2 Co 3:14–18 — véu sobre o coração; "de glória em glória" | ESE cap. XIX (fé raciocinada); LE q. 776–802 (Lei do Progresso) |
 | 2 Co 4:7 — tesouro em vasos de barro | LM, 2ª parte, cap. XX (influência moral do médium); humildade do instrumento |
 | 2 Co 4:8–9 — "atribulados, mas não angustiados" | ESE cap. V, itens 12, 18 (resignação ativa) |
-| 2 Co 4:16 — renovação do homem interior | Lei do Progresso (LE q. 776–800) |
+| 2 Co 4:16 — renovação do homem interior | Lei do Progresso (LE q. 776–802) |
 | 2 Co 4:17–18 — "leve e momentânea tribulação... peso eterno de glória" | ESE cap. V; Rm 8:18; LE q. 920–921 |
 | 2 Co 5:1–8 — tabernáculo terrestre / casa eterna | LE q. 150, 154–155 (morte e desencarnação); C&I 2ª parte cap. I (a passagem); Gênese cap. XIV |
 | 2 Co 5:7 — "andamos por fé, e não por vista" | ESE cap. XIX (fé raciocinada) |
@@ -267,7 +267,7 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Segunda Epístola aos Coríntios, caps. 1–13. Texto integral em [[wiki/biblia/2-corintios/1]].
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. V (utilidade do sofrimento), VI (Consolador), X (perdão das ofensas), XI (caridade desinteressada), XIII (fazer o bem sem ostentação), XV (Fora da caridade não há salvação), XVII (regeneração), XIX (fé raciocinada), XXI (Haverá falsos cristos e falsos profetas), XXIV (coragem da fé), XXVII (prece).
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 131 (Satanás como figura alegórica), 150 (perispírito após a morte), 154–155 (morte como libertação), 258–266 (provas escolhidas), 400–418 (emancipação da alma), 467 (afinidades), 637 (responsabilidade), 748 (legítima defesa), 776–800 (Lei do Progresso), 803–824 (Lei de Igualdade), 825–872 (Lei de Liberdade), 888–890 (caridade ativa), 920–921 (sofrimento como meio de progresso), 994 (arrependimento).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 131 (Satanás como figura alegórica), 150 (perispírito após a morte), 154–155 (morte como libertação), 258–266 (provas escolhidas), 400–418 (emancipação da alma), 467 (afinidades), 637 (responsabilidade), 748 (legítima defesa), 776–802 (Lei do Progresso), 803–824 (Lei de Igualdade), 825–872 (Lei de Liberdade), 888–890 (caridade ativa), 920–921 (sofrimento como meio de progresso), 994 (arrependimento).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. XIX (médium como intérprete), cap. XX (influência moral do médium), cap. XXIII (obsessão e sintonia), cap. XXIV (identificação dos Espíritos).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. XIV (perispírito), itens 7, 10, 18.
 - KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. Esp. 2ª parte, cap. I (a passagem).

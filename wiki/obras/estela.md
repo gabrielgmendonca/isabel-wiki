@@ -161,7 +161,7 @@ Personalidades **históricas tangenciais** (não geram página): Bernadette Soub
 ## Fontes
 
 - Flammarion, Camille. *Estela* (*Stella*, Paris: Ernest Flammarion, 1897). Tradução brasileira. Rio de Janeiro: FEB. Edição: [[raw/autores/camille-flammarion/estela/estela]].
-- Kardec, Allan. *O Livro dos Espíritos*, q. 55–58, q. 93–96, q. 173, q. 188, q. 200–202, q. 298–303, q. 625, q. 776–800, q. 944–957. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 55–58, q. 93–96, q. 173, q. 188, q. 200–202, q. 298–303, q. 625, q. 776–802, q. 944–957. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. I, III, XV. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, caps. XIII–XV. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*, 2ª parte, cap. I (perispírito). Trad. Guillon Ribeiro. FEB.

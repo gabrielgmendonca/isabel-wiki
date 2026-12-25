@@ -94,7 +94,7 @@ A q. 132 ancora ao menos quatro grandes blocos doutrinários:
 | Bloco | Como se ancora aqui |
 |-------|---------------------|
 | **Encarnação** (LE, q. 132–148) | É a primeira e a mais geral; as 16 seguintes desdobram o como, o quem, o quanto |
-| **Lei do progresso** (LE, q. 776–800) | A perfeição como fim, o trabalho como meio |
+| **Lei do progresso** (LE, q. 776–802) | A perfeição como fim, o trabalho como meio |
 | **Pluralidade dos mundos habitados** (LE, q. 172–188) | "Em cada mundo, toma o Espírito um instrumento em harmonia com a matéria essencial desse mundo" |
 | **Provas e expiação** (LE, q. 258–273; ESE, cap. V) | A vida corporal como sofrimento das vicissitudes — definição operacional |
 

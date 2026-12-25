@@ -139,6 +139,13 @@ class CoberturaDeAncorasTests(unittest.TestCase):
                 )
 
 
+class DerivaTests(unittest.TestCase):
+    def test_publicado_e_o_que_o_gerador_produz(self):
+        # Em dez/2026 o LM XXV–XXVI publicado tinha âncoras falsas ("item 36" para
+        # a subpergunta "36.a.") e o --check não acusava.
+        self.assertEqual(pp.publish(check_only=True), 0)
+
+
 class InternalLinkTests(unittest.TestCase):
     def test_internal_path_le_question(self):
         p = kardec_internal_path(ANCHORS, "LE", ", q. 1")

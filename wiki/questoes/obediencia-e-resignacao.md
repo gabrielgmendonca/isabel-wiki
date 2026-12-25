@@ -64,7 +64,7 @@ A leitura espírita do sofrimento de Jesus é coerente com a tese: missão aceit
 
 A última parte do item desloca o foco do indivíduo para a geração: *"A virtude da vossa geração é a atividade intelectual; seu vício é a indiferença moral."*
 
-Lázaro, em 1863, descreve o século XIX europeu — e, por extensão analógica, qualquer época em que o progresso técnico-científico avança sem contrapeso moral. A "indiferença moral" é a doença específica de uma sociedade que sabe muito e sente pouco; que produz e consome, mas não se compadece. A correção que o Espírito propõe é obediência **à lei do progresso** — entendido, em Kardec, como progresso moral integral, e não apenas intelectual ou material (LE q. 776–800; [[wiki/conceitos/progresso-espiritual]]).
+Lázaro, em 1863, descreve o século XIX europeu — e, por extensão analógica, qualquer época em que o progresso técnico-científico avança sem contrapeso moral. A "indiferença moral" é a doença específica de uma sociedade que sabe muito e sente pouco; que produz e consome, mas não se compadece. A correção que o Espírito propõe é obediência **à lei do progresso** — entendido, em Kardec, como progresso moral integral, e não apenas intelectual ou material (LE q. 776–802; [[wiki/conceitos/progresso-espiritual]]).
 
 A advertência final é severa: *"Ai do espírito preguiçoso, ai daquele que cerra o seu entendimento! (...) nós, que somos os guias da Humanidade em marcha, lhe aplicaremos o látego e lhe submeteremos a vontade rebelde."* Não é ameaça externa — é descrição da lei do progresso que opera, por dor quando não opera por convencimento.
 

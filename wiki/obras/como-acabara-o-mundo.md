@@ -119,7 +119,7 @@ O fechamento do ensaio 3 formula a lei do progresso em chave **cosmológica radi
 
 > *"Assim como ao percorrer uma seiva encontramos arvores velhas e desarraigadas e arvores novas e rebentos, de igual maneira o viajante celeste encontra no espaço mundos ha muito tempo mortos, terras agonizado, orbes em plena atividade e outros que começam a viver. Tudo morre; mas tudo também ressuscita."*
 
-Convergência integral com (LE q. 776–800, Lei do Progresso) e com a moldura kardecista da **criação contínua e progressiva** ([[wiki/obras/genese|*A Gênese*]], caps. VI–VII; ver [[wiki/conceitos/progresso-espiritual]]). Tematicamente paralela ao epílogo do romance *O Fim do Mundo* (1893), onde Flammarion formula a tese de que o **choque de dois sóis extintos engendra nova nebulosa** — ciclo cosmológico permanente.
+Convergência integral com (LE q. 776–802, Lei do Progresso) e com a moldura kardecista da **criação contínua e progressiva** ([[wiki/obras/genese|*A Gênese*]], caps. VI–VII; ver [[wiki/conceitos/progresso-espiritual]]). Tematicamente paralela ao epílogo do romance *O Fim do Mundo* (1893), onde Flammarion formula a tese de que o **choque de dois sóis extintos engendra nova nebulosa** — ciclo cosmológico permanente.
 
 A imagem da Terra que ainda não existia, contida em germe na nebulosa solar — *"A humanidade, com toda a sua historia, cada um de nós com todas as suas energias, todos os seres terrestres estavam em gérmen nesta nebulosa e nas suas forças"* — aproxima-se, em registro autoral livre, do LE, q. 45: antes da formação da Terra, os elementos orgânicos achavam-se "em estado de fluido no espaço".
 
@@ -172,6 +172,6 @@ Personalidades **históricas e científicas tangenciais** (não geram página): 
 ## Fontes
 
 - Flammarion, Camille. *Como Acabará o Mundo* (coletânea de três ensaios: *Como Acabará o Mundo*, *Uma viagem prodigiosa*, *O Universo interior*). Edição brasileira sem dados editoriais identificados no arquivo-fonte. Edição: [[raw/autores/camille-flammarion/como-acabara-o-mundo/como-acabara-o-mundo]].
-- Kardec, Allan. *O Livro dos Espíritos*, q. 22, 25, 27, q. 53–58, q. 82, 85, q. 172–188, q. 173, q. 625, q. 776–800. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 22, 25, 27, q. 53–58, q. 82, 85, q. 172–188, q. 173, q. 625, q. 776–802. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. I, III. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, caps. VI–VII, XIV, XVIII. Trad. Guillon Ribeiro. FEB.

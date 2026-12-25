@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from prepare_reader import (  # noqa: E402
     Site,
     break_dialogue,
+    clean_markup,
     first_paragraph,
     merge_folder_notes,
     page_title,
@@ -46,6 +47,16 @@ class PrepareReaderTest(unittest.TestCase):
 
     def body(self, md: str, key: str = "wiki/conceitos/deus") -> str:
         return transform(FM + md, self.site, key).split("\n---\n", 1)[1].strip()
+
+    def test_restos_de_markup_da_digitalizacao(self):
+        for antes, depois in (
+            ("\\*Nota.\\*\\*", "<sup>\\*</sup>Nota.<sup>\\*\\*</sup>"),
+            ("**188. Espécies****.**", "**188. Espécies.**"),
+            ("*varieda**de*", "*variedade*"),
+            ("*humanidade.**Quaisquer*", "*humanidade. Quaisquer*"),
+            ("*a* **b** *c* e ***d***", "*a* **b** *c* e ***d***"),
+        ):
+            self.assertEqual(clean_markup(antes), depois)
 
     def test_titulo_vem_do_h1_e_respeita_o_explicito(self):
         self.assertEqual(page_title(FM + "# *Nosso Lar* e [[wiki/x/y|outros]]\n"), "Nosso Lar e outros")

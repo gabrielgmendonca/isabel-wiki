@@ -109,7 +109,7 @@ O testamento científico encerra com formulação radical da lei do progresso:
 >
 > **25.** *"O destino da alma é desprender-se, cada vez mais, do mundo material e pertencer definitivamente à vida urânica superior, donde domina a matéria e não sofre mais. O fim supremo dos seres é a aproximação perpétua da perfeição absoluta e da felicidade divina."*
 
-Convergência total com (LE, q. 776–800) e com [[wiki/conceitos/progresso-espiritual]]. O aforismo 21 reafirma o equilíbrio entre dimensão intelectual e moral: *"Na ascensão das almas, as qualidades morais não têm menos valor do que as qualidades intelectuais. A bondade, o devotamento, a abnegação e o sacrifício apuram a alma e a elevam, e assim também o estudo e a ciência."*
+Convergência total com (LE, q. 776–802) e com [[wiki/conceitos/progresso-espiritual]]. O aforismo 21 reafirma o equilíbrio entre dimensão intelectual e moral: *"Na ascensão das almas, as qualidades morais não têm menos valor do que as qualidades intelectuais. A bondade, o devotamento, a abnegação e o sacrifício apuram a alma e a elevam, e assim também o estudo e a ciência."*
 
 ### 5. Telepatia, aparições e fenômenos psíquicos (Parte III, cap. I)
 
@@ -176,6 +176,6 @@ Personagens **históricos tangenciais** (não geram página): Urbain Le Verrier 
 ## Fontes
 
 - Flammarion, Camille. *Urânia* (*Uranie*, Paris: Marpon & Flammarion, 1889). Tradução brasileira. Rio de Janeiro: FEB. Edição: [[raw/autores/camille-flammarion/urania/urania]].
-- Kardec, Allan. *O Livro dos Espíritos*, q. 55–58, q. 173, q. 188, q. 200–202, q. 222, q. 776–800. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 55–58, q. 173, q. 188, q. 200–202, q. 222, q. 776–802. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. III. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, caps. XIII–XV. Trad. Guillon Ribeiro. FEB.

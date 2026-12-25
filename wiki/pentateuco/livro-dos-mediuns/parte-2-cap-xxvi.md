@@ -106,41 +106,26 @@ experientes se mostram em geral dispostas a interrogá-los.
 ## item 288
 
 **288. Perguntas simpáticas ou antipáticas aos Espíritos.**
-
-## item 1
-
 1.a. Os Espíritos respondem de boa vontade às perguntas que lhes são dirigidas?
 “Conforme as perguntas. Os Espíritos sérios sempre respondem com
 prazer às que têm por objetivo o bem e os meios de progredirdes. Não
 atendem às fúteis.”
-
-## item 2
-
 2.a. Basta que uma pergunta seja séria para obter uma resposta séria?
 “Não; isso depende do Espírito que responde.”
 a) Mas, uma pergunta séria não afasta os Espíritos levianos?
 “Não é a pergunta que afasta os Espíritos levianos, é o caráter daquele que a formula.”
-
-## item 3
-
 3.a. Quais as perguntas com que mais antipatizam os bons Espíritos?
 “Todas as que sejam inúteis, ou feitas por pura curiosidade e para experimentá-los. Nesses casos, não respondem e se afastam.”
 a) Haverá questões que sejam antipáticas aos Espíritos imperfeitos?
 “Unicamente as que possam pôr-lhes de manifesto a ignorância ou o
 embuste, quando procuram enganar; a não ser isso, respondem a tudo, sem
 se preocuparem com a verdade.”
-
-## item 4
-
 4.a. Que se deve pensar das
 pessoas que nas manifestações espíritas apenas veem uma distração e um
 passatempo, ou um meio de obterem revelações sobre o que as interessa?
 “Essas pessoas agradam muito aos Espíritos inferiores que, do mesmo
 modo que elas, gostam de divertir-se e rejubilam quando as têm
 mistificado.”
-
-## item 5
-
 5.a. Quando os Espíritos não respondem a certas
 perguntas, será porque o não queiram, ou porque uma força superior se
 opõe a certas revelações?
@@ -152,9 +137,6 @@ embora. Por isso é que se torna necessário espereis, quando se vos diz
 que o façais, e, sobretudo, não vos obstineis em querer forçar-nos a
 responder. Insistir, para obter uma resposta que se não quer dar, é um
 meio certo de ser enganado.”
-
-## item 6
-
 6.a. Todos os Espíritos são aptos a compreender as questões que se lhes proponham?
 “Muito ao contrário: os Espíritos inferiores são incapazes de
 compreender certas questões, o que não impede respondam bem ou mal, como
@@ -171,9 +153,6 @@ nunca com os que fazem alarde de falso saber.
 ## item 289
 
 **289. Perguntas sobre o futuro.**
-
-## item 7
-
 7.a. Podem os Espíritos dar-nos a conhecer o futuro?
 “Se o homem conhecesse o futuro, descuidar-se-ia do presente.
 “É esse ainda um ponto sobre o qual insistis sempre, no desejo de
@@ -182,9 +161,6 @@ manifestação dos Espíritos não é um meio de adivinhação. Se fizerdes
 questão absoluta de uma resposta, recebê-la-eis de um Espírito
 doidivanas, temo-lo dito a todo momento.” (Veja-se
 O Livro dos Espíritos — “Conhecimento do futuro”, n.º 868.)
-
-## item 8
-
 8.a. Não é certo, entretanto, que, às vezes, alguns acontecimentos
 futuros são anunciados espontaneamente e com verdade pelos Espíritos?
 “Pode dar-se que o Espírito preveja coisas que julgue conveniente
@@ -192,14 +168,8 @@ revelar, ou que ele tem por missão tornar conhecidas; porém, nesse
 terreno, ainda são mais de temer os Espíritos enganadores, que se
 divertem em fazer previsões. Só o conjunto das circunstâncias permite se
 verifique o grau de confiança que elas merecem.”
-
-## item 9
-
 9.a. De que gênero são as previsões de que mais se deve desconfiar?
 “Todas as que não tiverem um fim de utilidade geral. As predições pessoais podem quase sempre ser consideradas apócrifas.”
-
-## item 10
-
 10.a. Que fim visam os Espíritos que anunciam acontecimentos que se não realizam?
 “Fazem-no as mais das vezes para se divertirem com a credulidade, o
 terror, ou a alegria que provocam; depois, riem-se do desapontamento.
@@ -211,9 +181,6 @@ Nota.
 É o que se daria, por exemplo, com a predição do que possa lisonjear a
 vaidade, ou a ambição, como a morte de uma pessoa, a perspectiva de uma
 herança, etc.
-
-## item 11
-
 11.a. Por que, quando fazem pressentir um
 acontecimento, os Espíritos sérios de ordinário não determinam a data?
 Será porque o não possam, ou porque não queiram?
@@ -245,25 +212,16 @@ futuros; veem-nos a se realizarem num tempo que eles não medem como nós.
 Para que lhes determinassem a época, seria mister que se identificassem
 com a nossa maneira de calcular a duração, o que nem sempre consideram
 necessário. Daí, não raro, uma causa de erros aparentes.
-
-## item 12
-
 12.a. Não há homens dotados de uma faculdade especial, que os faz entrever o futuro?
 “Há, sim, aqueles cuja alma se desprende da matéria. Então, é o
 Espírito que vê. E, quando é conveniente, Deus lhes permite revelarem
 certas coisas, para o bem. Todavia, mesmo entre esses, são em maior
 número os impostores e os charlatães. Nos tempos vindouros, essa
 faculdade se tornará mais comum.”
-
-## item 13
-
 13.a. Que pensar dos Espíritos que gostam de predizer a alguém o dia e hora certa em que morrerá?
 “São Espíritos de mau gosto, de muito mau gosto mesmo, que outro fim
 não têm, senão gozar com o medo que causam. Ninguém se deve preocupar
 com isso.”
-
-## item 14
-
 14.a. Como é então que certas pessoas são avisadas,
 por pressentimento, da época em que morrerão?“
 As mais das vezes, é o
@@ -280,9 +238,6 @@ espíritas se forem dilatando.”
 ## item 290
 
 **290. Sobre as existências passadas e vindouras.**
-
-## item 15
-
 15.a. Podem os Espíritos dar-nos a conhecer as nossas existências passadas?
 “Deus algumas vezes permite que elas vos sejam reveladas, conforme o
 objetivo. Se for para vossa edificação e instrução, as revelações serão
@@ -315,9 +270,6 @@ dessas revelações podeis tirar proveito para vos melhorardes. Aliás,
 estudando o vosso presente, podeis vós mesmos deduzir o vosso passado.”
 (Veja-se:
 O Livro dos Espíritos, “Esquecimento do passado”, n.o 392.)
-
-## item 16
-
 16.a. Alguma coisa nos pode ser revelada sobre as nossas existências futuras?
 “Não; tudo o que a tal respeito vos disserem alguns Espíritos não
 passará de gracejo e isso se compreende: a vossa existência futura não
@@ -333,17 +285,11 @@ então o caminho se lhes acha, de certo modo, traçado previamente.”
 ## item 291
 
 **291. Sobre interesses morais e materiais.**
-
-## item 17
-
 17.a. Podem pedir-se conselhos aos Espíritos?
 “Certamente. Os bons Espíritos jamais recusam auxílio aos que os
 invocam com confiança, principalmente no que concerne à alma. Repelem,
 porém, os hipócritas,
 os que simulam pedir a luz e se comprazem nas trevas .”
-
-## item 18
-
 18.a. Podem os Espíritos dar conselhos sobre coisas de interesse privado?
 “Algumas vezes, conforme o motivo. Isso também depende daqueles a quem
 tais conselhos são pedidos. Os que se relacionam com a vida privada são
@@ -361,9 +307,6 @@ simpatias pela pessoa a quem se ligue. O Espírito familiar de um homem
 mau é mau Espírito, cujos conselhos podem ser perniciosos, mas que se
 afasta e cede o lugar a um Espírito melhor, se o próprio homem se
 melhora. Unem-se os que se assemelham.”
-
-## item 19
-
 19.a. Podem os Espíritos familiares favorecer os interesses materiais por meio de revelações?
 “Podem e algumas vezes o fazem, de acordo com as circunstâncias; mas,
 ficai certos de que os bons Espíritos nunca se prestam a servir à
@@ -401,9 +344,6 @@ em interrogarmos os Espíritos sobre coisas fúteis, menos puerilidade não
 há da parte dos Espíritos que se ocupam espontaneamente com o que se
 pode chamar — negócios caseiros. Em tal caso, eles poderão ser bons,
 mas, inquestionavelmente, ainda são muito terrestres.
-
-## item 20
-
 20.a. Se
 uma pessoa, ao morrer, deixar embaraçados seus negócios, poder-se-á
 pedir a seu Espírito que ajude a desembaraçá-los? Poder-se-á também
@@ -453,20 +393,11 @@ ele por interesse. (Veja-se o n.º 295.)
 ## item 292
 
 **292. Sobre a sorte dos Espíritos.**
-
-## item 21
-
 21.a. Podem pedir-se aos Espíritos esclarecimentos sobre a situação em que se encontram no mundo espiritual?
 “Sim, e eles os dão de boa vontade, quando é a simpatia que dita o pedido, ou o desejo de lhes ser útil, e não a simples curiosidade.”
-
-## item 22
-
 22.a. Podem os Espíritos descrever a natureza de seus sofrimentos ou da felicidade de que gozam?
 “Perfeitamente, e as revelações desta espécie são um grande ensinamento para vós outros, porquanto vos iniciam no conhecimento da verdadeira natureza das penas e das recompensas futuras. Destruindo as falsas ideias que hajais formado a tal respeito, elas tendem a reanimar a vossa fé e a vossa confiança na bondade de Deus. Os bons Espíritos se sentem felizes em vos descreverem a felicidade dos eleitos; os maus podem ser constrangidos a descrever seus sofrimentos, a fim de que o arrependimento os ganhe. Nisso encontram eles, às vezes, até uma espécie de alívio: é o desgraçado que se lamenta, na esperança de obter compaixão.
 “Não esqueçais que o fim essencial, exclusivo, do Espiritismo é a vossa melhora e que, para o alcançardes, é que os Espíritos têm a permissão de vos iniciarem na vida futura, oferecendo-vos dela exemplos de que podeis aproveitar. Quanto mais vos identificardes com o mundo que vos espera, tanto menos saudosos vos sentireis desse onde agora estais. Eis, em suma, o fim atual da revelação.”
-
-## item 23
-
 23.a. Evocando-se uma pessoa, cuja sorte seja desconhecida, poder-se-á saber dela mesma se ainda existe?
 “Sim, se a incerteza de sua morte não constituir uma *necessidade*, ou uma prova para os que tenham interesse em sabê-lo.”
 a) Se estiver morta, poderá dar a conhecer as circunstância de sua morte, de modo que esta possa ser verificada?
@@ -480,17 +411,11 @@ Não faltam Espíritos dispostos a alimentar semelhantes esperanças e que nenhu
 ## item 293
 
 **293. Sobre a saúde.**
-
-## item 24
-
 24.a. Podem os Espíritos dar conselhos relativos à saúde?
 “A saúde é uma condição necessária para o trabalho que
 se deve executar na Terra, pelo que os Espíritos se ocupam
 de boa vontade com ela. Mas, como há ignorantes e sábios
 entre eles, convém que, para isso, como para qualquer outra coisa, ninguém se dirija ao primeiro que apareça.”
-
-## item 25
-
 25.a. Se nos dirigirmos ao Espírito de uma celebridade médica, poderemos estar mais certos de obter um bom
 conselho?
 “As celebridades terrenas não são infalíveis e alimentam,
@@ -505,18 +430,12 @@ espantados ficareis da categoria que alguns sábios ocupam
 entre nós. O Espírito de um sábio pode, pois, não saber
 mais do que quando estava na Terra, desde que não haja
 progredido como Espírito.”
-
-## item 26
-
 26.a. O sábio, ao se tornar Espírito, reconhece seus erros
 científicos?
 “Se chegou a um grau bastante elevado, para se achar
 livre da sua vaidade e compreender que o seu desenvolvimento não é completo, reconhece-os e os confessa sem pejo.
 Mas, se ainda se não desmaterializou bastante, pode conservar alguns dos preconceitos de que se achava imbuído
 na Terra.”
-
-## item 27
-
 27.a. Poderia um médico, evocando os Espíritos de seus
 clientes que morreram, obter esclarecimentos sobre o que
 lhes determinou a morte, sobre as faltas que haja
@@ -530,9 +449,6 @@ fora mister que ele fizesse esse estudo de modo sério, assíduo, com um fim hum
 ## item 294
 
 **294. Sobre as invenções e descobertas.**
-
-## item 28
-
 28.a. Podem os Espíritos guiar os homens nas pesquisas científicas e nas descobertas?
 “A ciência é obra do gênio; só pelo trabalho deve ser adquirida, pois
 só pelo trabalho é que o homem se adianta no seu caminho. Que mérito
@@ -549,9 +465,6 @@ Admirável figura, que pinta a condição em que ele se encontra nesse
 mundo. Tem que progredir em tudo pelo esforço no trabalho. Se lhe
 dessem as coisas inteiramente prontas, de que lhe serviria a
 inteligência? Seria como o estudante cujos deveres um outro faça.”
-
-## item 29
-
 29.a. O sábio e o inventor nunca são assistidos, em suas pesquisas, pelos Espíritos?
 “Oh! isto é muito diferente. Quando há chegado o tempo de uma
 descoberta, os Espíritos encarregados de lhe dirigirem a marcha procuram
@@ -581,9 +494,6 @@ prudente não dar acolhida, senão com a maior reserva.
 ## item 295
 
 **295. Sobre os tesouros ocultos.**
-
-## item 30
-
 30.a. Podem os Espíritos fazer que se descubram tesouros?
 “Os Espíritos superiores não se ocupam com essas coisas; mas, os
 zombeteiros frequentemente indicam tesouros que não existem, ou se
@@ -591,9 +501,6 @@ comprazem em apontá-los num lugar, quando se acham em lugar oposto. Isso
 tem a sua utilidade, para mostrar que a verdadeira riqueza está no
 trabalho. Se a Providência destina tesouros ocultos a alguém, esse os
 achará naturalmente; de outra forma, não.”
-
-## item 31
-
 31.a. Que se deve pensar da crença nos Espíritos guardiães de tesouros ocultos?
 “Os Espíritos que ainda não estão desmaterializados se apegam às
 coisas. Avarentos, que ocultaram seus tesouros, podem, depois de mortos,
@@ -630,9 +537,6 @@ anunciara.
 ## item 296
 
 **296. Sobre outros mundos.**
-
-## item 32
-
 32.a. Que confiança se pode depositar nas descrições que os Espíritos fazem dos diferentes mundos?
 “Depende do grau de adiantamento real
 dos Espíritos que dão essas descrições, pois bem deveis compreender que

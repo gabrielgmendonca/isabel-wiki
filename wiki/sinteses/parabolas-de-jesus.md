@@ -172,7 +172,7 @@ Três eixos atravessam o conjunto das parábolas e as conectam aos pilares da co
 
 2. **Caridade efetiva, não retórica.** Dois filhos, casa sobre a rocha, figueira seca, dez virgens, trabalhadores da última hora — todas convergem no mesmo ponto: *fé sem obras é morta*. É a leitura espírita do "fora da caridade não há salvação" (ESE, cap. XV, item 5; ver [[wiki/aprofundamentos/fora-da-caridade-nao-ha-salvacao]]).
 
-3. **Progresso como lei natural.** Semente que cresce por si, grão de mostarda, fermento, grão de trigo — o bem e a Doutrina se propagam silenciosamente, por crescimento orgânico, não por imposição. O progresso é a lei divina estruturante (LE, q. 776–800) e as parábolas dão a imagem pedagógica dessa lei.
+3. **Progresso como lei natural.** Semente que cresce por si, grão de mostarda, fermento, grão de trigo — o bem e a Doutrina se propagam silenciosamente, por crescimento orgânico, não por imposição. O progresso é a lei divina estruturante (LE, q. 776–802) e as parábolas dão a imagem pedagógica dessa lei.
 
 ---
 

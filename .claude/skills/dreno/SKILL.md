@@ -1,11 +1,11 @@
 ---
 name: dreno
-description: Contrapeso do /critica — FECHA rascunhos em vez de abrir. Promove a `ativo` os rascunhos cujo diferido do ROADMAP §11 já foi resolvido (determinístico, zero tokens), tria os rascunhos do /ingest em esboço vs candidata, e revisa um lote pequeno de candidatas com agente barato. Feito para rodar 1×/dia via cron. Use com /dreno, /dreno N, /dreno --dry, "drenar rascunhos", "promover rascunhos".
+description: Contrapeso do /critica — FECHA rascunhos em vez de abrir. Promove a `ativo` os rascunhos cujo diferido do ROADMAP §11 já foi resolvido (determinístico, zero tokens), tria os rascunhos do /ingest em esboço vs candidata, e revisa um lote pequeno de candidatas com agente barato. Rodar à mão, quando houver o que drenar. Use com /dreno, /dreno N, /dreno --dry, "drenar rascunhos", "promover rascunhos".
 ---
 
 # /dreno
 
-Gatilhos: `/dreno` · `/dreno <N>` · `/dreno --dry` · cron diário (`scripts/loop-diario.sh`)
+Gatilhos: `/dreno` · `/dreno <N>` · `/dreno --dry`
 
 O `/critica` e o `/autocritica` **abrem** trabalho: toda página com achado doutrinário diferido vira `status: rascunho` + item no ROADMAP §11. Sem contrapeso, o loop só acumula: a crítica difere em quase todas as páginas que audita (92% na medição de jul/2026), então cada lote vira quase só rascunho novo, e ninguém os drenaria. Para o tamanho atual da fila, contar `status: rascunho` em `wiki/` e os `[ ]` do ROADMAP §11.
 

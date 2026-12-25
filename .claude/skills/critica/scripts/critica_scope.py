@@ -14,6 +14,7 @@ auto-fix marcaria a página suja para sempre (loop de re-crítica).
 
 Subcomandos:
     scope   (default) — emite JSON das páginas devidas. Read-only.
+    touch             — aceita conserto manual sem devolver a página à fila.
     record            — atualiza o estado após um run (recomputa hashes).
 
 Uso:
@@ -42,9 +43,9 @@ STATE_PATH = Path(__file__).resolve().parents[1] / "state" / "critica-state.json
 
 # Tipos que NÃO recebem crítica doutrinária por design:
 # - capítulos/índices bíblicos são texto-fonte (Escritura), não conteúdo
-#   curado; divergência com o Pentateuco se trata em wiki/divergencias/, não na
+#   curado, e o Pentateuco publicado é cópia do raw; divergência com o Pentateuco se trata em wiki/divergencias/, não na
 #   transcrição literal.
-SKIP_TIPOS = {"capitulo-biblico", "livro-biblico"}
+SKIP_TIPOS = {"capitulo-biblico", "livro-biblico", "capitulo-pentateuco", "obra-pentateuco"}
 
 # Peso de prioridade por tipo: menor = mais prioritário. Doutrina densa antes
 # de páginas descritivas.
@@ -106,6 +107,20 @@ def _due_reason(path_str: str, fm: dict, sha: str, state_pages: dict) -> str | N
     return None
 
 
+def sinais_de_suspeita(pages: list[Path]) -> dict[str, int]:
+    """Triagem grátis antes do Opus: aspas que não batem com a fonte ao pé da letra
+    (abaixo do literal, acima do limiar do lint) + paráfrases do Pentateuco. Não
+    prova erro — diz por onde a leitura cara rende mais."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "lint" / "scripts"))
+    from lint_wiki import _auditar_aspas, _logical_lines, check_literal_quote_exists
+
+    n: dict[str, int] = {}
+    achados, _ = _auditar_aspas(pages, 0.9, linhas=_logical_lines)
+    for path in [a.path for a in achados] + [i["path"] for i in check_literal_quote_exists(pages)["items"]]:
+        n[path] = n.get(path, 0) + 1
+    return n
+
+
 def compute_scope(args: argparse.Namespace) -> dict:
     state = load_state()
     state_pages = state.get("pages", {})
@@ -150,8 +165,14 @@ def compute_scope(args: argparse.Namespace) -> dict:
             "last_critica_date": entry.get("last_critica_date"),
         })
 
+    if args.suspeita:
+        suspeitas = sinais_de_suspeita([Path(p["path"]) for p in due])
+        for p in due:
+            p["suspeita"] = suspeitas.get(p["path"], 0)
+
     def sort_key(p: dict):
         return (
+            -p.get("suspeita", 0),
             REASON_ORDER.get(p["reason"], 9),
             TIPO_WEIGHT.get(p["tipo"], 2),
             # mais antigo (ou nunca) primeiro: atualizado_em ascendente
@@ -230,6 +251,26 @@ def cmd_record(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_touch(args: argparse.Namespace) -> int:
+    """Conserto manual já conferido (typo, locus, aspa trocada pelo literal): atualiza
+    o hash sem mexer na data nem no veredito, e a página não volta à fila cara."""
+    state = load_state()
+    tocadas = 0
+    for p in args.paginas:
+        entry = state.get("pages", {}).get(str(p))
+        if entry is None or not p.exists():
+            sys.stderr.write(f"aviso: nunca criticada ou inexistente, pulando: {p}\n")
+            continue
+        fm, _ = parse_frontmatter(p)
+        entry["content_sha"] = body_sha(p)
+        # `atualizado_em` posterior à crítica também a devolveria à fila.
+        entry["last_critica_date"] = max(entry["last_critica_date"], str(fm.get("atualizado_em", "") or ""))
+        tocadas += 1
+    save_state(state)
+    print(json.dumps({"touched": tocadas}))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Escopo e histórico do /critica.")
     sub = parser.add_subparsers(dest="cmd")
@@ -243,6 +284,7 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--status", metavar="STATUS", help="Só páginas com este status (ex.: ativo).")
         p.add_argument("--include-biblia", action="store_true", help="Inclui capítulos/índices bíblicos.")
         p.add_argument("--include-meta", action="store_true", help="Inclui páginas com index: false.")
+        p.add_argument("--suspeita", action="store_true", help="Ordena pelas páginas com mais aspas não literais (grátis).")
         p.add_argument("--format", choices=("json", "summary"), default="json", help="Formato de saída.")
 
     rec = sub.add_parser("record", help="Atualiza o estado após um run.")
@@ -250,7 +292,12 @@ def main(argv: list[str] | None = None) -> int:
     rec.add_argument("--date", metavar="YYYY-MM-DD", help="Data da crítica (default: hoje).")
     rec.add_argument("--timestamp", metavar="TS", help="Carimbo de last_run (default: igual a --date).")
 
+    tch = sub.add_parser("touch", help="Aceita um conserto manual sem devolver a página à fila.")
+    tch.add_argument("paginas", nargs="+", type=Path)
+
     args = parser.parse_args(argv)
+    if args.cmd == "touch":
+        return cmd_touch(args)
     if args.cmd == "record":
         return cmd_record(args)
     return cmd_scope(args)

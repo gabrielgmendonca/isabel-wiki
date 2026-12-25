@@ -41,6 +41,14 @@ jobs:
       - name: Install dependencies
         run: cd /tmp/quartz && npm ci
 
+      # A página de estatísticas é retrato do dia do deploy, não do último /stats.
+      # Se falhar (rede do nltk), publica a versão versionada em vez de travar.
+      - name: Refresh statistics page
+        continue-on-error: true
+        run: |
+          pip install --quiet networkx nltk pyyaml
+          python3 .claude/skills/stats/scripts/stats_wiki.py
+
       - name: Copy content and config
         run: |
           cp -r wiki /tmp/quartz/content/wiki
@@ -73,8 +81,14 @@ jobs:
       - name: Prepare titles, summaries and links for readers (keep last)
         run: python3 scripts/prepare_reader.py --apply /tmp/quartz/content
 
+      - name: Lint transformed content
+        run: python3 .claude/skills/lint/scripts/lint_wiki.py --include-pipeline /tmp/quartz/content
+
       - name: Build
-        run: cd /tmp/quartz && npx quartz build
+        run: |
+          inicio=$SECONDS
+          (cd /tmp/quartz && npx quartz build)
+          python3 scripts/check_site.py /tmp/quartz/public --segundos $((SECONDS - inicio))
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

@@ -182,7 +182,7 @@ if [[ $KEEP_BRANCH -eq 0 && $DRY_RUN -eq 0 && $USE_MERGE -eq 0 ]]; then
   echo "→ apagando branch $CURRENT_BRANCH (mergeada)"
   git checkout --detach >/dev/null 2>&1 || true
   # Resíduo conhecido: se o upstream da branch é origin/<branch> (ela foi
-  # empurrada para um PR — o `abre_pr` do loop-diario.sh faz isso com `-u`), o
+  # empurrada para um PR com `-u`), o
   # rebase deixa esse ref obsoleto e o -d recusa mesmo com a branch mergeada em
   # main. Tirar o upstream faz o -d cair no teste contra HEAD e passar, sem
   # precisar de -D (que o /land proíbe).

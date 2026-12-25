@@ -74,6 +74,11 @@ export function renderPage(
   visit(root, "element", (node, _index, _parent) => {
     if (node.tagName === "blockquote") {
       const classNames = (node.properties?.className ?? []) as string[]
+      // callout é um <blockquote> no HTML: sem papel, o leitor de tela o anuncia
+      // como citação — e aqui ele é aviso, não palavra de Kardec.
+      if (classNames.includes("callout")) {
+        node.properties.role = "note"
+      }
       if (classNames.includes("transclude")) {
         const inner = node.children[0] as Element
         const transcludeTarget = inner.properties["data-slug"] as FullSlug

@@ -17,9 +17,6 @@ Hierarquia de autoridade: ensinamentos de Jesus (Evangelhos) → Pentateuco de K
   `uv run python scripts/cite.py <SIGLA> "<ref>"` e compare o texto literal com o que a página afirma.
   "Não encontrada" pode ser limite do parser, não prova de fabricação — na dúvida, não acuse.
 - Para citações de autores complementares (Léon Denis, Chico Xavier etc.), busque o texto-fonte na coleção raw via `mcp__qmd__query` (`collections=["raw"]`, `intent` claro, `lex` + `vec`). qmd não dá texto literal garantido — confiança menor.
-- Rode o lint determinístico da página e leia o JSON:
-  `uv run python .claude/skills/lint/scripts/lint_wiki.py --file <PÁGINA>`
-- Carregue de `data/terminologia.json` os vocabulários relevantes (por tema/fontes) para o eixo 3.
 
 Seja econômico em rodadas: agrupe chamadas independentes (vários `cite.py` num só Bash com `;`, várias buscas em paralelo).
 
@@ -27,17 +24,14 @@ Seja econômico em rodadas: agrupe chamadas independentes (vários `cite.py` num
 
 - **EIXO 1 (divergência com o Pentateuco):** a página afirma algo que contradiz o Pentateuco sem já registrar a tensão (sem `> [!warning]` nem link a `wiki/divergencias/`)? Só conta divergência real e ainda não-registrada.
 - **EIXO 2 (citação incorreta):** o trecho citado realmente sustenta a afirmação? O locus é o certo? Distinga: (a) *typo de locus* — o texto certo existe noutro locus que `cite.py` confirma sustentar a afirmação; (b) *deturpação* — a própria afirmação está errada.
-- **EIXO 3 (padrão editorial):** estrutura por tipo, seção `## Fontes`, formato de citação, terminologia canônica (`data/terminologia.json`; vocabulários `auto_fix=true` têm forma canônica fixa).
+- **EIXO 3 (tom e enquadramento):** a página editorializa, relativiza Kardec, trata nível 3/4 como norma, ou apresenta leitura do redator como ensino de Kardec? Só isso. Estrutura por tipo é guia, não norma (`convencoes-frontmatter.md`): seção ausente ou extra não é achado.
 
-Não existe eixo 4 (tags/wikilinks): é lint (`check_unlinked_concept_mention`, `check_tag_coverage`), grátis, em todo push. Se notar wikilink ou tag faltando, **ignore**. Você é a camada cara: gaste token só no que exige juízo semântico (princípio das 3 camadas, ROADMAP §5).
+O que o lint confere, você **ignora**, mesmo se notar: `## Fontes`, frontmatter, formato de citação, nomes canônicos, terminologia, tags, wikilinks, intervalos de questões do LE, existência da aspa na obra citada (Pentateuco e complementares). Você é a camada cara: gaste token só no que exige juízo semântico (princípio das 3 camadas, ROADMAP §5).
 
 ## PASSO 4 — Aplique só correções seguras, e só na própria página
 
-Uma chamada por correção:
-
 - Typo de locus (eixo 2) **somente** se `cite.py` provar que o novo locus sustenta a afirmação existente:
   `uv run python .claude/skills/critica/scripts/critica_apply.py replace-text --path <PÁGINA> --line <N> --from "<cit antiga>" --to "<cit nova>"`
-- Drift de terminologia de vocabulário `auto_fix=true` (eixo 3): mesmo comando, `--from "<forma drift>" --to "<forma canônica>"`.
 
 Se `DRYRUN: true`: não rode `critica_apply.py` (o sentinela o recusaria de qualquer forma). Apenas proponha em `applied` o que faria, com `action.detail` começando por "DRY-RUN —".
 

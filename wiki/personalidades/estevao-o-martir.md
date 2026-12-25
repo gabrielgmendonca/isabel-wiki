@@ -31,7 +31,7 @@ Três aspectos tornam Estêvão especialmente significativo para o estudo espír
    Paralelo direto a "Pai, perdoa-lhes, porque não sabem o que fazem" (Lc 23:34). Estêvão demonstra que a moral evangélica do **amor aos inimigos** (ESE, cap. XII) é humanamente viável — não apenas ideal do Mestre, mas prática possível aos discípulos.
 
 3. **"Adormeceu" — vocabulário da imortalidade.**
-   O verbo grego *ekoimēthē* ("adormeceu") é o mesmo usado para Lázaro (Jo 11:11–13) e torna-se um dos termos preferidos do NT para a morte do justo (1 Ts 4:13–15). Registra a **continuidade da vida** — a morte como sono do corpo, não extinção do Espírito (LE, q. 149–164).
+   O verbo grego *ekoimēthē* ("adormeceu") é o mesmo usado para Lázaro (Jo 11:11–13) e torna-se um dos termos preferidos do NT para a morte do justo (1 Ts 4:13–15). Registra a **continuidade da vida** — a morte como sono do corpo, não extinção do Espírito (LE, q. 149–165).
 
 ## Entrada indireta de Paulo
 
@@ -57,6 +57,6 @@ Três aspectos tornam Estêvão especialmente significativo para o estudo espír
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Atos dos Apóstolos, caps. 6–7; 8:1; 22:20.
-- KARDEC, Allan. *O Livro dos Espíritos*. Q. 149–164, 400–418. Trad. Guillon Ribeiro. FEB.
+- KARDEC, Allan. *O Livro dos Espíritos*. Q. 149–165, 400–418. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Caps. V, XII, XVII. Trad. Guillon Ribeiro. FEB.
 - XAVIER, Francisco Cândido (Emmanuel). *Paulo e Estêvão*. Rio de Janeiro: FEB, 1942 (recepção em Pedro Leopoldo, 08/07/1941). Edição: [[raw/mediuns/chico-xavier/emmanuel/paulo-e-estevao]]. Síntese curada em [[wiki/obras/paulo-e-estevao]].

@@ -1,3 +1,4 @@
+import { tagLabel } from "./tagLabels"
 import { i18n } from "../i18n"
 import { FullSlug, joinSegments, pathToRoot } from "../util/path"
 import { JSResourceToScriptElement } from "../util/resources"
@@ -15,7 +16,9 @@ const EB_GARAMOND_HREF =
 
 export default (() => {
   const Head: QuartzComponent = ({ cfg, fileData, externalResources }: QuartzComponentProps) => {
-    const pageTitle = fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title
+    const tag = fileData.slug?.match(/^tags\/(?!index$)(.+)$/)?.[1]
+    const rawTitle = fileData.frontmatter?.title
+    const pageTitle = (tag ? rawTitle?.replace(tag, tagLabel(tag)) : rawTitle) ?? i18n(cfg.locale).propertyDefaults.title
     // aba e link compartilhado dizem de que site é a página
     const title = fileData.slug === "index" ? cfg.pageTitle : `${pageTitle} · IsAbel`
     const description =

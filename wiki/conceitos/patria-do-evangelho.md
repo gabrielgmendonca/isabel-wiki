@@ -18,7 +18,7 @@ Kardec não usa a expressão "Pátria do Evangelho" nem nomeia o Brasil como tal
 
 Os ensinos de Kardec com que o conceito dialoga são:
 
-- **(LE, q. 776-800)** — lei de progresso aplicada coletivamente: os povos progridem como os indivíduos. A ideia de missão própria de cada nação é leitura aplicada, não está nessas questões.
+- **(LE, q. 776-802)** — lei de progresso aplicada coletivamente: os povos progridem como os indivíduos. A ideia de missão própria de cada nação é leitura aplicada, não está nessas questões.
 - **(ESE, cap. III, item 4)** — pluralidade dos mundos habitados e progressão planetária; a Terra como [[wiki/conceitos/mundos-de-expiacao-e-provas|mundo de expiação e provas]] caminhando para [[wiki/conceitos/mundos-regeneradores|mundo regenerador]].
 - **(Gênese, cap. XVIII, itens 27–28)** — transição planetária; geração nova como instrumento do progresso.
 
@@ -74,6 +74,6 @@ Nenhuma identificada. O conceito é aditivo a Kardec, opera nos eixos doutrinár
 
 - XAVIER, Francisco Cândido (Humberto de Campos). *[[wiki/obras/brasil-coracao-do-mundo-patria-do-evangelho|Brasil, Coração do Mundo]], Pátria do Evangelho*. Rio de Janeiro: FEB, 1938.
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. Rio de Janeiro: FEB, 1939 — caps. 20 e 23–25.
-- KARDEC, Allan. *O Livro dos Espíritos*, q. 776-800 — lei do progresso.
+- KARDEC, Allan. *O Livro dos Espíritos*, q. 776-802 — lei do progresso.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. III — pluralidade dos mundos habitados.
 - KARDEC, Allan. *A Gênese*, cap. XVIII — transição planetária.

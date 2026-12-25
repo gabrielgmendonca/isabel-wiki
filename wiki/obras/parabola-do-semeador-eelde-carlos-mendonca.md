@@ -68,7 +68,7 @@ Marcos 4:13 — *"se não compreendeis essa parábola, como podereis entender to
 
 ### Os solos como estágios, não como categorias fixas
 
-Esta formulação é da wiki, a partir do que a palestra diz sobre a lei do progresso. Os quatro solos não descrevem **tipos** de pessoas (como se houvesse um grupo permanentemente indiferente, outro permanentemente entusiasmado-mas-superficial etc.), mas **estágios** pelos quais o mesmo Espírito passa em sua jornada evolutiva. A Lei do Progresso garante que cedo ou tarde todos atingirão a terra boa — porque o progresso é estrutural, não opcional (LE, q. 776-800).
+Esta formulação é da wiki, a partir do que a palestra diz sobre a lei do progresso. Os quatro solos não descrevem **tipos** de pessoas (como se houvesse um grupo permanentemente indiferente, outro permanentemente entusiasmado-mas-superficial etc.), mas **estágios** pelos quais o mesmo Espírito passa em sua jornada evolutiva. A Lei do Progresso garante que cedo ou tarde todos atingirão a terra boa — porque o progresso é estrutural, não opcional (LE, q. 776-802).
 
 Pela lei do progresso, que alcança todos os seres da criação, cedo ou tarde todos os habitantes do planeta desenvolverão o aprendizado espiritual necessário. (síntese de Carlos Mendonça, *Parábola do Semeador EELDE*, parte 2)
 
@@ -104,4 +104,4 @@ O fechamento da série (parte 4) introduz um eixo que a versão condensada não 
 - Mendonça, Carlos. "Parábola do Semeador — EELDE (parte 4)". Disponível em: <https://www.youtube.com/watch?v=FA_rLT2v868>.
 - *Novo Testamento*. S. Marcos, 4:1-25; 1 Coríntios 3:8-9.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. XVII. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Livro dos Espíritos*, q. 776-800 (Lei do Progresso). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Espíritos*, q. 776-802 (Lei do Progresso). Trad. Guillon Ribeiro. FEB.

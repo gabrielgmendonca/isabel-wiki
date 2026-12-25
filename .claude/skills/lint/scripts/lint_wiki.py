@@ -48,7 +48,7 @@ from kardec_structure import (  # noqa: E402
 )
 from link_citations import KARDEC_RE  # noqa: E402
 from auditar_aspas import auditar as _auditar_aspas  # noqa: E402
-from cite import literal_text  # noqa: E402
+from cite import le_chapter_questions, literal_text  # noqa: E402
 from reverse_locus import (  # noqa: E402
     _ELISION_RE,
     classify,
@@ -785,6 +785,41 @@ def check_citation_resolves(pages: list[Path]) -> dict:
     # não só registra aviso. Captura typo de número, parte inexistente e cap.
     # fora do range; NÃO captura deturpação semântica (ROADMAP §4).
     return {"severity": "error", "count": len(items), "items": items}
+
+
+_LE_RANGE_RE = re.compile(r"(?<![\d:.])(\d{1,4})\s*[-–]\s*(\d{1,4})(?![\d:])")
+_LE_CTX_RE = re.compile(r"\bLE\b|Livro dos Espíritos|\bq\.|quest", re.IGNORECASE)
+_LEI_NOME_RE = re.compile(r"lei d[aeo]s? [a-zç]+", re.IGNORECASE)
+
+
+def check_le_ranges(pages: list[Path]) -> dict:
+    """Check (warning) — intervalo de questões do LE que quase coincide com um
+    capítulo (começa na 1ª questão e erra o fim por até 3), ou que leva o nome de
+    uma lei moral e invade o capítulo seguinte. Os limites vêm do texto do LE, não
+    de tabela: "Lei do Progresso (LE, q. 776–800)" termina de fato na 802.
+    """
+    caps = {ini: (titulo, fim) for titulo, ini, fim in le_chapter_questions()}
+    fins = {fim for _, fim in caps.values()}
+    items: list[dict] = []
+    for page in pages:
+        if "biblia" in page.parts or "pentateuco" in page.parts:
+            continue
+        body = strip_inline_code(page.read_text(encoding="utf-8"))
+        for i, line in enumerate(body.splitlines(), 1):
+            for m in _LE_RANGE_RE.finditer(line):
+                a, b = int(m[1]), int(m[2])
+                if a < 60 or a not in caps or not _LE_CTX_RE.search(line):
+                    continue  # nos capítulos iniciais, "1–13" é recorte comum
+                titulo, fim = caps[a]
+                rotulo = _LEI_NOME_RE.findall(_fold(line[max(0, m.start() - 60):m.start()]))
+                quase = b not in fins and abs(b - fim) <= 3
+                invade = b > fim and b in fins and any(r in _fold(titulo) for r in rotulo[-1:])
+                if quase or invade:
+                    items.append({
+                        "path": str(page), "line": i, "range": m[0],
+                        "detail": f"q. {m[0]}: o capítulo \"{titulo}\" vai de {a} a {fim}",
+                    })
+    return {"severity": "warning", "count": len(items), "items": items}
 
 
 # ─── check_literal_quote_exists ────────────────────────────────────────────────
@@ -2037,7 +2072,23 @@ def check_frontmatter(pages: list[Path]) -> dict:
         allowed_status = valid_status_divergencia if fm["tipo"] == "divergencia" else valid_status
         if fm["status"] not in allowed_status:
             items.append({"path": str(page), "detail": f"status inválido: {fm['status']}"})
+        lida = str(fm.get("revisao_humana", ""))
+        if lida and not (re.fullmatch(r"\d{4}-\d{2}-\d{2}", lida) and lida <= datetime.now().date().isoformat()):
+            items.append({"path": str(page), "detail": f"revisao_humana deve ser data AAAA-MM-DD já passada: {lida}"})
     return {"severity": "error", "count": len(items), "items": items}
+
+
+def check_alt_text(pages: list[Path]) -> dict:
+    """Check (warning) — imagem ou <iframe> sem texto alternativo. Vídeo do YouTube
+    fica de fora: o build põe o título da página (`embed_youtube_clips.py`).
+    """
+    items: list[dict] = []
+    for page in pages:
+        for i, line in enumerate(strip_inline_code(page.read_text(encoding="utf-8")).splitlines(), 1):
+            sem_alt = [u for u in re.findall(r"!\[\s*\]\(([^)\s]+)", line) if "youtu" not in u]
+            sem_alt += [t for t in re.findall(r"<(?:iframe|img)\b[^>]*>", line) if not re.search(r"\b(?:title|alt)=\"[^\"]", t)]
+            items += [{"path": str(page), "line": i, "detail": f"sem texto alternativo: {x[:80]}"} for x in sem_alt]
+    return {"severity": "warning", "count": len(items), "items": items}
 
 
 SLIDES_DIR = Path("slides")
@@ -2459,6 +2510,7 @@ CHECK_REGISTRY = {
     "fontes_missing": check_fontes_section,
     "citation_format": check_citation_format,
     "citation_resolves": check_citation_resolves,
+    "le_ranges": check_le_ranges,
     "literal_quote_exists": check_literal_quote_exists,
     "quote_misattributed": check_quote_misattributed,
     "quote_fabricated": check_quote_fabricated,
@@ -2479,6 +2531,7 @@ CHECK_REGISTRY = {
     "mundos_habitados_naming": check_mundos_habitados_naming,
     "kardequiano": check_kardequiano,
     "skills_consistency": check_skills_consistency,
+    "alt_text": check_alt_text,
     "raw_excluded": check_raw_excluded,
     "raw_layout": check_raw_layout,
     "direitos_obras": check_direitos_obras,
@@ -2499,6 +2552,7 @@ SINGLE_FILE_CHECKS = (
     "fontes_missing",
     "citation_format",
     "citation_resolves",
+    "le_ranges",
     "quote_misattributed",
     "quote_fabricated",
     "quote_in_cited_work",
@@ -2512,6 +2566,7 @@ SINGLE_FILE_CHECKS = (
     "quote_proportion",
     "mundos_habitados_naming",
     "kardequiano",
+    "alt_text",
 )
 
 
@@ -2577,9 +2632,50 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     p.add_argument("--file", metavar="PATH",
                    help="Modo single-file: roda apenas checks isoláveis sobre PATH "
                         "(consumido pelo hook PostToolUse). Incompatível com --check/--skip.")
+    p.add_argument("--include-pipeline", metavar="CONTENT",
+                   help="Relinta a cópia do build em CONTENT (content/ do Quartz), depois dos "
+                        "transforms, e sai. Usado pelo deploy.")
     p.add_argument("--list-checks", action="store_true",
                    help="Lista os checks (nome, descrição do docstring, modo) e sai.")
     return p.parse_args(argv)
+
+
+def lint_pipeline(content: Path) -> dict:
+    """Relinta a cópia já transformada pelo build (`link_citations`, glossário,
+    embeds, direitos, `prepare_reader`): alvo interno que não existe e sintaxe que
+    vazaria crua no HTML. `content` é a pasta `content/` do Quartz.
+    """
+    paginas = {p.relative_to(content).with_suffix("").as_posix() for p in content.rglob("*.md")}
+    paginas |= {k.removesuffix("/index") for k in paginas if k.endswith("/index")}
+    ancoras: dict[str, set[str]] = {}
+    items: list[dict] = []
+    for page in sorted(content.glob("wiki/**/*.md")) + [content / "index.md"]:
+        rel = page.relative_to(content).as_posix()
+        text = page.read_text(encoding="utf-8")
+        body = strip_inline_code(text)
+        for i, line in enumerate(body.splitlines(), 1):
+            alvos = re.findall(r"(?<!!)\[\[([^\]|\\]+)", line)
+            alvos += re.findall(r"\]\(((?:\.\./|/)*wiki/[^)\s]+)\)", line)
+            for alvo in alvos:
+                caminho, _, anc = re.sub(r"^(?:\.\./|/)+", "", alvo.strip()).partition("#")
+                caminho = caminho.rstrip("/").removesuffix(".md")
+                if not caminho.startswith("wiki/"):
+                    continue
+                if caminho not in paginas:
+                    items.append({"path": rel, "line": i, "detail": f"link quebrado pelo build: {alvo}"})
+                elif anc and caminho.startswith(("wiki/pentateuco/", "wiki/biblia/")):
+                    if caminho not in ancoras:
+                        f = content / f"{caminho}.md"
+                        f = f if f.exists() else content / caminho / "index.md"
+                        ancoras[caminho] = {
+                            re.sub(r"[^\w-]", "", h.lower().replace(" ", "-"))
+                            for h in re.findall(r"^#+ (.+?)\s*$", f.read_text(encoding="utf-8"), re.MULTILINE)
+                        }
+                    if anc not in ancoras[caminho] and re.sub(r"[^\w-]", "", anc.lower().replace(" ", "-")) not in ancoras[caminho]:
+                        items.append({"path": rel, "line": i, "detail": f"âncora inexistente: {alvo}"})
+            if re.search(r"\[\[[^\]]*\[\[|\]\([^)]*\[\[|<abbr[^>]*<", line):
+                items.append({"path": rel, "line": i, "detail": f"marcação aninhada: {line[:100]}"})
+    return {"severity": "error", "count": len(items), "items": items}
 
 
 def list_checks() -> list[dict]:
@@ -2622,6 +2718,11 @@ def main(argv: list[str] | None = None):
     if args.list_checks:
         print(json.dumps(list_checks(), ensure_ascii=False, indent=2))
         return
+
+    if args.include_pipeline:
+        result = lint_pipeline(Path(args.include_pipeline))
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        sys.exit(1 if result["count"] else 0)
 
     if not WIKI_DIR.exists():
         print(json.dumps({"error": "Diretório wiki/ não encontrado"}), file=sys.stdout)

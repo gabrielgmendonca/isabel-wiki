@@ -224,7 +224,7 @@ Chico lê o poema que acaba de psicografar, e Almir Guimarães anuncia a assinat
 
 **Nas obras de Chico Xavier.** Emmanuel resume, no prefácio de *Brasil, Coração do Mundo, Pátria do Evangelho*, que "o Brasil terá a sua expressão imortal na vida do Espírito, representando a fonte de um pensamento novo" (Humberto de Campos / Chico Xavier, *Brasil, Coração do Mundo, Pátria do Evangelho*, Prefácio de Emmanuel, item 9). Em *A Caminho da Luz*, a América é apresentada como destino da civilização futura (ver [[wiki/obras/a-caminho-da-luz]] e [[wiki/conceitos/patria-do-evangelho]]).
 
-**No Pentateuco.** Kardec não trata do Brasil como pátria do Evangelho. A tese é elaboração de nível 3, que o [[wiki/conceitos/patria-do-evangelho|conceito]] lê como aplicação da lei de progresso (LE, q. 776-800), sem contradizer Kardec. Nada no Pentateuco atribui a um povo prerrogativa espiritual.
+**No Pentateuco.** Kardec não trata do Brasil como pátria do Evangelho. A tese é elaboração de nível 3, que o [[wiki/conceitos/patria-do-evangelho|conceito]] lê como aplicação da lei de progresso (LE, q. 776-802), sem contradizer Kardec. Nada no Pentateuco atribui a um povo prerrogativa espiritual.
 
 > [!note] Autoria do poema
 > A atribuição a Castro Alves vem do mediador do programa, no fim da leitura. Como todo texto psicografado, a autoria espiritual depende da identificação do comunicante e se julga também pelo conteúdo (LM, 2ª parte, cap. XXIV, item 255).
@@ -271,6 +271,6 @@ Chico lê o poema que acaba de psicografar, e Almir Guimarães anuncia a assinat
 - (Humberto de Campos / Chico Xavier, *Boa Nova*): [[raw/mediuns/chico-xavier/humberto-de-campos/boa-nova]].
 - (Humberto de Campos / Chico Xavier, *Brasil, Coração do Mundo, Pátria do Evangelho*): [[raw/mediuns/chico-xavier/humberto-de-campos/brasil-coracao-do-mundo-patria-do-evangelho]].
 - Evangelhos e epístola: [[wiki/biblia/mateus/5|Mt 5:17]], [[wiki/biblia/mateus/7|Mt 7:20]], [[wiki/biblia/lucas/2|Lc 2:14]], [[wiki/biblia/joao/10|Jo 10:16]], [[wiki/biblia/tito/3|Tt 3:1-2]].
-- (LE, q. 625), (LE, q. 776-800), (LE, q. 829).
+- (LE, q. 625), (LE, q. 776-802), (LE, q. 829).
 - (LM, 2ª parte, cap. XXIV, item 255).
 - (ESE, cap. I, item 3), (ESE, cap. XI, item 7), (ESE, cap. XV, itens 7, 9 e 10).

@@ -1,5 +1,11 @@
 const scales = ["sm", "md", "lg", "xl"] as const
 type Scale = (typeof scales)[number]
+const names: Record<Scale, string> = {
+  sm: "pequeno",
+  md: "normal",
+  lg: "grande",
+  xl: "muito grande",
+}
 
 const saved = (localStorage.getItem("font-scale") as Scale | null) ?? "md"
 if (saved !== "md") {
@@ -20,6 +26,8 @@ const shift = (delta: number) => {
   const idx = scales.indexOf(cur)
   const next = Math.max(0, Math.min(scales.length - 1, idx + delta))
   apply(scales[next])
+  const status = document.getElementById("fontsize-status")
+  if (status) status.textContent = `Tamanho do texto: ${names[scales[next]]}`
 }
 
 document.addEventListener("nav", () => {

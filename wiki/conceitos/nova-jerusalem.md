@@ -87,7 +87,7 @@ A imagem não tem paralelo direto na Codificação, mas converge funcionalmente 
 
 ### "Eis que faço novas todas as coisas" (21:5)
 
-A frase resume o sentido de Kardec da [[wiki/conceitos/leis-morais/lei-do-progresso|Lei do Progresso]]: a renovação não é restauração de um estado inicial perdido (paradigma Edênico do AT), é **emergência de uma fase superior** que a humanidade alcança pela marcha cumulativa do progresso (LE q. 776–800). O verbo no presente contínuo (*"faço"*, gr. *poiō*) sugere ação contínua, não evento único.
+A frase resume o sentido de Kardec da [[wiki/conceitos/leis-morais/lei-do-progresso|Lei do Progresso]]: a renovação não é restauração de um estado inicial perdido (paradigma Edênico do AT), é **emergência de uma fase superior** que a humanidade alcança pela marcha cumulativa do progresso (LE q. 776–802). O verbo no presente contínuo (*"faço"*, gr. *poiō*) sugere ação contínua, não evento único.
 
 ## Aplicação prática
 
@@ -117,6 +117,6 @@ Em estudos e palestras, a "nova Jerusalém" é instrumento útil para:
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Apocalipse 21:1–22:5.
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. **Cap. XVIII** ("Os tempos chegados") — itens 1–35 (não cita o Apocalipse).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. **Cap. III** ("Há muitas moradas na casa de meu Pai"), itens 2–19; cap. XVII (sede perfeitos).
-- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 776–800 (Lei do Progresso); q. 911 (vontade firme); q. 1009 (contra a eternidade das penas); q. 116 (universalismo do progresso).
+- KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 776–802 (Lei do Progresso); q. 911 (vontade firme); q. 1009 (contra a eternidade das penas); q. 116 (universalismo do progresso).
 - KARDEC, Allan. *Viagem Espírita em 1862*. Trad. Wallace Leal V. Rodrigues. IDE. Discurso III (caridade, reforma social e transição planetária).
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. FEB, 1939. **Caps. 24–25** (transição planetária; nova era; seleção espiritual).

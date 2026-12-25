@@ -19,6 +19,7 @@ O que faz em cada página:
   (o Markdown juntava tudo num parágrafo);
 - página com pasta homônima (`pinga-fogo.md` + `pinga-fogo/`) vira o `index.md` da
   pasta: o Quartz publicava as duas, e a da pasta saía com todos os links quebrados;
+- em Kardec na íntegra, restos de markup da digitalização (`****`, `\\*`, itálico partido);
 - marcadores de rodapé `[[1]](#_ftn1)` viram sobrescrito;
 - `sequencias:` nas páginas que são passo de uma trilha ou capítulo de um livro
   publicado na íntegra (lido por SequenceNav.tsx: anterior/continuar);
@@ -298,6 +299,20 @@ def break_dialogue(body: str) -> str:
     return re.sub(r"(?<=[.?!:”\"*)])[ \t]*\n(?=[“\"*A-ZÀ-Ú]|[a-z]\) )", "  \n", body)
 
 
+def clean_markup(body: str) -> str:
+    """Restos de formatação da digitalização, só nas páginas de Kardec na íntegra.
+
+    `\\*nota\\*\\*` é chamada de rodapé (vira sobrescrito); `****` é negrito vazio;
+    `*varieda**de*` é um itálico partido em dois. O texto não muda.
+    """
+    body = re.sub(r"(?:\\\*)+", lambda m: f"<sup>{m.group(0)}</sup>", body)
+    body = re.sub(r"(?<!\*)\*{4}(?!\*)", "", body)
+    partido = re.compile(r"(?<!\*)\*(?![\s*])([^*\n]+)\*\*([^*\n]+)\*(?!\*)")
+    while (novo := partido.sub(lambda m: f"*{m[1]}{'' if m[1][-1].isalnum() else ' '}{m[2]}*", body)) != body:
+        body = novo
+    return body
+
+
 def _raw_text(m: re.Match, site: Site) -> str:
     return site.raw_title(re.search(r"raw/[^\]|\\]+", m.group("link")).group(0))
 
@@ -306,6 +321,8 @@ def transform(text: str, site: Site, key: str) -> str:
     fm, body = split_frontmatter(text)
     body = META_FONTES_RE.sub("\n", body)
     body = replace_links(body, site, key)
+    if key.startswith("wiki/pentateuco/") and not key.endswith("/index"):
+        body = clean_markup(body)
     if key.startswith("wiki/pentateuco/livro-dos-espiritos/") and not key.endswith("/index"):
         body = break_dialogue(body)
 

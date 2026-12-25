@@ -8,12 +8,33 @@ interface Options {
   links: Record<string, string>
 }
 
+// De onde vem o texto da página. Kardec e a Bíblia são transcrição da edição
+// citada; o resto é síntese escrita com IA — e só leva a marca de revisada quando
+// uma pessoa a leu e preencheu `revisao_humana:` no frontmatter.
+function provenance(fileData: QuartzComponentProps["fileData"]): string | null {
+  const slug = fileData.slug ?? ""
+  if (/^wiki\/(pentateuco|biblia)\/.+\/(?!index$)/.test(slug)) {
+    return "Texto transcrito da edição citada, sem intervenção de IA no conteúdo."
+  }
+  // índices do Pentateuco e da Bíblia são só listas de capítulos
+  if (!slug.startsWith("wiki/") || /^wiki\/(pentateuco|biblia)\//.test(slug)) return null
+  const lida = fileData.frontmatter?.revisao_humana
+  // Editada depois de lida, a página volta a "sem revisão" sozinha.
+  const editada = String(fileData.frontmatter?.atualizado_em ?? "").slice(0, 10)
+  const data = lida && String(lida).slice(0, 10) >= editada ? String(lida).slice(0, 10).split("-").reverse().join("/") : null
+  return data
+    ? `Texto escrito com ajuda de inteligência artificial e revisado por pessoa em ${data}.`
+    : "Texto escrito com ajuda de inteligência artificial, ainda sem revisão humana completa. Confira as citações na fonte."
+}
+
 export default ((opts?: Options) => {
-  const Footer: QuartzComponent = ({ displayClass, cfg }: QuartzComponentProps) => {
+  const Footer: QuartzComponent = ({ displayClass, fileData }: QuartzComponentProps) => {
+    const origem = provenance(fileData)
     const year = new Date().getFullYear()
     const links = opts?.links ?? []
     return (
       <footer class={`${displayClass ?? ""}`}>
+        {origem && <p class="footer-provenance">{origem}</p>}
         <div class="footer-cc">
           <a
             rel="license"

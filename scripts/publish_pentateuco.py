@@ -32,7 +32,7 @@ Idempotente: re-rodar reconstrói o derivado a partir do raw.
 
 Uso:
     uv run python scripts/publish_pentateuco.py            # gera + verifica
-    uv run python scripts/publish_pentateuco.py --check    # só verifica, não escreve
+    uv run python scripts/publish_pentateuco.py --check    # só verifica (âncoras e deriva), não escreve
 """
 from __future__ import annotations
 
@@ -346,6 +346,7 @@ def publish(check_only: bool) -> int:
     manifest: dict[str, dict[str, dict[str, str]]] = {"_prefix": WIKI_PREFIX}
     written = 0
     total_anchors = 0
+    defasadas: list[str] = []
 
     for obra_slug, sigla, obra_nome, unidade in OBRAS:
         index_path = PENTATEUCO_DIR / f"{obra_slug}.index.md"
@@ -364,8 +365,11 @@ def publish(check_only: bool) -> int:
                 sigla, obra_nome, unidade, obra_slug, chap, all_lines
             )
             book_anchors.update(registered)
-            if not check_only:
-                out = WIKI_PENTATEUCO / obra_slug / chap.filename()
+            out = WIKI_PENTATEUCO / obra_slug / chap.filename()
+            if check_only:
+                if not out.exists() or out.read_text(encoding="utf-8") != content:
+                    defasadas.append(str(out.relative_to(ROOT)))
+            else:
                 out.parent.mkdir(parents=True, exist_ok=True)
                 out.write_text(content, encoding="utf-8")
                 written += 1
@@ -389,12 +393,16 @@ def publish(check_only: bool) -> int:
         f"\nTotal: {written} páginas, {total_anchors} âncoras verificadas (round-trip cite.py)."
         + ("" if check_only else f"\nManifest: {ANCHORS_PATH.relative_to(ROOT)}")
     )
+    if defasadas:
+        print("ERRO: publicado difere do que o gerador produz — rodar sem --check:\n  "
+              + "\n  ".join(defasadas), file=sys.stderr)
+        return 1
     return 0
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--check", action="store_true", help="só verifica âncoras (round-trip), não escreve")
+    ap.add_argument("--check", action="store_true", help="não escreve; falha se o publicado difere do gerado")
     args = ap.parse_args(argv)
     return publish(check_only=args.check)
 

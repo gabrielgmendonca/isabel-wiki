@@ -134,7 +134,7 @@ Com a proclamação da República, o Brasil atinge sua "maioridade coletiva". Je
 
 ## Divergências
 
-Nenhuma divergência estrutural com o Pentateuco identificada. A obra opera em registro narrativo-providencial, aditivo em relação a Kardec — figuras (Ismael), eventos (a escolha do Brasil) e relações (D. Pedro II como missionário) que Kardec não tematizou, mas que não contradizem suas formulações sobre progresso dos povos (LE q. 776-800), pluralidade dos mundos habitados (ESE cap. III) ou transição planetária (Gênese, cap. XVIII).
+Nenhuma divergência estrutural com o Pentateuco identificada. A obra opera em registro narrativo-providencial, aditivo em relação a Kardec — figuras (Ismael), eventos (a escolha do Brasil) e relações (D. Pedro II como missionário) que Kardec não tematizou, mas que não contradizem suas formulações sobre progresso dos povos (LE q. 776-802), pluralidade dos mundos habitados (ESE cap. III) ou transição planetária (Gênese, cap. XVIII).
 
 ## Fontes
 

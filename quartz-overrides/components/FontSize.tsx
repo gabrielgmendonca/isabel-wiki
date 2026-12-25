@@ -24,6 +24,7 @@ const FontSize: QuartzComponent = ({ displayClass }: QuartzComponentProps) => {
       >
         A+
       </button>
+      <span id="fontsize-status" class="visually-hidden" aria-live="polite"></span>
     </div>
   )
 }

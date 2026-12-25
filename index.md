@@ -121,6 +121,6 @@ Páginas **em rascunho** avisam no topo que ainda estão em revisão: confira as
 
 ## Sobre o projeto
 
-A IsAbel nasceu como ferramenta pessoal de estudo e de preparação de palestras em casas espíritas, e está aberta a quem quiser consultá-la. É um trabalho em andamento, com lacunas e páginas em revisão; os números estão nas [[wiki/sinteses/estatisticas-da-wiki|estatísticas]]. Encontrou um erro? Use **Sugerir correção**, no rodapé.
+A IsAbel nasceu como ferramenta pessoal de estudo e de preparação de palestras em casas espíritas, e está aberta a quem quiser consultá-la. Os textos são escritos com ajuda de **inteligência artificial**, a partir dos livros citados e sob a curadoria de uma pessoa; o rodapé de cada página diz se ela já passou por revisão humana. É um trabalho em andamento, com lacunas e páginas em revisão; os números estão nas [[wiki/sinteses/estatisticas-da-wiki|estatísticas]]. Encontrou um erro? Use **Sugerir correção**, no rodapé.
 
 Os trechos citados de autores protegidos por direitos autorais (Chico Xavier, Divaldo Franco, Hammed e outros) pertencem aos respectivos detentores (FEB, LEAL, Boa Nova etc.). O uso aqui é de estudo e comentário e não substitui a obra original; quando possível, a página do livro indica onde adquiri-lo. O conteúdo produzido nesta wiki está sob licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-BR) (ver [LICENSE-CONTENT.md](https://github.com/gabrielgmendonca/isabel-wiki/blob/main/LICENSE-CONTENT.md)).

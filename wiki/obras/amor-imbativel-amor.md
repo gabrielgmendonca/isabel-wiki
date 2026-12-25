@@ -128,7 +128,7 @@ A inversão é explicitamente pedagógica, não doutrinária — Joanna a aprese
 - [[wiki/personalidades/joanna-de-angelis]] — autora espiritual.
 - [[wiki/personalidades/divaldo-franco]] — médium psicógrafo.
 - [[wiki/personalidades/jesus]] — "Psicoterapeuta galileu" e "Amante não amado".
-- [[wiki/personalidades/allan-kardec]] — codificador, ancoragem em LE q. 873-919 e ESE caps. XI-XII.
+- [[wiki/personalidades/allan-kardec]] — codificador, ancoragem em LE q. 873-892 (lei de justiça, de amor e de caridade), q. 893-919 (da perfeição moral) e ESE caps. XI-XII.
 
 ### Personalidades históricas mencionadas (sem página na wiki)
 
