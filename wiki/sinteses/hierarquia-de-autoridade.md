@@ -2,7 +2,7 @@
 tipo: sintese
 fontes: [LE, LM, ESE, C&I, Gênese, OPE, OQE, Léon Denis]
 tags: [hierarquia, autoridade, evangelhos, novo-testamento, jesus, paulo, apostolos, pentateuco, codificacao, fontes, obra/le, obra/lm, obra/ese, obra/ci, obra/genese, obra/ope, obra/oqe, lei/justica-amor-caridade, autor/kardec, autor/leon-denis, autor/paulo, grau/avancado, tema/historia-doutrina]
-atualizado_em: 2026-10-07
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -288,6 +288,22 @@ Na prática:
 
 ---
 
+### Kardec e a ciência
+
+"Kardec prevalece" vale diante de outros autores. Diante da ciência, foi ele mesmo quem fixou a regra:
+
+> "Caminhando de par com o progresso, o Espiritismo jamais será ultrapassado, porque, se novas descobertas lhe demonstrassem estar em erro acerca de um ponto qualquer, ele se modificaria nesse ponto. Se uma verdade nova se revelar, ele a aceitará." (Gênese, cap. I, item 55)
+
+Quando a ciência consolidada contradiz uma explicação de Kardec sobre fatos da natureza, a wiki registra as duas e adota a científica nesse ponto. O texto de Kardec é citado sem alteração.
+
+- **Onde se aplica**: ao que a ciência examina, como a origem do corpo humano, a astronomia, a geologia e a medicina. Deus, a imortalidade, a reencarnação, a comunicabilidade dos Espíritos e a lei moral não entram aqui.
+- **Que ciência**: a consolidada. Hipótese nova ou estudo isolado serve, no máximo, de contexto.
+- **Autores espirituais**: o mesmo critério vale para as afirmações científicas de Emmanuel, André Luiz e outros.
+
+Exemplo: em [[wiki/conceitos/raca-adamica]], a origem comum da humanidade substitui o argumento fisiológico de *A Gênese* (cap. XI, item 39), e a tese espiritual permanece.
+
+---
+
 ### Fora de escopo
 
 Fontes que **não são ingeridas na wiki sem confirmação explícita do usuário**:
@@ -314,6 +330,7 @@ A exclusão não implica juízo de valor sobre essas tradições — apenas deli
 6. **Complementar (nível 2, 3 ou 4) que contradiz o Pentateuco** → Kardec prevalece; a divergência é registrada com as duas posições citadas, nunca apagada.
 7. **Fonte de nível 4** → pode ilustrar e aplicar, mas nenhuma afirmação doutrinária se apoia só nela.
 8. **Pesquisa psíquica** → corrobora fatos; não funda doutrina nem arbitra questão moral.
+9. **Ciência consolidada que contradiz uma explicação de Kardec sobre fatos da natureza** → registram-se as duas e adota-se a científica nesse ponto (Gênese, cap. I, item 55).
 
 ## Páginas referenciadas
 

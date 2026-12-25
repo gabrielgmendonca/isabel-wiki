@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-25] setup | Regra "Kardec e a ciência"
+
+Aprovada pelo Gabriel: diante da ciência consolidada, aplica-se Gênese, cap. I, item 55. Registrada em `CLAUDE.md`, `.claude/regras/regra-divergencia.md` e [[wiki/sinteses/hierarquia-de-autoridade]]. Também decidida a questão de [[wiki/conceitos/raca-adamica]]: fica a versão nova, sem divergência formal.
+
 ## [2026-12-25] estudo | Raça adâmica: ciência atual e outros autores espirituais
 
 A pedido do Gabriel, [[wiki/conceitos/raca-adamica]] ganhou a seção "O que a ciência diz hoje" (o argumento fisiológico de Gênese, cap. XI, item 39, lido à luz de Gênese, cap. I, item 55), o desenvolvimento completo de Emmanuel (*A Caminho da Luz*, caps. 2–8) e os testemunhos de André Luiz e Manoel Philomeno de Miranda. A nota de advertência sobre o nível de *A Caminho da Luz* saiu; o texto diz o que é de Kardec e o que é de Emmanuel. Os artigos de Bergström e Rosenberg foram conferidos só pelo resumo exibido na busca.

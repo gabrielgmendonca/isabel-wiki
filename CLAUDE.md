@@ -22,6 +22,8 @@ Base de conhecimento pessoal sobre a Doutrina Espírita codificada por Allan Kar
 
 **Regra de ouro**: quando nível 2/3/4 contradiz o nível 1, Kardec prevalece; a divergência é registrada, nunca apagada. Análise completa em [[wiki/sinteses/hierarquia-de-autoridade]].
 
+**Kardec e a ciência**: quando a ciência consolidada contradiz uma explicação de Kardec sobre fatos da natureza, a wiki registra as duas e adota a científica nesse ponto, como ele próprio determinou (Gênese, cap. I, item 55). O texto de Kardec é citado sem alteração. Limites em `.claude/regras/regra-divergencia.md`.
+
 **Waldo Vieira**: aceito (curadoria seletiva das obras com Chico Xavier), mas **não** é nível 3 — afastou-se da Doutrina. Tratar como autor legítimo das obras curadas, sem editorializar a trajetória; divergência nas obras vira `> [!warning]` factual, sem condenação.
 
 ## 3. Citação obrigatória

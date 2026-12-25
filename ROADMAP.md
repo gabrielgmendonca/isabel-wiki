@@ -88,7 +88,7 @@ Sem item aberto. O que ficou de fora, e por quê:
 
 A tentativa de julho (`/preparo`: dossiê HTML e contenção automática) foi abandonada porque mantinha ~100 decisões item a item. A lição ficou: o que resolve é ter **menos decisões**, não uma fila mais bonita. A auditoria de dez/2026 e as decisões por classe de 2026-12-25 (cabeçalho do §11) fecharam quase tudo. Falta:
 
-- [ ] **★ Conferir por amostra e promover** — os itens fechados pela auditoria foram resolvidos pelo Claude, não por pessoa, e promover tira o aviso de rascunho do site. Ler uma amostra, começando por `raca-adamica` (possível divergência), e só então rodar o `/dreno`. **Os `[x]` só podem ser arquivados depois da promoção**: sem eles, o `/dreno` lê a página como "rastro perdido". **Motivo:** é a revisão humana; se o Claude a fizesse, a promoção perderia o sentido.
+- [ ] **★ Conferir por amostra e promover** — `raca-adamica` já decidida pelo Gabriel (2026-12-25). os itens fechados pela auditoria foram resolvidos pelo Claude, não por pessoa, e promover tira o aviso de rascunho do site. Ler uma amostra e só então rodar o `/dreno`. **Os `[x]` só podem ser arquivados depois da promoção**: sem eles, o `/dreno` lê a página como "rastro perdido". **Motivo:** é a revisão humana; se o Claude a fizesse, a promoção perderia o sentido.
 - [ ] **Tirar o §11 do ROADMAP** — a fila em arquivo de dados (`data/diferidos.json` ou frontmatter) elimina o parse frágil de markdown. **Motivo:** depende da promoção; migrar antes levaria ~100 itens que vão sumir.
 
 **Hook que mostra o item aberto ao tocar a página: não fazer** — resta 1 item aberto. Reabrir só se a fila voltar a crescer.
