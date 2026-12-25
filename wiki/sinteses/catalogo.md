@@ -2,7 +2,7 @@
 tipo: sintese
 fontes: [meta]
 tags: [catalogo, meta, indice, lei/adoracao, lei/conservacao, lei/destruicao, lei/igualdade, lei/justica-amor-caridade, lei/liberdade, lei/progresso, lei/reproducao, lei/sociedade, lei/trabalho]
-atualizado_em: 2026-12-24
+atualizado_em: 2026-12-25
 status: ativo
 index: false
 ---
@@ -27,6 +27,8 @@ index: false
 ## Trilhas e navegação
 
 - [[wiki/trilhas/primeiros-passos]] — introdução ao Espiritismo em passos guiados.
+- [[wiki/trilhas/leis-morais-em-ordem]] — a terceira parte de *O Livro dos Espíritos*, lei por lei.
+- [[wiki/trilhas/mediunidade]] — do que é ser médium à prática em grupo.
 - [[wiki/trilhas/esde]] — trilhas para ESDE e evangelização infantojuvenil.
 - [[wiki/trilhas/palestras]] — preparação de palestras: parábolas, sínteses, slides.
 - [[wiki/trilhas/leitura-livre]] — roteiro de leitura do Pentateuco e complementares.
@@ -686,7 +688,6 @@ Comparações, análises temáticas, conexões entre obras.
 - [[wiki/sinteses/parabolas-de-jesus]] — Índice temático das 29 parábolas de Jesus cobertas na wiki: agrupamento por tema, tabela evangelho × capítulo ESE e lições doutrinárias transversais.
 - [[wiki/sinteses/veracidade-das-mensagens-psicografadas]] — Critérios de Kardec para distinguir comunicações autênticas de apócrifas (LM, caps. X, XXIV, XXXI; LE, escala espírita).
 - [[wiki/sinteses/estatisticas-da-wiki]] — Painel de métricas (grafo, vocabulário, atividade, cobertura) gerado automaticamente pelo script `stats_wiki.py`.
-- [[wiki/sinteses/obras-pendentes-ingest]] — Backlog de obras já disponíveis em `raw/` mas ainda não ingeridas na wiki. Agrupado por autor/médium, com sugestão de priorização.
 - [[wiki/sinteses/lar-como-fortaleza]] — Articulação dos três eixos de *Os Mensageiros*: prece como produção fluídica, culto do Evangelho como muralha, sono físico como porta entre planos.
 - [[wiki/sinteses/auto-de-fe-de-barcelona]] — Síntese histórica do Auto-de-fé de 09/10/1861: ata da queima de 300 volumes espíritas pela Igreja católica espanhola; eco em *Las Novedades*, *La Corona* e *Diário de Barcelona*; comunicações dos Espíritos São Domingos e Dollet; leitura programática de Kardec ("dia de festa, e não de luto, porque é o penhor de vosso próximo triunfo!"); articulação com *Maravilhoso e sobrenatural* e *Organização do Espiritismo*.
 - [[wiki/sinteses/possessos-de-morzine]] — Síntese sobre o caso paradigmático de **obsessão coletiva** em Morzine (Alta Saboia, 1857–1864), investigado in loco por Kardec na viagem de set–out/1862. Artigo programático em RE dez/1862 articula teoria fluídica + casuística + tese terapêutica: três graus (obsessão / fascinação / subjugação), categoria da loucura obsessiva, tríplice remédio (vontade + prece + magnetização espírita), recusa explícita de fórmulas e exorcismos. Caso-modelo para LM cap. XXIII.

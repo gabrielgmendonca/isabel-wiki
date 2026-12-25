@@ -4,6 +4,15 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-25] refactor | ROADMAP fechado item a item
+
+Cada item aberto do ROADMAP foi resolvido ou ganhou um motivo para continuar aberto.
+
+- **Conteúdo**: trilhas [[wiki/trilhas/leis-morais-em-ordem]] e [[wiki/trilhas/mediunidade]]; [[wiki/sinteses/glossario]] com 109 termos; índices dos livros do NT com as passagens que Kardec comenta; capítulos III, XXII e XXX do LM ancorados; voltas das epístolas em 7 conceitos. Do §11: [[wiki/conceitos/principio-vital]], [[wiki/conceitos/mundos-regeneradores]] e [[wiki/divergencias/morte-de-ananias-e-safira]]. Tudo isso foi escrito pelo Claude e espera a leitura do Gabriel.
+- ***O Consolador***: números de questão repostos em `raw/` por contagem de respostas entre as perguntas numeradas (402 de 411); o trecho 383–391 não fecha e ficou sem número. As 9 citações com número e aspas testadas caem na resposta certa.
+- **Tags**: 5 páginas reduzidas ao teto de 3 `tema/*`; 2 marcações sem apoio no texto retiradas.
+- **Removidos**: `obras-pendentes-ingest` e 15 PDFs de Philomeno de Miranda idênticos a outros que já têm texto extraído.
+
 ## [2026-12-24] refactor | Experiência de quem visita a wiki pela primeira vez
 
 - **Textos de entrada**: home, índices de seção e [[wiki/trilhas/primeiros-passos]] reescritos para o leitor; cada passo da trilha traz a ideia principal com citação conferida no `cite.py`. Criado [[wiki/biblia/index]]; [[wiki/sinteses/glossario]] passou de 17 para 34 termos.

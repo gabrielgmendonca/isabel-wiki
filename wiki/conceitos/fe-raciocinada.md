@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [ESE]
 tags: [fe, razao, fe-raciocinada, obra/ese, autor/kardec, grau/intermediario, lei/justica-amor-caridade, tema/moral]
-atualizado_em: 2026-09-28
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -94,6 +94,9 @@ Na preparação de palestras e estudos, a fé raciocinada deve ser apresentada c
 - [[wiki/obras/a-luz-do-consolador]] — fé raciocinada como disciplina de estudo metódico pela base
 - [[wiki/personalidades/yvonne-pereira]] — repõe o primado das obras da Codificação contra o sofisma
 - [[wiki/obras/jesus-no-lar]] — apólogo do "santo desiludido" (cap. 11): fé sem obras como homicídio espiritual
+- [[wiki/obras/epistola-aos-romanos]] — Rm 12:1: o "culto racional"
+- [[wiki/obras/primeira-epistola-de-pedro]] — 1 Pe 3:15: estar pronto a dar "a razão da esperança que há em vós"
+- [[wiki/obras/primeira-epistola-de-joao]] — 1 Jo 4:1: "não creiais a todo o espírito, mas provai se os espíritos são de Deus"
 
 ## Nas Obras Póstumas
 

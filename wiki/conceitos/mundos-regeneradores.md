@@ -1,8 +1,8 @@
 ---
 tipo: conceito
-fontes: [ESE]
-tags: [mundos, regeneracao, transicao, obra/ese, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-06-10
+fontes: [ESE, Gênese]
+tags: [mundos, regeneracao, transicao, obra/ese, obra/genese, autor/kardec, grau/intermediario, tema/vida-futura]
+atualizado_em: 2026-12-25
 status: rascunho
 ---
 
@@ -36,7 +36,11 @@ Embora muito superiores aos mundos de expiação, os mundos regeneradores não s
 
 ## Desdobramentos
 
-O conceito de mundos regeneradores é essencial para compreender a esperança de renovação planetária: muitos espíritas veem na transformação da Terra a transição de mundo de expiação para mundo regenerador. Essa perspectiva dá sentido ao trabalho coletivo pelo bem e à evangelização.
+### A Terra a caminho da regeneração
+
+A transição da Terra é ensino expresso da Codificação. Santo Agostinho diz que o mundo "há chegado a um dos seus períodos de transformação, em que, de orbe expiatório, mudar-se-á em planeta de regeneração, onde os homens serão ditosos, porque nele imperará a lei de Deus" (ESE, cap. III, item 19).
+
+*A Gênese* explica como. A mudança não virá "por meio de um cataclismo que aniquile de súbito uma geração. A atual desaparecerá gradualmente e a nova lhe sucederá do mesmo modo, sem que haja mudança alguma na ordem natural das coisas" (Gênese, cap. XVIII, item 27). Os Espíritos endurecidos no mal deixam de encarnar aqui, e outros mais adiantados tomam o seu lugar. Kardec via o próprio tempo como esse intervalo: "A época atual é de transição; confundem-se os elementos das duas gerações" (Gênese, cap. XVIII, item 28).
 
 ## Aplicação prática
 
@@ -54,4 +58,5 @@ Nas palestras sobre o futuro da Humanidade e da Terra, os mundos regeneradores o
 
 ## Fontes
 
-- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. III ("Há muitas moradas na casa de meu Pai"), itens 16–18.
+- Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. III ("Há muitas moradas na casa de meu Pai"), itens 16–19.
+- Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Cap. XVIII ("São chegados os tempos"), itens 27–28.

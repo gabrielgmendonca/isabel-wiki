@@ -60,7 +60,7 @@
       "aplica_quando": "tema/espiritos, tema/encarnacao; fontes Gênese ou LE; prosa sobre perispírito, fluido vital, magnetismo, criação fluídica.",
       "termos": [
         {"canonical": "fluido cósmico universal", "slug": "wiki/conceitos/fluido-cosmico-universal", "variantes_ok": ["matéria cósmica primitiva", "fluido universal"], "descricao": "Elemento primitivo único; matéria elementar do universo (Gênese cap. XIV)."},
-        {"canonical": "fluido vital", "slug": "wiki/conceitos/fluido-vital", "variantes_ok": [], "descricao": "Princípio que dá a vitalidade aos seres organizados; modificação do fluido universal."},
+        {"canonical": "fluido vital", "slug": "wiki/conceitos/principio-vital", "variantes_ok": [], "descricao": "Tratado na página do princípio vital (seção própria). Princípio que dá a vitalidade aos seres organizados; modificação do fluido universal."},
         {"canonical": "princípio vital", "slug": "wiki/conceitos/principio-vital", "variantes_ok": [], "descricao": "LE q. 60-70: distinto do princípio inteligente; não confundir com a alma."},
         {"canonical": "perispírito", "slug": "wiki/conceitos/perispirito", "variantes_ok": [], "descricao": "Envoltório fluídico/semimaterial do Espírito; intermediário entre Espírito e corpo."}
       ],

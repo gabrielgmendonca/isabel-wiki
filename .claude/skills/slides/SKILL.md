@@ -138,6 +138,15 @@ Substituir todos os `<!-- skill: ... -->` com o conteúdo aprovado no Passo 4 e 
 
 **Não inserir slides em branco** (`<!-- _class: blank -->`). Transições são feitas com `<!-- _class: section -->`.
 
+### Passo 6b — Imagens (se o dossiê do `/palestra` tem iconografia)
+
+```bash
+uv run python .claude/skills/slides/scripts/colocar_imagem.py <dados.json>                                  # lista momentos e candidatos
+uv run python .claude/skills/slides/scripts/colocar_imagem.py <dados.json> --deck slides/<slug> --pegar 1.2  # baixa, reduz, credita
+```
+
+Mostrar a lista e **deixar o palestrante escolher**. O script imprime as duas linhas Marp; colá-las no slide do momento, nunca em slide `.pergunta`. Critérios em `convencoes-imagens.md`.
+
 ### Passo 7 — Build PPTX + PDF + roteiro
 
 ```bash
@@ -164,6 +173,10 @@ Não reproduz o texto dos slides: serve para consultar datas, números e referê
 - Caminho do `deck.md` (versionado)
 - Caminhos de `build/deck.pptx`, `build/deck.pdf` e `build/deck-roteiro.pdf` (gitignored)
 - Sugestão: abrir o PPTX no Keynote para ajustes finais
+
+### Depois da palestra — devolver à wiki
+
+O que a preparação descobriu não pode ficar preso no deck. Quando o usuário voltar ao tema depois de falar, oferecer, em uma linha cada: casos e recortes novos que cabem na página-semente; perguntas da plateia que merecem página em `wiki/questoes/`; aprofundamento que surgiu. Escrever só o que ele escolher, como `status: rascunho`, com a citação conferida, e registrar em `catalogo.md` + `log.md`. Modelo: a Lei de Destruição (out/2026).
 
 ## Regras
 

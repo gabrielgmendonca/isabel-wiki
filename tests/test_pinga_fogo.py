@@ -39,9 +39,13 @@ class TestEmbed(unittest.TestCase):
         self.assertIn('src="https://www.youtube-nocookie.com/embed/v5waIS1qedA?start=120', out)
         self.assertIn('loading="lazy"', out)
 
-    def test_embed_sem_tempo_fica_para_o_quartz(self):
-        src = "![](https://www.youtube.com/watch?v=v5waIS1qedA)"
-        self.assertEqual(converter(src), (src, 0))
+    def test_embed_sem_tempo_ganha_titulo(self):
+        # O iframe do Quartz não tem `title`; o leitor de tela anunciava só "quadro".
+        saida, n = converter("# Pinga-Fogo\n\n![](https://www.youtube.com/watch?v=v5waIS1qedA)")
+        self.assertEqual(n, 1)
+        self.assertIn('title="Vídeo: Pinga-Fogo"', saida)
+        self.assertNotIn("start=", saida)
+        self.assertEqual(converter("![](https://youtu.be/v5waIS1qedA?si=x)")[1], 1)
 
     def test_end_opcional(self):
         out, _ = converter("![x](https://www.youtube.com/watch?v=v5waIS1qedA&t=10s&end=40)")

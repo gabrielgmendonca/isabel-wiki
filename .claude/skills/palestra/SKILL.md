@@ -78,7 +78,7 @@ Três modos. Anunciar o número **real** de agentes antes de gastar e pedir o av
 | *(default)* | **~15-16** | 4 lentes, 2 finders, 3 arcos + júri, sem imagens; Opus só em núcleo/arcos/júri/síntese | o caso normal |
 | `--fundo` | **~19-21** | 5 lentes (inclui a lente wiki), 2 passadas de verificação, imagens ligadas, tudo no modelo da sessão | a palestra que importa de verdade |
 
-`--imagens` liga a iconografia fora do `--fundo` (custa ~1 agente por 3 momentos-chave). Ela vem **desligada** por default: é o estágio mais caro por agente (WebFetch de páginas de acervo) e a colocação no deck segue manual (ROADMAP §7) — pagava-se o mais caro para gerar sugestão que o humano revisa à mão de todo jeito.
+`--imagens` liga a iconografia fora do `--fundo` (custa ~1 agente por 3 momentos-chave). Ela vem **desligada** por default: é o estágio mais caro por agente (WebFetch de páginas de acervo) e a escolha da imagem segue humana (`colocar_imagem.py`, no `/slides`, só baixa e credita) — pagava-se o mais caro para gerar sugestão que o humano revisa à mão de todo jeito.
 
 **Calibração medida** (soma do `usage` por chamada de API nos transcripts dos subagentes):
 

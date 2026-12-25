@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [ESE, LE, NT]
 tags: [prece, oracao, transmissao-do-pensamento, tiago, paulo, filipenses, prece-pelos-doentes, obra/ese, obra/le, lei/adoracao, autor/kardec, autor/tiago, autor/paulo, grau/intermediario, tema/prece-caridade]
-atualizado_em: 2026-04-30
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -132,6 +132,7 @@ Ver [[wiki/obras/entre-a-terra-e-o-ceu]].
 - [[wiki/obras/livro-dos-espiritos]] — q. 658–673
 - [[wiki/obras/epistola-aos-filipenses]] — Fp 4:6–7 (prece tranquilizadora; paz "que excede todo o entendimento")
 - [[wiki/trilhas/primeiros-passos]] — trilha introdutória ao Espiritismo (passo final: prece).
+- [[wiki/obras/primeira-epistola-a-timoteo]] — 1 Tm 2:1: "orações, intercessões, e ações de graças, por todos os homens"
 
 ## Fontes
 
@@ -140,3 +141,4 @@ Ver [[wiki/obras/entre-a-terra-e-o-ceu]].
 - Denis, Léon. *O Grande Enigma*, caps. III, VII–VIII. Trad. Maria Lucia Alcantara de Carvalho. CELD, 2011.
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Caps. 6, 19. Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - XAVIER, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. FEB, 1954. Cap. 1.
+- *Bíblia Sagrada* (ACF). Passagens das epístolas indicadas em "Páginas relacionadas".

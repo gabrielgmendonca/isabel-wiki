@@ -1,7 +1,7 @@
 ---
 tipo: obra
 fontes: [Emmanuel/Chico Xavier]
-tags: [emmanuel, chico-xavier, romance-historico, paulo-de-tarso, estevao, ananias-de-damasco, gamaliel, abigail, jeziel, conversao-de-damasco, cristianismo-primitivo, perseguicoes-romanas, nero, autor/chico-xavier, autor/emmanuel, tema/historia-doutrina, tema/jesus, tema/encarnacao, tema/sofrimento, tema/moral, lei/justica-amor-caridade]
+tags: [emmanuel, chico-xavier, romance-historico, paulo-de-tarso, estevao, ananias-de-damasco, gamaliel, abigail, jeziel, conversao-de-damasco, cristianismo-primitivo, perseguicoes-romanas, nero, autor/chico-xavier, autor/emmanuel, tema/historia-doutrina, tema/jesus, tema/sofrimento, lei/justica-amor-caridade]
 direitos:
   detentor: FEB
   ano_dp_estimado: 2073

@@ -1,8 +1,8 @@
 ---
 tipo: questao
-fontes: [LE]
-tags: [alma, animais, tres-reinos, individualidade, principio-inteligente, obra/le, autor/kardec, grau/introdutorio, lei/destruicao, tema/espiritos]
-atualizado_em: 2026-06-01
+fontes: [LE, LM, Gênese]
+tags: [alma, animais, tres-reinos, individualidade, principio-inteligente, obra/le, obra/lm, obra/genese, autor/kardec, grau/introdutorio, lei/destruicao, tema/espiritos]
+atualizado_em: 2026-12-25
 status: rascunho
 ---
 
@@ -94,6 +94,12 @@ Sobre o alcance dessa formulação para a pergunta *onde se opera o salto qualit
 - *O Livro dos Espíritos*, q. 601–604 — lei progressiva também para os animais; animais nos mundos superiores.
 - Léon Denis, *Depois da Morte*, cap. XI — destino do princípio inteligente animal e sua elaboração progressiva.
 
+### O animal pode ser médium?
+
+Kardec levanta a pergunta em *O Livro dos Médiuns*: "Podem os animais ser médiuns? Muitas vezes tem sido formulada esta pergunta, à qual parece que alguns fatos respondem afirmativamente" (LM, 2ª parte, cap. XXII, item 234). Ele reconhece nos animais "uma certa dose de inteligência relativa" (item 234) e dá a questão da mediunidade por "completamente resolvida" na dissertação de um Espírito, que transcreve no item 236. A resposta é não. O médium é um elo entre Espíritos, e "os semelhantes atuam com seus semelhantes e como seus semelhantes" (LM, 2ª parte, cap. XXII, item 236).
+
+A mesma dissertação nega que os animais progridam, enquanto *O Livro dos Espíritos* os diz sujeitos, "como o homem, a uma lei progressiva" (LE, q. 601). A primeira é a comunicação de um Espírito, que Kardec publica sem comentar esse ponto; esta página segue a q. 601.
+
 ## Conceitos relacionados
 
 - [[wiki/conceitos/alma]]
@@ -108,5 +114,6 @@ Sobre o alcance dessa formulação para a pergunta *onde se opera o salto qualit
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Livro 2, cap. XI — "Dos três reinos", seção "Os animais e o homem", q. 597–600 (contexto: q. 585–605). Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, cap. XXII, itens 234–236. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*. Cap. III, itens 12–16; cap. X, itens 16–17. FEB.
 - Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].

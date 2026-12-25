@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, ESE]
 tags: [perfeicao-moral, virtudes, vicios, paixoes, egoismo, auto-conhecimento, obra/le, obra/ese, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/moral]
-atualizado_em: 2026-06-10
+atualizado_em: 2026-12-25
 status: rascunho
 ---
 
@@ -65,6 +65,8 @@ Gêmea de "Sede vós pois perfeitos, como é perfeito o vosso Pai que está nos 
 - [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] · [[wiki/conceitos/progresso-espiritual]] · [[wiki/conceitos/lei-natural]]
 - [[wiki/conceitos/homem-velho-homem-novo]] — moldura paulina da reforma íntima
 - [[wiki/obras/epistola-aos-efesios]] — Ef 4:22–24; 5:1–2
+- [[wiki/obras/epistola-aos-galatas]] — Gl 5:22: o "fruto do Espírito", lista das virtudes
+- [[wiki/obras/epistola-aos-filipenses]] — Fp 3:12: "Não que já a tenha alcançado, ou que seja perfeito; mas prossigo"
 
 ## Fontes
 

@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, ESE, NT]
 tags: [livre-arbitrio, liberdade, responsabilidade, fatalidade, paulo, romanos, tiago, tentacao, obra/le, obra/ese, lei/liberdade, lei/progresso, autor/kardec, autor/paulo, autor/tiago, grau/intermediario, tema/livre-arbitrio]
-atualizado_em: 2026-05-19
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -114,6 +114,8 @@ Ver [[wiki/conceitos/potencias-da-alma]], [[wiki/obras/o-problema-do-ser-e-do-de
 - [[wiki/conceitos/leis-morais/lei-de-liberdade]] · [[wiki/conceitos/progresso-espiritual]] · [[wiki/conceitos/vida-espirita]] · [[wiki/conceitos/potencias-da-alma]]
 - [[wiki/questoes/por-que-a-acao-dos-espiritos-e-oculta]] — proteção dos Espíritos discreta para preservar o livre-arbítrio (LE, q. 501).
 - [[wiki/questoes/pactos-com-satanas-como-alegoria]] — sintonia voluntária com Espíritos inferiores, sempre rompível pela vontade firme (LE, q. 549–550).
+- [[wiki/obras/epistola-a-filemom]] — Fm 1:14: que o benefício "não fosse como por força, mas, voluntário"
+- [[wiki/obras/epistola-aos-galatas]] — Gl 5:13: "fostes chamados à liberdade. Não useis então da liberdade para dar ocasião à carne"
 
 ## Fontes
 

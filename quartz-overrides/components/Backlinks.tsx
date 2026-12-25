@@ -8,7 +8,7 @@ import { i18n } from "../i18n"
 import { classNames } from "../util/lang"
 
 const UTILITY =
-  /^(index|wiki\/index|wiki\/sinteses\/(catalogo|estatisticas-da-wiki|obras-pendentes-ingest))$/
+  /^(index|wiki\/index|wiki\/sinteses\/(catalogo|estatisticas-da-wiki))$/
 
 const Backlinks: QuartzComponent = ({
   fileData,

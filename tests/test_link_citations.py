@@ -213,6 +213,15 @@ class LinkCitationsTests(unittest.TestCase):
         out = self.run_transform("(RE, março de 1858)")
         self.assertIn("[(RE, março de 1858)](https://example.test/re/1858/mar/art1)", out)
 
+    def test_kardec_complementar_links_to_obra(self) -> None:
+        obras = self.obras | {"obras-postumas", "o-que-e-o-espiritismo", "viagem-espirita-em-1862"}
+        run = lambda t: transform(t, self.mapping, obras, self.revista, self.biblia)  # noqa: E731
+        self.assertEqual(run('(OPE, "Credo espírita")'), '[[wiki/obras/obras-postumas|(OPE, "Credo espírita")]]')
+        self.assertIn("[[wiki/obras/o-que-e-o-espiritismo|", run("(OQE, cap. II)"))
+        self.assertIn("wiki/obras/viagem-espirita-em-1862", run("(Viagem Espírita em 1862, discurso III)"))
+        # sem a página da obra, a citação fica como está
+        self.assertEqual(self.run_transform("(OPE, cap. X)"), "(OPE, cap. X)")
+
     # ─── Complementares ───────────────────────────────────────────────────────
 
     def test_complementar_known_obra_becomes_link(self) -> None:

@@ -1,7 +1,7 @@
 ---
 tipo: obra
 fontes: [RE]
-tags: [kardec, revista-espirita, periodico, codificacao, complementar, nivel-2, obra/re, volume-1865, ceu-e-inferno, davenport, o-que-ensina-espiritismo, imigracao, imigracao-espiritos-superiores, padre-degenettes, mediunidade-curadora, theophile-gautier, alma-dos-animais, ramanenjana, autor/kardec, tema/historia-doutrina, tema/jesus, tema/mediunidade, tema/vida-futura]
+tags: [kardec, revista-espirita, periodico, codificacao, complementar, nivel-2, obra/re, volume-1865, ceu-e-inferno, davenport, o-que-ensina-espiritismo, imigracao, imigracao-espiritos-superiores, padre-degenettes, mediunidade-curadora, theophile-gautier, alma-dos-animais, ramanenjana, autor/kardec, tema/historia-doutrina, tema/mediunidade, tema/vida-futura]
 direitos:
   detentor: dominio-publico
 atualizado_em: 2026-05-02

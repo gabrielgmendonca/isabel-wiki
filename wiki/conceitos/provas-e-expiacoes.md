@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, C&I, ESE, NT]
 tags: [provas, expiacoes, reencarnacao, sofrimento, justica-divina, livre-arbitrio, hebreus, obra/le, obra/ci, obra/ese, autor/kardec, grau/intermediario, lei/liberdade, tema/sofrimento]
-atualizado_em: 2026-05-19
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -68,6 +68,8 @@ Distinguir prova de expiação ajuda a evitar dois extremos comuns: culpar a si 
 - [[wiki/conceitos/mundos-de-expiacao-e-provas]]
 - [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito]]
 - [[wiki/conceitos/progresso-espiritual]]
+- [[wiki/obras/primeira-epistola-de-pedro]] — 1 Pe 1:7: a prova da fé, "muito mais preciosa do que o ouro que perece e é provado pelo fogo"
+- [[wiki/obras/epistola-de-tiago]] — Tg 1:3: "a prova da vossa fé opera a paciência"
 
 ## Fontes
 
@@ -75,3 +77,4 @@ Distinguir prova de expiação ajuda a evitar dois extremos comuns: culpar a si 
 - Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. III. Trad. Maria Leonor Loureiro. IPEAK.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. III — "Há muitas moradas na casa de meu Pai"; cap. V — "Bem-aventurados os aflitos", itens 4–5 ("Causas atuais das aflições"). Trad. Guillon Ribeiro. FEB.
 - PEREIRA, Yvonne do Amaral ([[wiki/personalidades/yvonne-pereira|Frederico Francisco]]). *À Luz do Consolador*. Rio de Janeiro: FEB, 1997 (*Tormentos voluntários*; *Destino e livre-arbítrio*). Ver [[wiki/obras/a-luz-do-consolador]].
+- *Bíblia Sagrada* (ACF). Passagens das epístolas indicadas em "Páginas relacionadas".

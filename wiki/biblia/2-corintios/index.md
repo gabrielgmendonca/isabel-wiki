@@ -16,4 +16,16 @@ Análise temática e leitura de Kardec em [[wiki/obras/segunda-epistola-aos-cori
 
 ## Capítulos
 
-[[wiki/biblia/2-corintios/1|1]], [[wiki/biblia/2-corintios/2|2]], [[wiki/biblia/2-corintios/3|3]], [[wiki/biblia/2-corintios/4|4]], [[wiki/biblia/2-corintios/5|5]], [[wiki/biblia/2-corintios/6|6]], [[wiki/biblia/2-corintios/7|7]], [[wiki/biblia/2-corintios/8|8]], [[wiki/biblia/2-corintios/9|9]], [[wiki/biblia/2-corintios/10|10]], [[wiki/biblia/2-corintios/11|11]], [[wiki/biblia/2-corintios/12|12]], [[wiki/biblia/2-corintios/13|13]]
+- [[wiki/biblia/2-corintios/1|Capítulo 1]]: Saudação; Deus de toda a consolação; sim e amém
+- [[wiki/biblia/2-corintios/2|Capítulo 2]]: Perdão ao ofensor; "fragrância de Cristo"
+- [[wiki/biblia/2-corintios/3|Capítulo 3]]: Cartas vivas; ministério do espírito; véu sobre o coração
+- [[wiki/biblia/2-corintios/4|Capítulo 4]]: Tesouro em vasos de barro; renovação interior; eterno vs. temporal
+- [[wiki/biblia/2-corintios/5|Capítulo 5]]: Tabernáculo terrestre e casa eterna; nova criatura; reconciliação
+- [[wiki/biblia/2-corintios/6|Capítulo 6]]: Ministros recomendados pelas aflições; jugo desigual
+- [[wiki/biblia/2-corintios/7|Capítulo 7]]: Tristeza segundo Deus; alegria pela vinda de Tito
+- [[wiki/biblia/2-corintios/8|Capítulo 8]]: A graça das igrejas da Macedônia; igualdade; Tito como cooperador
+- [[wiki/biblia/2-corintios/9|Capítulo 9]]: A bênção da semeadura; Deus ama o que dá com alegria
+- [[wiki/biblia/2-corintios/10|Capítulo 10]]: Armas espirituais; gloriar-se no Senhor
+- [[wiki/biblia/2-corintios/11|Capítulo 11]]: Falsos apóstolos; Satanás como anjo de luz; catálogo das aflições paulinas
+- [[wiki/biblia/2-corintios/12|Capítulo 12]]: Arrebatamento ao terceiro céu; espinho na carne
+- [[wiki/biblia/2-corintios/13|Capítulo 13]]: Examinai-vos; saudação trinitária

@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LM]
 tags: [manifestacoes, fenomenos, mesas-girantes, aparicoes, fluidos, obra/lm, autor/kardec, grau/intermediario, tema/mediunidade]
-atualizado_em: 2026-05-18
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -41,6 +41,8 @@ As manifestações espontâneas ligadas a um **lugar** ("casas mal-assombradas",
 ### Manifestações inteligentes
 
 Toda manifestação que revela "um ato, ainda que insignificantíssimo, de livre vontade" — desde uma pancada que responde a um pensamento até comunicações extensas por escrita ou palavra (LM, 2ª parte, cap. X, item 133). Ver [[wiki/conceitos/mediunidade]] e [[wiki/conceitos/psicografia]].
+
+Foi esse caráter que derrubou as explicações puramente físicas das mesas girantes. Enquanto só havia movimento, a eletricidade ou o magnetismo bastavam; quando a mesa passou a responder, valeu o princípio de que "todo efeito inteligente há de por força derivar de uma causa inteligente" (LM, 2ª parte, cap. III, item 65). E a mensagem não precisa ser brilhante: "basta que prove ser um ato livre e voluntário, exprimindo uma intenção, ou respondendo a um pensamento" (LM, 2ª parte, cap. III, item 66).
 
 ### Tipologia precursora (Kardec, 1858)
 

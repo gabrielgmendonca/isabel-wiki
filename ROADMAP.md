@@ -3,17 +3,17 @@
 > Estratégia e pendências abertas, organizadas por eixo (não por cronologia). Itens **concluídos** saem do corpo e viram uma linha no apêndice [Concluído](#concluído) — o detalhe vive no git e, quando é lição que precisa sobreviver, numa rule ou memória.
 > **Números operacionais vêm de script** (o comando fica ao lado) e não são congelados aqui: medição velha no ROADMAP envelhece em silêncio.
 > A numeração das seções é estável — código, testes e skills referenciam `§5`, `§10.3`, `§11`, `§12`.
-> Última revisão: 2026-12-25 (o que é mensurável foi conferido contra o repositório).
+> Última revisão: 2026-12-25. Nesta revisão cada item aberto foi resolvido ou ganhou um **Motivo** para continuar aberto.
 
 ---
 
 ## Prioridades
 
-1. **★ Bug: o executor do `/palestra` não entrega o schema aos agentes** (§5) — um agente que sai do schema zera o estágio em silêncio. Camada 0.
-2. **★ Esvaziar o §11** (§5) — restam poucas decisões abertas; o grosso agora é conferir por amostra o que a auditoria de dez/2026 fechou e promover os rascunhos.
-3. **Auditoria como ferramenta + gates de aspas** (§12) — a comparação por código que corrigiu a wiki em dezembro não ficou no repositório; sem ela e sem gate, o erro volta a entrar.
-4. **Aviso de IA e marca de revisão humana** (§8) — o site já fala com visitantes, e a home não diz que o texto é feito com IA.
-5. **Questões-chave do LE, q. 301–600** (§3) — o maior buraco de conteúdo.
+O que dependia só de código foi feito em 2026-12-25. O que resta depende de uma pessoa:
+
+1. **★ Conferir uma amostra e promover os rascunhos** (§5) — é o que destrava o resto: enquanto a fila não baixa, conteúdo novo só a aumenta.
+2. **Escolher a próxima obra** (§1.1) e o próximo bloco do LE (§3) — as escolhas são editoriais; a escrita vem depois.
+3. **Testar com gente e aparelho** (§2, §7) — leitor de tela, celular e projetor.
 
 ---
 
@@ -25,34 +25,26 @@ Esta seção é **estratégia** (qual autor priorizar e por quê). O estado fact
 - **Fila de ingestão** (obra em `raw/` sem página em `wiki/obras/`) → `uv run python scripts/list_pending_ingest.py`.
 - **Fila de aquisição** (obra ainda não em `raw/`) → `tracking/` (FEB, CEAK, triagem de direitos).
 
-Pentateuco, Kardec complementar e Novo Testamento estão fechados. Ordem de prioridade do que falta:
+Pentateuco, Kardec complementar e Novo Testamento estão fechados.
+
+**Motivo comum dos ingests abertos:** o `/ingest` só escreve depois que o Gabriel aprova o plano (nível, conceitos, divergências), e cada obra gera páginas em rascunho, que hoje já passam de 150. Primeiro baixar a fila (§5). Ordem de prioridade:
 
 - [ ] **Nível 3 sem obra-âncora, com raw disponível** — **Gabriel Delanne** (discípulo direto de Kardec) e **Cairbar Schutel**; os títulos já estão em `.md`. Definition of done: ≥1 obra-âncora por autor.
-- [ ] **Nível 3 sem obra-âncora e sem raw** — **Martins Peralva** e **Eurípedes Barsanulfo**: pastas vazias; o gargalo é aquisição, não ingest.
 - [ ] **Nível 3 parciais** — André Luiz (títulos restantes da série) e Yvonne Pereira.
 - [ ] **Pesquisa psíquica — Flammarion**: faltam *A Pluralidade dos Mundos Habitados* e *O Desconhecido e os Problemas Psíquicos*. As páginas já ingeridas trazem a ressalva de que não têm autoridade doutrinária.
 - [ ] **Pesquisa psíquica — Bozzano**: ~54 títulos; definir 1–3 prioritários antes de qualquer ingest (fenomenologia metapsíquica, frequentemente neutra quanto à reencarnação).
-- [ ] **Trocar o raw de *O Consolador* por uma edição numerada** — a cópia atual perdeu quase todos os números de questão, então o locus não pode ser conferido. A auditoria de dez/2026 usou os PDFs numerados da Bíblia do Caminho (`bibliadocaminho.com/TX_PDFs/Ocs/`).
-- [ ] **PDFs em `raw/` sem texto extraído** — o lint os lista em `raw_layout` (`pdf_without_extract`). Converter, com OCR se preciso (`scripts/ocr_pdf_to_md.sh`).
-- [ ] **Remover `wiki/sinteses/obras-pendentes-ingest.md`** — retrato de mai/2026 que duplica, com números vencidos, o que o `list_pending_ingest.py` responde na hora. Tirar também do catálogo.
+- [ ] **Nível 3 sem obra-âncora e sem raw** — **Martins Peralva** e **Eurípedes Barsanulfo**. **Motivo:** não há texto para ingerir; falta adquirir as obras.
 
 ### 1.3 Pipeline e processos
 
-- [ ] **Áudio e vídeo → wiki num caminho só** — hoje há dois pipelines que funcionam isolados: `/yt`/`/yt-bulk` (legenda do YouTube + resumo) e a transcrição local de áudio antigo (`mlx-whisper` large-v3, usada no Pinga-Fogo, com revisão em camadas e cobertura medida por código). Consolidar em (fonte) → transcrição → revisão → `/ingest`, e reduzir a curadoria manual entre `raw/palestras/` e a wiki.
-- [ ] **Manifest de progresso em lotes longos** — JSON de itens concluídos, checado no início, para retomar conversão de catálogo / ingest multi-livro após limite de uso ou timeout.
+Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/scripts.md`. **Manifest de lotes longos: não fazer** — os conversores e downloads já pulam a saída existente; um manifest seria um segundo registro do mesmo fato, sujeito a discordar do disco.
 
 ---
 
 ## 2. Experiência do leitor público
 
-- [~] **Trilhas de estudo** — as trilhas da home estão preenchidas. Falta: trilhas extras ("As Leis Morais em ordem", "Mediunidade: do básico ao avançado").
-- [~] **Glossário navegável** — `wiki/sinteses/glossario.md` tinha 34 termos em 2026-12-24; meta ≥100, uma linha cada.
-- [~] **Tags `tema/*`** — taxonomia e lint prontos (`check_tag_taxonomy`, `check_tag_coverage`). Falta: auditar os 12 valores canônicos (sobreposição, granularidade — ex.: `mediunidade` × `obsessao`) e revisar os falsos positivos da marcação em massa (commit `5629049`).
-- [~] **Acessibilidade para leitores de tela** — landmarks `<nav>/<main>/<aside>` no SSR já entregues (`quartz-overrides/components/renderPage.tsx`). Falta: (a) validar com VoiceOver/NVDA reais; (b) alt text nos embeds do YouTube + `check_alt_text`; (c) callouts sem `role`; (d) `aria-live` nos botões `A+`/`A−`. Um skip-link via JS foi tentado e descartado em mai/2026 — com o `<main>` real no SSR, pode ser revisitado.
-- [ ] **Asteriscos soltos nas notas do LE publicado** — a nota dos editores na q. 3 sai com `**` à vista, herdado do raw. Limpar só na apresentação (`scripts/prepare_reader.py`).
-- [ ] **Assuntos (tags) ainda em forma de slug** — agora ficam no fim da página, mas o leitor vê `autor/leon-denis`. Falta um rótulo legível por tag.
-- [ ] **Divergência do gerador do Pentateuco** — regenerar com `publish_pentateuco.py` ainda altera os caps. XXV e XXVI da 2ª parte do LM (reconferido em 2026-12-25; no XXV, perde a âncora `item 36`). O `--check` não acusa. Investigar antes de regenerar os capítulos.
-- [ ] **Estatísticas públicas** — a home manda o leitor a `estatisticas-da-wiki`, gerada em jul/2026 (o cron está desligado porque o `main` recusa push do bot). Gerar no build do deploy, ou tirar o link da home. Corrigir antes o denominador do C&I: o script conta 19 capítulos citados de 18 (105,6%).
+- [~] **Acessibilidade para leitores de tela** — landmarks, `role="note"` nos avisos, `aria-live` no tamanho de letra, `title` nos vídeos e check `alt_text` entregues. Falta validar com VoiceOver e NVDA. **Motivo:** o teste é ouvir a página; código não o substitui.
+- [~] **Tags `tema/*`** — os 12 valores foram auditados em 2026-12-25 e ficam: nenhum par coincide em mais de 45% das páginas, e `obsessao` é tag livre, dentro de `tema/mediunidade` só em parte. As 5 páginas acima do teto de 3 foram corrigidas, e 2 marcações sem apoio no texto, retiradas. Falta reler as demais marcações fracas. **Motivo:** contar palavras não decide (parábola fala de Jesus sem nomeá-lo); fazer ao tocar cada página.
 
 ---
 
@@ -60,23 +52,23 @@ Pentateuco, Kardec complementar e Novo Testamento estão fechados. Ordem de prio
 
 `questoes/` e `sinteses/` são as categorias mais valiosas para o leitor e as menos povoadas.
 
-- [ ] **Questões-chave dos blocos sub-cobertos do LE** — números atuais em `/stats`. Na medição de 2026-12-25, os piores blocos eram **301–400** (volta à vida corporal, q. 330–399), **401–500** (emancipação da alma, q. 400–455; intervenção dos Espíritos, q. 456–557) e **501–600** (intervenção; ocupações e missões, q. 558–584).
-- [ ] **Capítulos do LM e da Gênese sem ancoragem** — levantar por script (regex de citação × `kardec-mapping.json`).
+**Motivo comum dos itens abertos:** são páginas doutrinárias novas; sínteses passam pelo Gabriel antes de publicar, e cada uma entra como rascunho na fila do §5. A ordem de escrita é escolha editorial.
+
+- [ ] **Questões-chave dos blocos sub-cobertos do LE** — números atuais em `/stats`. Piores blocos em 2026-12-25: **301–400** (volta à vida corporal, q. 330–399), **401–500** (emancipação da alma, q. 400–455; intervenção dos Espíritos, q. 456–557) e **501–600** (intervenção; ocupações e missões, q. 558–584).
 - [ ] **Aprofundamentos dos conceitos centrais** — candidatos por PageRank e massa de vocabulário: `progresso-espiritual`, `livre-arbitrio`, `perispirito`, `caridade`, `atributos-de-deus` (LE Parte 1 + ESE I–III), `lugar-do-homem-na-criacao` (LE q. 132–144, Gênese XI), `morte-corporal-e-passagem` (LE q. 154–165, C&I 1ª parte III).
 - [ ] **Sínteses panorâmicas** — `cristo-na-doutrina` (Guia, Modelo e Governador da Terra: ESE, Gênese XV, C&I) e `serie-andre-luiz` (arco dos 16 livros, ordem de leitura).
 - [ ] **Sínteses comparativas e quadros** — o mesmo tema através das obras (ex.: "Obsessão de Kardec a Philomeno de Miranda").
-- [ ] **Perguntas frequentes** — dúvidas comuns de estudantes, respondidas e citadas.
-- [ ] **Palestras entregues voltam para a wiki** — cada palestra (`/palestra` → `/slides`) produz casos, recortes e aprofundamentos que podem ficar presos no dossiê. A Lei de Destruição (out/2026) já fez o caminho de volta: reescreveu a página do conceito e gerou `flagelos-e-as-vitimas`. Transformar esse caso em passo fixo da skill: o que vira página, o que vira caso em página existente.
+
+**Perguntas frequentes: não fazer página à parte** — `wiki/questoes/index` e o bloco de perguntas da home já cumprem esse papel; as perguntas novas entram em `questoes/`.
 
 ---
 
 ## 4. Cross-references enriquecidas
 
-- [ ] **Ligações entre categorias** — parábolas ↔ conceitos morais, leis morais ↔ exemplos (parábolas, questões, casos), personalidades de C&I ↔ conceitos, obras ↔ obras que se citam. Definition of done: um script lista os pares sem link nos dois sentidos, e a lista chega a zero ou a exceções anotadas.
-- [ ] **Hub pages por tema** (ex.: Mediunidade) agregando conceitos, personalidades, obras e questões.
-- [ ] **Tração inversa do cluster epistolar** — as epístolas citam muitos conceitos e são pouco citadas por eles. `caridade` já aponta para 1 Coríntios; levantar por script os conceitos que ainda não devolvem o link.
-- [ ] **Índices dos livros do NT** (`wiki/biblia/<livro>/index.md`) — ainda stubs de ~40–70 palavras. Ordem: 4 Evangelhos → Atos e Apocalipse → epístolas. Esquema em `convencoes-frontmatter.md`.
-- [ ] **Auto-link de Kardec complementar** — a *Revista Espírita* já é linkada (por mês); faltam OPE, OQE e Viagem Espírita em 1862.
+Sem item aberto. O que ficou de fora, e por quê:
+
+- **Zerar os links sem volta: não fazer.** `scripts/lacunas.py links --de X --para Y` lista os pares, e são centenas (personalidade → conceito, obra → obra). O site já mostra em cada página quem aponta para ela; escrever à mão a volta de todos encheria as páginas de listas. As voltas das epístolas foram feitas onde o versículo sustenta o conceito.
+- **Hub pages por tema: não fazer.** As trilhas (Mediunidade, Leis Morais) e os "Temas centrais" da home já agregam; um hub repetiria a lista.
 
 ---
 
@@ -96,24 +88,16 @@ Pentateuco, Kardec complementar e Novo Testamento estão fechados. Ordem de prio
 
 A tentativa de julho (`/preparo`: dossiê HTML e contenção automática) foi abandonada porque mantinha ~100 decisões item a item. A lição ficou: o que resolve é ter **menos decisões**, não uma fila mais bonita. A auditoria de dez/2026 e as decisões por classe de 2026-12-25 (cabeçalho do §11) fecharam quase tudo. Falta:
 
-- [ ] **Conferir por amostra e promover** — os itens fechados pela auditoria foram resolvidos pelo Claude, não por pessoa, e promover tira o aviso de rascunho do site. Ler uma amostra, começando por `raca-adamica` (possível divergência), e só então rodar o `/dreno`. **Os `[x]` só podem ser arquivados depois da promoção**: sem eles, o `/dreno` lê a página como "rastro perdido".
-- [ ] **Registrar na rule que o template é guia** — uma linha em `convencoes-frontmatter.md` e no prompt da `/critica`, para que seção ausente ou extra não volte como achado.
-- [ ] **Tirar o §11 do ROADMAP** — a fila em arquivo de dados (`data/diferidos.json` ou frontmatter) elimina o parse frágil de markdown e deixa o `/dreno` e o lint a consumirem direto. Fazer depois da promoção, com a fila pequena.
-- [ ] **Mostrar o item aberto quando a página é tocada** — hook como o `inject-rules`. Só vale se a fila voltar a crescer.
+- [ ] **★ Conferir por amostra e promover** — os itens fechados pela auditoria foram resolvidos pelo Claude, não por pessoa, e promover tira o aviso de rascunho do site. Ler uma amostra, começando por `raca-adamica` (possível divergência), e só então rodar o `/dreno`. **Os `[x]` só podem ser arquivados depois da promoção**: sem eles, o `/dreno` lê a página como "rastro perdido". **Motivo:** é a revisão humana; se o Claude a fizesse, a promoção perderia o sentido.
+- [ ] **Tirar o §11 do ROADMAP** — a fila em arquivo de dados (`data/diferidos.json` ou frontmatter) elimina o parse frágil de markdown. **Motivo:** depende da promoção; migrar antes levaria ~100 itens que vão sumir.
+
+**Hook que mostra o item aberto ao tocar a página: não fazer** — resta 1 item aberto. Reabrir só se a fila voltar a crescer.
 
 ### Itens
 
-- [ ] **★ `/palestra`: schema fora do prompt zera estágios em silêncio** (prioritário; reconferido no código em 2026-12-25) — o `run_workflow.mjs` grava o schema em `<estado>/prompts/<label>.schema.json`, separado do `.md`; a lista de PENDENTES não aponta esse arquivo, e o resultado é lido sem validação. No run `lei-de-destruicao-2026-10-17-1826`, o crítico de casos inventou campos, a reconciliação casou 0 vereditos e o log registrou "casos: 0/7 aprovados" (ele tinha aprovado 4). Conserto (camada 0): (a) anexar o schema ao fim do prompt `.md`; (b) validar `results/<label>.json` ao retomar e **recusar avançar** se não bater, listando o pendente de novo; (c) teste com `--stub` + um resultado fora do schema. Mesma classe da lição "eco do agente é cola frágil".
-- [ ] **Intervalos de questões que não batem com os capítulos do LE** — `convencoes-tags.md` e `scripts/enrich_tags_lei.py` dão a Lei de Justiça, Amor e Caridade como q. 873–919, mas o cap. XI termina na 892 (893–919 é o cap. XII, Da perfeição moral); e dão a Lei do Progresso até a 800, quando ela vai até a 802. Três partes: (1) corrigir os dois arquivos, com nota de que o cap. XII recebe a tag por extensão temática; (2) corrigir a ocorrência que resta em `wiki/obras/amor-imbativel-amor.md`; (3) check **data-driven** derivado do `.index.md` do LE. **Cuidado:** citar q. 893–919 para conteúdo do cap. XII está correto.
-- [ ] **`/critica`: o que fazer antes de voltar a rodá-la em escala** — um bloco só; nada aqui vale a pena enquanto ela estiver parada.
-  - Medir a taxa de diferimento num lote pequeno. Era 92% em jul/2026, antes de o eixo 4 virar lint e o "na dúvida, difira" sair do prompt.
-  - Cortar do prompt o que o eixo 3 ainda refaz do lint (Fontes, frontmatter, formato de citação, nomes, terminologia); sobra tom e enquadramento.
-  - Triagem barata antes do Opus: o `critica_scope.py` ordena sem sinal de suspeita. Usar os achados do lint, um agente barato e o sinal DECAY: suspeitar da página quando entra em `raw/` uma fonte relevante que ela não cita (varrer da fonte nova para a wiki e calibrar em amostra, porque o Pentateuco é relevante para quase tudo).
-  - Conserto manual muda o `content_sha` e devolve a página à fila cara: avaliar `record --touch` para diff pequeno. A auditoria de dezembro editou centenas de páginas de uma vez.
-- [ ] **Loop diário: manter ou aposentar** — recomendação: **aposentar** `scripts/loop-diario.sh` e o plist. Nunca foi instalado, e o `/dreno` manual dá conta. Se for religado, corrigir antes os defeitos da auditoria de 2026-07-14 (PR duplicado por dia, falha igual a ociosidade, `set -e` sem log, falta de `prune`, branch só com a data, trava com TOCTOU), estreitar o prompt do nível 1 ao que o `completude()` não checa e dar dono aos baldes D (rastro perdido → humano) e X (corpo alterado → `/critica`). Invariantes: `.claude/regras/dreno-loop-invariantes.md`.
-- [ ] **Versão estrita do check de citação** — o trecho citado **sustenta** a afirmação? (A existência da aspa já é determinística, §12.) A sustentação semântica segue com a `/critica` (eixo 2); as âncoras por questão/item em `wiki/pentateuco/` (entregues em jun/2026) eram a dependência apontada para uma versão por código — reavaliar se ela é viável.
-- [ ] **Lint do pipeline pós-transform** — os transforms de CI (`link_citations.py`, `wrap_glossary_terms.py`, `inject_copyright.py`) podem injetar link quebrado sem o lint ver. Aplicar os transforms numa cópia e relintar (`--include-pipeline`).
-- [ ] **Validação de deploy e baseline de build** — checar links internos após o deploy; registrar o tempo do build do Quartz e do `link_citations.py` e alertar em regressão (ex.: +50%).
+- [ ] **`/critica`: medir a taxa de diferimento num lote pequeno** antes de voltar a rodá-la em escala. Era 92% em jul/2026; desde então o prompt perdeu o que o lint já faz, e o escopo ganhou `--suspeita` (triagem grátis) e `touch` (conserto pequeno não devolve a página à fila). **Motivo:** o lote roda vários agentes, gasta token e abre diferidos; começar depois da promoção. O sinal DECAY (fonte nova que a página não cita) também espera: só tem uso quando houver ingest novo.
+
+**Checar por código se o trecho citado *sustenta* a afirmação: não fazer.** As âncoras por questão dão o texto certo a comparar, mas decidir se ele sustenta a frase é leitura. O teste por vocabulário, na auditoria de dezembro, leu 813 frases suspeitas para achar 1 erro. Segue com a `/critica` (eixo 2).
 
 Relatórios externos sobre LLM-Wiki: o que foi aproveitado e rejeitado está em `docs/avaliacao-arquiteturas-externas.md`; consultar antes de rediscutir.
 
@@ -127,9 +111,8 @@ Sem item ativo. Em espera, até aparecer uma necessidade concreta: **Pagefind** 
 
 ## 7. Ferramentas de estudo e difusão
 
-- [ ] **Colocação de imagem no deck (`/slides`)** — o sourcing já existe (estágio Iconografia do `/palestra` + `convencoes-imagens.md`); falta automatizar a colocação: ler `iconografia` do `dados.json` do dossiê, o humano escolhe o candidato por momento-chave, o script baixa para `slides/<slug>/assets/`, otimiza (`sips -Z 1800`; Wikimedia exige User-Agent), emite o `![bg right:43%]` e grava `creditos.json`. Padrões validados: layout dividido (nunca full-bleed atrás de texto), slides `.pergunta` sem imagem.
-- [~] **Mapas conceituais (Mermaid)** — renderização validada, convenção em `convencoes-mermaid.md`. Falta: `check_mermaid_labels` (drift de nomenclatura em rótulo) e, se valer, derivação a partir do grafo do `/stats`.
-- [ ] **Visualizações interativas — elementos gerais do Universo em rascunho** — primeira visualização (`static/viz/elementos-gerais-do-universo/`, embutida em `wiki/aprofundamentos/elementos-gerais-do-universo`; design em `docs/visualizacao-elementos-gerais.md`). Para promover: testar em celular e projetor, revisar as regras de fidelidade (§5 do doc) e as 8 cenas; então tirar o `[!warning] Em rascunho` da página e o status do doc.
+- [ ] **Visualização dos elementos gerais do Universo em rascunho** — `static/viz/elementos-gerais-do-universo/`, embutida em `wiki/aprofundamentos/elementos-gerais-do-universo`; design em `docs/visualizacao-elementos-gerais.md`. Para promover: testar em celular e projetor, revisar as regras de fidelidade (§5 do doc) e as 8 cenas; então tirar o `[!warning] Em rascunho` da página e o status do doc. **Motivo:** pede os aparelhos e a revisão doutrinária do Gabriel.
+- **`check_mermaid_labels`: não fazer** — só 2 páginas têm diagrama; o check custaria mais que relê-las. Reabrir se passarem de ~10.
 - **Em espera, até alguém pedir:** export temático (PDF/EPUB de um conjunto de páginas) e flashcards a partir de `questoes/` (Anki).
 
 ---
@@ -138,17 +121,16 @@ Sem item ativo. Em espera, até aparecer uma necessidade concreta: **Pagefind** 
 
 Política de citação, aviso ao leitor, `direitos:` e exclusão de `raw/` do build estão entregues (ver [Concluído](#concluído)).
 
-- [ ] **Avisar o leitor sobre o uso de IA** — o README diz que a wiki é mantida com IA sob curadoria; a home e as páginas não dizem. Uma frase em "Sobre o projeto" da home e outra no rodapé.
-- [ ] **Marcar conteúdo revisado por humano** (`revisao_humana:` com data, ou nota no rodapé) — distinguir "Kardec disse X" de "síntese gerada". O gatilho previsto (abertura para além do uso pessoal) já ocorreu: a home se declara "aberta a quem quiser consultá-la".
+Sem item aberto. A marca `revisao_humana: AAAA-MM-DD` já aparece no rodapé, mas nenhuma página a tem ainda: só o Gabriel pode preenchê-la, ao revisar.
 
 ---
 
 ## 9. Eficiência de tokens no workflow
 
-A auditoria de 2026-05 foi entregue; em 2026-09 as rules passaram a ser injetadas uma vez por sessão (`inject-rules.py`) e as rules e o CLAUDE.md foram enxugados (~78 → 31 KB). Pendente:
+A auditoria de 2026-05 foi entregue; em 2026-09 as rules passaram a ser injetadas uma vez por sessão (`inject-rules.py`) e as rules e o CLAUDE.md foram enxugados (~78 → 31 KB). Sem item aberto:
 
-- [ ] **Prompts do `palestra-dossie.js` (~60 KB)** — o custo é `rounds × contexto` por agente. **Medir antes de cortar** (quanto texto chega a cada agente, em quantos rounds); só então condensar o que se repete entre estágios.
-- [~] **Corpo das skills** — enxugadas em 2026-10 (commit `16243d8`). Conferir o que sobrou acima de ~10 KB (`ingest`, `palestra`, `slides`) e seguir uma skill por fatia, sem mexer nas `description:`.
+- **Condensar os prompts do `palestra-dossie.js`: não fazer.** Medido em 2026-12-25 com `--stub`: 16 prompts no modo normal somam ~40 mil caracteres (fora página-semente e pré-busca), dos quais ~12 mil se repetem; o maior tem 7,5 mil. São ~3 mil tokens repetidos na rodada inteira. O custo está nas rodadas de leitura de cada agente.
+- **Cortar mais `ingest`, `palestra` e `slides` (14–15 KB): não fazer por tamanho.** Cada uma carrega só quando chamada (~4 mil tokens) e o que resta é procedimento em uso. Encurtar quando um trecho deixar de valer.
 
 ---
 
@@ -162,6 +144,8 @@ Rascunhos do `/ingest` que precisam de **escrita**, não de promoção — o `/d
 
 A lista não é copiada aqui porque envelhece: `uv run python .claude/skills/dreno/scripts/dreno.py triagem --limit 100` separa os esboços das candidatas a promoção. O `/dreno` anota abaixo só o que o script não vê (o que falta numa página que ele recusou).
 
+**Motivo para seguirem abertos** (16 em 2026-12-25): são personalidades e uma obra sem citação. Metade são personagens da série André Luiz, a escrever a partir do livro; os outros são estudiosos sem biografia em `raw/`, e escrever sem fonte seria inventar.
+
 ---
 
 ## 11. Crítica profunda — itens diferidos a decisão humana
@@ -174,16 +158,16 @@ A lista não é copiada aqui porque envelhece: `uv run python .claude/skills/dre
 
 ### Abertos
 
-- [ ] **continuidade-do-principio-inteligente-ate-o-homem** (edit; 1) — classificação "não é divergência estrutural, é adoção de um dos dois sistemas".
-- [ ] **morte-de-ananias-e-safira** (edit,tag; 2) — enquadramento crítico-textual (Formgeschichte) co-igual à divergência doutrinária.
-- [ ] **unicidade-do-espirito** (tag; 1) — "individualidade" como termo central sem conceito (≠ `individuacao`). · NOTA 2026-06-17: sem alvo (individualidade não existe, ≠ individuacao); requer criar página ou decidir não-linkar — diferido.
-- [ ] **wiki/conceitos/mundos-regeneradores** (eixo 3, 2026-06-10) — desdobramento 'transição da Terra a mundo regenerador' atribuído a 'muitos espíritas' sem âncora citável; opcional ancorar em Gênese cap. XVIII · evidência: Gênese cap. XVIII · relatório: reports/critica/2026-06-10-0949
-- [ ] **wiki/conceitos/principio-vital** (eixo 4, 2026-06-10) — prosa e tag pressupõem [[wiki/conceitos/fluido-vital]], que NÃO existe (data/terminologia.json registra o slug). Criar a página (distinção princípio vital vs. fluido vital — LE q. 70 comentário; Gênese cap. X item 19) ou remover o slug órfão · evidência: data/terminologia.json · relatório: reports/critica/2026-06-10-1017 · NOTA 2026-06-17: não há wikilink quebrado ("fluido vital" é prosa/tag livre, não [[link]]); requer decisão de criar página fluido-vital vs. manter tratado em principio-vital — diferido.
+- [ ] **continuidade-do-principio-inteligente-ate-o-homem** (edit; 1) — classificação "não é divergência estrutural, é adoção de um dos dois sistemas". **Motivo:** a própria página reserva essa classificação ao revisor; é decisão doutrinária do Gabriel.
 
 ### Fechados, aguardando promoção
 
 > O `[x]` é o que autoriza o `/dreno` a promover a página: **não arquivar antes disso**. "Auditoria de afirmações falsas" = resolvido pelo Claude em dez/2026, sem revisão humana item a item. Conferir uma amostra antes de promover (§5).
 
+- [x] **morte-de-ananias-e-safira** (edit,tag; 2) — enquadramento crítico-textual (Formgeschichte) co-igual à divergência doutrinária. · RESOLVIDO 2026-12-25 (pelo Claude; entra na amostra): a análise doutrinária passou a vir primeiro; a crítica textual virou nota auxiliar.
+- [x] **unicidade-do-espirito** (tag; 1) — "individualidade" como termo central sem conceito (≠ `individuacao`). · NOTA 2026-06-17: sem alvo (individualidade não existe, ≠ individuacao); requer criar página ou decidir não-linkar — diferido. · RESOLVIDO 2026-12-25 (pelo Claude; entra na amostra): resíduo só de `tag`, sai da fila pela decisão por classe (2).
+- [x] **wiki/conceitos/mundos-regeneradores** (eixo 3, 2026-06-10) — desdobramento 'transição da Terra a mundo regenerador' atribuído a 'muitos espíritas' sem âncora citável; opcional ancorar em Gênese cap. XVIII · evidência: Gênese cap. XVIII · relatório: reports/critica/2026-06-10-0949 · RESOLVIDO 2026-12-25 (pelo Claude; entra na amostra): ancorado em ESE, cap. III, item 19 e Gênese, cap. XVIII, itens 27–28.
+- [x] **wiki/conceitos/principio-vital** (eixo 4, 2026-06-10) — prosa e tag pressupõem [[wiki/conceitos/fluido-vital]], que NÃO existe (data/terminologia.json registra o slug). Criar a página (distinção princípio vital vs. fluido vital — LE q. 70 comentário; Gênese cap. X item 19) ou remover o slug órfão · evidência: data/terminologia.json · relatório: reports/critica/2026-06-10-1017 · NOTA 2026-06-17: não há wikilink quebrado ("fluido vital" é prosa/tag livre, não [[link]]); requer decisão de criar página fluido-vital vs. manter tratado em principio-vital — diferido. · RESOLVIDO 2026-12-25 (pelo Claude; entra na amostra): fluido vital tratado em seção da própria página; `data/terminologia.json` aponta para ela.
 - [x] **expiacao-e-arrependimento** (edit,tag; 2) — L96 atribui a *Gênese* uma citação que é de ESE. · **2026-12-22:** citação/edição resolvidas; resta só `tag`. · fechado em 2026-12-25: eixo `tag` virou lint.
 - [x] **missao-de-kardec** (cit; 3) — aspa "A revelação espírita não foi feita só por intermédio de um homem…" — conferir locus (ESE Introd. II §49 / Gênese I,13). · resolvido em 2026-12-22 (auditoria de afirmações falsas).
 - [x] **sexualidade-em-emmanuel** (cit; 1) — tese "consciências livres" ancorada em LE q. 622 vs q. 843 / Lei de Liberdade. · resolvido em 2026-12-22 (auditoria de afirmações falsas).
@@ -283,16 +267,13 @@ A lista não é copiada aqui porque envelhece: `uv run python .claude/skills/dre
 
 ## 12. Verificação determinística de aspas do Pentateuco
 
-A wiki e `raw/kardec/pentateuco/` usam a mesma edição (Guillon Ribeiro/FEB): aspa genuína bate verbatim com o `cite.py`; aspa fabricada diverge muito. `reverse_locus.classify` separa os candidatos em **misattributed** (aspa existe, noutro locus), **fabricated**, **paraphrase** e **uncertain**. Prevenção na origem: `insert_quote.py` (aspa só da fonte, autoverificada) + rule `verificacao-citacao.md`. Estado dos gates: `check_citation_resolves` = `error`/CI; `check_quote_misattributed` = `warning` + hook (allowlist em `data/citacao-aspas-aceitas.json`); `check_literal_quote_exists` = `info`.
+A wiki e `raw/kardec/pentateuco/` usam a mesma edição (Guillon Ribeiro/FEB): aspa genuína bate verbatim com o `cite.py`; aspa fabricada diverge muito. `reverse_locus.classify` separa os candidatos em **misattributed** (aspa existe, noutro locus), **fabricated**, **paraphrase** e **uncertain**. Prevenção na origem: `insert_quote.py` (aspa só da fonte, autoverificada) + rule `verificacao-citacao.md`. Estado dos gates: `check_citation_resolves` = `error`/CI; `quote_misattributed` e `quote_fabricated` = `error`/CI + hook (allowlist em `data/citacao-aspas-aceitas.json`); `quote_in_cited_work` (autor complementar × `raw/`) = `warning`; `uncertain`/`paraphrase` = `info`.
 
-- [ ] **Promover os gates** — `check_literal_quote_exists` e `check_quote_misattributed` seguem em **0** (zerados em 2026-10-10, reconferidos em 2026-12-25). `fabricated` pode ir a `warning` + hook de edição, como a `misattributed`, e ambas a `error`/CI. Manter `uncertain`/`paraphrase` como `info`.
-- [ ] **Aspa com a citação ANTES** — o scan só casa `"aspa" (LOCUS)`. A forma `ESE cap. V item 12 ensina que "…"` e a aspa solta sem parêntese adjacente não são conferidas (vistas em `vazio-existencial`, `medo`, `egoismo` durante a triagem). Medir antes de decidir: é ponto cego do mesmo tamanho que o do wikilink?
-- [ ] **Estender a loci que o `cite.py` não fragmenta** (Introdução/Conclusão por item); onde não resolve, abster.
+- [ ] **Revisar `reports/auditoria-dez-2026/amostra-gravidade.md`** (17 graves em 120) — **Motivo:** a amostra existe para uma pessoa conferir o julgamento do Claude.
+- **Aspa com a citação antes: não criar gate.** Medido em 2026-12-25: 204 casos, nenhum erro real.
+- **Resíduos da auditoria, sem ação por código:** numa amostra de afirmações sem aspas, ~3% tinham erro, então restam erros nas não lidas; aparecem na `/critica` ou na leitura. 30 obras sem numeração no `raw/` não tiveram o capítulo conferido; *O Consolador* saiu dessa condição (402 das 411 questões renumeradas por contagem). Para as outras falta uma edição numerada.
 
-- [ ] **★ Transformar a auditoria de dez/2026 em ferramenta** — ela comparou por código as aspas da wiki inteira (inclusive Emmanuel, André Luiz e Joanna) com `raw/`, as citações com `[...]` na ordem dos pedaços e as bíblicas com a ACF, mas os commits não trouxeram os scripts. Recriar como check do lint, começando pela aspa de autor complementar × obra citada, com allowlist para os casos já lidos.
-- [ ] **Resíduos da auditoria** — limites declarados no `log.md` (2026-12-23): numa amostra de afirmações sem aspas, ~3% tinham erro, então restam erros nas não lidas; 30 obras sem numeração legível no `raw/` não tiveram o capítulo conferido. E `reports/auditoria-dez-2026/amostra-gravidade.md` (17 graves em 120) ainda espera revisão humana.
-
-**Limites:** os gates atuais cobrem só o Pentateuco.
+**Limites:** os gates `error` cobrem só o Pentateuco; a aspa complementar é conferida contra a obra, não contra o capítulo.
 
 ---
 
@@ -342,6 +323,7 @@ Revisar a cada trimestre.
 - Coautoria mediúnica em `evolucao-em-dois-mundos.md`; personalidades-âncora expandidas (>700 palavras).
 - Pre-flight no `/ingest` (2026-05-04); hook PreToolUse de pre-flight de branch, `qmd get` com offset, rule `convencoes-shell.md` (2026-05-18→20); ergonomia da revisão humana no `/ingest` (2026-05-19).
 - `yt-dlp[default]` + deno resolvem o 403 do YouTube (2026-09).
+- 2026-12-25: *O Consolador* renumerado no raw (o trecho 383–391 fica sem número certo); 15 PDFs duplicados removidos (já tinham `.md`); `obras-pendentes-ingest` retirada; caminho único de áudio e vídeo na rule.
 
 **§2 — Leitor público**
 - Home por affordances; breadcrumbs semânticos + `index.md` nas pastas-raiz (2026-05-05); canal "Sugerir correção" + issue templates (2026-05-06).
@@ -352,15 +334,18 @@ Revisar a cada trimestre.
 - Home revisada: compromissos, acervo, destaques, leitura de citações (2026-10).
 - Primeira visita (2026-12-24): home e índices reescritos para quem lê; menu fixo (`SiteNav.tsx`), também no celular; anterior/continuar em trilhas e livros integrais (`SequenceNav.tsx`); seções de A a Z com resumo (`PageList.tsx`); tags no fim da página; glossário com 34 termos.
 - Etapa final do build `scripts/prepare_reader.py`: título em vez de slug na aba, busca, listas e links; data real de revisão; links para `raw/` viram página pública, vídeo ou texto; notas de rodapé do Pentateuco.
+- 2026-12-25: trilhas Leis Morais em ordem e Mediunidade; glossário com 109 termos; rótulos legíveis de assuntos; notas do LE sem asteriscos; Pentateuco regenerado e `--check` que acusa deriva; estatísticas geradas no deploy, com denominadores corretos.
 
 **§3 — Síntese e estudo**
 - 10 Leis Morais como página completa (2026-04-30); `sexualidade-em-andre-luiz.md` com *Sexo e Destino* (2026-05-04).
 - Aprofundamentos de palestra: anjos guardiães (LE 489-521), "Bem e mal sofrer" e "O mal e o remédio" (ESE V, 18-19), cap. 173 de *Pão Nosso* (2026-07/09).
+- 2026-12-25: todos os capítulos de LM, ESE, C&I e Gênese citados (`lacunas.py capitulos`); passo "devolver à wiki" no `/slides`.
 
 **§4 — Cross-references**
 - Bíblia: NT publicado em `wiki/biblia/` (287 capítulos + 27 índices), AT por link externo; `link_citations.py` linka referências bíblicas (2026-05-22).
 - Kardecpedia: deep-link por questão/item (2026-06-05).
 - Pentateuco publicado em `wiki/pentateuco/` com âncora por questão/item e link interno preferencial; round-trip byte a byte contra o `cite.py` (2026-06-05).
+- 2026-12-25: índices do NT com tema por capítulo e as passagens que Kardec comenta (`build_nt_index.py`); auto-link de OPE, OQE e Viagem Espírita; voltas das epístolas em 7 conceitos.
 
 **§5 — Qualidade e automação**
 - Lint em CI; métricas (`stats_wiki.py`); lint evolutivo; testes do `link_citations.py`; backup e portabilidade (`docs/migracao.md`).
@@ -374,6 +359,7 @@ Revisar a cada trimestre.
 - `raw/assets/` em ponteiros git-lfs (conferido com `git lfs fsck --pointers`, 2026-12-25).
 - Descartados na revisão de 2026-12-25: `/autolint` (lint sem erros) e varredura de "cosmologia" (usos lidos são legítimos).
 - `/preparo` + `quote_guard` (dossiê de decisão e contenção automática de aspa fabricada) — **tentados e abandonados** (2026-07-14→17); 9 consertos de citação e 2 do `cite.py` foram salvos em 2026-10-09.
+- 2026-12-25: resultado do `/palestra` validado contra o schema; intervalos do LE + check `le_ranges`; prompt e triagem da `/critica`; lint pós-transform, conferência de links internos e baseline de build no deploy; template como guia na rule; loop diário aposentado (nunca foi instalado).
 
 **§6 — Busca**
 - qmd como MCP server local (BM25 + vetorial + re-ranking).
@@ -382,9 +368,11 @@ Revisar a cada trimestre.
 - `/slides` (Marp, padrão socrático Q&A, PPTX+PDF); `/palestra` + workflow `palestra-dossie` com estágio Iconografia (2026-06-15).
 - Preview do tema (`slides/themes/preview.md`) + `check_slide_overflow` calibrado contra o PDF (2026-07-27).
 - Descartado: identidade visual dos slides num design system externo (não renderiza PPTX/PDF, quebra o offline, tira o deck do markdown versionado).
+- 2026-12-25: `colocar_imagem.py` baixa, reduz e credita a imagem escolhida no dossiê.
 
 **§8 — Governança**
 - Política de citação para nível 3 + `check_quote_proportion`; aviso ao leitor (`inject_copyright.py`); `direitos:` + `check_direitos_obras`; `raw/` fora do build + `check_raw_excluded` (2026-04-27).
+- 2026-12-25: aviso de IA na home e no rodapé; `revisao_humana:` no frontmatter.
 
 **§9 — Eficiência de tokens**
 - Disciplina nas queries `qmd`; rules condicionais; Revista Espírita particionada; Haiku na triagem do `/lint` e do `/glossario`; `.index.md` + `.resumo.md` das obras monolíticas (2026-05-02).
@@ -401,6 +389,7 @@ Revisar a cada trimestre.
 - Auditoria de afirmações falsas: a wiki comparada com `raw/` em várias passadas, 7.308 linhas alteradas (2026-12-22→24; detalhes e limites no `log.md`).
 - Scan de blockquotes + 6 mal-atribuições corrigidas (2026-07-13).
 - Fase 3 fechada: 86 aspas que não batiam com a fonte trocadas pelo literal (ou reancoradas, ou desaspadas) em 49 páginas — backlog 75 → 0; scan passa a ver sigla em wikilink; `cite.py` resolve subperguntas "N.a." do LM e a "Nota sobre esta nova edição" do LE (2026-10-10).
+- 2026-12-25: gates de aspas promovidos a `error`; auditoria de complementares como check (`auditar_aspas.py`); Introdução do ESE por item no `cite.py`.
 
 **§13 — Terminologia**
 - "kardequiano/a" → "de Kardec": 688 → 0 + `check_kardequiano` como gate (2026-06-07); "kardequista" adicionado (2026-10-09).

@@ -16,4 +16,9 @@ Análise temática e leitura de Kardec em [[wiki/obras/epistola-aos-efesios]].
 
 ## Capítulos
 
-[[wiki/biblia/efesios/1|1]], [[wiki/biblia/efesios/2|2]], [[wiki/biblia/efesios/3|3]], [[wiki/biblia/efesios/4|4]], [[wiki/biblia/efesios/5|5]], [[wiki/biblia/efesios/6|6]]
+- [[wiki/biblia/efesios/1|Capítulo 1]]: Saudação; bênção doxológica; eleição "antes da fundação do mundo"; oração pelos efésios
+- [[wiki/biblia/efesios/2|Capítulo 2]]: Mortos por ofensas, vivificados pela graça; reconciliação dos gentios
+- [[wiki/biblia/efesios/3|Capítulo 3]]: Mistério revelado; oração pela plenitude
+- [[wiki/biblia/efesios/4|Capítulo 4]]: Unidade do corpo; dons; homem velho / homem novo; preceitos morais
+- [[wiki/biblia/efesios/5|Capítulo 5]]: Imitadores de Deus; luz e trevas; sabedoria do tempo; relações conjugais
+- [[wiki/biblia/efesios/6|Capítulo 6]]: Pais/filhos; senhores/servos; armadura de Deus; saudações finais

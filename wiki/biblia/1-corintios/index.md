@@ -16,4 +16,27 @@ Análise temática e leitura de Kardec em [[wiki/obras/primeira-epistola-aos-cor
 
 ## Capítulos
 
-[[wiki/biblia/1-corintios/1|1]], [[wiki/biblia/1-corintios/2|2]], [[wiki/biblia/1-corintios/3|3]], [[wiki/biblia/1-corintios/4|4]], [[wiki/biblia/1-corintios/5|5]], [[wiki/biblia/1-corintios/6|6]], [[wiki/biblia/1-corintios/7|7]], [[wiki/biblia/1-corintios/8|8]], [[wiki/biblia/1-corintios/9|9]], [[wiki/biblia/1-corintios/10|10]], [[wiki/biblia/1-corintios/11|11]], [[wiki/biblia/1-corintios/12|12]], [[wiki/biblia/1-corintios/13|13]], [[wiki/biblia/1-corintios/14|14]], [[wiki/biblia/1-corintios/15|15]], [[wiki/biblia/1-corintios/16|16]]
+- [[wiki/biblia/1-corintios/1|Capítulo 1]]: Saudação; partidos em Corinto; loucura da cruz
+- [[wiki/biblia/1-corintios/2|Capítulo 2]]: Sabedoria espiritual vs. sabedoria humana
+- [[wiki/biblia/1-corintios/3|Capítulo 3]]: Carnais e espirituais; o fundamento; prova pelo fogo
+- [[wiki/biblia/1-corintios/4|Capítulo 4]]: Autoridade apostólica e julgamento humano
+- [[wiki/biblia/1-corintios/5|Capítulo 5]]: O incestuoso; "presente no espírito"
+- [[wiki/biblia/1-corintios/6|Capítulo 6]]: Processos entre irmãos; corpo como templo
+- [[wiki/biblia/1-corintios/7|Capítulo 7]]: Casamento, celibato, separação, escravidão, vocação
+- [[wiki/biblia/1-corintios/8|Capítulo 8]]: Coisas sacrificadas aos ídolos; ciência e amor
+- [[wiki/biblia/1-corintios/9|Capítulo 9]]: Direitos do apóstolo e renúncia voluntária; "fiz-me tudo para todos"
+- [[wiki/biblia/1-corintios/10|Capítulo 10]]: Tipologia do Êxodo; idolatria e demônios; liberdade e consciência do outro
+- [[wiki/biblia/1-corintios/11|Capítulo 11]]: Ordem no culto; ceia do Senhor; autoexame
+- [[wiki/biblia/1-corintios/12|Capítulo 12]]: Diversidade dos dons; corpo único
+- [[wiki/biblia/1-corintios/13|Capítulo 13]]: O caminho mais excelente: o amor (caridade)
+- [[wiki/biblia/1-corintios/14|Capítulo 14]]: Profecia, línguas e ordem no culto
+- [[wiki/biblia/1-corintios/15|Capítulo 15]]: Ressurreição dos mortos e corpo espiritual
+- [[wiki/biblia/1-corintios/16|Capítulo 16]]: Coleta para os santos; planos de viagem; saudações
+
+## Passagens que Kardec comenta
+
+Trechos deste livro transcritos em *O Evangelho segundo o Espiritismo* (ESE) e em *A Gênese*, com o item em que aparecem.
+
+| Passagem | Onde Kardec a comenta |
+|---|---|
+| [[wiki/biblia/1-corintios/13#1\|13:1–7 e 13]] | [[wiki/pentateuco/evangelho-segundo-o-espiritismo/cap-xv#item 6\|ESE, cap. XV, item 6]] |

@@ -3,7 +3,7 @@ title: "Lei de igualdade"
 tipo: conceito
 fontes: [LE, NT]
 tags: [igualdade, riqueza, miseria, homem-e-mulher, escravidao, lei-moral, obra/le, lei/igualdade, autor/kardec, grau/intermediario, tema/moral]
-atualizado_em: 2026-04-30
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -78,7 +78,11 @@ A leitura literalista de três passagens neotestamentárias instala estruturas h
 ## Páginas relacionadas
 
 - [[wiki/conceitos/leis-morais/lei-de-justica-amor-e-caridade]] · [[wiki/conceitos/lei-natural]] · [[wiki/conceitos/leis-morais/lei-de-liberdade]] · [[wiki/conceitos/expiacao]] · [[wiki/conceitos/reencarnacao]]
+- [[wiki/obras/epistola-aos-galatas]] — Gl 3:28: "não há servo nem livre; não há macho nem fêmea; porque todos vós sois um em Cristo Jesus"
+- [[wiki/obras/epistola-a-filemom]] — Fm 1:16: o escravo recebido "não já como servo, antes, mais do que servo, como irmão amado"
+- [[wiki/obras/epistola-de-tiago]] — Tg 2:1–9: a fé não admite "acepção de pessoas"
 
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*, Parte 3, Cap. IX (q. 803–824). Trad. Guillon Ribeiro. FEB.
+- *Bíblia Sagrada* (ACF). Passagens das epístolas indicadas em "Páginas relacionadas".

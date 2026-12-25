@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [ESE, LE]
 tags: [caridade, amor, egoismo, beneficencia, moral, tiago, obra/ese, obra/le, lei/justica-amor-caridade, autor/kardec, autor/tiago, grau/intermediario, lei/igualdade, tema/moral]
-atualizado_em: 2026-05-23
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -182,9 +182,13 @@ Ver [[wiki/conceitos/verdadeiro-espirita]], [[wiki/obras/viagem-espirita-em-1862
 - [[wiki/obras/epistola-de-tiago]] — Tg 1:27 (viúvas e órfãos); Tg 2:1–17 (acepção de pessoas; fé sem obras é morta)
 - [[wiki/obras/primeira-epistola-de-joao]] — "Deus é amor" (1 Jo 4:7–21); amar por obra (1 Jo 3:17–18)
 - [[wiki/obras/jesus-no-lar]] — caridade desconhecida (cap. 20), mensageiro do amor (cap. 9), caridade direta (cap. 29)
+- [[wiki/obras/epistola-aos-galatas]] — Gl 5:14: "toda a lei se cumpre numa só palavra, nesta: Amarás ao teu próximo como a ti mesmo"
+- [[wiki/obras/epistola-aos-romanos]] — Rm 13:10: "o cumprimento da lei é o amor"
+- [[wiki/obras/primeira-epistola-de-pedro]] — 1 Pe 4:8: "o amor cobrirá a multidão de pecados"
 
 ## Fontes
 
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Caps. XI ("Amar o próximo como a si mesmo"), XIII ("Não saiba a vossa mão esquerda o que dê a vossa mão direita"), XV ("Fora da caridade não há salvação").
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 3, cap. XI (q. 886–892) — "Lei de justiça, de amor e de caridade".
 - XAVIER, Francisco Cândido (Neio Lúcio). *Jesus no Lar*, caps. 9, 20, 29. Rio de Janeiro: FEB, 1950. Edição: [[raw/mediuns/chico-xavier/neio-lucio/jesus-no-lar]].
+- *Bíblia Sagrada* (ACF). Passagens das epístolas indicadas em "Páginas relacionadas".

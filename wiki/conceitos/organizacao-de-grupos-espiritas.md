@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LM, RE]
 tags: [grupos, sociedades, reunioes, organizacao, regulamento, pratica-espirita, obra/lm, obra/re, autor/kardec, grau/intermediario, tema/historia-doutrina]
-atualizado_em: 2026-04-30
+atualizado_em: 2026-12-25
 status: ativo
 ---
 
@@ -21,6 +21,10 @@ O LM dedica a 2ª parte, capítulos XXIX ("Das reuniões e das sociedades espír
 - Distinção entre reuniões **frívolas**, **experimentais** e **instrutivas** (LM, 2ª parte, cap. XXIX, itens 324–327), com seção à parte para as **sociedades propriamente ditas**, regularmente constituídas (itens 334 e seguintes).
 - Condições de sucesso: **seriedade**, **homogeneidade dos sentimentos**, **recolhimento**, admissão criteriosa e presença de médiuns confiáveis (LM, 2ª parte, cap. XXIX, itens 331 e 341).
 - A ordem e a disciplina são indispensáveis; as reuniões instrutivas devem ser "sérias, na integral acepção da palavra" (LM, 2ª parte, cap. XXIX, item 327).
+
+### O regulamento da Sociedade de Paris
+
+*O Livro dos Médiuns* publica o regulamento da Sociedade Parisiense de Estudos Espíritas, "fundada a 1.º de abril de 1858" (LM, 2ª parte, cap. XXX). Kardec não o oferece "como lei absoluta, mas unicamente para facilitar a formação de sociedades aos que as queiram fundar", que aproveitarão o que lhes convier. Anos depois ele propôs outro modelo, resumido [mais abaixo](#modelo-de-regulamento-resumo).
 
 ### Em "Organização do Espiritismo" (RE dez/1861)
 

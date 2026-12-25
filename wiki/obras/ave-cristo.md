@@ -1,7 +1,7 @@
 ---
 tipo: obra
 fontes: [Emmanuel/Chico Xavier]
-tags: [emmanuel, chico-xavier, romance-historico, taciano, quinto-varro, cristianismo-primitivo, perseguicoes-romanas, decio, maximino, septimio-severo, lugdunense, anfiteatro-flaviano, reencarnacao, conversao-tardia, paternidade-espiritual, autor/chico-xavier, autor/emmanuel, tema/historia-doutrina, tema/encarnacao, tema/sofrimento, tema/jesus]
+tags: [emmanuel, chico-xavier, romance-historico, taciano, quinto-varro, cristianismo-primitivo, perseguicoes-romanas, decio, maximino, septimio-severo, lugdunense, anfiteatro-flaviano, reencarnacao, conversao-tardia, paternidade-espiritual, autor/chico-xavier, autor/emmanuel, tema/historia-doutrina, tema/sofrimento, tema/jesus]
 direitos:
   detentor: FEB
   url_aquisicao: https://www.febeditora.com.br/ave--cristo-

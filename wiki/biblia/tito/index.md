@@ -16,4 +16,6 @@ Análise temática e leitura de Kardec em [[wiki/obras/epistola-a-tito]].
 
 ## Capítulos
 
-[[wiki/biblia/tito/1|1]], [[wiki/biblia/tito/2|2]], [[wiki/biblia/tito/3|3]]
+- [[wiki/biblia/tito/1|Capítulo 1]]: Saudação; critérios morais para presbíteros; falsos mestres cretenses
+- [[wiki/biblia/tito/2|Capítulo 2]]: Instrução ética por categorias; núcleo cristológico da graça educadora
+- [[wiki/biblia/tito/3|Capítulo 3]]: Ordem civil; misericórdia e regeneração; disciplina; encerramento

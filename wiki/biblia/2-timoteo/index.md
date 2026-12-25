@@ -16,4 +16,7 @@ Análise temática e leitura de Kardec em [[wiki/obras/segunda-epistola-a-timote
 
 ## Capítulos
 
-[[wiki/biblia/2-timoteo/1|1]], [[wiki/biblia/2-timoteo/2|2]], [[wiki/biblia/2-timoteo/3|3]], [[wiki/biblia/2-timoteo/4|4]]
+- [[wiki/biblia/2-timoteo/1|Capítulo 1]]: Saudação, gratidão e exortação à coragem
+- [[wiki/biblia/2-timoteo/2|Capítulo 2]]: Disciplina do servidor; palavra fiel; recusa das contendas vãs
+- [[wiki/biblia/2-timoteo/3|Capítulo 3]]: Apostasia nos últimos tempos; fundamento nas Escrituras
+- [[wiki/biblia/2-timoteo/4|Capítulo 4]]: Mandato final; despedida; quadro humano; saudações

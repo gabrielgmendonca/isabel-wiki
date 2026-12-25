@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, Gênese]
 tags: [principio-vital, fluido-vital, materia, vida, morte, fluido-cosmico, obra/le, obra/genese, autor/kardec, grau/intermediario, tema/espiritos]
-atualizado_em: 2026-06-10
+atualizado_em: 2026-12-25
 status: rascunho
 ---
 
@@ -27,6 +27,10 @@ Reside no **fluido universal**, chamado também fluido magnético ou fluido elé
 A vitalidade só se desenvolve com o corpo — "esse agente sem a matéria não é a vida" (LE, q. 67). Morto o ser orgânico, "a matéria inerte se decompõe e vai formar novos organismos. O princípio vital volta à massa donde saiu" (LE, q. 70).
 
 A quantidade de fluido vital varia entre espécies e indivíduos: "Alguns há que se acham por assim dizer saturados desse fluido, enquanto outros o possuem em quantidade apenas suficiente" (LE, q. 70, comentário). O fluido pode transmitir-se de um indivíduo a outro, prolongando a vida (LE, q. 70, comentário).
+
+### Princípio vital e fluido vital
+
+Os dois termos andam juntos, mas não dizem a mesma coisa. *Princípio vital* é "o princípio da vida material e orgânica, qualquer que seja a fonte donde promane"; *fluido vital* é o nome desse princípio na hipótese de que ele "reside em um fluido especial, universalmente espalhado e do qual cada ser absorve e assimila uma parcela durante a vida" (LE, Introdução, item II). Kardec apresenta ali as opiniões correntes sem escolher; no comentário à q. 70 já fala do fluido vital como aquilo que impregna os órgãos e, quando estes se destroem, "se torna impotente para lhes transmitir o movimento da vida" (LE, q. 70, comentário).
 
 ### Três elementos do universo
 
@@ -68,5 +72,5 @@ O conceito de princípio vital fundamenta a compreensão espírita da saúde e d
 
 ## Fontes
 
-- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 1, cap. IV — "Do princípio vital", q. 60–75.
+- Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 1, cap. IV — "Do princípio vital", q. 60–75; Introdução, item II.
 - Kardec, Allan. *A Gênese*, cap. X, itens 16–19; cap. XI, item 6. Trad. Guillon Ribeiro. FEB.

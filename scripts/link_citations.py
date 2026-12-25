@@ -5,6 +5,8 @@
   no nível do capítulo (LE também resolve via questão).
 - Citações da *Revista Espírita* `(RE, mês/ano, …)` → link para o primeiro
   artigo do mês na Kardecpédia (ou para o índice do ano, se o mês não casar).
+- Kardec complementar `(OPE, …)`, `(OQE, …)`, `(Viagem Espírita em 1862, …)` →
+  página da obra em `wiki/obras/`.
 - Citações de complementares no formato `(Autor, *Obra*, ref)` → link para
   `wiki/obras/<slug-da-obra>` quando a página existir.
 - Wikilinks com `*ênfase*` no rótulo (gerados aqui ou escritos à mão) → link
@@ -83,6 +85,17 @@ MONTHS_NORM = {
     "outubro": "outubro", "out": "outubro",
     "novembro": "novembro", "nov": "novembro",
     "dezembro": "dezembro", "dez": "dezembro",
+}
+
+# ─── Kardec complementar ──────────────────────────────────────────────────────
+# Sem `;`: citação composta tem outras fontes e não pertence a uma obra só.
+KARDEC_COMPL_RE = re.compile(
+    r"\((?P<sigla>OPE|OQE|\*?Viagem Espírita em 1862\*?)(?=[,)])[^();\[\]\n]*\)"
+)
+KARDEC_COMPL_SLUG = {
+    "OPE": "obras-postumas",
+    "OQE": "o-que-e-o-espiritismo",
+    "Viagem Espírita em 1862": "viagem-espirita-em-1862",
 }
 
 # ─── Complementares ───────────────────────────────────────────────────────────
@@ -333,6 +346,16 @@ def link_revista(mapping: dict | None) -> callable:
     return repl
 
 
+def link_kardec_complementar(obras_index: set[str]) -> callable:
+    def repl(m: re.Match) -> str:
+        slug = KARDEC_COMPL_SLUG[m.group("sigla").strip("*")]
+        if slug not in obras_index:
+            return m.group(0)
+        label = m.group(0).replace("|", r"\|")
+        return f"[[wiki/obras/{slug}|{label}]]"
+    return repl
+
+
 def link_complementar(obras_index: set[str]) -> callable:
     def repl(m: re.Match) -> str:
         original = m.group(0)
@@ -382,6 +405,7 @@ def transform(
     repl_kardec = link_kardec(mapping, pentateuco_anchors)
     repl_revista = link_revista(revista_mapping)
     repl_biblia = link_biblia(biblia_mapping)
+    repl_kcompl = link_kardec_complementar(obras_index)
     repl_compl = link_complementar(obras_index)
 
     def dispatch(segment: str) -> str:
@@ -392,7 +416,9 @@ def transform(
         # 3) Bíblia (Mateus 5:3) — antes do complementar genérico, que pegaria *itálico*.
         if biblia_mapping is not None:
             segment = biblia_mapping["regex"].sub(repl_biblia, segment)
-        # 4) Complementares (após Kardec — se já virou link, está dentro de safe zone na próxima passada)
+        # 4) Kardec complementar (OPE, OQE, Viagem)
+        segment = KARDEC_COMPL_RE.sub(repl_kcompl, segment)
+        # 5) Complementares (após Kardec — se já virou link, está dentro de safe zone na próxima passada)
         segment = COMPL_RE.sub(repl_compl, segment)
         return segment
 
