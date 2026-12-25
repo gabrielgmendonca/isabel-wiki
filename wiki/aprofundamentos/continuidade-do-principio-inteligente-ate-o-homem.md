@@ -4,7 +4,8 @@ fontes: [LE, Gênese, RE, Léon Denis, Gabriel Delanne, Cairbar Schutel, Emmanue
 tags: [principio-inteligente, evolucao-animica, alma-dos-animais, obra/le, obra/genese, obra/re, autor/kardec, autor/leon-denis, autor/emmanuel, autor/andre-luiz, autor/chico-xavier, autor/joanna-de-angelis, autor/divaldo-franco, grau/avancado, tema/espiritos, tema/encarnacao]
 permalink: wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem
 atualizado_em: 2026-12-25
-status: rascunho
+status: ativo
+revisao_humana: 2026-12-25
 ---
 
 # Continuidade do princípio inteligente do animal ao homem

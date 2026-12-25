@@ -3,7 +3,8 @@ tipo: conceito
 fontes: [LE, Gênese, RE, Emmanuel/Chico Xavier, André Luiz/Chico Xavier e Waldo Vieira, Manoel Philomeno de Miranda/Divaldo Franco]
 tags: [raca-adamica, adao, imigracao, mundos, progresso, obra/le, obra/genese, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/historia-doutrina, tema/espiritos]
 atualizado_em: 2026-12-25
-status: rascunho
+status: ativo
+revisao_humana: 2026-12-25
 ---
 
 # Raça adâmica

@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-25] revisão | Duas páginas lidas pelo Gabriel
+
+O Gabriel leu inteiras [[wiki/conceitos/raca-adamica]] e [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]]. As duas receberam `revisao_humana` e passaram de rascunho a ativo.
+
 ## [2026-12-25] setup | Sem bastidor do projeto no texto do leitor
 
 Pedido do Gabriel: a wiki não cita pastas nem ferramentas internas. Cerca de 40 trechos reescritos e lint `referencia_interna` criado. Na página do princípio inteligente, a nota sobre "a alma dorme na pedra" passou a trazer o texto literal de Léon Denis, com obra e capítulo.
