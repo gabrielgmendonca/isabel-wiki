@@ -8,5 +8,18 @@
       "sugerido_descartado": "(ESE, cap. XV, item 8)",
       "motivo": "A máxima está mesmo no item 10 citado (onde Kardec a enuncia em contexto); o índice reverso prefere o item 8 por a aspa ser texto de wikilink. FP verificado em 2026-06-17."
     }
+  ],
+  "_complementares": "Aspas de fora do Pentateuco lidas à mão e aceitas (check quote_in_cited_work, scripts/auditar_aspas.py).",
+  "complementares": [
+    {
+      "path": "wiki/obras/parabola-do-semeador-eelde-carlos-mendonca.md",
+      "quote_contem": "se não compreendeis essa parábola",
+      "motivo": "Versículo na tradução lida pelo palestrante; está na transcrição em raw/palestras/centro-espirita-bezerra-de-menezes-estacio/. Conferido em 2026-12-25."
+    },
+    {
+      "path": "wiki/obras/parabola-do-semeador-eelde-carlos-mendonca.md",
+      "quote_contem": "Os cuidados do mundo, a sedução da riqueza",
+      "motivo": "Idem: tradução lida pelo palestrante. Conferido em 2026-12-25."
+    }
   ]
 }

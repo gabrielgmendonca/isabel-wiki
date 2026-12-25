@@ -34,6 +34,9 @@ MAPPING_PATH = ROOT / "data" / "kardec-mapping.json"
 # dependência circular (resolve_locus consumido por lint_wiki).
 _CAP_RE = re.compile(r"cap\.\s*(?P<r>[ivxlcdm]+)\b", re.IGNORECASE)
 _Q_RE = re.compile(r"q\.\s*(?P<n>\d+)")
+_INTRO_IT_ARABICO_RE = re.compile(
+    r"introdu[çc][ãa]o,?\s*ite(?:m|ns)\s+(\d+)", re.IGNORECASE
+)
 _INTRO_RE = re.compile(r"introdu[çc][ãa]o", re.IGNORECASE)
 _INTRO_IT_RE = re.compile(
     r"introdu[çc][ãa]o[^,]*,\s*item\s+(?P<r>[ivxlcdm]+)", re.IGNORECASE
@@ -231,6 +234,8 @@ def load_structures(
         # espírita" sem Introdução dedicada — só Prefácio. ESE tem Introdução
         # detectada normalmente; LE pega do mapping.
         s.has_intro = sigla in _OBRAS_COM_INTRODUCAO
+        if sigla == "ESE":
+            s.intro_items = {"I", "II", "III", "IV"}
         out[sigla] = s
     return out
 
@@ -265,6 +270,12 @@ def resolve_locus(sigla_raw: str, rest: str, structure: Structure) -> tuple[bool
         if structure.intro_items and item not in structure.intro_items:
             return False, f"Introdução não tem item {item}"
         return True, ""
+
+    # Caso 1b: item em arábico — LE e ESE numeram a Introdução em romanos, e
+    # "(ESE, Introdução, item 8)" passava como Introdução inteira.
+    m = _INTRO_IT_ARABICO_RE.search(rest)
+    if m and structure.intro_items:
+        return False, f"itens da Introdução são romanos; item {m.group(1)} não existe"
 
     # Caso 2: Introdução sem item — (LE, Introdução)
     if _INTRO_RE.search(rest):

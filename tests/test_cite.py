@@ -149,8 +149,7 @@ class CiteESEMarcadorNegritoTests(unittest.TestCase):
 
 
 class CiteESEIntroducaoTests(unittest.TestCase):
-    """A Introdução do ESE é extraída inteira; itens da Introdução não, porque
-    o markup é irregular demais para extração confiável."""
+    """A Introdução do ESE é extraída inteira ou por item (I–IV)."""
 
     def test_introducao_inteira_resolve(self):
         code, out, _ = _run(["ESE", "Introdução"])
@@ -159,10 +158,19 @@ class CiteESEIntroducaoTests(unittest.TestCase):
         self.assertIn("Objetivo desta obra", out)
         self.assertIn("Autoridade da Doutrina espírita", out)
 
-    def test_item_da_introducao_aborta_com_mensagem_clara(self):
-        code, _, err = _run(["ESE", "Introdução, item II"])
-        self.assertNotEqual(code, 0)
-        self.assertIn("itens da Introdução não são extraídos", err)
+    def test_itens_da_introducao(self):
+        for item, trecho in (("I", "Podem dividir-se em cinco partes"), ("II", "Controle universal"),
+                             ("III", "Notícias históricas"), ("IV", "uma alma encarnada")):
+            code, out, _ = _run(["ESE", f"Introdução, item {item}"])
+            self.assertEqual(code, 0, item)
+            self.assertIn(trecho, out, item)
+        self.assertNotIn("Notícias históricas", out)  # o IV não engole o III
+
+    def test_item_inexistente_e_obra_sem_itens(self):
+        for sigla, ref in (("ESE", "Introdução, item V"), ("Gênese", "Introdução, item II")):
+            code, _, err = _run([sigla, ref])
+            self.assertNotEqual(code, 0)
+            self.assertTrue(err)
 
 
 class CiteCeuInfernoSegundaParteTests(unittest.TestCase):

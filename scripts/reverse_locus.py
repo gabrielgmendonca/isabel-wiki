@@ -51,6 +51,7 @@ from cite import (
     _PART_ORDINAL,
     _find_block,
     _read_lines,
+    literal_text,
 )
 from kardec_structure import (
     PENTATEUCO_DIR,
@@ -173,6 +174,28 @@ def _iter_chapters(index_path):
             yield cur_part, m.group(1).upper(), int(m.group(2)), int(m.group(3))
 
 
+# Texto de Kardec fora da numeração: sem estes, uma aspa da Introdução citada no
+# locus errado saía como fabricada, não como mal-atribuída.
+_ROMANOS = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII",
+            "XIII", "XIV", "XV", "XVI", "XVII")
+_AVULSOS = {
+    "LE": [f"Introdução, item {r}" for r in _ROMANOS]
+    + ["Prolegômenos", "Nota sobre esta nova edição"]
+    + [f"Conclusão, item {r}" for r in _ROMANOS[:9]],
+    "ESE": [f"Introdução, item {r}" for r in _ROMANOS[:4]],
+    "LM": ["Introdução"],
+    "Genese": ["Introdução"],
+}
+
+
+def _segments_avulsos(sigla: str) -> list[Segment]:
+    return [
+        Segment(ref, normalize(texto), 0, 0)
+        for ref in _AVULSOS.get(sigla, [])
+        if (texto := literal_text(sigla, ref)) is not None
+    ]
+
+
 @lru_cache(maxsize=8)
 def build_index(sigla: str) -> tuple[Segment, ...]:
     """Constrói (e memoiza) todos os segmentos questão/item de uma obra.
@@ -185,14 +208,15 @@ def build_index(sigla: str) -> tuple[Segment, ...]:
     md_path = PENTATEUCO_DIR / f"{slug}.md"
     lines = _read_lines(md_path)
 
+    avulsas = tuple(_segments_avulsos(sigla))
     if sigla in ("LE", "LM"):
-        return tuple(_segments_from_range(sigla, lines, 0, len(lines), None, None))
+        return tuple(_segments_from_range(sigla, lines, 0, len(lines), None, None)) + avulsas
 
     index_path = PENTATEUCO_DIR / f"{slug}.index.md"
     segs: list[Segment] = []
     for part, roman, ls, le in _iter_chapters(index_path):
         segs.extend(_segments_from_range(sigla, lines, ls - 1, le, part, roman))
-    return tuple(segs)
+    return tuple(segs) + avulsas
 
 
 # Aceita a forma "Gênese"/"GENESE" do KARDEC_RE (igual a cite._HELPER_SIGLA_NORM).
@@ -238,6 +262,10 @@ def cited_covers(sigla: str, rest: str, best_ref: str) -> bool:
     exata E de citação em range (`q. 161–162`, `cap. X, itens 6-9`), onde o melhor
     locus está legitimamente contido no range citado e não é mal-atribuição."""
     sigla = _norm_sigla(sigla)
+    if best_ref in _AVULSOS.get(sigla, ()):
+        secao, _, item = normalize(best_ref).partition(" item ")
+        m = re.search(rf"\b{secao}\b(?: item)?(?: ([ivx]+)\b)?", normalize(rest))
+        return bool(m) and m.group(1) in (None, item)
     bpart, broman, bitem = _parse_ref(best_ref)
     if bitem is None:
         return False

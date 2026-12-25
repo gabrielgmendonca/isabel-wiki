@@ -47,6 +47,7 @@ from kardec_structure import (  # noqa: E402
     resolve_locus,
 )
 from link_citations import KARDEC_RE  # noqa: E402
+from auditar_aspas import auditar as _auditar_aspas  # noqa: E402
 from cite import literal_text  # noqa: E402
 from reverse_locus import (  # noqa: E402
     _ELISION_RE,
@@ -952,17 +953,14 @@ def _scan_literal_quotes_cached(key: tuple[tuple[str, int], ...]) -> tuple[dict,
 
 
 def check_literal_quote_exists(pages: list[Path]) -> dict:
-    """Check (info) — aspa literal de Kardec que não bate verbatim com o locus
-    citado e **não** é mal-atribuída (`fabricated`/`paraphrase`/`uncertain`).
-    As mal-atribuídas (classe 2, sinal limpo) saíram para `check_quote_misattributed`
-    (warning + hook). Esta fatia segue `info`/aid de auditoria: a cobertura é
-    tolerante e o de-quote/reancoragem exige conferência humana — não promover a
-    warning/error sem calibrar o threshold contra as 97 fabricadas (ROADMAP §12).
-    Alimenta `reports/citacao/triagem-aspas.md`.
+    """Check (info) — aspa literal de Kardec que parafraseia o locus citado ou cai
+    na zona cinzenta (`paraphrase`/`uncertain`). As duas classes de sinal limpo
+    têm gate próprio: `check_quote_misattributed` e `check_quote_fabricated`. Esta
+    fatia segue `info`: o de-quote/reancoragem exige leitura.
     """
     items = [
         it for it in _scan_literal_quotes(pages)
-        if it["classification"] in ("fabricated", "paraphrase", "uncertain")
+        if it["classification"] in ("paraphrase", "uncertain")
     ]
     return {"severity": "info", "count": len(items), "items": items}
 
@@ -1005,21 +1003,44 @@ def _is_accepted_quote(item: dict) -> bool:
 
 
 def check_quote_misattributed(pages: list[Path]) -> dict:
-    """Check (warning) — aspa literal de Kardec que é verbatim em OUTRO locus que
-    não o citado (classe 2 do ROADMAP §12). Sinal limpo do índice reverso: o
-    conserto é trocar o `ref` pelo `suggested_locus` (verificável por `cite.py`).
-
-    Promovido a **warning + hook** (edit-time) em 2026-06-17 para barrar a
-    reincidência — a varredura wiki-wide das 25 mal-atribuições foi zerada antes da
-    promoção, então qualquer mal-atribuição nova surge no PostToolUse já na edição.
-    FPs verificados à mão ficam na allowlist data-driven (`_is_accepted_quote`).
-
-    Ainda **não** é `error`/CI gate: a promoção a error vem quando a confiança
-    consolidar (e `fabricated` exige calibrar o threshold contra as 97 da triagem).
+    """Check (error) — aspa literal de Kardec que é verbatim em OUTRO locus que
+    não o citado. O conserto é trocar o `ref` pelo `suggested_locus` (verificável
+    por `cite.py`). Hook na edição desde 2026-06-17; gate do CI desde 2026-12-25,
+    com o backlog zerado e reconferido. FP lido à mão vai para a allowlist
+    data-driven (`_is_accepted_quote`).
     """
     items = [
         it for it in _scan_literal_quotes(pages)
         if it["classification"] == "misattributed" and not _is_accepted_quote(it)
+    ]
+    return {"severity": "error", "count": len(items), "items": items}
+
+
+def check_quote_fabricated(pages: list[Path]) -> dict:
+    """Check (error) — aspa atribuída a Kardec que não aparece em lugar nenhum da
+    obra citada (cobertura < `FABRICATED_MAX` no melhor locus). Conserto: usar o
+    texto literal (`insert_quote.py`) ou tirar as aspas. Mesma allowlist da
+    mal-atribuída.
+    """
+    items = [
+        {**it, "detail": f"{it['citation']}: “{it['quote'][:60]}” não está na obra"}
+        for it in _scan_literal_quotes(pages)
+        if it["classification"] == "fabricated" and not _is_accepted_quote(it)
+    ]
+    return {"severity": "error", "count": len(items), "items": items}
+
+
+def check_quote_in_cited_work(pages: list[Path]) -> dict:
+    """Check (warning) — aspa de fora do Pentateuco que não está na obra citada
+    (autor complementar, OPE/OQE, *Revista Espírita*, Bíblia). Compara com `raw/`
+    via `scripts/auditar_aspas.py`; obra ausente de `raw/` é abstida.
+    """
+    achados, _ = _auditar_aspas(pages, linhas=_logical_lines)
+    items = [
+        {"path": a.path, "line": a.line, "quote": a.quote[:120], "citation": a.citation,
+         "coverage": a.cobertura,
+         "detail": f"{a.citation}: “{a.quote[:60]}” não encontrada em {a.fonte} (cob. {a.cobertura})"}
+        for a in achados
     ]
     return {"severity": "warning", "count": len(items), "items": items}
 
@@ -2440,6 +2461,8 @@ CHECK_REGISTRY = {
     "citation_resolves": check_citation_resolves,
     "literal_quote_exists": check_literal_quote_exists,
     "quote_misattributed": check_quote_misattributed,
+    "quote_fabricated": check_quote_fabricated,
+    "quote_in_cited_work": check_quote_in_cited_work,
     "low_citations": check_low_citations,
     "rascunho_stale": check_rascunho_stale,
     "divergencias_aberta": check_divergencias_aberta,
@@ -2477,6 +2500,8 @@ SINGLE_FILE_CHECKS = (
     "citation_format",
     "citation_resolves",
     "quote_misattributed",
+    "quote_fabricated",
+    "quote_in_cited_work",
     "broken_links",
     "low_citations",
     "rascunho_stale",

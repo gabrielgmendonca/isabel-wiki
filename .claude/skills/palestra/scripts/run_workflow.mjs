@@ -4,7 +4,8 @@
 // Executa o PRÓPRIO `.claude/workflows/palestra-dossie.js` (orquestração, lotes,
 // reconciliação e contagem de agentes são os de verdade); só `agent()` é
 // substituído. Cada chamada procura `<estado>/results/<label>.json`; se não
-// houver, grava prompt + schema em `<estado>/prompts/` e SUSPENDE o run. O
+// houver — ou se o que houver não validar no schema —, grava o prompt (com o
+// schema anexado) em `<estado>/prompts/` e SUSPENDE o run. O
 // main-session despacha os pendentes como subagentes (mesmo prompt, mesmo
 // modelo), grava os JSON e roda isto de novo — que avança até o próximo estágio.
 //
@@ -56,19 +57,66 @@ function fixture(schema, nome) {
   }
 }
 
+// Validador do subconjunto de JSON Schema que o workflow usa (type, properties,
+// required, items, enum, additionalProperties: false, minItems). A tool Workflow
+// real impõe o schema; aqui, sem isto, um agente que inventa campos zera o
+// estágio em silêncio — em 2026-10-17 o crítico de casos aprovou 4 e o log
+// registrou "0/7 aprovados".
+function validar(v, schema, onde = '$') {
+  if (!schema || !Object.keys(schema).length) return []
+  if (schema.enum && !schema.enum.includes(v)) return [`${onde}: ${JSON.stringify(v)} fora de ${JSON.stringify(schema.enum)}`]
+  const tipos = schema.type ? [].concat(schema.type) : []
+  const ehTipo = t => ({
+    object: v !== null && typeof v === 'object' && !Array.isArray(v),
+    array: Array.isArray(v), string: typeof v === 'string', boolean: typeof v === 'boolean',
+    number: typeof v === 'number', integer: Number.isInteger(v), null: v === null,
+  })[t]
+  if (tipos.length && !tipos.some(ehTipo)) return [`${onde}: esperado ${tipos.join('|')}, veio ${v === null ? 'null' : Array.isArray(v) ? 'array' : typeof v}`]
+  const erros = []
+  if (Array.isArray(v)) {
+    if (schema.minItems && v.length < schema.minItems) erros.push(`${onde}: mínimo de ${schema.minItems} itens, vieram ${v.length}`)
+    v.forEach((x, i) => erros.push(...validar(x, schema.items, `${onde}[${i}]`)))
+  } else if (v !== null && typeof v === 'object') {
+    const props = schema.properties || {}
+    for (const k of schema.required || []) if (!(k in v)) erros.push(`${onde}.${k}: campo obrigatório ausente`)
+    for (const [k, x] of Object.entries(v)) {
+      if (props[k]) erros.push(...validar(x, props[k], `${onde}.${k}`))
+      else if (schema.additionalProperties === false) erros.push(`${onde}.${k}: campo fora do schema`)
+    }
+  }
+  return erros
+}
+
+const comSchema = (prompt, schema) => !schema ? prompt : `${prompt}
+
+---
+
+## Formato de saída (OBRIGATÓRIO)
+
+Grave **um único JSON** que valide neste JSON Schema: mesmos nomes de campo, sem
+campo inventado, sem renomear nem traduzir chave. O executor valida o arquivo e
+recusa avançar se ele não bater.
+
+\`\`\`json
+${JSON.stringify(schema, null, 1)}
+\`\`\`
+`
+
 async function agent(prompt, opts = {}) {
   const label = opts.label || `anon${gasto.length}`
   gasto.push({ label, model: opts.model || 'sessao', phase: opts.phase, chars: prompt.length })
   if (STUB) return fixture(opts.schema)
   const res = path.join(ESTADO, 'results', `${safe(label)}.json`)
+  let erros = []
   if (fs.existsSync(res)) {
-    try { return JSON.parse(fs.readFileSync(res, 'utf8')) } catch (e) {
-      throw new Error(`JSON inválido em ${res}: ${e.message}`)
-    }
+    let dado
+    try { dado = JSON.parse(fs.readFileSync(res, 'utf8')) } catch (e) { erros = [`JSON inválido: ${e.message}`] }
+    if (!erros.length) erros = validar(dado, opts.schema)
+    if (!erros.length) return dado
   }
-  fs.writeFileSync(path.join(ESTADO, 'prompts', `${safe(label)}.md`), prompt)
+  fs.writeFileSync(path.join(ESTADO, 'prompts', `${safe(label)}.md`), comSchema(prompt, opts.schema))
   fs.writeFileSync(path.join(ESTADO, 'prompts', `${safe(label)}.schema.json`), JSON.stringify(opts.schema || {}, null, 1))
-  pendentes.push({ label, arquivo: safe(label), model: opts.model || 'sessao', chars: prompt.length })
+  pendentes.push({ label, arquivo: safe(label), model: opts.model || 'sessao', chars: prompt.length, ...(erros.length ? { erros } : {}) })
   throw new Pendente(label)
 }
 
@@ -104,6 +152,10 @@ try {
     console.log(`  ${p.label}  model=${p.model}  prompt=${p.chars} chars`)
     console.log(`    prompt: ${path.join(ESTADO, 'prompts', p.arquivo)}.md`)
     console.log(`    grave:  ${path.join(ESTADO, 'results', p.arquivo)}.json`)
+    if (p.erros) {
+      console.log(`    RECUSADO — o resultado gravado não bate com o schema (${p.erros.length}):`)
+      for (const e of p.erros.slice(0, 8)) console.log(`      - ${e}`)
+    }
   }
 }
 fs.appendFileSync(path.join(ESTADO, 'log.txt'), logs.join('\n') + '\n---\n')

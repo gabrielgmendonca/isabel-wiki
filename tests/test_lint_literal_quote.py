@@ -21,6 +21,7 @@ from cite import literal_text  # noqa: E402
 from lint_wiki import (  # noqa: E402
     _is_accepted_quote,
     check_literal_quote_exists,
+    check_quote_fabricated,
     check_quote_misattributed,
 )
 
@@ -44,7 +45,7 @@ class CheckLiteralQuoteExistsTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "pagina.md"
             p.write_text(body, encoding="utf-8")
-            return check_literal_quote_exists([p])["items"]
+            return check_quote_fabricated([p])["items"] + check_literal_quote_exists([p])["items"]
 
     def verbatim(self, lo: int, hi: int) -> str:
         return " ".join(self.words[lo:hi])
@@ -173,8 +174,9 @@ class CheckLiteralQuoteExistsTests(unittest.TestCase):
 
 
 class CheckQuoteMisattributedTests(unittest.TestCase):
-    """Classe 2 do §12 (aspa verbatim em OUTRO locus) virou check próprio em
-    `warning` + hook; `literal_quote_exists` fica só com fab/par/incerta (info)."""
+    """Classe 2 do §12 (aspa verbatim em OUTRO locus) e classe 1 (aspa que não
+    existe na obra) são gate: `error` + hook desde 2026-12-25. `literal_quote_exists`
+    fica com paráfrase e incerta (info)."""
 
     # Trecho verbatim do ESE cap. XVII, item 4, citado como item 3 — montado da
     # fonte para não enrijecer o teste. (O caso antigo, a máxima "Fora da caridade
@@ -192,9 +194,9 @@ class CheckQuoteMisattributedTests(unittest.TestCase):
             p.write_text(body, encoding="utf-8")
             return fn([p])
 
-    def test_misattributed_is_warning_and_not_in_info(self) -> None:
+    def test_misattributed_is_error_and_not_in_info(self) -> None:
         warn = self._run(check_quote_misattributed, self.LINE)
-        self.assertEqual(warn["severity"], "warning")
+        self.assertEqual(warn["severity"], "error")
         self.assertEqual(warn["count"], 1)
         item = warn["items"][0]
         self.assertEqual(item["classification"], "misattributed")
@@ -203,15 +205,24 @@ class CheckQuoteMisattributedTests(unittest.TestCase):
         info = self._run(check_literal_quote_exists, self.LINE)
         self.assertEqual(info["count"], 0)
 
-    def test_fabricated_stays_info_not_warning(self) -> None:
+    def test_fabricated_is_error_and_not_in_the_others(self) -> None:
         fake = (
             '"esta frase foi inteiramente inventada e nao consta da obra em lugar '
             'nenhum" (ESE, cap. XV, item 10).'
         )
         self.assertEqual(self._run(check_quote_misattributed, fake)["count"], 0)
-        info = self._run(check_literal_quote_exists, fake)
-        self.assertEqual(info["count"], 1)
-        self.assertEqual(info["items"][0]["classification"], "fabricated")
+        self.assertEqual(self._run(check_literal_quote_exists, fake)["count"], 0)
+        fab = self._run(check_quote_fabricated, fake)
+        self.assertEqual((fab["severity"], fab["count"]), ("error", 1))
+
+    def test_introducao_quote_cited_elsewhere_is_misattributed(self) -> None:
+        # Sem a Introdução no índice reverso, esta aspa saía como fabricada.
+        aspa = " ".join(_words("LE", "Introdução, item VI")[30:55])
+        out = self._run(check_quote_misattributed, f'"{aspa}" (LE, q. 1).')
+        self.assertEqual(out["count"], 1)
+        self.assertIn("Introdução, item VI", out["items"][0]["suggested_locus"])
+        ok = f'"{aspa}" (LE, Introdução, item VI).'
+        self.assertEqual(self._run(check_quote_misattributed, ok)["count"], 0)
 
 
 class AspasAceitasAllowlistTests(unittest.TestCase):

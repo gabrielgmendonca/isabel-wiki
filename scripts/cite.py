@@ -55,6 +55,8 @@ a consome para ancorar exatamente onde o `literal_text` resolve.
 from __future__ import annotations
 
 import argparse
+import contextlib
+import io
 import json
 import re
 import sys
@@ -599,6 +601,30 @@ def _extract_intro(sigla: str, md_path: Path) -> tuple[str, str]:
     return _extract_named_section(sigla, md_path, _INTRO_START_RE, "Introdução")
 
 
+# As quatro partes da Introdução do ESE, cada uma com um markup: negrito colado ao
+# título (`**INTRODUÇÃO****I —`), negrito (`**II —`) ou heading (`## III —`). O
+# travessão separa-as dos romanos internos do resumo de Sócrates ("I. O homem é…").
+_ESE_INTRO_ITEM_RE = re.compile(
+    r"^(?:\*\*INTRODU[ÇC][ÃA]O\*\*)?(?:\*\*|##\s+)([IVX]+)\s+—"
+)
+
+
+def _extract_ese_intro_item(md_path: Path, item: str) -> tuple[str, str]:
+    lines = _read_lines(md_path)
+    start = next(i for i, ln in enumerate(lines) if _INTRO_START_RE.match(ln))
+    fim = next(i for i in range(start, len(lines)) if _SECTION_END_RE.match(lines[i]))
+    marcos = [(m.group(1), i) for i in range(start, fim) if (m := _ESE_INTRO_ITEM_RE.match(lines[i]))]
+    for k, (roman, i) in enumerate(marcos):
+        if roman == item:
+            end = marcos[k + 1][1] if k + 1 < len(marcos) else fim
+            header = (
+                f"(ESE, Introdução, item {item}) — linhas {i + 1}-{end}\n"
+                f"{_rel(md_path)}:{i + 1}-{end}"
+            )
+            return header, "\n".join(lines[i:end])
+    return _err(f"a Introdução do ESE vai do item I ao IV; não há item {item}")
+
+
 def _extract_cap_range(
     sigla: str, md_path: Path, index_path: Path,
     m_range: re.Match, req_part: int | None,
@@ -652,10 +678,12 @@ def extract_capitulo(sigla: str, ref: str) -> tuple[str, str]:
 
     m_cap = _CAP_RE.search(ref)
     if not m_cap:
-        # Sem capítulo: só a Introdução inteira é extraível. Item da Introdução
-        # tem markup irregular (ver _extract_intro) — erro explícito, não dump
-        # do item errado.
-        if _INTRO_IT_RE.search(ref):
+        # Sem capítulo: Introdução inteira ou, no ESE, por item. LM e Gênese não
+        # dividem a Introdução — erro explícito, não dump do trecho errado.
+        m_intro = _INTRO_IT_RE.search(ref)
+        if m_intro and sigla == "ESE":
+            return _extract_ese_intro_item(md_path, m_intro.group("r").upper())
+        if m_intro:
             return _err(
                 f"itens da Introdução não são extraídos ({sigla}); o markup é "
                 "irregular. Use a Introdução inteira (sem 'item N') e localize o "
@@ -730,13 +758,15 @@ def literal_text(sigla: str, ref: str) -> str | None:
     sigla = _HELPER_SIGLA_NORM.get(sigla.upper(), sigla)
     if sigla not in SIGLA_TO_SLUG:
         return None
+    # Os avisos são para quem lê a CLI; em lote viravam 100 linhas iguais no CI.
     try:
-        if sigla == "LE":
-            _, body = extract_le(ref)
-        elif sigla == "LM":
-            _, body = extract_lm(ref)
-        else:
-            _, body = extract_capitulo(sigla, ref)
+        with contextlib.redirect_stderr(io.StringIO()):
+            if sigla == "LE":
+                _, body = extract_le(ref)
+            elif sigla == "LM":
+                _, body = extract_lm(ref)
+            else:
+                _, body = extract_capitulo(sigla, ref)
     except SystemExit:
         return None
     return body

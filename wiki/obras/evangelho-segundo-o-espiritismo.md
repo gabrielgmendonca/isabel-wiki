@@ -29,11 +29,11 @@ Terceira obra do Pentateuco de Kardec. Contém a explicação das máximas morai
 
 A obra possui **Introdução + 28 capítulos**:
 
-### Introdução (itens 1–8)
-Objetivo da obra. Classificação dos ensinamentos do Cristo em cinco categorias. Paralelo entre as três revelações: Moisés (lei do temor), Cristo (lei do amor) e Espiritismo (lei da razão e da fé esclarecida). Aliança da ciência e da religião (ESE, Introdução, item 8).
+### Introdução (itens I–IV)
+Objetivo da obra e classificação das matérias dos Evangelhos em cinco partes (ESE, Introdução, item I). Autoridade da Doutrina e controle universal do ensino dos Espíritos (ESE, Introdução, item II). Notícias históricas sobre os termos dos Evangelhos (ESE, Introdução, item III). Sócrates e Platão como precursores da ideia cristã e do Espiritismo (ESE, Introdução, item IV).
 
 ### Capítulo I — Não vim destruir a Lei
-Relação entre a lei mosaica, a lei do Cristo e o Espiritismo como terceira revelação. A lei de Deus (Decálogo) é permanente; as leis mosaicas são transitórias. O Cristo veio cumprir e desenvolver a lei, não destruí-la. O Espiritismo completa a obra do Cristo (ESE, cap. I, itens 1–11).
+Relação entre a lei mosaica, a lei do Cristo e o Espiritismo como terceira revelação. A lei de Deus (Decálogo) é permanente; as leis mosaicas são transitórias. O Cristo veio cumprir e desenvolver a lei, não destruí-la. O Espiritismo completa a obra do Cristo, e ciência e religião se aliam (ESE, cap. I, itens 1–11).
 - **NT:** S. Mateus, 5:17–18.
 - **LE:** [[wiki/conceitos/lei-natural]] (LE, q. 614–648); [[wiki/conceitos/progresso-espiritual]].
 - **Conceito:** [[wiki/conceitos/tres-revelacoes]].
@@ -178,7 +178,7 @@ Preces gerais (Oração dominical, reuniões espíritas, para médiuns). Preces 
 
 ## Temas centrais
 
-1. **A moral evangélica como base do Espiritismo** — O ESE demonstra que a moral do Cristo e a Doutrina Espírita formam corpo coerente (ESE, Introdução, item 4; cap. I).
+1. **A moral evangélica como base do Espiritismo** — O ESE demonstra que a moral do Cristo e a Doutrina Espírita formam corpo coerente (ESE, Introdução, item I; cap. I).
 2. **As três revelações** — Moisés, Cristo e Espiritismo como fases progressivas da revelação divina (ESE, cap. I, itens 5–7). Ver [[wiki/conceitos/tres-revelacoes]].
 3. **Vida futura e pluralidade dos mundos** — Mundos de expiação, regeneração e felicidade (ESE, caps. II–III). Ver [[wiki/conceitos/vida-futura]], [[wiki/conceitos/mundos-de-expiacao-e-provas]].
 4. **Reencarnação no Evangelho** — "Nascer de novo" (Nicodemos), retorno de Elias como João Batista (ESE, cap. IV). Ver [[wiki/conceitos/reencarnacao]].
