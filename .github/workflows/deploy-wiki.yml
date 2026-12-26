@@ -46,7 +46,7 @@ jobs:
       - name: Refresh statistics page
         continue-on-error: true
         run: |
-          pip install --quiet networkx nltk pyyaml
+          pip install --quiet networkx numpy scipy nltk pyyaml
           python3 .claude/skills/stats/scripts/stats_wiki.py
 
       - name: Copy content and config
