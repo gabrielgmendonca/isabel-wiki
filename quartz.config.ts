@@ -9,7 +9,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "pt-BR",
-    baseUrl: "gabrielgmendonca.github.io/isabel-wiki",
+    baseUrl: "isabel.wiki.br",
     ignorePatterns: ["private", "templates", ".obsidian", "raw", "reports"],
     defaultDateType: "modified",
     theme: {

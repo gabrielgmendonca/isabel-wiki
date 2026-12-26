@@ -30,7 +30,6 @@ _HREF_RE = re.compile(r'<a\b[^>]*?\bhref="([^"]+)"')
 def links_quebrados(public: Path) -> Counter[tuple[str, str]]:
     """(alvo, página de exemplo) → ocorrências. Alvo é relativo a `public`."""
     arquivos = {p.relative_to(public).as_posix() for p in public.rglob("*") if p.is_file()}
-    base = f"/{json.loads(BASELINE.read_text(encoding='utf-8'))['base']}/"
     ruins: Counter[str] = Counter()
     exemplo: dict[str, str] = {}
     for html in public.rglob("*.html"):
@@ -41,7 +40,7 @@ def links_quebrados(public: Path) -> Counter[tuple[str, str]]:
                 continue
             caminho = unquote(u.path)
             if caminho.startswith("/"):
-                alvo = Path(caminho.removeprefix(base).lstrip("/"))
+                alvo = Path(caminho.lstrip("/"))
             else:
                 alvo = pagina.parent / caminho
             partes: list[str] = []

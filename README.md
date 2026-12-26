@@ -4,7 +4,7 @@
 Kardec — base de conhecimento mantida com GenAI (Claude Code) sob curadoria
 humana, publicada via Quartz no GitHub Pages.
 
-🌐 **Site publicado:** <https://gabrielgmendonca.github.io/isabel-wiki>
+🌐 **Site publicado:** <https://isabel.wiki.br>
 
 ## Propósito
 
