@@ -153,7 +153,7 @@ Mostrar a lista e **deixar o palestrante escolher**. O script imprime as duas li
 uv run python .claude/skills/slides/scripts/build_deck.py slides/<slug>/deck.md
 ```
 
-Escreve em `slides/<slug>/build/`: `deck.pptx`, `deck.pdf` e `deck-roteiro.pdf` (+ `.html`).
+Escreve em `slides/<slug>/build/`: `deck.pptx` (slides como imagem — fiel, para projetar), `deck.pdf`, `deck-roteiro.pdf` (+ `.html`) e `deck-editavel.pptx` (texto editável via `--pptx-editable` + LibreOffice; experimental — pode deslocar imagem ou quebrar linha de citação em itálico; letra espaçada vira letras soltas). Sem `soffice`, o editável é pulado com aviso; `--no-editable` desliga.
 
 O **roteiro** é o plano B analógico para quando não houver modo apresentador (laptop da casa espírita, projetor só espelhando). Impressão em escala de cinza: só preto, sem fundo colorido.
 
@@ -171,8 +171,8 @@ Não reproduz o texto dos slides: serve para consultar datas, números e referê
 ### Passo 8 — Reportar
 
 - Caminho do `deck.md` (versionado)
-- Caminhos de `build/deck.pptx`, `build/deck.pdf` e `build/deck-roteiro.pdf` (gitignored)
-- Sugestão: abrir o PPTX no Keynote para ajustes finais
+- Caminhos de `build/deck.pptx`, `build/deck-editavel.pptx`, `build/deck.pdf` e `build/deck-roteiro.pdf` (gitignored)
+- **O `deck.md` é a versão que vale**: edição feita no PowerPoint não volta ao markdown e se perde no próximo build. Mudança de texto → editar o `deck.md` e rebuildar; o `deck-editavel.pptx` é para retoque de última hora ou quando a casa espírita pedir o arquivo.
 
 ### Depois da palestra — devolver à wiki
 

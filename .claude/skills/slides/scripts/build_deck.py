@@ -3,6 +3,10 @@
 
 Requer Node disponível no PATH. Não instala nada globalmente — usa `npx -y`.
 O formato `roteiro` (ver roteiro.py) não usa o Marp: lê as notas do deck.md.
+
+Junto do PPTX fiel (slides como imagem, para projetar), gera `<deck>-editavel.pptx`
+com texto editável via `--pptx-editable` (experimental; exige LibreOffice/`soffice`).
+A fonte de verdade continua sendo o deck.md: edição feita no PowerPoint não volta.
 """
 
 import argparse
@@ -17,7 +21,7 @@ from roteiro import build_roteiro
 THEME = Path("slides/themes/isabel.css")
 
 
-def run_marp(deck: Path, out: Path, fmt: str) -> tuple[int, str]:
+def run_marp(deck: Path, out: Path, fmt: str, editable: bool = False) -> tuple[int, str]:
     cmd = [
         "npx", "-y", "@marp-team/marp-cli@latest",
         str(deck),
@@ -25,6 +29,8 @@ def run_marp(deck: Path, out: Path, fmt: str) -> tuple[int, str]:
         "--allow-local-files",
         "-o", str(out),
     ]
+    if editable:
+        cmd.append("--pptx-editable")
     if THEME.exists():
         cmd.extend(["--theme", str(THEME)])
     # stdin fechado: sem TTY, o marp-cli espera markdown pelo stdin e trava.
@@ -37,6 +43,7 @@ def main() -> int:
     ap.add_argument("deck", type=Path, help="Caminho para deck.md")
     ap.add_argument("--formats", nargs="+", default=["pptx", "pdf", "roteiro"],
                     choices=["pptx", "pdf", "html", "roteiro"])
+    ap.add_argument("--no-editable", action="store_true", help="Não gerar o PPTX editável")
     args = ap.parse_args()
 
     if not args.deck.exists():
@@ -62,6 +69,16 @@ def main() -> int:
         results[fmt] = {"path": str(out), "ok": code == 0, "message": msg}
         if code != 0:
             failed = True
+
+    if "pptx" in args.formats and not args.no_editable:
+        out = build_dir / f"{args.deck.stem}-editavel.pptx"
+        if shutil.which("soffice") is None:
+            results["pptx-editavel"] = {"path": None, "ok": False, "skipped": True,
+                                        "message": "soffice (LibreOffice) não encontrado; PPTX editável pulado"}
+        else:
+            code, msg = run_marp(args.deck, out, "pptx", editable=True)
+            # experimental: falha aqui não derruba o build principal
+            results["pptx-editavel"] = {"path": str(out), "ok": code == 0, "message": msg}
 
     print(json.dumps(results, ensure_ascii=False, indent=2))
     return 1 if failed else 0
