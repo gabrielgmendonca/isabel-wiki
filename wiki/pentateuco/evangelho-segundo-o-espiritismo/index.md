@@ -10,7 +10,7 @@ status: ativo
 
 # O Evangelho segundo o Espiritismo
 
-Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/evangelho-segundo-o-espiritismo|apresentação]]. Nas referências desta wiki, a sigla é **ESE**.
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/evangelho-segundo-o-espiritismo|apresentação]]. Nas referências desta wiki, a sigla é **ESE**. Tradução de Guillon Ribeiro (FEB).
 
 ## Capítulos
 

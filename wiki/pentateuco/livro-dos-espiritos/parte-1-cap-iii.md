@@ -2,6 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Livro dos Espíritos
 sigla: LE
+traducao: Guillon Ribeiro (FEB)
 parte: 1
 capitulo: III
 fontes: [LE]

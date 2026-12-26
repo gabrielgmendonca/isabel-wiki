@@ -2,6 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Livro dos Médiuns
 sigla: LM
+traducao: Guillon Ribeiro (FEB)
 parte: 2
 capitulo: IX
 fontes: [LM]

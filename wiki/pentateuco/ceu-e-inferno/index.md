@@ -10,7 +10,7 @@ status: ativo
 
 # O Céu e o Inferno
 
-Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/ceu-e-inferno|apresentação]]. Nas referências desta wiki, a sigla é **C&I**.
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/ceu-e-inferno|apresentação]]. Nas referências desta wiki, a sigla é **C&I**. Tradução de Maria Leonor Loureiro (IPEAK).
 
 ## Capítulos
 

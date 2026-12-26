@@ -1,9 +1,11 @@
 // Componente local (não existe no Quartz upstream), copiado em build-time.
 // Menu fixo das entradas principais. Sem ele, quem chega por um link de busca só
-// tinha a árvore de arquivos (1.000+ páginas) no desktop, e nada no celular.
+// tinha a árvore de arquivos (1.000+ páginas) no desktop, e nada no celular. Na tela
+// estreita, quem faz este papel é a barra inferior (Letra.tsx).
 import { FullSlug, SimpleSlug, resolveRelative } from "../util/path"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { classNames } from "../util/lang"
+import { Icone } from "./Icone"
 
 interface Options {
   /** rótulo → caminho; pasta termina em "/" */
@@ -27,58 +29,22 @@ export default ((opts: Options) => {
               </li>
             )
           })}
+          <li>
+            <button type="button" data-busca>
+              <Icone nome="lupa" />
+              Buscar
+            </button>
+          </li>
+          <li>
+            <button type="button" data-letra>
+              <Icone nome="letra" />
+              Tamanho da letra
+            </button>
+          </li>
         </ul>
       </div>
     )
   }
 
-  SiteNav.css = `
-.site-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.site-nav a {
-  display: block;
-  padding: 0.3rem 0.6rem;
-  border-left: 2px solid transparent;
-  color: var(--darkgray);
-  font-weight: 600;
-}
-.site-nav a:hover {
-  color: var(--secondary);
-}
-.site-nav a[aria-current] {
-  border-left-color: var(--secondary);
-  color: var(--secondary);
-}
-@media all and (max-width: 800px) {
-  .site-nav {
-    flex: 0 0 100%;
-    width: 100%;
-    min-width: 0;
-  }
-  .site-nav ul {
-    display: flex;
-    gap: 0.4rem;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-  .site-nav ul::-webkit-scrollbar {
-    display: none;
-  }
-  .site-nav a {
-    padding: 0.5rem 0.75rem;
-    border: 1px solid var(--lightgray);
-    border-radius: 999px;
-    font-size: 0.88rem;
-    line-height: 1.2;
-    white-space: nowrap;
-  }
-  .site-nav a[aria-current] {
-    border-color: var(--secondary);
-  }
-}
-`
   return SiteNav
 }) satisfies QuartzComponentConstructor<Options>

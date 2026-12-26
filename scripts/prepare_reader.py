@@ -16,7 +16,7 @@ O que faz em cada página:
 - links para `raw/` viram link para a página pública correspondente (texto
   integral ou ficha da obra), para o vídeo da palestra ou, se não houver, texto simples;
 - em *O Livro dos Espíritos*, quebra de linha entre pergunta, resposta e comentário
-  (o Markdown juntava tudo num parágrafo);
+  (o Markdown juntava tudo num parágrafo), com a pergunta e o comentário de Kardec marcados;
 - página com pasta homônima (`pinga-fogo.md` + `pinga-fogo/`) vira o `index.md` da
   pasta: o Quartz publicava as duas, e a da pasta saía com todos os links quebrados;
 - em Kardec na íntegra, restos de markup da digitalização (`****`, `\\*`, itálico partido);
@@ -299,6 +299,28 @@ def break_dialogue(body: str) -> str:
     return re.sub(r"(?<=[.?!:”\"*)])[ \t]*\n(?=[“\"*A-ZÀ-Ú]|[a-z]\) )", "  \n", body)
 
 
+def mark_dialogue(body: str) -> str:
+    """LE: pergunta em destaque, resposta em parágrafo próprio e comentário de Kardec à parte.
+
+    Cada fala já ocupa uma linha (`break_dialogue`). O número da questão sai da frente da
+    pergunta porque o cabeçalho logo acima já o traz; o itálico integral é como a edição
+    distingue o comentário do autor (nota da q. 3). As palavras não mudam.
+    """
+    out: list[str] = []
+    numero = None
+    for linha in body.split("\n"):
+        if m := re.match(r"## q\. (\d+)$", linha):
+            numero = m.group(1)
+        elif numero and (m := re.match(rf"{numero}\.\s*(\S.*?)\s*$", linha)):
+            linha, numero = f"**{m.group(1)}**\n", None
+        elif re.match(r"\*(?!\*)[^“\"].*(?<!\*)\*\s*$", linha):
+            linha = f'\n<div class="comentario">\n\n{linha.strip()}\n\n</div>\n'
+        elif linha.endswith("  "):
+            linha = linha.rstrip() + "\n"
+        out.append(linha)
+    return "\n".join(out)
+
+
 def clean_markup(body: str) -> str:
     """Restos de formatação da digitalização, só nas páginas de Kardec na íntegra.
 
@@ -324,7 +346,7 @@ def transform(text: str, site: Site, key: str) -> str:
     if key.startswith("wiki/pentateuco/") and not key.endswith("/index"):
         body = clean_markup(body)
     if key.startswith("wiki/pentateuco/livro-dos-espiritos/") and not key.endswith("/index"):
-        body = break_dialogue(body)
+        body = mark_dialogue(break_dialogue(body))
 
     extra = []
     if not fm_value(fm, "title") and (title := page_title(text)):

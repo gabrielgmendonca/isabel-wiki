@@ -10,7 +10,7 @@ status: ativo
 
 # O Livro dos Médiuns
 
-Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/livro-dos-mediuns|apresentação]]. Nas referências desta wiki, a sigla é **LM**.
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/livro-dos-mediuns|apresentação]]. Nas referências desta wiki, a sigla é **LM**. Tradução de Guillon Ribeiro (FEB).
 
 ## Capítulos
 

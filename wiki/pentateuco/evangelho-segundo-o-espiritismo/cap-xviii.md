@@ -2,6 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Evangelho segundo o Espiritismo
 sigla: ESE
+traducao: Guillon Ribeiro (FEB)
 capitulo: XVIII
 fontes: [ESE]
 tags: []

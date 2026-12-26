@@ -2,6 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Céu e o Inferno
 sigla: C&I
+traducao: Maria Leonor Loureiro (IPEAK)
 parte: 1
 capitulo: XI
 fontes: [C&I]

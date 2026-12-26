@@ -46,6 +46,9 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 - [~] **Acessibilidade para leitores de tela** — landmarks, `role="note"` nos avisos, `aria-live` no tamanho de letra, `title` nos vídeos e check `alt_text` entregues. Falta validar com VoiceOver e NVDA. **Motivo:** o teste é ouvir a página; código não o substitui.
 - [~] **Tags `tema/*`** — os 12 valores foram auditados em 2026-12-25 e ficam: nenhum par coincide em mais de 45% das páginas, e `obsessao` é tag livre, dentro de `tema/mediunidade` só em parte. As 5 páginas acima do teto de 3 foram corrigidas, e 2 marcações sem apoio no texto, retiradas. Falta reler as demais marcações fracas. **Motivo:** contar palavras não decide (parábola fala de Jesus sem nomeá-lo); fazer ao tocar cada página.
 
+- [ ] **Novo desenho: antes de publicar** — ativar o e-mail `contato@isabel.wiki.br` (o domínio não recebe mensagens hoje) e confirmar com o IPEAK se a tradução de *O Céu e o Inferno* pode ser publicada na íntegra. **Motivo:** os dois dependem de terceiros.
+- [ ] **Novo desenho: ver leitores usando** — pedir a duas ou três pessoas idosas que achem uma resposta e aumentem a letra, sem ajuda. **Motivo:** foi conferido só em navegador de computador e em simulação de celular.
+
 ---
 
 ## 3. Conteúdo de síntese e estudo

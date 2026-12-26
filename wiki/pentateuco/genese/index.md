@@ -10,7 +10,7 @@ status: ativo
 
 # A Gênese
 
-Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/genese|apresentação]]. Nas referências desta wiki, a sigla é **Gênese**.
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/genese|apresentação]]. Nas referências desta wiki, a sigla é **Gênese**. Tradução de Guillon Ribeiro (FEB).
 
 ## Capítulos
 

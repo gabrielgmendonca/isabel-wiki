@@ -2,6 +2,7 @@
 tipo: capitulo-pentateuco
 obra: A Gênese
 sigla: Genese
+traducao: Guillon Ribeiro (FEB)
 capitulo: VI
 fontes: [Genese]
 tags: []

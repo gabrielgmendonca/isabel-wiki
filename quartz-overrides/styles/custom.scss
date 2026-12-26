@@ -8,20 +8,14 @@
 // (b) blockquote em EB Garamond UPRIGHT com regra sage,
 // (c) tipografia da tagline e ícones do explorer.
 
-// (1) EB Garamond — para wordmark, blockquotes e copy cerimonial.
-//     Não é token de tipografia no quartz.config; o <link> é injetado
-//     em quartz-overrides/components/Head.tsx (não dá pra usar @import
-//     aqui porque o bundler do Quartz concatena custom.scss depois de
-//     base.scss e CSS exige que @import preceda toda outra regra).
-
 // (2) Desacopla "texto-meta" do "cinza desabilitado".
 //     Quartz usa --gray (#b8b8b8) para os dois; em fundo creme falha em contraste.
 //     --gray permanece para regras/UI desabilitada; meta ganha valor próprio.
 :root {
-  --fg-meta: #6e6e6a;
+  --fg-meta: #566055;
 }
 :root[saved-theme="dark"] {
-  --fg-meta: #9c9c98;
+  --fg-meta: #adb7aa;
 }
 
 // (3) Cabeçalhos: garante que todos os níveis sigam --dark.
@@ -32,50 +26,6 @@ article h5,
 article h6,
 .popover-inner h4 {
   color: var(--dark);
-}
-
-// (4) Blockquote — EB Garamond UPRIGHT (Quartz default é serif itálico).
-//     Regra lateral sage de 3px.
-article blockquote,
-.popover-inner blockquote {
-  font-family: "EB Garamond", Garamond, Georgia, serif;
-  font-style: normal;
-  font-weight: 400;
-  font-size: 1.1rem;
-  line-height: 1.5;
-  border-left: 3px solid var(--secondary);
-  padding: 6px 20px;
-  letter-spacing: 0.002em;
-}
-
-// (5) Meta / breadcrumbs / tags — usam --fg-meta, não --gray.
-//     Selectors conferidos contra /tmp/quartz/quartz/components/*.tsx (v4.4.0):
-//     - .content-meta (ContentMeta.tsx — antes mapeado para var(--gray))
-//     - .breadcrumb-container (Breadcrumbs.tsx)
-//     - .tags (TagList.tsx) — herda --darkgray do base; aqui força meta
-.content-meta,
-.breadcrumb-container,
-.breadcrumb-container a,
-.tags {
-  color: var(--fg-meta);
-}
-
-// (6) Separador do breadcrumb (Quartz renderiza " › " dentro de <p>).
-.breadcrumb-element > p {
-  color: var(--fg-meta);
-}
-
-// (7) Ícones da árvore lateral (chevron + folder-icon).
-//     Quartz default tinta em --secondary (sage); o design pede neutro
-//     para que sage fique reservado a links/acentos.
-.explorer .folder-icon,
-.explorer svg.folder-icon polyline {
-  color: var(--fg-meta);
-  stroke: var(--fg-meta);
-}
-.explorer .folder-icon:hover {
-  color: var(--secondary);
-  stroke: var(--secondary);
 }
 
 // ── Mermaid ───────────────────────────────────────────────────────────────
@@ -153,187 +103,990 @@ iframe.external-embed.youtube.clip {
   border-radius: 6px;
 }
 
-// ── Coluna do texto ───────────────────────────────────────────────────────
-// Nos três layouts do Quartz a coluna central é `auto`: cresce até a largura
-// mínima da maior tabela e o texto inteiro sai cortado (era assim em ~20% das
-// páginas no celular e no tablet). Com minmax(0, 1fr) a página fica na tela e
-// só a tabela rola para o lado.
+// ══ Desenho da página ═════════════════════════════════════════════════════
+// Aparência de livro, comportamento de ferramenta de estudo. O corte entre os três
+// desenhos é medido em letras (html[data-w], scripts/preferencias.inline.ts), não em
+// pixels: quem aumenta a letra no computador recebe o desenho simples, sem aperto.
+//   0  celular: uma coluna, barra inferior     1  uma coluna, menu no alto
+//   2  sumário · texto · texto original da referência
+:root {
+  --recuo: max(16px, 5vw, calc(50vw - 38rem));
+  --vinho: var(--tertiary);
+  --barra: 0px; // altura ocupada pela barra inferior
+  scroll-padding-top: 4.5rem;
+}
+:root:not([data-w="1"], [data-w="2"]) {
+  --barra: 66px;
+}
+body {
+  font-size: 1rem;
+  line-height: 1.5;
+  padding-bottom: calc(var(--barra) + env(safe-area-inset-bottom, 0px));
+}
+:focus-visible {
+  outline: 3px solid var(--vinho);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+[tabindex="-1"]:focus {
+  outline: 0;
+}
+[hidden] {
+  display: none !important;
+}
+.page {
+  max-width: none;
+}
 .page > #quartz-body {
-  grid-template-columns: #{$sidePanelWidth} minmax(0, 1fr) #{$sidePanelWidth};
-
-  // as margens `auto` do Quartz tiram o <main> do stretch: sem largura
-  // explícita ele volta a se medir pelo conteúdo e ignora a coluna
-  & .center {
-    width: 100%;
-    min-width: 0;
-  }
-
-  @media all and ($desktop) {
-    grid-template-columns: #{$sidePanelWidth} minmax(0, 1fr);
-
-    & .sidebar.right > * {
-      min-width: 0;
-    }
-  }
-  @media all and ($mobile) {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-// ── Home: cartões de entrada ──────────────────────────────────────────────
-.cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 0.8rem;
-  margin: 1rem 0 1.5rem;
+  grid-template: "topo" "centro" "lado" "pe" / minmax(0, 1fr);
+  gap: 0;
+  padding: 0 var(--recuo);
+  margin: 0;
 
-  .card {
-    position: relative;
-    padding: 0.9rem 1.1rem;
-    border: 1px solid var(--lightgray);
-    border-radius: 6px;
-
-    &:hover {
-      border-color: var(--secondary);
-    }
-    p {
-      margin: 0;
-      line-height: 1.45;
-    }
-    p:first-child {
-      margin-bottom: 0.2rem;
-      font-size: 1.08rem;
-    }
-    a.internal {
-      padding: 0;
-      background: none;
-
-      // o cartão inteiro é clicável, não só o título
-      &::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-      }
-    }
+  & .sidebar,
+  & .sidebar.left,
+  & .sidebar.right {
+    position: static;
+    height: auto;
+    width: auto;
+    padding: 0;
+    gap: 0;
   }
-  .card-main {
-    grid-column: 1 / -1;
-    border-color: var(--secondary);
-    background: var(--highlight);
+  & .center {
+    grid-area: centro;
+    width: 100%;
+    max-width: 38rem;
+    min-width: 0;
+    margin: 0 auto;
 
-    p:first-child {
-      font-size: 1.25rem;
-    }
-  }
-}
-
-// `wiki/` é detalhe do repositório: a migalha "Wiki" não diz nada ao leitor
-.breadcrumb-element:nth-child(2):has(> a[href$="/wiki/"], > a[href="../"]):not(:last-child) {
-  display: none;
-}
-
-// Coluna direita: o sumário tem prioridade; as páginas que citam esta rolam
-.sidebar.right .toc {
-  flex: 0 0 auto;
-  max-height: 45vh;
-
-  // uma barra de rolagem só: a de fora
-  #toc-content > .overflow {
-    max-height: none;
-    overflow: visible;
-
-    &::after {
+    > hr {
       display: none;
     }
   }
+  & .page-header {
+    margin: 0;
+  }
+  & .page-footer {
+    margin-top: 2.5rem;
+  }
+  & .indice {
+    display: none;
+  }
 }
-.sidebar.right .backlinks {
-  flex: 0 1 auto;
-  min-height: 6rem;
+:root[data-w="2"] .page > #quartz-body {
+  grid-template: "topo topo topo" "indice centro lado" "pe pe pe" / 11rem minmax(0, 37rem) minmax(18rem, 1fr);
+  column-gap: 2.2rem;
+
+  & .indice {
+    grid-area: indice;
+    display: block;
+  }
+  & .center {
+    margin: 0;
+  }
+}
+// listas e índices não têm coluna de referência: aproveitam a largura
+:root[data-w="2"] .page > #quartz-body:not(:has(#fonte)) {
+  grid-template-columns: 11rem minmax(0, 1fr) 0;
+  & .center {
+    max-width: 46rem;
+  }
 }
 
-// Assuntos no fim da página: discretos
-.page-footer .tags {
-  justify-content: flex-start;
-  font-size: 0.85rem;
-}
+// ── Alto da página ──
+.page > #quartz-body .sidebar.left {
+  grid-area: topo;
+  margin: 0 calc(var(--recuo) * -1);
+  padding: 0 var(--recuo);
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1.5rem;
+  min-height: 68px;
+  border-bottom: 1px solid var(--lightgray);
 
-// ── Celular ───────────────────────────────────────────────────────────────
-// Escala de fonte e entrelinha vivem em components/styles/typography.scss; o
-// sumário, em components/styles/mobiletoc.scss.
-@media all and ($mobile) {
-  .page > #quartz-body {
-    // cabeçalho: uma linha, alvos de toque de pelo menos 40px
-    & .sidebar.left {
-      flex-wrap: wrap; // o menu (SiteNav) ocupa a segunda linha
-      gap: 0.4rem;
-      padding-top: 1rem;
-
-      .page-title svg {
-        width: 92px;
-      }
-      .spacer,
-      .fontsize-label {
-        display: none;
-      }
-      .search {
-        flex: 1 1 0;
-        min-width: 0;
-        max-width: none;
-      }
-      .search-button {
-        height: 2.5rem;
-
-        > p {
-          padding: 0 0 0 0.6rem;
-          font-size: 0.85rem;
-
-          // telefones estreitos: só a lupa, em vez de "Pesqu…"
-          @media (max-width: 385px) {
-            display: none;
-          }
-        }
-        > svg {
-          margin: 0 auto;
-        }
-      }
-      .darkmode {
-        flex: none;
-        width: 40px;
-        height: 40px;
-        margin: 0;
-
-        svg {
-          left: calc(50% - 10px);
-        }
-      }
-      .fontsize-toggle {
-        flex: none;
-        margin: 0;
-
-        button {
-          min-width: 40px;
-          min-height: 40px;
-          padding: 0;
-        }
-      }
-    }
-
-    // "Links para esta página" em coluna, não lado a lado
-    & .sidebar.right {
-      flex-direction: column;
+  .search {
+    min-width: 0;
+    max-width: none;
+    flex: none;
+    > .search-button {
+      display: none; // quem abre a busca são os botões [data-busca]
     }
   }
+}
+.icone {
+  width: 1.4em;
+  height: 1.4em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.page-title a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  small {
+    color: var(--fg-meta);
+    font: 600 0.8rem/1.2 var(--bodyFont);
+  }
+}
+.page-title svg {
+  height: 3rem;
+  width: auto;
+  max-width: none;
+}
+.site-nav {
+  display: none;
+  margin-left: auto;
+  :root:is([data-w="1"], [data-w="2"]) & {
+    display: block;
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.3rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  a,
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 48px;
+    padding: 0;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: var(--dark);
+    font: 600 1rem/1.2 var(--bodyFont);
+    cursor: pointer;
+  }
+  a:hover,
+  button:hover {
+    color: var(--secondary) !important;
+  }
+  a[aria-current] {
+    border-color: var(--vinho);
+  }
+}
+.barra-celular {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 6;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: var(--light);
+  border-top: 1px solid var(--lightgray);
+  :root:is([data-w="1"], [data-w="2"]) & {
+    display: none;
+  }
+  > * {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 65px;
+    padding: 4px 2px;
+    border: 0;
+    background: none;
+    color: var(--fg-meta);
+    font: 600 min(0.86rem, 19px) / 1.1 var(--bodyFont);
+    cursor: pointer;
+  }
+  .icone {
+    width: 26px;
+    height: 26px;
+  }
+  [aria-current] {
+    color: var(--secondary);
+    box-shadow: inset 0 3px var(--vinho);
+  }
+}
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.4rem 0.95rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: var(--light);
+  color: var(--secondary);
+  font: 600 1rem/1.25 var(--bodyFont);
+  text-align: left;
+  cursor: pointer;
+  &:hover {
+    border-color: var(--secondary);
+  }
+  &.copia::before {
+    content: "";
+    flex: none;
+    width: 1.3em;
+    height: 1.3em;
+    background: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Crect x='8' y='8' width='12' height='13' rx='2'/%3E%3Cpath d='M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+}
 
-  // Busca: o Quartz só desliga a prévia no tablet; no celular ela espremia os
-  // resultados em 30% da largura.
-  .search > #search-container > #search-space {
+// ── Abertura do texto ──
+.breadcrumb-container {
+  margin: 0.6rem 0 0;
+  gap: 0 0.4rem;
+}
+.breadcrumb-element {
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 400;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  // o separador vem antes de cada item: o que se esconde leva o seu junto
+  > p {
+    display: none;
+  }
+  + .breadcrumb-element::before {
+    content: "›";
+    margin-right: 0.4rem;
+    color: var(--fg-meta);
+  }
+  // a última migalha só repete o título logo abaixo
+  &:last-child:not(:first-child) {
+    display: none;
+  }
+}
+.breadcrumb-element:nth-child(2):has(> a[href$="/wiki/"], > a[href="../"]):not(:last-child) {
+  display: none; // `wiki/` é detalhe do repositório
+}
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  text-wrap: balance;
+  font-weight: 600;
+}
+.article-title {
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.9rem);
+  overflow-wrap: break-word;
+  hyphens: none;
+}
+.article-sobretitulo {
+  margin: 0.8rem 0 0;
+  color: var(--fg-meta);
+  font-weight: 600;
+}
+.content-meta,
+.proveniencia,
+.capitulo {
+  margin: 0.6rem 0 0;
+  hyphens: manual;
+  color: var(--fg-meta);
+  line-height: 1.45;
+}
+.proveniencia a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+body:is([data-slug^="wiki/pentateuco/"], [data-slug^="wiki/biblia/"], [data-slug="index"], [data-slug="wiki/index"], [data-slug="wiki/sobre"]) .content-meta {
+  display: none; // ali a data é a da geração da página, não diz nada ao leitor
+}
+.indice {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  max-height: calc(100vh - 2rem);
+  margin-top: 4.6rem;
+  overflow-y: auto;
+  font-size: 0.95rem;
+  strong {
+    color: var(--fg-meta);
+  }
+  ul {
+    margin: 0.4rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  a {
+    display: block;
+    padding: 0.4rem 0 0.4rem 0.8rem;
+    border-left: 3px solid var(--lightgray);
+    color: var(--dark);
+    font-weight: 400;
+    line-height: 1.3;
+    hyphens: none;
+  }
+  .depth-1 a {
+    padding-left: 1.7rem;
+    color: var(--fg-meta);
+  }
+  a.ativa {
+    border-color: var(--vinho);
+    font-weight: 700;
+    color: var(--dark);
+  }
+}
+
+// ── Texto ──
+.center article {
+  font: 400 1.08rem/1.7 Literata, Georgia, serif;
+
+  p,
+  li {
+    line-height: 1.7;
+  }
+  // palavra partida atrapalha quem lê devagar; só volta com a letra muito grande
+  :root:not([data-font-scale="xl"], [data-font-scale="xxl"]) & :is(p, li, a, h1, h2, h3, td) {
+    hyphens: manual;
+  }
+  > :is(h2, h3) {
+    margin: 2.4rem 0 0.6rem;
+  }
+  :is(h2, h3) {
+    overflow-wrap: break-word;
+  }
+  h2 {
+    // "Aprofundamento" cabe inteiro em 360 px com a letra máxima
+    font-size: min(1.7rem, 12vw);
+  }
+  h3 {
+    font-size: 1.35rem;
+  }
+  h4 {
+    margin: 1.4rem 0 0;
+    font: 600 1rem/1.4 var(--bodyFont);
+  }
+  a {
+    font-weight: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  a.internal {
+    padding: 0;
+    background: none;
+    line-height: inherit;
+  }
+  a[role="anchor"] {
+    text-decoration: none;
+  }
+  ul,
+  ol {
+    padding-left: 1.4rem;
+  }
+  li {
+    margin: 0.4rem 0;
+  }
+  blockquote:not(.callout) {
+    margin: 1.4rem 0;
+    padding: 0 0 0 1.2rem;
+    border-left: 2px solid var(--vinho);
+    font: 500 1.28rem/1.45 var(--headerFont);
+    p {
+      margin: 0.5rem 0;
+      line-height: 1.45;
+    }
+  }
+  table {
+    font: 400 1rem/1.45 var(--bodyFont);
+  }
+}
+// Referência que abre o texto original: discreta, com um livrinho que diz o que ela é
+a.cita {
+  font: 600 0.86em/1.3 var(--bodyFont);
+  text-decoration: underline dotted 2px !important;
+  &::before {
+    content: "";
+    display: inline-block;
+    width: 1.15em;
+    height: 1.15em;
+    margin-right: 0.22em;
+    vertical-align: -0.22em;
+    background: currentColor;
+    mask: var(--livrinho) center / contain no-repeat;
+  }
+  &:hover,
+  &.aberta {
+    color: var(--vinho) !important;
+    background: var(--highlight) !important;
+    text-decoration-style: solid !important;
+  }
+}
+:root {
+  --livrinho: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M12 6c-2-2-5-2.500-9-2.500V19c4 0 7 .5 9 2.500 2-2 5-2.500 9-2.500V3.500c-4 0-7 .5-9 2.500zM12 6v15'/%3E%3C/svg%3E");
+}
+.dica-fonte,
+.fonte-rotulo {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 1.2rem 0 0;
+  font: 400 1rem/1.4 var(--bodyFont) !important;
+  &::before {
+    content: "";
+    flex: none;
+    width: 1.5em;
+    height: 1.5em;
+    background: var(--vinho);
+    mask: var(--livrinho) center / contain no-repeat;
+  }
+}
+
+// ── Texto original da referência ──
+.page > #quartz-body .sidebar.right {
+  grid-area: lado;
+  display: block;
+}
+#fonte {
+  position: sticky;
+  top: 1rem;
+  display: flex;
+  flex-direction: column;
+  // usa toda a altura da janela; antes de rolar, o alto da página ocupa uma parte
+  max-height: calc(100vh - 2rem);
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  border-radius: 8px;
+  background: var(--highlight);
+  .fonte-rotulo {
+    margin: 0 0 0.5rem;
+    color: var(--vinho);
+    font-weight: 600 !important;
+  }
+  h2 {
+    margin: 0;
+    font-size: 1.35rem;
+  }
+  &.novo {
+    animation: fonte-nova 1s;
+  }
+}
+@keyframes fonte-nova {
+  from {
+    box-shadow: 0 0 0 4px var(--vinho);
+  }
+  to {
+    box-shadow: 0 0 0 4px transparent;
+  }
+}
+.rolavel {
+  flex: 0 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.ha-mais {
+  flex: none;
+  min-height: 46px;
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--lightgray);
+  background: none;
+  color: var(--secondary);
+  font: 600 1rem/1.2 var(--bodyFont);
+  cursor: pointer;
+  &::after {
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 0.5em;
+    margin: 0 0 0.2em 0.6em;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+}
+.nota {
+  margin: 0.3rem 0 0;
+  color: var(--fg-meta);
+  font: 400 0.95rem/1.45 var(--bodyFont);
+}
+.original {
+  hyphens: manual;
+  font: 400 1.03rem/1.65 Literata, Georgia, serif;
+  :is(p, ol, ul):not(.nota) {
+    margin: 0.7rem 0 0;
+  }
+  ol,
+  ul {
+    padding-left: 1.4rem;
+  }
+  h4 {
+    margin: 1rem 0 0;
+    font: 600 1rem/1.3 var(--bodyFont);
+  }
+}
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0 0.3rem;
+}
+#gaveta {
+  position: fixed;
+  z-index: 9;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  max-height: 78vh;
+  max-height: 78dvh;
+  padding: 0.5rem max(16px, 5vw) max(0.8rem, env(safe-area-inset-bottom, 0px));
+  border-top: 4px solid var(--vinho);
+  background: var(--light);
+  box-shadow: 0 -8px 40px #0005;
+  :root:is([data-w="1"], [data-w="2"]) & {
+    inset: auto 1.5rem 1.5rem auto;
+    width: min(32rem, 90vw);
+    max-height: calc(100vh - 3rem);
+    padding-inline: 1.5rem;
+    border-radius: 0 0 10px 10px;
+  }
+  h2,
+  h3 {
+    margin: 0;
+    font: 600 min(1.35rem, 28px) / 1.15 var(--headerFont);
+  }
+}
+.gaveta-topo {
+  flex: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.4rem 0;
+  .botao {
+    flex: none;
+    font-size: min(1rem, 24px);
+  }
+}
+.opcoes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0.4rem 0 0.9rem;
+  padding: 2px;
+  &.duas {
+    grid-template-columns: 1fr 1fr;
+  }
+  button {
+    min-height: 50px;
+    padding: 6px 2px;
+    border: 2px solid var(--lightgray);
+    border-radius: 8px;
+    background: var(--light);
+    color: var(--dark);
+    font: 600 min(16px, 4vw) / 1.2 var(--bodyFont);
+    cursor: pointer;
+    &[aria-pressed="true"] {
+      border-color: var(--vinho);
+      background: var(--highlight);
+    }
+  }
+  .amostra {
+    display: block;
+    font: 600 22px/1.1 var(--headerFont);
+    &.lg {
+      font-size: 27px;
+    }
+    &.xl {
+      font-size: 32px;
+    }
+    &.xxl {
+      font-size: 38px;
+    }
+  }
+}
+
+// ── Livros em texto integral ──
+.faixa {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--lightgray);
+  background: var(--light);
+  font-size: 0.92rem;
+  font-weight: 600;
+  > span:first-child {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  > .onde {
+    flex: none;
+    color: var(--fg-meta);
+  }
+  > i {
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 4px;
+    background: var(--vinho);
+  }
+}
+body:is([data-slug^="wiki/pentateuco/"], [data-slug^="wiki/biblia/"]) .center article {
+  // número da questão, do item ou do versículo: pequeno, em cima do texto
+  h2:is([id^="q-"], [id^="item-"]) {
+    margin: 0;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--lightgray);
+    color: var(--vinho);
+    font: 600 1.05rem/1.3 var(--bodyFont);
+    + ol {
+      padding: 0; // o número já está no cabeçalho
+      list-style: none;
+    }
+    + p > strong:only-child {
+      display: block;
+      font: 600 1.42rem/1.25 var(--headerFont);
+      text-wrap: pretty;
+    }
+    + p {
+      margin: 0.2rem 0 0.7rem;
+    }
+  }
+  h2:not([id^="q-"], [id^="item-"]) {
+    color: var(--secondary);
+  }
+  .copia {
+    margin: 0.9rem 0 1.6rem;
+  }
+}
+.comentario {
+  margin: 1rem 0;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  background: var(--highlight);
+  font-size: 0.95em;
+  &::before {
+    content: "Comentário de Kardec";
+    font: 600 0.95rem/1.3 var(--bodyFont);
+    color: var(--fg-meta);
+  }
+  p {
+    margin: 0.3rem 0 0 !important;
+  }
+  em {
+    font-style: normal; // o quadro já o distingue; itálico longo cansa
+  }
+}
+.rolavel .comentario {
+  background: var(--light);
+}
+
+// ── Depois do texto ──
+.page-footer {
+  .backlinks,
+  .graph {
+    margin-top: 2rem;
+    overflow: visible;
+    &::after {
+      display: none;
+    }
+    > h3 {
+      font-size: 1.35rem;
+    }
+  }
+  .backlinks > ul {
+    max-height: 19rem !important;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    overflow-y: auto;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+    gap: 0 1.5rem;
+    li {
+      padding: 0.35rem 0;
+    }
+    a {
+      background: none;
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+  }
+  .tags {
+    justify-content: flex-start;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+  }
+}
+:root:not([data-w="1"], [data-w="2"]) .page-footer .graph {
+  display: none;
+}
+
+body:is([data-slug="index"], [data-slug="wiki/index"], [data-slug="wiki/sobre"]) .page-footer {
+  display: none; // páginas sobre o site: grafo e assuntos não ajudam
+}
+
+// ── Início e "Tudo o que há aqui" ──
+body[data-slug="index"] .page > #quartz-body .center {
+  max-width: none;
+  .page-header {
+    display: none;
+  }
+  article {
+    font: 400 1rem/1.5 var(--bodyFont);
+    p,
+    li {
+      line-height: 1.5;
+    }
+  }
+}
+:root[data-w="2"] body[data-slug="index"] .page > #quartz-body {
+  grid-template: "topo" "centro" "lado" "pe" / minmax(0, 1fr);
+}
+body[data-slug="index"] article h2 {
+  margin-top: 2.6rem;
+}
+.abertura {
+  margin: 0 calc(var(--recuo) * -1);
+  padding: clamp(28px, 5vw, 64px) var(--recuo);
+  background: #1d3a29;
+  display: grid;
+  gap: 2.4rem;
+  align-items: center;
+  :root:is([data-w="1"], [data-w="2"]) & {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 4rem;
+  }
+  h1 {
+    margin: 0;
+    color: #f5f7ef;
+    font-size: clamp(2rem, 1.4rem + 2.6vw, 3.1rem);
+    hyphens: none;
+  }
+  p {
+    margin: 0.8rem 0 0;
+    color: #d7e1d3;
+    font-size: 1.1rem;
+  }
+}
+.abre-busca {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 5px 5px 5px 1rem;
+  border: 1px solid #87987f;
+  border-radius: 10px;
+  background: #fff;
+  color: #4d574b;
+  font: 400 1.06rem/1.3 var(--bodyFont);
+  text-align: left;
+  cursor: pointer;
+  b {
+    display: grid;
+    flex: none;
+    place-items: center;
+    min-height: 50px;
+    padding: 0 min(1.2rem, 5vw);
+    font-size: min(1.06rem, 6vw);
+    white-space: nowrap;
+    overflow-wrap: normal;
+    border-radius: 7px;
+    background: #7d2f48;
+    color: #fff;
+  }
+}
+.center article :is(.pilha, .guia) > ul {
+  padding-left: 0;
+}
+.pilha > ul {
+  margin: 0;
+  padding: 0 0 14px;
+  border-bottom: 3px solid #0f2217;
+  list-style: none;
+  li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3.7rem;
+    margin: 0 var(--d, 0) 0 var(--e, 0);
+    padding: 0.5rem 1.2rem;
+    border-inline: 9px double color-mix(in srgb, var(--t) 48%, transparent);
+    border-radius: 5px 3px 3px 5px;
+    background: linear-gradient(#ffffff2b, #fff0 22%, #0000 62%, #00000038), var(--c);
+    color: var(--t);
+    font: 600 0.9rem/1 var(--bodyFont);
+    white-space: nowrap; // o ano não se parte em dois
+    overflow-wrap: normal;
+    transition: transform 0.18s;
+    &:hover,
+    &:focus-within {
+      transform: translateX(-10px);
+    }
+  }
+  li a {
+    color: var(--t) !important;
+    font: 600 1.22rem/1.1 var(--headerFont);
+    text-decoration: none;
+    white-space: normal;
+    overflow-wrap: normal;
+    hyphens: none;
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+  }
+  @each $n, $c, $t, $e, $d in (1, #7d2f48, #fff, 0%, 9%), (2, #2f6675, #fff, 5%, 2%), (3, #e4dcc3, #2b2a20, 1%, 4%),
+    (4, #5a4470, #fff, 6%, 0%), (5, #8a5a1f, #fff, 0%, 3%)
+  {
+    li:nth-child(#{$n}) {
+      --c: #{$c};
+      --t: #{$t};
+      --e: #{$e};
+      --d: #{$d};
+    }
+  }
+}
+#continuar,
+.chegada {
+  margin: 0 calc(var(--recuo) * -1);
+  padding: 1.5rem var(--recuo);
+  border-bottom: 1px solid var(--lightgray);
+  background: var(--highlight);
+  h2 {
+    margin: 0 !important;
+    font-size: 1.45rem;
+  }
+  p {
+    margin: 0.3rem 0 0;
+  }
+}
+#continuar ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: 0.6rem;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  li {
+    margin: 0;
+  }
+  a {
+    display: block;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 8px;
+    background: var(--light);
+    text-decoration: none;
+    strong {
+      display: block;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+    span {
+      color: var(--darkgray);
+    }
+  }
+}
+.chegada a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 0.6rem;
+  padding: 0 1.1rem !important;
+  border-radius: 8px;
+  background: var(--secondary) !important;
+  color: var(--light) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+// lista de seções: nome que se reconhece como link e, embaixo, o que há ali
+.guia > ul {
+  margin: 1rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--lightgray);
+  list-style: none;
+  :root:is([data-w="1"], [data-w="2"]) body[data-slug="index"] & {
+    columns: 2;
+    column-gap: 3.5rem;
+  }
+  li {
+    position: relative;
+    margin: 0;
+    padding: 0.9rem 1.8rem 0.9rem 0.2rem;
+    border-bottom: 1px solid var(--lightgray);
+    break-inside: avoid;
+    font: 400 1rem/1.45 var(--bodyFont);
+    &:hover {
+      background: var(--highlight);
+    }
+    &::after {
+      content: "›";
+      position: absolute;
+      right: 0.4rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--vinho);
+      font-size: 1.4rem;
+    }
+  }
+  li a:first-child {
+    display: block;
+    font: 600 1.3rem/1.2 var(--headerFont);
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+  }
+}
+.nao-ha {
+  margin: 2rem 0;
+  padding: 1.1rem 1.3rem;
+  border-radius: 8px;
+  background: var(--highlight);
+  h2,
+  h3 {
+    margin: 0 !important;
+    font-size: 1.3rem;
+  }
+}
+
+// ── Busca ──
+.search > #search-container > #search-space {
+  small {
+    color: var(--vinho);
+    font-weight: 600;
+  }
+  .highlight {
+    background: #f6dc8a !important;
+    color: #20261f !important;
+  }
+  .buscando {
+    padding: 1rem;
+  }
+  :root:not([data-w="2"]) & {
     width: 94%;
     margin-top: 1rem;
-
     > * {
       margin-bottom: 0.75rem;
     }
+    // a prévia espremia os resultados em 30% da largura
     > #search-layout {
       > #preview-container {
         display: none !important;
@@ -341,68 +1094,25 @@ iframe.external-embed.youtube.clip {
       &[data-preview] > #results-container,
       > #results-container {
         flex: 0 0 100%;
+        width: 100%;
         height: auto;
-        max-height: 80vh;
-        max-height: calc(100dvh - 6rem);
+        max-height: calc(100vh - 6rem);
       }
       .result-card {
         line-height: 1.4;
       }
     }
   }
+}
 
-  // a home repete o logo que já está no cabeçalho
-  body[data-slug="index"] article > p:first-child:has(> img[src*="logo-isabel"]) {
-    display: none;
-  }
-
-  // a última migalha só repete o título logo abaixo (e em forma de slug)
-  .breadcrumb-element:last-child:not(:first-child),
-  .breadcrumb-element:nth-last-child(2) > p {
-    display: none;
-  }
-
-  .article-title {
-    margin-top: 1rem;
-    font-size: 1.6rem;
-    line-height: 1.2;
-    overflow-wrap: break-word;
-  }
-
-  // tags numa linha que rola, em vez de até cinco linhas antes do texto
-  .page-header .tags {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    font-size: 0.85rem;
-
-    &::-webkit-scrollbar {
-      display: none;
-    }
-  }
-
-  article blockquote {
-    margin-left: 0;
-    margin-right: 0;
-    padding: 4px 0 4px 14px;
-  }
-
-  article ul,
-  article ol {
-    padding-left: 1.4rem;
-  }
-
+// ── Celular ──
+@media all and ($mobile) {
   .table-container {
     margin: 1rem 0;
-
     > table {
       margin: 0;
       padding: 0;
       font-size: 0.92rem;
-
-      > * {
-        line-height: 1.45;
-      }
       th,
       td {
         padding: 0.5rem 0.6rem;
@@ -417,5 +1127,25 @@ iframe.external-embed.youtube.clip {
         min-width: 7.5rem;
       }
     }
+  }
+}
+@media print {
+  .sidebar.left,
+  .faixa,
+  .copia,
+  .barra-celular,
+  .page-footer {
+    display: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
   }
 }

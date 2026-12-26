@@ -58,7 +58,7 @@ article abbr[data-tooltip] {
 @media (max-width: 1200px) {
   article abbr[data-tooltip]::after {
     position: fixed;
-    inset: auto 0.75rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    inset: auto 0.75rem calc(0.75rem + var(--barra) + env(safe-area-inset-bottom, 0px));
     transform: none;
     width: auto;
     max-width: none;

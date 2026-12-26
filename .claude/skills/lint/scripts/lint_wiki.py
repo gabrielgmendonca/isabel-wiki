@@ -1984,8 +1984,8 @@ _INTERNO_RE = re.compile(
     r"\braw/|(?<![\w/.])(?:scripts|tracking|reports)/\w|\bcite\.py\b|\bROADMAP\b|\bqmd\b"
     r"|(?<![\w/])/(?:ingest|critica|autocritica|dreno|lint|palestra|slides)\b|\bgrep\b"
 )
-# Páginas geradas que descrevem a própria máquina da wiki.
-_INTERNO_ISENTAS = {"estatisticas-da-wiki"}
+# Páginas que descrevem a própria máquina da wiki ("Sobre" tem uma seção técnica).
+_INTERNO_ISENTAS = {"estatisticas-da-wiki", "sobre"}
 
 
 def check_referencia_interna(pages: list[Path]) -> dict:

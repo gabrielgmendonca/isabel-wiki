@@ -10,7 +10,7 @@ status: ativo
 
 # O Livro dos Espíritos
 
-Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/livro-dos-espiritos|apresentação]]. Nas referências desta wiki, a sigla é **LE**.
+Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/livro-dos-espiritos|apresentação]]. Nas referências desta wiki, a sigla é **LE**. Tradução de Guillon Ribeiro (FEB).
 
 ## Capítulos
 

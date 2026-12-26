@@ -11,7 +11,7 @@ const PageTitle: QuartzComponent = ({ fileData, cfg, displayClass }: QuartzCompo
       <a href={baseDir} aria-label={title}>
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          viewBox="82 28 235 138"
+          viewBox="98 38 202 74"
           role="img"
           aria-label={title}
         >
@@ -106,19 +106,8 @@ const PageTitle: QuartzComponent = ({ fileData, cfg, displayClass }: QuartzCompo
           >
             bel
           </text>
-          <text
-            x="302"
-            y="150"
-            font-family="'Garamond', 'EB Garamond', 'Cormorant Garamond', 'Times New Roman', serif"
-            font-size="13"
-            font-weight="500"
-            fill="var(--secondary)"
-            text-anchor="end"
-            letter-spacing="4"
-          >
-            WIKI ESPÍRITA
-          </text>
         </svg>
+        <small>Wiki espírita</small>
       </a>
     </h2>
   )
@@ -128,22 +117,6 @@ PageTitle.css = `
 .page-title {
   margin: 0;
   line-height: 0;
-}
-.page-title a {
-  display: inline-block;
-  text-decoration: none;
-  background: none;
-}
-.page-title svg {
-  display: block;
-  width: 100%;
-  max-width: 220px;
-  height: auto;
-}
-@media all and (max-width: 800px) {
-  .page-title svg {
-    max-width: 150px;
-  }
 }
 `
 

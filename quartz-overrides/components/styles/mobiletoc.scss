@@ -1,11 +1,7 @@
-@use "../../styles/variables.scss" as *;
-
 .mobile-toc {
-  display: none;
-
-  // mesmo corte em que o Quartz esconde o sumário da coluna direita
-  @media all and ($desktop) {
-    display: block;
+  // na tela larga, o sumário é a coluna da esquerda (Indice.tsx)
+  :root[data-w="2"] & {
+    display: none;
   }
 
   details {
@@ -21,6 +17,19 @@
     font-weight: 600;
     color: var(--dark);
     cursor: pointer;
+    font-size: 1.15rem;
+
+    > span {
+      display: block;
+      overflow: hidden;
+      font: 400 0.95rem/1.4 var(--bodyFont);
+      color: var(--fg-meta);
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+  details[open] summary > span {
+    display: none;
   }
 
   ul {
@@ -50,7 +59,7 @@
   .mobile-toc-fab {
     position: fixed;
     right: 1rem;
-    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    bottom: calc(1rem + var(--barra) + env(safe-area-inset-bottom, 0px));
     z-index: 5;
     padding: 0.6rem 0.95rem;
     border: 1px solid var(--lightgray);

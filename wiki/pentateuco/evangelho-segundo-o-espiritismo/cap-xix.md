@@ -2,6 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Evangelho segundo o Espiritismo
 sigla: ESE
+traducao: Guillon Ribeiro (FEB)
 capitulo: XIX
 fontes: [ESE]
 tags: []

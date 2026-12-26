@@ -1,12 +1,11 @@
 // Override de quartz/components/renderPage.tsx (Quartz v4.4.0), copiado em build-time.
-// Diff mínimo contra o upstream: as três <div class="left|center|right"> viram
+// Diffs contra o upstream: índice da busca sob demanda; `header` fora do <main>; e as três <div class="left|center|right"> viram
 // landmarks semânticos <nav>/<main>/<aside> no SSR, para que VoiceOver/NVDA/JAWS
 // pulem o Explorer e cheguem ao conteúdo via rotor de landmarks (ROADMAP §2,
 // "leitura presa no menu lateral"). Classes preservadas — o CSS mira por classe.
 // Ao bumpar a tag do Quartz, re-sincronizar este arquivo com o upstream.
 import { render } from "preact-render-to-string"
 import { QuartzComponent, QuartzComponentProps } from "./types"
-import HeaderConstructor from "./Header"
 import BodyConstructor from "./Body"
 import { JSResourceToScriptElement, StaticResources } from "../util/resources"
 import { clone, FullSlug, RelativeURL, joinSegments, normalizeHastElement } from "../util/path"
@@ -32,7 +31,9 @@ export function pageResources(
   staticResources: StaticResources,
 ): StaticResources {
   const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
-  const contentIndexScript = `const fetchData = fetch("${contentIndexPath}").then(data => data.json())`
+  // O índice da busca passa de 4 MB comprimido: só desce quando alguém busca ou o
+  // grafo entra na tela. `await fetchData` continua valendo; quem dispara é pedirIndice().
+  const contentIndexScript = `let pedirIndice; const fetchData = new Promise((ok) => { let feito = false; pedirIndice = () => { if (feito) return; feito = true; fetch("${contentIndexPath}").then((r) => r.json()).then(ok).catch(() => { feito = false }) } })`
 
   return {
     css: [joinSegments(baseDir, "index.css"), ...staticResources.css],
@@ -204,7 +205,6 @@ export function renderPage(
     right,
     footer: Footer,
   } = components
-  const Header = HeaderConstructor()
   const Body = BodyConstructor()
 
   const LeftComponent = (
@@ -231,13 +231,12 @@ export function renderPage(
         <div id="quartz-root" class="page">
           <Body {...componentData}>
             {LeftComponent}
+            {/* `header` do layout: a coluna do sumário, fora do <main> */}
+            {header.map((HeaderComponent) => (
+              <HeaderComponent {...componentData} />
+            ))}
             <main class="center">
               <div class="page-header">
-                <Header {...componentData}>
-                  {header.map((HeaderComponent) => (
-                    <HeaderComponent {...componentData} />
-                  ))}
-                </Header>
                 <div class="popover-hint">
                   {beforeBody.map((BodyComponent) => (
                     <BodyComponent {...componentData} />

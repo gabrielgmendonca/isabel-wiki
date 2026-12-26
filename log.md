@@ -2202,3 +2202,13 @@ Ingeridas 54 palestras de [[wiki/personalidades/divaldo-franco]] publicadas pela
 - **Limites:** nomes próprios podem ter erro de transcrição. As correções históricas e científicas de "Pontos a conferir" não trazem fonte externa e precisam de conferência. Todas as páginas estão em `rascunho`.
 - **Ressalvas doutrinárias:** Kardec como reencarnação de João Huss, transferência de franceses para o Brasil, função mediúnica da pineal e a versão corrente do concílio de 553 aparecem como tradição mediúnica ou afirmação do orador, não como ensino da Codificação.
 - **Descartadas:** três gravações repetidas.
+
+## [2026-12-26] publicação | Novo desenho do site
+
+Aparência de livro, comportamento de ferramenta de estudo; critério: quem chega usa sem tutorial, também com letra grande no celular.
+
+- **Leitura:** letra em % (respeita a do navegador), quatro tamanhos, fundo claro ou escuro; o desenho muda conforme a largura medida em letras, não em pixels.
+- **Fontes:** a referência do Pentateuco e do Novo Testamento abre o texto original ao lado (tela larga) ou numa gaveta (celular), com opção de copiar já com a referência.
+- **Livros de Kardec:** pergunta, resposta e comentário de Kardec distinguidos, sem mudar palavra; tradução creditada em cada capítulo; "Continue de onde parou" na página inicial, guardado só no aparelho.
+- **Navegação:** menu curto no alto e barra inferior no celular, no lugar da árvore de arquivos; [[wiki/index|Tudo o que há aqui]] diz também o que não há; nova página [[wiki/sobre|Sobre a IsAbel]].
+- **Busca:** ignora acentos, leva direto à questão ("LE 150") e só baixa o índice quando é usada (eram 4,8 MB em toda página).

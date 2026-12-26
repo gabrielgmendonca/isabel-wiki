@@ -64,6 +64,23 @@ const ArticleTitle: QuartzComponent = ({ fileData, tree, displayClass }: QuartzC
     root.children.splice(h1idx, 1)
   }
 
+  // Kardec na íntegra: "O Livro dos Espíritos — 1ª parte — Cap. I — De Deus" vira o
+  // capítulo em destaque, com o livro em cima. A aba e a busca seguem com o nome inteiro.
+  if (fileData.frontmatter?.tipo === "capitulo-pentateuco" && title) {
+    const pedacos = String(title).split(" — ")
+    const i = pedacos.findIndex((p) => p.startsWith("Cap. "))
+    if (i > 0 && i < pedacos.length - 1) {
+      return (
+        <>
+          <p class="article-sobretitulo">
+            {pedacos[0]} · {pedacos.slice(1, i + 1).join(", ").replace("Cap.", "capítulo")}
+          </p>
+          <h1 class={classNames(displayClass, "article-title")}>{pedacos.slice(i + 1).join(" — ")}</h1>
+        </>
+      )
+    }
+  }
+
   if (title) {
     return <h1 class={classNames(displayClass, "article-title")}>{title}</h1>
   }
@@ -72,7 +89,7 @@ const ArticleTitle: QuartzComponent = ({ fileData, tree, displayClass }: QuartzC
 
 ArticleTitle.css = `
 .article-title {
-  margin: 2rem 0 0 0;
+  margin: 0.3rem 0 0;
 }
 `
 

@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from prepare_reader import (  # noqa: E402
     Site,
     break_dialogue,
+    mark_dialogue,
     clean_markup,
     first_paragraph,
     merge_folder_notes,
@@ -131,6 +132,24 @@ class PrepareReaderTest(unittest.TestCase):
 
 class TrilhasReaisTest(unittest.TestCase):
     """As trilhas do repositório continuam no formato que gera anterior/continuar."""
+
+    def test_pergunta_resposta_e_comentario_de_kardec_marcados(self):
+        fonte = "## q. 4\n\n4. Onde está a prova?  \n“Num axioma.”  \n*Para crer-se em Deus.*\n"
+        novo = mark_dialogue(fonte)
+        self.assertIn("## q. 4\n\n**Onde está a prova?**\n\n“Num axioma.”\n\n", novo)
+        self.assertIn('<div class="comentario">\n\n*Para crer-se em Deus.*\n\n</div>', novo)
+        # fala dos Espíritos toda em itálico não vira comentário; número de lista fica
+        self.assertNotIn("comentario", mark_dialogue("*“Sim.”*"))
+        self.assertIn("1. primeiro", mark_dialogue("## q. 4\n\n4. P?\n\n1. primeiro"))
+
+    def test_marcar_o_dialogo_nao_muda_palavra(self):
+        import re
+        letras = lambda s: re.sub(r"\W+", " ", re.sub(r"<[^>]+>", " ", s)).split()
+        for p in sorted((ROOT / "wiki/pentateuco/livro-dos-espiritos").glob("parte-*.md")):
+            corpo = p.read_text(encoding="utf-8")
+            # o número da questão sai da pergunta: conferido à parte
+            sem_numero = re.sub(r"(## q\. (\d+)\n+)\2\.\s*", r"\1", corpo)
+            self.assertEqual(letras(mark_dialogue(break_dialogue(corpo))), letras(sem_numero), p.name)
 
     def test_trilhas_sequenciais_geram_navegacao(self):
         site = Site(ROOT)

@@ -2,6 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Evangelho segundo o Espiritismo
 sigla: ESE
+traducao: Guillon Ribeiro (FEB)
 capitulo: IX
 fontes: [ESE]
 tags: []

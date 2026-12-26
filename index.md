@@ -1,64 +1,52 @@
-# Bem-vindo à IsAbel
+<div class="abertura">
+<div>
 
-Um lugar para conhecer e estudar o **Espiritismo** direto na fonte: os livros de Allan Kardec, o Evangelho e os autores que vieram depois, com a referência exata de cada ensino.
+# Estude o Espiritismo direto na fonte
 
-> "O Espiritismo é a ciência que trata da natureza, origem e destino dos Espíritos, bem como de suas relações com o mundo corporal." (OQE, Preâmbulo)
+Encontre respostas, leia Kardec na íntegra e confira de onde vem cada ensino.
 
-## Por onde começar
+<button type="button" class="abre-busca" data-busca><span>O que você quer entender?</span><b>Buscar</b></button>
 
-<div class="cards">
+</div>
+<div class="pilha">
 
-<div class="card card-main">
+- [[wiki/pentateuco/livro-dos-espiritos/index|O Livro dos Espíritos]] 1857
+- [[wiki/pentateuco/livro-dos-mediuns/index|O Livro dos Médiuns]] 1861
+- [[wiki/pentateuco/evangelho-segundo-o-espiritismo/index|O Evangelho segundo o Espiritismo]] 1864
+- [[wiki/pentateuco/ceu-e-inferno/index|O Céu e o Inferno]] 1865
+- [[wiki/pentateuco/genese/index|A Gênese]] 1868
 
-**[[wiki/trilhas/primeiros-passos|Estou chegando agora]]**
+Os cinco livros de Kardec, completos. Escolha um para ler.
+
+</div>
+</div>
+
+<section id="continuar" hidden></section>
+
+<div class="chegada">
+
+## Está chegando agora?
 
 Oito passos curtos, do que é o Espiritismo até a prece. Não é preciso saber nada antes.
 
-</div>
-
-<div class="card">
-
-**[[wiki/questoes/index|Tenho uma pergunta]]**
-
-Respostas diretas, uma questão por página.
+[[wiki/trilhas/primeiros-passos|Começar pelo primeiro passo]]
 
 </div>
 
-<div class="card">
+## O que você encontra aqui
 
-**[[wiki/trilhas/decisoes-dificeis|Tenho uma decisão difícil]]**
+<div class="guia">
 
-Prece, livre-arbítrio e Providência diante de uma escolha.
-
-</div>
-
-<div class="card">
-
-**[[wiki/trilhas/leitura-livre|Quero ler os livros]]**
-
-As obras de Kardec e as complementares, em ordem de leitura.
-
-</div>
-
-<div class="card">
-
-**[[wiki/trilhas/palestras|Preparo uma palestra]]**
-
-Parábolas, temas e citações já conferidas.
+- [[wiki/questoes/index|Perguntas]] Respostas diretas, uma questão por página.
+- [[wiki/conceitos/index|Temas]] Assuntos de A a Z, como prece, morte e reencarnação.
+- [[wiki/pentateuco/index|Ler Kardec]] Os cinco livros fundamentais, em texto integral.
+- [[wiki/biblia/index|Novo Testamento]] Os 27 livros, capítulo a capítulo.
+- [[wiki/trilhas/index|Trilhas de estudo]] Percursos em ordem, para quem começa, para grupos e para palestras.
+- [[wiki/obras/index|Livros]] Do que trata cada obra espírita estudada aqui.
+- [[wiki/personalidades/index|Pessoas]] Autores, médiuns, Espíritos e figuras do Evangelho.
+- [[wiki/index|Tudo o que há aqui]] A lista completa das seções, e o que você não vai encontrar.
 
 </div>
-
-<div class="card">
-
-**[[wiki/trilhas/esde|Conduzo um grupo de estudo]]**
-
-Temas organizados para o ESDE e a evangelização.
-
-</div>
-
-</div>
-
-Procura algo específico? Use a **busca**, no alto de qualquer página, ou o [[wiki/sinteses/glossario|glossário]].
 
 ## Perguntas que muita gente faz
 
@@ -71,6 +59,13 @@ Procura algo específico? Use a **busca**, no alto de qualquer página, ou o [[w
 - [[wiki/questoes/flagelos-e-as-vitimas|Nas tragédias, por que morrem juntos o bom e o mau?]]
 - [[wiki/sinteses/data-limite|Chico Xavier previu uma "data-limite"?]]
 
+## Para o seu momento
+
+- [[wiki/trilhas/decisoes-dificeis|Tenho uma decisão difícil]]: prece, livre-arbítrio e Providência diante de uma escolha.
+- [[wiki/trilhas/leitura-livre|Quero ler os livros]]: as obras de Kardec e as complementares, em ordem de leitura.
+- [[wiki/trilhas/palestras|Preparo uma palestra]]: parábolas, temas e citações.
+- [[wiki/trilhas/esde|Conduzo um grupo de estudo]]: temas organizados para o ESDE e a evangelização.
+
 ## Temas centrais
 
 - **Deus e Jesus:** [[wiki/conceitos/deus|Deus]] · [[wiki/personalidades/jesus|Jesus]] · [[wiki/conceitos/tres-revelacoes|as três revelações]]
@@ -78,49 +73,3 @@ Procura algo específico? Use a **busca**, no alto de qualquer página, ou o [[w
 - **Depois da morte:** [[wiki/conceitos/morte|morte]] · [[wiki/conceitos/vida-espirita|vida espírita]] · [[wiki/conceitos/penas-e-gozos-futuros|penas e gozos futuros]] · [[wiki/conceitos/suicidio|suicídio]]
 - **Viver melhor:** [[wiki/conceitos/caridade|caridade]] · [[wiki/conceitos/prece|prece]] · [[wiki/conceitos/leis-morais/index|leis morais]] · [[wiki/conceitos/homem-de-bem|o homem de bem]]
 - **Contato com os Espíritos:** [[wiki/conceitos/mediunidade|mediunidade]] · [[wiki/conceitos/passe|passe]] · [[wiki/conceitos/obsessao|obsessão]] · [[wiki/conceitos/anjos-da-guarda|anjos da guarda]]
-
-[[wiki/conceitos/index|Ver todos os temas de A a Z]]
-
-## Leia na fonte
-
-- [[wiki/pentateuco/index|Kardec na íntegra]]: *O Livro dos Espíritos*, *O Livro dos Médiuns*, *O Evangelho segundo o Espiritismo*, *O Céu e o Inferno* e *A Gênese*. São os cinco livros que fundam a Doutrina, chamados em conjunto de **Pentateuco**.
-- [[wiki/biblia/index|O Novo Testamento]]: os 27 livros, capítulo a capítulo, na tradução Almeida Corrigida e Fiel.
-
-## Para aprofundar
-
-- [[wiki/aprofundamentos/index|Aprofundamentos]]: estudos longos de um tema, através de várias obras.
-- [[wiki/sinteses/index|Sínteses]]: panoramas e índices, como as [[wiki/sinteses/parabolas-de-jesus|parábolas de Jesus]].
-- [[wiki/obras/index|Livros]] e [[wiki/personalidades/index|pessoas]]: do que trata cada obra, quem foi cada autor, médium ou Espírito.
-- [[wiki/divergencias/index|Divergências]]: onde outros autores, ou a leitura literal da Bíblia, se afastam de Kardec.
-- [[wiki/sinteses/catalogo|Catálogo]]: todas as páginas, por tipo.
-
-## Como ler uma página
-
-As referências entre parênteses dizem de onde vem cada ensino, e quase todas podem ser clicadas. `(LE, q. 150)` é a questão 150 de *O Livro dos Espíritos*; `(ESE, cap. XVII, item 4)`, o capítulo XVII, item 4, de *O Evangelho segundo o Espiritismo*.
-
-| Sigla | Livro |
-|-------|-------|
-| **LE** | *O Livro dos Espíritos* |
-| **LM** | *O Livro dos Médiuns* |
-| **ESE** | *O Evangelho segundo o Espiritismo* |
-| **C&I** | *O Céu e o Inferno* |
-| **Gênese** | *A Gênese* |
-| **OPE** | *Obras Póstumas* |
-| **OQE** | *O que é o Espiritismo* |
-| **RE** | *Revista Espírita* |
-
-Livros psicografados trazem o Espírito autor e o médium: `Emmanuel / Chico Xavier`.
-
-Páginas **em rascunho** avisam no topo que ainda estão em revisão: confira as citações antes de usá-las numa palestra.
-
-## O que orienta esta wiki
-
-- **Kardec é o critério.** Os ensinos morais de Jesus são a fonte primeira, lidos à luz dos cinco livros de Kardec. Os demais autores complementam, não corrigem. Veja a [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de fontes]].
-- **Toda afirmação tem fonte**, para que você confira no original.
-- **Divergência é registrada, não apagada**, com as duas posições citadas.
-
-## Sobre o projeto
-
-A IsAbel nasceu como ferramenta pessoal de estudo e de preparação de palestras em casas espíritas, e está aberta a quem quiser consultá-la. Os textos são escritos com ajuda de **inteligência artificial**, a partir dos livros citados e sob a curadoria de uma pessoa; o rodapé de cada página diz se ela já passou por revisão humana. É um trabalho em andamento, com lacunas e páginas em revisão; os números estão nas [[wiki/sinteses/estatisticas-da-wiki|estatísticas]]. Encontrou um erro? Use **Sugerir correção**, no rodapé.
-
-Os trechos citados de autores protegidos por direitos autorais (Chico Xavier, Divaldo Franco, Hammed e outros) pertencem aos respectivos detentores (FEB, LEAL, Boa Nova etc.). O uso aqui é de estudo e comentário e não substitui a obra original; quando possível, a página do livro indica onde adquiri-lo. O conteúdo produzido nesta wiki está sob licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-BR) (ver [LICENSE-CONTENT.md](https://github.com/gabrielgmendonca/isabel-wiki/blob/main/LICENSE-CONTENT.md)).

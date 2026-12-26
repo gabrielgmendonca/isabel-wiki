@@ -5,14 +5,13 @@ import { JSResourceToScriptElement } from "../util/resources"
 import { googleFontHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 
-// IsAbel override: Quartz só carrega as 3 famílias do typography token
-// (Schibsted Grotesk, Source Sans 3, IBM Plex Mono). EB Garamond é usada
-// no logo, em blockquotes e em citações cerimoniais — carregamos via
-// <link> aqui em vez de @import url(...) no SCSS porque o bundler do
-// Quartz concatena estilos e quebra a regra "imports must precede all
-// rules". A outra customização desta cópia do Head.tsx do v4.4.0 é o <title>.
-const EB_GARAMOND_HREF =
-  "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;700&display=swap"
+// IsAbel override: Quartz só carrega as famílias do typography token, em 400 e 700.
+// Aqui entram a Literata, em que o corpo do texto é lido, e os pesos intermediários da
+// EB Garamond. Via <link>, não @import url(...) no SCSS: o bundler do Quartz concatena
+// estilos e quebra a regra "imports must precede all rules". A outra customização desta
+// cópia do Head.tsx do v4.4.0 é o <title>.
+const FONTES_LEITURA_HREF =
+  "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap"
 
 export default (() => {
   const Head: QuartzComponent = ({ cfg, fileData, externalResources }: QuartzComponentProps) => {
@@ -41,7 +40,7 @@ export default (() => {
             <link rel="preconnect" href="https://fonts.googleapis.com" />
             <link rel="preconnect" href="https://fonts.gstatic.com" />
             <link rel="stylesheet" href={googleFontHref(cfg.theme)} />
-            <link rel="stylesheet" href={EB_GARAMOND_HREF} />
+            <link rel="stylesheet" href={FONTES_LEITURA_HREF} />
           </>
         )}
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />

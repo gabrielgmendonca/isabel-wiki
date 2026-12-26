@@ -2,78 +2,58 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import style from "./styles/footer.scss"
 import glossaryStyle from "./styles/glossary.scss"
 import typographyStyle from "./styles/typography.scss"
-import { version } from "../../package.json"
+import { FullSlug, resolveRelative } from "../util/path"
+import { INTEGRAL, proveniencia } from "./origemTexto"
 
 interface Options {
-  links: Record<string, string>
+  repositorio: string
+  email: string
 }
 
-// De onde vem o texto da página. Kardec e a Bíblia são transcrição da edição
-// citada; o resto é síntese escrita com IA — e só leva a marca de revisada quando
-// uma pessoa a leu e preencheu `revisao_humana:` no frontmatter.
-function provenance(fileData: QuartzComponentProps["fileData"]): string | null {
-  const slug = fileData.slug ?? ""
-  if (/^wiki\/(pentateuco|biblia)\/.+\/(?!index$)/.test(slug)) {
-    return "Texto transcrito da edição citada, sem intervenção de IA no conteúdo."
-  }
-  // índices do Pentateuco e da Bíblia são só listas de capítulos
-  if (!slug.startsWith("wiki/") || /^wiki\/(pentateuco|biblia)\//.test(slug)) return null
-  const lida = fileData.frontmatter?.revisao_humana
-  // Editada depois de lida, a página volta a "sem revisão" sozinha.
-  const editada = String(fileData.frontmatter?.atualizado_em ?? "").slice(0, 10)
-  const data = lida && String(lida).slice(0, 10) >= editada ? String(lida).slice(0, 10).split("-").reverse().join("/") : null
-  return data
-    ? `Texto escrito com ajuda de inteligência artificial e revisado por pessoa em ${data}.`
-    : "Texto escrito com ajuda de inteligência artificial, ainda sem revisão humana completa. Confira as citações na fonte."
-}
+const CC = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br"
 
-export default ((opts?: Options) => {
+export default ((opts: Options) => {
   const Footer: QuartzComponent = ({ displayClass, fileData }: QuartzComponentProps) => {
-    const origem = provenance(fileData)
-    const year = new Date().getFullYear()
-    const links = opts?.links ?? []
+    const slug = fileData.slug ?? ("index" as FullSlug)
+    const sobre = slug === "404" ? "./wiki/sobre" : resolveRelative(slug, "wiki/sobre" as FullSlug)
+    const origem = INTEGRAL.test(slug) ? proveniencia(fileData) : null
     return (
       <footer class={`${displayClass ?? ""}`}>
         {origem && <p class="footer-provenance">{origem}</p>}
-        <div class="footer-cc">
-          <a
-            rel="license"
-            href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br"
-            target="_blank"
-          >
+        <div>
+          <h2>Sobre a IsAbel</h2>
+          <p>Um projeto pessoal de estudo da Doutrina Espírita, aberto a quem quiser consultar.</p>
+          <p>
+            <a href={sobre}>Quem faz, como é escrito e quais traduções usamos</a>
+          </p>
+        </div>
+        <div>
+          <h2>Encontrou um erro?</h2>
+          <p>Citação errada, trecho confuso ou link quebrado: escreva para nós.</p>
+          <p>
+            <a href={`mailto:${opts.email}`}>{opts.email}</a>
+          </p>
+          <p>
+            <a href={`${opts.repositorio}/issues/new/choose`}>Sugerir correção no GitHub</a>
+          </p>
+        </div>
+        <div>
+          <h2>Uso do conteúdo</h2>
+          <p>Pode copiar e adaptar, sem fins comerciais, citando a IsAbel e mantendo a mesma licença.</p>
+          <a class="selo-cc" rel="license" href={CC} target="_blank">
             <img
-              alt="Licença Creative Commons"
+              alt=""
               src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png"
               width="88"
               height="31"
             />
+            <span>Licença CC BY-NC-SA 4.0</span>
           </a>
-          <span>
-            Conteúdo licenciado sob{" "}
-            <a
-              rel="license"
-              href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br"
-              target="_blank"
-            >
-              CC BY-NC-SA 4.0
-            </a>
-          </span>
         </div>
-        <p>
-          Feito com{" "}
-          <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}
-        </p>
-        <ul>
-          {Object.entries(links).map(([text, link]) => (
-            <li>
-              <a href={link}>{text}</a>
-            </li>
-          ))}
-        </ul>
       </footer>
     )
   }
 
   Footer.css = style + glossaryStyle + typographyStyle
   return Footer
-}) satisfies QuartzComponentConstructor
+}) satisfies QuartzComponentConstructor<Options>

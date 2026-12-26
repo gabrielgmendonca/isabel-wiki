@@ -69,6 +69,15 @@ OBRAS: list[tuple[str, str, str, str]] = [
     ("genese", "Genese", "A Gênese", "item"),
 ]
 
+# Quem traduziu o texto publicado; aparece na abertura de cada capítulo.
+TRADUCAO = {
+    "LE": "Guillon Ribeiro (FEB)",
+    "LM": "Guillon Ribeiro (FEB)",
+    "ESE": "Guillon Ribeiro (FEB)",
+    "C&I": "Maria Leonor Loureiro (IPEAK)",
+    "Genese": "Guillon Ribeiro (FEB)",
+}
+
 # Linha de capítulo no .index.md, com título e range de linhas:
 #   "- **Capítulo I — De Deus** (linhas 178–226) — 1. Que é Deus?..."
 _IDX_CHAP_RE = re.compile(
@@ -248,6 +257,7 @@ def _frontmatter(sigla: str, obra_nome: str, chap: Chapter) -> str:
         "tipo: capitulo-pentateuco",
         f"obra: {obra_nome}",
         f"sigla: {sigla}",
+        f"traducao: {TRADUCAO[sigla]}",
     ]
     if chap.has_part:
         lines.append(f"parte: {chap.part}")
@@ -299,7 +309,7 @@ def _obra_index(sigla: str, obra_nome: str, obra_slug: str, chapters: list[Chapt
         "",
         f"Texto integral. Para saber do que a obra trata e como se organiza, veja a "
         f"[[wiki/obras/{obra_slug}|apresentação]]. Nas referências desta wiki, a sigla é "
-        f"**{'Gênese' if sigla == 'Genese' else sigla}**.",
+        f"**{'Gênese' if sigla == 'Genese' else sigla}**. Tradução de {TRADUCAO[sigla]}.",
         "",
         "## Capítulos",
         "",
