@@ -46,7 +46,7 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 - [~] **Acessibilidade para leitores de tela** — landmarks, `role="note"` nos avisos, `aria-live` no tamanho de letra, `title` nos vídeos e check `alt_text` entregues. Falta validar com VoiceOver e NVDA. **Motivo:** o teste é ouvir a página; código não o substitui.
 - [~] **Tags `tema/*`** — os 12 valores foram auditados em 2026-12-25 e ficam: nenhum par coincide em mais de 45% das páginas, e `obsessao` é tag livre, dentro de `tema/mediunidade` só em parte. As 5 páginas acima do teto de 3 foram corrigidas, e 2 marcações sem apoio no texto, retiradas. Falta reler as demais marcações fracas. **Motivo:** contar palavras não decide (parábola fala de Jesus sem nomeá-lo); fazer ao tocar cada página.
 
-- [ ] **Novo desenho: antes de publicar** — ativar o e-mail `contato@isabel.wiki.br` (o domínio não recebe mensagens hoje) e confirmar com o IPEAK se a tradução de *O Céu e o Inferno* pode ser publicada na íntegra. **Motivo:** os dois dependem de terceiros.
+- [ ] **E-mail `contato@isabel.wiki.br`** — ativar o recebimento: o endereço aparece no rodapé e na página Sobre, mas em 2026-12-26 o domínio não aceitava mensagens. **Motivo:** depende da configuração do domínio, que só o Gabriel acessa.
 - [ ] **Novo desenho: ver leitores usando** — pedir a duas ou três pessoas idosas que achem uma resposta e aumentem a letra, sem ajuda. **Motivo:** foi conferido só em navegador de computador e em simulação de celular.
 
 ---
@@ -124,7 +124,9 @@ Sem item ativo. Em espera, até aparecer uma necessidade concreta: **Pagefind** 
 
 Política de citação, aviso ao leitor, `direitos:` e exclusão de `raw/` do build estão entregues (ver [Concluído](#concluído)).
 
-Sem item aberto. A marca `revisao_humana: AAAA-MM-DD` já aparece no rodapé, mas nenhuma página a tem ainda: só o Gabriel pode preenchê-la, ao revisar.
+- [ ] **Tradução de *O Céu e o Inferno*** — o site publica na íntegra a tradução de Maria Leonor Loureiro (IPEAK), e não há autorização registrada. Consultar o IPEAK; com a resposta, registrar a permissão aqui e na página Sobre ou, se negada, trocar por tradução livre de direitos (conferindo as âncoras com `publish_pentateuco.py --check` e as aspas da wiki). **Motivo:** depende de resposta do IPEAK.
+
+A marca `revisao_humana: AAAA-MM-DD` já aparece no rodapé, mas nenhuma página a tem ainda: só o Gabriel pode preenchê-la, ao revisar.
 
 ---
 
