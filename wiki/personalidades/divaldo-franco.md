@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: []
 tags: [orador, medium, complementar, autor/divaldo-franco, grau/intermediario, tema/historia-doutrina, lei/justica-amor-caridade, lei/reproducao, lei/sociedade]
-atualizado_em: 2026-05-07
+atualizado_em: 2026-12-26
 status: ativo
 ---
 
@@ -50,6 +50,65 @@ Em ordem cronológica:
 - [[wiki/obras/conquista-da-saude-psicologica]] — Palestra sobre depressão, obsessão e saúde psicológica à luz do Espiritismo (~2009)
 - [[wiki/obras/quando-o-invisivel-se-torna-inevitavel]] — Palestra testemunhal: obsessão, psicografia com Victor Hugo, atendimento fraterno na Mansão do Caminho (~2023)
 
+### Palestras na Federação Espírita do Paraná
+
+Cinquenta e quatro palestras do acervo do CanalFEP, em ordem alfabética, com o ano da realização ou, na falta dele, o da publicação:
+
+- [[wiki/obras/a-conquista-da-paz-divaldo-franco|A Conquista da Paz]] (2020)
+- [[wiki/obras/a-evolucao-do-pensamento-e-a-reencarnacao-divaldo-franco|A Evolução do Pensamento e a Reencarnação]] (2006)
+- [[wiki/obras/a-felicidade-segundo-o-espiritismo-divaldo-franco|A Felicidade segundo o Espiritismo]] (2007)
+- [[wiki/obras/a-justica-do-amor-de-deus-divaldo-franco|A Justiça do Amor de Deus]] (2005)
+- [[wiki/obras/a-psicologia-da-gratidao-divaldo-franco|A Psicologia da Gratidão]] (2012)
+- [[wiki/obras/a-psicologia-do-perdao-divaldo-franco|A Psicologia do Perdão]] (2014)
+- [[wiki/obras/a-reencarnacao-atraves-dos-tempos-divaldo-franco|A Reencarnação através dos Tempos]] (2006)
+- [[wiki/obras/a-vida-revela-o-amor-de-deus-divaldo-franco|A Vida Revela o Amor de Deus]] (1999)
+- [[wiki/obras/amar-a-deus-e-ao-proximo-na-vida-social-divaldo-franco|O Amar a Deus e ao Próximo na Vida Social]] (publicada em 2020)
+- [[wiki/obras/autoencontro-divaldo-franco|Autoencontro]] (1995)
+- [[wiki/obras/caridade-luz-da-vida-divaldo-franco|Caridade, Luz da Vida]] (2018)
+- [[wiki/obras/ciencia-e-espiritismo-divaldo-franco|Ciência e Espiritismo]] (2015)
+- [[wiki/obras/codigo-penal-da-vida-futura-divaldo-franco|Código Penal da Vida Futura]] (2005)
+- [[wiki/obras/constelacao-familiar-divaldo-franco|Constelação Familiar]] (2009)
+- [[wiki/obras/construindo-o-mundo-do-amanha-divaldo-franco|Construindo o Mundo do Amanhã]] (2018)
+- [[wiki/obras/convivendo-com-a-morte-divaldo-franco|Convivendo com a Morte]] (2022)
+- [[wiki/obras/cristo-de-retorno-aos-nossos-coracoes-divaldo-franco|Cristo de Retorno aos Nossos Corações]] (2024)
+- [[wiki/obras/depressao-e-mediunidade-divaldo-franco|Depressão e Mediunidade]] (2021)
+- [[wiki/obras/desafios-existenciais-divaldo-franco|Desafios Existenciais]] (2017)
+- [[wiki/obras/encontro-com-deus-divaldo-franco|Encontro com Deus]] (2010)
+- [[wiki/obras/esperancas-e-consolacoes-divaldo-franco|Esperanças e Consolações]] (2022)
+- [[wiki/obras/esquizofrenia-e-mediunidade-divaldo-franco|Esquizofrenia e Mediunidade]] (2021)
+- [[wiki/obras/estudos-da-paranormalidade-humana-divaldo-franco|Estudos da Paranormalidade Humana]] (2009)
+- [[wiki/obras/existencia-de-deus-divaldo-franco|Existência de Deus]] (2008)
+- [[wiki/obras/hosana-ao-sesquicentenario-de-o-livro-dos-espiritos-divaldo-franco|O Livro dos Espíritos: Hosana ao Sesquicentenário]] (2007)
+- [[wiki/obras/ilusoes-e-realidade-divaldo-franco|Ilusões e Realidade]] (2009)
+- [[wiki/obras/imortalidade-e-vida-divaldo-franco|Imortalidade e Vida]] (2019)
+- [[wiki/obras/jesus-e-a-cancao-de-natal-divaldo-franco|Jesus e a Canção de Natal]] (2008)
+- [[wiki/obras/jesus-e-a-saude-integral-divaldo-franco|Jesus e a Saúde Integral]] (2010)
+- [[wiki/obras/jesus-e-as-problematicas-humanas-divaldo-franco|Jesus e as Problemáticas Humanas]] (2005)
+- [[wiki/obras/luz-nas-trevas-divaldo-franco|Luz nas Trevas]] (2019)
+- [[wiki/obras/medicina-integral-divaldo-franco|Medicina Integral]] (2009)
+- [[wiki/obras/mediunidade-com-jesus-divaldo-franco|Mediunidade com Jesus]] (2011)
+- [[wiki/obras/nascer-morrer-renascer-ainda-divaldo-franco|Nascer, Morrer, Renascer Ainda e Progredir sem Cessar]] (2019)
+- [[wiki/obras/novos-rumos-divaldo-franco|Novos Rumos]] (2023)
+- [[wiki/obras/nunca-desista-do-amor-divaldo-franco|Nunca Desista do Amor]] (2018)
+- [[wiki/obras/o-amanhecer-de-uma-nova-era-divaldo-franco|O Amanhecer de uma Nova Era]] (2013)
+- [[wiki/obras/o-ceu-e-o-inferno-divaldo-franco|O Céu e o Inferno]] (2015)
+- [[wiki/obras/o-espiritismo-hoje-divaldo-franco|O Espiritismo Hoje]] (1992)
+- [[wiki/obras/o-evangelho-segundo-o-espiritismo-divaldo-franco|O Evangelho segundo o Espiritismo]] (2014)
+- [[wiki/obras/o-heroi-cristao-divaldo-franco|O Herói Cristão]] (2018)
+- [[wiki/obras/o-homem-perante-a-sua-consciencia-divaldo-franco|O Homem perante a sua Consciência]] (2010)
+- [[wiki/obras/o-messias-e-a-era-nova-divaldo-franco|O Messias e a Era Nova]] (2012)
+- [[wiki/obras/o-papel-de-jesus-ante-a-humanidade-divaldo-franco|O Papel de Jesus ante a Humanidade]] (2004)
+- [[wiki/obras/os-gigantes-da-alma-divaldo-franco|Os Gigantes da Alma]] (2016)
+- [[wiki/obras/sexo-e-consciencia-divaldo-franco|Sexo e Consciência]] (2015)
+- [[wiki/obras/sinais-dos-tempos-divaldo-franco|Sinais dos Tempos]] (2018)
+- [[wiki/obras/transicao-planetaria-divaldo-franco|Transição Planetária]] (2012)
+- [[wiki/obras/transtornos-mediunicos-divaldo-franco|Transtornos Mediúnicos]] (2011)
+- [[wiki/obras/transtornos-psiquiatricos-e-obsessivos-divaldo-franco|Transtornos Psiquiátricos e Obsessivos]] (2008)
+- [[wiki/obras/valorizacao-da-vida-divaldo-franco|Valorização da Vida]] (1986)
+- [[wiki/obras/vencendo-o-vazio-existencial-divaldo-franco|Vencendo o Vazio Existencial]] (2016)
+- [[wiki/obras/vida-desafios-e-solucoes-divaldo-franco|Vida: Desafios e Soluções]] (2009)
+- [[wiki/obras/violencia-e-paz-nos-tempos-novos-divaldo-franco|Violência e Paz nos Tempos Novos]] (2002)
+
 ### Palestras curtas registradas
 
 - *Destino e Reencarnação: o caso Santos Dumont sob a ótica espírita* (~2025, ~5 min) — caso narrativo do inventor brasileiro como exemplo do princípio de que somos autores do destino pelas escolhas (suicídio + reencarnação tetraplégica + missão continuada). Página: [[wiki/personalidades/santos-dumont]]. Transcrição: [[raw/palestras/mansao-do-caminho/destino-e-reencarnacao-o-caso-santos-dumont-sob-a-otica-espirita]].
@@ -89,3 +148,4 @@ Em ordem cronológica:
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/psicologia-da-gratidao|Psicologia da Gratidão]]*. 3. ed. Salvador: LEAL, 2014. 240 p. Série Psicológica – Especial vol. 16. ISBN 978-85-8266-060-7. 1ª ed.: 2011 (assinatura 1°/jan/2011). Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/psicologia-da-gratidao-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis/psicologia-da-gratidao-psicografia-divaldo-pereira-franco-espirito-joanna-de-angelis]].
 - Franco, Divaldo Pereira. *A conquista da saúde psicológica*. Palestra oral, Curitiba-PR, ~2009.
 - Franco, Divaldo Pereira. *Quando o Invisível se Torna Inevitável*. Palestra oral, web TV Mansão do Caminho, ~2023. Disponível em: <https://youtu.be/wD9HRrhGrac?si=u5tCpycblb4bJqSw>.
+- Franco, Divaldo Pereira. Palestras na Federação Espírita do Paraná, 1986–2024 (CanalFEP). As referências completas estão na página de cada palestra.

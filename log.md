@@ -2193,3 +2193,12 @@ A cópia em `raw/` perdeu a maior parte dos números de questão; a conferência
 - o texto de `raw/` não é uma seleção de 72 questões: traz as respostas, sem quase todas as perguntas.
 
 Lidos também os avisos de divergência das páginas de obras: a "eterna perdição" é só de 2 Ts 1:9 (1 Ts 4 não a menciona) e a citação de At 2:17 em [[wiki/obras/primeira-epistola-a-timoteo]] voltou ao texto literal. Ficou por fazer a comparação, linha a linha com as fontes, das páginas de `wiki/divergencias/` ainda não relidas.
+
+## [2026-12-26] ingest | 54 palestras de Divaldo Franco (CanalFEP)
+
+Ingeridas 54 palestras de [[wiki/personalidades/divaldo-franco]] publicadas pela Federação Espírita do Paraná, de 1986 a 2024, cada uma com transcrição e resumo em `raw/palestras/canalfep/` e página própria em `wiki/obras/`, com o sufixo `-divaldo-franco`. A lista está em [[wiki/sinteses/catalogo]] e na página do orador.
+
+- **Método:** transcrição automática do áudio, notas geradas por modelo a partir da transcrição e revisão das notas, sem leitura integral das transcrições. As falas entre aspas foram conferidas por script contra a transcrição, e as citações de Kardec contra o Pentateuco.
+- **Limites:** nomes próprios podem ter erro de transcrição. As correções históricas e científicas de "Pontos a conferir" não trazem fonte externa e precisam de conferência. Todas as páginas estão em `rascunho`.
+- **Ressalvas doutrinárias:** Kardec como reencarnação de João Huss, transferência de franceses para o Brasil, função mediúnica da pineal e a versão corrente do concílio de 553 aparecem como tradição mediúnica ou afirmação do orador, não como ensino da Codificação.
+- **Descartadas:** três gravações repetidas.
