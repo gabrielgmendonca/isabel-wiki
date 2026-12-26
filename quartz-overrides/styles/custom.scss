@@ -865,13 +865,13 @@ body[data-slug="index"] article h2 {
     grid-template-columns: 1.1fr 1fr;
     gap: 4rem;
   }
-  h1 {
+  > div > h1 {
     margin: 0;
     color: #f5f7ef;
     font-size: clamp(2rem, 1.4rem + 2.6vw, 3.1rem);
     hyphens: none;
   }
-  p {
+  > div > p {
     margin: 0.8rem 0 0;
     color: #d7e1d3;
     font-size: 1.1rem;
@@ -909,12 +909,13 @@ body[data-slug="index"] article h2 {
 .center article :is(.pilha, .guia) > ul {
   padding-left: 0;
 }
+// `>`: a prévia do link nasce dentro do <a>; sem ele, vestiria as listas e os links dela
 .pilha > ul {
   margin: 0;
   padding: 0 0 14px;
   border-bottom: 3px solid #0f2217;
   list-style: none;
-  li {
+  > li {
     position: relative;
     display: flex;
     align-items: center;
@@ -933,10 +934,11 @@ body[data-slug="index"] article h2 {
     transition: transform 0.18s;
     &:hover,
     &:focus-within {
+      z-index: 1; // o transform prende a prévia nesta camada; sem isto, a lombada seguinte a cobre
       transform: translateX(-10px);
     }
   }
-  li a {
+  > li > a {
     color: var(--t) !important;
     font: 600 1.22rem/1.1 var(--headerFont);
     text-decoration: none;
@@ -952,7 +954,7 @@ body[data-slug="index"] article h2 {
   @each $n, $c, $t, $e, $d in (1, #7d2f48, #fff, 0%, 9%), (2, #2f6675, #fff, 5%, 2%), (3, #e4dcc3, #2b2a20, 1%, 4%),
     (4, #5a4470, #fff, 6%, 0%), (5, #8a5a1f, #fff, 0%, 3%)
   {
-    li:nth-child(#{$n}) {
+    > li:nth-child(#{$n}) {
       --c: #{$c};
       --t: #{$t};
       --e: #{$e};
@@ -1025,7 +1027,7 @@ body[data-slug="index"] article h2 {
     columns: 2;
     column-gap: 3.5rem;
   }
-  li {
+  > li {
     position: relative;
     margin: 0;
     padding: 0.9rem 1.8rem 0.9rem 0.2rem;
@@ -1045,7 +1047,7 @@ body[data-slug="index"] article h2 {
       font-size: 1.4rem;
     }
   }
-  li a:first-child {
+  > li > a:first-child {
     display: block;
     font: 600 1.3rem/1.2 var(--headerFont);
     &::after {
