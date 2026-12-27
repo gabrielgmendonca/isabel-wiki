@@ -1,5 +1,6 @@
 // Motor da busca, sem DOM: usado por search.inline.ts no navegador e por
-// scripts/testar_busca.mjs no deploy. Os sinônimos vêm de data/sinonimos-busca.json.
+// scripts/testar_busca.mjs no deploy. `buscas` são as palavras do leitor para
+// cada página (campo `buscas:` do frontmatter, reunido por scripts/gerar_buscas.py).
 import MiniSearch from "minisearch"
 
 export interface Pagina {
@@ -7,7 +8,7 @@ export interface Pagina {
   content: string
   tags: string[]
 }
-export type Sinonimos = { quando: string[]; tambem: string }[]
+export type Buscas = Record<string, string[]>
 
 export const semAcento = (s: string) =>
   s
@@ -53,21 +54,21 @@ const PESO_SECAO: Record<string, number> = {
   pentateuco: 1.2,
   biblia: 0.8,
 }
-const PESO_SINONIMO = 0.8
 // A consulta inteira no título, palavras vazias incluídas: "nosso lar", "o que é Deus"
 const PESO_TITULO_IGUAL = 4
 const PESO_TITULO_CONTEM = 1.5
 
-export function criarBusca(paginas: Record<string, Pagina>, sinonimos: Sinonimos) {
+export function criarBusca(paginas: Record<string, Pagina>, buscas: Buscas = {}) {
   const slugs = Object.keys(paginas)
   const indice = new MiniSearch({
-    fields: ["title", "tags", "content"],
+    fields: ["title", "buscas", "tags", "content"],
     tokenize: palavras,
     processTerm: termo,
   })
   const docs = slugs.map((s, id) => ({
     id,
     title: paginas[s].title ?? "",
+    buscas: (buscas[s] ?? []).join(" "),
     tags: (paginas[s].tags ?? []).join(" "),
     content: paginas[s].content ?? "",
   }))
@@ -75,9 +76,6 @@ export function criarBusca(paginas: Record<string, Pagina>, sinonimos: Sinonimos
   const pronta = indice.addAllAsync(docs, { chunkSize: 25 })
 
   const titulos = slugs.map((s) => ` ${palavras(paginas[s].title ?? "").join(" ")} `)
-  const regras = sinonimos.flatMap(({ quando, tambem }) =>
-    quando.map((q) => ({ chave: ` ${termos(q).join(" ")} `, tambem })),
-  )
 
   function pontuar(consulta: string, filtro?: (slug: string) => boolean): Map<number, number> {
     const ts = [...new Set(termos(consulta))]
@@ -87,7 +85,7 @@ export function criarBusca(paginas: Record<string, Pagina>, sinonimos: Sinonimos
       ts.map((t) => [t, indice.search(t, { prefix: t.length > 3, fuzzy: false }).length > 0]),
     )
     const achados = indice.search(ts.join(" "), {
-      boost: { title: 6, tags: 2 },
+      boost: { title: 6, buscas: 4, tags: 2 },
       prefix: (t, i, todos) => t.length > 3 || (i === todos.length - 1 && t.length > 1),
       // tolerância só para a palavra que não existe no site: senão "medo" traria "modo"
       fuzzy: (t) => (t.length > 4 && !existe.get(t) ? 0.2 : false),
@@ -105,12 +103,6 @@ export function criarBusca(paginas: Record<string, Pagina>, sinonimos: Sinonimos
   function buscar(consulta: string, limite: number, tag?: string): string[] {
     const filtro = tag ? (s: string) => (paginas[s].tags ?? []).includes(tag) : undefined
     const total = pontuar(consulta, filtro)
-    const frase = ` ${termos(consulta).join(" ")} `
-    for (const extra of new Set(regras.filter((r) => frase.includes(r.chave)).map((r) => r.tambem))) {
-      for (const [id, p] of pontuar(extra, filtro)) {
-        total.set(id, (total.get(id) ?? 0) + PESO_SINONIMO * p)
-      }
-    }
     const literal = ` ${palavras(consulta).join(" ")} `
     for (const [id, p] of total) {
       if (titulos[id] === literal) total.set(id, p * PESO_TITULO_IGUAL)

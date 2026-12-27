@@ -4,6 +4,7 @@ fontes: [C&I, NT]
 tags: [arrependimento, expiacao, reparacao, triade, justica-divina, penas-futuras, obra/ci, autor/kardec, grau/introdutorio, lei/justica-amor-caridade, tema/sofrimento, tema/livre-arbitrio]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [o que é expiar um erro, pagar pelos erros da vida espiritismo, não basta pedir perdão para ser perdoado, consertar o mal que fiz espiritismo, arrependimento não é suficiente para apagar erro, diferença entre pedir perdão e reparar dano, como apagar as consequências dos meus erros]
 ---
 
 # Qual a diferença entre arrependimento, expiação e reparação?

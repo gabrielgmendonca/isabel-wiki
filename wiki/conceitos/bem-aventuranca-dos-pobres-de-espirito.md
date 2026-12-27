@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, humildade, jesus, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-20
 status: ativo
+buscas: [bem-aventurados os pobres de espírito, pobre de espírito quer dizer burro, quem se eleva será rebaixado, orgulho intelectual o que é, humildade segundo kardec, mistérios ocultos aos doutos, o que significa pobre de espírito, orgulho como fonte dos vícios]
 ---
 
 # Bem-aventurança dos pobres de espírito

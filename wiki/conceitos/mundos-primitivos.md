@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [mundos, primeiras-encarnacoes, obra/ese, obra/le, autor/kardec, grau/intermediario, tema/vida-futura, tema/espiritos]
 atualizado_em: 2026-05-05
 status: ativo
+buscas: [mundos primitivos o que sao, primeira encarnacao da alma onde acontece, espiritos recem criados onde comecam, planetas atrasados espiritismo, mundo de criancas espirituais, resquicios primitivos no homem da terra]
 ---
 
 # Mundos primitivos

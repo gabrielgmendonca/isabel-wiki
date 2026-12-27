@@ -4,6 +4,7 @@ fontes: [LE, NT]
 tags: [sete-espiritos, espiritos-puros, hierarquia-espiritual, apocalipse, escala-espirita, alegoria, autor/joao, autor/kardec, grau/intermediario, tema/espiritos, obra/le, lei/adoracao]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [sete espíritos de deus, sete espíritos apocalipse, quem são os sete espíritos, sete espíritos e espírito santo, significado dos sete espíritos, 24 anciãos do apocalipse, sete espíritos na bíblia, espírito santo é um dos sete]
 ---
 
 # Sete Espíritos de Deus

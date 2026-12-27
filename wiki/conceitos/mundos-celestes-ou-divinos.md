@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [mundos, espiritos-puros, perfeicao, obra/ese, obra/le, autor/kardec, grau/intermediario, tema/vida-futura, tema/espiritos]
 atualizado_em: 2026-05-05
 status: ativo
+buscas: [mundo mais evoluído espiritismo, mundos celestes e divinos, onde moram espíritos puros, escala dos mundos habitados, céu espiritismo não é céu teológico, mundo sem sofrimento espírita]
 ---
 
 # Mundos celestes ou divinos

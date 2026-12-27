@@ -4,6 +4,7 @@ fontes: [ESE, LE, NT]
 tags: [fe, moral, virtude, razao, religiao, hebreus, tiago, fe-e-obras, obra/ese, obra/le, autor/kardec, autor/tiago, grau/intermediario, tema/moral]
 atualizado_em: 2026-04-27
 status: ativo
+buscas: [o que é fé segundo kardec, fé e obras tiago 2, fé natural e religiosa, fé cega é perigosa espiritismo, o que é ter fé, fé move o progresso]
 ---
 
 # Fé

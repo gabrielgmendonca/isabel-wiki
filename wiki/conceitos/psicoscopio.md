@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier]
 tags: [psicoscopio, mediunidade, perispirito, andre-luiz, instrumento-fluidico, autor/andre-luiz, autor/chico-xavier, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [o que é psicoscópio, aparelho espiritual para ver a alma, aparelho do plano espiritual andré luiz, microfotografia do perispírito, nos domínios da mediunidade aparelho, auscultação da alma aparelho]
 ---
 
 # Psicoscópio

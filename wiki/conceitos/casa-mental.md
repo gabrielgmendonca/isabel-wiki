@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LE]
 tags: [casa-mental, cerebro, mente, subconsciente, consciente, superconsciente, andre-luiz, no-mundo-maior, perispirito, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/encarnacao, tema/sofrimento, obra/le]
 atualizado_em: 2026-05-01
 status: rascunho
+buscas: [cérebro em três andares espiritismo, subconsciente consciente superconsciente, loucura é descer do terceiro andar, modelo da mente calderaro, saúde mental na visão espírita, casa mental andré luiz]
 ---
 
 # Casa mental

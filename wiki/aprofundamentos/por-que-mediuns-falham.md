@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LE, LM, ESE]
 tags: [mediunidade, fracasso-mediunico, responsabilidade-mediunica, missao, andre-luiz, os-mensageiros, obra/le, obra/lm, obra/ese, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/avancado, lei/reproducao, lei/trabalho, tema/mediunidade]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [por que médiuns erram, médium interesseiro espiritismo, mediunidade pode fracassar, médium que cobra dinheiro, médium que se desvia moralmente, os mensageiros telésforo, parábola da enxada mediunidade, como não falhar como médium]
 ---
 
 # Por que os médiuns falham — análise dos casos paradigmáticos de *Os Mensageiros*

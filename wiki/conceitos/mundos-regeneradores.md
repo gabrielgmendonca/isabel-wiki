@@ -4,6 +4,7 @@ fontes: [ESE, Gênese]
 tags: [mundos, regeneracao, transicao, obra/ese, obra/genese, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-12-25
 status: rascunho
+buscas: [mundo de transicao entre sofrimento e felicidade, planeta regenerador o que e, onde a alma penitente se depura, mundos regeneradores espiritismo, a terra esta indo para regeneracao, alma descansa e se purifica em planeta]
 ---
 
 # Mundos regeneradores

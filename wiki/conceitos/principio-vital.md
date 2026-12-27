@@ -4,6 +4,7 @@ fontes: [LE, Gênese]
 tags: [principio-vital, fluido-vital, materia, vida, morte, fluido-cosmico, obra/le, obra/genese, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-12-25
 status: rascunho
+buscas: [o que é princípio vital, força vital do corpo, plantas têm vida mas não pensam, o que faz o corpo viver, fluido vital espírita, o que é fluido universal, diferença entre vida e inteligência, vida orgânica segundo kardec]
 ---
 
 # Princípio vital

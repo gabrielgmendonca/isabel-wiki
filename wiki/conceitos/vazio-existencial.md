@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [vazio-existencial, sentido, frankl, logoterapia, ego-self, individuacao, depressao, suicidio, joanna-de-angelis, autor/kardec, autor/joanna-de-angelis, autor/divaldo-franco, obra/le, obra/ese, grau/avancado, tema/sofrimento, tema/moral, lei/justica-amor-caridade]
 atualizado_em: 2026-05-07
 status: ativo
+buscas: [não vejo sentido na vida, a vida não tem sentido, tédio de viver, desgosto da vida, perda do sentido da vida, vontade de morrer por tédio, logoterapia de frankl, vida sem propósito o que fazer, vazio dentro de mim]
 ---
 
 # Vazio existencial

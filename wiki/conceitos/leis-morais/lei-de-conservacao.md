@@ -5,6 +5,7 @@ fontes: [LE, Chico Xavier]
 tags: [conservacao, instinto, necessario, privacoes, lei-moral, obra/le, lei/conservacao, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-10-04
 status: ativo
+buscas: [instinto de conservação é lei de deus, pode se suicidar segundo espiritismo, posso ter bens materiais sendo espírita, precisa passar privação para evoluir, o que é supérfluo kardec, mortificação do corpo serve para algo, a terra tem alimento para todos, é pecado gostar de conforto e dinheiro]
 ---
 
 # Lei de conservação

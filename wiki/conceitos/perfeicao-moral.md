@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [perfeicao-moral, virtudes, vicios, paixoes, egoismo, auto-conhecimento, obra/le, obra/ese, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-12-25
 status: rascunho
+buscas: [o que é ser homem de bem, como vencer o egoísmo, virtude mais importante segundo kardec, como ser uma pessoa melhor espiritualmente, caridade desinteressada o que é, vencer as más inclinações, discernimento no bem caridade]
 ---
 
 # Perfeição moral

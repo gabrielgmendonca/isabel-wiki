@@ -4,6 +4,7 @@ fontes: [RE, OPE, Gênese]
 tags: [fotografia-do-pensamento, fluidos, pensamento, perispirito, autor/kardec, obra/re, obra/ope, obra/genese, grau/avancado, tema/mediunidade]
 atualizado_em: 2026-05-03
 status: rascunho
+buscas: [foto do pensamento existe, pensamento vira imagem espirito, foto de pensamento espirita, pensamento deixa marca no espaco, ver pensamento de outra pessoa, pensamento aparece como foto kardec]
 ---
 
 # Fotografia do pensamento

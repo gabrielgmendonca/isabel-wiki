@@ -4,6 +4,7 @@ fontes: [LM, Chico Xavier]
 tags: [psicografia, mediuns-escreventes, comunicacao, mediunidade, obra/lm, autor/kardec, autor/divaldo-franco, autor/chico-xavier, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-10-04
 status: rascunho
+buscas: [o que é psicografia, escrita mediúnica chico xavier, médium que escreve mensagens dos mortos, cesta pitorra médium, cartas de espíritos como funciona, chico xavier psicografia casos, victor hugo psicografado, psicógrafo significado]
 ---
 
 # Psicografia

@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [amor, caridade, autorrealizacao, joanna-de-angelis, divaldo, autor/joanna-de-angelis, autor/divaldo-franco, autor/kardec, obra/le, obra/ese, grau/intermediario, lei/justica-amor-caridade, tema/moral, tema/jesus, tema/prece-caridade, lei/igualdade, lei/liberdade]
 atualizado_em: 2026-05-06
 status: ativo
+buscas: [amor como remédio espiritismo, amor cura doença segundo joanna, amar os inimigos é terapia, amorterapia o que é, amor e saúde psicossomatica, medico interno e amor, subpersonalidades e superpersonalidades]
 ---
 
 # Amorterapia

@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, rico-insensato, avareza, desapego, riqueza, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [homem que planejou celeiros maiores, deus tomou a alma do rico naquela noite, rico que morreu de repente parábola, avareza parábola herança irmão, não ajuntar tesouros na terra, dividir herança com irmão parábola]
 ---
 
 # Parábola do rico insensato

@@ -5,6 +5,7 @@ fontes: [LE, ESE, Chico Xavier]
 tags: [reproducao, casamento, populacao, celibato, poligamia, lei-moral, andre-luiz, sexo-e-destino, obra/le, obra/ese, lei/reproducao, autor/kardec, autor/andre-luiz, grau/intermediario, tema/sociedade]
 atualizado_em: 2026-10-04
 status: ativo
+buscas: [por que existem tantas pessoas no mundo, casamento é para sempre espiritismo, celibato voluntário é certo, poligamia segundo kardec, controle de natalidade espiritismo, sexo e destino andré luiz, as raças e a reencarnação, aborto segundo a doutrina espírita]
 ---
 
 # Lei de reprodução

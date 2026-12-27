@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [erraticidade, espirito-errante, vida-espirita, reencarnacao, intervalo-entre-vidas, obra/le, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [o que acontece entre uma vida e outra, espírito fica esperando reencarnar, onde a alma fica depois da morte, como é a vida no plano espiritual, espírito escolhe as provas da vida, o que faz o espírito depois de morrer]
 ---
 
 # Erraticidade

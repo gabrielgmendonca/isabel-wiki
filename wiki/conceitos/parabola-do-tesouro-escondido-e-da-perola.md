@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, tesouro, perola, reino, desapego, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [tesouro escondido no campo significado, pérola de grande valor parábola, vender tudo para comprar o reino, homem que achou tesouro no campo, o que vale mais que tudo na vida, negociante que procura pérolas]
 ---
 
 # Parábola do tesouro escondido e da pérola

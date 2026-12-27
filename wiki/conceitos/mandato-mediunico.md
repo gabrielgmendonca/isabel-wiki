@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LM]
 tags: [mandato-mediunico, mediunidade, missao, andre-luiz, autor/andre-luiz, autor/chico-xavier, autor/kardec, obra/lm, grau/avancado, tema/mediunidade, tema/livre-arbitrio]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [médium com mentor fixo, mediunidade com proteção espiritual, tarefa mediúnica definida antes de nascer, médium guiado por um orientador espiritual, caso ambrosina nos domínios da mediunidade, médium com responsabilidade maior, quem recebe guia espiritual fixo]
 ---
 
 # Mandato mediúnico

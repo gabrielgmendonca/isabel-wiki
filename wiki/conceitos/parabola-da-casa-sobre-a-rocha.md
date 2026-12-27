@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, casa-rocha, fe, obras, pratica, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [construir a vida sobre a rocha, casa que não cai na tempestade, ouvir e não praticar o evangelho, fé sem atitude não adianta, casa na areia cai com chuva, quem ouve o evangelho e faz]
 ---
 
 # Parábola da casa sobre a rocha

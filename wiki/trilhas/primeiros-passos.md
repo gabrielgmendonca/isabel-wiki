@@ -4,6 +4,7 @@ fontes: [LE, ESE, OQE]
 tags: [trilha, introducao, iniciante, obra/le, obra/ese, obra/oqe, autor/kardec, lei/justica-amor-caridade]
 atualizado_em: 2026-12-24
 status: ativo
+buscas: [o que é espiritismo de forma simples, o que é a doutrina espírita, primeira vez que estudo espiritismo, o que é perispírito e alma, reencarnação explicada para iniciantes, o que kardec ensinou sobre deus, resumo básico do espiritismo para começar]
 ---
 
 # Primeiros passos no Espiritismo

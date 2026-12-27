@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, inferno, penas, fogo-eterno, sata, demonios, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [existe inferno de verdade, fogo eterno é real, inferno e castigo de deus, de onde veio a ideia do inferno, lago de fogo apocalipse explicacao, satanas origem pagã]
 ---
 
 # Inferno

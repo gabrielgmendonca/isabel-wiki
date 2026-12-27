@@ -4,6 +4,7 @@ fontes: [LM, RE]
 tags: [bicorporeidade, perispirito, emancipacao-da-alma, manifestacao-fisica, aparicao, obra/lm, obra/re, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [espírito de pessoa viva aparecer em outro lugar, pessoa viva aparece em dois lugares, bicorporeidade o que é, desdobramento de pessoa viva, espírito vivo visto em outro lugar, padre visto em dois lugares ao mesmo tempo, aparição de pessoa viva revista espírita, corpo vivo em lugar distante]
 ---
 
 # Bicorporeidade

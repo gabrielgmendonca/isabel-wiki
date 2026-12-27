@@ -4,6 +4,7 @@ fontes: [LE, LM, Gênese, André Luiz/Chico Xavier]
 tags: [desdobramento, emancipacao-da-alma, sono, perispirito, mediunidade, andre-luiz, autor/kardec, autor/andre-luiz, autor/chico-xavier, tema/mediunidade, tema/encarnacao, obra/le, obra/lm, obra/genese, grau/intermediario]
 atualizado_em: 2026-05-03
 status: rascunho
+buscas: [desdobramento espiritual o que é, sair do corpo dormindo, viagem astral espiritismo, alma saindo do corpo, fio prateado desdobramento, bicorporeidade é possível, projeção astral kardec]
 ---
 
 # Desdobramento

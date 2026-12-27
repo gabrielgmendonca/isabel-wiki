@@ -4,6 +4,7 @@ fontes: [ESE, "S. Mateus", "S. Lucas"]
 tags: [sermao-do-monte, sermao-da-montanha, jesus, evangelho, moral, bem-aventurancas, reino-dos-ceus, obra/ese, autor/kardec, grau/avancado, tema/jesus, tema/moral]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [sermão do monte evangelho segundo o espiritismo, sermão da montanha kardec capítulo, onde kardec comenta o sermão do monte, capítulos do ese sermão, sermão da montanha explicado espiritismo, regra de ouro kardec, casa sobre a rocha espiritismo, sal da terra kardec]
 ---
 
 # Sermão do Monte

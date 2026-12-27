@@ -4,6 +4,7 @@ fontes: [LE, ESE, Emmanuel/Chico Xavier]
 tags: [progresso, evolucao-espiritual, perfeicao, finalidade, obra/le, obra/ese, lei/progresso, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/historia-doutrina, tema/encarnacao]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [para que serve a vida na terra, espíritos são criados iguais, evolução da alma, por que existem desigualdades entre pessoas, caminho da perfeição do espírito, finalidade da criação segundo kardec, a alma sempre evolui, espíritos simples e ignorantes]
 ---
 
 # Progresso espiritual

@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, ovelha-perdida, misericordia, arrependimento, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [ovelha que se perdeu deus busca, pastor deixa noventa e nove ovelhas, uma ovelha desgarrada alegria, deus não quer que nenhum pequeno se perca, parábola das cem ovelhas, pastor que procura a ovelha perdida]
 ---
 
 # Parábola da ovelha perdida

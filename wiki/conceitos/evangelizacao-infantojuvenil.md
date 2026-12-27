@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [educacao, criancas, familia, moral, evangelizacao, obra/le, obra/ese, autor/kardec, grau/intermediario, tema/moral, tema/sociedade]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [como educar criança no espiritismo, filhos de famílias espíritas, crianças espíritas kardec, educação espírita para crianças, como levar jovem para centro espírita, evangelização de crianças espíritas]
 ---
 
 # Evangelização infantojuvenil

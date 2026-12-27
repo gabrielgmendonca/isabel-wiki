@@ -4,6 +4,7 @@ fontes: [NT, ESE]
 tags: [parabola, jesus, marcos, reino-de-deus, progresso, obra/ese, autor/kardec, grau/intermediario, lei/progresso, tema/jesus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [semente que cresce sozinha, a terra frutifica por si mesma, semeador dorme e a semente cresce, o bem cresce sem vigilância, parábola da semente de marcos, plantação que cresce sem ajuda]
 ---
 
 # Parábola da semente que cresce por si

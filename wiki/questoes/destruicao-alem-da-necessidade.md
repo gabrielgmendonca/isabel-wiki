@@ -4,6 +4,7 @@ fontes: [LE, Gênese, NT, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, Chico
 tags: [destruição, caça, animais, crueldade, necessidade, abuso, instinto, livre-arbitrio, responsabilidade, matadouro, alimentação, vampirismo, lei/destruicao, lei/conservacao, autor/kardec, autor/emmanuel, autor/andre-luiz, autor/chico-xavier, autor/paulo, autor/cairbar-schutel, grau/introdutorio, tema/moral, obra/le, obra/genese]
 atualizado_em: 2026-10-14
 status: rascunho
+buscas: [caçar por diversão é errado espiritismo, matar animal por esporte kardec, caça esportiva pode espiritismo, é pecado matar bicho sem precisar, pesca e caça por prazer espiritismo, matar animais além do necessário, caçador espírita pode caçar]
 ---
 
 # A caça por prazer e a destruição além da necessidade

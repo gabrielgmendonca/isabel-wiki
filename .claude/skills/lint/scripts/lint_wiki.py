@@ -2113,6 +2113,20 @@ def check_frontmatter(pages: list[Path]) -> dict:
     return {"severity": "error", "count": len(items), "items": items}
 
 
+def check_buscas(pages: list[Path]) -> dict:
+    """Check extra — página de assunto sem `buscas:` (as palavras com que o leitor a procura)."""
+    items = []
+    for page in pages:
+        partes = page.parts
+        if page.name == "index.md" or "wiki" not in partes[:-2]:
+            continue
+        if partes[partes.index("wiki") + 1] not in {"conceitos", "questoes", "aprofundamentos", "sinteses", "trilhas"}:
+            continue
+        if not parse_frontmatter(page)[0].get("buscas"):
+            items.append({"path": str(page), "detail": "sem `buscas:` — uv run python scripts/gerar_buscas.py --gerar"})
+    return {"severity": "warning", "count": len(items), "items": items}
+
+
 def check_alt_text(pages: list[Path]) -> dict:
     """Check (warning) — imagem ou <iframe> sem texto alternativo. Vídeo do YouTube
     fica de fora: o build põe o título da página (`embed_youtube_clips.py`).
@@ -2568,6 +2582,7 @@ CHECK_REGISTRY = {
     "referencia_interna": check_referencia_interna,
     "skills_consistency": check_skills_consistency,
     "alt_text": check_alt_text,
+    "buscas": check_buscas,
     "raw_excluded": check_raw_excluded,
     "raw_layout": check_raw_layout,
     "direitos_obras": check_direitos_obras,
@@ -2604,6 +2619,7 @@ SINGLE_FILE_CHECKS = (
     "kardequiano",
     "referencia_interna",
     "alt_text",
+    "buscas",
 )
 
 

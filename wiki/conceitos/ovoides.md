@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier]
 tags: [ovoides, segunda-morte, perispirito, obsessao, vampirismo, andre-luiz, chico-xavier, autor/andre-luiz, autor/chico-xavier, grau/avancado, tema/mediunidade, tema/vida-futura]
 atualizado_em: 2026-05-01
 status: rascunho
+buscas: [o que e ovoide espirito, espirito sem perispirito andre luiz, esfera cinzenta espirito vampirismo, libertacao andre luiz ovoides, fazendeira ovoide caso, vampirismo psiquico espiritual o que e]
 ---
 
 # Ovóides

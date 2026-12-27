@@ -20,7 +20,7 @@ const dados = (nome) => json(new URL(`../data/${nome}`, import.meta.url))
 const { criarBusca } = await import(
   pathToFileURL(join(quartz, "quartz/components/scripts/busca.ts")).href
 )
-const busca = criarBusca(json(join(quartz, "public/static/contentIndex.json")), dados("sinonimos-busca.json"))
+const busca = criarBusca(json(join(quartz, "public/static/contentIndex.json")), json(join(quartz, "public/static/buscas.json")))
 await busca.pronta
 
 if (consultas.length > 0) {

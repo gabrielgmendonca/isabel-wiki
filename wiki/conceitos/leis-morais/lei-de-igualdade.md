@@ -5,6 +5,7 @@ fontes: [LE, NT]
 tags: [igualdade, riqueza, miseria, homem-e-mulher, escravidao, lei-moral, obra/le, lei/igualdade, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [somos todos iguais perante deus, por que existem ricos e pobres, homem e mulher são iguais espiritismo, desigualdade social vem de deus, morte iguala ricos e pobres, por que alguns nascem com mais talento, deus criou almas desiguais kardec, igualdade entre os homens explicação]
 ---
 
 # Lei de igualdade

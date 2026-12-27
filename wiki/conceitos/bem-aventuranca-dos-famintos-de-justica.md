@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, justica, fome-e-sede-de-justica, jesus, obra/ese, autor/kardec, grau/intermediario, lei/igualdade, lei/justica-amor-caridade, tema/jesus]
 atualizado_em: 2026-05-31
 status: ativo
+buscas: [bem-aventurados os que têm fome de justiça, fome e sede de justiça significado, justiça só depois da morte, bem-aventurados os famintos de justiça, a justiça na terra regenerada, quem luta por justiça já come, saciados de justiça o que quer dizer, justiça evangélica e justiça retributiva]
 ---
 
 # Bem-aventurança dos famintos de justiça

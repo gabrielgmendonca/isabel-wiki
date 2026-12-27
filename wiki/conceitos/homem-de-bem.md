@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [homem-de-bem, moral, perfeicao, virtude, obra/ese, obra/le, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [como ser uma pessoa boa segundo espiritismo, o que é ser homem de bem, pessoa de bem kardec, qualidades de um bom espirita, ser bom sem ser perfeito, como saber se sou bom]
 ---
 
 # Homem de bem

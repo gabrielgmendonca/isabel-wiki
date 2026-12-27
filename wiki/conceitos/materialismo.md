@@ -4,6 +4,7 @@ fontes: [LE, Gênese, Hammed/Francisco do Espírito Santo Neto]
 tags: [materialismo, filosofia, incredulidade, orgulho, espiritualismo, obra/le, obra/genese, hammed, dores-da-alma, autor/hammed, autor/kardec, grau/intermediario, tema/deus]
 atualizado_em: 2026-04-19
 status: ativo
+buscas: [materialismo segundo kardec, quem nega a alma, materialismo chaga da sociedade, espiritismo refuta materialismo, orgulho e materialismo, flammarion deus na natureza, dores da alma hammed]
 ---
 
 # Materialismo

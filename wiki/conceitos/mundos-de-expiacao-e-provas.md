@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [mundos, expiacao, provas, terra, obra/ese, obra/le, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [mundo de sofrimento onde a terra esta, planeta de expiacao o que e, por que a terra e um mundo de provas, mundos onde predomina o mal, a terra e lugar de expiacao, espiritos degredados vem para a terra]
 ---
 
 # Mundos de expiação e provas

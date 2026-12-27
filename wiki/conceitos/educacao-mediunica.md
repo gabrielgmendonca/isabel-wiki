@@ -4,6 +4,7 @@ fontes: [LM]
 tags: [mediunidade, educacao-mediunica, formacao-do-medium, disciplina-moral, obra/lm, autor/kardec, autor/andre-luiz, autor/chico-xavier, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [como desenvolver mediunidade, como ser médium bem preparado, estudar antes de ser médium, mediunidade sem estudo perigo, criança médium o que fazer, formação de médium espírita, médium orgulhoso perigo]
 ---
 
 # Educação mediúnica

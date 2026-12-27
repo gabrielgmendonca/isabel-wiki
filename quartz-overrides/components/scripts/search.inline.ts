@@ -1,14 +1,13 @@
 // Override de quartz/components/scripts/search.inline.ts (Quartz v4.4.0), copiado em
 // build-time. Muda: (a) o índice só é baixado quando a busca abre; (b) acento não
 // importa ("perispirito" acha "perispírito"; o original partia a palavra no acento);
-// o motor é o de busca.ts (ordem por relevância, sinônimos, erro de digitação);
+// o motor é o de busca.ts (ordem por relevância, as palavras do leitor, erro de digitação);
 // (c) "LE 150" ou "150" leva à questão; (d) cada resultado diz de que seção é;
 // (e) textos em português; (f) qualquer [data-busca] abre a busca;
 // (g) sem espaço para a prévia, o cartão mostra o trecho (antes, só abaixo de 600px).
 import { ContentDetails } from "../../plugins/emitters/contentIndex"
 import { registerEscapeHandler, removeAllChildren } from "./util"
 import { criarBusca, palavrasParaDestacar, semAcento } from "./busca"
-import sinonimos from "./sinonimos-busca.json"
 import { FullSlug, normalizeRelativeURLs, resolveRelative } from "../../util/path"
 
 interface Item {
@@ -43,7 +42,11 @@ const garantirIndice = () => {
   pedirIndice()
   return (pronto ??= fetchData.then(async (d) => {
     data = d
-    const nova = criarBusca(d, sinonimos)
+    // sem este arquivo a busca ainda funciona, só com o texto das páginas
+    const buscas = await fetch("/static/buscas.json")
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => ({}))
+    const nova = criarBusca(d, buscas)
     await nova.pronta
     busca = nova
     idDataMap = Object.keys(d) as FullSlug[]

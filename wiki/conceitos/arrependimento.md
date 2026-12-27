@@ -4,6 +4,7 @@ fontes: [LE, C&I]
 tags: [arrependimento, expiacao, moral, justica-divina, progresso-espiritual, obra/le, obra/ci, autor/kardec, grau/intermediario, tema/sofrimento]
 atualizado_em: 2026-04-16
 status: ativo
+buscas: [remorso depois de errar, pedir perdão a deus espírita, arrependimento depois da morte, arrependimento basta para ser perdoado, o que acontece com quem se arrepende, reparar o erro não basta arrependimento, remorso no mundo espiritual, arrependimento suaviza sofrimento]
 ---
 
 # Arrependimento

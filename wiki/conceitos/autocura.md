@@ -4,6 +4,7 @@ fontes: [LM, LE]
 tags: [autocura, sofrimento, doenca-da-alma, oracao, joanna-de-angelis, autor/joanna-de-angelis, autor/divaldo-franco, autor/kardec, obra/lm, obra/le, grau/intermediario, tema/sofrimento, tema/moral]
 atualizado_em: 2026-05-05
 status: ativo
+buscas: [cura pelo pensamento espírita, curar a alma para curar o corpo, autocura joanna de angelis, técnica de autocura quatro passos, como me curar sozinho pelo pensamento, doença da alma livre-arbítrio, cura pelo espírito plenitude, curar doença com a mente e fé]
 ---
 
 # Autocura

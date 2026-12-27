@@ -5,6 +5,7 @@ fontes: [LE, C&I, Gênese, NT]
 tags: [lei-de-causa-e-efeito, justica-divina, reencarnacao, leis-morais, consequencias, obra/le, obra/ci, obra/genese, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/livre-arbitrio]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [o que acontece com quem faz o mal, lei de causa e efeito espiritismo, colho o que plantei kardec, deus castiga o sofrimento, reencarnação e justiça divina explicação, o carma existe no espiritismo, fatalismo ou justiça de deus sofrimento, cada um colhe o que semeia]
 ---
 
 # Lei de causa e efeito

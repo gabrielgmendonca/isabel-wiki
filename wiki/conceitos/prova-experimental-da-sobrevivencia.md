@@ -4,6 +4,7 @@ fontes: [LE, LM, ESE, Gênese, OPE]
 tags: [prova-experimental, sobrevivencia-da-alma, metapsiquica, metodo-experimental, controle-universal, fe-raciocinada, flammarion, richet, obra/le, obra/lm, obra/ese, obra/genese, obra/ope, autor/kardec, grau/intermediario, tema/vida-futura, tema/historia-doutrina, autor/flammarion]
 atualizado_em: 2026-05-18
 status: ativo
+buscas: [como provar que a alma sobrevive, prova científica de vida após a morte, provas científicas do espiritismo, escada de hipóteses flammarion, ciência prova que a alma existe, método científico alma imortal, prova de que a alma continua depois da morte]
 ---
 
 # Prova experimental da sobrevivência

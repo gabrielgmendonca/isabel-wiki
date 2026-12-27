@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [fe, razao, fe-raciocinada, obra/ese, autor/kardec, grau/intermediario, lei/justica-amor-caridade, tema/moral]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [fé cega e fé raciocinada, fé que move montanhas espírita, fé precisa ser racional, fé e razão kardec, fé sem obras é morta, devoto sem fé espírita]
 ---
 
 # Fé raciocinada

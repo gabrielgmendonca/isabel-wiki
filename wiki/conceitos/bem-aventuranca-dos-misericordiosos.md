@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, misericordia, perdao, jesus, obra/ese, autor/kardec, autor/emmanuel, autor/chico-xavier, grau/intermediario, lei/justica-amor-caridade, tema/jesus, tema/moral]
 atualizado_em: 2026-06-14
 status: ativo
+buscas: [bem-aventurados os misericordiosos, perdoar sem limite espírita, atire a primeira pedra significado, o que significa misericórdia, reconciliar antes de morrer, misericordiosos alcançarão misericórdia, como perdoar quem me magoou, indulgência é forma de misericórdia]
 ---
 
 # Bem-aventurança dos misericordiosos

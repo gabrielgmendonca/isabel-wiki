@@ -4,6 +4,7 @@ fontes: [ESE, LE, NT]
 tags: [humildade, virtude, moral, orgulho, bem-aventurancas, tiago, paulo, filipenses, kenose, obra/ese, obra/le, autor/kardec, autor/tiago, autor/paulo, grau/intermediario, lei/liberdade, tema/moral]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [o que é ser humilde espiritismo, humildade e orgulho kardec, pobres de espirito reino dos ceus, deus resiste aos soberbos, como vencer o orgulho, ser humilde de verdade]
 ---
 
 # Humildade

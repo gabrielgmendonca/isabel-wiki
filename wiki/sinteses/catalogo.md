@@ -5,6 +5,7 @@ tags: [catalogo, meta, indice, lei/adoracao, lei/conservacao, lei/destruicao, le
 atualizado_em: 2026-12-25
 status: ativo
 index: false
+buscas: [lista de todos os livros espíritas, catálogo de obras espíritas wiki, todas as obras de kardec em ordem, lista de livros para estudar espiritismo, onde ver todos os livros espíritas, ordem de leitura livros espíritas]
 ---
 
 # Catálogo completo da wiki

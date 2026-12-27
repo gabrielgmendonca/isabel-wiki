@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [saude, mente, perispirito, psiconeuroimunologia, joanna-de-angelis, divaldo, autor/joanna-de-angelis, autor/divaldo-franco, autor/kardec, obra/le, obra/ese, grau/intermediario, tema/moral, tema/encarnacao]
 atualizado_em: 2026-05-06
 status: ativo
+buscas: [médico interno do organismo, cura pela mente joanna de angelis, corpo se autorrepara pela mente, corpo médico às ordens da mente, desperte e seja feliz joanna, mente influencia a doença, psiconeuroimunologia e espiritismo]
 ---
 
 # Médico interno

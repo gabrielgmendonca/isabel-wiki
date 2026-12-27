@@ -4,6 +4,7 @@ fontes: [Gênese, Emmanuel/Chico Xavier]
 tags: [emigracao, imigracao, espiritos, mundos, renovacao, flagelos, obra/genese, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [migração de espíritos entre planetas, espíritos que vão embora de um mundo, população espiritual de um planeta, por que tem tanta morte em certas épocas, espíritos que vêm para a terra de outros mundos, fluxo de espíritos em épocas de transição]
 ---
 
 # Emigrações e imigrações dos Espíritos

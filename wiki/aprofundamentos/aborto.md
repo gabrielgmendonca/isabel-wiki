@@ -4,6 +4,7 @@ fontes: [LE, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, André Luiz/Chico 
 tags: [aborto, encarnacao, perispirito, planejamento-reencarnatorio, lei/reproducao, obra/le, obra/re, autor/kardec, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, grau/avancado, tema/encarnacao, tema/sociedade, lei/destruicao]
 atualizado_em: 2026-10-04
 status: rascunho
+buscas: [aborto antes de nascer, quando o espírito entra no corpo, feto tem alma, aborto em caso de risco pra mãe, espiritismo sobre aborto, infanticídio o que o espiritismo diz, a alma chega na concepção, aborto terapêutico andré luiz]
 ---
 
 # Aborto

@@ -4,6 +4,7 @@ fontes: [LE, ESE, C&I, André Luiz/Chico Xavier]
 tags: [dor, sofrimento, provas, expiacao, progresso, leon-denis, andre-luiz, obra/le, obra/ese, obra/ci, autor/kardec, autor/leon-denis, autor/andre-luiz, autor/chico-xavier, grau/intermediario, tema/sofrimento]
 atualizado_em: 2026-05-23
 status: ativo
+buscas: [por que sofro tanto espiritismo, por que existe sofrimento kardec, sofrimento tem propósito espiritual, dor é castigo de deus, dor como aprendizado espírita, revelação pela dor, por que deus permite sofrimento]
 ---
 
 # Dor

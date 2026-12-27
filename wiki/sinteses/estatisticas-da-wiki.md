@@ -4,6 +4,7 @@ fontes: [meta]
 tags: [estatisticas, meta, grafo, vocabulario]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [estatísticas wiki isabel, estatísticas do grafo da wiki, páginas órfãs da wiki, sugestões de expansão da wiki, quantas páginas tem a wiki isabel, referências não resolvidas wiki]
 ---
 
 # Estatísticas da wiki

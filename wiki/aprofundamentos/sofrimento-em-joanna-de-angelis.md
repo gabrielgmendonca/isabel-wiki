@@ -4,6 +4,7 @@ fontes: [Joanna de Ângelis/Divaldo Franco, ESE, LE, C&I]
 tags: [sofrimento, dor, sombra, complexo, resignacao-dinamica, acomodacao, autoamor, culpa, autopunicao, perfeccionismo, perispirito, joanna-de-angelis, divaldo-franco, obra/le, obra/ese, obra/ci, autor/kardec, autor/joanna-de-angelis, autor/divaldo-franco, grau/avancado, lei/liberdade, tema/sofrimento, tema/encarnacao, lei/justica-amor-caridade]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [por que sofro tanto espiritismo, sofrimento tem sentido na vida, resignação e acomodação espirita, culpa e autopunição espirita, autoamor como cura do sofrimento, por que o sofrimento não me transforma, dor tem um propósito segundo joanna]
 ---
 
 # Sofrimento em Joanna de Ângelis

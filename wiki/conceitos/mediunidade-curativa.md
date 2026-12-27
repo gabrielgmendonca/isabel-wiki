@@ -4,6 +4,7 @@ fontes: [LE, LM, ESE, OPE, André Luiz/Chico Xavier]
 tags: [mediunidade-curativa, passe, fluidoterapia, magnetismo, fluido-cosmico, perispirito, prece, mediunidade, andre-luiz, autor/kardec, autor/andre-luiz, autor/chico-xavier, tema/mediunidade, tema/prece-caridade, obra/le, obra/lm, obra/ese, obra/ope, grau/intermediario]
 atualizado_em: 2026-05-03
 status: rascunho
+buscas: [como funciona o passe espírita, fluidificação da água espírita, curar pelo toque espiritismo, médium passista, imposição de mãos espiritismo, cura espiritual e remédio convencional, passe substitui tratamento médico]
 ---
 
 # Mediunidade curativa

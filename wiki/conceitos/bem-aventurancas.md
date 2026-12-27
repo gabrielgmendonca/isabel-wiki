@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, jesus, moral, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-20
 status: ativo
+buscas: [bem-aventuranças lista oito, o que são as bem-aventuranças, sermão da montanha resumo, as oito bem-aventuranças de mateus, bem-aventuranças índice kardec, bem-aventurados os mansos e pacíficos, sermão da montanha kardec capítulo, bem-aventuranças cinco blocos temáticos]
 ---
 
 # Bem-aventuranças

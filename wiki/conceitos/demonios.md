@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, demonios, sata, dualismo, mal, espiritos-imperfeitos, obra/ci, autor/kardec, grau/intermediario, tema/espiritos, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [existe diabo no espiritismo, demônio segundo kardec, espíritos maus existem, o diabo existe para espíritas, inferno e demônios espiritismo, espíritos malignos são eternos, kardec e o diabo]
 ---
 
 # Demônios

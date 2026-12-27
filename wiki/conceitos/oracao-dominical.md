@@ -4,6 +4,7 @@ fontes: [ESE, NT]
 tags: [oracao-dominical, pai-nosso, prece, evangelizacao-infantojuvenil, obra/ese, lei/adoracao, autor/kardec, grau/intermediario, tema/prece-caridade, tema/jesus]
 atualizado_em: 2026-06-01
 status: ativo
+buscas: [significado do pai nosso espiritismo, oracao dominical comentada kardec, por que o pai nosso e a primeira prece, pai nosso sete partes explicacao, nao nos deixeis cair em tentacao kardec, pai nosso ensinado por jesus significado]
 ---
 
 # Oração dominical

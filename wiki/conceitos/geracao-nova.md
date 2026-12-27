@@ -4,6 +4,7 @@ fontes: [Gênese, RE]
 tags: [geracao-nova, transicao, regeneracao, espiritismo, progresso, obra/genese, obra/re, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [nova geracao de criancas espiritas, criancas indigo e cristal espiritismo, geracao nova o que é, espiritos melhores nascendo na terra, transicao do planeta para mundo melhor, criancas especiais reencarnacao kardec]
 ---
 
 # Geração nova

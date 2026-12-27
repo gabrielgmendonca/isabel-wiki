@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [encarnacao, infancia, inocencia, educacao, pendores-instintivos, livre-arbitrio, paternidade, obra/le, autor/kardec, grau/introdutorio, tema/encarnacao, tema/sociedade]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [por que criança é inocente, por que crianças são inocentes, véu da inocência, por que o caráter muda na adolescência, criança é espírito antigo, infância é repouso, questão 385 livro dos espíritos, por que criança não tem maldade]
 ---
 
 # A infância e o véu da inocência

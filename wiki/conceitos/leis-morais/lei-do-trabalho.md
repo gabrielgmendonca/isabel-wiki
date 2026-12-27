@@ -5,6 +5,7 @@ fontes: [LE, ESE, André Luiz/Chico Xavier]
 tags: [trabalho, ocupacao, repouso, lei-moral, obra/le, obra/ese, lei/trabalho, bonus-hora, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/sociedade]
 atualizado_em: 2026-04-27
 status: ativo
+buscas: [o trabalho é lei de deus, trabalho intelectual também conta, pessoas ricas precisam trabalhar, abuso de autoridade no trabalho, trabalhar é adoração a deus, como é o trabalho em outros mundos, repouso no trabalho espírita, velhice e solidariedade trabalho]
 ---
 
 # Lei do trabalho

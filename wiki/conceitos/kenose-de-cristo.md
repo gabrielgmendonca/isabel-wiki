@@ -4,6 +4,7 @@ fontes: [LE, ESE, OPE, NT]
 tags: [kenose, jesus, cristo, humildade, missao, paulo, filipenses, encarnacao, modelo-moral, obra/le, obra/ese, obra/ope, autor/kardec, autor/paulo, grau/intermediario, lei/liberdade, tema/jesus]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [o que significa kenose, jesus se esvaziou de deus, jesus era espírito puro ou deus, esvaziar-se filipenses 2 7 explicação, humildade de jesus ao descer à terra, jesus morreu na cruz por obediência, jesus foi exaltado depois da morte, jesus não é deus segundo espiritismo]
 ---
 
 # Kenose de Cristo

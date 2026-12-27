@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, trabalhadores, ultima-hora, misericordia, obra/ese, autor/kardec, grau/intermediario, tema/jesus, tema/encarnacao]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [mesmo salário para quem chegou tarde, dono da vinha pagou igual para todos, trabalhadores contratados no fim do dia, parábola operários da última hora, deus trata todos com igualdade, reencarnação parábola trabalhadores vinha]
 ---
 
 # Parábola dos trabalhadores da última hora

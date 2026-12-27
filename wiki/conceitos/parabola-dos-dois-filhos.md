@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, dois-filhos, obediencia, pratica, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [filho que disse não e depois foi, filho que disse sim e não foi, qual dos dois filhos fez a vontade do pai, palavras vazias versus atitude, vinha parábola dois filhos, arrependimento e obediência a deus]
 ---
 
 # Parábola dos dois filhos

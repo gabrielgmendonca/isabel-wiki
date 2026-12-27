@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, juiz-iniquo, prece, perseverança, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [viúva insistente com juiz injusto, deus não demora em fazer justiça, importância de orar sem desistir, juiz que não temia a deus, parábola da viúva importuna, insistir na oração sem desanimar]
 ---
 
 # Parábola do juiz iníquo

@@ -4,6 +4,7 @@ fontes: [LE, ESE, C&I, André Luiz/Chico Xavier, Chico Xavier]
 tags: [suicidio, morte, lei-de-conservacao, sofrimento, expiacao, suicidio-moral, suicidio-indireto, alienacao-mental, andre-luiz, nosso-lar, no-mundo-maior, obra/le, obra/ese, obra/ci, lei/conservacao, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/sofrimento]
 atualizado_em: 2026-10-04
 status: ativo
+buscas: [quem se mata sofre depois, suicida sofre depois da morte, suicida vai para o umbral, consequências espirituais do suicídio, suicídio é pecado espiritual, suicida reencontra a família, alienação mental e suicídio disfarçado, deformidade de nascença por suicídio, suicídio não resolve nada]
 ---
 
 # Suicídio

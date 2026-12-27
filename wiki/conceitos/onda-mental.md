@@ -4,6 +4,7 @@ fontes: [LE, ESE, Gênese, OPE, André Luiz/Chico Xavier]
 tags: [onda-mental, pensamento, sintonia, fluido-cosmico, perispirito, mediunidade, andre-luiz, autor/kardec, autor/andre-luiz, autor/chico-xavier, tema/mediunidade, tema/espiritos, obra/le, obra/ese, obra/genese, obra/ope, grau/intermediario]
 atualizado_em: 2026-05-18
 status: rascunho
+buscas: [o que e onda mental, pensamento emite onda espiritismo, radiacao do pensamento andre luiz, mecanismos da mediunidade onda, como o pensamento influencia outras pessoas, toda alma e um im poderoso]
 ---
 
 # Onda mental

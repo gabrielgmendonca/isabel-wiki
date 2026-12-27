@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [espiritos, individualidade, unicidade, livre-arbitrio, responsabilidade, alma, obra/le, autor/kardec, grau/intermediario, tema/espiritos, tema/livre-arbitrio]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [cada pessoa tem um só espírito, um homem tem vários espíritos, uma alma por pessoa espiritismo, várias almas numa só pessoa, talento vem de vários espíritos, um espírito para cada encarnação mesmo corpo]
 ---
 
 # Unicidade do Espírito

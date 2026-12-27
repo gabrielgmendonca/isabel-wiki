@@ -4,6 +4,7 @@ fontes: [Gênese, ESE, RE]
 tags: [ressurreicao-da-carne, ressurreicao, reencarnacao, perispirito, corpo-espiritual, dogma, obra/genese, obra/ese, obra/re, tema/vida-futura, tema/encarnacao, autor/kardec, autor/paulo, grau/intermediario]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [o que é ressurreição da carne, corpo ressuscita no fim dos tempos, ressurreição dos mortos espiritismo, credo ressurreição da carne significado, corpo volta no juízo final, espiritismo acredita em ressurreição, dia da ressurreição dos mortos]
 ---
 
 # Ressurreição da carne

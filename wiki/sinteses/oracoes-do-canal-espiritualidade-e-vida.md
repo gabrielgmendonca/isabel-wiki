@@ -4,6 +4,7 @@ fontes: [Emmanuel/Chico Xavier, André Luiz/Chico Xavier, Meimei/Chico Xavier, H
 tags: [oracao, prece, canal-espiritualidade-e-vida, haroldo-dutra-dias, autor/emmanuel, autor/chico-xavier, autor/andre-luiz, autor/bezerra-de-menezes, grau/introdutorio, tema/prece-caridade, tema/moral]
 atualizado_em: 2026-05-26
 status: rascunho
+buscas: [orações espiritualidade e vida, orações psicografadas emmanuel canal, oração meditativa psicografada curta, leitura meditativa mediúnica youtube feb, orações da feb no youtube, oração de emmanuel para ouvir, orações de andré luiz psicografia, canal da feb orações curtas]
 ---
 
 # Orações do canal Espiritualidade e Vida

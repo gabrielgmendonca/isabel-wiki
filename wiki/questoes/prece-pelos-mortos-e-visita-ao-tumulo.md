@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [prece, finados, comemoracao-dos-mortos, tumulo, caridade, vida-futura, obra/le, autor/kardec, grau/introdutorio, tema/prece-caridade]
 atualizado_em: 2026-05-31
 status: ativo
+buscas: [vale mais visitar túmulo ou orar, ir ao cemitério no dia de finados espiritismo, rezar pelo morto em casa ou no cemitério, flores no túmulo espírita, dia de finados é certo ir ao cemitério, o túmulo ajuda o espírito, visitar cemitério faz mal ao espírito]
 ---
 
 # Prece pelos mortos e visita ao túmulo

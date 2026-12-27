@@ -4,6 +4,7 @@ fontes: [ESE, LE, LM, André Luiz/Chico Xavier]
 tags: [lar, prece, culto-do-evangelho-no-lar, defesa-espiritual, sono-fisico, fluidos, andre-luiz, os-mensageiros, obra/ese, obra/le, obra/lm, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/avancado, lei/adoracao, tema/prece-caridade, tema/sociedade]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [lar como fortaleza prece, casa com evangelho em família proteção, culto do evangelho no lar proteção espiritual, a prece cria escudo espiritual, sono e desdobramento no lar, aniceto andré luiz lar fortaleza, oração em casa protege de obsessão]
 ---
 
 # Lar como fortaleza

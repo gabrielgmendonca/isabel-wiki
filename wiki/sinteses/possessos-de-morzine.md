@@ -4,6 +4,7 @@ fontes: [RE, LM]
 tags: [morzine, possessos, obsessao-coletiva, saboia, viagem-1862, patologia, exorcismo, demonomania, tema/mediunidade, tema/historia-doutrina, autor/kardec, grau/avancado, obra/re, obra/lm]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [caso de morzine, possessos de morzine, obsessão coletiva médicos, meninas possuídas frança 1862 espiritismo, histeria coletiva kardec, demonomania histeria médicos, epidemia de possessão alta saboia, obsessão em massa cura prece magnetismo]
 ---
 
 # Os possessos de Morzine — caso paradigmático de obsessão coletiva

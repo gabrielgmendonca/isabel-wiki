@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [jesus, cristo, modelo-moral, revelacao, hierarquia-de-autoridade, obra/le, obra/ese, autor/kardec, grau/introdutorio, lei/justica-amor-caridade, tema/jesus]
 atualizado_em: 2026-05-31
 status: ativo
+buscas: [quem é o modelo perfeito para o homem, jesus é o guia da humanidade, modelo de perfeição moral kardec, jesus é deus espiritismo, exemplo a seguir espiritismo, qual o melhor exemplo de vida, jesus é o mais perfeito espiritismo]
 ---
 
 # Jesus como tipo mais perfeito que Deus ofereceu ao homem

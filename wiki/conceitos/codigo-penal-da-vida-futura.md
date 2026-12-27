@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, penas-futuras, codigo-penal, expiacao, reparacao, livre-arbitrio, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-04-16
 status: ativo
+buscas: [33 princípios penas depois da morte, carne é fraca desculpa para pecar, código penal da vida futura, o que acontece com quem faz o mal depois da morte, leis que governam penas após a morte, o corpo molda o espírito ou o contrário]
 ---
 
 # Código penal da vida futura

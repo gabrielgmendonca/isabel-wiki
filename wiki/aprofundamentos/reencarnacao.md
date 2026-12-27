@@ -19,6 +19,7 @@ tags:
   - autor/emmanuel
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [quanto tempo dura a vida espiritual, por que a gente volta a reencarnar, reencarnar de novo na terra, vidas passadas explicação espirita, a terra é o único planeta habitado, mundos habitados segundo kardec, quantas vezes a alma reencarna, por que criança morre cedo espiritismo]
 ---
 
 # Pluralidade das existências (LE, Parte 2, Caps. IV–V; q. 166–222)

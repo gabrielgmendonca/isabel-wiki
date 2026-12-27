@@ -4,6 +4,7 @@ fontes: [LM, RE]
 tags: [mediunidade-de-cura, medium-curador, fluidos, magnetismo, desinteresse, obra/lm, obra/re, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [médium curador desinteressado, curar sem cobrar espiritismo, charlatanismo em curas espíritas, diferença magnetismo e mediunidade de cura, médium curador precisa de humildade, curas espíritas casos públicos 1867, pessoas que curam pelo fluido]
 ---
 
 # Mediunidade de cura

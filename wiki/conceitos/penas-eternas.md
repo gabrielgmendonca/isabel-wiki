@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, penas-eternas, justica-divina, progresso, atributos-de-deus, refutacao, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [inferno é eterno segundo kardec, deus castiga para sempre, existe castigo eterno para a alma, deus pode condenar alguém para sempre, por que deus não castigaria para sempre, fogo do inferno dura para sempre, céu e inferno kardec castigo eterno]
 ---
 
 # Penas eternas

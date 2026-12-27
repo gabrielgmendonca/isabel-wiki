@@ -4,6 +4,7 @@ fontes: [Gênese, LE, Emmanuel/Chico Xavier, André Luiz/Chico Xavier]
 tags: [criacao, cosmogonia, geologia, terra, fluido-cosmico, principio-vital, alma-da-terra, jesus, capela, obra/genese, obra/le, autor/chico-xavier, autor/emmanuel, autor/andre-luiz, autor/kardec, grau/avancado, tema/deus]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [como a terra foi formada segundo espiritismo, gênese formação do planeta, alma da terra existe, terra surgiu de nebulosa, geração espontânea espiritismo, espiritismo e teoria do big bang, origem da vida na terra espiritismo, período geológico gênese kardec]
 ---
 
 # A criação do planeta Terra (Gênese, caps. VI–X)

@@ -4,6 +4,7 @@ fontes: [LE, RE, Gênese]
 tags: [alma-dos-animais, principio-inteligente, charlet, reencarnacao, escala-dos-seres, obra/le, obra/re, obra/genese, autor/kardec, grau/intermediario, tema/encarnacao]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [animal tem alma espiritismo, animais reencarnam kardec, alma dos animais existe, animal progride reencarnação, bicho tem espirito segundo kardec, animais e reino humano solução de continuidade, cachorro vai pro céu espiritismo]
 ---
 
 # Alma dos animais

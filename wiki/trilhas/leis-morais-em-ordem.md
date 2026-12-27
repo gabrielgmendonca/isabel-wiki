@@ -5,6 +5,7 @@ fontes: [LE]
 tags: [trilha, leis-morais, obra/le, autor/kardec, lei/adoracao, lei/conservacao, lei/destruicao, lei/igualdade, lei/justica-amor-caridade, lei/liberdade, lei/progresso, lei/reproducao, lei/sociedade, lei/trabalho]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [as dez leis morais de deus, leis morais segundo o espiritismo, o que são as leis de deus espiritismo, lista das leis morais do livro dos espíritos, como viver segundo as leis divinas, lei do progresso e da igualdade espírita, terceira parte do livro dos espíritos resumo]
 ---
 
 # As leis morais em ordem

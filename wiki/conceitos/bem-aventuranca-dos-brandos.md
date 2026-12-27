@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, brandura, mansidao, jesus, obra/ese, autor/kardec, grau/intermediario, lei/igualdade, lei/justica-amor-caridade, tema/jesus]
 atualizado_em: 2026-05-31
 status: ativo
+buscas: [bem-aventurados os mansos herdarão a terra, o que são os brandos, ser manso não é ser fraco, paciência é virtude espírita, possuirão a terra significado, cólera é sinal de orgulho, afabilidade de verniz polidez, brandura não é covardia]
 ---
 
 # Bem-aventurança dos brandos

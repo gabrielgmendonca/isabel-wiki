@@ -28,6 +28,7 @@ tags:
   - tema/livre-arbitrio
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [arrependimento e expiação espiritismo, como reparar o mal que fiz, sofrimento como castigo deus espiritismo, tenho esperança de perdão espírita, reparação de falta espiritismo, arrependimento não basta espiritismo, quando começa a reparação depois da morte, céu e inferno arrependimento kardec]
 ---
 
 # Expiação e Arrependimento (LE, q. 990–1002)

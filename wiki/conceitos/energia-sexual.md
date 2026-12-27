@@ -4,6 +4,7 @@ fontes: [LE, ESE, Emmanuel/Chico Xavier, André Luiz/Chico Xavier]
 tags: [energia-sexual, sexo, libido, sublimacao, magnetismo, centro-genesico, no-mundo-maior, freud, jung, adler, lei/reproducao, obra/le, obra/ese, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/moral, lei/justica-amor-caridade]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [sexo segundo o espiritismo, energia sexual é pecado espírita, sexualidade e espiritualidade kardec, o que andré luiz fala sobre sexo, desejo sexual e evolução espiritual, sexo na psicanálise e espiritismo]
 ---
 
 # Energia sexual

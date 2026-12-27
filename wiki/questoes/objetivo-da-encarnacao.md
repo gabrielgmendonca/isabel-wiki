@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [encarnacao, expiacao, missao, progresso-espiritual, perfeicao-moral, obra-da-criacao, obra/le, autor/kardec, grau/introdutorio, tema/encarnacao, lei/progresso, lei/sociedade, lei/trabalho]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [por que encarnamos na terra, qual o objetivo de viver nesta vida, por que nascemos com provas e sofrimento, encarnação é expiação ou missão, para que o espírito reencarna, por que vim para essa vida kardec, reencarnação tem qual finalidade]
 ---
 
 # Objetivo da encarnação dos Espíritos

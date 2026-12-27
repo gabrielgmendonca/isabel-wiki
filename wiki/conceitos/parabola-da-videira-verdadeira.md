@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, videira, ramos, caridade, fe-raciocinada, obra/ese, autor/kardec, grau/intermediario, lei/justica-amor-caridade, tema/jesus, tema/moral]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [eu sou a videira e vós sois os ramos, ramos que não dão fruto são cortados, ficar unido a jesus como galho, sem mim nada podeis fazer, parábola da videira e das varas, lavrador corta as varas sem fruto]
 ---
 
 # Parábola da videira verdadeira

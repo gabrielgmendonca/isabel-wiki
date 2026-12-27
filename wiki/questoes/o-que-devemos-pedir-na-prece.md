@@ -4,6 +4,7 @@ fontes: [ESE, NT]
 tags: [prece, decisao, melhoria-moral, paciencia, resignacao, fe, lei/adoracao, tema/prece-caridade, grau/introdutorio, obra/ese, autor/kardec, autor/tiago]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [o que pedir na oração, devo pedir coisas materiais a deus, como fazer uma boa prece, orar pedindo emprego ou cura, deus atende pedidos de oração, o que pedir a deus em uma prece, oração para pedir saúde espiritismo]
 ---
 
 # O que devemos pedir na prece?

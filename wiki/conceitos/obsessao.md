@@ -4,6 +4,7 @@ fontes: [LM, LE, ESE, Gênese, RE]
 tags: [obsessao, fascinacao, subjugacao, possessao-partilhada, espiritos-inferiores, mediunidade, vampirismo, animismo, onda-mental, obra/lm, obra/le, obra/ese, obra/genese, obra/re, andre-luiz, autor/andre-luiz, autor/kardec, grau/intermediario, tema/mediunidade, lei/liberdade]
 atualizado_em: 2026-05-19
 status: ativo
+buscas: [o que e obsessao espiritual, sinais de obsessao espirito, fascinacao e pior que obsessao, possessos de morzine, obsessao coletiva caso historico, como combater obsessao espiritual]
 ---
 
 # Obsessão

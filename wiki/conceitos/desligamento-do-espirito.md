@@ -4,6 +4,7 @@ fontes: [LE, C&I]
 tags: [desligamento, morte, perispirito, desencarnacao, perturbacao, obra/le, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [como a alma sai do corpo na morte, quanto tempo para desencarnar, morte gradual do espírito, morte violenta e espírito, perispírito na hora da morte, desencarnação demora quanto tempo, alma presa ao corpo depois da morte]
 ---
 
 # Desligamento do Espírito

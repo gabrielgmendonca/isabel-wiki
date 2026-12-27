@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [plenitude, sofrimento, doenca-da-alma, amor, caridade, joanna-de-angelis, autor/joanna-de-angelis, autor/divaldo-franco, autor/kardec, obra/le, obra/ese, grau/intermediario, tema/sofrimento, tema/moral, lei/justica-amor-caridade]
 atualizado_em: 2026-05-05
 status: ativo
+buscas: [estado de saúde integral, como curar a doença da alma, paz interior depois do sofrimento, livrar-se do sofrimento joanna de angelis, harmonia entre corpo e espírito, não é felicidade é equilíbrio, saúde emocional espírita livro]
 ---
 
 # [[wiki/obras/plenitude|Plenitude]]

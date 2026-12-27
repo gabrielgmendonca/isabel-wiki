@@ -4,6 +4,7 @@ fontes: [LE, ESE, Gênese, C&I, RE, NT, AT, Léon Denis, Emmanuel/Chico Xavier, 
 tags: [anjo-da-guarda, espiritos-protetores, anjos, escala-espirita, guia-espiritual, pressentimento, yvonne-pereira, tema/espiritos, tema/prece-caridade, grau/intermediario, obra/le, obra/ese, obra/genese, obra/ci, obra/re, autor/kardec, autor/leon-denis, autor/emmanuel, autor/andre-luiz, autor/chico-xavier]
 atualizado_em: 2026-07-28
 status: ativo
+buscas: [anjo da guarda existe espiritismo, espírito protetor acompanha a gente, meu anjo da guarda me abandona, quantos anjos da guarda uma pessoa tem, guia espiritual e anjo da guarda diferença, como falar com o anjo da guarda, anjo da guarda sempre é bom]
 ---
 
 # Anjos da guarda

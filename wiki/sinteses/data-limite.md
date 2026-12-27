@@ -4,6 +4,7 @@ fontes: [Chico Xavier, Emmanuel/Chico Xavier, LE, LM, Gênese]
 tags: [data-limite, profecia, transicao-planetaria, regeneracao, chico-xavier, emmanuel, geraldo-lemos-neto, previsao-do-futuro, tema/historia-doutrina, tema/vida-futura, obra/le, obra/lm, obra/genese, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/avancado]
 atualizado_em: 2026-10-04
 status: rascunho
+buscas: [chico xavier previu data fim do mundo, chico xavier data limite profecia, chico xavier disse quando acabaria, profecia chico xavier 2019, chico xavier data do fim, geraldo lemos neto chico xavier conversa]
 ---
 
 # A "data-limite" de Chico Xavier

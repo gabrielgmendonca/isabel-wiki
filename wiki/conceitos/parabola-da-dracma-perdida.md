@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, dracma-perdida, arrependimento, misericordia, obra/ese, autor/kardec, grau/intermediario, tema/jesus, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [moeda perdida mulher procura, alegria por um pecador que se arrepende, mulher varre a casa e acha a moeda, parábola das dez moedas, deus se alegra quando alguém volta, parábola da moeda que se perdeu]
 ---
 
 # Parábola da dracma perdida

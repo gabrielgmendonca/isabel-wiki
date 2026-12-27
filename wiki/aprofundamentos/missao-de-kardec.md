@@ -4,6 +4,7 @@ fontes: [OPE, ESE, Gênese, LE, Emmanuel/Chico Xavier]
 tags: [kardec, missao, codificador, consolador, espirito-de-verdade, livro-das-previsoes, nova-geracao, regeneracao, terceira-revelacao, obra/ope, obra/ese, obra/genese, obra/le, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/avancado, tema/historia-doutrina]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [quem foi kardec na missão, o que é a missão de allan kardec, kardec era reencarnação de alguém, terceira revelação o que é, livro das previsões kardec, tiara espiritual kardec, a nova geração e a regeneração da humanidade, kardec foi escolhido por deus]
 ---
 
 # A missão de Allan Kardec

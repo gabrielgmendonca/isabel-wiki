@@ -4,6 +4,7 @@ fontes: [RE, ESE]
 tags: [comunhao-de-pensamentos, fluidos, prece, reunioes-espiritas, caridade, autor/kardec, obra/re, obra/ese, grau/intermediario, tema/prece-caridade, tema/mediunidade]
 atualizado_em: 2026-05-03
 status: ativo
+buscas: [pensamento coletivo tem força espiritismo, orar em grupo é mais forte, por que reunião espírita é importante, mateus 18 20 onde dois ou três reunidos, orar sozinho em casa basta, pensamentos convergentes fluido coletivo]
 ---
 
 # Comunhão de pensamentos

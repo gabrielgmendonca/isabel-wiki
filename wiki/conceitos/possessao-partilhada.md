@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier+Waldo Vieira, LM]
 tags: [possessao-partilhada, obsessao, vampirismo, andre-luiz, sexo-e-destino, autor/andre-luiz, autor/chico-xavier, obra/lm, tema/mediunidade, tema/moral, grau/intermediario, autor/kardec, lei/reproducao]
 atualizado_em: 2026-05-03
 status: rascunho
+buscas: [obsessão por afinidade sexual, espírito influencia desejo sexual, dois seres num corpo só, vício sexual e obsessão espiritual, sintonia com espíritos por paixão, obsessor e encarnado juntos, sexo e destino andré luiz]
 ---
 
 # Possessão partilhada

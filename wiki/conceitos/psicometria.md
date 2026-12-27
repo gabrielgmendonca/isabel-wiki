@@ -4,6 +4,7 @@ fontes: [LM, André Luiz/Chico Xavier]
 tags: [psicometria, mediunidade, telestesia, clarividencia, desdobramento, andre-luiz, autor/kardec, autor/andre-luiz, autor/chico-xavier, tema/mediunidade, obra/lm, grau/intermediario]
 atualizado_em: 2026-05-03
 status: rascunho
+buscas: [o que é psicometria, médium que sente objeto, ler energia de objeto médium, psicometria chico xavier, tocar objeto e ver o passado, médium adivinha pelo objeto, psicometria é confiável]
 ---
 
 # Psicometria

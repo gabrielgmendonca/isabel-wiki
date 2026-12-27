@@ -4,6 +4,7 @@ fontes: [LM, ESE, Gênese]
 tags: [aparicoes, aparicao, manifestacoes, perispirito, fluidos, vista-espiritual, flammarion, obra/lm, obra/ese, obra/genese, autor/kardec, grau/intermediario, tema/mediunidade, autor/flammarion]
 atualizado_em: 2026-05-19
 status: ativo
+buscas: [aparição de espírito o que é, ver espírito de pessoa morta, aparição do moribundo na hora da morte, aparição é alucinação, espírito aparece para pessoa viva, vestuário dos espíritos aparição, ver fantasma espiritismo explica]
 ---
 
 # Aparições

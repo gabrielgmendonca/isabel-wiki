@@ -4,6 +4,7 @@ fontes: [LE, ESE, NT]
 tags: [contentamento, paulo, filipenses, resignacao, alegria, paixoes, virtude, lei-do-progresso, obra/le, obra/ese, autor/kardec, autor/paulo, grau/intermediario, lei/adoracao, lei/igualdade, lei/justica-amor-caridade, lei/progresso, tema/moral]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [contentamento com o que tenho, não digo por necessidade filipenses 4, posso todas as coisas em cristo, resignação é a mesma coisa que contentamento, como ficar em paz com pouco dinheiro, alegria é disciplina cristã]
 ---
 
 # Contentamento

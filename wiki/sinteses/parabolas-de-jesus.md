@@ -4,6 +4,7 @@ fontes: [ESE, "S. Mateus", "S. Marcos", "S. Lucas", "S. João"]
 tags: [parabolas, jesus, evangelho, moral, pedagogia, reino-dos-ceus, caridade, misericordia, obra/ese, autor/kardec, grau/avancado, lei/progresso, tema/jesus]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [parábolas de jesus significado, parábola do semeador espiritismo, lista de parábolas de jesus, parábolas de jesus kardec, onde estão as parábolas no evangelho segundo o espiritismo, parábola do filho pródigo kardec, parábolas por tema jesus, quantas parábolas de jesus]
 ---
 
 # Parábolas de Jesus — índice temático

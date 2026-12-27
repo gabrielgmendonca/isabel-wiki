@@ -5,6 +5,7 @@ fontes: [LE, ESE]
 tags: [adoracao, prece, culto, lei-moral, paulo, filipenses, gratidao, obra/le, obra/ese, lei/adoracao, autor/kardec, autor/paulo, grau/intermediario, tema/prece-caridade]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [o que é adoração a deus no espiritismo, como adorar a deus segundo kardec, a prece é adoração, adorar deus precisa de templo, sacrifícios agradam a deus espiritismo, quem vive isolado em oração está adorando, gratidão a deus filipenses 4 6, por que o ser humano sente necessidade de deus]
 ---
 
 # Lei de adoração

@@ -4,6 +4,7 @@ fontes: [LE, C&I]
 tags: [penas, gozos, vida-futura, eternidade, inferno, paraiso, purgatorio, expiacao, obra/le, obra/ci, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [o que acontece após a morte, existe inferno segundo o espiritismo, felicidade dos espíritos bons, sofrimento dos espíritos imperfeitos, purgatório existe no espiritismo, paraíso e inferno são alegorias, as penas são eternas kardec, como é o céu espírita]
 ---
 
 # Penas e gozos futuros

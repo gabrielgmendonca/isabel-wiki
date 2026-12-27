@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [caridade, amor, egoismo, beneficencia, moral, tiago, obra/ese, obra/le, lei/justica-amor-caridade, autor/kardec, autor/tiago, grau/intermediario, lei/igualdade, tema/moral]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [o que é caridade segundo o espiritismo, fora da caridade não há salvação significado, caridade é só dar dinheiro, amor ao próximo na bíblia o que é, deus é amor 1 joão 4, a fé sem obras é morta tiago, quem ama a deus ame seu irmão]
 ---
 
 # Caridade

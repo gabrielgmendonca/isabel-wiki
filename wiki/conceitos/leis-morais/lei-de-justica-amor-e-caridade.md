@@ -5,6 +5,7 @@ fontes: [LE, ESE, NT]
 tags: [justica, amor, caridade, propriedade, lei-moral, regra-de-ouro, paulo, romanos, efesios, tiago, lei-real, lei-da-liberdade, obra/le, obra/ese, lei/justica-amor-caridade, autor/kardec, autor/paulo, autor/tiago, grau/intermediario, tema/moral]
 atualizado_em: 2026-04-29
 status: ativo
+buscas: [o que é justiça e caridade segundo espiritismo, amar o próximo como a si mesmo explicação, regra de ouro não faça ao outro, o amor cumpre a lei de deus, lei de amor e caridade kardec, a justiça está no coração do homem, propriedade é um direito natural, amor materno e filial espiritismo]
 ---
 
 # Lei de justiça, de amor e de caridade

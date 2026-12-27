@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [sensacao, perispirito, vida-futura, sofrimento, desencarnacao, livre-arbitrio, suicidio, reminiscencia, obra/le, autor/kardec, grau/intermediario, tema/vida-futura, tema/sofrimento, tema/encarnacao]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [espírito sente frio ou calor depois de morto, sofrimento do espírito depois da morte, espíritos sentem dor kardec, corpo espiritual sente dor, perispírito e sensação de dor, suicida sofre depois da morte espiritismo, alma sente dor do corpo que morreu]
 ---
 
 # Ensaio teórico da sensação dos Espíritos

@@ -4,6 +4,7 @@ fontes: [LM, ESE, RE, "Viagem Espírita em 1862"]
 tags: [grupo-mediunico, reunioes-espiritas, sociedades-espiritas, pratica, pequenos-grupos, obra/lm, obra/ese, obra/re, tema/mediunidade, tema/historia-doutrina, autor/kardec, grau/intermediario]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [como funciona reuniao mediunica, grupo de estudo mediunidade, reuniao de desenvolvimento mediunico, participar de grupo mediunico no centro, regras de uma sessao espirita, quem pode entrar no grupo mediunico]
 ---
 
 # Grupo mediúnico

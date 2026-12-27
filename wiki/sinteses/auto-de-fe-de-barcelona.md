@@ -4,6 +4,7 @@ fontes: [RE]
 tags: [auto-de-fe-barcelona, kardec, persegucao, igreja-catolica, propagacao, evento-historico, obra/re, autor/kardec, grau/avancado, tema/historia-doutrina]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [queima de livros espíritas barcelona, livros espíritas queimados na espanha, auto de fé 1861 espiritismo, kardec livros queimados fogueira, perseguição espiritismo espanha 1861, o que aconteceu com livros kardec na espanha]
 ---
 
 # Auto-de-fé de Barcelona — 9 de outubro de 1861

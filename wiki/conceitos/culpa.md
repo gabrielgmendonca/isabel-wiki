@@ -4,6 +4,7 @@ fontes: [LE, ESE, C&I, OQE]
 tags: [culpa, perdao, autoperdao, arrependimento, expiacao, responsabilidade, obsessao, joanna-de-angelis, autor/kardec, autor/joanna-de-angelis, autor/divaldo-franco, obra/le, obra/ese, obra/ci, obra/oqe, grau/intermediario, tema/moral, tema/livre-arbitrio, tema/sofrimento, lei/justica-amor-caridade]
 atualizado_em: 2026-05-07
 status: ativo
+buscas: [me sinto culpado o tempo todo, culpa que não passa, como parar de se culpar, sentimento de culpa demais, culpa do sobrevivente o que é, vergonha e culpa diferença, culpa atrapalha a vida espírita, remorso espírita perdão]
 ---
 
 # Culpa

@@ -4,6 +4,7 @@ fontes: [LE, ESE, NT]
 tags: [livre-arbitrio, liberdade, responsabilidade, fatalidade, paulo, romanos, tiago, tentacao, obra/le, obra/ese, lei/liberdade, lei/progresso, autor/kardec, autor/paulo, autor/tiago, grau/intermediario, tema/livre-arbitrio]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [tenho livre-arbítrio ou sou destinado, deus tenta as pessoas, quem escolhe minhas provas de vida, predestinação segundo paulo, cada um dará conta de si mesmo, suicídio não é destino espiritismo, tentação vem de deus tiago, o livre-arbítrio cresce com a idade]
 ---
 
 # Livre-arbítrio

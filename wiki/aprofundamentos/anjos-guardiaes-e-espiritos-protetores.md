@@ -18,6 +18,7 @@ tags:
   - autor/kardec
 atualizado_em: 2026-07-23
 status: ativo
+buscas: [anjo da guarda existe mesmo, espírito protetor de cada pessoa, anjo da guarda deixa a gente sozinho, quem é meu guia espiritual, anjo guardião pode ser trocado, espírito protetor ajuda sem aparecer, por que não vejo meu anjo da guarda, guia espiritual nome]
 ---
 
 # Anjos guardiães e Espíritos protetores (LE, 2ª parte, Cap. IX; q. 489–521)

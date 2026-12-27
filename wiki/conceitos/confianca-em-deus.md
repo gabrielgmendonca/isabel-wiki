@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [confianca, deus, fe, providencia, prece, obra/ese, obra/le, autor/kardec, grau/intermediario, tema/deus]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [confiar em deus nas provas da vida, por que sofro tanto deus não me abandona, como ter fé nas dificuldades, sofrimento tem fim na vida espírita, confiança na providência divina, como acalmar a ansiedade confiando em deus]
 ---
 
 # Confiança em Deus

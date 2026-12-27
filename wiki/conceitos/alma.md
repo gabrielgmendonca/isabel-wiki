@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [alma, espirito-encarnado, antropologia-espirita, obra/le, autor/kardec, grau/intermediario, tema/encarnacao]
 atualizado_em: 2026-04-26
 status: ativo
+buscas: [o que é a alma segundo espiritismo, composição do homem corpo alma perispirito, alma é espírito encarnado, alma vital e alma intelectual, alma depois da morte espiritismo, alma é indivisível kardec, o que é perispirito]
 ---
 
 # Alma

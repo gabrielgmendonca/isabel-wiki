@@ -4,6 +4,7 @@ fontes: [LE, LM]
 tags: [emancipacao, sono, sonhos, sonambulismo, dupla-vista, extase, obra/le, obra/lm, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-05-19
 status: ativo
+buscas: [alma sai do corpo no sono, sonho é viagem da alma, sonambulismo espiritismo, catalepsia e morte aparente, letargia espírita explicação, dupla vista o que é, sono e espírito kardec]
 ---
 
 # Emancipação da alma

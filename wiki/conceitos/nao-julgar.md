@@ -4,6 +4,7 @@ fontes: [ESE, NT]
 tags: [nao-julgar, juizo, misericordia, mulher-adultera, argueiro-e-trave, maledicencia, indulgencia, obra/ese, autor/kardec, grau/intermediario, lei/justica-amor-caridade, tema/moral]
 atualizado_em: 2026-04-27
 status: ativo
+buscas: [nao julgueis para nao serdes julgados, o que significa nao julgar o proximo, a mulher adultera e jesus, e errado julgar os outros espiritismo, como parar de condenar as pessoas, lc 6 37 perdao e reciprocidade]
 ---
 
 # Não julgar

@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [trilha, palestras, oratoria, parabolas, obra/ese, autor/kardec]
 atualizado_em: 2026-12-24
 status: ativo
+buscas: [como montar uma palestra espírita, tema para palestra no centro espírita, parábolas de jesus para palestra, modelo de palestra espírita pronta, como preparar uma fala no centro, citações do evangelho para palestra, palestra curta sobre um tema espírita]
 ---
 
 # Preparação de palestras

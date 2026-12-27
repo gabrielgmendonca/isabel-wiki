@@ -29,6 +29,7 @@ tags:
   - obra/ese
 atualizado_em: 2026-07-12
 status: rascunho
+buscas: [o que é logoterapia, frankl espiritismo sentido da vida, vontade de sentido frankl, sobrevivente campo de concentração sentido, vazio existencial o que é, tédio na vida espírita sentido, psicoterapia sentido da vida kardec, sofrimento tem sentido espiritismo]
 ---
 
 # Logoterapia de Viktor Frankl à luz do Espiritismo

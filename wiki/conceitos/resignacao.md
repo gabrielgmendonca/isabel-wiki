@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [resignacao, virtude, moral, sofrimento, provas, fe, obra/ese, obra/le, autor/kardec, grau/intermediario, tema/sofrimento, tema/moral]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [como aceitar o sofrimento espiritismo, resignação é aceitar tudo, como ter paciência nas provas, aceitar as dificuldades da vida, resignação cristã sofrimento, não se revoltar contra o sofrimento]
 ---
 
 # Resignação

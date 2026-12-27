@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, talentos, responsabilidade, riqueza, obra/ese, lei/trabalho, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-05-09
 status: ativo
+buscas: [servo que enterrou o talento, parábola dos talentos significado, três servos e cinco talentos, dons recebidos de deus devem render, servo preguiçoso parábola talentos, usar os dons que deus deu]
 ---
 
 # Parábola dos talentos

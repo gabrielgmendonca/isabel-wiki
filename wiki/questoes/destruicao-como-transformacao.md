@@ -4,6 +4,7 @@ fontes: [LE, Gênese, RE, NT, Léon Denis, André Luiz/Chico Xavier, Gabriel Del
 tags: [destruição, transformação, renovação, regeneração, morte, instinto, princípio-inteligente, envoltório, providência, equilíbrio, alimentação, flagelos, lei/destruicao, lei/conservacao, autor/kardec, autor/joao, autor/paulo, autor/leon-denis, autor/andre-luiz, autor/chico-xavier, autor/divaldo-franco, grau/introdutorio, tema/moral, obra/le, obra/genese, obra/re]
 atualizado_em: 2026-10-14
 status: rascunho
+buscas: [morte de animais é lei da natureza, destruição da natureza é normal espiritismo, por que existe morte e destruição na natureza, tudo que morre renasce espiritismo, catástrofes naturais têm propósito kardec, por que a natureza destrói e renova, destruição é transformação espiritismo]
 ---
 
 # A destruição como transformação

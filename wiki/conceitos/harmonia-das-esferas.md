@@ -4,6 +4,7 @@ fontes: [Léon Denis]
 tags: [harmonia, cosmologia, musica, estetica, leon-denis, autor/leon-denis, grau/intermediario, tema/deus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [musica das esferas planetas, planetas tocam musica, harmonia do universo espirita, universo como musica pitagoras, leis de bode distancia planetas, estrelas e planetas harmonia]
 ---
 
 # Harmonia das esferas

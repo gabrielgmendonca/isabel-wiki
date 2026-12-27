@@ -5,6 +5,7 @@ fontes: [LE, LM, ESE]
 tags: [trilha, mediunidade, obra/lm, obra/le, obra/ese, autor/kardec]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [como começar a ser médium, sinais de que sou médium, perigo de se comunicar com espíritos, frequentar grupo mediúnico como funciona, como saber se uma mensagem é de espírito, o livro dos médiuns por onde começar, cuidados ao participar de sessão espírita]
 ---
 
 # Mediunidade: do básico ao avançado

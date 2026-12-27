@@ -4,6 +4,7 @@ fontes: [LE, ESE, Léon Denis, André Luiz/Chico Xavier, Emmanuel/Chico Xavier]
 tags: [reencarnacao, pluralidade-existencias, justica-divina, obra/le, obra/ese, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/kardec, autor/leon-denis, grau/intermediario, tema/encarnacao, lei/igualdade]
 atualizado_em: 2026-05-06
 status: ativo
+buscas: [o que é reencarnação, volta em outro corpo depois da morte, quantas vidas temos, quantas vezes a alma reencarna, reencarnação justiça de deus, vidas passadas espiritismo, por que nascemos de novo]
 ---
 
 # Reencarnação

@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, purgatorio, expiacao, reencarnacao, terra, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura, tema/sofrimento, tema/livre-arbitrio]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [existe purgatório no espiritismo, purgatório segundo espiritismo, purgatório é a própria terra, inferno e purgatório espiritismo, purgatório católico kardec, penas eternas espiritismo]
 ---
 
 # Purgatório

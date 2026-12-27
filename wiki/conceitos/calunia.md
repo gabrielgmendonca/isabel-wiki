@@ -4,6 +4,7 @@ fontes: [ESE, LE, André Luiz/Chico Xavier]
 tags: [calunia, difamacao, lingua, reparacao, andre-luiz, os-mensageiros, lei/justica-amor-caridade, obra/ese, obra/le, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-04-28
 status: rascunho
+buscas: [falar mal de alguém mentira espiritismo, espalhar fofoca inventada é pecado, inventar história falsa sobre outra pessoa, calunia é monstro invisível, consequências de caluniar alguém, como reparar calúnia que fiz, difamação e mentira no espiritismo]
 ---
 
 # Calúnia

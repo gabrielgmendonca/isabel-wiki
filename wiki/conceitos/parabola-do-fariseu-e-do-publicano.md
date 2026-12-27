@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, fariseu, publicano, humildade, orgulho, prece, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [fariseu e publicano orando no templo, oração do publicano humilde, orgulho espiritual na oração, quem se exalta será humilhado, fariseu que se achava justo, humildade na prece parábola]
 ---
 
 # Parábola do fariseu e do publicano

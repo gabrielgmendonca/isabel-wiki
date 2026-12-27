@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [autodesamor, autoconhecimento, ego-self, autoperdao, joanna-de-angelis, autor/joanna-de-angelis, autor/kardec, obra/le, tema/moral, tema/sofrimento, grau/intermediario, lei/justica-amor-caridade]
 atualizado_em: 2026-05-07
 status: ativo
+buscas: [não gosto de mim mesmo, me culpo demais pelos erros, odiar a si mesmo autocondenação, autopiedade o que é, autodesamor joanna de angelis, baixa autoestima espírita, amar o próximo como a ti mesmo, ter raiva de mim mesmo]
 ---
 
 # Autodesamor

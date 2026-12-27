@@ -4,6 +4,7 @@ fontes: [LE, LM, Gênese]
 tags: [alma, animais, tres-reinos, individualidade, principio-inteligente, obra/le, obra/lm, obra/genese, autor/kardec, grau/introdutorio, lei/destruicao, tema/espiritos]
 atualizado_em: 2026-12-25
 status: rascunho
+buscas: [animal tem alma depois que morre, cachorro vai para o céu espiritismo, bichinho de estimação continua vivo depois da morte, animais têm espírito kardec, gato sobrevive à morte espiritismo, animal reencarna na mesma espécie, bicho tem alma ou não]
 ---
 
 # A alma dos animais sobrevive ao corpo?

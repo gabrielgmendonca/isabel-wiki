@@ -4,6 +4,7 @@ fontes: [LM, Gênese, ESE, André Luiz/Chico Xavier, André Luiz/Waldo Vieira]
 tags: [passe, mediunidade-curadora, fluidoterapia, magnetismo, fluidos, andre-luiz, os-mensageiros, conduta-espirita, waldo-vieira, obra/lm, obra/genese, obra/ese, autor/andre-luiz, autor/chico-xavier, autor/waldo-vieira, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-07-12
 status: rascunho
+buscas: [o que é passe espírita, passe espiritual como funciona, passe ajuda na saúde do corpo, passe energia dos espíritos, como tomar passe no centro espírita, transfusão de energias passe, passe não é sugestão, médium curador passe, condições para receber passe]
 ---
 
 # Passe

@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [pactos, satanas, demonios, superstição, alegoria, gozos-materiais, obra/le, autor/kardec, grau/introdutorio, tema/espiritos, tema/mediunidade, tema/livre-arbitrio]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [vender a alma ao diabo espiritismo, pacto com o diabo existe kardec, satanás e obsessão espiritismo, lendas de vender a alma ao demônio, fausto e pacto com satanás kardec, é possível fazer pacto com o diabo, pacto com demônio para ter sucesso]
 ---
 
 # O que são, na doutrina espírita, os "pactos com Satanás"?

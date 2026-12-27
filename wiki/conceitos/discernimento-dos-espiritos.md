@@ -4,6 +4,7 @@ fontes: [LM, ESE, NT]
 tags: [discernimento, identificacao, mediunidade, espiritos, critica, obra/lm, obra/ese, autor/kardec, grau/intermediario, tema/mediunidade, lei/liberdade]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [como saber se espírito é bom, como saber se psicografia é verdadeira, espírito mentiroso como identificar, falsos profetas espíritas, provai os espíritos o que significa, como não ser enganado por espírito, sinais de espírito enganador]
 ---
 
 # Discernimento dos Espíritos

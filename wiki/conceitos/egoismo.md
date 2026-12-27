@@ -4,6 +4,7 @@ fontes: [LE, ESE, Hammed/Francisco do Espírito Santo Neto]
 tags: [egoismo, vicio, moral, caridade, perfeicao-moral, obra/le, obra/ese, lei/justica-amor-caridade, hammed, dores-da-alma, autor/hammed, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-04-19
 status: ativo
+buscas: [egoísmo segundo espiritismo, vício radical kardec, pessoa egoísta o que fazer, egoísmo é raiz de todos os males, antídoto do egoísmo caridade, como vencer egoísmo espírita, chaga da sociedade egoísmo]
 ---
 
 # Egoísmo

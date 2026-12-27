@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LM]
 tags: [vampirismo, obsessao, simbiose-espiritual, parasitismo-psiquico, andre-luiz, perispirito, obra/lm, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-05-01
 status: rascunho
+buscas: [vampiro espiritual suga energia, alguém me suga energia, larvas psíquicas, ser vampirizado por espírito, energia vital roubada por desencarnado, me sinto cansado perto de alguém, obsessão ou vampirismo diferença, oração como antídoto contra vampirismo]
 ---
 
 # Vampirismo espiritual

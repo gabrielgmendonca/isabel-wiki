@@ -5,6 +5,7 @@ tags: [raca-adamica, adao, imigracao, mundos, progresso, obra/le, obra/genese, a
 atualizado_em: 2026-12-25
 status: ativo
 revisao_humana: 2026-12-25
+buscas: [quem foi adão espiritismo, adão e eva segundo espiritismo, raça adâmica o que é, origem do povo de adão, adão não foi o primeiro homem, anjos decaídos espiritismo, exílio de capela]
 ---
 
 # Raça adâmica

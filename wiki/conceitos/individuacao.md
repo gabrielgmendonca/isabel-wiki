@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [individuacao, jung, psicologia-profunda, psicologia-analitica, self, autoconhecimento, joanna-de-angelis, divaldo-franco, autor/joanna-de-angelis, autor/divaldo-franco, autor/kardec, obra/le, obra/ese, grau/intermediario, tema/moral, tema/encarnacao, lei/justica-amor-caridade]
 atualizado_em: 2026-05-07
 status: ativo
+buscas: [processo de individuacao jung, o que é o self junguiano, encontrar o eu verdadeiro, joanna de angelis individuacao, amadurecer depois dos quarenta, integrar sombra jung espiritismo]
 ---
 
 # Individuação

@@ -6,6 +6,7 @@ permalink: wiki/divergencias/continuidade-do-principio-inteligente-ate-o-homem
 atualizado_em: 2026-12-25
 status: ativo
 revisao_humana: 2026-12-25
+buscas: [o homem veio do animal, espírito nasce no animal, teoria da evolução e espiritismo, origem do espírito humano, solução de continuidade animal homem, espírito já foi animal, quando o espírito começou, kardec sobre origem do espírito]
 ---
 
 # Continuidade do princípio inteligente do animal ao homem

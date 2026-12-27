@@ -4,6 +4,7 @@ fontes: [Emmanuel/Chico Xavier]
 tags: [emmanuel, chico-xavier, evangelho, comentarios-evangelicos, coletanea-evangelica, fonte-viva, pao-nosso, vinha-de-luz, autor/emmanuel, autor/chico-xavier, tema/jesus, tema/moral, tema/historia-doutrina, grau/avancado]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [fonte viva emmanuel livros, cinco livros emmanuel chico xavier evangelho, fonte viva chico xavier leitura diária, livro de leitura diária evangelho emmanuel, coleção fonte viva ordem de leitura, 180 capítulos evangelho emmanuel]
 ---
 
 # Coleção Fonte Viva — as cinco coletâneas evangélicas de Emmanuel

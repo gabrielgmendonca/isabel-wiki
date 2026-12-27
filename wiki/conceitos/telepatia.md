@@ -4,6 +4,7 @@ fontes: [LM, Gênese, OPE]
 tags: [telepatia, transmissao-do-pensamento, fluidos, pensamento, mediunidade, flammarion, obra/lm, obra/genese, obra/ope, autor/kardec, grau/intermediario, tema/mediunidade, autor/flammarion]
 atualizado_em: 2026-05-19
 status: ativo
+buscas: [pensar em alguém e ela ligar, transmissão de pensamento à distância, pensamento se transmite sem palavras, ler pensamento de outra pessoa, telegrafia do pensamento, sentir o que outra pessoa pensa, ler mente à distância, comunicação de pensamento sem falar]
 ---
 
 # Telepatia

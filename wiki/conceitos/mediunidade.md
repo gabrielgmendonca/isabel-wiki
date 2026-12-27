@@ -4,6 +4,7 @@ fontes: [LM, LE, André Luiz/Chico Xavier, André Luiz/Waldo Vieira]
 tags: [mediunidade, mediuns, comunicacao, espiritismo-pratico, animismo, onda-mental, ideoplastia, psicometria, desdobramento, mediunidade-curativa, conduta-espirita, waldo-vieira, obra/lm, obra/le, autor/kardec, autor/andre-luiz, autor/chico-xavier, autor/waldo-vieira, grau/intermediario, lei/sociedade, tema/mediunidade]
 atualizado_em: 2026-07-12
 status: ativo
+buscas: [o que é mediunidade, todo mundo pode ser médium, médium intermediário dos espíritos, dons do espírito em coríntios, ética do médium espírita, desenvolvimento mediúnico e perigos, mediunidade inerente ao homem]
 ---
 
 # Mediunidade

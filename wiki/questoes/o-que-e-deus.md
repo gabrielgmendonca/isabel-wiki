@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [deus, causa-primaria, inteligencia-suprema, atributos-divinos, panteismo, obra/le, autor/kardec, grau/introdutorio, tema/deus]
 atualizado_em: 2026-06-01
 status: rascunho
+buscas: [o que é deus para o espiritismo, quem é deus segundo kardec, deus é inteligência suprema, o que é deus resposta curta, definição de deus espiritismo, deus é causa primária, o que é deus em uma palavra]
 ---
 
 # O que é Deus?

@@ -4,6 +4,7 @@ fontes: [Gênese, ESE, NT]
 tags: [nova-jerusalem, transicao-planetaria, regeneracao, novo-ceu-nova-terra, apocalipse, alegoria, autor/joao, autor/kardec, autor/emmanuel, autor/chico-xavier, grau/intermediario, tema/vida-futura, tema/historia-doutrina, obra/genese, obra/ese, lei/adoracao, lei/justica-amor-caridade, lei/progresso]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [o que e a nova jerusalem, novo ceu e nova terra significado, apocalipse nova jerusalem espiritismo, humanidade regenerada no fim dos tempos, eis que faco novas todas as coisas, arvore da vida apocalipse explicacao]
 ---
 
 # Nova Jerusalém

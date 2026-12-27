@@ -4,6 +4,7 @@ fontes: [ESE, Joanna de Ângelis, André Luiz/Chico Xavier]
 tags: [jesus, psicoterapeuta, medico-das-almas, autor/joanna-de-angelis, autor/divaldo-franco, autor/andre-luiz, autor/chico-xavier, autor/kardec, tema/jesus, tema/moral, tema/sofrimento, grau/intermediario, lei/justica-amor-caridade, obra/ese]
 atualizado_em: 2026-05-05
 status: ativo
+buscas: [jesus como psicologo espiritual, jesus curava a alma, jesus terapeuta espiritismo, cura pelo perdao evangelho, querer e crer jesus paralitico, jesus e a saude emocional]
 ---
 
 # Jesus-psicoterapeuta

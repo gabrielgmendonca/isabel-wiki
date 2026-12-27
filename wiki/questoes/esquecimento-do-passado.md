@@ -4,6 +4,7 @@ fontes: [LE, C&I, OQE, André Luiz/Chico Xavier, Léon Denis]
 tags: [esquecimento, reencarnacao, intuicao, voz-da-consciencia, livre-arbitrio, providencia, missionarios-da-luz, obra/le, obra/ci, obra/oqe, autor/kardec, autor/andre-luiz, autor/chico-xavier, autor/leon-denis, grau/introdutorio, tema/encarnacao]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [por que não lembro de vidas passadas, esquecer o passado de vidas anteriores espiritismo, por que esqueço quem fui antes, memória de encarnações anteriores kardec, lembranças de outras vidas espiritismo, não lembro de quem fui em outra vida, vidas passadas sem memória kardec]
 ---
 
 # Esquecimento do passado

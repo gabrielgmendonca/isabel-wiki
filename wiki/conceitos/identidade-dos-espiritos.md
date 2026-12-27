@@ -4,6 +4,7 @@ fontes: [LM, RE]
 tags: [identidade, comunicacoes, discernimento, apocrifas, escala-espirita, obra/lm, obra/re, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [como saber se espirito é quem diz, espirito mentiroso mediunidade, como confirmar identidade de espirito, comunicacao falsa espirito nome, espirito disse ser parente falecido, provas de identidade mediunica]
 ---
 
 # Identidade dos Espíritos

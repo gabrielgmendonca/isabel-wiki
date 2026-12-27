@@ -4,6 +4,7 @@ fontes: [LE, ESE, NT, Hammed/Francisco do Espírito Santo Neto]
 tags: [responsabilidade, moral, livre-arbitrio, provas, justica-divina, paulo, romanos, obra/le, obra/ese, hammed, dores-da-alma, autor/hammed, autor/kardec, autor/paulo, grau/intermediario, lei/liberdade, tema/livre-arbitrio]
 atualizado_em: 2026-04-26
 status: ativo
+buscas: [somos responsáveis pelos nossos atos, responsabilidade por não fazer o bem, parábola dos talentos significado, quem sabe mais responde mais, culpa e livre-arbítrio espiritismo, ao que muito foi dado muito será pedido]
 ---
 
 # Responsabilidade

@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [obediencia, resignacao, virtudes, brandura, jesus, obra/ese, autor/kardec, grau/introdutorio, tema/moral, lei/liberdade, lei/progresso, tema/jesus, tema/livre-arbitrio]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [diferença entre obediência e resignação, resignação é aceitar tudo passivamente, ser obediente é ser submisso, resignação espiritismo, obediência é virtude jesus, aceitar o sofrimento com paciência espiritismo, resignação não é desistir]
 ---
 
 # Obediência e resignação

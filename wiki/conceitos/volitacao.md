@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LE]
 tags: [volitacao, locomocao-espiritual, nosso-lar, perispirito, andre-luiz, chico-xavier, obra/le, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/mediunidade, tema/vida-futura]
 atualizado_em: 2026-05-26
 status: rascunho
+buscas: [voar no plano espiritual, espírito consegue voar, locomoção pelo pensamento, ubiquidade dos espíritos, viajar com a mente no além, como os espíritos se deslocam, volitação de andré luiz, estar em dois lugares juntos]
 ---
 
 # Volitação

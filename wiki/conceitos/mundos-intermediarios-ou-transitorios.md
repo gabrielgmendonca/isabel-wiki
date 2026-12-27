@@ -4,6 +4,7 @@ fontes: [LE, RE, ESE]
 tags: [mundos-intermediarios, mundos-transitorios, erraticidade, cosmologia, obra/le, obra/re, obra/ese, grau/intermediario, tema/vida-futura, tema/espiritos, autor/kardec, lei/progresso]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [mundo para espirito errante descansar, planeta vazio para espiritos em transito, espiritos entre encarnacoes onde ficam, mundos pousio estereis espiritismo, lugar de repouso entre uma vida e outra, bivaque de espiritos errantes]
 ---
 
 # Mundos intermediários ou transitórios

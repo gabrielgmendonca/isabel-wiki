@@ -4,6 +4,7 @@ fontes: [LE, ESE, C&I, Hammed/Francisco do Espírito Santo Neto]
 tags: [orgulho, vicio, moral, humildade, perfeicao-moral, obra/le, obra/ese, obra/ci, lei/justica-amor-caridade, hammed, dores-da-alma, autor/hammed, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-04-19
 status: ativo
+buscas: [o que e orgulho segundo kardec, orgulho e causa de incredulidade, remedio contra orgulho humildade, por que o orgulho atrapalha evolucao, as dores da alma hammed orgulho, orgulhoso nada admite acima de si]
 ---
 
 # Orgulho

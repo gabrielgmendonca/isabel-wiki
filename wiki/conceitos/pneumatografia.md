@@ -4,6 +4,7 @@ fontes: [LM, RE]
 tags: [pneumatografia, escrita-direta, mediunidade, manifestacoes-espiritas, obra/lm, obra/re, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-04-29
 status: ativo
+buscas: [escrita direta do espírito, espírito escreve sem médium, escrita sem mão do médium, psicografia sem médium o que é, espírito escreve sozinho no papel, escrita direta kardec, diferença entre psicografia e escrita direta]
 ---
 
 # Pneumatografia

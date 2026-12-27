@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, dez-virgens, vigilancia, reforma-intima, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [dez virgens lâmpadas e azeite, as virgens prudentes e néscias, lâmpadas apagadas esposo chegou, não vos conheço parábola, azeite de reserva para a espera, parábola do noivo que demorou]
 ---
 
 # Parábola das dez virgens

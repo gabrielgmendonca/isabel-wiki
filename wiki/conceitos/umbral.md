@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LE, C&I]
 tags: [umbral, andre-luiz, nosso-lar, acao-e-reacao, sofredores, purgatorial, zonas-inferiores, esfera-vibratoria, mansao-paz, casa-transitoria, obra/le, obra/ci, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, lei/trabalho, tema/vida-futura]
 atualizado_em: 2026-06-05
 status: ativo
+buscas: [o que é o umbral, lugar entre a terra e o céu, onde ficam os espíritos presos, purgatório espírita, casa transitória de fabiano, mansão paz ação e reação, preso à terra depois de morrer, região de sofrimento após a morte]
 ---
 
 # Umbral

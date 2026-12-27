@@ -4,6 +4,7 @@ fontes: [ESE, LE, André Luiz/Chico Xavier, André Luiz/Waldo Vieira]
 tags: [culto-do-evangelho-no-lar, prece, lar, evangelho-no-lar, defesa-espiritual, andre-luiz, os-mensageiros, conduta-espirita, waldo-vieira, lei/adoracao, obra/ese, obra/le, autor/andre-luiz, autor/chico-xavier, autor/waldo-vieira, autor/kardec, grau/intermediario, tema/prece-caridade]
 atualizado_em: 2026-07-12
 status: ativo
+buscas: [evangelho em casa com a família, como fazer culto do evangelho, reunião evangélica em casa, leitura do evangelho no lar, culto do evangelho sem médium, evangelho na família roteiro, oração e leitura da família espírita]
 ---
 
 # Culto do Evangelho no lar

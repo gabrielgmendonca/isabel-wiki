@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier]
 tags: [ministerios, governadoria, nosso-lar, colonia-espiritual, andre-luiz, chico-xavier, organizacao-espiritual, autor/andre-luiz, autor/chico-xavier, grau/intermediario, tema/vida-futura, tema/sociedade]
 atualizado_em: 2026-05-26
 status: rascunho
+buscas: [seis ministérios nosso lar, colônia espiritual nosso lar, governador de nosso lar, 72 ministros colônia espiritual, quem governa nosso lar, estrutura de nosso lar andré luiz, colônias alvorada nova e moradia]
 ---
 
 # Ministérios de Nosso Lar

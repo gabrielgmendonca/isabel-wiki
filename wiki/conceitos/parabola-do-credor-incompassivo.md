@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, credor-incompassivo, perdao, caridade, proximo, obra/ese, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/jesus, tema/prece-caridade]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [servo que não perdoou a dívida, rei perdoa dívida e servo não perdoa, dez mil talentos parábola, perdoar para ser perdoado por deus, credor incompassivo o que significa, devedor que cobrou o colega pequeno]
 ---
 
 # Parábola do credor incompassivo

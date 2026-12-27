@@ -4,6 +4,7 @@ fontes: [ESE, OPE]
 tags: [parabola, jesus, bom-pastor, porta-das-ovelhas, caridade, missao, obra/ese, obra/ope, autor/kardec, grau/intermediario, tema/jesus, tema/moral]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [eu sou a porta das ovelhas, bom pastor que dá a vida, mercenário foge do lobo, ladrão que pula o muro do aprisco, jesus se diz o bom pastor, pastor entra pela porta do curral]
 ---
 
 # Parábola do bom Pastor

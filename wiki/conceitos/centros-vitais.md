@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier]
 tags: [centros-vitais, corpo-espiritual, perispirito, psicossoma, andre-luiz, fisiologia-sutil, autor/andre-luiz, autor/chico-xavier, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-04-27
 status: rascunho
+buscas: [sete centros vitais do corpo espiritual, epífise glândula da vida espiritual, centro coronário o que é, chakras na visão espírita, perispírito tem centros de energia, centros de força e mediunidade]
 ---
 
 # Centros vitais

@@ -4,6 +4,7 @@ fontes: [LM, André Luiz/Chico Xavier, Chico Xavier]
 tags: [animismo, mediunidade, mediuns, identidade-dos-espiritos, obsessao, andre-luiz, autor/kardec, autor/andre-luiz, autor/chico-xavier, tema/mediunidade, obra/lm, grau/intermediario]
 atualizado_em: 2026-10-04
 status: rascunho
+buscas: [o que é animismo espirita, médium influencia a mensagem, fenômeno produzido pelo próprio médium, animismo e hipnose diferença, flammarion dinamogeno o que é, médium sonambulo e extatico, quando a mensagem vem do médium e não do espírito]
 ---
 
 # Animismo

@@ -4,6 +4,7 @@ fontes: [LE, Gênese]
 tags: [materia, elementos-gerais-do-universo, trindade-universal, unidade-da-materia, fluido-cosmico-universal, criacao, autor/kardec, grau/intermediario, tema/deus, obra/le, obra/genese]
 atualizado_em: 2026-11-11
 status: ativo
+buscas: [o que é matéria para o espiritismo, matéria é criação de deus, diferença entre matéria e espírito, estados da matéria que não vemos, matéria segundo kardec, matéria prende o espírito, matéria e espírito elementos do universo]
 ---
 
 # Matéria

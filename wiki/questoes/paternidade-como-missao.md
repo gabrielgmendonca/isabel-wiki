@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [paternidade, familia, missao, responsabilidade, educacao, filhos, obra/le, autor/kardec, grau/introdutorio, lei/reproducao, lei/sociedade, lei/trabalho, tema/sociedade]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [ser pai é uma missão, filho é missão espiritual, por que deus dá filhos para cuidar, pais são responsáveis pelos filhos espiritismo, criança confiada aos pais por deus, missão de criar filhos segundo kardec, a tutela de uma criança é missão]
 ---
 
 # A paternidade é uma missão?

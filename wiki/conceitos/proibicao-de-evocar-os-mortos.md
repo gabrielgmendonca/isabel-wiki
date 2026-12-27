@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, evocacao, lei-mosaica, mediunidade, manifestacoes-espiritas, obra/ci, autor/kardec, grau/intermediario, tema/espiritos, tema/mediunidade]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [espiritismo pode falar com mortos, lei de moisés proíbe espíritos, bíblia proíbe chamar os mortos, levítico proíbe médium, é pecado conversar com espíritos, deuteronômio feitiçaria espiritismo, igreja proíbe contato com mortos, necromancia e espiritismo]
 ---
 
 # Proibição de evocar os mortos

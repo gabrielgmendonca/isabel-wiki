@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [espiritos, cerebro, organismo, faculdades, frenologia, materialismo, livre-arbitrio, perispirito, obra/le, autor/kardec, grau/intermediario, tema/espiritos, tema/livre-arbitrio]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [cérebro gera a inteligência, órgãos do cérebro e personalidade frenologia, a mente depende do cérebro espiritismo, frenologia e faculdades morais, o cérebro produz os sentimentos, livre-arbítrio e cérebro kardec, o corpo determina o caráter da pessoa]
 ---
 
 # Os órgãos não geram as faculdades

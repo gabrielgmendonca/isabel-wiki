@@ -4,6 +4,7 @@ fontes: [LE, Gênese, Léon Denis]
 tags: [deus, causa-primaria, atributos-divinos, providencia, obra/le, obra/genese, autor/kardec, autor/leon-denis, grau/intermediario, tema/deus]
 atualizado_em: 2026-04-26
 status: ativo
+buscas: [prova de que deus existe espiritismo, o que é deus segundo kardec, deus existe provas, atributos de deus espiritismo, quem criou o universo espírita, deus é inteligência suprema, existência de deus causa primária]
 ---
 
 # Deus

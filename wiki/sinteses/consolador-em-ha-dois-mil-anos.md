@@ -4,6 +4,7 @@ fontes: [Emmanuel/Chico Xavier, ESE, LE]
 tags: [consolador, ha-dois-mil-anos, alvoradas-do-reino-do-senhor, muitas-moradas, espírito-de-verdade, desencarnação, publio-lentulus, emmanuel, chico-xavier, obra/ese, obra/le, autor/emmanuel, autor/chico-xavier, autor/kardec, tema/vida-futura, tema/jesus, tema/historia-doutrina, grau/avancado]
 atualizado_em: 2026-10-16
 status: rascunho
+buscas: [promessa do consolador livro há dois mil anos, muitas moradas capítulo emmanuel, almas gêmeas kardec divergência, lívia jesus alvorada do reino do senhor, o que significa consolador prometido, afeição sobrevive à morte kardec]
 ---
 
 # O Consolador anunciado em "Há Dois Mil Anos"

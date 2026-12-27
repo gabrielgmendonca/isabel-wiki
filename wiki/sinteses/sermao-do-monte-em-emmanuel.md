@@ -4,6 +4,7 @@ fontes: [Emmanuel/Chico Xavier, "S. Mateus", "S. Lucas"]
 tags: [sermao-do-monte, sermao-da-montanha, emmanuel, chico-xavier, evangelho, coletanea-evangelica, fonte-viva, pao-nosso, vinha-de-luz, caminho-verdade-e-vida, palavras-de-vida-eterna, autor/emmanuel, autor/chico-xavier, tema/jesus, tema/moral, grau/avancado]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [sermão do monte emmanuel, emmanuel sermão da montanha, bem-aventuranças emmanuel psicografia, o que emmanuel disse sobre sermão do monte, que fazeis de especial emmanuel, emmanuel adversário frutos caridade, sal e luz emmanuel]
 ---
 
 # Sermão do Monte em Emmanuel

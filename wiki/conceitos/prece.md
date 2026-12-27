@@ -4,6 +4,7 @@ fontes: [ESE, LE, NT]
 tags: [prece, oracao, transmissao-do-pensamento, tiago, paulo, filipenses, prece-pelos-doentes, obra/ese, obra/le, lei/adoracao, autor/kardec, autor/tiago, autor/paulo, grau/intermediario, tema/prece-caridade]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [como orar corretamente segundo kardec, a oração muda o destino, oração afasta espíritos obsessores, rezar pelos mortos ajuda, oração do justo tiago 5, orar com o coração, por que minhas orações não são atendidas, oração funciona mesmo espiritismo]
 ---
 
 # Prece

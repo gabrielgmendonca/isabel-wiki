@@ -4,6 +4,7 @@ fontes: [LE, LM, ESE, NT]
 tags: [armadura-de-deus, paulo, efesios, combate-moral, vigilancia, prece, virtudes, obsessao, escala-espirita, obra/le, obra/lm, obra/ese, autor/kardec, autor/paulo, grau/intermediario, lei/justica-amor-caridade, tema/moral]
 atualizado_em: 2026-04-29
 status: ativo
+buscas: [armadura de deus o que é, efésios 6 significado espirita, combate contra espíritos imperfeitos, as seis peças da armadura espiritual, cinto da verdade couraça da justiça, luta moral diária espiritismo, oração e vigilância espirita]
 ---
 
 # Armadura de Deus

@@ -4,6 +4,7 @@ fontes: [LE, C&I, Gênese, Léon Denis]
 tags: [morte, desencarnacao, separacao-alma-corpo, perispirito, vida-espirita, perturbacao, obra/le, obra/ci, obra/genese, autor/kardec, autor/leon-denis, grau/intermediario, tema/vida-futura, tema/encarnacao]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [o que acontece quando morremos espiritismo, alma se separa do corpo, perturbação espiritual depois da morte, individualidade após a morte, o que espíritos sentem ao morrer, apreensão diante da morte]
 ---
 
 # Morte

@@ -4,6 +4,7 @@ fontes: [OPE]
 tags: [morte, transformacao, progresso, reencarnacao, obra/ope, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [o que é morte espiritual, segunda morte do apocalipse, espírito morre para renascer, renascer com novos hábitos espírito, espírito pode ser aniquilado, regeneração progressiva do espírito]
 ---
 
 # Morte espiritual

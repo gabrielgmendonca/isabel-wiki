@@ -4,6 +4,7 @@ fontes: [RE, Gênese, LM]
 tags: [maravilhoso, sobrenatural, milagre, metodologia, leis-naturais, obra/re, obra/genese, obra/lm, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [espiritismo aceita milagres, fenômeno espírita é milagre, apolônio de tiana espiritismo, fato extraordinário ou sobrenatural, origem da palavra milagre, profecia fim do mundo 1911, espiritismo contra milagres]
 ---
 
 # Maravilhoso e sobrenatural

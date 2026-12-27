@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, mostarda, reino, progresso, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [menor semente que vira árvore, reino dos céus cresce pouco a pouco, passarinhos fazem ninho em árvore, fé do tamanho de um grão, exemplo de semente pequena que cresce, o que significa grão de mostarda, coisas pequenas que crescem muito]
 ---
 
 # Parábola do grão de mostarda

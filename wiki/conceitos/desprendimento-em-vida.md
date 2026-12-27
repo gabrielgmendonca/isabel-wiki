@@ -4,6 +4,7 @@ fontes: [LE, LM, Gênese, RE]
 tags: [desprendimento, emancipacao-da-alma, sonambulismo, dupla-vista, bicorporeidade, perispirito, obra/le, obra/lm, obra/genese, obra/re, tema/mediunidade, tema/espiritos, autor/kardec, grau/intermediario]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [espírito sai do corpo estando vivo, desprendimento espiritual em vida, pessoa viva aparecer em outro lugar, laço fluídico com o corpo, encarnado e desencarnado diferença, casos de aparição de vivo espiritismo, sono e alma fora do corpo]
 ---
 
 # Desprendimento em vida

@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [familia, lar, casamento, monogamia, lacos-de-familia, autor/kardec, obra/le, obra/ese, tema/sociedade, tema/moral, tema/encarnacao, lei/sociedade, lei/reproducao, grau/intermediario, lei/trabalho]
 atualizado_em: 2026-05-26
 status: ativo
+buscas: [família segundo o espiritismo, por que a família é importante espírita, laços de família e reencarnação, parentes de outras vidas, crise da família espírita, família é direito natural]
 ---
 
 # Família

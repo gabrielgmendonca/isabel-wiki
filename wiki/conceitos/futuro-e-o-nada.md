@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, niilismo, panteismo, individualidade, alma, futuro, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [o que acontece quando morremos, depois da morte tudo acaba, morrer é o fim de tudo, alma vai para o nada, tem vida depois da morte espirita, medo de deixar de existir]
 ---
 
 # O futuro e o nada

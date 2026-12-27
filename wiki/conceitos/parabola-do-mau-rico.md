@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, mau-rico, lazaro, riqueza, desapego, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [rico e lázaro na porta, mendigo lázaro cheio de chagas, rico que vivia de luxo e sofreu depois, o que acontece com o rico depois da morte, perigo do apego aos bens materiais, lázaro e o rico na outra vida]
 ---
 
 # Parábola do mau rico (o rico e Lázaro)

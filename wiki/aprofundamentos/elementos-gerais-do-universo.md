@@ -4,6 +4,7 @@ fontes: [NT, LE, Gênese, Léon Denis, André Luiz/Chico Xavier+Waldo Vieira, Em
 tags: [trindade-universal, elementos-gerais-do-universo, criacao, materia, espirito, fluido-cosmico-universal, principio-inteligente, unidade-da-materia, materialismo, autor/kardec, autor/leon-denis, autor/andre-luiz, autor/chico-xavier, autor/waldo-vieira, autor/emmanuel, grau/avancado, tema/deus, obra/le, obra/genese]
 atualizado_em: 2026-11-11
 status: ativo
+buscas: [o que existe no universo segundo espiritismo, deus espírito e matéria, o que é o fluido universal, três elementos do universo kardec, o que é a matéria segundo espiritismo, criação eterna deus espiritismo, trindade universal explicação, para que serve a matéria espiritismo]
 ---
 
 # Elementos gerais do Universo — a trindade universal

@@ -4,6 +4,7 @@ fontes: [LE, LM, RE]
 tags: [escala-espirita, classificacao, ordens, obra/le, obra/lm, obra/re, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-04-29
 status: ativo
+buscas: [níveis dos espíritos no espiritismo, classes de espíritos segundo kardec, espíritos puros e espíritos imperfeitos, como os espíritos se classificam, espírito bom ou mau escala, graus de evolução dos espíritos]
 ---
 
 # Escala Espírita

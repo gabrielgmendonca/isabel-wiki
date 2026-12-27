@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier]
 tags: [camaras-de-retificacao, nosso-lar, ministerio-da-regeneracao, sofredores, perispirito, andre-luiz, chico-xavier, autor/andre-luiz, autor/chico-xavier, grau/intermediario, tema/vida-futura, tema/sofrimento]
 atualizado_em: 2026-05-26
 status: rascunho
+buscas: [lugar para espíritos perturbados depois da morte, hospital no mundo espiritual para quem está confuso, onde ficam os espíritos que enlouqueceram após morrer, contrabandistas na vida eterna, crente que acredita e não pratica no além, espíritos resgatados do umbral para onde vão, andré luiz primeiro serviço nosso lar]
 ---
 
 # Câmaras de Retificação

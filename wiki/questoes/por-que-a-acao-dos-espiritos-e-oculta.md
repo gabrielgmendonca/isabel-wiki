@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [anjos-guardiaes, espiritos-protetores, livre-arbitrio, progresso, responsabilidade, obra/le, autor/kardec, grau/introdutorio, lei/liberdade, tema/espiritos, tema/livre-arbitrio]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [por que os espíritos não se mostram, anjo da guarda não aparece por que, espíritos protegem mas não aparecem, por que a proteção espiritual é invisível, por que deus não mostra o anjo da guarda, livre arbítrio e proteção espiritual, por que os espíritos bons não se mostram]
 ---
 
 # Por que é oculta a ação dos Espíritos sobre a nossa existência?

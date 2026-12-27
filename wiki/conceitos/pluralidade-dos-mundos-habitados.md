@@ -4,6 +4,7 @@ fontes: [LE, ESE, Chico Xavier]
 tags: [cosmologia, mundos-habitados, vida-extraterrestre, flammarion, narracoes-do-infinito, lumen, urania, estela, obra/le, obra/ese, autor/kardec, grau/intermediario, tema/vida-futura, autor/flammarion]
 atualizado_em: 2026-10-04
 status: ativo
+buscas: [existe vida em outros planetas segundo kardec, tem alienígenas no espaço espírita, vida extraterrestre espiritismo, marte e vênus são habitados, chico xavier vida em outros mundos, vida em todos os planetas, extraterrestres existem kardec]
 ---
 
 # Pluralidade dos mundos habitados

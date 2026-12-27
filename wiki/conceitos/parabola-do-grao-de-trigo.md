@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, grao-de-trigo, desapego, expiacao, progresso, obra/ese, autor/kardec, grau/intermediario, lei/destruicao, lei/progresso, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [se o grão não morrer não dá fruto, quem ama a vida perde, renúncia traz frutos espirituais, significado grão de trigo que morre, apego à vida atrapalha, jesus fala de morrer e dar fruto]
 ---
 
 # Parábola do grão de trigo

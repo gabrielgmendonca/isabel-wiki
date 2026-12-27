@@ -4,6 +4,7 @@ fontes: [LM, LE]
 tags: [psicografia, identidade, comunicacoes, obsessao, escala-espirita, mediunidade, obra/lm, obra/le, autor/kardec, grau/avancado, tema/mediunidade]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [como saber se psicografia é verdadeira, mensagem psicografada falsa como identificar, como verificar comunicação espiritual, comunicação apócrifa kardec, médium mentiroso como saber, critério para aceitar mensagem mediúnica, espírito mistificador como reconhecer, fraude em psicografia kardec]
 ---
 
 # Como avaliar a veracidade de mensagens psicografadas

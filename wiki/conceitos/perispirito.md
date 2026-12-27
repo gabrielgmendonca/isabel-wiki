@@ -4,6 +4,7 @@ fontes: [LE, LM, Gênese, C&I, Chico Xavier]
 tags: [perispirito, corpo-espiritual, fluidos, fluido-cosmico, obra/le, obra/lm, obra/genese, obra/ci, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-10-04
 status: ativo
+buscas: [corpo espiritual o que é, corpo espiritual depois da morte, envoltório do espírito, o que liga a alma ao corpo, corpo astral existe, corpo bioplasmico kirlian, substância do espírito kardec]
 ---
 
 # Perispírito

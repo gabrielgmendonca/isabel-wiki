@@ -4,6 +4,7 @@ fontes: [LE, Gênese, LM]
 tags: [encarnacao, perispirito, espirito, corpo, ligacao, obra/le, obra/genese, obra/lm, autor/kardec, grau/intermediario, tema/encarnacao]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [como o espírito se liga ao corpo, o que é perispírito, quando o espírito entra no corpo, espírito se desliga do corpo na morte, corpo e alma ligação explicação, o que une espírito e corpo, união do espírito à matéria, desligamento do espírito na morte]
 ---
 
 # Ligação Espírito-corpo

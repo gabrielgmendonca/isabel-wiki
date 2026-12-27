@@ -4,6 +4,7 @@ fontes: [ESE, LE, NT]
 tags: [trilha, decisao, prece, livre-arbitrio, providencia, intuicao, obra/ese, obra/le, autor/kardec, lei/adoracao, lei/liberdade]
 atualizado_em: 2026-12-24
 status: ativo
+buscas: [cargo difícil de decidir o que fazer, como decidir entre duas opções na vida, devo trocar de emprego espiritismo, dúvida sobre casamento o que fazer, decidir se separar espírita, espiritismo ajuda a tomar decisão, pai doente como cuidar espírita, orar antes de tomar decisão importante]
 ---
 
 # Decisões de vida difíceis

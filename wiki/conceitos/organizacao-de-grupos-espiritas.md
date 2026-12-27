@@ -4,6 +4,7 @@ fontes: [LM, RE]
 tags: [grupos, sociedades, reunioes, organizacao, regulamento, pratica-espirita, obra/lm, obra/re, autor/kardec, grau/intermediario, tema/historia-doutrina]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [como formar grupo espirita, regulamento de centro espirita kardec, como organizar reuniao espirita, admissao de medium em grupo espirita, sociedade parisiense de estudos espiritas, neutralidade litургica grupo espirita]
 ---
 
 # Organização de grupos espíritas

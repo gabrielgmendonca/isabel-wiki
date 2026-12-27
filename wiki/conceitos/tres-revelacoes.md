@@ -4,6 +4,7 @@ fontes: [ESE, Léon Denis]
 tags: [tres-revelacoes, moises, cristo, espiritismo, revelacao, obra/ese, autor/kardec, autor/leon-denis, grau/intermediario, tema/historia-doutrina]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [lei de moisés e lei de cristo, lei do temor e lei do amor, três fases da revelação divina, por que a bíblia mudou, terceira revelação de deus, revelação progressiva de deus, diferença entre antigo e novo testamento, lei da razão e da fé]
 ---
 
 # Três revelações

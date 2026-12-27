@@ -4,6 +4,7 @@ fontes: [LE, Gênese]
 tags: [principio-inteligente, espirito, materia, escala-dos-seres, individualidade, obra/le, obra/genese, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-06-01
 status: ativo
+buscas: [o que é espírito segundo kardec, animais têm espírito, a inteligência não vem da matéria, origem da alma segundo espiritismo, animais tem alma kardec, de onde vem o espírito, metempsicose é verdade, princípio vital e espírito diferença]
 ---
 
 # Princípio inteligente

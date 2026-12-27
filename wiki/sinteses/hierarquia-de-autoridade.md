@@ -4,6 +4,7 @@ fontes: [LE, LM, ESE, C&I, Gênese, OPE, OQE, Léon Denis]
 tags: [hierarquia, autoridade, evangelhos, novo-testamento, jesus, paulo, apostolos, pentateuco, codificacao, fontes, obra/le, obra/lm, obra/ese, obra/ci, obra/genese, obra/ope, obra/oqe, lei/justica-amor-caridade, autor/kardec, autor/leon-denis, autor/paulo, grau/avancado, tema/historia-doutrina]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [ordem de importância das fontes espíritas, quem tem mais autoridade kardec ou chico, evangelhos ou kardec qual vale mais, hierarquia das obras espíritas, regra de ouro kardec prevalece, sol e telescópio analogia espiritismo, paulo pedro tiago autoridade espiritismo]
 ---
 
 # Hierarquia de autoridade

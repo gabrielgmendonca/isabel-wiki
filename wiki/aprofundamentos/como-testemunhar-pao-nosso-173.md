@@ -4,6 +4,7 @@ fontes: [Emmanuel/Chico Xavier, ESE, LE, C&I, André Luiz/Chico Xavier, Humberto
 tags: [testemunho, exemplificacao, pao-nosso, atos-dos-apostolos, pentecostes, consolador, reforma-íntima, serviço, pregação, emmanuel, chico-xavier, obra/ese, obra/le, obra/ci, autor/emmanuel, autor/chico-xavier, autor/andre-luiz, autor/humberto-de-campos, autor/kardec, grau/avancado, lei/trabalho, lei/justica-amor-caridade, tema/moral, tema/jesus]
 atualizado_em: 2026-09-04
 status: ativo
+buscas: [como ser testemunha de jesus, o que é receber o poder do espírito santo, não basta não fazer o mal, ser bom não é suficiente pra salvação, ser cristão de verdade na prática, pão nosso 173 testemunhar, não preciso de título pra servir, o que é um preposto de jesus]
 ---
 
 # Como testemunhar — *Pão Nosso*, cap. 173

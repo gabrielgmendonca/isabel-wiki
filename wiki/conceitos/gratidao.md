@@ -4,6 +4,7 @@ fontes: [LE, ESE, NT]
 tags: [gratidao, eucharistia, paulo, filipenses, colossenses, joanna-de-angelis, divaldo-franco, contentamento, lei-de-adoracao, virtude, obra/le, obra/ese, autor/kardec, autor/paulo, autor/joanna-de-angelis, autor/divaldo-franco, grau/intermediario, lei/adoracao, lei/justica-amor-caridade, tema/moral, tema/prece-caridade]
 atualizado_em: 2026-05-08
 status: ativo
+buscas: [agradecer a deus faz bem, como ser grato na vida, gratidao espirita o que é, orar agradecendo, ser grato em momentos dificeis, gratidao melhora a vida]
 ---
 
 # Gratidão

@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, fermento, reino, transformacao, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [fermento na massa de farinha, reino dos céus como fermento, três medidas de farinha levedadas, ação silenciosa do evangelho, mulher mistura fermento na farinha, parábola do fermento significado]
 ---
 
 # Parábola do fermento

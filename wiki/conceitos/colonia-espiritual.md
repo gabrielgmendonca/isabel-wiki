@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LE]
 tags: [colonia-espiritual, andre-luiz, nosso-lar, ministerios, governadoria, esfera-de-transicao, erraticidade, obra/le, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/historia-doutrina]
 atualizado_em: 2026-04-27
 status: rascunho
+buscas: [colônia espiritual o que é, cidade no plano espiritual nosso lar, lugar onde espíritos moram após morrer, zona de transição entre planetas espíritos, outras colônias espirituais nos livros, onde vão os recém-chegados ao mundo espiritual]
 ---
 
 # Colônia espiritual

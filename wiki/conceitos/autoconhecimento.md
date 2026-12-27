@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [autoconhecimento, reforma-intima, moral, livre-arbitrio, autor/kardec, autor/joanna-de-angelis, obra/le, obra/ese, tema/moral, tema/livre-arbitrio, lei/justica-amor-caridade, grau/intermediario]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [como me conhecer melhor, conhece-te a ti mesmo kardec, meio mais eficaz de se melhorar, exame de consciência diário, como descobrir meus defeitos, autoconhecimento joanna de angelis, autoconhecimento e reforma íntima, identificar meus próprios defeitos]
 ---
 
 # Autoconhecimento

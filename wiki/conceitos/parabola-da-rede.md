@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, rede, reino, juizo, triagem, obra/ese, autor/kardec, grau/intermediario, tema/jesus, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [rede de pesca reino dos céus, peixes bons e ruins separados, separação dos bons e maus no fim, parábola dos peixes na rede, pescadores separam os peixes, juízo final rede jogada no mar]
 ---
 
 # Parábola da rede

@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [desapego, riqueza, materialismo, desprendimento, obra/ese, obra/le, lei/conservacao, lei/igualdade, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [apego ao dinheiro espiritismo, riqueza é pecado kardec, servir a deus e mamon, parábola do rico e camelo, como desapegar das coisas materiais, usar dinheiro com caridade espírita, mal do dinheiro segundo espiritismo]
 ---
 
 # Desapego dos bens terrenos

@@ -4,6 +4,7 @@ fontes: [LE, ESE, NT]
 tags: [homem-velho, homem-novo, reforma-intima, paulo, romanos, efesios, colossenses, vontade, transformacao, obra/le, obra/ese, lei/justica-amor-caridade, autor/kardec, autor/paulo, grau/intermediario, lei/adoracao, lei/liberdade, tema/moral]
 atualizado_em: 2026-04-29
 status: ativo
+buscas: [homem velho e homem novo biblia, trocar o velho homem por novo, reforma intima espirita o que é, mudar de atitude paulo, vencer maus habitos espiritismo, transformacao moral diaria]
 ---
 
 # Homem velho / homem novo

@@ -4,6 +4,7 @@ fontes: [ESE, "Em torno do Mestre"]
 tags: [parabola, jesus, semeador, evangelho, moral, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [semente caiu em pedregal e espinhos, quatro tipos de terreno parábola, semente na beira do caminho, explicação parábola do semeador, como receber a palavra de deus, espíritas e a doutrina como sementes]
 ---
 
 # Parábola do semeador

@@ -4,6 +4,7 @@ fontes: [LE, LM, RE, OPE, André Luiz/Chico Xavier, André Luiz/Chico Xavier+Wal
 tags: [sonhos, sono, emancipacao, perispirito, obra/le, obra/lm, obra/re, obra/ope, autor/kardec, autor/leon-denis, autor/andre-luiz, autor/chico-xavier, autor/joanna-de-angelis, autor/divaldo-franco, grau/intermediario, tema/mediunidade, lei/justica-amor-caridade]
 atualizado_em: 2026-05-13
 status: ativo
+buscas: [o espírito dorme quando eu durmo, por que esqueço o sonho, sonho com pessoa que morreu, sonhar com quem já faleceu, meu espírito sai do corpo dormindo, pesadelo é criação do pensamento, sonho é visita do espírito, sono é irmão da morte, sonhos têm significado espiritual]
 ---
 
 # Sonhos

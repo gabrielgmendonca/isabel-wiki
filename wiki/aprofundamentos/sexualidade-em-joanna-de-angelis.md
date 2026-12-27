@@ -4,6 +4,7 @@ fontes: [Joanna de Ângelis/Divaldo Franco, LE, ESE, LM]
 tags: [sexualidade, sexo, casamento, separacao, homossexualidade, amor-eros, anima-animus, self-assexuado, sublimacao, sexolatria, neurobiologia, joanna-de-angelis, divaldo-franco, lei/reproducao, obra/le, obra/ese, obra/lm, autor/joanna-de-angelis, autor/divaldo-franco, autor/kardec, grau/avancado, lei/igualdade, lei/justica-amor-caridade, tema/sociedade, tema/moral, lei/destruicao, tema/encarnacao]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [joanna de angelis sobre homossexualidade, amor e eros segundo joanna, edipo e electra espiritismo, sexolatria o que é joanna, joanna de angelis separacao de casal, diferença de sexo masculino feminino encarnação, sexualidade e self espiritual]
 ---
 
 # Sexualidade em Joanna de Ângelis

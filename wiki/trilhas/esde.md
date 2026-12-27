@@ -4,6 +4,7 @@ fontes: [LE, ESE, LM]
 tags: [trilha, esde, evangelizacao, grupos-de-estudo, obra/le, obra/ese, obra/lm, autor/kardec, lei/adoracao, lei/conservacao, lei/destruicao, lei/igualdade, lei/justica-amor-caridade, lei/liberdade, lei/progresso, lei/reproducao, lei/sociedade, lei/trabalho]
 atualizado_em: 2026-12-24
 status: ativo
+buscas: [material para aula de evangelização infantil, como preparar aula do esde, apostila esde módulo estudo, aula de evangelização para crianças, roteiro de estudo do esde, estudo sistematizado da doutrina espírita, aula para jovens no centro espírita]
 ---
 
 # Estudos doutrinários — ESDE e evangelização

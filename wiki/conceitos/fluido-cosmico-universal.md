@@ -4,6 +4,7 @@ fontes: [LE, ESE, Gênese, RE, André Luiz/Chico Xavier]
 tags: [fluido-cosmico-universal, materia-cosmica, eter, materia, criacao, andre-luiz, obra/le, obra/ese, obra/genese, obra/re, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/deus]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [o que é fluido cósmico universal, matéria primitiva do universo, éter espiritismo o que é, substância que preenche o espaço, fluido cósmico e plasma divino, matéria cósmica primitiva]
 ---
 
 # Fluido cósmico universal

@@ -4,6 +4,7 @@ fontes: [Emmanuel/Chico Xavier, LE, ESE, LM, Chico Xavier]
 tags: [sexualidade, sexo, casamento, divorcio, aborto, homossexualidade, abstinencia, energia-sexual, emmanuel, lei/reproducao, obra/le, obra/ese, obra/lm, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/avancado, lei/igualdade, tema/sociedade, tema/moral]
 atualizado_em: 2026-10-04
 status: rascunho
+buscas: [emmanuel sobre namoro e casamento, homossexualidade segundo emmanuel, emmanuel sobre adulterio e prostituicao, família como educandario espirita, emmanuel celibato e abstinencia, não proibição mas educação sexualidade, emmanuel sobre divorcio e casamento infeliz]
 ---
 
 # Sexualidade em Emmanuel

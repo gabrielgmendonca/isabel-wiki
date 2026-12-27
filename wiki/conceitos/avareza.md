@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [avareza, vicio, desapego, caridade, bens-terrenos, obra/ese, obra/le, lei/conservacao, autor/kardec, grau/intermediario, tema/moral]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [avareza o que é, apego ao dinheiro é pecado, não consigo dar nada aos outros, bens materiais são depósitos de deus, parábola do rico avarento, avarento segundo kardec, medo de gastar dinheiro egoísmo, desapego dos bens materiais]
 ---
 
 # Avareza

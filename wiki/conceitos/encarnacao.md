@@ -4,6 +4,7 @@ fontes: [LE, ESE]
 tags: [encarnacao, expiacao, missao, provas, obra/le, obra/ese, autor/kardec, grau/intermediario, tema/encarnacao]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [por que a alma reencarna, para que serve nascer de novo, reencarnação e missão de vida, por que sofremos nesta vida espírita, por que deus nos faz encarnar, encarnar para ser perfeito]
 ---
 
 # Encarnação

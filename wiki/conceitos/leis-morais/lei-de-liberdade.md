@@ -5,6 +5,7 @@ fontes: [LE]
 tags: [liberdade, livre-arbitrio, escravidao, consciencia, fatalidade, lei-moral, obra/le, lei/liberdade, autor/kardec, grau/intermediario, tema/livre-arbitrio]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [quanto de liberdade o ser humano tem, livre-arbítrio existe ou tudo está escrito, posso pensar o que quiser espiritismo, liberdade de consciência kardec, escravidão é contra a lei de deus, o que é fatalidade na vida, por que acontecem coisas boas e ruins por sorte, sou responsável pelos meus atos]
 ---
 
 # Lei de liberdade

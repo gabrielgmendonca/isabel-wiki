@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, ceu, felicidade, progresso-espiritual, mundos-superiores, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-04-06
 status: ativo
+buscas: [onde fica o céu segundo o espiritismo, céu é um lugar, céu é estado moral, onde está o céu em toda parte, felicidade depois da morte depende de quê, o que é céu para espírita]
 ---
 
 # Céu

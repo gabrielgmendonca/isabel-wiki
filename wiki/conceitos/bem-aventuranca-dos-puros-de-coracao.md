@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, pureza, coracao, jesus, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-20
 status: ativo
+buscas: [bem-aventurados os puros de coração, verão a deus significado, pureza de intenção pensamento, mãos não lavadas pureza ritual, pureza de coração e criança, pensar mal é pecado, o que é ter coração puro, responsabilidade pelos pensamentos]
 ---
 
 # Bem-aventurança dos puros de coração

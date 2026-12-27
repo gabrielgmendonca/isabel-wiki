@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [mundos, felicidade, espiritualidade-superior, obra/ese, obra/le, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-05-01
 status: ativo
+buscas: [mundo onde so existe o bem, como e a vida em planeta feliz, mundos superiores sem sofrimento, o que sao mundos felizes espiritismo, existe planeta sem dor e maldade, onde o bem vence o mal no universo]
 ---
 
 # Mundos felizes

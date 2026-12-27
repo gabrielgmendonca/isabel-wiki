@@ -4,6 +4,7 @@ fontes: [LM, Gênese, OPE, André Luiz/Chico Xavier]
 tags: [ideoplastia, formas-pensamentos, materializacao, ectoplasmia, mediunidade, andre-luiz, autor/kardec, autor/andre-luiz, autor/chico-xavier, tema/mediunidade, obra/lm, obra/genese, obra/ope, grau/intermediario]
 atualizado_em: 2026-05-03
 status: rascunho
+buscas: [materializacao de espiritos o que é, pensamento cria forma fluidica, formas pensamento espiritismo, tangibilizacao espirito explicacao, fenomeno de aparicao espirita, pensar muito cria algo real]
 ---
 
 # Ideoplastia

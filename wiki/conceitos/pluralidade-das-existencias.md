@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [pluralidade-existencias, reencarnacao, existencias-sucessivas, obra/le, autor/kardec, grau/intermediario, tema/encarnacao]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [quantas vidas a gente tem, vivemos varias vidas, muitas encarnações até a perfeição, pitágoras e a metempsicose, já fomos outras pessoas, lei da natureza várias vidas, quantas vezes reencarnamos]
 ---
 
 # Pluralidade das existências

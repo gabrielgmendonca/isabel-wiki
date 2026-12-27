@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, paz, pacificadores, jesus, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-20
 status: ativo
+buscas: [bem-aventurados os pacificadores, serão chamados filhos de deus, ser pacificador na família, cólera inimiga da paz, como promover a paz entre pessoas, pacificadores e apaziguadores diferença, bem-aventurados os pacíficos, paz interior como condição]
 ---
 
 # Bem-aventurança dos pacificadores

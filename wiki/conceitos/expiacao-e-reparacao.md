@@ -4,6 +4,7 @@ fontes: [C&I]
 tags: [ceu-e-inferno, expiacao, reparacao, arrependimento, justica-divina, reencarnacao, obra/ci, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/sofrimento]
 atualizado_em: 2026-04-16
 status: ativo
+buscas: [como apagar uma falta, arrependimento expiação e reparação, reparar o mal que fiz, perdão de pecados segundo espiritismo, consequência dos meus erros, justiça divina e reparação]
 ---
 
 # Expiação e reparação

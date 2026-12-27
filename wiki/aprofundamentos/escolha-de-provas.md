@@ -24,6 +24,7 @@ tags:
   - autor/emmanuel
 atualizado_em: 2026-05-31
 status: rascunho
+buscas: [escolhemos nossas provas antes de nascer, posso escolher minha prova de vida, por que escolhi essa dificuldade, escolha de provas livro dos espíritos, prova ou expiação diferença, por que escolher prova difícil, remédio amargo prova espiritismo, gente com vício escolhe prova assim]
 ---
 
 # Escolha de provas (LE, Parte 2, Cap. VI, q. 258–273)

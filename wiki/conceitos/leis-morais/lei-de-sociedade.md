@@ -5,6 +5,7 @@ fontes: [LE, ESE]
 tags: [sociedade, convivio, familia, insulamento, lei-moral, obra/le, obra/ese, lei/sociedade, autor/kardec, grau/intermediario, tema/sociedade]
 atualizado_em: 2026-04-19
 status: ativo
+buscas: [precisamos viver em sociedade segundo kardec, é certo viver isolado do mundo, voto de silêncio espiritismo, por que o homem precisa de outras pessoas, família e laços de sangue kardec, vida de eremita é espiritual, o progresso depende do convívio social, o homem foi feito para viver em grupo]
 ---
 
 # Lei de sociedade

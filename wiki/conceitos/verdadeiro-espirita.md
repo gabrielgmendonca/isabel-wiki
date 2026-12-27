@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [espirita, caridade, perfeicao-moral, pratica, moral, obra/ese, obra/le, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/moral, tema/prece-caridade]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [o que é ser espírita de verdade, espírita cristão, três categorias de espíritas, espírita só de nome, crer e praticar a doutrina, quem é verdadeiro espírita, moral do espírita cristão, reforma íntima e crença]
 ---
 
 # Verdadeiro espírita

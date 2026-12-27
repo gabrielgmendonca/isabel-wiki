@@ -4,6 +4,7 @@ fontes: [C&I, LE]
 tags: [separacao, reencontro, morte, vida-espirita, familia, afeto, obra/ci, obra/le, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [morte separa só o corpo, reencontrar quem já morreu, quem morreu continua me amando, vou rever meus pais no céu, laços de amor depois da morte, reencontro na vida espiritual, morte não separa para sempre, pai e filho se reconhecem]
 ---
 
 # Separação e reencontro

@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [bem-aventurancas, sermao-da-montanha, perseguicao, justica, jesus, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-20
 status: ativo
+buscas: [bem-aventurados os perseguidos, sofrer perseguição por causa do espiritismo, perseguido por ser espírita, prece pelos inimigos do espiritismo, perseguidos pela justiça significado, mortificação do corpo fortalece alma, críticas ao espiritismo como reagir, perseguição verdadeira e desaprovação]
 ---
 
 # Bem-aventurança dos perseguidos pela justiça

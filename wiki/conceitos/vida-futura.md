@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [vida-futura, pos-morte, espiritualidade, obra/ese, obra/le, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [o que acontece depois da morte, a vida continua depois da morte, morte não é o fim, existe vida depois da morte, a morte é libertação, penas e gozos depois da morte, crença na vida futura, estados da alma depois da morte]
 ---
 
 # Vida futura

@@ -4,6 +4,7 @@ fontes: [LM, ESE, André Luiz/Chico Xavier]
 tags: [mercantilizacao-da-mediunidade, mediunidade-interesseira, simonia, mediunidade, andre-luiz, os-mensageiros, obra/lm, obra/ese, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, lei/trabalho, tema/mediunidade]
 atualizado_em: 2026-04-28
 status: rascunho
+buscas: [cobrar por consulta mediúnica, médium cobra dinheiro espiritismo, psicografia por encomenda paga, simão o mago espiritismo, doação sugerida em centro espírita, consulta espiritual paga pode, caso acelino mediunidade]
 ---
 
 # Mercantilização da mediunidade

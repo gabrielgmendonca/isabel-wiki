@@ -4,6 +4,7 @@ fontes: [meta]
 tags: [glossario, meta, dicionario]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [o que significa termo espírita, glossário de termos espíritas, significado de palavras do espiritismo, dicionário espírita termos, o que quer dizer fluido espírita, palavras espíritas explicadas]
 ---
 
 # Glossário espírita

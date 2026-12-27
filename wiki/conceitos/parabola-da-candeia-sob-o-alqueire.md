@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, candeia, alqueire, divulgacao, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [candeia debaixo da cama, esconder a luz que recebi, não guardar o conhecimento espírita, onde colocar a vela acesa, devo compartilhar o que sei com os outros, luz não pode ficar escondida]
 ---
 
 # Parábola da candeia sob o alqueire

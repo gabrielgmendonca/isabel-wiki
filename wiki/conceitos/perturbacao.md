@@ -4,6 +4,7 @@ fontes: [C&I, LE, LM]
 tags: [ceu-e-inferno, perturbacao, morte, desencarnacao, perispirito, desprendimento, obra/ci, obra/le, obra/lm, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [o que acontece após a morte, a alma sente dor na morte, espírito demora a perceber que morreu, morte violenta como fica o espírito, tempo confuso depois da morte, desmaio na hora da morte espírito, espírito não sabe que está morto]
 ---
 
 # Perturbação

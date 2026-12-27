@@ -4,6 +4,7 @@ fontes: [LE, Hammed/Francisco do Espírito Santo Neto]
 tags: [dores-da-alma, sete-pecados-capitais, psicologia-espirita, imperfeicoes, progresso-espiritual, hammed, obra/le, autor/hammed, autor/kardec, grau/intermediario, lei/conservacao, lei/destruicao, lei/igualdade, lei/justica-amor-caridade, lei/liberdade, lei/reproducao, lei/sociedade, lei/trabalho, tema/moral]
 atualizado_em: 2026-05-04
 status: ativo
+buscas: [dores da alma hammed, sete pecados capitais espiritismo, inveja orgulho ira espiritismo, defeitos morais como superar, pecados capitais segundo espiritismo, imperfeições humanas evolução espírita, livro as dores da alma resumo]
 ---
 
 # Dores da Alma

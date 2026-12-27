@@ -5,6 +5,7 @@ fontes: [LE, ESE, C&I, Gênese, RE, NT, Irmão X/Chico Xavier, Emmanuel/Chico Xa
 tags: [destruicao, guerra, pena-de-morte, crueldade, flagelos, duelo, assassínio, legítima-defesa, lei-moral, obra/le, lei/destruicao, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/moral, tema/sociedade, obra/ese, obra/genese, obra/ci, obra/re]
 atualizado_em: 2026-12-07
 status: ativo
+buscas: [é pecado matar em guerra segundo espiritismo, a pena de morte é permitida por deus, duelo é lei de destruição, por que existem flagelos e catástrofes, destruição é lei natural de deus, matar bandido em legítima defesa espírita, o que acontece com quem é executado, guerra em nome de deus é certa]
 ---
 
 # Lei de destruição

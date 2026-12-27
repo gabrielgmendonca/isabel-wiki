@@ -4,6 +4,7 @@ fontes: [LE, ESE, LM, "C&I", Gênese]
 tags: [trilha, leitura, pentateuco, obra/le, obra/ese, obra/lm, obra/ci, obra/genese, autor/kardec]
 atualizado_em: 2026-12-24
 status: ativo
+buscas: [ordem para ler os livros de kardec, qual livro espírita ler primeiro, livros do pentateuco espírita, ordem de leitura das obras de kardec, o que ler depois do livro dos espíritos, livros espíritas para quem já conhece o básico, leitura depois dos primeiros passos espiritismo]
 ---
 
 # Leitura livre — roteiro pelas obras

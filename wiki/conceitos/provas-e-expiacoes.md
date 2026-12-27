@@ -4,6 +4,7 @@ fontes: [LE, C&I, ESE, NT]
 tags: [provas, expiacoes, reencarnacao, sofrimento, justica-divina, livre-arbitrio, hebreus, obra/le, obra/ci, obra/ese, autor/kardec, grau/intermediario, lei/liberdade, tema/sofrimento]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [por que sofro tanto, diferença entre prova e expiação, sofrimento é castigo de deus, escolhi minhas provas antes de nascer, por que pessoas boas sofrem, as dores da vida têm causa, sofrimento como missão espírita]
 ---
 
 # Provas e expiações

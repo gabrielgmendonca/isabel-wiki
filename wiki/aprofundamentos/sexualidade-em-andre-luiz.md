@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, André Luiz/Chico Xavier+Waldo Vieira, LE]
 tags: [sexualidade, sexo, matrimonio, divorcio, aborto, centro-genesico, casa-mental, no-mundo-maior, sexo-e-destino, possessao-partilhada, almas-irmas, andre-luiz, lei/reproducao, obra/le, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/avancado, lei/igualdade, tema/historia-doutrina, tema/encarnacao]
 atualizado_em: 2026-05-04
 status: rascunho
+buscas: [sexo e espiritismo o que é pecado, andre luiz sobre sexo e desejo, aborto segundo andre luiz, centro genesico o que é, divorcio segundo andre luiz, sexo serve pra quê na vida espiritual, sexualidade e destino espirita]
 ---
 
 # Sexualidade em André Luiz

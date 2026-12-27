@@ -4,6 +4,7 @@ fontes: [RE, OPE]
 tags: [constituicao-do-espiritismo, organizacao, comite-central, sucessao-kardec, instituicoes-espiritas, cismas, autor/kardec, obra/re, obra/ope, grau/avancado, tema/historia-doutrina]
 atualizado_em: 2026-05-03
 status: ativo
+buscas: [constituição do espiritismo kardec, comitê central de doze membros espiritismo, como organizar centro espírita, chefe individual no espiritismo proibido, obras póstumas constituição kardec, cismas no espiritismo como evitar]
 ---
 
 # Constituição do Espiritismo

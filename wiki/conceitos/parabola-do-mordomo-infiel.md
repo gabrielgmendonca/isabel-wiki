@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, mordomo-infiel, administrador-infiel, riqueza, desapego, obra/ese, autor/kardec, grau/intermediario, lei/igualdade, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [mordomo que reduziu dívidas do patrão, administrador desonesto elogiado por jesus, filhos da luz e filhos deste mundo, usar bens materiais para o bem, mordomo esperto explicação parábola, prudência para o futuro espiritual]
 ---
 
 # Parábola do mordomo infiel (o administrador prudente)

@@ -4,6 +4,7 @@ fontes: [LM]
 tags: [manifestacoes, fenomenos, mesas-girantes, aparicoes, fluidos, obra/lm, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-12-25
 status: ativo
+buscas: [mesa girando espiritismo, fenômenos físicos dos espíritos, espíritos agem sobre a matéria, batidas e movimentos de objetos espíritas, manifestações inteligentes e espontâneas, como espíritos mostram presença, fenômenos espíritas explicação racional]
 ---
 
 # Manifestações espíritas

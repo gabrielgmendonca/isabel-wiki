@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, lavradores-maus, responsabilidade, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [vinha arrendada a lavradores maus, lavradores que mataram o filho do dono, parábola da vinha e os servos mortos, o que fará o senhor da vinha, pedra angular parábola lavradores, lavradores ingratos com deus]
 ---
 
 # Parábola dos lavradores maus

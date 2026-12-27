@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [leis-naturais, influencia-dos-espiritos, milagres, providencia, superstição, obra/le, autor/kardec, grau/introdutorio, lei/liberdade, tema/espiritos, tema/livre-arbitrio]
 atualizado_em: 2026-06-01
 status: rascunho
+buscas: [espíritos podem mudar o destino de alguém, anjo muda o destino das pessoas, espíritos fazem a escada cair, espíritos quebram coisas para matar alguém, deus interfere nas leis da natureza espiritismo, destino está escrito espiritismo, espírito pode causar acidente para cumprir destino]
 ---
 
 # Os Espíritos podem violar as leis da natureza para cumprir um destino?

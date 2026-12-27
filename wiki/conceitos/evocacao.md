@@ -4,6 +4,7 @@ fontes: [LM]
 tags: [evocacao, comunicacao, pratica-espirita, mediuns, obra/lm, autor/kardec, grau/intermediario, tema/mediunidade]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [como fazer chamada de espírito, chamar espírito de alguém morto, como evocar um espírito, quem pode ser evocado, comunicação com espíritos regras, espíritos que se manifestam sozinhos]
 ---
 
 # Evocação

@@ -4,6 +4,7 @@ fontes: [ESE, LE, C&I, NT, Emmanuel/Chico Xavier, André Luiz/Chico Xavier]
 tags: [bem-aventurancas, sermao-da-montanha, aflição, resignação, coragem, desânimo, prece, lacordaire, martírio, obra/ese, obra/le, obra/ci, autor/kardec, autor/emmanuel, autor/chico-xavier, autor/andre-luiz, grau/avancado, tema/sofrimento, tema/jesus]
 atualizado_em: 2026-09-27
 status: ativo
+buscas: [sofrer bem o que significa, bem-aventurados os aflitos explicação, deus não dá consolo sem coragem, sofrimento com resignação não é passividade, por que a oração não resolve meu sofrimento, lacordaire sofrimento palestra, sofrimento proporcional a força da pessoa, mal sofrer o que é]
 ---
 
 # Bem e mal sofrer — ESE, cap. V, item 18

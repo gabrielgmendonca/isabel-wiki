@@ -13,11 +13,14 @@ tags: [reencarnacao, moral]
 url: https://...          # opcional — fonte original
 atualizado_em: YYYY-MM-DD
 status: rascunho | ativo | revisar
+buscas: [carma, lei do retorno]  # conceitos, questoes, aprofundamentos, sinteses, trilhas
 revisao_humana: YYYY-MM-DD  # opcional — só uma pessoa preenche, depois de ler a página inteira
 ---
 ```
 
 `revisao_humana:` muda o rodapé público ("revisado por pessoa em…"). **Nenhum agente o cria nem atualiza**: aprovar um PR ou promover pelo `/dreno` não é ler a página. Página editada depois dessa data (`atualizado_em` maior) volta sozinha a "sem revisão".
+
+`buscas:` são 6 a 10 buscas que um leigo digitaria e que esta página responde melhor que as outras: nome popular, sinônimo, situação de vida, pergunta curta; de preferência com palavras fora do título; sem vírgula, aspas ou dois-pontos dentro do termo. Só alimentam a busca do site, não aparecem na página. Quem cria a página preenche; `scripts/gerar_buscas.py --gerar` completa as que faltarem (lint `buscas`). Mudar só este campo não atualiza `atualizado_em`.
 
 `tipo: obra` exige também o bloco `direitos:` (rule carregada em `wiki/obras/**`); `personalidade`/`obra` aceitam `aliases:`.
 

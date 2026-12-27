@@ -4,6 +4,7 @@ fontes: [LE, LM, ESE, Gênese, RE]
 tags: [fluidos, fluido-espiritual, fluido-vital, fluido-magnetico, perispirito, pensamento, obra/le, obra/lm, obra/ese, obra/genese, obra/re, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-05-02
 status: ativo
+buscas: [o que são fluidos espirituais, fluidos e saúde espírita, fluidos afetam a saúde, hierarquia dos fluidos, atmosfera dos espíritos, fluido do médium o que é]
 ---
 
 # Fluidos

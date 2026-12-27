@@ -4,6 +4,7 @@ fontes: [LE, ESE, Gênese, NT, Irmão X/Chico Xavier, Emmanuel/Chico Xavier, And
 tags: [flagelos, calamidades, vítimas, mortes-coletivas, expiação, provas, prevenção, justiça-divina, crueldade, lei/destruicao, autor/kardec, autor/emmanuel, autor/andre-luiz, autor/chico-xavier, grau/introdutorio, tema/sofrimento, obra/le, obra/ese, obra/genese]
 atualizado_em: 2026-10-17
 status: rascunho
+buscas: [morrem juntos bons e maus em tragédia, por que deus deixa morrer gente boa em desastre, terremoto mata pessoas boas e ruins espiritismo, tragédia coletiva castigo de deus, vítimas de acidente são castigadas, guerra mata inocentes por que deus permite, acidente matou gente boa espiritismo]
 ---
 
 # Os flagelos e as vítimas: morrem juntos o bom e o mau?

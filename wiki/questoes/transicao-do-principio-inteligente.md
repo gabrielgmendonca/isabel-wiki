@@ -4,6 +4,7 @@ fontes: [LE, RE, Gênese]
 tags: [alma-dos-animais, principio-inteligente, plano-espiritual, escala-dos-seres, erraticidade, obra/le, obra/re, obra/genese, autor/kardec, grau/intermediario, tema/encarnacao]
 atualizado_em: 2026-06-03
 status: ativo
+buscas: [animal vira espírito quando, onde o princípio inteligente vira espírito, como o animal se torna espírito, animais têm espírito depois da morte, origem dos espíritos kardec, hominização espírito animal explicação, quando surge o espírito humano]
 ---
 
 # A transformação do princípio inteligente em Espírito se opera no plano físico ou no espiritual?

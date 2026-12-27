@@ -4,6 +4,7 @@ fontes: [LE, LM, Gênese, Hammed/Francisco do Espírito Santo Neto]
 tags: [depressao, saude, obsessao, amor, mediunidade, obra/le, obra/lm, obra/genese, hammed, dores-da-alma, autor/hammed, autor/kardec, grau/intermediario, lei/conservacao, tema/sofrimento]
 atualizado_em: 2026-04-19
 status: ativo
+buscas: [depressão é espiritual ou doença, depressão o que fazer espiritismo, tristeza sem motivo espiritismo, depressão e obsessão espiritual, depressão tem cura espírita, remédio para depressão espírita, perda de interesse pela vida espiritismo]
 ---
 
 # Depressão

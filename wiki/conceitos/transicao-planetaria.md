@@ -4,6 +4,7 @@ fontes: [LE, ESE, Gênese, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, Haro
 tags: [transicao-planetaria, regeneracao, mundos, muitas-moradas, progresso, demiurgo, platao, haroldo-dutra-dias, obra/le, obra/ese, obra/genese, autor/chico-xavier, autor/emmanuel, autor/andre-luiz, autor/kardec, grau/intermediario, tema/vida-futura, lei/justica-amor-caridade]
 atualizado_em: 2026-10-04
 status: ativo
+buscas: [terra vira mundo de regeneração, novo céu e nova terra, quando a terra vai melhorar, planeta de expiação e provas, muitas moradas na casa do pai, a terra vai mudar para melhor, transição planetária, fim do mundo segundo espíritas]
 ---
 
 # Transição planetária

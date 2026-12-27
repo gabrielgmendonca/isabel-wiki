@@ -4,6 +4,7 @@ fontes: [LE, LM]
 tags: [espirito, natureza-espiritual, ontologia, obra/le, obra/lm, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [o que é um espírito, o que são espíritos segundo kardec, espírito tem corpo, perispírito o que é, espíritos são seres inteligentes, origem dos espíritos]
 ---
 
 # Espírito

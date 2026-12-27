@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, figueira, fe, obras, obra/ese, autor/kardec, grau/intermediario, tema/jesus, tema/moral]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [figueira que secou jesus, árvore sem frutos amaldiçoada, fé sem caridade não salva, fé que move montanhas o que significa, jesus amaldiçoou a figueira por quê, figueira sem figo parábola]
 ---
 
 # Parábola da figueira seca

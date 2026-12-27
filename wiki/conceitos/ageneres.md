@@ -4,6 +4,7 @@ fontes: [RE]
 tags: [ageneres, perispirito, manifestacoes-espiritas, aparicoes, obra/re, autor/kardec, grau/intermediario, tema/espiritos]
 atualizado_em: 2026-04-29
 status: ativo
+buscas: [o que é agenere, agêneres espiritismo, espírito com corpo parecido de gente, corpo de espirito materializado, bicorporeidade o que é, seres com aparência humana espiritismo, agênere e perispírito solidificado]
 ---
 
 # Agêneres

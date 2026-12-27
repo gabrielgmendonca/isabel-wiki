@@ -5,6 +5,7 @@ fontes: [LE]
 tags: [progresso, civilizacao, humanidade, estado-de-natureza, lei-moral, paulo, filipenses, obra/le, lei/progresso, autor/kardec, autor/paulo, grau/intermediario, tema/moral]
 atualizado_em: 2026-04-30
 status: ativo
+buscas: [o progresso da humanidade é inevitável, civilização e estado de natureza diferença, por que nem tudo foi ensinado antes, raças rebeldes ao progresso, filipenses 3 13 esquecer o passado, a humanidade sempre evolui, espiritismo e progresso social, progresso individual ou coletivo]
 ---
 
 # Lei do progresso

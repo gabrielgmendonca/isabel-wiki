@@ -4,6 +4,7 @@ fontes: [ESE, LE, NT]
 tags: [decisao, prece, livre-arbitrio, providencia, intuicao, inspiracao, lei/adoracao, lei/liberdade, tema/livre-arbitrio, tema/prece-caridade, grau/avancado, obra/ese, obra/le, autor/kardec, autor/tiago, autor/paulo, autor/emmanuel, autor/chico-xavier, lei/conservacao, lei/reproducao, lei/sociedade, lei/trabalho]
 atualizado_em: 2026-06-03
 status: rascunho
+buscas: [devo mudar de emprego segundo espiritismo, deus vai me mostrar o caminho certo, posso pedir a deus pra escolher carreira, deus tem plano pra minha vida, devo casar com essa pessoa espiritismo, separação é pecado espiritismo, devo ter filhos agora, cuidar de pai doente é obrigação espiritual]
 ---
 
 # Decisões de vida e a ação da Providência

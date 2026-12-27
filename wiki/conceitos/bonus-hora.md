@@ -4,6 +4,7 @@ fontes: [André Luiz/Chico Xavier, LE, ESE]
 tags: [andre-luiz, nosso-lar, trabalho, maternidade, lei/trabalho, lei/justica-amor-caridade, obra/le, obra/ese, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/vida-futura]
 atualizado_em: 2026-05-22
 status: ativo
+buscas: [bônus hora o que é no espiritismo, trabalho na colônia espiritual recebe o quê, ganha dinheiro no plano espiritual, dinheiro existe no mundo espiritual, casa própria no além como conseguir, tempo de serviço no mundo espiritual, como funciona a recompensa após a morte]
 ---
 
 # Bônus-hora

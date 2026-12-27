@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, festim-de-bodas, chamados-e-escolhidos, obra/ese, autor/kardec, grau/intermediario, tema/jesus, tema/moral]
 atualizado_em: 2026-06-10
 status: ativo
+buscas: [convidados que não quiseram ir ao casamento, festa de bodas do filho do rei, traje de festa convidado sem roupa, porta do reino aberta a todos, rei prepara banquete de casamento, convidados não eram dignos parábola]
 ---
 
 # Parábola do festim de bodas

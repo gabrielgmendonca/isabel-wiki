@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [psicologia, psicologia-transpessoal, quarta-forca, joanna-de-angelis, autor/joanna-de-angelis, autor/divaldo-franco, obra/le, tema/espiritos, tema/moral, grau/intermediario, autor/kardec, lei/justica-amor-caridade]
 atualizado_em: 2026-05-07
 status: ativo
+buscas: [o que é psicologia transpessoal, quarta força em psicologia, psicologia e espiritualidade, ken wilber estágios de consciência, joanna de ângelis psicologia, ego e self na psicologia, estados alterados de consciência psicologia]
 ---
 
 # Psicologia Transpessoal

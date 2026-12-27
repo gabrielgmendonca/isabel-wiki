@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, filho-prodigo, arrependimento, misericordia, reparacao, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-05-09
 status: ativo
+buscas: [filho que gastou toda a herança, pai perdoa filho que voltou, filho que foi embora e voltou, arrependimento tem volta, nunca é tarde para recomeçar, deus perdoa quem errou muito, irmão revoltado com perdão do pai, filho mais novo voltou para casa]
 ---
 
 # Parábola do filho pródigo

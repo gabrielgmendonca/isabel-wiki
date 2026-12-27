@@ -4,6 +4,7 @@ fontes: [ESE, LE, C&I, NT, AT, Emmanuel/Chico Xavier, André Luiz/Chico Xavier]
 tags: [bem-aventurancas, aflição, fé, murmuração, escolha-de-provas, planejamento-reencarnatorio, santo-agostinho, obra/ese, obra/le, obra/ci, autor/kardec, autor/emmanuel, autor/chico-xavier, autor/andre-luiz, grau/avancado, tema/sofrimento, tema/encarnacao]
 atualizado_em: 2026-09-27
 status: ativo
+buscas: [por que sofremos na terra, terra é lugar de sofrimento, jó e o sofrimento espiritismo, por que murmurar da vida, a fé remove montanhas o que significa, não mais sofrerá promessa espiritismo, o mal e o remédio ese, sofrimento tem remédio segundo espiritismo]
 ---
 
 # O mal e o remédio — ESE, cap. V, item 19

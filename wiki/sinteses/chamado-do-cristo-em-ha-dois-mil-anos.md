@@ -4,6 +4,7 @@ fontes: [Emmanuel/Chico Xavier, ESE, LE, C&I, NT, AT]
 tags: [ha-dois-mil-anos, chamado-do-cristo, minuto-glorioso, publio-lentulus, lívia, orgulho, humildade, perdão, escolhas, esde, emmanuel, chico-xavier, tema/livre-arbitrio, tema/moral, tema/jesus, obra/ese, obra/le, obra/ci, autor/chico-xavier, autor/emmanuel, grau/avancado]
 atualizado_em: 2026-10-16
 status: rascunho
+buscas: [há dois mil anos publio e livia, publio lentulus livia chamado cristo, livia e publio resumo do livro, por que livia não atendeu ao chamado, luta contra orgulho publio, chamado de jesus em há dois mil anos, livro há dois mil anos personagens livia]
 ---
 
 # O chamado do Cristo em "Há Dois Mil Anos"

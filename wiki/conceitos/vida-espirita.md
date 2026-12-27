@@ -4,6 +4,7 @@ fontes: [LE]
 tags: [erraticidade, espiritos-errantes, entre-vidas, obra/le, autor/kardec, grau/intermediario, tema/vida-futura, tema/encarnacao]
 atualizado_em: 2026-06-10
 status: rascunho
+buscas: [o que o espírito faz entre encarnações, intervalo entre duas vidas, espírito errante, tempo entre uma encarnação e outra, escolha das provas antes de nascer, o que acontece até reencarnar, quem é espírito errante, atividades no plano espiritual]
 ---
 
 # Vida espírita (erraticidade)

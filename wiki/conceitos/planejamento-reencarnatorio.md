@@ -4,6 +4,7 @@ fontes: [LE, André Luiz/Chico Xavier, Emmanuel/Chico Xavier]
 tags: [planejamento-reencarnatorio, reencarnacao, encarnacao, perispirito, hereditariedade, aborto, regime-de-sancoes, resgates-coletivos, andre-luiz, missionarios-da-luz, evolucao-em-dois-mundos, acao-e-reacao, obra/le, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/encarnacao, autor/emmanuel]
 atualizado_em: 2026-05-02
 status: rascunho
+buscas: [escolhemos a vida antes de nascer, escolha das provas antes de reencarnar, planejamos a família antes de nascer, reencarnação é escolhida antes do nascimento, nascer com deficiência foi planejado, mapa cromossômico espiritismo, reconciliação com credores antes de reencarnar, vida planejada antes de nascer]
 ---
 
 # Planejamento reencarnatório

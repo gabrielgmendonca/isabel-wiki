@@ -4,6 +4,7 @@ fontes: [ESE, LE]
 tags: [bem-aventurancas, sermao-da-montanha, aflição, consolacao, jesus, obra/ese, obra/le, autor/kardec, grau/intermediario, lei/justica-amor-caridade, tema/jesus]
 atualizado_em: 2026-05-31
 status: ativo
+buscas: [bem-aventurados os que choram, por que sofrer é bom, o sofrimento tem justiça, aflitos serão consolados significado, sofrimento tem explicação espírita, bem-aventurados os aflitos kardec, por que deus permite o sofrimento, consolação depois do sofrimento]
 ---
 
 # Bem-aventurança dos aflitos

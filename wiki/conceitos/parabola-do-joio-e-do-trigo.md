@@ -4,6 +4,7 @@ fontes: [ESE]
 tags: [parabola, jesus, joio, trigo, reino, moral, obra/ese, autor/kardec, grau/intermediario, tema/jesus]
 atualizado_em: 2026-04-15
 status: ativo
+buscas: [joio no meio do trigo, deixar o mal crescer junto com o bem, inimigo semeou joio na plantação, separar o joio do trigo, por que o bem e o mal convivem, ceifa separa joio e trigo]
 ---
 
 # Parábola do joio e do trigo
