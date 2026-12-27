@@ -108,7 +108,12 @@ Relatórios externos sobre LLM-Wiki: o que foi aproveitado e rejeitado está em 
 
 ## 6. Busca e navegação avançada
 
-Sem item ativo. Em espera, até aparecer uma necessidade concreta: **Pagefind** (no lugar ou ao lado do flexsearch) e **índice por conceito-raiz** (Deus > Leis Divinas > …).
+Motor: MiniSearch (`quartz-overrides/components/scripts/busca.ts`), com sinônimos em `data/sinonimos-busca.json`. Consulta que decepcionar entra em `data/busca-casos.json`; `scripts/testar_busca.mjs` confere no deploy.
+
+- **Abrir no trecho certo**: indexar por seção; atalho de "LE 150" também para ESE, LM, C&I e Gênese; destaque que ignore acento. Caso pendente no teste: "crianças que morrem cedo" (LE, 2ª parte, cap. IV, dentro de capítulo longo).
+- **Reduzir o download** (4,8 MB na primeira busca): títulos e resumos primeiro, texto completo depois.
+
+Em espera: **Pagefind** (só se o download continuar pesando) e **índice por conceito-raiz** (Deus > Leis Divinas > …).
 
 ---
 
@@ -369,6 +374,7 @@ Revisar a cada trimestre.
 
 **§6 — Busca**
 - qmd como MCP server local (BM25 + vetorial + re-ranking).
+- 2026-12-27: busca do site por relevância, com sinônimos e tolerância a erro de digitação (MiniSearch no lugar do flexsearch); trecho visível nos resultados em tela média.
 
 **§7 — Ferramentas**
 - `/slides` (Marp, padrão socrático Q&A, PPTX+PDF); `/palestra` + workflow `palestra-dossie` com estágio Iconografia (2026-06-15).

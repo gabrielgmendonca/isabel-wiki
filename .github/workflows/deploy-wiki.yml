@@ -39,7 +39,7 @@ jobs:
             https://github.com/jackyzha0/quartz.git /tmp/quartz
 
       - name: Install dependencies
-        run: cd /tmp/quartz && npm ci
+        run: cd /tmp/quartz && npm ci && npm install --no-save minisearch@7.3.0
 
       # A página de estatísticas é retrato do dia do deploy, não do último /stats.
       # Se falhar (rede do nltk), publica a versão versionada em vez de travar.
@@ -61,6 +61,7 @@ jobs:
           cp quartz.config.ts /tmp/quartz/quartz.config.ts
           cp quartz.layout.ts /tmp/quartz/quartz.layout.ts
           cp -r quartz-overrides/components/* /tmp/quartz/quartz/components/
+          cp data/sinonimos-busca.json /tmp/quartz/quartz/components/scripts/
           cp quartz-overrides/styles/custom.scss /tmp/quartz/quartz/styles/custom.scss
           cp quartz-overrides/i18n/locales/pt-BR.ts /tmp/quartz/quartz/i18n/locales/pt-BR.ts
 
@@ -89,6 +90,9 @@ jobs:
           inicio=$SECONDS
           (cd /tmp/quartz && npx quartz build)
           python3 scripts/check_site.py /tmp/quartz/public --segundos $((SECONDS - inicio))
+
+      - name: Check site search
+        run: node scripts/testar_busca.mjs /tmp/quartz
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

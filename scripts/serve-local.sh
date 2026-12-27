@@ -30,6 +30,11 @@ if [[ ! -d "$QUARTZ_DIR" ]]; then
   (cd "$QUARTZ_DIR" && npm ci)
 fi
 
+if [[ ! -d "$QUARTZ_DIR/node_modules/minisearch" ]]; then
+  echo "==> npm install minisearch (motor da busca)"
+  (cd "$QUARTZ_DIR" && npm install --no-save minisearch@7.3.0)
+fi
+
 echo "==> Copiando conteúdo e configs"
 rm -rf "$QUARTZ_DIR/content/wiki" "$QUARTZ_DIR/content/raw"
 mkdir -p "$QUARTZ_DIR/content"
@@ -44,6 +49,7 @@ cp -r "$REPO_ROOT/static/viz" "$QUARTZ_DIR/quartz/static/viz"
 cp "$REPO_ROOT/quartz.config.ts" "$QUARTZ_DIR/quartz.config.ts"
 cp "$REPO_ROOT/quartz.layout.ts" "$QUARTZ_DIR/quartz.layout.ts"
 cp -r "$REPO_ROOT/quartz-overrides/components/"* "$QUARTZ_DIR/quartz/components/"
+cp "$REPO_ROOT/data/sinonimos-busca.json" "$QUARTZ_DIR/quartz/components/scripts/"
 cp "$REPO_ROOT/quartz-overrides/styles/custom.scss" "$QUARTZ_DIR/quartz/styles/custom.scss"
 cp "$REPO_ROOT/quartz-overrides/i18n/locales/pt-BR.ts" "$QUARTZ_DIR/quartz/i18n/locales/pt-BR.ts"
 

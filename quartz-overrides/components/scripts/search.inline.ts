@@ -1,15 +1,17 @@
 // Override de quartz/components/scripts/search.inline.ts (Quartz v4.4.0), copiado em
 // build-time. Muda: (a) o índice só é baixado quando a busca abre; (b) acento não
 // importa ("perispirito" acha "perispírito"; o original partia a palavra no acento);
+// o motor é o de busca.ts (ordem por relevância, sinônimos, erro de digitação);
 // (c) "LE 150" ou "150" leva à questão; (d) cada resultado diz de que seção é;
-// (e) textos em português; (f) qualquer [data-busca] abre a busca.
-import FlexSearch from "flexsearch"
+// (e) textos em português; (f) qualquer [data-busca] abre a busca;
+// (g) sem espaço para a prévia, o cartão mostra o trecho (antes, só abaixo de 600px).
 import { ContentDetails } from "../../plugins/emitters/contentIndex"
 import { registerEscapeHandler, removeAllChildren } from "./util"
+import { criarBusca, palavrasParaDestacar, semAcento } from "./busca"
+import sinonimos from "./sinonimos-busca.json"
 import { FullSlug, normalizeRelativeURLs, resolveRelative } from "../../util/path"
 
 interface Item {
-  id: number
   slug: FullSlug
   title: string
   content: string
@@ -20,8 +22,6 @@ interface Item {
 type SearchType = "basic" | "tags"
 let searchType: SearchType = "basic"
 let currentSearchTerm: string = ""
-const semAcento = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
-const encoder = (str: string) => semAcento(str).split(/[^a-z0-9]+/).filter(Boolean)
 const SECOES: Record<string, string> = {
   questoes: "Pergunta",
   conceitos: "Tema",
@@ -36,14 +36,17 @@ const SECOES: Record<string, string> = {
 }
 let data: { [key: FullSlug]: ContentDetails } = {}
 let idDataMap: FullSlug[] = []
+let busca: ReturnType<typeof criarBusca> | undefined
 let pronto: Promise<void> | undefined
 declare const pedirIndice: () => void
 const garantirIndice = () => {
   pedirIndice()
   return (pronto ??= fetchData.then(async (d) => {
     data = d
+    const nova = criarBusca(d, sinonimos)
+    await nova.pronta
+    busca = nova
     idDataMap = Object.keys(d) as FullSlug[]
-    await fillDocument(d)
   }))
 }
 
@@ -56,33 +59,10 @@ function questaoDoLE(termo: string): { slug: FullSlug; n: string } | undefined {
   )
   return slug && { slug, n }
 }
-let index = new FlexSearch.Document<Item>({
-  charset: "latin:extra",
-  encode: encoder,
-  document: {
-    id: "id",
-    tag: "tags",
-    index: [
-      {
-        field: "title",
-        tokenize: "forward",
-      },
-      {
-        field: "content",
-        tokenize: "forward",
-      },
-      {
-        field: "tags",
-        tokenize: "forward",
-      },
-    ],
-  },
-})
-
 const p = new DOMParser()
 const fetchContentCache: Map<FullSlug, Element[]> = new Map()
 const contextWindowWords = 30
-const numSearchResults = 8
+const numSearchResults = 10
 const numTagResults = 5
 
 const tokenizeTerm = (term: string) => {
@@ -311,14 +291,12 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     }
   }
 
-  const formatForDisplay = (term: string, id: number) => {
-    const slug = idDataMap[id]
+  const formatForDisplay = (term: string, slug: FullSlug) => {
     return {
-      id,
       slug,
       title: searchType === "tags" ? data[slug].title : highlight(term, data[slug].title ?? ""),
       content: highlight(term, data[slug].content ?? "", true),
-      tags: highlightTags(term.substring(1), data[slug].tags),
+      tags: highlightTags(term, data[slug].tags),
     }
   }
 
@@ -350,7 +328,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     itemTile.href = resolveUrl(slug).toString()
     const secao = SECOES[slug.split("/")[1]] ?? ""
     itemTile.innerHTML = `<small>${secao}</small><h3>${title}</h3>${htmlTags}${
-      enablePreview && window.innerWidth > 600 ? "" : `<p>${content}</p>`
+      enablePreview && preview && getComputedStyle(preview).display !== "none" ? "" : `<p>${content}</p>`
     }`
     itemTile.addEventListener("click", (event) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -383,7 +361,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     if (finalResults.length === 0) {
       results.innerHTML = `<a class="result-card no-match">
           <h3>Nada encontrado</h3>
-          <p>Tente uma palavra só, ou veja a lista em “Tudo o que há aqui”.</p>
+          <p>Tente outras palavras, ou veja a lista em “Tudo o que há aqui”.</p>
       </a>`
     } else {
       results.append(...finalResults.map(resultToHTML))
@@ -441,7 +419,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
   }
 
   async function onType(e: HTMLElementEventMap["input"]) {
-    if (!searchLayout || !index) return
+    if (!searchLayout) return
     currentSearchTerm = (e.target as HTMLInputElement).value
     const digitado = currentSearchTerm
     if (idDataMap.length === 0 && digitado !== "") {
@@ -449,64 +427,41 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
       results.innerHTML = `<p class="buscando">Preparando a busca…</p>`
     }
     await garantirIndice()
+    if (!busca) return
     if (searchBar?.value !== digitado) return // já digitou mais: vale a última
     searchLayout.classList.toggle("display-results", currentSearchTerm !== "")
     searchType = currentSearchTerm.startsWith("#") ? "tags" : "basic"
 
-    let searchResults: FlexSearch.SimpleDocumentSearchResultSetUnit[]
+    let achados: string[]
+    let consulta = currentSearchTerm
     if (searchType === "tags") {
-      currentSearchTerm = currentSearchTerm.substring(1).trim()
-      const separatorIndex = currentSearchTerm.indexOf(" ")
-      if (separatorIndex != -1) {
-        // search by title and content index and then filter by tag (implemented in flexsearch)
-        const tag = currentSearchTerm.substring(0, separatorIndex)
-        const query = currentSearchTerm.substring(separatorIndex + 1).trim()
-        searchResults = await index.searchAsync({
-          query: query,
-          // return at least 10000 documents, so it is enough to filter them by tag (implemented in flexsearch)
-          limit: Math.max(numSearchResults, 10000),
-          index: ["title", "content"],
-          tag: tag,
-        })
-        for (let searchResult of searchResults) {
-          searchResult.result = searchResult.result.slice(0, numSearchResults)
-        }
-        // set search type to basic and remove tag from term for proper highlightning and scroll
+      // "#assunto" lista as páginas do assunto; "#assunto palavras" busca só entre elas
+      const [, tag, resto] = currentSearchTerm.match(/^#\s*(\S*)\s*(.*)$/)!
+      if (resto) {
         searchType = "basic"
-        currentSearchTerm = query
+        consulta = resto
+        achados = busca.buscar(resto, numSearchResults, tag)
       } else {
-        // default search by tags index
-        searchResults = await index.searchAsync({
-          query: currentSearchTerm,
-          limit: numSearchResults,
-          index: ["tags"],
-        })
+        consulta = tag
+        achados = tag ? busca.buscarTag(tag, numSearchResults) : []
       }
-    } else if (searchType === "basic") {
-      searchResults = await index.searchAsync({
-        query: currentSearchTerm,
-        limit: numSearchResults,
-        index: ["title", "content"],
-      })
+    } else {
+      achados = busca.buscar(consulta, numSearchResults)
     }
+    // só as palavras que contam são destacadas: "o que é" marcaria a página inteira
+    currentSearchTerm = searchType === "tags" ? consulta : palavrasParaDestacar(consulta)
 
-    const getByField = (field: string): number[] => {
-      const results = searchResults.filter((x) => x.field === field)
-      return results.length === 0 ? [] : ([...results[0].result] as number[])
+    const finalResults = achados.map((s) => formatForDisplay(currentSearchTerm, s as FullSlug))
+    const questao = searchType === "basic" ? questaoDoLE(consulta) : undefined
+    if (!questao && searchType === "basic" && !busca.temTermos(consulta)) {
+      removeAllChildren(results)
+      if (preview) removeAllChildren(preview)
+      results.innerHTML = `<p class="buscando">Continue escrevendo…</p>`
+      return
     }
-
-    // order titles ahead of content
-    const allIds: Set<number> = new Set([
-      ...getByField("title"),
-      ...getByField("content"),
-      ...getByField("tags"),
-    ])
-    const finalResults = [...allIds].map((id) => formatForDisplay(currentSearchTerm, id))
-    const questao = searchType === "basic" ? questaoDoLE(currentSearchTerm) : undefined
     await displayResults(finalResults)
     if (questao) {
       const a = resultToHTML({
-        id: -1,
         slug: questao.slug,
         title: `O Livro dos Espíritos, questão ${questao.n}`,
         content: "Abrir direto na questão",
@@ -541,26 +496,3 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     window.addCleanup(() => io.disconnect())
   }
 })
-
-/**
- * Fills flexsearch document with data
- * @param index index to fill
- * @param data data to fill index with
- */
-async function fillDocument(data: { [key: FullSlug]: ContentDetails }) {
-  let id = 0
-  const promises: Array<Promise<unknown>> = []
-  for (const [slug, fileData] of Object.entries<ContentDetails>(data)) {
-    promises.push(
-      index.addAsync(id++, {
-        id,
-        slug: slug as FullSlug,
-        title: fileData.title,
-        content: fileData.content,
-        tags: fileData.tags,
-      }),
-    )
-  }
-
-  return await Promise.all(promises)
-}
