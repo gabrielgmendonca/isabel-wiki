@@ -36,7 +36,7 @@ ABERTURA = f"""# IsAbel — Wiki Espírita
 - **Projeto pessoal**, sem vínculo com instituição espírita: {SITE}/wiki/sobre
 """
 
-# (pasta, título da seção)
+# (pasta, título da seção). Pasta nova em `wiki/` entra aqui ou em INDICES (tests/test_gerar_llms.py)
 SECOES = [
     ("questoes", "Perguntas"),
     ("conceitos", "Temas"),
@@ -72,7 +72,7 @@ def linha(path: Path, content: Path) -> str | None:
 def gerar(content: Path) -> str:
     partes = [ABERTURA]
     for pasta, nome in SECOES:
-        linhas = [l for p in sorted((content / "wiki" / pasta).glob("*.md")) if (l := linha(p, content))]
+        linhas = [l for p in sorted((content / "wiki" / pasta).rglob("*.md")) if (l := linha(p, content))]
         if linhas:
             partes.append(f"## {nome}\n\n" + "\n".join(linhas) + "\n")
     partes.append(INDICES)

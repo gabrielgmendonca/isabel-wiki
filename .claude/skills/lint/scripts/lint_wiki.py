@@ -12,8 +12,10 @@ Sem dependências externas — apenas stdlib.
 import argparse
 import json
 import re
+import subprocess
 import sys
 import unicodedata
+from collections import Counter
 from datetime import date, datetime
 from functools import lru_cache
 from pathlib import Path
@@ -2113,6 +2115,68 @@ def check_frontmatter(pages: list[Path]) -> dict:
     return {"severity": "error", "count": len(items), "items": items}
 
 
+# Mudança de texto que já pede data nova; abaixo disso é conserto (vírgula, link, palavra).
+DATA_MIN_PALAVRAS = 12
+
+
+def _git(*args: str, cwd: Path) -> str | None:
+    try:
+        r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, encoding="utf-8", timeout=20)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def _palavras_visiveis(text: str) -> Counter:
+    """Palavras que o leitor lê: sem frontmatter, alvo de link nem pontuação."""
+    corpo = re.sub(r"\A---\n.*?\n---\n", "", text, count=1, flags=re.DOTALL)
+    corpo = re.sub(r"\[\[(?:[^\[\]|\\]+\\?\|)?([^\[\]]+)\]\]", r"\1", corpo)
+    corpo = re.sub(r"\]\([^()\s]*\)", "]", corpo)
+    return Counter(re.findall(r"\w+", corpo.lower()))
+
+
+def check_data_desatualizada(pages: list[Path]) -> dict:
+    """Check extra — texto mudou em relação ao `main` publicado e `atualizado_em` ficou na data antiga.
+
+    O sitemap e os dados estruturados usam essa data: sem ela, o buscador não relê
+    a página. Compara com o ponto em que a branch saiu de `origin/main`, incluindo
+    o que ainda não foi commitado. Sem esse histórico (CI com clone raso), não acusa.
+    """
+    vazio = {"severity": "warning", "count": 0, "items": []}
+    if not pages:
+        return vazio
+    raiz = _git("rev-parse", "--show-toplevel", cwd=pages[0].resolve().parent)
+    base = _git("merge-base", "HEAD", "origin/main", cwd=pages[0].resolve().parent)
+    if not raiz or not base:
+        return vazio
+    topo, base = Path(raiz.strip()).resolve(), base.strip()
+    mudadas = set((_git("diff", "--name-only", "--diff-filter=M", "-z", base, "--", "wiki", cwd=topo) or "").split("\0"))
+    items = []
+    for page in pages:
+        try:
+            rel = page.resolve().relative_to(topo).as_posix()
+        except ValueError:
+            continue
+        # transcrições e estatísticas são geradas por script, que cuida da data
+        if rel not in mudadas or rel.startswith(("wiki/biblia/", "wiki/pentateuco/")) or page.stem == "estatisticas-da-wiki":
+            continue
+        antes = _git("show", f"{base}:{rel}", cwd=topo)
+        if antes is None:
+            continue
+        depois = page.read_text(encoding="utf-8")
+        data_antes, data = (
+            (m.group(1) if (m := re.search(r"^atualizado_em:\s*[\"']?(\d{4}-\d{2}-\d{2})", t, re.MULTILINE)) else "")
+            for t in (antes, depois)
+        )
+        if data > data_antes or data >= date.today().isoformat():
+            continue
+        a, b = _palavras_visiveis(antes), _palavras_visiveis(depois)
+        n = max(sum((a - b).values()), sum((b - a).values()))
+        if n >= DATA_MIN_PALAVRAS:
+            items.append({"path": str(page), "detail": f"texto mudou (~{n} palavras) e atualizado_em continua {data or 'vazio'}"})
+    return {"severity": "warning", "count": len(items), "items": items}
+
+
 def check_buscas(pages: list[Path]) -> dict:
     """Check extra — página de assunto sem `buscas:` (as palavras com que o leitor a procura)."""
     items = []
@@ -2583,6 +2647,7 @@ CHECK_REGISTRY = {
     "skills_consistency": check_skills_consistency,
     "alt_text": check_alt_text,
     "buscas": check_buscas,
+    "data_desatualizada": check_data_desatualizada,
     "raw_excluded": check_raw_excluded,
     "raw_layout": check_raw_layout,
     "direitos_obras": check_direitos_obras,
@@ -2620,6 +2685,7 @@ SINGLE_FILE_CHECKS = (
     "referencia_interna",
     "alt_text",
     "buscas",
+    "data_desatualizada",
 )
 
 

@@ -52,6 +52,8 @@ git rev-list --count main..HEAD
 git log --oneline main..HEAD
 ```
 
+Rodar também `uv run python .claude/skills/lint/scripts/lint_wiki.py --check data_desatualizada`: depois do land ele não acusa mais nada, porque compara com `origin/main`. Página listada → pôr a data de hoje em `atualizado_em` antes de seguir, salvo se a mudança não tocou o conteúdo.
+
 Determinar o estado:
 
 - **Já commitado, nada pendente** → pular para Passo 3.
