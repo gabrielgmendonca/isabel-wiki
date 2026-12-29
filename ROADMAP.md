@@ -108,12 +108,15 @@ Relatórios externos sobre LLM-Wiki: o que foi aproveitado e rejeitado está em 
 
 ## 6. Busca e navegação avançada
 
-Motor: MiniSearch (`quartz-overrides/components/scripts/busca.ts`), com as palavras do leitor no campo `buscas:` de cada página (`scripts/gerar_buscas.py`). Consulta que decepcionar entra em `data/busca-casos.json`; `scripts/testar_busca.mjs` confere no deploy.
+Motor: MiniSearch (`quartz-overrides/components/scripts/busca.ts`), com as palavras do leitor no campo `buscas:` de cada página (`scripts/gerar_buscas.py`) e o texto por seção, para abrir no trecho (`quartz-overrides/plugins/emitters/indiceBusca.ts`). Consulta que decepcionar entra em `data/busca-casos.json`; `scripts/testar_busca.mjs` confere no deploy.
 
-- **Abrir no trecho certo**: indexar por seção; atalho de "LE 150" também para ESE, LM, C&I e Gênese; destaque que ignore acento. Casos pendentes no teste: "médiuns", "alma gêmea", "pena de morte".
-- **Reduzir o download** (4,8 MB na primeira busca): títulos e resumos primeiro, texto completo depois.
+- **Palavras do leitor por assunto do Pentateuco**: as falhas que restam são de vocabulário ("talismã e amuleto", "prece para quem está morrendo"); um capítulo tem dezenas de questões e só ~10 `buscas:`. Gerar por seção, não por capítulo.
+- **Sugestões ao digitar** ("por que so…" → "por que sofremos"), a partir de títulos e `buscas:`.
+- **Resposta em destaque** acima da lista: a definição ou a fala de Kardec que já está na página, com a citação. Nunca texto gerado na hora.
+- **Aprender com o uso**: registrar de forma anônima as buscas sem clique. **Motivo da espera:** decisão do Gabriel (privacidade, serviço externo).
+- **Indexar por seção no MiniSearch: não fazer.** Medido em 2026-12-29: não melhora a ordem e custa mais que o dobro para indexar; o trecho é escolhido depois, nas 30 melhores páginas.
 
-Em espera: **Pagefind** (só se o download continuar pesando) e **índice por conceito-raiz** (Deus > Leis Divinas > …).
+Em espera: **índice por conceito-raiz** (Deus > Leis Divinas > …).
 
 ---
 
@@ -373,6 +376,8 @@ Revisar a cada trimestre.
 - 2026-12-25: resultado do `/palestra` validado contra o schema; intervalos do LE + check `le_ranges`; prompt e triagem da `/critica`; lint pós-transform, conferência de links internos e baseline de build no deploy; template como guia na rule; loop diário aposentado (nunca foi instalado).
 
 **§6 — Busca**
+
+- 2026-12-29: a busca abre na seção que responde; "ESE XVII, 4", "LM 230" etc. levam ao ponto; destaque ignora acento; primeira resposta com 0,3 MB em vez de 4,7 MB (o texto chega depois).
 - qmd como MCP server local (BM25 + vetorial + re-ranking).
 - 2026-12-27: busca do site por relevância, com `buscas:` por página e tolerância a erro de digitação (MiniSearch no lugar do flexsearch); trecho visível nos resultados em tela média.
 

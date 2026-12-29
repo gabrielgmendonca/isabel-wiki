@@ -61,6 +61,7 @@ jobs:
           cp quartz.config.ts /tmp/quartz/quartz.config.ts
           cp quartz.layout.ts /tmp/quartz/quartz.layout.ts
           cp -r quartz-overrides/components/* /tmp/quartz/quartz/components/
+          cp -r quartz-overrides/plugins/* /tmp/quartz/quartz/plugins/
           python3 scripts/gerar_buscas.py --emitir /tmp/quartz/quartz/static/buscas.json
           cp quartz-overrides/styles/custom.scss /tmp/quartz/quartz/styles/custom.scss
           cp quartz-overrides/i18n/locales/pt-BR.ts /tmp/quartz/quartz/i18n/locales/pt-BR.ts

@@ -1,18 +1,23 @@
 // Override de quartz/components/scripts/search.inline.ts (Quartz v4.4.0), copiado em
-// build-time. Muda: (a) o índice só é baixado quando a busca abre; (b) acento não
-// importa ("perispirito" acha "perispírito"; o original partia a palavra no acento);
-// o motor é o de busca.ts (ordem por relevância, as palavras do leitor, erro de digitação);
-// (c) "LE 150" ou "150" leva à questão; (d) cada resultado diz de que seção é;
-// (e) textos em português; (f) qualquer [data-busca] abre a busca;
-// (g) sem espaço para a prévia, o cartão mostra o trecho (antes, só abaixo de 600px).
+// build-time. Muda: (a) o índice só é baixado quando a busca abre, e o texto das páginas só
+// quando se digita: títulos e seções respondem primeiro, o texto refina a lista ao chegar;
+// (b) o motor é o de busca.ts (relevância, palavras do leitor, erro de digitação, trecho);
+// (c) cada resultado abre na seção que responde; "LE 150" ou "ESE XVII, 4" leva ao ponto;
+// (d) cada resultado diz de que seção do site é; (e) textos em português;
+// (f) qualquer [data-busca] abre a busca; (g) sem espaço para a prévia, o cartão mostra o
+// trecho (antes, só abaixo de 600px); (h) o destaque ignora acento e plural.
 import { ContentDetails } from "../../plugins/emitters/contentIndex"
 import { registerEscapeHandler, removeAllChildren } from "./util"
-import { criarBusca, palavrasParaDestacar, semAcento } from "./busca"
+import { Achado, GRUPOS, Secao, criarBusca } from "./busca"
 import { FullSlug, normalizeRelativeURLs, resolveRelative } from "../../util/path"
+import { escapeHTML } from "../../util/escape"
 
 interface Item {
   slug: FullSlug
   title: string
+  /** título da seção em que abre, se não for o começo da página */
+  trecho: string
+  ancora: string
   content: string
   tags: string[]
 }
@@ -34,135 +39,106 @@ const SECOES: Record<string, string> = {
   divergencias: "Divergência",
 }
 let data: { [key: FullSlug]: ContentDetails } = {}
-let idDataMap: FullSlug[] = []
+let secoes: Record<string, Secao[]> = {}
 let busca: ReturnType<typeof criarBusca> | undefined
+let destaca: (palavra: string) => boolean = () => false
 let pronto: Promise<void> | undefined
 declare const pedirIndice: () => void
+const baixar = (nome: string) =>
+  fetch(`/static/${nome}.json`).then((r) => {
+    if (!r.ok) throw new Error(`${nome}: ${r.status}`)
+    return r.json()
+  })
 const garantirIndice = () => {
   pedirIndice()
-  return (pronto ??= fetchData.then(async (d) => {
+  return (pronto ??= Promise.all([
+    fetchData,
+    // sem estes arquivos a busca ainda funciona, só com menos pistas
+    baixar("busca/secoes").catch(() => ({})),
+    baixar("buscas").catch(() => ({})),
+  ]).then(([d, s, b]) => {
     data = d
-    // sem este arquivo a busca ainda funciona, só com o texto das páginas
-    const buscas = await fetch("/static/buscas.json")
-      .then((r) => (r.ok ? r.json() : {}))
-      .catch(() => ({}))
-    const nova = criarBusca(d, buscas)
-    await nova.pronta
-    busca = nova
-    idDataMap = Object.keys(d) as FullSlug[]
+    secoes = s
+    busca = criarBusca(d, b, s)
   }))
 }
 
-/** "LE 150", "questão 150" ou só "150" → a página e a âncora da questão */
-function questaoDoLE(termo: string): { slug: FullSlug; n: string } | undefined {
-  const n = semAcento(termo).match(/^(?:le|q|questao|livro dos espiritos)?[\s.,q]*(\d{1,4})$/)?.[1]
-  if (!n) return
-  const slug = idDataMap.find(
-    (s) => s.startsWith("wiki/pentateuco/livro-dos-espiritos/") && new RegExp(`\\bq\\. ${n}\\b`).test(data[s].content),
-  )
-  return slug && { slug, n }
+// O texto das páginas: um pedido por grupo, uma vez por visita
+let gruposFaltando = new Set<string>(GRUPOS)
+const gruposPedidos = new Set<string>()
+let aoChegarTexto: () => void = () => {}
+function pedirTexto() {
+  for (const g of GRUPOS) {
+    if (gruposPedidos.has(g)) continue
+    gruposPedidos.add(g)
+    baixar(`busca/texto-${g}`)
+      .then((t) => busca!.juntarTexto(t))
+      .then(() => {
+        gruposFaltando.delete(g)
+        aoChegarTexto()
+      })
+      .catch(() => gruposPedidos.delete(g)) // sem rede: tenta de novo na próxima letra
+  }
 }
+
 const p = new DOMParser()
 const fetchContentCache: Map<FullSlug, Element[]> = new Map()
-const contextWindowWords = 30
+const PALAVRAS_DO_TRECHO = 45
 const numSearchResults = 10
 const numTagResults = 5
 
-const tokenizeTerm = (term: string) => {
-  const tokens = term.split(/\s+/).filter((t) => t.trim() !== "")
-  const tokenLen = tokens.length
-  if (tokenLen > 1) {
-    for (let i = 1; i < tokenLen; i++) {
-      tokens.push(tokens.slice(0, i + 1).join(" "))
-    }
-  }
+const PALAVRA = /[\p{L}\p{N}]+/gu
 
-  return tokens.sort((a, b) => b.length - a.length) // always highlight longest terms first
+/** O pedaço do texto com mais palavras da consulta, com elas destacadas (HTML) */
+function highlight(text: string, trim?: boolean) {
+  let ws = text.split(/\s+/).filter((t) => t !== "")
+  let antes = ""
+  let depois = ""
+  if (trim && ws.length > PALAVRAS_DO_TRECHO) {
+    const marcas = ws.map((w) => (destaca(w) ? 1 : 0))
+    let soma = marcas.slice(0, PALAVRAS_DO_TRECHO).reduce<number>((a, b) => a + b, 0)
+    let melhor = soma
+    let inicio = 0
+    for (let i = 1; i + PALAVRAS_DO_TRECHO <= ws.length; i++) {
+      soma += marcas[i + PALAVRAS_DO_TRECHO - 1] - marcas[i - 1]
+      if (soma > melhor) [melhor, inicio] = [soma, i]
+    }
+    // a janela escolhida termina na última palavra achada: recua para dar contexto antes
+    const primeira = marcas.indexOf(1, inicio)
+    if (inicio > 0 && primeira >= 0) inicio = Math.max(0, Math.min(inicio, primeira - 8))
+    const fim = inicio + PALAVRAS_DO_TRECHO
+    if (inicio > 0) antes = "… "
+    if (fim < ws.length) depois = " …"
+    ws = ws.slice(inicio, fim)
+  }
+  const html = escapeHTML(ws.join(" ")).replace(/&[a-z0-9#]+;|[\p{L}\p{N}]+/gu, (w) =>
+    !w.startsWith("&") && destaca(w) ? `<span class="highlight">${w}</span>` : w,
+  )
+  return antes + html + depois
 }
 
-function highlight(searchTerm: string, text: string, trim?: boolean) {
-  const tokenizedTerms = tokenizeTerm(searchTerm)
-  let tokenizedText = text.split(/\s+/).filter((t) => t !== "")
-
-  let startIndex = 0
-  let endIndex = tokenizedText.length - 1
-  if (trim) {
-    const includesCheck = (tok: string) =>
-      tokenizedTerms.some((term) => semAcento(tok).startsWith(semAcento(term)))
-    const occurrencesIndices = tokenizedText.map(includesCheck)
-
-    let bestSum = 0
-    let bestIndex = 0
-    for (let i = 0; i < Math.max(tokenizedText.length - contextWindowWords, 0); i++) {
-      const window = occurrencesIndices.slice(i, i + contextWindowWords)
-      const windowSum = window.reduce((total, cur) => total + (cur ? 1 : 0), 0)
-      if (windowSum >= bestSum) {
-        bestSum = windowSum
-        bestIndex = i
-      }
+function highlightHTML(el: HTMLElement) {
+  const html = new DOMParser().parseFromString(el.innerHTML, "text/html")
+  const nos: Text[] = []
+  const passeio = html.createTreeWalker(html.body, NodeFilter.SHOW_TEXT)
+  while (passeio.nextNode()) nos.push(passeio.currentNode as Text)
+  for (const no of nos) {
+    const texto = no.data
+    const achadas = [...texto.matchAll(PALAVRA)].filter((m) => destaca(m[0]))
+    if (achadas.length === 0) continue
+    const novo = html.createDocumentFragment()
+    let ate = 0
+    for (const m of achadas) {
+      novo.append(texto.slice(ate, m.index))
+      const span = html.createElement("span")
+      span.className = "highlight"
+      span.textContent = m[0]
+      novo.append(span)
+      ate = m.index! + m[0].length
     }
-
-    startIndex = Math.max(bestIndex - contextWindowWords, 0)
-    endIndex = Math.min(startIndex + 2 * contextWindowWords, tokenizedText.length - 1)
-    tokenizedText = tokenizedText.slice(startIndex, endIndex)
+    novo.append(texto.slice(ate))
+    no.replaceWith(novo)
   }
-
-  const slice = tokenizedText
-    .map((tok) => {
-      // see if this tok is prefixed by any search terms
-      for (const searchTok of tokenizedTerms) {
-        if (tok.toLowerCase().includes(searchTok.toLowerCase())) {
-          const regex = new RegExp(searchTok.toLowerCase(), "gi")
-          return tok.replace(regex, `<span class="highlight">$&</span>`)
-        }
-      }
-      return tok
-    })
-    .join(" ")
-
-  return `${startIndex === 0 ? "" : "..."}${slice}${
-    endIndex === tokenizedText.length - 1 ? "" : "..."
-  }`
-}
-
-function highlightHTML(searchTerm: string, el: HTMLElement) {
-  const p = new DOMParser()
-  const tokenizedTerms = tokenizeTerm(searchTerm)
-  const html = p.parseFromString(el.innerHTML, "text/html")
-
-  const createHighlightSpan = (text: string) => {
-    const span = document.createElement("span")
-    span.className = "highlight"
-    span.textContent = text
-    return span
-  }
-
-  const highlightTextNodes = (node: Node, term: string) => {
-    if (node.nodeType === Node.TEXT_NODE) {
-      const nodeText = node.nodeValue ?? ""
-      const regex = new RegExp(term.toLowerCase(), "gi")
-      const matches = nodeText.match(regex)
-      if (!matches || matches.length === 0) return
-      const spanContainer = document.createElement("span")
-      let lastIndex = 0
-      for (const match of matches) {
-        const matchIndex = nodeText.indexOf(match, lastIndex)
-        spanContainer.appendChild(document.createTextNode(nodeText.slice(lastIndex, matchIndex)))
-        spanContainer.appendChild(createHighlightSpan(match))
-        lastIndex = matchIndex + match.length
-      }
-      spanContainer.appendChild(document.createTextNode(nodeText.slice(lastIndex)))
-      node.parentNode?.replaceChild(spanContainer, node)
-    } else if (node.nodeType === Node.ELEMENT_NODE) {
-      if ((node as HTMLElement).classList.contains("highlight")) return
-      Array.from(node.childNodes).forEach((child) => highlightTextNodes(child, term))
-    }
-  }
-
-  for (const term of tokenizedTerms) {
-    highlightTextNodes(html.body, term)
-  }
-
   return html.body
 }
 
@@ -294,12 +270,16 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     }
   }
 
-  const formatForDisplay = (term: string, slug: FullSlug) => {
+  const formatForDisplay = (a: Achado): Item => {
+    const slug = a.slug as FullSlug
+    const [ancora, titulo] = secoes[slug]?.[a.secao] ?? ["", ""]
     return {
       slug,
-      title: searchType === "tags" ? data[slug].title : highlight(term, data[slug].title ?? ""),
-      content: highlight(term, data[slug].content ?? "", true),
-      tags: highlightTags(term, data[slug].tags),
+      ancora,
+      trecho: highlight(titulo),
+      title: searchType === "tags" ? escapeHTML(data[slug].title) : highlight(data[slug].title ?? ""),
+      content: highlight(busca!.texto(a), true),
+      tags: highlightTags(currentSearchTerm, data[slug].tags),
     }
   }
 
@@ -323,14 +303,15 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     return new URL(resolveRelative(currentSlug, slug), location.toString())
   }
 
-  const resultToHTML = ({ slug, title, content, tags }: Item) => {
+  const resultToHTML = ({ slug, title, trecho, ancora, content, tags }: Item) => {
     const htmlTags = tags.length > 0 ? `<ul class="tags">${tags.join("")}</ul>` : ``
     const itemTile = document.createElement("a")
     itemTile.classList.add("result-card")
     itemTile.id = slug
-    itemTile.href = resolveUrl(slug).toString()
+    itemTile.href = resolveUrl(slug).toString() + (ancora && `#${ancora}`)
+    itemTile.dataset.ancora = ancora
     const secao = SECOES[slug.split("/")[1]] ?? ""
-    itemTile.innerHTML = `<small>${secao}</small><h3>${title}</h3>${htmlTags}${
+    itemTile.innerHTML = `<small>${secao}</small><h3>${title}</h3>${trecho && `<p class="trecho">${trecho}</p>`}${htmlTags}${
       enablePreview && preview && getComputedStyle(preview).display !== "none" ? "" : `<p>${content}</p>`
     }`
     itemTile.addEventListener("click", (event) => {
@@ -361,7 +342,9 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     if (!results) return
 
     removeAllChildren(results)
-    if (finalResults.length === 0) {
+    if (finalResults.length === 0 && gruposFaltando.size > 0 && searchType === "basic") {
+      results.innerHTML = `<p class="buscando">Procurando no texto das páginas…</p>`
+    } else if (finalResults.length === 0) {
       results.innerHTML = `<a class="result-card no-match">
           <h3>Nada encontrado</h3>
           <p>Tente outras palavras, ou veja a lista em “Tudo o que há aqui”.</p>
@@ -407,39 +390,54 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     if (!searchLayout || !enablePreview || !el || !preview) return
     const slug = el.id as FullSlug
     const innerDiv = await fetchContent(slug).then((contents) =>
-      contents.flatMap((el) => [...highlightHTML(currentSearchTerm, el as HTMLElement).children]),
+      contents.flatMap((el) => [...highlightHTML(el as HTMLElement).children]),
     )
     previewInner = document.createElement("div")
     previewInner.classList.add("preview-inner")
     previewInner.append(...innerDiv)
     preview.replaceChildren(previewInner)
 
-    // scroll to longest
-    const highlights = [...preview.querySelectorAll(".highlight")].sort(
-      (a, b) => b.innerHTML.length - a.innerHTML.length,
-    )
-    highlights[0]?.scrollIntoView({ block: "start" })
+    // no trecho achado; sem trecho, na primeira palavra destacada
+    const alvo = el.dataset.ancora
+      ? preview.querySelector(`#${CSS.escape(el.dataset.ancora)}`)
+      : preview.querySelector(".highlight")
+    alvo?.scrollIntoView({ block: "start" })
   }
 
-  async function onType(e: HTMLElementEventMap["input"]) {
-    if (!searchLayout) return
-    currentSearchTerm = (e.target as HTMLInputElement).value
-    const digitado = currentSearchTerm
-    if (idDataMap.length === 0 && digitado !== "") {
+  // A lista só se refaz sozinha enquanto a pessoa não começou a usá-la
+  let mexeu = false
+  const marcarUso = () => (mexeu = true)
+  const usos = ["pointermove", "pointerdown", "touchstart", "wheel", "focusin"]
+  usos.forEach((u) => results.addEventListener(u, marcarUso, { passive: true }))
+
+  let espera: number | undefined
+  function onType() {
+    mexeu = false
+    window.clearTimeout(espera)
+    espera = window.setTimeout(procurar, 120)
+  }
+
+  async function procurar() {
+    if (!searchLayout || !searchBar) return
+    const digitado = searchBar.value
+    if (!busca && digitado !== "") {
       searchLayout.classList.add("display-results")
       results.innerHTML = `<p class="buscando">Preparando a busca…</p>`
     }
     await garantirIndice()
     if (!busca) return
-    if (searchBar?.value !== digitado) return // já digitou mais: vale a última
-    searchLayout.classList.toggle("display-results", currentSearchTerm !== "")
-    searchType = currentSearchTerm.startsWith("#") ? "tags" : "basic"
+    if (searchBar.value !== digitado) return // já digitou mais: vale a última
+    currentSearchTerm = digitado
+    searchLayout.classList.toggle("display-results", digitado !== "")
+    if (digitado === "") return
+    pedirTexto()
+    searchType = digitado.startsWith("#") ? "tags" : "basic"
 
-    let achados: string[]
-    let consulta = currentSearchTerm
+    let achados: Achado[]
+    let consulta = digitado
     if (searchType === "tags") {
       // "#assunto" lista as páginas do assunto; "#assunto palavras" busca só entre elas
-      const [, tag, resto] = currentSearchTerm.match(/^#\s*(\S*)\s*(.*)$/)!
+      const [, tag, resto] = digitado.match(/^#\s*(\S*)\s*(.*)$/)!
       if (resto) {
         searchType = "basic"
         consulta = resto
@@ -451,38 +449,32 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     } else {
       achados = busca.buscar(consulta, numSearchResults)
     }
-    // só as palavras que contam são destacadas: "o que é" marcaria a página inteira
-    currentSearchTerm = searchType === "tags" ? consulta : palavrasParaDestacar(consulta)
-
-    const finalResults = achados.map((s) => formatForDisplay(currentSearchTerm, s as FullSlug))
-    const questao = searchType === "basic" ? questaoDoLE(consulta) : undefined
-    if (!questao && searchType === "basic" && !busca.temTermos(consulta)) {
+    currentSearchTerm = consulta
+    const referencia = searchType === "basic" ? busca.referencia(consulta) : undefined
+    if (!referencia && searchType === "basic" && !busca.temTermos(consulta)) {
       removeAllChildren(results)
       if (preview) removeAllChildren(preview)
       results.innerHTML = `<p class="buscando">Continue escrevendo…</p>`
       return
     }
-    await displayResults(finalResults)
-    if (questao) {
-      const a = resultToHTML({
-        slug: questao.slug,
-        title: `O Livro dos Espíritos, questão ${questao.n}`,
-        content: "Abrir direto na questão",
-        tags: [],
-      })
-      a.href += `#q-${questao.n}`
-      if (results.querySelector(".no-match")) removeAllChildren(results)
-      results.querySelector(".focus")?.classList.remove("focus")
-      a.classList.add("focus")
-      results.prepend(a)
-      currentHover = a as unknown as HTMLInputElement
-      currentSearchTerm = questao.n // sem isto, "LE" marcaria "leva", "lembrança"…
-      await displayPreview(a)
+    // numa referência não há palavra a destacar: "LE" marcaria "le" em todo canto
+    destaca = referencia ? () => false : busca.destacador(consulta)
+    if (referencia) {
+      achados = [referencia, ...achados.filter((a) => a.slug !== referencia.slug)]
     }
+    await displayResults(achados.map(formatForDisplay))
+  }
+
+  aoChegarTexto = () => {
+    if (mexeu || !searchBar?.value || !container?.classList.contains("active")) return
+    // seta para baixo já leva o foco para a lista
+    if (results.contains(document.activeElement)) return
+    procurar()
   }
 
   document.addEventListener("keydown", shortcutHandler)
   window.addCleanup(() => document.removeEventListener("keydown", shortcutHandler))
+  window.addCleanup(() => window.clearTimeout(espera))
   const abrir = () => showSearch("basic")
   const botoes = document.querySelectorAll("#search-button, [data-busca]")
   botoes.forEach((b) => b.addEventListener("click", abrir))

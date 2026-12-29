@@ -1082,6 +1082,10 @@ body[data-slug="index"] article h2 {
   .buscando {
     padding: 1rem;
   }
+  .result-card > .trecho {
+    margin: 0.15rem 0 0;
+    font-weight: 600;
+  }
   :root:not([data-w="2"]) & {
     width: 94%;
     margin-top: 1rem;

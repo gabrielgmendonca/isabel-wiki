@@ -1,14 +1,33 @@
 // Motor da busca, sem DOM: usado por search.inline.ts no navegador e por
-// scripts/testar_busca.mjs no deploy. `buscas` são as palavras do leitor para
-// cada página (campo `buscas:` do frontmatter, reunido por scripts/gerar_buscas.py).
-import MiniSearch from "minisearch"
+// scripts/testar_busca.mjs no deploy. Dois passos: o MiniSearch escolhe as páginas; dentro
+// das melhores, a seção em que as palavras aparecem juntas decide a ordem e onde abrir.
+// Títulos e seções bastam para começar; o texto chega depois, por grupo (`juntarTexto`).
+// `buscas` são as palavras do leitor para cada página (campo `buscas:` do frontmatter,
+// reunido por scripts/gerar_buscas.py).
+import MiniSearch, { type SearchResult } from "minisearch"
 
 export interface Pagina {
   title: string
-  content: string
   tags: string[]
 }
 export type Buscas = Record<string, string[]>
+/** [âncora, título]. A primeira de cada página é a abertura: ["", ""] */
+export type Secao = [string, string]
+export interface Achado {
+  slug: string
+  /** posição em `secoes[slug]`; 0 = abrir no começo da página */
+  secao: number
+}
+
+/** Arquivos de texto, na ordem de importância para quem busca um assunto */
+export const GRUPOS = ["estudos", "kardec", "biblia-e-pessoas", "obras"] as const
+export function grupoDe(slug: string): (typeof GRUPOS)[number] {
+  const secao = slug.split("/")[1]
+  if (secao === "pentateuco") return "kardec"
+  if (secao === "obras") return "obras"
+  if (secao === "biblia" || secao === "personalidades") return "biblia-e-pessoas"
+  return "estudos"
+}
 
 export const semAcento = (s: string) =>
   s
@@ -39,13 +58,6 @@ function radical(p: string): string {
 const termo = (p: string) => (VAZIAS.has(p) ? null : radical(p))
 const termos = (s: string) => palavras(s).map(termo).filter((t): t is string => t !== null)
 
-/** As palavras da consulta que vale destacar no texto, como foram digitadas */
-export const palavrasParaDestacar = (consulta: string) =>
-  consulta
-    .split(/[^\p{L}\p{N}]+/u)
-    .filter((p) => p && palavras(p).some((x) => !VAZIAS.has(x)))
-    .join(" ")
-
 // Quem busca um assunto quer primeiro a página que o explica
 const PESO_SECAO: Record<string, number> = {
   conceitos: 1.6,
@@ -58,68 +70,266 @@ const PESO_SECAO: Record<string, number> = {
 const PESO_TITULO_IGUAL = 4
 const PESO_TITULO_CONTEM = 1.5
 
-export function criarBusca(paginas: Record<string, Pagina>, buscas: Buscas = {}) {
+// A frase do campo `buscas:` é o trecho ideal: foi escrita para ser achada
+const PESO_FRASE = 1.4
+const PESO_SECOES = 1.5
+// Quanto o melhor trecho pode aumentar a nota da página, e em quantas páginas procurá-lo
+const PESO_TRECHO = 2
+const PAGINAS_COM_TRECHO = 30
+// "medo" casa com "medos" inteira; "reencarna" com "reencarnação", um pouco menos
+const PESO_COMECO = 0.7
+
+// Listas de links no pé da página: têm as palavras, mas não respondem
+const SO_LINKS = /^(fontes|(paginas|conceitos|temas) relacionad[oa]s|ver tambem|referencias)\b/
+
+const ROMANOS: [number, string][] = [[10, "x"], [9, "ix"], [5, "v"], [4, "iv"], [1, "i"]]
+function romano(n: number): string {
+  let r = ""
+  for (const [v, s] of ROMANOS) for (; n >= v; n -= v) r += s
+  return r
+}
+const OBRAS: [RegExp, string][] = [
+  [/^(?:o )?(?:ese|evangelho(?: segundo o espiritismo)?) /, "evangelho-segundo-o-espiritismo"],
+  [/^(?:a )?(?:gen|genese) /, "genese"],
+  [/^(?:c i|ci|(?:o )?ceu e (?:o )?inferno) /, "ceu-e-inferno"],
+  [/^(?:lm|(?:o )?livro dos mediuns) /, "livro-dos-mediuns"],
+  [/^(?:(?:le|(?:o )?livro dos espiritos) )?(?:(?:q|questao) )?(?=\d+(?: ?[a-h])?$)/, "livro-dos-espiritos"],
+]
+
+/** "LE 150", "150", "ESE XVII, 4", "LM 230", "C&I 1ª parte, cap. VI, item 3" → a página e a âncora */
+export function lerReferencia(consulta: string): { slug: string; ancora: string } | undefined {
+  const s = palavras(consulta).join(" ")
+  const obra = OBRAS.find(([re]) => re.test(s))
+  if (!obra) return
+  const pasta = `wiki/pentateuco/${obra[1]}/`
+  const resto = s.replace(obra[0], "")
+  if (obra[1] === "livro-dos-espiritos") return { slug: pasta, ancora: `q-${parseInt(resto)}` }
+  if (obra[1] === "livro-dos-mediuns") {
+    const n = resto.match(/^(?:.* item |item )?(\d+)$/)?.[1]
+    return n ? { slug: pasta, ancora: `item-${n}` } : undefined
+  }
+  const m = resto.match(/^(?:(\d|i{1,2}) ?a? parte |parte (\d|i{1,2}) )?(?:cap(?:itulo)? )?(\d+|[ivx]+)(?: (?:item )?(\d+))?$/)
+  if (!m) return
+  const cap = /\d/.test(m[3]) ? romano(+m[3]) : m[3]
+  const parte = (m[1] ?? m[2] ?? "").replace("ii", "2").replace("i", "1")
+  if ((obra[1] === "ceu-e-inferno") !== (parte !== "")) return
+  return {
+    slug: `${pasta}${parte && `parte-${parte}-`}cap-${cap}`,
+    ancora: m[4] ? `item-${m[4]}` : "",
+  }
+}
+
+export function criarBusca(
+  paginas: Record<string, Pagina>,
+  buscas: Buscas = {},
+  secoes: Record<string, Secao[]> = {},
+) {
   const slugs = Object.keys(paginas)
-  const indice = new MiniSearch({
-    fields: ["title", "buscas", "tags", "content"],
-    tokenize: palavras,
-    processTerm: termo,
-  })
-  const docs = slugs.map((s, id) => ({
-    id,
-    title: paginas[s].title ?? "",
-    buscas: (buscas[s] ?? []).join(" "),
-    tags: (paginas[s].tags ?? []).join(" "),
-    content: paginas[s].content ?? "",
-  }))
-  // em fatias, para não travar a tela do celular
-  const pronta = indice.addAllAsync(docs, { chunkSize: 25 })
+  const idDe = new Map(slugs.map((s, id) => [s, id]))
+  const opcoes = { tokenize: palavras, processTerm: termo }
+  const indice = new MiniSearch({ fields: ["title", "buscas", "tags", "secoes"], ...opcoes })
+  const indiceTexto = new MiniSearch({ fields: ["content"], ...opcoes })
+  const textos = new Map<string, string[]>()
+  indice.addAll(
+    slugs.map((s, id) => ({
+      id,
+      title: paginas[s].title ?? "",
+      buscas: (buscas[s] ?? []).join(" "),
+      tags: (paginas[s].tags ?? []).join(" "),
+      // o assunto se repete em cada questão ("Duelo · questão 757", "Duelo · questão 758"): conta uma vez
+      secoes: [...new Set((secoes[s] ?? []).map(([, t]) => t.split(" · ")[0]))].join(" "),
+    })),
+  )
+
+  /** Texto de um grupo de páginas (slug → texto de cada seção) */
+  function juntarTexto(grupo: Record<string, string[]>): Promise<void> {
+    const novos = Object.keys(grupo).filter((s) => idDe.has(s) && !textos.has(s))
+    for (const s of novos) textos.set(s, grupo[s])
+    // em fatias, para não travar a tela do celular
+    return indiceTexto.addAllAsync(
+      novos.map((s) => ({ id: idDe.get(s), content: grupo[s].join(" ") })),
+      { chunkSize: 25 },
+    )
+  }
 
   const titulos = slugs.map((s) => ` ${palavras(paginas[s].title ?? "").join(" ")} `)
 
-  function pontuar(consulta: string, filtro?: (slug: string) => boolean): Map<number, number> {
-    const ts = [...new Set(termos(consulta))]
-    const pontos = new Map<number, number>()
-    if (ts.length === 0) return pontos
-    const existe = new Map(
-      ts.map((t) => [t, indice.search(t, { prefix: t.length > 3, fuzzy: false }).length > 0]),
-    )
-    const achados = indice.search(ts.join(" "), {
-      boost: { title: 6, buscas: 4, tags: 2 },
-      prefix: (t, i, todos) => t.length > 3 || (i === todos.length - 1 && t.length > 1),
-      // tolerância só para a palavra que não existe no site: senão "medo" traria "modo"
-      fuzzy: (t) => (t.length > 4 && !existe.get(t) ? 0.2 : false),
-      boostDocument: (id) => PESO_SECAO[slugs[id as number].split("/")[1]] ?? 1,
-      filter: filtro && ((r) => filtro(slugs[r.id])),
-    })
-    for (const r of achados) {
-      // página com todas as palavras vale mais que a que repete uma só
-      pontos.set(r.id, r.score * (new Set(r.queryTerms).size / ts.length))
+  // as frases do leitor ao pé da letra: em "pai nosso", "nosso" seria palavra vazia
+  const literais = slugs.map((s) => (buscas[s] ?? []).map((f) => ` ${palavras(f).join(" ")} `).join("|"))
+
+  const comeco = (t: string) => t.length > 3
+  /** Uma palavra da consulta: em quantas páginas está e com que grafias do site ela casa */
+  function conhecer(t: string) {
+    const achar = (fuzzy: number | false) =>
+      [indice, indiceTexto].flatMap((i) => i.search(t, { prefix: comeco(t), fuzzy }))
+    let achados = achar(false)
+    // tolerância só para a palavra que não existe no site: senão "medo" traria "modo"
+    const errada = achados.length === 0 && t.length > 4
+    if (errada) achados = achar(0.2)
+    const n = new Set(achados.map((r) => r.id)).size
+    const grafias = errada ? new Set(achados.flatMap((r) => r.terms)) : undefined
+    return { t, errada, grafias, peso: Math.log(1 + slugs.length / (n + 1)) }
+  }
+  type Palavra = ReturnType<typeof conhecer>
+  const casa = (p: Palavra, w: string) =>
+    w === p.t ? 1 : p.grafias?.has(w) || (comeco(p.t) && w.startsWith(p.t)) ? PESO_COMECO : 0
+
+  function pontuar(ps: Palavra[], filtro?: (slug: string) => boolean): Map<number, number> {
+    const erradas = new Set(ps.filter((p) => p.errada).map((p) => p.t))
+    const opcoes = {
+      prefix: (t: string, i: number, todos: string[]) =>
+        comeco(t) || (i === todos.length - 1 && t.length > 1),
+      fuzzy: (t: string) => (erradas.has(t) ? 0.2 : false),
+      boostDocument: (id: number) => PESO_SECAO[slugs[id].split("/")[1]] ?? 1,
+      filter: filtro && ((r: SearchResult) => filtro(slugs[r.id])),
     }
-    return pontos
+    const consulta = ps.map((p) => p.t).join(" ")
+    const boost = { title: 6, buscas: 4, tags: 2, secoes: PESO_SECOES }
+    const soma = new Map<number, { nota: number; achou: Set<string> }>()
+    for (const r of [
+      ...indice.search(consulta, { ...opcoes, boost }),
+      ...indiceTexto.search(consulta, opcoes),
+    ]) {
+      const x = soma.get(r.id) ?? { nota: 0, achou: new Set() }
+      // o MiniSearch multiplica a nota pelo nº de palavras achadas; aqui isso é feito no total
+      x.nota += r.score / (r.queryTerms.length || 1)
+      r.queryTerms.forEach((q) => x.achou.add(q))
+      soma.set(r.id, x)
+    }
+    // página com todas as palavras vale mais que a que repete uma só
+    return new Map([...soma].map(([id, x]) => [id, (x.nota * x.achou.size ** 2) / ps.length]))
   }
 
-  /** Slugs do mais ao menos relevante. `tag` restringe às páginas com aquele assunto. */
-  function buscar(consulta: string, limite: number, tag?: string): string[] {
+  const cache = new Map<string, (string | null)[][]>()
+  /** As palavras de cada seção, com o título na frente; null marca as vazias, que só contam distância */
+  function palavrasDasSecoes(slug: string) {
+    let r = cache.get(slug)
+    if (!r) {
+      const t = textos.get(slug)
+      r = (secoes[slug] ?? []).map(([, titulo], i) => palavras(`${titulo} ${t?.[i] ?? ""}`).map(termo))
+      if (t) cache.set(slug, r)
+    }
+    return r
+  }
+
+  const frases = slugs.map((s) => [paginas[s].title ?? "", ...(buscas[s] ?? [])].map((f) => palavras(f).map(termo)))
+
+  /** De 0 a 1: quanto do que foi pedido está na seção, e quão junto */
+  function notaDaSecao(ws: (string | null)[], ps: Palavra[], total: number): number {
+    const visto: number[] = ps.map(() => -1)
+    const melhor: number[] = ps.map(() => 0)
+    const lugares: [number, number][] = []
+    ws.forEach((w, i) => {
+      if (w === null) return
+      ps.forEach((p, k) => {
+        const c = casa(p, w)
+        if (!c) return
+        melhor[k] = Math.max(melhor[k], c)
+        lugares.push([i, k])
+      })
+    })
+    const presentes = melhor.filter(Boolean).length
+    if (presentes === 0) return 0
+    let janela = Infinity
+    for (const [i, k] of lugares) {
+      visto[k] = i
+      const vistos = visto.filter((v) => v >= 0)
+      if (vistos.length === presentes) janela = Math.min(janela, i - Math.min(...vistos) + 1)
+    }
+    const cobre = ps.reduce((s, p, k) => s + p.peso * melhor[k], 0) / total
+    const junto = presentes > 1 ? Math.min(1, (presentes + 1) / janela) : 0.5
+    return cobre ** 2 * (0.4 + 0.6 * junto)
+  }
+
+  function melhorSecao(slug: string, ps: Palavra[]): { secao: number; nota: number } {
+    const total = ps.reduce((s, p) => s + p.peso, 0)
+    const secs = secoes[slug] ?? []
+    let r = { secao: 0, nota: 0 }
+    const todas = palavrasDasSecoes(slug)
+    todas.forEach((ws, i) => {
+      // a abertura do capítulo é o sumário: tem todas as palavras e não responde a nada
+      if (i === 0 && todas.length > 1 && slug.startsWith("wiki/pentateuco/")) return
+      if (SO_LINKS.test(semAcento(secs[i][1]))) return
+      const titulo = palavras(secs[i][1]).map(termo)
+      const nota =
+        0.75 * notaDaSecao(ws, ps, total) + 0.25 * notaDaSecao(titulo, ps, total)
+      if (nota > r.nota) r = { secao: i, nota }
+    })
+    return r
+  }
+
+  /** Do mais ao menos relevante. `tag` restringe às páginas com aquele assunto. */
+  function buscar(consulta: string, limite: number, tag?: string): Achado[] {
+    const ps = [...new Set(termos(consulta))].map(conhecer)
+    if (ps.length === 0) return []
     const filtro = tag ? (s: string) => (paginas[s].tags ?? []).includes(tag) : undefined
-    const total = pontuar(consulta, filtro)
+    const total = pontuar(ps, filtro)
     const literal = ` ${palavras(consulta).join(" ")} `
+    const varias = literal.trim().includes(" ")
     for (const [id, p] of total) {
       if (titulos[id] === literal) total.set(id, p * PESO_TITULO_IGUAL)
-      else if (titulos[id].includes(literal)) total.set(id, p * PESO_TITULO_CONTEM)
+      else if (titulos[id].includes(literal) || (varias && literais[id].includes(literal)))
+        total.set(id, p * PESO_TITULO_CONTEM)
     }
     return [...total]
       .sort((a, b) => b[1] - a[1])
+      .slice(0, Math.max(limite, PAGINAS_COM_TRECHO))
+      .map(([id, nota]) => {
+        const slug = slugs[id]
+        const m = melhorSecao(slug, ps)
+        const total = ps.reduce((s, p) => s + p.peso, 0)
+        const frase = Math.max(...frases[id].map((f) => notaDaSecao(f, ps, total)))
+        const trecho = Math.max(m.nota, PESO_FRASE * frase)
+        const noTitulo = titulos[id].split(" ").map(termo)
+        // a página inteira é sobre isso: começa do começo
+        const inteira = ps.every((p) => noTitulo.some((w) => w !== null && casa(p, w)))
+        return {
+          slug,
+          secao: inteira ? 0 : m.secao,
+          nota: ps.length > 1 ? nota * (1 + PESO_TRECHO * trecho) : nota,
+        }
+      })
+      .sort((a, b) => b.nota - a.nota)
       .slice(0, limite)
-      .map(([id]) => slugs[id])
+      .map(({ slug, secao }) => ({ slug, secao }))
   }
 
-  function buscarTag(inicio: string, limite: number): string[] {
+  function buscarTag(inicio: string, limite: number): Achado[] {
     const alvo = semAcento(inicio)
     return slugs
       .filter((s) => (paginas[s].tags ?? []).some((t) => semAcento(t).startsWith(alvo)))
       .slice(0, limite)
+      .map((slug) => ({ slug, secao: 0 }))
   }
 
-  return { pronta, buscar, buscarTag, temTermos: (c: string) => termos(c).length > 0 }
+  /** A referência digitada, se existir no site */
+  function referencia(consulta: string): Achado | undefined {
+    const r = lerReferencia(consulta)
+    if (!r) return
+    // LE e LM numeram a obra inteira: a pasta basta, e a âncora diz o capítulo
+    for (const slug of r.slug.endsWith("/") ? slugs.filter((s) => s.startsWith(r.slug)) : [r.slug]) {
+      const secao = r.ancora ? (secoes[slug] ?? []).findIndex(([a]) => a === r.ancora) : 0
+      if (idDe.has(slug) && secao >= 0) return { slug, secao }
+    }
+  }
+
+  /** Diz se uma palavra do texto deve ser destacada para esta consulta */
+  function destacador(consulta: string): (palavra: string) => boolean {
+    const ps = [...new Set(termos(consulta))].map(conhecer)
+    return (w) => palavras(w).some((x) => !VAZIAS.has(x) && ps.some((p) => casa(p, radical(x)) > 0))
+  }
+
+  return {
+    juntarTexto,
+    buscar,
+    buscarTag,
+    referencia,
+    destacador,
+    /** O texto da seção; se a página abre direto num título, o primeiro que houver */
+    texto(a: Achado): string {
+      const t = textos.get(a.slug) ?? []
+      return t[a.secao] || (a.secao === 0 && t.find(Boolean)) || ""
+    },
+    temTermos: (c: string) => termos(c).length > 0,
+  }
 }

@@ -31,7 +31,7 @@ export function pageResources(
   staticResources: StaticResources,
 ): StaticResources {
   const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
-  // O índice da busca passa de 4 MB comprimido: só desce quando alguém busca ou o
+  // Títulos e links de todas as páginas (o texto fica em static/busca/): só desce quando alguém busca ou o
   // grafo entra na tela. `await fetchData` continua valendo; quem dispara é pedirIndice().
   const contentIndexScript = `let pedirIndice; const fetchData = new Promise((ok) => { let feito = false; pedirIndice = () => { if (feito) return; feito = true; fetch("${contentIndexPath}").then((r) => r.json()).then(ok).catch(() => { feito = false }) } })`
 

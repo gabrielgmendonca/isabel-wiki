@@ -1,5 +1,6 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
+import { IndiceBusca } from "./quartz/plugins/emitters/indiceBusca"
 
 const config: QuartzConfig = {
   configuration: {
@@ -65,7 +66,7 @@ const config: QuartzConfig = {
       Plugin.ContentPage(),
       Plugin.FolderPage(),
       Plugin.TagPage(),
-      Plugin.ContentIndex({ enableSiteMap: true, enableRSSFeed: true }),
+      IndiceBusca({ enableSiteMap: true, enableRSSFeed: true }),
       Plugin.Assets(),
       Plugin.Static(),
       Plugin.NotFoundPage(),
