@@ -3,7 +3,7 @@ title: "Sobre a IsAbel"
 tipo: sintese
 fontes: [meta]
 tags: [meta]
-atualizado_em: 2026-12-26
+atualizado_em: 2026-12-29
 status: ativo
 index: false
 ---
@@ -14,7 +14,7 @@ A IsAbel nasceu como ferramenta pessoal de estudo da Doutrina Espírita e de pre
 
 ## Quem faz
 
-Gabriel Mendonça, frequentador do Centro Espírita Maria Angélica (CEMA). O projeto é pessoal: não é vinculado ao CEMA nem fala em nome dele ou de outra instituição.
+Gabriel Mendonça, do Rio de Janeiro (RJ), frequentador do Centro Espírita Maria Angélica (CEMA). O projeto é pessoal: não é vinculado ao CEMA nem fala em nome dele ou de outra instituição.
 
 ## O critério é Kardec
 
