@@ -1,4 +1,4 @@
-"""`check_site.py`: links internos do HTML construído."""
+"""`check_site.py`: links internos e metadados do HTML construído."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from check_site import links_quebrados  # noqa: E402
+from check_site import erros_descoberta, links_quebrados  # noqa: E402
 
 
 class CheckSiteTests(unittest.TestCase):
@@ -27,6 +27,38 @@ class CheckSiteTests(unittest.TestCase):
                 '<a href="./wiki/nada#q-1">6</a><a href="/isabel-wiki/wiki/a">7</a>')
             (pub / "wiki/a/b.html").write_text('<a href="../../index">1</a><a href="../nada">2</a>')
             self.assertEqual({k[0]: n for k, n in links_quebrados(pub).items()}, {"wiki/nada": 2, "isabel-wiki/wiki/a": 1})
+
+    def _site(self, d: str, **troca: str) -> Path:
+        pub, s = Path(d), "https://isabel.wiki.br"
+        (pub / "wiki").mkdir()
+        pag = lambda u: f'<link rel="canonical" href="{u}"/><script type="application/ld+json">{{"@type":"Article","url":"{u}"}}</script>'
+        arqs = {
+            "index.html": pag(s + "/"),
+            "wiki/prece.html": pag(s + "/wiki/prece"),
+            "404.html": "",
+            "antiga.html": '<meta http-equiv="refresh" content="0; url=wiki/prece">',
+            "robots.txt": f"Sitemap: {s}/sitemap.xml",
+            "llms.txt": f"- [Prece]({s}/wiki/prece)",
+        } | troca
+        for nome, texto in arqs.items():
+            (pub / nome).write_text(texto)
+        return pub
+
+    def test_metadados_em_ordem(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(erros_descoberta(self._site(d)), [])
+
+    def test_metadados_errados_sao_acusados(self):
+        casos = {
+            "sem canônico": {"wiki/prece.html": "<p>oi</p>"},
+            "canônico repetido": {"wiki/prece.html": '<link rel="canonical" href="https://isabel.wiki.br/"/>'},
+            "json inválido": {"index.html": '<link rel="canonical" href="https://isabel.wiki.br/"/><script type="application/ld+json">{</script>'},
+            "robots sem sitemap": {"robots.txt": "User-agent: *"},
+            "llms com página inexistente": {"llms.txt": "- [X](https://isabel.wiki.br/wiki/nada)"},
+        }
+        for nome, troca in casos.items():
+            with self.subTest(nome), tempfile.TemporaryDirectory() as d:
+                self.assertTrue(erros_descoberta(self._site(d, **troca)))
 
 
 if __name__ == "__main__":

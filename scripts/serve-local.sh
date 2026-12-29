@@ -42,6 +42,7 @@ cp -r "$REPO_ROOT/wiki" "$QUARTZ_DIR/content/wiki"
 cp -r "$REPO_ROOT/raw" "$QUARTZ_DIR/content/raw"
 cp "$REPO_ROOT/index.md" "$QUARTZ_DIR/content/"
 cp "$REPO_ROOT/logo-isabel.svg" "$QUARTZ_DIR/content/"
+cp "$REPO_ROOT/static/robots.txt" "$QUARTZ_DIR/content/"
 cp "$REPO_ROOT/static/icon.png" "$QUARTZ_DIR/quartz/static/icon.png"
 cp "$REPO_ROOT/static/og-image.png" "$QUARTZ_DIR/quartz/static/og-image.png"
 rm -rf "$QUARTZ_DIR/quartz/static/viz"
@@ -69,6 +70,9 @@ uv run python "$REPO_ROOT/scripts/inject_copyright.py" --apply "$QUARTZ_DIR/cont
 
 echo "==> Títulos, resumos e links para o leitor (sempre a última etapa)"
 uv run python "$REPO_ROOT/scripts/prepare_reader.py" --apply "$QUARTZ_DIR/content"
+
+echo "==> llms.txt"
+uv run python "$REPO_ROOT/scripts/gerar_llms.py" "$QUARTZ_DIR/content"
 
 if [[ "$MODE" == "--build" ]]; then
   echo "==> Build (sem serve)"

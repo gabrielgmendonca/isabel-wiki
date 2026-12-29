@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-29] setup | Divulgação: assistentes de IA, nova marca e Instagram
+
+Decisões do Gabriel, registradas no ROADMAP §7. O site ganhou `robots.txt`, endereço canônico, dados estruturados e `llms.txt`, conferidos no deploy. A marca nova (letra I entrelaçada com a videira) substituiu o logo, o ícone e a prévia dos links. O piloto do Instagram ficou guardado no branch `instagram-piloto`, para revisão posterior.
+
 ## [2026-12-25] revisão | Duas páginas lidas pelo Gabriel
 
 O Gabriel leu inteiras [[wiki/conceitos/raca-adamica]] e [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]]. As duas receberam `revisao_humana` e passaram de rascunho a ativo.

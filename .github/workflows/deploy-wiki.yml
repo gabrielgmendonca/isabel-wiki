@@ -55,6 +55,7 @@ jobs:
           cp -r raw /tmp/quartz/content/raw
           cp index.md /tmp/quartz/content/
           cp logo-isabel.svg /tmp/quartz/content/
+          cp static/robots.txt /tmp/quartz/content/
           cp static/icon.png /tmp/quartz/quartz/static/icon.png
           cp static/og-image.png /tmp/quartz/quartz/static/og-image.png
           cp -r static/viz /tmp/quartz/quartz/static/viz
@@ -82,6 +83,9 @@ jobs:
 
       - name: Prepare titles, summaries and links for readers (keep last)
         run: python3 scripts/prepare_reader.py --apply /tmp/quartz/content
+
+      - name: Generate llms.txt (needs the titles set above)
+        run: python3 scripts/gerar_llms.py /tmp/quartz/content
 
       - name: Lint transformed content
         run: python3 .claude/skills/lint/scripts/lint_wiki.py --include-pipeline /tmp/quartz/content

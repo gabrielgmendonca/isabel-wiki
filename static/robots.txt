@@ -1,0 +1,8 @@
+# A IsAbel está aberta a buscadores e assistentes de IA, para consulta e para treinamento.
+# Resumo do site para modelos de linguagem: https://isabel.wiki.br/llms.txt
+# Ao citar, mencione a IsAbel, a obra original e o endereço da página.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://isabel.wiki.br/sitemap.xml

@@ -14,6 +14,7 @@ O que dependia só de código foi feito em 2026-12-25. O que resta depende de um
 1. **★ Conferir uma amostra e promover os rascunhos** (§5) — é o que destrava o resto: enquanto a fila não baixa, conteúdo novo só a aumenta.
 2. **Escolher a próxima obra** (§1.1) e o próximo bloco do LE (§3) — as escolhas são editoriais; a escrita vem depois.
 3. **Testar com gente e aparelho** (§2, §7) — leitor de tela, celular e projetor.
+4. **Divulgar** (§7) — cadastrar o site nos buscadores; depois, revisar o piloto do Instagram.
 
 ---
 
@@ -121,6 +122,26 @@ Em espera: **índice por conceito-raiz** (Deus > Leis Divinas > …).
 ---
 
 ## 7. Ferramentas de estudo e difusão
+
+### Divulgação (decidida em 2026-12-29)
+
+Quem pergunta a um assistente de IA, pesquisa na web ou navega no Instagram deve chegar às páginas da wiki. **Nada é publicado no Instagram sem aprovação do Gabriel.**
+
+**Ser encontrada por buscadores e assistentes.** Feito no código: `robots.txt` (busca e treinamento liberados), endereço canônico, dados estruturados e `llms.txt`, conferidos no deploy. Falta:
+
+- [ ] **Cadastrar o domínio** no Google Search Console e no Bing Webmaster Tools e enviar o sitemap. **Motivo:** depende das contas do Gabriel. É o item de maior efeito: em 2026-12-29 duas buscas na web não acharam o site.
+- [ ] **Links de outros sites** — casas espíritas, federativas, canais e blogs. **Motivo:** o contato é do Gabriel; a mensagem pode ser redigida aqui.
+- [ ] **Medir** — ~20 perguntas fixas em vários assistentes, agora e um a dois meses depois do cadastro.
+- **MCP em espera** — só alcança quem instala o conector e exige hospedagem. Reabrir se houver interesse; o diferencial seria conferir citação de Kardec. Plugin ou GPT próprio: não fazer antes disso.
+
+**Instagram (@isabel.wiki.br).** Carrossel com visual de página de livro, sem imagem gerada por IA; todo post avisa do uso de IA e aponta para uma página do site com os links citados. Só páginas ativas; obra protegida, só citação curta com autor e médium. O trabalho está guardado no branch `instagram-piloto`: gerador de posts com conferência das citações, primeiro lote e página do link da bio.
+
+- [ ] **Piloto** — 2 semanas, 3 posts por semana, publicados à mão. Semana 1 pronta no branch `instagram-piloto`. **Motivo:** o Gabriel vai revisar com calma, depois do site; a semana 2 vem depois, com os ajustes de tom e formato.
+- [ ] **Ritmo diário** — depois do piloto: 3 perguntas, 2 conceitos, 1 ensino de Jesus e 1 autor ou obra por semana, aprovados de uma vez. Como há só 10 questões ativas, parte das perguntas sai de conceitos (campo `buscas:`).
+- [ ] **Publicação automática** — tarefa diária no GitHub Actions, pela API oficial, só com o aprovado; dia sem aprovação fica sem post. Pede aplicativo na Meta, imagens JPEG em endereço público, rótulo de IA (`is_ai_generated`), texto alternativo e renovação do token (60 dias) com aviso de falha. **Motivo:** só vale automatizar o formato que o piloto confirmar.
+- **Comentários** — abertos; o Gabriel responde uma vez por semana. Nenhuma resposta é enviada por IA.
+
+### Ferramentas
 
 - [ ] **Visualização dos elementos gerais do Universo em rascunho** — `static/viz/elementos-gerais-do-universo/`, embutida em `wiki/aprofundamentos/elementos-gerais-do-universo`; design em `docs/visualizacao-elementos-gerais.md`. Para promover: testar em celular e projetor, revisar as regras de fidelidade (§5 do doc) e as 8 cenas; então tirar o `[!warning] Em rascunho` da página e o status do doc. **Motivo:** pede os aparelhos e a revisão doutrinária do Gabriel.
 - **`check_mermaid_labels`: não fazer** — só 2 páginas têm diagrama; o check custaria mais que relê-las. Reabrir se passarem de ~10.
