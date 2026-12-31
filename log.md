@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-31] estudo | Ano Novo, a partir de *Palavras de Vida Eterna*, cap. 1
+
+Página nova: [[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1]], lida e aprovada pelo Gabriel depois de revisão com dois agentes (fidelidade às fontes e leitura). Correção em [[wiki/obras/revista-espirita-1862]]: a "Resposta à mensagem de ano novo dos Espíritas lioneses" (fev/1862) é carta assinada por Kardec, e não ditado de Erasto; a epístola de Erasto aos lioneses é de out/1861.
+
 ## [2026-12-29] setup | Divulgação: assistentes de IA, nova marca e Instagram
 
 Decisões do Gabriel, registradas no ROADMAP §7. O site ganhou `robots.txt`, endereço canônico, dados estruturados e `llms.txt`, conferidos no deploy. A marca nova (letra I entrelaçada com a videira) substituiu o logo, o ícone e a prévia dos links. O piloto do Instagram ficou guardado no branch `instagram-piloto`, para revisão posterior.

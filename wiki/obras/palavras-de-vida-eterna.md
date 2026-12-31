@@ -7,7 +7,7 @@ direitos:
   url_aquisicao: https://www.febeditora.com.br/palavras-de-vida-eterna--brochura-
   ano_dp_estimado: 2073
 url: https://bibliadocaminho.com/ocaminho/TX/Pve/PvePref.html
-atualizado_em: 2026-05-05
+atualizado_em: 2026-12-31
 status: ativo
 ---
 
@@ -39,7 +39,7 @@ Eixo formado pelos caps. 1 ("Recomecemos", sobre Mt 9.16 — *"ninguém põe rem
 
 > "A questão intrincada que te apoquenta agora, quase sempre, é o problema que abandonaste sem solução, entre os amigos que, em outro tempo, se rendiam, confiantes, ao teu arbítrio. O parente complicado que julgas carregar, por espírito de heroísmo, via de regra, é a mesma criatura que, em outra época, arrojaste ao desespero e à perturbação. (…) 'Necessário vos é nascer de novo' — disse-nos Jesus. Bendizendo, pois, a reencarnação, empenhemo-nos a trabalhar e aprender, de novo." (cap. 177)
 
-Articula-se em linha direta com [[wiki/conceitos/reencarnacao]], com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. V]] (*"Bem-aventurados os aflitos"*, da expiação como justiça) e com a leitura de Kardec de Jo 3.3-7 em [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. IV]].
+Articula-se em linha direta com [[wiki/conceitos/reencarnacao]], com [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. V]] (*"Bem-aventurados os aflitos"*, da expiação como justiça) e com a leitura de Kardec de Jo 3.3-7 em [[wiki/obras/evangelho-segundo-o-espiritismo|ESE, cap. IV]]. O cap. 1 tem estudo próprio: [[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1]].
 
 ### 2. Vencer o mal com o bem — não-violência ativa
 

@@ -48,6 +48,7 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 - [~] **Tags `tema/*`** — os 12 valores foram auditados em 2026-12-25 e ficam: nenhum par coincide em mais de 45% das páginas, e `obsessao` é tag livre, dentro de `tema/mediunidade` só em parte. As 5 páginas acima do teto de 3 foram corrigidas, e 2 marcações sem apoio no texto, retiradas. Falta reler as demais marcações fracas. **Motivo:** contar palavras não decide (parábola fala de Jesus sem nomeá-lo); fazer ao tocar cada página.
 
 - [ ] **E-mail `contato@isabel.wiki.br`** — ativar o recebimento: o endereço aparece no rodapé e na página Sobre, mas em 2026-12-26 o domínio não aceitava mensagens. **Motivo:** depende da configuração do domínio, que só o Gabriel acessa.
+- [ ] **Citações de Kardec que abrem a Kardecpédia em vez da wiki** — em 2026-12-31 eram 837 no site. `scripts/link_citations.py` só usa o link interno quando acha uma âncora de questão ou de item; ficam de fora as citações de capítulo sem item (667) e as que usam "itens" no plural (131, ex.: "itens 4 e 6"). Verificar também as demais (39) e os links externos escritos à mão que tenham equivalente interno. **Motivo:** achado pelo Gabriel ao revisar a página de Ano Novo; na página, foi contornado citando cada item em separado.
 - [ ] **Novo desenho: ver leitores usando** — pedir a duas ou três pessoas idosas que achem uma resposta e aumentem a letra, sem ajuda. **Motivo:** foi conferido só em navegador de computador e em simulação de celular.
 
 ---
@@ -134,9 +135,9 @@ Quem pergunta a um assistente de IA, pesquisa na web ou navega no Instagram deve
 - [ ] **Medir** — ~20 perguntas fixas em vários assistentes, agora e um a dois meses depois do cadastro.
 - **MCP em espera** — só alcança quem instala o conector e exige hospedagem. Reabrir se houver interesse; o diferencial seria conferir citação de Kardec. Plugin ou GPT próprio: não fazer antes disso.
 
-**Instagram (@isabel.wiki.br).** Carrossel com visual de página de livro, sem imagem gerada por IA; todo post avisa do uso de IA e aponta para uma página do site com os links citados. Só páginas ativas; obra protegida, só citação curta com autor e médium. O trabalho está guardado no branch `instagram-piloto`: gerador de posts com conferência das citações, primeiro lote e página do link da bio.
+**Instagram (@isabel.wiki.br).** Carrossel com visual de página de livro, sem imagem gerada por IA; todo post avisa do uso de IA e aponta para uma página do site com os links citados. Só páginas ativas; obra protegida, só citação curta com autor e médium. Cada lote fica em `instagram/`; `scripts/gerar_posts.py` confere as citações e monta as imagens; `wiki/instagram.md` é a página do link da bio.
 
-- [ ] **Piloto** — 2 semanas, 3 posts por semana, publicados à mão. Semana 1 pronta no branch `instagram-piloto`. **Motivo:** o Gabriel vai revisar com calma, depois do site; a semana 2 vem depois, com os ajustes de tom e formato.
+- [ ] **Piloto** — 2 semanas, 3 posts por semana, publicados à mão. Post de Ano Novo (`instagram/2027-01-ano-novo`) e semana 1 (`instagram/2027-01-piloto-1`) prontos. **Motivo:** o Gabriel vai revisar com calma, depois do site; a semana 2 vem depois, com os ajustes de tom e formato.
 - [ ] **Ritmo diário** — depois do piloto: 3 perguntas, 2 conceitos, 1 ensino de Jesus e 1 autor ou obra por semana, aprovados de uma vez. Como há só 10 questões ativas, parte das perguntas sai de conceitos (campo `buscas:`).
 - [ ] **Publicação automática** — tarefa diária no GitHub Actions, pela API oficial, só com o aprovado; dia sem aprovação fica sem post. Pede aplicativo na Meta, imagens JPEG em endereço público, rótulo de IA (`is_ai_generated`), texto alternativo e renovação do token (60 dias) com aviso de falha. **Motivo:** só vale automatizar o formato que o piloto confirmar.
 - **Comentários** — abertos; o Gabriel responde uma vez por semana. Nenhuma resposta é enviada por IA.

@@ -47,6 +47,7 @@ O arrependimento sincero é sempre acolhido — ensino que deve permear as pales
 - [[wiki/conceitos/reencarnacao]]
 - [[wiki/conceitos/progresso-espiritual]]
 - [[wiki/aprofundamentos/expiacao-e-arrependimento]]
+- [[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1]]
 - [[wiki/questoes/arrependimento-expiacao-e-reparacao]]
 
 ## Fontes

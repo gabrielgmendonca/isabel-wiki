@@ -37,3 +37,7 @@ reports/loop-diario/
 reports/palestra/*/estado/
 # estado retomável do run de /critica e /autocritica (o relatório fica)
 reports/critica/estado/
+
+# posts do Instagram: imagens, legendas e prévia são regeráveis (scripts/gerar_posts.py)
+instagram/*/*/
+instagram/*/previa.html
