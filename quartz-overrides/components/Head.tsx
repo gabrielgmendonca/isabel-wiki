@@ -98,6 +98,9 @@ export default (() => {
         ) : (
           <meta name="robots" content="noindex" />
         )}
+        {/* listas por assunto: a maioria tem uma página só. O leitor as usa, mas não competem
+            com o conteúdo na indexação; "follow" mantém os links valendo */}
+        {fileData.slug?.startsWith("tags/") && <meta name="robots" content="noindex, follow" />}
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />

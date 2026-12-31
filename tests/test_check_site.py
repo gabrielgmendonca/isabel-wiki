@@ -31,10 +31,12 @@ class CheckSiteTests(unittest.TestCase):
     def _site(self, d: str, **troca: str) -> Path:
         pub, s = Path(d), "https://isabel.wiki.br"
         (pub / "wiki").mkdir()
+        (pub / "tags").mkdir()
         pag = lambda u: f'<link rel="canonical" href="{u}"/><script type="application/ld+json">{{"@type":"Article","url":"{u}"}}</script>'
         arqs = {
             "index.html": pag(s + "/"),
             "wiki/prece.html": pag(s + "/wiki/prece"),
+            "tags/prece.html": '<meta name="robots" content="noindex, follow"/>' + pag(s + "/tags/prece"),
             "404.html": "",
             "antiga.html": '<meta http-equiv="refresh" content="0; url=wiki/prece">',
             "robots.txt": f"Sitemap: {s}/sitemap.xml",
@@ -47,6 +49,17 @@ class CheckSiteTests(unittest.TestCase):
     def test_metadados_em_ordem(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(erros_descoberta(self._site(d)), [])
+
+    def test_noindex_so_nas_listas_por_assunto(self):
+        s = "https://isabel.wiki.br"
+        pag = lambda u: f'<link rel="canonical" href="{u}"/><script type="application/ld+json">{{"@type":"Article","url":"{u}"}}</script>'
+        casos = {
+            "tags/prece.html: noindex ausente": {"tags/prece.html": pag(s + "/tags/prece")},
+            "wiki/prece.html: noindex indevido": {"wiki/prece.html": '<meta name="robots" content="noindex"/>' + pag(s + "/wiki/prece")},
+        }
+        for erro, troca in casos.items():
+            with self.subTest(erro), tempfile.TemporaryDirectory() as d:
+                self.assertEqual(erros_descoberta(self._site(d, **troca)), [erro])
 
     def test_metadados_errados_sao_acusados(self):
         casos = {

@@ -9,7 +9,7 @@ não chegou ao leitor.
     python3 scripts/check_site.py /tmp/quartz/public --segundos 95
 
 Também confere o que buscadores e assistentes de IA leem: endereço canônico e dados
-estruturados em cada página, `robots.txt` e `llms.txt`.
+estruturados em cada página, `noindex` só nas listas por assunto, `robots.txt` e `llms.txt`.
 
 Link interno quebrado ou metadado errado sai com código 1. Tempo acima de `LIMITE` × a referência de
 `data/build-baseline.json` só avisa (`::warning::`): build lento não é site errado.
@@ -30,6 +30,7 @@ LIMITE = 1.5
 SITE = "https://isabel.wiki.br"
 _HREF_RE = re.compile(r'<a\b[^>]*?\bhref="([^"]+)"')
 _CANONICO_RE = re.compile(r'<link rel="canonical" href="([^"]+)"')
+_NOINDEX_RE = re.compile(r'<meta name="robots" content="[^"]*\bnoindex\b')
 _JSONLD_RE = re.compile(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', re.DOTALL)
 _LLMS_RE = re.compile(r"\]\((https?://[^)\s]+)\)")
 
@@ -80,6 +81,8 @@ def erros_descoberta(public: Path, site: str = SITE) -> list[str]:
         texto = html.read_text(encoding="utf-8")
         if 'http-equiv="refresh"' in texto:  # endereço antigo que só redireciona
             continue
+        if bool(_NOINDEX_RE.search(texto)) != nome.startswith("tags/"):
+            erros.append(f"{nome}: noindex " + ("ausente" if nome.startswith("tags/") else "indevido"))
         canonicos = _CANONICO_RE.findall(texto)
         if len(canonicos) != 1 or not canonicos[0].startswith(site + "/"):
             erros.append(f"{nome}: endereço canônico ausente ou errado {canonicos}")
