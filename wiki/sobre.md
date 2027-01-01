@@ -72,7 +72,7 @@ Os trechos citados de autores protegidos por direitos autorais (Chico Xavier, Di
 
 Escreva para [contato@isabel.wiki.br](mailto:contato@isabel.wiki.br). Quem usa o GitHub também pode [sugerir uma correção](https://github.com/gabrielgmendonca/isabel-wiki/issues/new/choose) por lá.
 
-A IsAbel também está no [Instagram](https://www.instagram.com/isabel.wiki.br/) e no [Facebook](https://www.facebook.com/profile.php?id=61598096142231).
+A IsAbel também está no [Instagram](https://www.instagram.com/isabel.wiki.br/) e no [Facebook](https://www.facebook.com/isabel.wiki.br).
 
 ## Privacidade
 
