@@ -104,9 +104,9 @@ Em *O Grande Enigma*, o mesmo Léon Denis acrescenta a justificativa em fórmula
 
 A leitura é coerente com Kardec: o esquecimento é parcial, dosado, e operacional — e cumpre a função de proteger a liberdade do agente moral atual.
 
-## Adelino e a impressão sem enredo (André Luiz, *Missionários da Luz*, cap. 13)
+## Adelino e a impressão sem enredo
 
-A fórmula de Léon Denis — *"o passado se acha sob a forma de impressões, senão de lembranças precisas"* — recebe **ilustração narrativa exata** no caso Segismundo–Adelino–Raquel, capítulo central de [[wiki/obras/missionarios-da-luz|*Missionários da Luz*]] (1945). Adelino havia sido assassinado por Segismundo em encarnação anterior; agora o ex-adversário se prepara para reencarnar como filho do casal, em obra de resgate. Antes de qualquer aproximação espiritual à futura mãe, o orientador **[[wiki/personalidades/alexandre|Alexandre]]** precisa preparar Adelino — e o estado interior do encarnado revela o que a memória **não** apagou:
+A fórmula de Léon Denis — *"o passado se acha sob a forma de impressões, senão de lembranças precisas"* — recebe **ilustração narrativa exata** no caso Segismundo–Adelino–Raquel, capítulo central de [[wiki/obras/missionarios-da-luz|*Missionários da Luz*]] (André Luiz, 1945, cap. 13). Adelino havia sido assassinado por Segismundo em encarnação anterior; agora o ex-adversário se prepara para reencarnar como filho do casal, em obra de resgate. Antes de qualquer aproximação espiritual à futura mãe, o orientador **[[wiki/personalidades/alexandre|Alexandre]]** precisa preparar Adelino — e o estado interior do encarnado revela o que a memória **não** apagou:
 
 > "Tenho tido receio de mim mesmo! Tão logo me acomodo no leito, sinto instintivamente que uma sombra se aproxima de mim. Adormeço sob incrível ansiedade e o pesadelo começa, sem que eu saiba explicar conscientemente coisa alguma. [...] vejo que um homem se aproxima de mim, estendendo as mãos, à maneira dum mendigo vulgar a implorar socorro, mas, ao lhe fixar a fisionomia, inexplicável terror invade-me o espírito… Tenho a impressão de que ele deseja assassinar-me pelas costas… [...] fujo sempre, num misto de ódio e repugnância!" (Adelino, em *Missionários da Luz*, cap. 13)
 

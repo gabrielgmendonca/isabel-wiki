@@ -87,9 +87,9 @@ A imagem dialoga com tradições populares ("alma penada", "larva astral"), mas 
 
 Nos casos mais graves, vítima e verdugo "se equiparam na mesma gama de sentimentos e pensamentos, caindo, além-túmulo, em dolorosos painéis infernais", até que a Misericórdia Divina promova a reencarnação do que estiver mais apto. A reencarnação reabre o ciclo: a mãe reencarnante sofre "o assédio de forças obscuras que, em muitas ocasiões, se lhe implantam no vaso genésico", e os filhos podem ser hospedeiros intermediários da hostilidade.
 
-## Caso intermediário: Antídio e os vampiros do álcool (No Mundo Maior, 1947, cap. 14)
+## Antídio e os vampiros do álcool
 
-Em *No Mundo Maior* (1947) — peça que articula 1945 (*Missionários da Luz*) a 1959 (*Evolução em Dois Mundos*) —, André Luiz registra na voz de Calderaro uma forma específica de vampirismo: o **vampirismo dipsomaníaco**. Antídio, pai de família alcoolizado, é cercado por quatro entidades desencarnadas que se revezam absorvendo emanações alcoólicas pela "estrada gástrica":
+Em *No Mundo Maior* (1947, cap. 14) — peça que articula 1945 (*Missionários da Luz*) a 1959 (*Evolução em Dois Mundos*) —, André Luiz registra na voz de Calderaro uma forma específica de vampirismo: o **vampirismo dipsomaníaco**. Antídio, pai de família alcoolizado, é cercado por quatro entidades desencarnadas que se revezam absorvendo emanações alcoólicas pela "estrada gástrica":
 
 > "Em derredor, quatro entidades embrutecidas submetiam-no aos seus desejos. Empolgavam-lhe a organização fisiológica, alternadamente, uma a uma, revezando-se para experimentar a absorção das emanações alcoólicas, no que sentiam singular prazer. Apossavam-se particularmente da 'estrada gástrica', inalando a bebida a volatilizar-se da cárdia ao piloro." (cap. 14)
 

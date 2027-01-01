@@ -27,9 +27,9 @@ A fatalidade existe **unicamente pela escolha** que o Espírito fez, ao encarnar
 
 Essa escolha prévia **não anula** o livre-arbítrio diante das circunstâncias concretas da vida: o modo como se enfrenta a prova escolhida permanece aberto à liberdade humana.
 
-### Defesa do livre-arbítrio diante de leis numéricas — "Concordância dos números e a fatalidade" ([[wiki/obras/revista-espirita-1868|RE jul/1868]])
+### O livre-arbítrio diante das leis numéricas
 
-A peça mais articulada de Kardec sobre o tema entre as obras complementares está em RE jul/1868. Articula matemática estatística (jogos de vermelho-preto, dados, antiga loteria francesa de 90 números) e demografia (mortalidade por idade) com o princípio doutrinário:
+A peça mais articulada de Kardec sobre o tema entre as obras complementares está em "Concordância dos números e a fatalidade" ([[wiki/obras/revista-espirita-1868|RE jul/1868]]). Articula matemática estatística (jogos de vermelho-preto, dados, antiga loteria francesa de 90 números) e demografia (mortalidade por idade) com o princípio doutrinário:
 
 - **Reconhecimento das leis numéricas**: *"é certo, pois, que os números estão na Natureza e que leis numéricas regem a maior parte dos fenômenos de ordem física"*. As chances do acaso *"se equilibram com uma surpreendente regularidade"*.
 - **Distinção fatalidade do conjunto / liberdade individual**: *"a fatalidade é o freio imposto ao homem por uma vontade superior a ele, e mais sábia que ele, em tudo o que não é deixado à sua iniciativa. Mas ela jamais é um entrave ao exercício de seu livre-arbítrio, no que toca às suas ações pessoais"*. Imagem dos peixes no rio: *"os pequenos remoinhos causados nas águas de um rio, pelos peixes que se agitam, não impedem a massa das águas de seguir o curso forçado que lhes imprime a lei de gravitação"*.

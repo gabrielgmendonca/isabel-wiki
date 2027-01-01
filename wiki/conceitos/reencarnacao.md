@@ -79,9 +79,9 @@ Denis reforça a exegese de Kardec (ESE, cap. IV) sobre o diálogo de Jesus com 
 
 Ver [[wiki/obras/cristianismo-e-espiritismo]].
 
-## Engenharia da reencarnação assistida (André Luiz, *Missionários da Luz*, 1945)
+## A reencarnação assistida em André Luiz
 
-A primeira descrição detalhada da **mecânica fluídica de uma reencarnação completa** — desde a reconciliação prévia entre Espíritos credores até a fecundação assistida e a consolidação aos sete anos — está em *Missionários da Luz*, caps. 13–14 (caso Segismundo–Adelino–Raquel) e cap. 15 (caso Volpíni–Cesarina, fracasso reencarnatório). Por ser tratamento extenso e tecnicamente articulado, o material foi sistematizado em conceito próprio:
+A primeira descrição detalhada da **mecânica fluídica de uma reencarnação completa** — desde a reconciliação prévia entre Espíritos credores até a fecundação assistida e a consolidação aos sete anos — está em *Missionários da Luz* (1945), caps. 13–14 (caso Segismundo–Adelino–Raquel) e cap. 15 (caso Volpíni–Cesarina, fracasso reencarnatório). Por ser tratamento extenso e tecnicamente articulado, o material foi sistematizado em conceito próprio:
 
 → Ver [[wiki/conceitos/planejamento-reencarnatorio]] para a doutrina completa: reconciliação espiritual, mapas cromossômicos, redução perispiritual, fecundação assistida, gestação cooperativa, consolidação aos sete anos, e o caso Volpíni como contraexemplo.
 

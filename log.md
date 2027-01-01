@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-31] revisão | Títulos longos demais
+
+As 1.153 páginas do site foram medidas em tela larga (1440 px) e no celular (390 px), com a letra no tamanho padrão. Foram encurtados 59 títulos, em 36 páginas, que ocupavam 3 linhas ou mais na tela larga ou 4 ou mais no celular; a obra, o ano e o capítulo que só estavam no título passaram para o texto da seção. Ficaram como estão os títulos de capítulo de Kardec, os títulos de obras, de partes de obras e de palestras, quatro perguntas e [[wiki/aprofundamentos/expiacao-e-arrependimento]], de nome decidido pelo Gabriel no mesmo dia. [[wiki/aprofundamentos/reencarnacao]] passou a se chamar "Estudo das questões 166 a 222: reencarnação", porque "Pluralidade das existências" já é o nome de outra página.
+
 ## [2026-12-31] revisão | Arrependimento, expiação e reparação
 
 [[wiki/questoes/arrependimento-expiacao-e-reparacao]] passou de rascunho a ativo e foi lida por inteiro e aprovada pelo Gabriel: linguagem mais simples, sem travessões, e citações conferidas com o texto original. Entrou "O sacrifício mais agradável a Deus" (ESE, cap. X, item 8). Correção: a página aplicava a "virtude oposta" também a quando o ofendido já morreu; no item 17 de C&I, ela vale para faltas sem prejuízo direto, e a reparação não feita fica para o reencontro em outra existência. O mesmo acerto foi feito em [[wiki/obras/primeira-epistola-de-pedro]] (4:8).

@@ -153,9 +153,9 @@ A obra apresenta também **caso clínico de cada faculdade**: psicografia (caps.
 
 Ver [[wiki/obras/missionarios-da-luz]].
 
-## Mediunidade contra o animismo convertido em "Cérbero" (André Luiz, *No Mundo Maior*, 1947, cap. 9)
+## O animismo convertido em "Cérbero"
 
-Dois anos depois do manifesto de *Missionários da Luz*, o Assistente Calderaro retoma o tema com ângulo distinto: a **crítica ao uso inquisitorial da hipótese animista**. André Luiz pergunta se os reflexos condicionados de Pavlov (estudados no caso de epilepsia perispiritual de Marcelo, cap. 8) não explicariam as "mistificações inconscientes" que perturbam os círculos espíritas — e Calderaro reconhece a base de verdade da tese animista, mas denuncia seu uso como veto a candidatos:
+Dois anos depois do manifesto de *Missionários da Luz*, o Assistente Calderaro retoma o tema (*No Mundo Maior*, 1947, cap. 9) com ângulo distinto: a **crítica ao uso inquisitorial da hipótese animista**. André Luiz pergunta se os reflexos condicionados de Pavlov (estudados no caso de epilepsia perispiritual de Marcelo, cap. 8) não explicariam as "mistificações inconscientes" que perturbam os círculos espíritas — e Calderaro reconhece a base de verdade da tese animista, mas denuncia seu uso como veto a candidatos:
 
 > "A tese animista é respeitável. Partiu de investigadores conscienciosos e sinceros, e nasceu para coibir os prováveis abusos da imaginação; entretanto, vem sendo usada cruelmente pela maioria dos nossos colaboradores encarnados, que fazem dela um órgão inquisitorial, quando deveriam aproveitá-la como elemento educativo, na ação fraterna. Milhares de companheiros fogem ao trabalho, amedrontados, recuam ante os percalços da iniciação mediúnica, porque o animismo se converteu em Cérbero." (Calderaro, *No Mundo Maior*, cap. 9)
 
@@ -175,9 +175,9 @@ A doutrina articula-se a 1 Co 14:32 ("os espíritos dos profetas estão sujeitos
 
 Ver [[wiki/obras/no-mundo-maior]].
 
-## A fisiologia sutil em *Mecanismos da Mediunidade* (André Luiz, 1960)
+## A fisiologia sutil da mediunidade
 
-Cinco anos depois de *Nos Domínios da Mediunidade*, André Luiz fecha o ciclo doutrinário da série com um **tratado expositivo** dedicado integralmente à fisiologia da mediunidade. *Mecanismos da Mediunidade* é o livro em que cada faculdade isolada nos volumes anteriores recebe formulação sistemática pelo léxico da microfísica do séc. XX (eletromagnetismo, eletrônica, química, fisiologia), sob declarada subordinação à codificação — um capítulo inteiro, "Registros de Allan Kardec", funciona como dedicatória aos pontos de LE, LM, ESE, C&I e Gênese em que a doutrina já estava fixada.
+Cinco anos depois de *Nos Domínios da Mediunidade*, André Luiz fecha o ciclo doutrinário da série com um **tratado expositivo** dedicado integralmente à fisiologia da mediunidade. *Mecanismos da Mediunidade* (1960) é o livro em que cada faculdade isolada nos volumes anteriores recebe formulação sistemática pelo léxico da microfísica do séc. XX (eletromagnetismo, eletrônica, química, fisiologia), sob declarada subordinação à codificação — um capítulo inteiro, "Registros de Allan Kardec", funciona como dedicatória aos pontos de LE, LM, ESE, C&I e Gênese em que a doutrina já estava fixada.
 
 Cinco contribuições estruturam o livro e preenchem lacunas da wiki:
 
@@ -193,9 +193,9 @@ A obra contém ainda a formulação canônica da **Lei do Campo Mental** (cap. 1
 
 Ver [[wiki/obras/mecanismos-da-mediunidade]].
 
-## Mediunidade ontológica universal (André Luiz, *Nos Domínios da Mediunidade*, 1955)
+## Mediunidade ontológica universal
 
-O 8º livro da série radicaliza a tese da universalidade até alcançar dimensão ontológica. Áulus, Assistente especializado em ciências mediúnicas, abre o curso (cap. 1) com o princípio que organiza a obra inteira: "**a mente permanece na base de todos os fenômenos mediúnicos**". A ideia é "um 'ser' organizado por nosso Espírito, a que o pensamento dá forma e ao qual a vontade imprime movimento e direção". Decorre o axioma da sintonia — "atraímos os Espíritos que se afinam conosco, tanto quanto somos por eles atraídos" — e o critério moral: "**não existe aperfeiçoamento mediúnico sem acrisolamento da individualidade**".
+*Nos Domínios da Mediunidade* (1955; adiante, NDM), o 8º livro da série de André Luiz, radicaliza a tese da universalidade até alcançar dimensão ontológica. Áulus, Assistente especializado em ciências mediúnicas, abre o curso (cap. 1) com o princípio que organiza a obra inteira: "**a mente permanece na base de todos os fenômenos mediúnicos**". A ideia é "um 'ser' organizado por nosso Espírito, a que o pensamento dá forma e ao qual a vontade imprime movimento e direção". Decorre o axioma da sintonia — "atraímos os Espíritos que se afinam conosco, tanto quanto somos por eles atraídos" — e o critério moral: "**não existe aperfeiçoamento mediúnico sem acrisolamento da individualidade**".
 
 No fecho (cap. 30), Áulus amplia o conceito a categoria ontológica universal:
 
@@ -217,9 +217,9 @@ Qualidades do bom médium: modéstia, simpatia e devotamento. Deve oferecer seu 
 
 Ver [[wiki/obras/viagem-espirita-em-1862]], [[wiki/conceitos/organizacao-de-grupos-espiritas]].
 
-## Ética do médium em *Conduta Espírita* (André Luiz / Waldo Vieira, 1960)
+## Ética do médium em *Conduta Espírita*
 
-O epítome de conduta [[wiki/obras/conduta-espirita]] (psicografia solo de Waldo Vieira, prefácio de Emmanuel) traduz o quadro doutrinário em **regra de comportamento**. Os capítulos "Do Médium" e "Perante a Mediunidade" recusam qualquer aura extraordinária em torno da faculdade e fixam a sobriedade ética do medianeiro:
+O epítome de conduta [[wiki/obras/conduta-espirita]] (André Luiz, 1960; psicografia solo de Waldo Vieira, prefácio de Emmanuel) traduz o quadro doutrinário em **regra de comportamento**. Os capítulos "Do Médium" e "Perante a Mediunidade" recusam qualquer aura extraordinária em torno da faculdade e fixam a sobriedade ética do medianeiro:
 
 > "O intercâmbio mediúnico é acontecimento natural e o médium é um ser humano como qualquer outro." (*Conduta Espírita*, "Perante a Mediunidade")
 

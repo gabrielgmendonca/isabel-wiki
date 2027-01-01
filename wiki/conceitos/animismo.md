@@ -61,7 +61,7 @@ Como o encarnado conserva — em estado potencial — as faculdades já adquirid
 
 A analogia operativa é a hipnose regressiva. Um sensitivo conduzido pelo magnetizador a uma encarnação pretérita declara-se a personalidade invocada, "entrando em conflito com a realidade objetiva, mas não deixaria, por isso, de ser ele mesmo sob controle da ideia que o domina" (cap. 23). Em obsessão prolongada o quadro é análogo: o médium pode personificar entidades outras, mas é a si mesmo que exprime: a personalidade de outras épocas que emerge da subconsciência, sob o fascínio dos desencarnados que o subjugam (cap. 23).
 
-### A advertência de Calderaro contra o animismo convertido "em Cérbero" (*No Mundo Maior*, cap. 9)
+### A advertência de Calderaro
 
 Treze anos antes de *Mecanismos*, o Assistente Calderaro já advertia contra o **uso inquisitorial** da hipótese animista nos centros espíritas:
 

@@ -220,7 +220,7 @@ A resposta é socrática — devolve a pergunta. A leitura é direta: a vocaçã
 
 ---
 
-## Eixo 6 — Casos particulares: civilizado, selvagem, expiação e missão (q. 271–273)
+## Eixo 6 — Casos particulares (q. 271–273)
 
 A seção fecha com três casos extremos que põem à prova o sistema construído nos cinco eixos anteriores: o Espírito que nasce em povo primitivo (q. 271), o que se extravia por querer subir muito alto (q. 272), e a reencarnação por expiação ou por missão (q. 273).
 

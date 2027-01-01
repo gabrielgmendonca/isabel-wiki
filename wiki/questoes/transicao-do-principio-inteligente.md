@@ -7,7 +7,7 @@ status: ativo
 buscas: [animal vira espírito quando, onde o princípio inteligente vira espírito, como o animal se torna espírito, animais têm espírito depois da morte, origem dos espíritos kardec, hominização espírito animal explicação, quando surge o espírito humano]
 ---
 
-# A transformação do princípio inteligente em Espírito se opera no plano físico ou no espiritual?
+# Onde o princípio inteligente se torna Espírito?
 
 A questão 600 de *O Livro dos Espíritos* trata do destino do princípio inteligente do animal depois da morte, confiado a Espíritos encarregados dessa tarefa. Sobre a transformação em si, a passagem direta é a q. 607, a: os Espíritos respondem que o princípio inteligente "se elabora, se individualiza pouco a pouco" nos seres inferiores e, por um "trabalho preparatório", "sofre uma transformação e se torna Espírito". Nenhuma das duas diz em que plano isso se opera, e Kardec, ao comentar a q. 613 e na *Revista Espírita* de março de 1864, mantém a origem do Espírito entre as questões em aberto.
 

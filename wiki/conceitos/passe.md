@@ -56,9 +56,9 @@ A formulação operacional vem na sequência (cap. 25), na voz de Aniceto:
 
 A semeadura cabe ao passista; a germinação, a Deus.
 
-## Passe como transfusão de energias e o princípio da "tensão favorável" (André Luiz, *Nos Domínios da Mediunidade*, 1955, cap. 17)
+## O passe como transfusão de energias
 
-NDM dedica capítulo inteiro ao serviço de passes, dirigido pelo Espírito Conrado e pelos passistas Clara e Henrique. A formulação operativa de Áulus reaparece na precisão técnica da era atômica:
+*Nos Domínios da Mediunidade* (André Luiz, 1955, cap. 17; adiante, NDM) dedica capítulo inteiro ao serviço de passes, dirigido pelo Espírito Conrado e pelos passistas Clara e Henrique. A formulação operativa de Áulus reaparece na precisão técnica da era atômica:
 
 > "O passe é uma transfusão de energias, alterando o campo celular. Vocês sabem que na própria ciência humana de hoje o átomo não é mais o tijolo indivisível da matéria… Que, antes dele, encontram-se as linhas de força, aglutinando os princípios subatômicos, e que, antes desses princípios, surge a vida mental determinante… Tudo é espírito no santuário da Natureza." (Áulus, NDM, cap. 17)
 
@@ -88,9 +88,9 @@ Sintetizando Kardec, Gênese e a fenomenologia descrita por André Luiz:
 - **Prece como envoltório** — a prece (do passista, dos auxiliares, do paciente) constitui "o mais poderoso influxo magnético que conhecemos" (Aniceto, cap. 25). O passe sem prece tende ao magnetismo; com prece, ao Espiritismo.
 - **Ambiente fluídico do local** — casa espírita ordenada, prece coletiva, ausência de murmuração. A reunião evangélica que precede o passe não é decoração — é parte da preparação fluídica do espaço.
 
-## Disciplina do passe em *Conduta Espírita* (André Luiz / Waldo Vieira, 1960)
+## Disciplina do passe em *Conduta Espírita*
 
-O epítome de conduta [[wiki/obras/conduta-espirita]] (psicografia solo de Waldo Vieira, prefácio de Emmanuel) dedica o capítulo "Perante o Passe" à **economia sóbria do gesto** — corroborando, em chave normativa, o que a fenomenologia de André Luiz já descrevera:
+O epítome de conduta [[wiki/obras/conduta-espirita]] (André Luiz, 1960; psicografia solo de Waldo Vieira, prefácio de Emmanuel) dedica o capítulo "Perante o Passe" à **economia sóbria do gesto** — corroborando, em chave normativa, o que a fenomenologia de André Luiz já descrevera:
 
 > "A transmissão do passe dispensa qualquer recurso espetacular." (*Conduta Espírita*, "Perante o Passe")
 

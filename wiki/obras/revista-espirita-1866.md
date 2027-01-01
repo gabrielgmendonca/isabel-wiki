@@ -64,7 +64,7 @@ A frente metodológica do volume é dupla:
 
 ## Linhas-de-força do volume
 
-### 1. ⭐⭐⭐ "Os tempos são chegados" (outubro/1866) — pivô doutrinário e texto-matriz de Gênese cap. XVIII
+### 1. ⭐⭐⭐ "Os tempos são chegados" (outubro/1866)
 
 O artigo de out/1866 é o **texto programático central do volume** e o **lugar canônico** da doutrina da [[wiki/conceitos/geracao-nova|geração nova]]. Articula em prosa madura a tese já preparada por Mesmer em "Imigração de Espíritos superiores para a Terra" (RE mai/1865) e implícita em "O que ensina o Espiritismo" (RE ago/1865).
 
@@ -107,7 +107,7 @@ O artigo de abr/1866 é texto-matriz do **cap. I de Gênese** ("Caráter da reve
 
 Texto-matriz reaproveitado, em parte, no cap. I de [[wiki/obras/genese|Gênese]].
 
-### 3. ⭐⭐⭐ "Introdução ao estudo dos fluidos espirituais" (março/1866) — antecipação do tema de Gênese cap. XIV
+### 3. ⭐⭐⭐ "Introdução ao estudo dos fluidos espirituais" (março/1866)
 
 O tratado mais técnico do volume (10 seções romanas) antecipa o tema do **cap. XIV de Gênese** ("Os fluidos"), com pouco texto em comum. É o **estudo cosmológico fundacional** que estabelece a base material da metafísica espírita.
 
@@ -131,7 +131,7 @@ O tratado mais técnico do volume (10 seções romanas) antecipa o tema do **cap
 
 Tratado que antecipa os temas de [[wiki/obras/genese|Gênese]] cap. XIV (1868), com outra redação, enriquecendo radicalmente os artigos curtos sobre fluidos dispersos nos volumes anteriores da *Revista*.
 
-### 4. ⭐⭐⭐ "Deus está em toda parte" + "A vista de Deus" (maio/1866) — texto-matriz de Gênese cap. II
+### 4. ⭐⭐⭐ "Deus está em toda parte" e "A vista de Deus" (maio/1866)
 
 Par doutrinário programático sobre Deus, texto-matriz do **cap. II de Gênese**, seções sobre onipresença e visão de Deus.
 
@@ -175,7 +175,7 @@ Marco histórico do volume: Kardec trata o Islamismo como *"um derivado de conce
 
 Continuidade direta da política institucional pós-Davenport e pós-Alocução de 6/10/1865 (RE 1865), preparando o terreno para a **Constituição do Espiritismo** que será publicada em 1868.
 
-### 7. ⭐⭐ "As mulheres têm alma?" (janeiro/1866) — manifesto programático sobre emancipação feminina
+### 7. ⭐⭐ "As mulheres têm alma?" (janeiro/1866)
 
 Tema raro na codificação. Kardec articula a aplicação social da reencarnação à **igualdade jurídica entre os sexos**. Tese central:
 
@@ -187,17 +187,17 @@ A consequência política é radical: *"a doutrina materialista coloca a mulher 
 
 O artigo apresenta a **emancipação feminina**, já afirmada no LE (q. 817–822), como consequência direta da reencarnação.
 
-### 8. ⭐⭐ Cartas de magistrados — Sr. [[wiki/personalidades/jaubert]] e Sr. Bonnamy
+### 8. ⭐⭐ Cartas de magistrados: Jaubert e Bonnamy
 
 Dois marcos institucionais consecutivos:
 
-**a) Sr. T. Jaubert** (vice-presidente do tribunal de Carcassonne) publica carta circulada por Kardec em RE jan/1866 (datada de 12/12/1865), comentada em RE mar/1866 ("O Espiritismo e a magistratura"). Não é sua primeira aparição: já figura na *Revista* em nov/1862 e jun e ago/1863. Carta de Jaubert celebra: *"Não quero deixar morrer o ano de 1865 sem lhe dar graça por todo o bem que ele fez ao Espiritismo"*; reconhece [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] como obra grande nas concepções e germe da teologia do futuro.
+**a) Sr. [[wiki/personalidades/jaubert|T. Jaubert]]** (vice-presidente do tribunal de Carcassonne) publica carta circulada por Kardec em RE jan/1866 (datada de 12/12/1865), comentada em RE mar/1866 ("O Espiritismo e a magistratura"). Não é sua primeira aparição: já figura na *Revista* em nov/1862 e jun e ago/1863. Carta de Jaubert celebra: *"Não quero deixar morrer o ano de 1865 sem lhe dar graça por todo o bem que ele fez ao Espiritismo"*; reconhece [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] como obra grande nas concepções e germe da teologia do futuro.
 
 **b) Sr. Bonnamy**, juiz de instrução, escreve a Kardec em 21/11/1865; a carta sai no mesmo artigo de mar/1866. Kardec não o conhecia e nota que ele julga a doutrina pela leitura das obras.
 
 O Sr. Florentin Blanchard, cuja carta ao jornal *La Liberté* sai em RE abr/1866, não é magistrado: é livreiro em Marennes e protesta contra os insultos aos espíritas.
 
-### 9. ⭐⭐ "Do projeto de caixa geral de socorro" (julho/1866) — manifesto institucional anti-centralização caritativa
+### 9. ⭐⭐ "Do projeto de caixa geral de socorro" (julho/1866)
 
 Manifesto institucional contra a centralização caritativa. Kardec avalia "aproximadamente" a proporção dos espíritas por categoria:
 
@@ -212,7 +212,7 @@ A **proporção inversa** rico/pobre por categoria revela que os pobres são os 
 
 Tese editorial: caridade espírita é **local, em pequenos grupos**, com controle direto das necessidades. Nunca centralizada num "ministério" administrativo. O Espiritismo não pode dar a impressão de **sociedade exclusiva** que pergunta ao necessitado *"Sois dos nossos?"* — a divisa *"Fora da caridade não há salvação"* exige caridade indistinta.
 
-### 10. ⭐⭐ "O trabalhador Thomas Martin e Luís XVIII" (dezembro/1866) — mediunidade vidente histórica documentada
+### 10. ⭐⭐ "O trabalhador Thomas Martin e Luís XVIII" (dezembro/1866)
 
 Caso paradigmático: [[wiki/personalidades/thomas-martin|Thomas-Ignace Martin]] de Gallardon (1783–1834), camponês da Beauce. Aparições do **Anjo Rafael** entre 15/jan/1816 e abr/1816, com missão profética junto ao rei Luís XVIII (revelação de tentativa de assassinato e advertências morais). Trajeto institucional (Kardec diz os fatos "constatados por documentos oficiais"): cura de Gallardon → bispo de Versalhes → Conde de Breteuil (Prefeito de Chartres) → ministro Descazes → exame do **Dr. Pinel** (alienista célebre, cujo relatório conclui por *"uma simples conjectura de possibilidade de alucinação e de mania intermitente"* — não por loucura) → hospício de Charenton → arcebispo de Reims (depois cardeal de Périgord) → audiência com **Luís XVIII em 2/abr/1816**.
 

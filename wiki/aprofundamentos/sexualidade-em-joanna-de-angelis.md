@@ -33,7 +33,7 @@ A doutrina articula-se em quatro eixos operativos:
 
 ## Análise por eixos
 
-### 1. "O sexo foi colocado a serviço da vida e não esta à sua servidão" (*Encontro com a Paz e a Saúde*, cap. 8)
+### 1. O sexo a serviço da vida
 
 A tese-síntese do capítulo dedicado é antiascetista e antilibertina, em chave estritamente coerente com ESE cap. XVII, item 11. A formulação joanniana inverte a equação invertida da modernidade hipersexualizada:
 

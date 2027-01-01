@@ -167,7 +167,7 @@ Kardec acrescenta **observação metodológica cautelosa** que define o status e
 
 Material que será sistematizado em [[wiki/obras/genese|*Gênese*]] cap. XI ("Gênese espiritual") em 1868 e fixará a posição madura sobre [[wiki/conceitos/alma-dos-animais|alma dos animais]] na codificação.
 
-### 8. Caso Padre Dégenettes (agosto/1865) — argumento decisivo contra o demônio como único agente
+### 8. Caso Padre Dégenettes (agosto/1865)
 
 O artigo "Padre Dégenettes, médium" (ago/1865) é a **peça anti-eclesiástica mais cirúrgica do volume**. Charles-Eléonor Dufriche-Desgenettes, cura de **Notre-Dame des Victoires** (Paris), narra, em texto transcrito no *Mês de Maria* do padre Défossés, como em **3 de dezembro de 1836** ouviu durante a missa, em estado de plena consciência, voz interior repetindo: *"Consagra tua paróquia ao santíssimo e imaculado Coração de Maria"*. A obediência a essa voz fundou a **arquiconfraria do Coração de Maria**, posteriormente disseminada em milhares de paróquias.
 
@@ -181,7 +181,7 @@ A **comunicação pós-morte do próprio Dégenettes** (médium Sra. Delanne) co
 
 Continuidade direta da frente anti-eclesiástica de "Algumas refutações" (RE jun/1864) ao Bispo de Langres. Material que prepara o cap. XV de [[wiki/obras/genese|Gênese]] ("Os milagres do Evangelho") na recusa do milagre como prova de divindade.
 
-### 9. "Imigração de Espíritos superiores para a Terra" (maio/1865) — preparação de "A nova geração"
+### 9. "Imigração de Espíritos superiores para a Terra" (maio/1865)
 
 A comunicação de **Mesmer** de **07/10/1864** (médium Sr. Delanne), publicada em RE mai/1865, é o **manifesto preparatório** da tese da "nova geração" que será explicitada em "A nova geração" (*Obras Póstumas*, 30/jan/1866):
 

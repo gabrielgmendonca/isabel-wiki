@@ -232,7 +232,7 @@ A passagem é, juntamente com 4:6, **uma das poucas menções no Novo Testamento
 
 Não se cria divergência aberta sobre 3:19–22 + 4:6. A leitura espírita recolhe a passagem como apoio à doutrina. A divergência permanece com leituras teológicas que limitam ou geografizam o evento; mas é **divergência exegética**, não divergência com Kardec.
 
-### "Resgatados pelo precioso sangue de Cristo" e linguagem expiacionista (1Pe 1:18–19; 2:24; 3:18)
+### O "precioso sangue de Cristo" (1Pe 1:18–19)
 
 Três passagens da carta usam vocabulário sacrificial e expiacionista, mobilizadas historicamente como ancoragem da teologia da satisfação/substituição penal (Anselmo, Calvino):
 

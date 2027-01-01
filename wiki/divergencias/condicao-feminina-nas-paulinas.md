@@ -6,7 +6,7 @@ atualizado_em: 2026-06-03
 status: aberta
 ---
 
-# Condição feminina nas paulinas — silêncio cúltico, véu e sujeição doméstica
+# Condição feminina nas paulinas
 
 > **Escopo desta página:** restrições cúlticas e papel social da mulher segundo Paulo — silêncio na assembleia (1 Co 14), véu/cabeça (1 Co 11) e sujeição doméstica em forma sucinta (Cl 3:18). A versão **estendida** com fundamentação cristológica (Ef 5:22–24 — "o marido é a cabeça da mulher, como também Cristo é a cabeça da igreja") fica em [[wiki/divergencias/sujeicao-conjugal-em-efesios-5]] — divergência irmã do mesmo eixo, mas com fundamentação distinta.
 

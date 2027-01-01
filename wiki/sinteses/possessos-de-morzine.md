@@ -7,7 +7,7 @@ status: rascunho
 buscas: [caso de morzine, possessos de morzine, obsessão coletiva médicos, meninas possuídas frança 1862 espiritismo, histeria coletiva kardec, demonomania histeria médicos, epidemia de possessão alta saboia, obsessão em massa cura prece magnetismo]
 ---
 
-# Os possessos de Morzine — caso paradigmático de obsessão coletiva
+# Os possessos de Morzine
 
 ## Pergunta motivadora
 

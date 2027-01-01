@@ -72,7 +72,7 @@ A publicação de [[wiki/obras/genese|*A Gênese, os Milagres e as Predições s
 
 A *Revista* funciona, em 1868, como **vitrine programática** do livro recém-publicado.
 
-### 2. Constituição Transitória do Espiritismo (dezembro/1868) — primeiro projeto institucional formal
+### 2. Constituição Transitória do Espiritismo (dezembro/1868)
 
 A "Constituição Transitória do Espiritismo" (RE dez/1868) é o **texto institucional mais importante do volume** e o **último texto programático publicado por Kardec em vida** (4 meses antes de sua morte em 31/03/1869). Estrutura em 9 capítulos:
 
@@ -88,9 +88,9 @@ A "Constituição Transitória do Espiritismo" (RE dez/1868) é o **texto instit
 
 Articulação com **"Comentários sobre os Messias do Espiritismo"** (RE mar/1868): a Constituição é resposta institucional que substitui o messias-chefe individual pelo Comitê Central, evitando os abusos da pretensão messiânica. Material que vai para a "Constituição do Espiritismo" mais elaborada de [[wiki/obras/obras-postumas|*Obras Póstumas*]] (1890). Ver síntese conceitual em [[wiki/conceitos/constituicao-do-espiritismo]].
 
-### 3. Sessão comemorativa dos mortos (1º/11/1868) — "no sentido filosófico, o Espiritismo é uma religião"
+### 3. O Espiritismo é uma religião? (dezembro/1868)
 
-O discurso da Sessão anual comemorativa dos mortos publicado em RE dez/1868 é a **peça doutrinária mais articulada do volume** sobre o estatuto do Espiritismo. Em três tempos:
+O discurso da Sessão anual comemorativa dos mortos (1º/11/1868), publicado em RE dez/1868, é a **peça doutrinária mais articulada do volume** sobre o estatuto do Espiritismo. Em três tempos:
 
 **a) Doutrina da comunhão de pensamentos.** *"O pensamento age sobre os fluidos ambientes, como o som age sobre o ar; esses fluidos nos trazem o pensamento, como o ar nos traz o som. Podemos dizer, portanto, com plena certeza, que há, nesses fluidos, ondas e raios de pensamentos que se cruzam sem se confundirem, como há no ar ondas e raios sonoros."* O pensamento coletivo adquire força pelo número; reuniões espíritas têm efeito *fluídico* tangível, não apenas moral. Material para [[wiki/conceitos/comunhao-de-pensamentos]].
 
@@ -113,7 +113,7 @@ Resposta de Kardec em duas peças (RE jul + ago/1868):
 
 A peça consolida a tese da neutralidade política do Espiritismo, que será a base da resposta dos herdeiros doutrinários (especialmente Léon Denis) às polêmicas pós-Comuna de 1871.
 
-### 5. "Comentários sobre os Messias do Espiritismo" (março/1868) — pluralidade messiânica e identificação inconsciente
+### 5. "Comentários sobre os Messias do Espiritismo" (março/1868)
 
 A peça de mar/1868 (continuação da peça de fev/1868, "Os messias do Espiritismo") fixa doutrinariamente a **figura do messias espírita** em chave que recusa toda forma teatral cristológica:
 
@@ -126,7 +126,7 @@ A peça de mar/1868 (continuação da peça de fev/1868, "Os messias do Espiriti
 
 Articulação direta com o capítulo IV da Constituição Transitória (dez/1868): a recusa do chefe individual no Espiritismo é resposta institucional à doutrina dos messias inconscientes — o Comitê Central substitui qualquer pretensão messiânica auto-proclamada.
 
-### 6. "O fim do mundo em 1911" (abril/1868) — recusa metodológica de profecias apocalípticas datadas
+### 6. "O fim do mundo em 1911" (abril/1868)
 
 A peça de abr/1868 é a **demolição metodológica mais cirúrgica do volume**. A brochura de **Joseph Gustave Leserteur** (Lyon, livraria Casa Josserand, 58 páginas in-18), divulgada em massa, combina os "sinais precursores" do Evangelho com um cálculo cabalístico e o comentário do Apocalipse do profeta alemão **Holzauzer** (nascido em 1613): fim do mundo em 1911, precedido pelo Anticristo (nascido em 1855, viveria 55 anos e meio).
 

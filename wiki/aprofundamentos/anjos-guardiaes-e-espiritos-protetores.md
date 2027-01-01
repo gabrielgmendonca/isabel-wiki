@@ -21,7 +21,7 @@ status: ativo
 buscas: [anjo da guarda existe mesmo, espírito protetor de cada pessoa, anjo da guarda deixa a gente sozinho, quem é meu guia espiritual, anjo guardião pode ser trocado, espírito protetor ajuda sem aparecer, por que não vejo meu anjo da guarda, guia espiritual nome]
 ---
 
-# Anjos guardiães e Espíritos protetores (LE, 2ª parte, Cap. IX; q. 489–521)
+# Anjos guardiães e Espíritos protetores
 
 Estudo sistemático do bloco doutrinário dos **anjos guardiães** no *Livro dos Espíritos* — a subseção "Anjos guardiães. Espíritos protetores, familiares ou simpáticos" do [[wiki/pentateuco/livro-dos-espiritos/parte-2-cap-ix|Cap. IX — Da intervenção dos Espíritos no mundo corporal]] (q. 489–521). Organização por seis eixos, com citações literais das questões estruturais — material direto para palestra e para estudo no padrão ESDE.
 
@@ -73,9 +73,9 @@ O vínculo transcende a existência atual: uma vida é apenas uma das "fases cur
 
 ---
 
-## Eixo 2 — A missão: voluntária, mas obrigatória depois de aceita (q. 493–494)
+## Eixo 2 — A missão do protetor (q. 493–494)
 
-O eixo responde à pergunta sobre a **liberdade** do protetor: ele é forçado a nos assistir? E fica preso à tarefa?
+O eixo responde à pergunta sobre a **liberdade** do protetor: ele é forçado a nos assistir? E fica preso à tarefa? A missão é voluntária, mas obrigatória depois de aceita.
 
 ### Escolha livre, encargo comprometido (q. 493)
 
@@ -91,7 +91,7 @@ A assistência é **delegável e contínua**: se o protetor assume outra missão
 
 ---
 
-## Eixo 3 — Afastamento e retorno: o protetor nunca abandona de todo (q. 495–500)
+## Eixo 3 — O protetor nunca abandona de todo (q. 495–500)
 
 Este é o eixo pastoral do bloco. Responde à angústia concreta: *e se eu ignoro o meu guia — ele me abandona?*
 
@@ -175,7 +175,7 @@ Mesmo a reencarnação do protetor não interrompe de todo o amparo — que pode
 
 ---
 
-## Eixo 5 — Mau gênio, simpáticos e familiares: as quatro categorias (q. 511–516)
+## Eixo 5 — Mau gênio, simpáticos e familiares (q. 511–516)
 
 O eixo distingue os Espíritos que se afeiçoam ao homem e desfaz uma crença popular tenaz.
 

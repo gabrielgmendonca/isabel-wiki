@@ -49,7 +49,6 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 
 - [ ] **E-mail `contato@isabel.wiki.br`** — ativar o recebimento: o endereço aparece no rodapé e na página Sobre, mas em 2026-12-26 o domínio não aceitava mensagens. **Motivo:** depende da configuração do domínio, que só o Gabriel acessa.
 - [ ] **Citações de Kardec que abrem a Kardecpédia em vez da wiki** — em 2026-12-31 eram 837 no site. `scripts/link_citations.py` só usa o link interno quando acha uma âncora de questão ou de item; ficam de fora as citações de capítulo sem item (667) e as que usam "itens" no plural (131, ex.: "itens 4 e 6"). Verificar também as demais (39) e os links externos escritos à mão que tenham equivalente interno. **Motivo:** achado pelo Gabriel ao revisar a página de Ano Novo; na página, foi contornado citando cada item em separado.
-- [ ] **Quebras de linha em títulos** — procurar no site títulos (da página e das seções) cuja quebra de linha esteja atrapalhando a formatação, na tela larga e no celular, e encurtar ou reescrever esses títulos. **Motivo:** achado pelo Gabriel em 2026-12-31 num título de seção que incluía uma citação inteira; `<br>` no título não serve, porque aparece como código no índice lateral.
 - [ ] **Novo desenho: ver leitores usando** — pedir a duas ou três pessoas idosas que achem uma resposta e aumentem a letra, sem ajuda. **Motivo:** foi conferido só em navegador de computador e em simulação de celular.
 
 ---

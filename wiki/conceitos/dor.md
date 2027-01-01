@@ -65,7 +65,7 @@ Em [[wiki/obras/acao-e-reacao]] (1957), o Instrutor [[wiki/personalidades/druso]
 
 A distinção é útil pastoralmente: nem toda dor é expiação. Diante do sofrimento alheio, a leitura de Kardec evita o juízo apressado de *está pagando alguma coisa* — pode ser evolução natural, ou auxílio amigo de cima.
 
-## Formulação pastoral em Joanna de Ângelis (*Momentos de Felicidade*, cap. 4)
+## A dor em Joanna de Ângelis
 
 Em [[wiki/obras/momentos-de-felicidade]] (1990, cap. 4 — "Benfeitora"), [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] consolida em registro pastoral o que Léon Denis tratou em registro filosófico e André Luiz tipologizou. A dor é apresentada como **benfeitora anônima** que opera independentemente da disposição moral da criatura:
 

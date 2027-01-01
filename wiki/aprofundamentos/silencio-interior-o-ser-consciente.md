@@ -30,9 +30,9 @@ status: rascunho
 buscas: [o que é silencio interior espirita, buscai primeiro o reino de deus significado, como ter paz interior segundo joanna, desidentificação do ego espirita, regra de ouro libertação de pensamentos negativos, como acalmar a mente espiritismo, paz interior e inspiração da providencia]
 ---
 
-# Silêncio Interior — Oitava parte de *O Ser Consciente* (cap. 29-32)
+# Silêncio interior em *O Ser Consciente*
 
-Bloco de quatro capítulos em que [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] trata a **paz íntima** como "a grande problemática-desafio da criatura humana". Articula quatro movimentos sucessivos: aquisição do silêncio interior (cap. 29), desidentificação dos conteúdos do ego (cap. 30), libertação dos conteúdos negativos (cap. 31) e fixação no essencial (cap. 32). Toda a sequência converge para o mandamento de Jesus em **Mt 6:33** — *"Mas, buscai primeiro o reino de Deus, e a sua justiça, e todas estas coisas vos serão acrescentadas"* (ACF) — lido como programa terapêutico e não como exortação devocional vaga.
+Oitava parte de *O Ser Consciente* (caps. 29–32): bloco de quatro capítulos em que [[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] trata a **paz íntima** como "a grande problemática-desafio da criatura humana". Articula quatro movimentos sucessivos: aquisição do silêncio interior (cap. 29), desidentificação dos conteúdos do ego (cap. 30), libertação dos conteúdos negativos (cap. 31) e fixação no essencial (cap. 32). Toda a sequência converge para o mandamento de Jesus em **Mt 6:33** — *"Mas, buscai primeiro o reino de Deus, e a sua justiça, e todas estas coisas vos serão acrescentadas"* (ACF) — lido como programa terapêutico e não como exortação devocional vaga.
 
 Lida pelo lado social, a Oitava parte é também um comentário ao anúncio angélico de **Lc 2:14** — *"Glória a Deus nas alturas, Paz na terra, boa vontade para com os homens"* (ACF). A ordem do anúncio importa: a paz na terra é função da **boa vontade** que a precede no íntimo de cada um. É exatamente a dialética que Joanna fixa em cap. 29 (Como os indivíduos não têm paz íntima, a paz mundial é utopia). Mt 6:33 dá o critério interior; Lc 2:14 dá a consequência social — o silêncio interior conquistado é o que torna possível a paz prometida.
 

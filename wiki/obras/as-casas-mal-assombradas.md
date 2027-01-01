@@ -60,9 +60,9 @@ Prólogo + treze capítulos + Epílogo + 62 notas (várias do tradutor).
 
 ## Eixos doutrinários
 
-### 1. A prova experimental da sobrevivência e a escada de hipóteses (Prólogo; caps. I, X, XIII)
+### 1. A sobrevivência e a escada de hipóteses
 
-Eixo central e o fio que atravessa a obra inteira. Flammarion sustenta que a sobrevivência da alma, *"já possível de comprovação pela Filosofia, será dentro em breve experimentalmente provada pelas ciências psíquicas"* (cap. I). O método é uma **escada de hipóteses**, percorrida na ordem do mais natural ao mais excepcional, só admitindo o degrau seguinte quando o anterior se esgota:
+Eixo central e o fio que atravessa a obra inteira (Prólogo; caps. I, X, XIII). Flammarion sustenta que a sobrevivência da alma, *"já possível de comprovação pela Filosofia, será dentro em breve experimentalmente provada pelas ciências psíquicas"* (cap. I). O método é uma **escada de hipóteses**, percorrida na ordem do mais natural ao mais excepcional, só admitindo o degrau seguinte quando o anterior se esgota:
 
 1. mentira / fraude do depoente;
 2. ilusão, alucinação simples;

@@ -7,7 +7,7 @@ status: ativo
 buscas: [fonte viva emmanuel livros, cinco livros emmanuel chico xavier evangelho, fonte viva chico xavier leitura diária, livro de leitura diária evangelho emmanuel, coleção fonte viva ordem de leitura, 180 capítulos evangelho emmanuel]
 ---
 
-# Coleção Fonte Viva — as cinco coletâneas evangélicas de Emmanuel
+# Coleção Fonte Viva, de Emmanuel
 
 ## Pergunta motivadora
 

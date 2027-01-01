@@ -49,7 +49,7 @@ A ideia já está em Kardec: em nota à q. 188, ele registra que, segundo os Esp
 
 Ver [[wiki/obras/o-grande-enigma]].
 
-### Desenvolvimento literário — Camille Flammarion (*Narrações do Infinito* 1872, *Urânia* 1889, *Estela* 1897)
+### Os romances de Camille Flammarion
 
 [[wiki/personalidades/camille-flammarion|Camille Flammarion]] transpõe a tese para a ficção doutrinária ao longo de três décadas. O **ponto de origem** é [[wiki/obras/narracoes-do-infinito|*Narrações do Infinito*]] (*Lumen*, escrito em 1866, publicado em 1867, ampliado em *Récits de l'Infini*, 1872): o diálogo entre o Espírito Lúmen e o encarnado Quœrens já encena, **22 anos antes de *Urânia***, a viagem celeste pós-morte como veículo da pluralidade dos mundos e da reencarnação entre globos. Lúmen usa a velocidade finita da luz para mostrar o Espírito revendo suas existências anteriores em outros mundos à distância astronômica conveniente — leitura ficcional direta do princípio de que o Espírito pode viver muitas vezes no mesmo globo ou passar a um mundo superior (LE, q. 173). A 5ª narrativa cataloga a diversidade inesgotável das humanidades siderais (seres sem sexo, troca de corpo sem morte, sentidos desconhecidos na Terra), prefigurando quase termo a termo a Parte I de *Urânia*.
 

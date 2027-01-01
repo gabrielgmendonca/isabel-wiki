@@ -98,9 +98,9 @@ Para Denis, a prece tem também função **protetora na prática mediúnica**: s
 
 Ver [[wiki/obras/o-grande-enigma]].
 
-## A prece como antídoto operacional do vampirismo (André Luiz, *Missionários da Luz*, 1945, cap. 6)
+## A prece contra o vampirismo
 
-O caso paradigmático narrado em *Missionários da Luz* mostra a prece em **função clínica direta**. Um rapaz vampirizado por entidades inferiores volta para casa após sessão de desenvolvimento mediúnico; os perseguidores aguardam à porta. A esposa Cecília, em sono físico, ora à cabeceira do leito. Do coração dela, aos olhos magneticamente ampliados de André Luiz, "saíam inúmeras partículas resplandecentes, projetando-se sobre o corpo e sobre a alma do esposo com a celeridade de minúsculos raios" — destruindo as larvas escuras nos centros nervosos do marido.
+O caso paradigmático narrado em *Missionários da Luz* (André Luiz, 1945, cap. 6) mostra a prece em **função clínica direta**. Um rapaz vampirizado por entidades inferiores volta para casa após sessão de desenvolvimento mediúnico; os perseguidores aguardam à porta. A esposa Cecília, em sono físico, ora à cabeceira do leito. Do coração dela, aos olhos magneticamente ampliados de André Luiz, "saíam inúmeras partículas resplandecentes, projetando-se sobre o corpo e sobre a alma do esposo com a celeridade de minúsculos raios" — destruindo as larvas escuras nos centros nervosos do marido.
 
 > "A oração é o mais eficiente antídoto do vampirismo. A prece não é movimento mecânico de lábios, nem disco de fácil repetição no aparelho da mente. É vibração, energia, poder. A criatura que ora, mobilizando as próprias forças, realiza trabalhos de inexprimível significação." (Alexandre, *Missionários da Luz*, cap. 6)
 

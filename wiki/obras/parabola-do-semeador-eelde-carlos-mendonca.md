@@ -10,7 +10,7 @@ atualizado_em: 2026-05-27
 status: ativo
 ---
 
-# Parábola do Semeador (EELDE, série em 4 partes) — Carlos Mendonça
+# Parábola do Semeador (EELDE) — Carlos Mendonça
 
 ## Dados bibliográficos
 

@@ -48,9 +48,9 @@ Emmanuel dedica três capítulos diretos ao tema — caps. 5 (Energia sexual), 6
 
 Essas normas são releitura aplicada de LE q. 693a (regular sem opor obstáculos) e q. 701 (afeto, não sensualidade), no vocabulário pastoral da segunda metade do séc. XX. Para a sistematização completa, ver [[wiki/aprofundamentos/sexualidade-em-emmanuel]].
 
-## Em André Luiz: o sexo como qualidade cósmica (*Missionários da Luz*, 1945, cap. 13)
+## O sexo como qualidade cósmica
 
-Uma formulação ampla de André Luiz sobre a sexualidade está em *Missionários da Luz*, na exposição que o Instrutor Alexandre faz a André Luiz durante o caso reencarnatório de Segismundo. Ela **antecede em 14 anos** o tratado fenomenológico de *Evolução em Dois Mundos* (1959) e em 25 anos o tratado pastoral de *Vida e Sexo* (Emmanuel/Chico, 1970).
+Uma formulação ampla de André Luiz sobre a sexualidade está em *Missionários da Luz* (1945, cap. 13), na exposição que o Instrutor Alexandre faz a André Luiz durante o caso reencarnatório de Segismundo. Ela **antecede em 14 anos** o tratado fenomenológico de *Evolução em Dois Mundos* (1959) e em 25 anos o tratado pastoral de *Vida e Sexo* (Emmanuel/Chico, 1970).
 
 A doutrina **desloca o conceito do plano fisiológico ao princípio universal**:
 

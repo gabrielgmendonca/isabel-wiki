@@ -144,7 +144,7 @@ Kardec aprofunda a teoria do perispírito como princípio das manifestações (O
 
 Na seção sobre fotografia e telegrafia do pensamento, Kardec desenvolve que cada indivíduo possui um **fluido próprio** que o envolve como atmosfera. Essas atmosferas fluídicas "se entrecruzam e misturam, sem jamais se confundirem" — base das simpatias e antipatias. "Criando **imagens fluídicas**, o pensamento se reflete no envoltório perispirítico como num espelho", permitindo que videntes e Espíritos leiam pensamentos alheios (OPE, "Fotografia e telegrafia do pensamento").
 
-## Arquivo da alma e "operação perispiritual" — Yvonne Pereira (*[[wiki/obras/recordacoes-da-mediunidade|Recordações da Mediunidade]]*)
+## O arquivo da alma em Yvonne Pereira
 
 O cap. 4 de *[[wiki/obras/recordacoes-da-mediunidade|Recordações da Mediunidade]]* ("Os arquivos da alma") fundamenta a memória reencarnatória no perispírito, que "arquiva em seus refolhos [...] todos os acontecimentos, todos os fatos, atos, sensações" — testemunho que [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] alinha a Kardec ("mesmo encarnado, adormecido o corpo, [...] o Espírito tem consciência de seus atos anteriores", ESE, cap. V, item 11) e a [[wiki/personalidades/leon-denis|Léon Denis]] (*Depois da Morte*, cap. 23: o perispírito "conserva, sob suas aparências presentes, os vestígios das vidas anteriores"). Daí as [[wiki/questoes/esquecimento-do-passado|reminiscências]] que afloram em transe ou choque.
 

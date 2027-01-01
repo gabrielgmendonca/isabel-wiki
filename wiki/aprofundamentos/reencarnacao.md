@@ -22,7 +22,7 @@ status: rascunho
 buscas: [quanto tempo dura a vida espiritual, por que a gente volta a reencarnar, reencarnar de novo na terra, vidas passadas explicação espirita, a terra é o único planeta habitado, mundos habitados segundo kardec, quantas vezes a alma reencarna, por que criança morre cedo espiritismo]
 ---
 
-# Pluralidade das existências (LE, Parte 2, Caps. IV–V; q. 166–222)
+# Estudo das questões 166 a 222: reencarnação
 
 Estudo sistemático do bloco doutrinário central da reencarnação no *Livro dos Espíritos*: os nove subtítulos do **Cap. IV — Da pluralidade das existências** (q. 166–221) e o ensaio autoral do **Cap. V — Considerações sobre a pluralidade das existências** (q. 222 + texto seguinte). Organização por sete eixos doutrinários com citações literais das questões estruturais — material direto para palestra de 60–90 min e para estudo no padrão ESDE.
 
@@ -268,7 +268,7 @@ ESE cap. IV item 18 confirma e amplia o princípio da q. 205: "Os laços de fam�
 
 ---
 
-## Eixo 6 — Continuidade do conhecimento: ideias inatas e antiguidade do princípio
+## Eixo 6 — Ideias inatas e antiguidade do princípio
 
 Funde **Ideias inatas** (q. 218–221) e a abertura do Cap. V (q. 222). A unidade temática é clara: as ideias inatas (q. 218) provam a continuidade do conhecimento entre vidas; a antiguidade do dogma (q. 222) prova que essa continuidade é a memória difusa da humanidade inteira.
 

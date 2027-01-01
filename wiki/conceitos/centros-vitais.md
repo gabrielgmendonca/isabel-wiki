@@ -29,9 +29,9 @@ A obra identifica **sete centros**, hierarquizados sob o comando do **centro cor
 | **Gástrico** | sistema digestivo | responsável pela digestão e absorção dos alimentos |
 | **Genésico** | gônadas | guia a modelagem de novas formas; sede do amor e do estímulo criador |
 
-## Primeira sistematização: a epífise como "glândula da vida espiritual" (Missionários da Luz, 1945, caps. 1–2)
+## A epífise, "glândula da vida espiritual"
 
-Antes da formulação anatômica completa de 1958, *Missionários da Luz* já apresenta — pela voz do Instrutor Alexandre — a **doutrina da epífise** como núcleo sutil da vida mental. André Luiz, com a percepção magneticamente ampliada, vê a epífise do médium em transe transformar-se em **núcleo radiante**:
+Antes da formulação anatômica completa de 1958, *Missionários da Luz* (1945, caps. 1–2) já apresenta — pela voz do Instrutor Alexandre — a **doutrina da epífise** como núcleo sutil da vida mental. André Luiz, com a percepção magneticamente ampliada, vê a epífise do médium em transe transformar-se em **núcleo radiante**:
 
 > "A glândula minúscula transformara-se em núcleo radiante e, em derredor, formavam seus raios um lótus de pétalas sublimes." (cap. 2)
 

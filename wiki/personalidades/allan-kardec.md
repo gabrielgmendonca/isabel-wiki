@@ -99,7 +99,7 @@ Em **janeiro/1867** Kardec publica **menção críptica ao sucessor** em "Aos no
 
 Em **junho/1867** Kardec realiza **excursão a Bordeaux** para o banquete de Pentecostes da Sociedade Bordelesa reconstituída (~120 convivas, 4× mais que o ano anterior); passa também por Tours e Orléans. Constatações da viagem: (a) diminuição gradativa das prevenções; (b) desinteresse pelos efeitos físicos extraordinários; (c) assimilação rápida pelas classes populares — *"não é necessário ser sábio para ter sentimento e raciocínio"*.
 
-## Fechamento do Pentateuco e Constituição Transitória (1868) — última fase em vida
+## 1868: fechamento do Pentateuco
 
 **1868** é o **último ano completo de Kardec em vida** e o ano de **fechamento doutrinário e abertura institucional** do projeto codificador:
 

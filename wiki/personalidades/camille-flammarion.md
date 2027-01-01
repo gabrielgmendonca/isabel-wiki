@@ -58,7 +58,7 @@ O livro encerra-se com uma **prosa lírica autobiográfica**: pôr-do-sol no cab
 
 Ver [[wiki/obras/deus-na-natureza]].
 
-## *Narrações do Infinito* (Lúmen, 1867/1872) — protótipo da fórmula narrativa
+## *Narrações do Infinito* (1867/1872)
 
 Na época de *Deus na Natureza*, Flammarion escreve **Lúmen** (1866; primeira publicação em 1º de fevereiro de 1867 na *Revista do Século XIX*; ampliado na coletânea *[[wiki/obras/narracoes-do-infinito|Récits de l'Infini]]*, Paris: Didier, 1872). É a **matriz cronológica** de toda a sua obra de ficção doutrinária: o diálogo entre o Espírito **Lúmen** e o encarnado **Quœrens** estabelece, **22 anos antes de [[wiki/obras/urania|*Urânia*]] (1889)**, o dispositivo que reaparecerá em *Urânia*, *O Fim do Mundo* e *Estela* — a viagem celeste pós-morte como veículo da tese da [[wiki/conceitos/pluralidade-dos-mundos-habitados|pluralidade dos mundos habitados]] e da reencarnação entre globos.
 
@@ -109,7 +109,7 @@ Quatro anos depois de *O Fim do Mundo*, Flammarion retoma o mesmo eixo doutriná
 
 Ver [[wiki/obras/estela]].
 
-## *A Morte e o Seu Mistério* (1920–1922) — o tomo central da investigação documental
+## *A Morte e o Seu Mistério* (1920–1922)
 
 Encerrada a trilogia narrativa, Flammarion converte o último quarto de século em **prova documental pura** da sobrevivência. [[wiki/obras/a-morte-e-o-seu-misterio|*A Morte e o Seu Mistério*]] (*La Mort et son mystère*, 3 vols.: *Avant la mort* 1920, *Autour de la mort* 1921, *Après la mort* 1922) é o corpo central da tetralogia metapsíquica — redação de três anos sobre ~4.800 cartas de correspondentes e mais de 60 anos de observação ("do ano de 1861 ao ano de 1922"). É uma obra única em três tomos, numa **escada ascendente de prova**: vol. 1 prova que a alma existe e independe do corpo (faculdades supranormais, refutação documental do materialismo de *Deus na Natureza*); vol. 2 documenta os fantasmas de vivos e a [[wiki/conceitos/aparicoes|aparição]] do moribundo no momento da morte — a "ponte entre os dois mundos"; vol. 3 estabelece a sobrevivência pelas aparições de mortos, classificadas pelo tempo decorrido, e fecha com as **Conclusões dos três volumes**.
 

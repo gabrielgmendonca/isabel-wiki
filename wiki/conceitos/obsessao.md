@@ -106,9 +106,9 @@ Em Atos, a prática da desobsessão migra de Jesus para os apóstolos, confirman
 
 Ver [[wiki/obras/atos-dos-apostolos]] e a análise no cap. 16 e 19.
 
-### Os obsidiados de Alexandre — possessão e cooperação (André Luiz, *Missionários da Luz*, 1945, cap. 18)
+### Os obsidiados de Alexandre
 
-Em sessão noturna dedicada a obsessão, o Instrutor Alexandre apresenta a André cinco casos com quadros clínicos diferentes — um modelo de **tipologia operativa** que precede a sistematização anatômica de *Evolução em Dois Mundos* (1959) em catorze anos.
+Em sessão noturna dedicada a obsessão (André Luiz, *Missionários da Luz*, 1945, cap. 18), o Instrutor Alexandre apresenta a André cinco casos com quadros clínicos diferentes — um modelo de **tipologia operativa** que precede a sistematização anatômica de *Evolução em Dois Mundos* (1959) em catorze anos.
 
 Definição preliminar: "O obsidiado, porém, acima de médium de energias perturbadas, é quase sempre um enfermo, representando uma legião de doentes invisíveis ao olhar humano. Por isto mesmo, constitui, em todas as circunstâncias, um caso especial, exigindo muita atenção, prudência e carinho" (cap. 18). A formulação articula obsessão a [[wiki/conceitos/mediunidade|mediunidade]] passiva: todo obsidiado é médium de uma "legião" — não de um único Espírito.
 
@@ -123,9 +123,9 @@ A doutrinação — feita por médium humano sob inspiração intuitiva de Alexa
 
 Ver [[wiki/obras/missionarios-da-luz]].
 
-### Padre Domênico — obsessão por remorso revelada por leitura mental (André Luiz, *Obreiros da Vida Eterna*, 1946, cap. 7)
+### Padre Domênico: obsessão por remorso
 
-Caso paradigmático da **leitura mental retrospectiva como técnica desobsessiva**. Domênico, sacerdote envenenado em vingança por marido traído, permanece no abismo em revolta contra Deus e contra a Igreja "que o enganou". Já no cap. 4, Zenóbia prevê para ele uma "reencarnação expiatória, com auxílio divino". A enfermeira Luciana, dotada de clarividência exercitada em anos de prática, lhe expõe — em voz pausada, mantendo-o magneticamente acolhido por Zenóbia — cinco faltas da existência terrena: sedução de mulher casada (origem do envenenamento), sedução de jovem que se suicida com formicida ao pedir casamento honrado, apropriação fraudulenta de testamento paterno, remoção compulsória de pároco doente, e recusa de auxílio a filho ilegítimo tuberculoso.
+Caso paradigmático da **leitura mental retrospectiva como técnica desobsessiva** (André Luiz, *Obreiros da Vida Eterna*, 1946, cap. 7). Domênico, sacerdote envenenado em vingança por marido traído, permanece no abismo em revolta contra Deus e contra a Igreja "que o enganou". Já no cap. 4, Zenóbia prevê para ele uma "reencarnação expiatória, com auxílio divino". A enfermeira Luciana, dotada de clarividência exercitada em anos de prática, lhe expõe — em voz pausada, mantendo-o magneticamente acolhido por Zenóbia — cinco faltas da existência terrena: sedução de mulher casada (origem do envenenamento), sedução de jovem que se suicida com formicida ao pedir casamento honrado, apropriação fraudulenta de testamento paterno, remoção compulsória de pároco doente, e recusa de auxílio a filho ilegítimo tuberculoso.
 
 A doutrina operativa do capítulo:
 
@@ -214,9 +214,9 @@ Em vez de coagi-la, age sobre o esposo desencarnado-momentâneo (durante o sono 
 
 Ver [[wiki/obras/libertacao]].
 
-### Etiologia espírita das psicopatias — manicômios e penitenciárias como casos clínicos (André Luiz, *Mecanismos da Mediunidade*, 1960, caps. 23 e 24)
+### A origem espírita das psicopatias
 
-Cinco anos após NDM, *Mecanismos da Mediunidade* fecha o ciclo doutrinário com um capítulo programático sobre a articulação obsessão–enfermidade mental. A tese central é radical:
+Cinco anos após *Nos Domínios da Mediunidade*, *Mecanismos da Mediunidade* (André Luiz, 1960, caps. 23 e 24) fecha o ciclo doutrinário com um capítulo programático sobre a articulação obsessão–enfermidade mental. A tese central é radical:
 
 > "Os manicômios e as penitenciárias estão repletos de irmãos nossos obsidiados que, alcançando o ponto específico de suas recapitulações do pretérito culposo, à falta de providências reeducativas, nada mais puderam fazer que recair na loucura ou no crime, porque, em verdade, **a alienação e a delinquência, na maioria das vezes, expressam a queda mental do Espírito em reminiscências de lutas pregressas**." (*Mecanismos*, cap. 23)
 
@@ -231,9 +231,9 @@ A formulação articula obsessão a **vidas pregressas culposas**, à **etapa at
 
 Ver [[wiki/obras/mecanismos-da-mediunidade]] e [[wiki/conceitos/animismo]] (cap. 23, abordagem complementar).
 
-### Pedro, sonambulismo torturado e a fascinada da Toscana — três tipologias em chave de reciprocidade pretérita (André Luiz, *Nos Domínios da Mediunidade*, 1955)
+### Três casos de *Nos Domínios da Mediunidade*
 
-NDM aprofunda a tipologia de Kardec com três casos que articulam **possessão completa, sonambulismo torturado e fascinação extrema** sob um mesmo princípio: toda obsessão tem alicerce na **reciprocidade do passado**.
+*Nos Domínios da Mediunidade* (André Luiz, 1955; adiante, NDM) aprofunda a tipologia de Kardec com três casos que articulam **possessão completa, sonambulismo torturado e fascinação extrema** sob um mesmo princípio: toda obsessão tem alicerce na **reciprocidade do passado**.
 
 **Possessão completa = "epilepsia essencial" (cap. 9).** Pedro sofre ataques epilépticos clássicos com sintomatologia clínica completa (palidez, tetania, convulsões, esfíncteres relaxados). Áulus identifica como **possessão completa**, "transe mediúnico de baixo teor", entre dois Espíritos, um encarnado e outro desencarnado, endividados desde o século XIX: Pedro, médico libertino, seduzira a esposa do irmão e o levara à internação em hospício; o irmão atraiçoado, desencarnado primeiro, agora o vampiriza. Lição central:
 

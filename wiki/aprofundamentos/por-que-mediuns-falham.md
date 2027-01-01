@@ -7,7 +7,7 @@ status: rascunho
 buscas: [por que médiuns erram, médium interesseiro espiritismo, mediunidade pode fracassar, médium que cobra dinheiro, médium que se desvia moralmente, os mensageiros telésforo, parábola da enxada mediunidade, como não falhar como médium]
 ---
 
-# Por que os médiuns falham — análise dos casos paradigmáticos de *Os Mensageiros*
+# Por que os médiuns falham
 
 ## Contexto doutrinário
 

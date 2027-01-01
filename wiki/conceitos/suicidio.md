@@ -106,9 +106,9 @@ Não há divergência com Kardec: o **suicida inconsciente** de André Luiz é o
 
 Ver [[wiki/obras/nosso-lar]] e [[wiki/conceitos/perispirito]].
 
-### A alienação mental como suicídio dissimulado (André Luiz / Chico Xavier, *No Mundo Maior*, 1947, cap. 16)
+### A alienação mental como suicídio dissimulado
 
-Três anos depois de *Nosso Lar*, André Luiz, na voz de Calderaro, estende a categoria do suicídio moral a um quadro que a psiquiatria do século XX classificava exclusivamente como patologia orgânica — a **alienação mental**:
+Três anos depois de *Nosso Lar*, André Luiz (*No Mundo Maior*, 1947, cap. 16), na voz de Calderaro, estende a categoria do suicídio moral a um quadro que a psiquiatria do século XX classificava exclusivamente como patologia orgânica — a **alienação mental**:
 
 > "Excetuados os casos puramente orgânicos, o louco é alguém que procurou forçar a libertação do aprendizado terrestre, por indisciplina ou ignorância. Temos neste domínio um gênero de suicídio habilmente dissimulado, a autoeliminação da harmonia mental, pela inconformação da alma nos quadros de luta que a existência humana apresenta." (Calderaro, *No Mundo Maior*, cap. 16)
 
@@ -126,9 +126,9 @@ Não há divergência com Kardec: o cap. 16 estende a casuística empírica de L
 
 Respondendo a um pastor evangélico, Chico enumera casos em que o suicida retorna com marca correspondente ao gesto: cardiopatia congênita (tiro no coração), paraplegia infantil (enforcamento), enfisema (afogamento), surdez, cegueira ou mudez congênitas (tiro no crânio), "porque nós estamos em nosso corpo físico subordinado ao nosso corpo espiritual" (Chico Xavier, *Pinga-Fogo I*, 0:48:16–0:57:51). É a casuística da "nova existência, que será pior" (LE, q. 957), e o argumento com que Chico responde à objeção bíblica à reencarnação. Ver [[wiki/obras/pinga-fogo|Pinga-Fogo]].
 
-### *[[wiki/obras/memorias-de-um-suicida|Memórias de um Suicida]]* — o percurso completo do suicida (Camilo Castelo Branco / Yvonne Pereira, 1955)
+### *Memórias de um Suicida*
 
-A referência clássica da literatura mediúnica brasileira sobre o tema. Recebida por [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] do Espírito [[wiki/personalidades/camilo-castelo-branco|Camilo Castelo Branco]] e **refeita doutrinariamente** pelo Espírito [[wiki/personalidades/leon-denis|Léon Denis]], a obra narra em primeira pessoa, do abismo à reabilitação, a trajetória de um suicida — o próprio Camilo, que se matou cego no século XIX. Não acrescenta doutrina nova: é **amplificação narrativa** das teses de LE q. 957, em quatro eixos:
+*[[wiki/obras/memorias-de-um-suicida|Memórias de um Suicida]]* (1955) é a referência clássica da literatura mediúnica brasileira sobre o tema. Recebida por [[wiki/personalidades/yvonne-pereira|Yvonne Pereira]] do Espírito [[wiki/personalidades/camilo-castelo-branco|Camilo Castelo Branco]] e **refeita doutrinariamente** pelo Espírito [[wiki/personalidades/leon-denis|Léon Denis]], a obra narra em primeira pessoa, do abismo à reabilitação, a trajetória de um suicida — o próprio Camilo, que se matou cego no século XIX. Não acrescenta doutrina nova: é **amplificação narrativa** das teses de LE q. 957, em quatro eixos:
 
 1. **O suicídio não liberta.** Camilo desperta lúcido, cego e atado ao corpo em decomposição — a "repercussão do estado do corpo no Espírito" de LE q. 957 dramatizada cena a cena: "Destruístes o corpo material […]. No entanto, nem desaparecestes, como desejáveis, nem vos libertastes dos dissabores que vos desesperavam. Viveis! Viveis ainda!".
 2. **O Vale dos Suicidas é estágio temporário, não inferno eterno.** Labirinto autocriado pelo pensamento e adensado por obsessores que fingem ser juízes infernais; sobre ele paira a misericórdia do Pai "que não quer a morte do pecador, mas que ele viva e se arrependa". A permanência dura, em regra, "o tempo que ainda lhes restava para conclusão do compromisso da existência que prematuramente cortaram" — leitura do "expiam… outros em nova existência" de LE q. 957. Ver [[wiki/conceitos/umbral]].
