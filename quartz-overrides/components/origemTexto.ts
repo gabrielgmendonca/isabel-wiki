@@ -15,7 +15,7 @@ export function proveniencia(fileData: QuartzPluginData): string | null {
   const lida = String(fm?.revisao_humana ?? "").slice(0, 10)
   // editada depois de lida, a página volta a "sem revisão" sozinha
   if (lida && lida >= String(fm?.atualizado_em ?? "").slice(0, 10)) {
-    return `Escrito com ajuda de inteligência artificial e revisado por pessoa em ${lida.split("-").reverse().join("/")}.`
+    return `Escrito com ajuda de inteligência artificial, com revisão humana em ${lida.split("-").reverse().join("/")}.`
   }
   return "Escrito com ajuda de inteligência artificial, ainda sem revisão humana completa: confira nas fontes."
 }

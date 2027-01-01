@@ -18,7 +18,7 @@ revisao_humana: YYYY-MM-DD  # opcional — só uma pessoa preenche, depois de le
 ---
 ```
 
-`revisao_humana:` muda o rodapé público ("revisado por pessoa em…"). **Nenhum agente o cria nem atualiza**: aprovar um PR ou promover pelo `/dreno` não é ler a página. Página editada depois dessa data (`atualizado_em` maior) volta sozinha a "sem revisão".
+`revisao_humana:` muda o rodapé público ("com revisão humana em…"). **Nenhum agente o cria nem atualiza**: aprovar um PR ou promover pelo `/dreno` não é ler a página. Página editada depois dessa data (`atualizado_em` maior) volta sozinha a "sem revisão".
 
 `atualizado_em:` é a data que buscadores e assistentes de IA leem para saber se a página mudou. Mudança de conteúdo pede a data do dia (lint `data_desatualizada`, só aviso); conserto pequeno e promoção de status, não.
 
