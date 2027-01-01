@@ -2,7 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Céu e o Inferno
 sigla: C&I
-traducao: Maria Leonor Loureiro (IPEAK)
+traducao: Manuel Quintão (FEB)
 parte: 1
 capitulo: I
 fontes: [C&I]
@@ -11,271 +11,99 @@ atualizado_em: 2026-06-05
 status: ativo
 ---
 
-# O Céu e o Inferno — 1ª parte — Cap. I — O futuro e o nada
+# O Céu e o Inferno — 1ª parte — Cap. I — O porvir e o nada
 
 ## item 1
 
-1.
-Nós vivemos, pensamos, agimos, o que é positivo; morremos, não é menos
-certo. Mas ao deixar a Terra, para onde vamos? O que nos tornamos?
-Ficaremos melhor ou pior? Seremos nós ou não seremos nós? Ser ou não
-ser, tal é a alternativa; é para sempre ou nunca; é tudo ou nada: ou
-viveremos eternamente, ou tudo estará acabado sem retorno. Vale a pena
-pensar nisso. Todo homem sente a necessidade de viver, gozar, amar, ser
-feliz. Dizei àquele que sabe que vai morrer que viverá ainda, que sua
-hora foi adiada; dizei-lhe acima de tudo que será mais feliz do que foi,
-e seu coração vai palpitar de alegria. Mas de que serviriam estas
-aspirações de felicidade se um sopro pode fazê-las desvanecer? Haverá
-alguma coisa mais desesperadora do que este pensamento da destruição
-absoluta? Afeições santas, inteligência, progresso, saber laboriosamente
-adquirido, tudo seria interrompido, tudo seria perdido! Qual a
-necessidade de se esforçar para se tornar melhor, de se dominar para
-reprimir as paixões, de se cansar para ocupar o espírito, se não se deve
-daí colher nenhum fruto, acima de tudo com o pensamento de que amanhã
-talvez isso já não nos sirva de nada? Se fosse assim, o destino do homem
-seria cem vezes pior do que o da besta, pois a besta vive inteiramente
-no presente, na satisfação de seus apetites materiais, sem aspiração
-quanto ao futuro. Uma intuição secreta diz que isso não é possível.
+1. Vivemos, pensamos e operamos — eis o que é positivo; e que morremos, não é menos certo. Mas, deixando a Terra, para onde vamos? Que seremos após a morte? Estaremos melhor ou pior? Existiremos ou não? *Ser ou não ser*, tal a alternativa. Para sempre ou para nunca mais; ou tudo ou nada: Viveremos eternamente ou tudo se aniquilará de vez? É uma tese, essa, que se impõe.
+Todo homem experimenta a necessidade de viver, de gozar, de amar e ser feliz. Dizei ao moribundo que ele viverá ainda; que a sua hora é retardada; dizei-lhe sobretudo que será mais feliz do que porventura o tenha sido, e o seu coração rejubilará.
+De que serviriam, então, essas aspirações de felicidade, se um leve sopro pudesse dissipá-las?
+Haverá algo de mais desesperador do que esse pensamento da destruição absoluta? Afeições caras, inteligência, progresso, saber laboriosamente adquiridos, tudo despedaçado, tudo perdido! De nada nos serviria, portanto, qualquer esforço na repressão das paixões, de fadiga para nos ilustrarmos, de devotamento à causa do progresso, desde que de tudo isso nada aproveitássemos, predominando o pensamento de que amanhã mesmo, talvez, de nada nos serviria tudo isso. Se assim fora, a sorte do homem seria cem vezes pior que a do bruto, porque este vive inteiramente do presente na satisfação dos seus apetites materiais, sem aspiração para o futuro. Diz-nos uma secreta intuição, porém, que isso não é possível.
 
 ## item 2
 
-2.
-Pela crença no nada, o homem concentra forçosamente todos os seus
-pensamentos na vida presente; não se poderia, com efeito, logicamente se
-preocupar com um futuro que não se aguarda. Esta preocupação exclusiva
-com o presente conduz naturalmente a pensar em si antes de tudo; é
-portanto o mais poderoso estimulante do egoísmo, e o incrédulo é
-consequente consigo mesmo quando chega a esta conclusão: Gozemos
-enquanto aqui estamos, gozemos o máximo possível, visto que depois de nós
-está tudo acabado; gozemos depressa, porque não sabemos quanto isso
-durará; e a esta outra, muito mais grave para a sociedade: Gozemos à
-custa de qualquer um; cada um por si; a felicidade, aqui embaixo, é do
-mais hábil. Se o respeito humano retém alguns, que freio podem ter
-aqueles que nada temem? Dizem a si mesmos que a lei humana não atinge
-senão os inábeis; é por isso que aplicam seu gênio aos meios de se
-esquivar dela. Se há uma doutrina nociva e antissocial, é seguramente a
-do niilismo [néantisme], porque ela rompe os verdadeiros laços da
-solidariedade e da fraternidade, fundamentos das relações sociais.
+2. Pela crença em o nada, o homem concentra todos os seus pensamentos, forçosamente, na vida presente.
+Logicamente não se explicaria a preocupação de um futuro que se não espera.
+Esta preocupação exclusiva do presente conduz o homem a pensar em si, de preferência a tudo: é, pois, o mais poderoso estímulo ao egoísmo, e o incrédulo é consequente quando chega à seguinte conclusão: Gozemos enquanto aqui estamos; gozemos o mais possível, pois que conosco tudo se acaba; gozemos depressa, porque não sabemos por quanto tempo existiremos.
+Ainda consequente é esta outra conclusão, aliás mais grave para a sociedade: Gozemos apesar de tudo, gozemos de qualquer modo, cada qual por si; a felicidade neste mundo é do mais astuto.
+E se o respeito humano contém a alguns seres, que freio haverá para os que nada temem?
+Acreditam estes últimos que as leis humanas não atingem senão os ineptos e assim empregam todo o seu engenho no melhor meio de a elas se esquivarem.
+Se há doutrina *insensata* e *antissocial*, é, seguramente, o *niilismo* que rompe os verdadeiros laços de solidariedade e fraternidade, em que se fundam as relações sociais.
 
 ## item 3
 
-3.
-Suponhamos que, por uma circunstância qualquer, um povo inteiro adquire
-a certeza de que dentro de oito dias, dentro de um mês, dentro de um
-ano, será aniquilado, que nenhum indivíduo sobreviverá, que não restará
-mais nenhum traço dele depois da morte; o que ele fará durante esse
-tempo? Trabalhará para seu aperfeiçoamento, sua instrução? Fará esforço
-para viver?Respeitará os direitos, os bens, a vida de seu
-semelhante? Submeter-se-á às leis, a uma autoridade, seja ela qual for,
-mesmo a mais legítima: a autoridade paterna? Haverá para ele um dever
-qualquer? Seguramente não. Pois bem! O que não ocorre em massa, a
-doutrina do vazio realiza todo dia de forma isolada. Se as consequências
-não são tão desastrosas quanto poderiam, é porque primeiramente na
-maioria dos incrédulos há mais bravata do que verdadeira incredulidade,
-mais dúvida que convicção, e eles têm mais medo do nada do que querem
-demonstrar; o título de espírito independente lisonjeia-lhes o amor
-próprio; em segundo lugar, os incrédulos absolutos são ínfima minoria;
-sofrem a contragosto o ascendente da opinião contrária e são mantidos
-por uma força material; mas se a incredulidade absoluta chegar um dia ao
-estado de maioria, a sociedade estará em dissolução. É ao que tende a
-propagação da doutrina do niilismo. \*
-Sejam quais forem as
-consequências, se ela fosse verdadeira, seria preciso aceitá-la, e não
-seriam sistemas contrários, nem o pensamento do mal que daí resultaria,
-que poderiam fazer que ela não fosse. Ora, não se deve dissimular que o
-ceticismo, a dúvida, a indiferença, ganham terreno a cada dia, apesar
-dos esforços da religião; isto é positivo. Se a religião é impotente
-contra a incredulidade, é porque lhe falta alguma coisa para combatê-la,
-de tal modo que se ela permanecesse na imobilidade, em um tempo dado
-estaria irremediavelmente ultrapassada. O que lhe falta neste século de
-positivismo, em que se quer compreender antes de crer, é a sanção de
-suas doutrinas por fatos positivos; é também a concordância de certas
-doutrinas com os dados positivos da ciência. Se ela diz branco e os
-fatos dizem preto, é preciso optar entre a evidência e a fé cega.
-\* Um jovem de dezoito anos sofria de uma doença cardíaca declarada incurável. A ciência dissera: Ele pode morrer dentro de oito dias, como dentro de dois anos, mas daí não passará. O jovem sabia disso; imediatamente abandonou todo estudo, e entregou-se a todo tipo de excessos. Quando lhe mostravam quão perigosa era uma vida desregrada no seu estado, ele respondia: Que me importa, já que só tenho dois anos de vida? De que me serviria cansar o espírito a aprender? Aproveito o melhor possível os últimos momentos e quero divertir-me até o fim. Eis a consequência lógica do niilismo.
-Se esse jovem fosse espírita, teria dito para si mesmo: A morte destruirá apenas meu corpo, que deixarei como uma roupa desgastada, mas meu Espírito viverá sempre. Eu serei, em minha vida futura, o que tiver feito de mim mesmo nesta vida; nada do que eu adquiri aqui de qualidades morais e intelectuais se perderá, pois serão ganhos para meu adiantamento; toda imperfeição da qual eu me despojar é um passo a mais na direção da felicidade; minha felicidade ou infelicidade no porvir dependem da utilidade ou inutilidade de minha existência presente. É, portanto, do meu interesse aproveitar o pouco de tempo que me resta, e evitar tudo o que poderia diminuir minhas forças. Qual dessas duas doutrinas é preferível?
+3. Suponhamos que, por uma circunstância qualquer, todo um povo adquire a certeza de que em oito dias, num mês, ou num ano será aniquilado; que nem um só indivíduo lhe sobreviverá, como de sua existência não sobreviverá nem um só traço: Que fará esse povo condenado, aguardando o extermínio?
+Trabalhará pela causa do seu progresso, da sua instrução? Entregar-se-á ao trabalho para viver? Respeitará os direitos, os bens, a vida do seu semelhante? Submeter-se-á a qualquer lei ou autoridade por mais legítima que seja, mesmo a paterna?
+Haverá para ele, nessa emergência, qualquer dever? Certo que não.
+Pois bem! O que se não dá coletivamente, a doutrina do niilismo realiza todos os dias isoladamente, individualmente.
+E se as consequências não são desastrosas tanto quanto poderiam ser, é, em primeiro lugar, porque na maioria dos incrédulos há mais jactância que verdadeira incredulidade, mais dúvida que convicção — possuindo eles mais medo do nada do que pretendem aparentar — o qualificativo de espíritos fortes lisonjeia-lhes a vaidade e o amor-próprio; em segundo lugar, porque os incrédulos absolutos se contam por ínfima minoria, e sofrem, malgrado eles, a ascendência da opinião contrária e são mantidos por uma força material.
+Se um dia, porém, a incredulidade absoluta chegar a ser o pensamento da maioria, aí então a sociedade se dissolverá.
+Eis ao que tende a propagação da doutrina niilista.\*
+\* Um moço de 18 anos, afetado de uma enfermidade do coração, foi declarado incurável. A Ciência havia dito: “Pode morrer dentro de oito dias ou de dois anos, mas não irá além.” Sabendo-o, o moço para logo abandonou os estudos e entregou-se a excessos de todo o gênero. Quando se lhe ponderava o perigo de uma vida desregrada, respondia: “Que me importa, se não tenho mais de dois anos de vida? De que me serviria fatigar o espírito? Gozo o pouco que me resta e quero divertir-me até o fim.” — Eis a consequência lógica do niilismo. Se este moço fora espírita, teria dito: “A morte só destruirá o corpo, que deixarei como fato usado, mas o meu Espírito viverá. Serei na vida futura aquilo que eu próprio houver feito de mim nesta vida; do que nela puder adquirir em qualidades morais e intelectuais nada perderei, porque será outro tanto de ganho para o meu adiantamento; toda a imperfeição de que me livrar será um passo a mais para a felicidade. A minha felicidade ou infelicidade depende da utilidade ou inutilidade da presente existência. É portanto de meu interesse aproveitar o pouco tempo que me resta, e evitar tudo o que possa diminuir-me as forças.” Qual destas doutrinas é preferível?
+Fossem, porém, quais fossem as suas consequências, uma vez que se impusesse como verdadeira, seria preciso aceitá-la, e nem sistemas contrários, nem a ideia dos males resultantes poderiam obstar-lhe a existência. Forçoso é dizer que, a despeito dos melhores esforços da Religião, o ceticismo, a dúvida, a indiferença ganham terreno dia a dia.
+Se a Religião se mostra impotente para sustar a incredulidade, é que lhe falta alguma coisa na luta. Se por outro lado a Religião se condenasse à imobilidade, estaria, em dado tempo, dissolvida.
+O que lhe falta neste século de positivismo, em que se procura compreender antes de crer, é, sem dúvida, a sanção de suas doutrinas por fatos positivos, assim como a concordância das mesmas com os dados positivos da Ciência. Dizendo ela ser branco o que os fatos dizem ser negro, é preciso optar entre a evidência e a fé cega.
 
 ## item 4
 
-4. É neste estado de coisas que o Espiritismo vem opor um dique à invasão da incredulidade, não só pelo raciocínio, não só pela perspectiva dos perigos que ela acarreta, mas pelos fatos materiais, fazendo perceber, pelas mãos e os olhos, a alma e a vida futura.
-Cada qual é livre sem dúvida em sua crença, de crer em alguma coisa ou de não crer em nada; mas aqueles que procuram fazer prevalecer no espírito das massas, sobretudo da juventude, a negação do futuro, apoiando-se na autoridade de seu saber e no ascendente de sua posição, semeiam na sociedade germes de distúrbio e de dissolução, e incorrem numa grande responsabilidade.
+4. É nestas circunstâncias que o Espiritismo vem opor um dique à difusão da incredulidade, não somente pelo raciocínio, não somente pela perspectiva dos perigos que ela acarreta, mas pelos fatos materiais, tornando visíveis e tangíveis a alma e a vida futura.
+Todos somos livres na escolha das nossas crenças; podemos crer em alguma coisa ou em nada crer, mas aqueles que procuram fazer prevalecer no espírito das massas, da juventude principalmente, a negação do futuro, apoiando-se na autoridade do seu saber e no ascendente da sua posição, semeiam na sociedade germens de perturbação e dissolução, incorrendo em grande responsabilidade.
 
 ## item 5
 
-5.
-Há outra doutrina que se defende de ser materialista porque admite a
-existência de um princípio inteligente fora da matéria, é a da absorção
-no Todo Universal. Segundo esta doutrina, cada indivíduo assimila no
-nascimento uma parcela desse princípio que constitui sua alma e lhe dá a
-vida, a inteligência e o sentimento. Na morte, essa alma retorna à
-origem comum e perde-se no infinito como uma gota d’água no Oceano. Esta
-doutrina está sem dúvida um passo adiante do materialismo puro, visto
-que admite alguma coisa, ao passo que a outra não admite nada, mas as
-consequências são exatamente as mesmas. Quer o homem esteja mergulhado
-no nada ou no reservatório comum, é o mesmo para ele; se, no primeiro
-caso, ele é aniquilado, no segundo perde a individualidade; portanto, é
-como se não existisse; as relações sociais são rompidas para sempre. O
-essencial para ele é a conservação de seu eu; sem isso, que lhe importa
-ser ou não ser! O futuro para ele é sempre nulo, e a vida presente a
-única coisa que lhe interessa e o preocupa. Do ponto de vista de suas
-consequências morais, esta doutrina é tão nociva, tão desesperadora, tão
-excitante do egoísmo quanto o materialismo propriamente dito.
+5. Há uma doutrina que se defende da pecha de materialista porque admite a existência de um princípio inteligente fora da matéria: é a da *absorção no Todo Universal.*
+Segundo esta doutrina, cada indivíduo assimila ao nascer uma parcela desse princípio, que constitui sua alma, e dá-lhe vida, inteligência e sentimento.
+Pela morte, esta alma volta ao foco comum e perde-se no infinito, qual gota d’água no oceano.
+Incontestavelmente esta doutrina é um passo adiantado sobre o puro materialismo, visto como admite alguma coisa, quando este nada admite. As consequências, porém, são exatamente as mesmas.
+Ser o homem imerso em o nada ou no reservatório comum, é para ele a mesma coisa; aniquilado ou perdendo a sua individualidade, é como se não existisse; as relações sociais nem por isso deixam de romper-se, e para sempre.
+O que lhe é essencial é a conservação do seu *eu*; sem este, que lhe importa ou não subsistir?
+O futuro afigura-se-lhe sempre nulo, e a vida presente é a única coisa que o interessa e preocupa.
+Sob o ponto de vista das consequências morais, esta doutrina é, pois, tão insensata, tão desesperadora, tão subversiva como o materialismo propriamente dito.
 
 ## item 6
 
-6. Pode-se,
-além disso, fazer-lhe a seguinte objeção: todas as gotas d’água tiradas
-do oceano se parecem e têm propriedades idênticas, como as partes de um
-mesmo todo; por que as almas, sendo tiradas do grande oceano da
-inteligência universal, se parecem tão pouco? Por que o gênio ao lado da
-estupidez? As mais sublimes virtudes ao lado dos vícios mais ignóbeis? A
-bondade, a doçura, a mansidão, ao lado da maldade, da crueldade, da
-barbárie? Como as partes de um todo homogêneo podem ser tão diferentes
-umas das outras? Dir-se-á que é a educação que as modifica? Mas então de
-onde vêm as qualidades nativas, as inteligências precoces, os instintos
-bons e maus, independentes de toda educação, e com frequência tão pouco
-em harmonia com os meios onde se desenvolvem?
-A educação, sem dúvida
-nenhuma, modifica as qualidades intelectuais e morais da alma; mas aqui
-se apresenta outra dificuldade. Quem dá à alma a educação para fazê-la
-progredir? Outras almas que, por sua origem comum, não devem estar mais
-avançadas. E depois, aliás, de que serve este aperfeiçoamento, de que
-servem tantos esforços para adquirir talentos e virtudes, de que serve
-trabalhar para o progresso da humanidade, se tudo isso deve ir se
-precipitar e se perder no oceano do infinito, sem proveito para o futuro
-de cada um? Mais valeria permanecer o que se é, selvagem ou não, beber,
-comer, dormir tranquilamente sem se torturar o espírito. Por outro
-lado, a alma, voltando ao Todo Universal de onde saíra, depois de ter
-progredido durante a vida, traz um elemento mais perfeito; de onde
-decorre que esse todo deve, com o tempo, ficar profundamente modificado e
-aperfeiçoado. Como explicar que saiam daí incessantemente almas
-ignorantes e perversas?
+6. Pode-se, além disso, fazer esta objeção: todas as gotas d’água tomadas ao oceano se assemelham e possuem idênticas propriedades como partes de um mesmo todo; por que, pois, as almas tomadas ao grande oceano da inteligência universal tão pouco se assemelham? Por que o gênio e a estupidez, as mais sublimes virtudes e os vícios mais ignóbeis? Por que a bondade, a doçura, a mansuetude ao lado da maldade, da crueldade, da barbaria? Como podem ser tão diferentes entre si as partes de um mesmo todo homogêneo? Dir-se-á que é a educação que a modifica? Neste caso donde vêm as qualidades inatas, as inteligências precoces, os bons e maus instintos independentes de toda a educação e tantas vezes em desarmonia com o meio no qual se desenvolvem?
+Não resta dúvida de que a educação modifica as qualidades intelectuais e morais da alma, mas aqui ocorre uma outra dificuldade: Quem dá a esta a educação para fazê-la progredir? Outras almas que por sua origem comum não devem ser mais adiantadas. Além disso, reentrando a alma no Todo Universal donde saiu, e havendo progredido durante a vida, leva-lhe um elemento mais perfeito. Daí se infere que esse Todo se encontraria, pela continuação, profundamente modificado e melhorado. Assim, como se explica saírem incessantemente desse Todo almas ignorantes e perversas?
 
 ## item 7
 
-7.
-Nesta doutrina, a fonte universal de inteligência que fornece as almas
-humanas é independente da divindade, ser superior e distinto que anima
-tudo por sua vontade; não é precisamente o panteísmo. O panteísmo
-propriamente dito difere dela, segundo ele, em que o princípio universal
-de vida e de inteligência é o próprio Deus. Deus é ao mesmo tempo
-espírito e matéria; todos os seres, todos os corpos da natureza compõem a
-divindade da qual são as moléculas e os elementos constitutivos; numa
-palavra, Deus está em tudo e tudo é Deus; Deus é o conjunto de todas as
-inteligências reunidas; cada indivíduo, sendo uma parte do todo, é ele
-mesmo Deus; nenhum ser superior e independente comanda o conjunto; o
-universo é uma imensa república sem chefe, ou melhor, onde cada um é
-chefe com poder absoluto.
+7. Nesta doutrina, a fonte universal de inteligência que abastece as almas humanas é independente da Divindade; não é precisamente o *panteísmo*.
+O *panteísmo* propriamente dito considera o princípio universal de vida e de inteligência como constituindo a Divindade. Deus é concomitantemente Espírito e matéria; todos os seres, todos os corpos da natureza compõem a Divindade, da qual são as moléculas e os elementos constitutivos; Deus é o conjunto de todas as inteligências reunidas; cada indivíduo, sendo uma parte do todo, é Deus ele próprio; nenhum ser superior e independente rege o conjunto; o universo é uma imensa república sem chefe, ou antes, onde cada qual é chefe com poder absoluto.
 
 ## item 8
 
-8.
-A esse sistema podem opor-se inúmeras objeções, das quais as principais
-são estas.
-Não podendo a divindade ser concebida sem o infinito das
-perfeições, pergunta-se como um todo perfeito pode ser formado de partes
-tão imperfeitas e necessitando progredir. Estando cada parte submetida à
-lei do progresso, daí resulta que o próprio Deus deve progredir; se ele
-progride sem cessar, deve ter sido, na origem dos tempos, muito
-imperfeito. Como um ser imperfeito, formado de vontades e de ideias tão
-divergentes, pôde conceber as leis tão harmoniosas, de tão admirável
-unidade, sabedoria e previdência que regem o universo? Se todas as almas
-são porções da divindade, todas concorreram para as leis da natureza;
-como explicar que murmurem sem cessar contra essas leis que são sua
-obra? Uma teoria não pode ser aceita como verdadeira a não ser com a
-condição de satisfazer a razão e de dar conta de todos os fatos que ela
-abarca; se um único fato a desmentir, é que ela não está com a verdade
-absoluta.
+8. A este sistema podem opor-se inumeráveis objeções, das quais são estas as principais: não se podendo conceber divindade sem infinita perfeição, pergunta-se como um todo perfeito pode ser formado de partes tão imperfeitas, tendo necessidade de progredir? Devendo cada parte ser submetida à lei do progresso, força é convir que o próprio Deus deve progredir; e se Ele progride constantemente, deveria ter sido, na origem dos tempos, muito imperfeito.
+E como pôde um ser imperfeito, formado de ideias tão divergentes, conceber leis tão harmônicas, tão admiráveis de unidade, de sabedoria e previdência quais as que regem o universo? Se todas as almas são porções da Divindade, todos concorreram para as Leis da natureza; como sucede, pois, que elas murmurem sem cessar contra essas leis que são obra sua? *Uma teoria não pode ser aceita como verdadeira senão com a condição de satisfazer a razão e dar conta de todos os fatos que abrange; se um só fato lhe trouxer um desmentido, é que não contém a verdade absoluta.*
 
 ## item 9
 
-9. Do ponto de vista moral, as consequências são igualmente ilógicas. É
-primeiro para as almas, como no sistema precedente, a absorção num todo e
-a perda da individualidade. Se se admitir, segundo a opinião de alguns
-panteístas, que elas conservam sua individualidade, Deus não tem mais
-vontade única; é um composto de miríades de vontades divergentes.
-Depois, sendo cada alma parte integrante da divindade, nenhuma é
-dominada por um poder superior; ela não incorre, por conseguinte, em
-nenhuma responsabilidade por seus atos bons ou maus; ela não tem nenhum
-interesse em fazer o bem e pode fazer o mal impunemente, visto que é
-senhora soberana.
+9. Sob o ponto de vista moral, as consequências são igualmente ilógicas. Em primeiro lugar é para as almas, tal como no sistema precedente, a absorção num todo e a perda da individualidade. Dado que se admita, consoante a opinião de alguns panteístas, que as almas conservem essa individualidade, Deus deixaria de ter vontade única para ser um composto de miríades de vontades divergentes.
+Além disso, sendo cada alma parte integrante da Divindade, deixa de ser dominada por um poder superior; não incorre em responsabilidade por seus atos bons ou maus; soberana, não tendo interesse algum na prática do bem, ela pode praticar o mal impunemente.
 
 ## item 10
 
-10. Além do fato de que esses sistemas não satisfazem nem a razão, nem as
-aspirações do homem, esbarra-se aí, como se vê, em dificuldades
-intransponíveis, porque eles são incapazes de resolver todas as questões
-que levantam. O homem tem então três alternativas: o nada, a absorção,
-ou a individualidade da alma antes e depois da morte. É a esta última
-crença que a lógica nos leva invencivelmente; é também ela que
-constituiu o fundo de todas as religiões desde que o mundo existe. Se a
-lógica nos conduz à individualidade da alma, ela nos leva também a esta
-outra consequência, que o destino de cada alma deve depender de suas
-qualidades pessoais, pois seria irracional admitir que a alma atrasada
-do selvagem e a do homem perverso estejam no mesmo nível que a do
-erudito e do homem de bem. Segundo a justiça, cada uma deve ter a
-responsabilidade de seus atos; mas para que sejam responsáveis, é
-preciso que sejam livres para escolher entre o bem e o mal; sem
-livre-arbítrio, há fatalidade, e com fatalidade, não poderia haver responsabilidade.
+10. Ademais, estes sistemas não satisfazem nem a razão nem a aspiração humanas; deles decorrem dificuldades insuperáveis, pois são impotentes para resolver todas as questões de fato que suscitam. *O homem tem, pois, três alternativas: o nada, a absorção ou a individualidade da alma antes e depois da morte.*
+É para esta última crença que a lógica nos impele irresistivelmente, crença que tem formado a base de todas as religiões desde que o mundo existe.
+E se a lógica nos conduz à individualidade da alma, também nos aponta esta outra consequência: a sorte de cada alma deve depender das suas qualidades pessoais, pois seria irracional admitir que a alma atrasada do selvagem, como a do homem perverso, estivesse no nível da do sábio, do homem de bem. Segundo os princípios de justiça, as almas devem ter a responsabilidade dos seus atos, mas para haver essa responsabilidade, preciso é que elas sejam livres na escolha do bem e do mal; sem o livre-arbítrio há fatalidade, e com a fatalidade não coexistiria a responsabilidade.
 
 ## item 11
 
-11. Todas as religiões admitiram igualmente o princípio do destino feliz
-ou infeliz das almas após a morte, dito de outro modo, das penas e dos
-gozos futuros que se resumem na doutrina do céu e do inferno que se
-encontra em toda a parte. Mas no que elas diferem essencialmente, é
-sobre a natureza dessas penas e desses gozos, e sobretudo sobre as
-condições que podem merecer umas e outros. Donde pontos de fé
-contraditórios que deram origem aos diferentes cultos, e os deveres
-particulares impostos por cada um deles para venerar Deus, e por esse
-meio ganhar o céu e evitar o inferno.
+11. Todas as religiões admitiram igualmente o princípio da felicidade ou infelicidade da alma após a morte, ou, por outra, as penas e gozos futuros, que se resumem na doutrina do Céu e do inferno encontrada em toda parte.
+No que elas diferem essencialmente, é quanto à natureza dessas penas e gozos, *principalmente* sobre as condições determinantes de umas e de outras.
+Daí os pontos de fé contraditórios dando origem a cultos diferentes, e os deveres impostos por estes, consecutivamente, para honrar a Deus e alcançar por esse meio o Céu, evitando o inferno.
 
 ## item 12
 
-12. Todas as religiões precisaram, na sua origem, estar em relação com o
-grau de avanço moral e intelectual dos homens; estes, ainda demasiado
-materiais para compreender o mérito das coisas puramente espirituais,
-fizeram consistir a maioria dos deveres religiosos no cumprimento de
-fórmulas exteriores. Durante um tempo, essas formas bastaram à sua
-razão; mais tarde, fazendo-se a luz em seu espírito, eles sentem o vazio
-que as formas deixam atrás delas, e se a religião não o preenche, eles
-abandonam a religião e tornam-se filósofos.
+12. Todas as religiões houveram de ser em sua origem relativas ao grau de adiantamento moral e intelectual dos homens: estes, assaz materializados para compreenderem o mérito das coisas puramente espirituais, fizeram consistir a maior parte dos deveres religiosos no cumprimento de fórmulas exteriores.
+Por muito tempo essas fórmulas lhes satisfizeram a razão; porém, mais tarde, porque se fizesse a luz em seu espírito, sentindo o vácuo dessas fórmulas, uma vez que a Religião não o preenchia, abandonaram-na e tornaram-se filósofos.
 
 ## item 13
 
-13. Se a religião, apropriada no princípio aos conhecimentos limitados dos
-homens, tivesse sempre seguido o movimento progressivo do espírito
-humano, não haveria incrédulos, porque é da natureza do homem ter
-necessidade de crer, e ele acreditará se lhe derem um alimento
-espiritual em harmonia com suas necessidades intelectuais. Ele quer
-saber de onde vem e para onde vai; se lhe mostram um objetivo que não
-responde nem a suas aspirações nem à ideia que ele faz de Deus, nem aos
-dados positivos que a ciência lhe fornece; se, ademais, lhe impõem para
-alcançá-lo condições cuja utilidade sua razão não lhe demonstra, ele
-repele o todo; o materialismo e o panteísmo parecem-lhe ainda mais
-racionais, porque aí se discute e se raciocina; raciocina-se errado, é
-verdade, mas ele prefere raciocinar errado a não raciocinar de modo
-algum. Mas apresentem-lhe um futuro em condições lógicas, digno em todos
-os pontos da grandeza, da justiça e da infinita bondade de Deus, e ele
-abandonará o materialismo e o panteísmo cujo vazio sente em seu foro
-íntimo, e os quais só aceitara na falta de melhor. O espiritismo dá
-melhor; eis por que é acolhido com ardor por todos aqueles que a
-incerteza lancinante da dúvida atormenta e que não encontram nem nas
-crenças, nem nas filosofias vulgares aquilo que buscam; ele tem a seu
-favor a lógica do raciocínio e a sanção dos fatos, é por isso que o
-combateram inutilmente.
+13. *Se a Religião, apropriada em começo aos conhecimentos limitados do homem, tivesse acompanhado sempre o movimento progressivo do espírito humano, não haveria incrédulos, porque está na própria natureza do homem a necessidade de crer, e ele crerá desde que se lhe dê o pábulo espiritual de harmonia com as suas necessidades intelectuais.*
+O homem quer saber donde veio e para onde vai. Mostrando-se-lhe um fim que não corresponde às suas aspirações nem à ideia que ele faz de Deus, tampouco aos dados positivos que lhe fornece a Ciência; impondo-se-lhe, ademais, para atingir o seu desiderato, condições cuja utilidade sua razão contesta, ele tudo rejeita; o materialismo e o panteísmo parecem-lhe mais racionais, porque com eles ao menos se raciocina e se discute, falsamente embora. E há razão, porque antes raciocinar em falso do que não raciocinar absolutamente.
+Apresente-se-lhe, porém, um futuro condicionalmente lógico, digno em tudo da grandeza, da justiça e da infinita bondade de Deus, e ele repudiará o materialismo e o panteísmo, cujo vácuo sente em seu foro íntimo, e que aceitará à falta de melhor crença.
+O Espiritismo dá coisa melhor; eis por que é acolhido pressurosamente por todos os atormentados da dúvida, os que não encontram nem nas crenças nem nas filosofias vulgares o que procuram. O Espiritismo tem por si a lógica do raciocínio e a sanção dos fatos, e é por isso que inutilmente o têm combatido.
 
 ## item 14
 
-14. O homem tem instintivamente a crença no futuro; mas não tendo até
-hoje nenhuma base segura para defini-lo, sua imaginação criou os
-sistemas que trouxeram a diversidade nas crenças. Não sendo a doutrina
-espírita sobre o futuro uma obra de imaginação mais ou menos
-engenhosamente concebida, e sim o resultado da observação dos fatos
-materiais que ocorrem hoje sob nossos olhos, ela reunirá, como já faz
-agora, as opiniões divergentes ou flutuantes, e levará pouco a pouco, e
-pela força das coisas, à unidade na crença sobre esse ponto, crença que
-não será mais baseada numa hipótese, mas numa certeza. A unificação,
-feita no que concerne ao destino futuro das almas, será o primeiro ponto
-de aproximação entre os diferentes cultos, um passo imenso rumo à
-tolerância religiosa primeiramente, e mais tarde rumo à fusão.
+14. Instintivamente tem o homem a crença no futuro, mas não possuindo até agora nenhuma base certa para defini-lo, a sua imaginação fantasiou os sistemas que originaram a diversidade de crenças. A Doutrina Espírita sobre o futuro — não sendo uma obra de imaginação mais ou menos arquitetada engenhosamente, porém o resultado da observação de fatos materiais que se desdobram hoje à nossa vista — congraçará, como já está acontecendo, as opiniões divergentes ou flutuantes e trará gradualmente, pela força das coisas, a unidade de crenças sobre esse ponto, não já baseada em simples hipótese, mas na certeza. *A unificação feita relativamente à sorte futura das almas será o primeiro ponto de contato dos diversos cultos, um passo imenso para a tolerância religiosa em primeiro lugar e, mais tarde, para a completa fusão.*

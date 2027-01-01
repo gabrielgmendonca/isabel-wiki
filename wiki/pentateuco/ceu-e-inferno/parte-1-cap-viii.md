@@ -2,7 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Céu e o Inferno
 sigla: C&I
-traducao: Maria Leonor Loureiro (IPEAK)
+traducao: Manuel Quintão (FEB)
 parte: 1
 capitulo: VIII
 fontes: [C&I]
@@ -13,387 +13,99 @@ status: ativo
 
 # O Céu e o Inferno — 1ª parte — Cap. VIII — Os anjos
 
-## Os anjos segundo a Igreja.
+## Os anjos segundo a Igreja
 
 ## item 1
 
-1. Todas as religiões tiveram, sob diversos nomes, anjos, ou seja, seres
-superiores à humanidade, intermediários entre Deus e os homens. O
-materialismo, negando toda existência espiritual fora da vida orgânica,
-naturalmente classificou os anjos entre as ficções e as alegorias. A
-crença nos anjos faz parte essencial dos dogmas da Igreja; eis como ela
-os define.\*
-\* Tiramos este resumo da pastoral de Monsenhor Gousset, cardeal-arcebispo de Reims, para
-a Quaresma de 1864. Pode-se então considerá-lo, assim como o dos demônios, proveniente
-da mesma origem e citado no capítulo seguinte, como a última expressão do dogma da Igreja
-sobre este ponto.
+1. Todas as religiões têm tido anjos sob vários nomes, isto é, seres superiores à humanidade, intermediários entre Deus e os homens.
+Negando toda a existência espiritual fora da vida orgânica, o materialismo naturalmente classificou os anjos entre as ficções e alegorias. A crença nos anjos é parte essencial dos dogmas da Igreja, que assim os define:\*
+\* Extraímos este resumo da pastoral do monsenhor Gousset, cardeal-arcebispo de Reims, para a quaresma de 1864. Por ele podemos, pois, considerar os anjos, assim como os *demônios*, cujo resumo tiramos da mesma origem e citamos no capítulo seguinte, como última expressão do dogma da Igreja neste sentido.
 
 ## item 2
 
-2. “Acreditamos firmemente, diz um concílio geral e ecumênico\*, que não
-há senão um verdadeiro Deus, eterno, e infinito, o qual, no começo dos
-tempos, tirou juntas do nada ambas as criaturas, a espiritual e a
-corporal, a angélica e a mundana, e em seguida formou, como
-intermediária entre as duas, a natureza humana, composta de corpo e de
-espírito.
-“Tal é, segundo a fé, o plano divino na obra da criação: plano
-majestoso e completo, como convinha à sabedoria eterna. Assim
-concebido, ele oferece aos nossos pensamentos o ser em todos os graus e
-em todas as condições. Na esfera mais elevada aparecem a existência e a
-vida puramente espirituais; em último lugar, a existência e a vida
-puramente materiais; e no intervalo que as separa, uma maravilhosa união
-das duas substâncias, uma vida comum ao mesmo tempo do espírito
-inteligente e do corpo organizado.
-“Nossa alma é de uma natureza simples
-e indivisível; mas ela é limitada em suas faculdades. A ideia que temos
-da perfeição faz-nos compreender que pode haver outros seres simples
-como ela, e superiores por suas qualidades e seus privilégios. Ela é
-grande e nobre; mas está associada à matéria, servida por órgãos
-frágeis, limitada em sua ação e poder. Por que não haveria outras
-naturezas ainda mais nobres, livres dessa escravidão e desses entraves,
-dotadas de uma força maior e de uma atividade incomparável? Antes que
-Deus tivesse posto o homem na terra para que este o conhecesse, amasse e
-servisse, não devia ele ter já chamado outras criaturas para compor sua
-corte celeste e adorá-lo na sua morada de glória? Deus, enfim, recebe
-das mãos do homem o tributo de honra e a homenagem deste universo; será
-espantoso que receba das mãos do anjo o incenso e a prece do homem? Se
-então os anjos não existissem, a grande obra do Criador não teria o
-coroamento e a perfeição de que ele era capaz; este mundo, que atesta
-sua onipotência, não seria mais a obra-prima de sua sabedoria; nossa
-própria razão, embora fraca e débil, poderia facilmente concebê-lo
-mais completo e mais acabado.
-“A cada nova página dos livros sagrados do
-Antigo e do Novo Testamento, é feita menção a essas sublimes
-inteligências, em invocações piedosas ou em traços históricos. Sua
-intervenção aparece manifestamente na vida dos patriarcas e dos
-profetas. Deus serve-se do ministério deles, quer para intimar suas
-vontades, quer para anunciar os acontecimentos futuros; faz deles quase
-sempre os órgãos de sua justiça ou de sua misericórdia. A presença deles
-confunde-se com as diversas circunstâncias do nascimento, da vida e da
-paixão do Salvador; sua lembrança é inseparável da dos grandes homens e
-dos fatos mais importantes da antiguidade religiosa. Ele encontra-se
-mesmo no seio do politeísmo, e sob as fábulas da mitologia; pois a
-crença de que se trata é tão antiga e tão universal como o mundo; o
-culto que os pagãos prestavam aos bons e aos maus gênios era apenas uma
-falsa aplicação da verdade, um resto degenerado do dogma primitivo.
-“As
-palavras do santo concílio de Latrão contêm uma distinção fundamental
-entre os anjos e os homens. Elas nos ensinam que os primeiros são puros
-Espíritos, ao passo que estes são compostos de um corpo e uma alma; ou
-seja, a natureza angélica mantém-se por si mesma, não só sem mistura,
-mas ainda sem associação real possível com a matéria, por mais leve e
-sutil que a suponham; ao passo que nossa alma, igualmente espiritual,
-está associada ao corpo de maneira a formar com ele uma única e mesma
-pessoa, e esse é essencialmente seu destino.
-“Enquanto dura essa
-união tão íntima da alma com o corpo, essas duas substâncias têm uma
-vida em comum, e exercem uma sobre a outra uma influência recíproca; a
-alma não se pode libertar inteiramente da condição imperfeita que lhe
-advém daí: suas ideias chegam-lhe pelos sentidos, pela comparação dos
-objetos exteriores, e sempre sob imagens mais ou menos aparentes. Daí
-decorre que ela não pode contemplar a si mesma, e que não pode
-representar-se Deus e os anjos sem lhes supor alguma forma visível e
-palpável. É por isso que os anjos, para se mostrarem aos santos e aos
-profetas, precisaram recorrer a figuras corporais; mas essas figuras
-eram apenas corpos aéreos que eles faziam mover sem se identificarem com
-eles, ou atributos simbólicos relacionados com a missão de que
-estavam encarregados.
-“Seu ser e seus movimentos não estão localizados e
-circunscritos num ponto fixo e limitado do espaço. Não estando presos a
-nenhum corpo, não podem ser detidos e limitados, como nós, por outros
-corpos; não ocupam nenhum lugar e não preenchem nenhum vazio; mas, assim
-como nossa alma está toda em nosso corpo e em cada uma de suas partes,
-igualmente eles estão inteiramente, e quase simultaneamente, em todos os
-pontos e em todas as partes do mundo; mais rápidos do que o pensamento,
-podem estar em toda a parte num piscar de olhos e aí operar por si
-mesmos, sem outros obstáculos a seus desígnios senão a vontade de Deus e
-a resistência da liberdade humana.
-“Enquanto estamos reduzidos a ver
-apenas pouco a pouco, e numa certa medida, as coisas que estão fora de
-nós, e as verdades da ordem sobrenatural nos aparecem como enigma e num
-espelho, segundo a expressão do apóstolo São Paulo, eles veem sem
-esforço o que lhes importa saber, e estão em relação imediata com o
-objeto de seu pensamento. Seus conhecimentos não são o resultado da
-indução e do raciocínio, mas dessa intuição clara e profunda que abarca
-juntamente o gênero e as espécies que dele derivam, os princípios e as
-consequências que deles decorrem.
-“A distância dos tempos, a diferença
-dos lugares, a multiplicidade dos objetos não podem produzir nenhuma
-confusão em seu espírito.
-“A essência divina, sendo infinita, é
-incompreensível; ela tem mistérios e profundezas que eles não podem
-penetrar. Os desígnios particulares da Providência são-lhes ocultados;
-mas ela revela-lhes o segredo, quando os encarrega, em certas
-circunstâncias, de anunciá-los aos homens.
-“As comunicações de Deus aos
-anjos, e dos anjos entre si, não se fazem, como entre nós, por meio de
-sons articulados e outros sinais sensíveis. As puras inteligências não
-precisam nem dos olhos para ver, nem dos ouvidos para ouvir; também não
-têm o órgão da voz para manifestar seus pensamentos, este intermediário
-habitual de nossas conversas não lhes é necessário; mas elas comunicam
-seus sentimentos de uma maneira que lhes é própria e que é completamente
-espiritual. Para serem compreendidas, basta-lhes querê-lo.
-“Só Deus
-sabe a quantidade dos anjos. Essa quantidade, sem dúvida, não poderia
-ser infinita, e não o é; mas, de acordo com os autores sagrados e os
-doutores da Igreja, é muito considerável e verdadeiramente prodigiosa.
-Se é natural proporcionar o número de habitantes de uma cidade ao seu
-tamanho e à sua extensão, não sendo a terra mais do que um átomo em
-comparação ao firmamento e às imensas regiões do espaço, é preciso
-concluir que o número de habitantes do céu e do ar é muito maior do que o
-dos homens.
-“Visto que a majestade dos reis tira seu esplendor do
-número de seus súditos, de seus oficiais e de seus servidores, o que
-haverá de mais capaz de nos dar uma ideia da majestade do Rei dos reis
-do que essa multidão incontável de anjos que povoam o céu e a terra, o
-mar e os abismos, e a dignidade dos que permanecem incessantemente
-prosternados ou de pé diante de seu trono?
-“Os doutores da Igreja e os
-teólogos ensinam geralmente que os anjos estão distribuídos em três
-grandes hierarquias ou principados, e cada hierarquia em três companhias
-ou coros.
-“Os da primeira e mais alta hierarquia são designados em
-razão das funções que preenchem no céu. Uns são chamados
-*Serafins*,
-porque estão como que inflamados diante de Deus pelos ardores da
-caridade; outros
-*Querubins*, porque são um reflexo luminosos de sua
-sabedoria; aqueles,
-*Tronos*, porque proclamam sua grandeza e fazem
-resplandecer seu brilho.
-“Os da segunda hierarquia recebem seus nomes
-das operações que lhes são atribuídas no governo geral do universo; são
-eles: as Dominações, que designam aos anjos das ordens inferiores suas
-missões e seus encargos; as Virtudes, que realizam os prodígios exigidos
-pelos grandes interesses da Igreja e do gênero humano; as Potestades,
-que protegem por sua força e vigilância as leis que regem o mundo físico
-e moral.
-“Os da terceira hierarquia têm por quinhão a direção das
-sociedades e das pessoas; são: os Principados, encarregados dos reinos,
-das províncias e das dioceses; os Arcanjos, que transmitem as mensagens
-de suma importância; os Anjos da Guarda, aqueles que acompanham cada um
-de nós para velar por nossa segurança e nossa santificação.”
+2. “Acreditamos firmemente”, diz um concílio geral e ecumênico,\* “que só há um Deus verdadeiro, eterno e infinito, que *no começo dos tempos* tirou *conjuntamente* do nada as duas criaturas — espiritual e corpórea, angélica e mundana — tendo formado depois, como elo entre as duas, a natureza humana, composta de corpo e Espírito.
 \* Concílio de Latrão.
-## Refutação.
+Tal é, segundo a fé, o plano divino na obra da criação, plano majestoso e completo como convinha à eterna sabedoria. Assim concebido, ele oferece aos nossos pensamentos o ser em todos os seus graus e condições.
+Na esfera mais elevada aparecem a existência e a vida puramente espirituais; na última ordem, uma e outra puramente materiais e, intermediariamente, uma união maravilhosa das duas substâncias, uma vida ao mesmo tempo comum ao Espírito inteligente e ao corpo organizado.
+Nossa alma é de natureza simples e indivisível, porém limitada em suas faculdades.
+A ideia que temos da perfeição faz-nos compreender que pode haver outros seres simples quanto a alma, e superiores por suas qualidades e privilégios.
+A alma é grande e nobre, porém, está associada à matéria, servida por órgãos frágeis e limitada no poder e na ação. Por que não haver outras ainda mais nobres, libertas dessa escravidão, dessas peias e dotadas de uma força e atividade maiores e incomparáveis? Antes que Deus houvesse colocado o homem na Terra, para conhecê-lo, servi-lo, e amá-lo, não teria já chamado outras criaturas, a fim de compor-lhe a corte celeste e adorá-lo no auge da glória? Deus, enfim, recebe das mãos do homem os tributos de honra e homenagem deste universo: é, portanto, de admirar que receba das mãos dos anjos o incenso e as orações do homem? Se, pois, os anjos não existissem, a grande obra do Criador não patentearia o acabamento e a perfeição que lhe são peculiares; este mundo, que atesta a sua onipotência, não fora mais a obra-prima da sabedoria; nesse caso a nossa razão, posto que fraca, poderia conceber um Deus mais completo e consumado.
+Em cada página dos sagrados livros, do Velho como do Novo Testamentos, se fez menção dessas inteligências sublimes, já em piedosas invocações, já em referências históricas. A sua intervenção aparece manifestamente na vida dos patriarcas e dos profetas. Serve-se Deus de tal ministério, ora para transmitir a sua vontade, ora para anunciar futuros acontecimentos, e os anjos são também quase sempre órgãos de sua justiça e misericórdia. A sua presença ressalta das circunstâncias que acompanharam o nascimento, a vida e a paixão do Salvador; a sua lembrança é inseparável da dos grandes homens, como dos fatos mais grandiosos da antiguidade religiosa. A crença nos anjos existe no seio mesmo do politeísmo e nas fábulas da mitologia, porque essa crença é tão universal e antiga quanto o mundo. O culto que os pagãos prestavam aos bons e maus gênios não era mais que falsa aplicação da verdade, um resto degenerado do primitivo dogma.
+As palavras do santo concílio de Latrão contêm fundamental distinção entre os anjos e os homens: ensinam-nos que os primeiros são puros Espíritos, enquanto os segundos se compõem de um corpo e de uma alma, isto é, que a natureza angélica subsiste por si mesma não só sem mistura como dissociada da matéria, por mais vaporosa e sutil que se suponha, ao passo que a nossa alma, igualmente espiritual, associa-se ao corpo de modo a formar com ele uma só pessoa, *sendo tal e essencialmente o seu destino.*
+Enquanto perdura tão íntima ligação de alma e corpo, as duas substâncias têm vida comum e se exercem recíproca influência; daí o não poder a alma libertar-se completamente das imperfeições de tal condição: as ideias chegam-lhe pelos sentidos na comparação dos objetos externos e sempre debaixo de imagens mais ou menos aparentes. Eis por que a alma não pode contemplar-se a si mesma, nem conceber Deus e os anjos sem atribuir-lhes forma visível e palpável. O mesmo se dá quanto aos anjos, que para se manifestarem aos santos e profetas hão de revestir formas tangíveis e palpáveis. Essas formas, no entanto, não passavam de corpos aéreos que faziam mover-se e identificar-se com eles, ou de atributos simbólicos de acordo com a missão a seu cargo.
+Seu ser e movimentos não são localizados nem circunscritos a limitado e fixo ponto do Espaço. Desligados integralmente do corpo, não ocupam qualquer espaço ou vácuo, mas assim como a nossa alma existe integral no corpo e em cada uma de suas partes, assim também os anjos estão, e quase que simultaneamente, em todos os pontos e partes do mundo. Mais rápidos que o pensamento, podem agir em toda parte num dado momento, operando por si mesmos sem outros obstáculos, senão os da vontade do Criador e os da liberdade humana. Enquanto somos condenados a ver pouco a pouco e limitadamente as coisas externas; enquanto as verdades sobrenaturais se nos afiguram enigmas num espelho, na frase de Paulo, eles, os anjos, veem sem esforço o que lhes importa saber, e estão sempre em relação imediata com o objeto de seus pensamentos. *Os seus conhecimentos são resultantes não da indução e do raciocínio*, mas dessa intuição clara e profunda que abrange de uma só vez o gênero e as espécies deles derivadas, os princípios e as consequências que deles decorrem. A distância das épocas, a diferença de lugares, como a multiplicidade de objetos, confusão alguma podem produzir em seus espíritos.
+Infinita, a essência divina é incompreensível; tem mistérios e profundezas que se não podem penetrar, mas em lhes serem defesos os desígnios particulares da Providência, ela lhos desvenda quando em certas circunstâncias são encarregados de os anunciarem aos homens. As comunicações de Deus com os anjos e destes entre si não se fazem como entre nós por meio de sons articulados e de sinais sensíveis. As puras inteligências não têm necessidade nem de olhos para ver, nem de ouvidos para ouvir; tampouco possuem órgão vocal para manifestar seus pensamentos. Este instrumento usual de nossas relações é-lhes desnecessário, pois comunicam seus sentimentos de modo só a eles peculiar, isto é, todo espiritual. Basta-lhes querer para se compreenderem. Unicamente Deus conhece o número dos anjos. Este número não é, sem dúvida, infinito, nem pudera sê-lo; porém, segundo os autores sagrados e os santos doutores, é assaz considerável, verdadeiramente prodigioso. Se se pode proporcionar o número de habitantes de uma cidade à sua grandeza e extensão, e sendo a Terra apenas um átomo comparada ao firmamento e às imensas regiões do Espaço, força é concluir que o número dos habitantes do ar e do céu é muito superior ao dos homens. E se a majestade dos reis se ostenta pelo brilhantismo e número dos vassalos, dos oficiais e dos súditos, que haverá de mais próprio a dar-nos ideia da majestade do Rei dos reis do que essa multidão inumerável de anjos que povoam céus e Terra, mar e abismos, a dignidade dos que permanecem *continuamente prostrados ou de pé* ante seu trono?
+Os padres da Igreja e os teólogos ensinam geralmente que os anjos se dividem em três grandes hierarquias ou principados, e cada hierarquia em três companhias ou coros.
+Os da primeira e mais alta hierarquia designam-se conforme as funções que exercem no Céu: Os *Serafins* são assim designados por serem como que abrasados perante Deus pelos ardores da caridade; outros, os *Querubins*, por isso que refletem luminosamente a divina sabedoria; e finalmente *Tronos* os que proclamam a grandeza do Criador, cujo brilho fazem resplandecer.
+Os anjos da segunda hierarquia recebem nomes consentâneos com as operações que se lhes atribui no governo geral do universo, e são: as *Dominações*, que determinam aos anjos de classes inferiores suas missões e deveres; as *Virtudes*, que promovem os prodígios reclamados pelos grandes interesses da Igreja e do gênero humano; e as *Potências*, que protegem por sua força e vigilância as leis que regem o mundo físico e moral.
+Os da terceira hierarquia têm por missão a direção das sociedades e das pessoas, e são: os *Principados*, encarregados de reinos, províncias e dioceses; os *Arcanjos*, que transmitem as mensagens de alta importância, e os *Anjos da guarda*, que acompanham as criaturas a fim de velarem pela sua segurança e santificação.
+## Refutação
 
 ## item 3
 
-3. O princípio geral que ressalta desta doutrina é que os anjos são
-seres puramente espirituais, anteriores e superiores à humanidade,
-criaturas privilegiados votadas à bem-aventurança suprema e eterna desde
-sua formação; dotadas, por sua própria natureza, de todas as virtudes e
-de todos os conhecimentos, sem ter feito nada para adquiri-los. Estão
-na primeira fileira na obra da criação; na última fileira, a vida
-puramente material, e entre as duas a humanidade formada pelas almas,
-seres espirituais, inferiores aos anjos, unidos a corpos materiais.
-Várias dificuldades capitais resultam desse sistema. Qual é, primeiro,
-essa vida puramente material? Trata-se da matéria bruta? Mas a matéria
-bruta é inanimada e não tem vida por si mesma. Quer-se falar das plantas
-e dos animais? Seria então uma quarta ordem na criação, pois não se
-pode negar que haja no animal inteligente mais do que numa planta, e
-nesta mais do que numa pedra. Quanto à alma humana, ela está unida
-diretamente a um corpo que é apenas matéria bruta, pois, sem alma, ele
-não tem mais vida do que um torrão de terra.
-Esta divisão carece
-evidentemente de clareza, e não concorda em nada com a observação;
-parece-se com a teoria dos quatro elementos derrubada pelos progressos
-da ciência. Admitamos, entretanto, estes três termos: a criatura
-espiritual, a criatura humana e a criatura corporal; diz-se que é esse o
-plano divino, plano majestoso e completo, como convinha à sabedoria
-eterna. Notemos inicialmente que entre esses três termos não há nenhuma
-ligação necessária; são três criações distintas, formadas
-sucessivamente; de uma à outra, há solução de continuidade; ao passo
-que, na natureza, tudo se encadeia, tudo nos mostra uma admirável lei de
-unidade, da qual todos os elementos, que não são senão transformações
-uns dos outros, têm um elemento de ligação entre si. Esta teoria é
-verdadeira, no sentido em que esses três termos existem evidentemente;
-somente, ela é incompleta: faltam os pontos de contato, como é fácil
-demonstrar.
+3. O princípio geral resultante dessa doutrina é que os anjos são seres puramente espirituais, anteriores e superiores à humanidade, *criaturas privilegiadas e votadas à felicidade suprema e eterna desde a sua formação*, dotadas, por sua própria natureza, de todas as virtudes e conhecimentos, nada tendo feito, aliás, para adquiri-los. Estão, por assim dizer, no primeiro plano da Criação, contrastando com o último onde a vida é puramente material; e, entre os dois, medianamente existe a humanidade, isto é, as almas, seres inferiores aos anjos e ligados a corpos materiais.
+De tal sistema decorrem várias dificuldades capitais: Em primeiro lugar, que vida é essa puramente material? Será a da matéria bruta? Mas a matéria bruta é inanimada e não tem vida por si mesma. Acaso referir-se-á aos animais e às plantas?
+Neste suposto seria uma quarta ordem na Criação, pois não se pode negar que no animal inteligente algo há de mais que numa planta, e nesta, que numa simples pedra.
+Quanto à alma humana, que estabelece a transição, essa fica diretamente unida a um corpo, matéria bruta, aliás; porque sem alma o corpo tem tanta vida como qualquer bloco de terra.
+Evidentemente, esta divisão é obscura e não se compadece com a observação; assemelha-se à teoria dos quatro elementos, anulada pelos progressos da Ciência. Admitamos, entretanto, estes três termos: a criatura espiritual, a humana e a corpórea, pois que tal é, dizem, o plano divino, majestoso e completo como convém à eterna Sabedoria. Notemos antes de tudo que não há ligação alguma necessária entre esses três termos, e que são três criações distintas e formadas sucessivamente, ao passo que na natureza tudo se encadeia, mostrando-nos uma lei de unidade admirável, cujos elementos, não passando de transformações entre si, têm, contudo, seus laços de união.
+Essa teoria, porém, embora incompleta, é, até certo ponto, verdadeira, quanto à existência dos três termos: faltam-lhe os pontos de contato desses termos, como é fácil demonstrar.
 
 ## item 4
 
-4. Estes três pontos culminantes da criação são, diz a Igreja, necessários
-à harmonia do conjunto; se houver um a menos, a obra é incompleta, e
-não está mais de acordo com a sabedoria eterna. No entanto, um dos
-dogmas fundamentais da religião diz que a terra, os animais, as plantas,
-o sol, as estrelas, a própria luz foram criados e tirados do nada há
-seis mil anos. Antes dessa época, não havia portanto nem criatura
-humana, nem criatura corporal; durante a eternidade decorrida até então,
-a obra divina tinha por conseguinte permanecido imperfeita. A criação
-do universo remontando a seis mil anos é um artigo de fé tão capital
-que, há poucos anos ainda, a ciência era anatematizada porque vinha
-destruir a cronologia bíblica, provando a alta antiguidade da terra e de
-seus habitantes.
-Contudo, o concílio de Latrão, concílio ecumênico que
-dita a lei em matéria de ortodoxia, diz: “Nós cremos firmemente que não
-há senão um verdadeiro Deus, eterno e infinito, o qual, no começo dos
-tempos, tirou juntas do nada uma e outra criatura, a espiritual e a
-corporal.” O começo dos tempos só se pode entender referente à
-eternidade transcorrida, pois o tempo é infinito, como o espaço: ele não
-tem começo nem fim. Esta expressão “o começo dos tempos” é uma figura
-que implica a ideia de uma anterioridade ilimitada. O concílio de Latrão
-crê então firmemente que as criaturas espirituais e as criaturas
-corporais foram formadas simultaneamente, e tiradas juntas do nada numa
-época indeterminada no passado. O que se torna então o texto bíblico,
-que fixa essa criação há seis mil anos? Admitindo que seja esse o começo
-do universo visível, não é seguramente o do tempo. Em qual acreditar,
-no do concílio ou no da Bíblia?
+4. Diz a Igreja que esses três pontos culminantes da Criação são necessários à harmonia do conjunto. Desde que lhe falte um só que seja, a obra incompleta não mais se compadece com a Sabedoria eterna. Entretanto, um dos dogmas fundamentais diz que a Terra, os animais, as plantas, o Sol e as estrelas e até a luz foram criados do *nada*, há seis mil anos. Antes dessa época não havia, portanto, criatura humana nem corpórea — o que importa dizer que no decurso da eternidade a obra divina jazia imperfeita. É artigo de fé capital a criação do universo há seis mil anos, tanto que há pouco ainda era a Ciência anatematizada por destruir a cronologia bíblica, provando maior ancianidade da Terra e de seus habitantes.
+Apesar disso, o concílio de Latrão, concílio ecumênico que faz lei em matéria ortodoxa, diz: “*Acreditamos firmemente* num Deus único e verdadeiro, eterno e infinito, que no *começo dos tempos* tirou *conjuntamente* do nada as duas criaturas — espiritual e corpórea.” Por *começo dos tempos* só podemos inferir a eternidade transcorrida, visto ser o tempo infinito como o Espaço, sem começo nem fim. Esta expressão, *começo dos tempos*, é antes uma figura, que implica a ideia de uma anterioridade *ilimitada*. O concílio de Latrão acredita, pois, *firmemente*, que as criaturas espirituais como as corpóreas foram simultaneamente formadas e tiradas *em conjunto* do nada, numa época indeterminada, no passado. A que fica reduzido, assim, o texto bíblico que data a Criação de seis mil dos nossos anos? E, ainda que se admita seja tal o começo do universo visível, esse não é seguramente o começo dos tempos. Em qual crer: no concílio ou na *Bíblia*?
 
 ## item 5
 
-5. O mesmo concílio formula além disso uma estranha afirmação: “Nossa
-alma, diz ele, igualmente espiritual, está associada ao corpo de maneira
-a formar com ele uma única e mesma pessoa, e esse é essencialmente seu
-destino.” Se o destino essencial da alma é estar unida ao corpo, essa
-união constitui seu estado normal, é seu objetivo, seu fim, visto que
-tal é seu destino.
-No entanto, a alma é imortal e o corpo é mortal;
-sua união com o corpo ocorre apenas uma vez, segundo a Igreja e, ainda
-que durasse um século, o que é isso comparado à eternidade? Mas, para
-muitíssimos, ela é apenas de algumas horas; de que utilidade pode ser
-para a alma essa união efêmera? Quando, em relação à eternidade, sua
-maior duração é um tempo imperceptível, será exato dizer que seu destino
-é estar essencialmente ligada ao corpo? Essa união não é na realidade
-mais do que um acidente, um ponto na vida da alma, e não seu estado
-essencial.
-Se o destino essencial da alma é estar unida a um corpo
-material; se, pela sua natureza e segundo o objetivo providencial de sua
-criação, essa união é necessária às manifestações de suas faculdades, é
-preciso concluir daí que, sem o corpo, a alma humana é um ser
-incompleto; ora, para permanecer o que ela é por seu destino, após ter
-deixado um corpo, é preciso que ela retome outro, o que nos conduz à
-pluralidade forçosa das existências, dito de outro modo, à reencarnação
-perpétua. É verdadeiramente estranho que um concílio visto como uma das
-luzes da Igreja tenha identificado a esse ponto o ser espiritual e o ser
-material, que não podem de certa maneira existir um sem o outro, visto
-que a condição essencial de sua criação é estarem unidos.
+5. O concílio formula, além disso, uma estranha proposição: “Nossa alma, diz, igualmente espiritual, é associada ao corpo de maneira a não formar com ele mais que uma pessoa, e *tal é, essencialmente, o seu destino*.” Ora, se o destino *essencial* da alma é estar unida ao corpo, esta união constitui o estado normal, o desígnio, o fim, por isso que é o seu *destino*. Entretanto, a alma é imortal, e o corpo não; a união daquela com este só se realiza uma vez, segundo a Igreja, e ainda que durasse um século, nada seria em relação à eternidade. E sendo apenas de algumas horas para muitos, que utilidade teria para a alma união tão efêmera? Mas que se prolongue essa união tanto quanto se pode prolongar uma existência terrena e, ainda assim, poder-se-á afirmar que o *seu destino é estar essencialmente integrada ao corpo*? Não, essa união mais não é na realidade do que um incidente, um estádio da alma, nunca o seu estado essencial.
+Se o destino essencial da alma é estar ligada ao corpo humano; se, por sua natureza e segundo o fim providencial da Criação, essa união é necessária às manifestações das suas faculdades, forçoso é concluir que, *sem corpo, a alma humana é um ser incompleto*. Ora, para que a alma preencha os seus desígnios, deixando um corpo, preciso se faz que tome um outro — o que nos conduz à pluralidade forçada das existências, ou, por outra, à reencarnação, à perpetuidade.
+É verdadeiramente estranhável que um concílio, havido por um dos luminares da Igreja, tenha a tal ponto identificado os seres espiritual e material, de modo a não subsistirem por si mesmos, pois que a condição essencial da sua criação é estarem unidos.
 
 ## item 6
 
-6. O quadro hierárquico dos anjos nos ensina que muitas ordens têm, em suas atribuições, a direção do mundo físico e da humanidade, e que elas foram criadas com esse fim. Mas, segundo a Gênese, o mundo físico e a humanidade não existem senão há seis mil anos. O que faziam, então, os anjos antes desse tempo, durante a eternidade, quando os objetos de suas ocupações não existiam ainda? Os anjos foram criados desde toda a eternidade? Assim deve ter sido, pois eles servem à glorificação do Altíssimo. Se Deus os tivesse criado em uma época determinada, ele teria ficado, até ela, durante uma eternidade inteira sem adoradores.
+6. O quadro hierárquico dos anjos nos mostra que várias ordens têm, nas suas atribuições, o governo físico do mundo e da humanidade, para cujo fim foram criados. Mas, segundo o *Gênesis*, o mundo físico e a humanidade não existem senão há seis mil anos; e o que faziam, pois, tais anjos, anteriormente a essa era, durante a eternidade, quando não existia o objetivo das suas ocupações? E teriam eles sido criados de toda a eternidade? Assim deve ser, uma vez que servem à glorificação do Todo-Poderoso. Mas, criando-os numa época qualquer determinada, Deus ficaria até então, isto é, durante uma eternidade, sem adoradores.
 
 ## item 7
 
-7. Mais adiante é dito: “Enquanto durar essa união tão íntima da alma
-com o corpo”. Chega então um momento em que essa união não existe mais?
-Essa afirmação contradiz a que faz dessa união o destino essencial da
-alma.
-É dito ainda: “As ideias chegam-lhe pelos sentidos, pela
-comparação com os objetos exteriores”. Essa é uma doutrina filosófica em
-parte verdadeira, mas não no sentido absoluto. É, segundo o eminente
-teólogo, uma condição inerente à natureza da alma, não receber as ideias
-a não ser pelos sentidos; ele esquece as ideias inatas, as faculdades
-por vezes tão transcendentes, a intuição das coisas que a criança traz
-ao nascer e que não deve a nenhuma instrução. Por que sentido esses
-jovens pastores, calculadores naturais que espantaram os estudiosos,
-adquiriram as ideias necessárias à solução quase instantânea dos
-problemas mais complicados? Pode-se dizer o mesmo de certos músicos,
-pintores e linguistas precoces.
-“Os conhecimentos dos anjos não são o
-resultado da indução e do raciocínio”; eles sabem porque são anjos, sem
-ter necessidade de aprender; Deus criou-os assim: a alma, ao contrário
-deve aprender. Se a alma recebe as ideias apenas pelos órgãos corporais,
-quais são as que pode ter a alma de uma criança morta ao fim de alguns
-dias, admitindo, com a Igreja, que ela não renasça?
+7. Diz ainda o concílio: “*Enquanto* dura esta união tão íntima da alma com o corpo.” Há, por conseguinte, um momento em que a união se desfaz? Esta proposição contradita a que sustenta a essencialidade dessa união. E diz mais o concílio: “As ideias lhes chegam pelos sentidos, na comparação dos objetos exteriores.” Eis aí uma doutrina filosófica em parte verdadeira, que não em sentido absoluto.
+Receber as ideias pelos sentidos é, segundo o eminente teólogo, uma condição inerente à natureza humana; mas ele esquece as ideias inatas, as faculdades por vezes tão transcendentes, a intuição das coisas que a criança traz do berço, não devidas a quaisquer ensinos. Por meio de quais sentidos, jovens pastores, naturais calculistas, admiração dos sábios, adquirem ideias necessárias à resolução quase instantânea dos mais complicados problemas? Outro tanto pode dizer-se de músicos, pintores e filólogos precoces.
+“Os conhecimentos dos anjos não resultam da indução e do raciocínio”; têm-nos porque são anjos, sem necessidade de aprendê-los, pois tais foram por Deus criados: quanto à alma, essa deve aprender. Mas se a alma só recebe as ideias por meio dos órgãos corporais, que ideias pode ter a alma de uma criança morta ao fim de alguns dias, se admitirmos com a Igreja que essa alma não renasce?
 
 ## item 8
 
-8. Aqui apresenta-se uma questão vital: A alma adquire ideias e
-conhecimentos depois da morte do corpo? Se, uma vez desprendida do
-corpo, ela não pode adquirir nada, a da criança, do selvagem, do
-cretino, do idiota, do ignorante, permanecerá sempre o que era no
-momento da morte; está votada à nulidade pela eternidade.
-Se ela adquire
-novos conhecimentos depois da vida atual, é que ela pode progredir. Sem
-o progresso ulterior da alma, chega-se a consequências absurdas; com o
-progresso, chega-se à negação de todos os dogmas baseados no seu estado
-estacionário: o destino irrevogável, as penas eternas, etc. Se ela
-progride, onde se detém o progresso? Não há nenhuma razão para que ela
-não atinja o grau dos anjos ou puros Espíritos. Se ela pode chegar lá,
-não havia nenhuma necessidade de criar seres especiais e privilegiados,
-isentos de todo labor, e gozando da bem-aventurança eterna sem ter feito
-nada para conquistá-la, ao passo que outros seres menos favorecidos
-obtêm a suprema felicidade apenas à custa de longos e cruéis sofrimentos
-e das provas mais rudes. Deus pode, sem dúvida, mas se se admitir o
-infinito de suas perfeições, sem as quais não há Deus, é preciso admitir
-também que ele não faz nada inútil, nem nada que desminta a soberana
-justiça e a soberana bondade.
+8. Aqui reponta uma questão vital, qual a de saber-se se a alma pode adquirir conhecimentos após a morte do corpo. Se uma vez liberta do corpo não pode adquirir novos conhecimentos, a alma da criança, do selvagem, do imbecil, do idiota ou do ignorante permanecerá tal qual era no momento da morte, condenada à nulidade por todo o sempre. Mas se, ao contrário, ela adquire novos conhecimentos depois da vida atual, então, é que pode progredir.
+Sem progresso ulterior para a alma, chega-se a conclusões absurdas, tanto quanto admitindo-o se conclui pela negação de todos os dogmas fundados sobre o estacionamento, a sorte irrevogável, as penas eternas etc. Progredindo a alma, qual o limite do progresso? Não há razão para não atingir por ele o grau dos anjos ou puros Espíritos. Ora, com tal possibilidade não se justificaria a criação de seres especiais e privilegiados, isentos de qualquer labor, gozando incondicionalmente de eterna felicidade, ao passo que outros seres menos favorecidos só obtêm essa felicidade a troco de longos, de cruéis sofrimentos e rudes provas. Sem dúvida que Deus poderia ter assim determinado, mas, admitindo-lhe o infinito de perfeição sem o qual não fora Deus, força é admitir que coisa alguma criaria inutilmente, desmentindo a sua justiça e bondade soberanas.
 
 ## item 9
 
-9. “Visto que a majestade dos reis tira seu esplendor do número de seus
-súditos, de seus oficiais e de seus servidores, o que haverá de mais
-capaz de nos dar uma ideia da majestade do Rei dos reis do que essa
-multidão incontável de anjos que povoam o céu e a terra, o mar e os
-abismos, e a dignidade dos que permanecem incessantemente prosternados
-ou de pé diante de seu trono?
-Não é rebaixar a Divindade comparar sua
-glória ao fausto dos soberanos da terra? Essa ideia, inculcada no
-espírito das massas ignorantes, falseia a opinião que se faz de sua
-verdadeira grandeza; é sempre Deus reduzido às mesquinhas proporções da
-humanidade; supor-lhe a necessidade de ter milhões de adoradores
-incessantemente prosternados ou de pé diante dele é emprestar-lhe as
-fraquezas dos monarcas déspotas e orgulhosos do Oriente. O que faz os
-soberanos verdadeiramente grandes? É a quantidade e o esplendor de seus
-cortesãos? Não; é sua bondade e sua justiça, é o merecido título de pais
-de seus súditos. Pergunta-se se há algo mais capaz de nos dar uma ideia
-da majestade de Deus do que a multidão de anjos que compõe sua corte? É
-certo que há algo melhor do que isso: é representá-lo soberanamente
-bom, justo e misericordioso para todas as suas criaturas; e não como um
-Deus colérico, ciumento, vingativo, inexorável, exterminador, parcial,
-criando para sua própria glória esses seres privilegiados, favorecidos
-com todos os dons, nascidos para a eterna felicidade, ao passo que
-aos outros ele faz adquirir penosamente a felicidade, e pune um momento
-de erro com uma eternidade de suplícios. . .
+9. “E se a majestade dos reis ostenta o seu brilhantismo pelo número dos vassalos, oficiais e súditos, que haverá de mais próprio a dar-nos ideia da majestade do Rei dos reis do que essa inumerável multidão de anjos que povoam *Céu e terra, mar e abismos*, a dignidade dos que permanecem *continuamente prostrados ou de pé* ante seu trono?”
+E não será rebaixar a Divindade confrontá-la com o fausto dos soberanos da Terra? Essa ideia, inculcada no espírito das massas ignorantes, falseia a opinião de sua verdadeira grandeza. Sempre Deus reduzido às mesquinhas proporções da humanidade! Atribuir-lhe, como necessidade, milhões de adoradores, *perenemente genuflexos ou de pé diante dele*, é emprestar-lhe vaidade e fraqueza próprias dos orgulhosos déspotas do Oriente! E que é que faz os soberanos verdadeiramente grandes? É o número e brilho dos cortesãos? não; é a bondade, é a justiça, é o título merecido de pais do seu povo. Perguntareis se haverá algo de mais próprio a dar-nos a ideia da grandeza e majestade de Deus do que a multidão de anjos que lhe compõem a corte... Mas, certamente que há, e essa coisa melhor é apresentar-se Deus às suas criaturas soberanamente bom, justo e misericordioso, que não colérico, invejoso, vingativo, exterminador e parcial, criando para sua própria glória esses seres privilegiados, cumulados de todos os dons e nascidos para a felicidade eterna, enquanto a outros impõe condições penosas na aquisição de bens, punindo erros momentâneos com eternos suplícios...
 
 ## item 10
 
-10. O Espiritismo professa a propósito da união da alma e do corpo uma
-doutrina infinitamente mais espiritualista, para não dizer menos
-materialista, e que tem a mais a seu favor o ser mais conforme com a
-observação e o destino da alma. Segundo o que ele nos ensina, a alma é
-independente do corpo, que não é senão um envoltório temporário; sua
-essência é a espiritualidade; sua vida normal é a vida espiritual. O
-corpo não é mais do que um instrumento para o exercício de suas
-faculdades em suas relações com o mundo material; mas, separada desse
-corpo, ela goza de suas faculdades com mais liberdade e alcance.
+10. A respeito da união da alma com o corpo, o Espiritismo professa uma doutrina infinitamente mais *espiritualista*, para não dizer *menos materialista*, tendo ademais a seu favor a conformidade com a observação e o destino da alma. Ele ensina-nos que a alma é independente do corpo, não passando este de temporário invólucro: *a espiritualidade é-lhe a essência, e a sua vida normal é a vida espiritual.* O corpo é apenas instrumento da alma para exercício das suas faculdades nas relações com o mundo material; separada desse corpo, goza dessas faculdades mais livre e altamente.
 
 ## item 11
 
-11. Sua união com o corpo, necessária para seus primeiros desenvolvimentos, ocorre apenas no período que se pode chamar sua infância e sua adolescência; assim que ela atinge certo grau de perfeição e de desmaterialização, essa união não é mais necessária, e a alma só progride pela vida do Espírito. De resto, por mais numerosas que sejam as existências corporais, elas são necessariamente limitadas pela vida do corpo, e sua soma total não compreende, em todos os casos, senão uma imperceptível parte da vida espiritual, que é indefinida.
-## Os anjos segundo o Espiritismo.
+11. A união da alma com o corpo, em ser necessária aos seus primeiros progressos, ocorre no período que poderemos classificar como da sua infância e adolescência; atingido, porém, que seja, um certo grau de perfeição e desmaterialização, essa união é prescindível, e o progresso faz-se na sua vida de Espírito. Ademais, por numerosas que sejam as existências corpóreas, elas são limitadas à existência do corpo, e a sua soma total não compreende, em todos os casos, senão uma parte imperceptível da vida espiritual, que é ilimitada.
+## Os anjos segundo o Espiritismo
 
 ## item 12
 
-12. Que haja seres dotados de todas as qualidades atribuídas aos anjos,
-não se pode duvidar. A revelação espírita confirma, sobre esse ponto, a
-crença de todos os povos; mas ela nos faz conhecer ao mesmo tempo a
-natureza e a origem desses seres.
-As almas ou Espíritos são criados
-simples ou ignorantes, ou seja, sem conhecimentos e sem consciência do
-bem e do mal, mas aptos a adquirir tudo o que lhes falta; eles o
-adquirem pelo trabalho; o objetivo, que é a perfeição, é o mesmo para
-todos; chegam lá mais ou menos rapidamente em virtude de seu
-livre-arbítrio e em razão de seus esforços; todos têm os mesmos graus a
-percorrer, o mesmo trabalho a cumprir; Deus não faz a porção maior nem
-mais fácil para uns do que para outros, porque todos são seus filhos, e,
-sendo justo, ele não tem preferência por nenhum. Ele diz-lhes: “Eis a
-lei que deve ser vossa regra de conduta; só ela pode levar-vos ao
-objetivo; tudo o que é conforme a esta lei é o bem, tudo o que lhe é
-contrário é o mal. Sois livres para observá-la ou infringi-la, e sereis
-assim os árbitros de vosso próprio destino.” Deus portanto não criou o
-mal; todas as suas leis são para o bem; é o próprio homem que cria o mal
-infringindo as leis de Deus; se as observasse escrupulosamente, nunca
-se afastaria do bom caminho.
+12. Que haja seres dotados de todas as qualidades atribuídas aos anjos, não restam dúvidas. A revelação espírita neste ponto confirma a crença de todos os povos, fazendo-nos conhecer ao mesmo tempo a origem e natureza de tais seres.
+As almas ou Espíritos são criados simples e ignorantes, isto é, sem conhecimentos nem consciência do bem e do mal, porém, aptos para adquirir o que lhes falta. O trabalho é o meio de aquisição, e o fim — que é a perfeição — é para todos o mesmo. Conseguem-no mais ou menos prontamente em virtude do livre-arbítrio e na razão direta dos seus esforços; todos têm os mesmos degraus a franquear, o mesmo trabalho a concluir. Deus não aquinhoa melhor a uns do que a outros, porquanto é justo, e, visto serem todos seus filhos, não tem predileções. Ele lhes diz: *Eis a lei que deve constituir a vossa norma de conduta; ela só pode levar-vos ao fim; tudo que lhe for conforme é o bem; tudo que lhe for contrário é o mal. Tendes inteira liberdade de observar ou infringir esta lei, e assim sereis os árbitros da vossa própria sorte*. Conseguintemente, Deus não criou o mal; todas as suas leis são para o bem, e foi o homem que criou esse mal, divorciando-se dessas leis; se ele as observasse escrupulosamente, jamais se desviaria do bom caminho.
 
 ## item 13
 
-13. Mas a alma, nas primeiras fases de sua existência, assim como a criança, carece de experiência; é por isso que é falível. Deus não lhe dá a experiência, mas dá-lhe os meios de adquiri-la; cada passo errado no caminho do mal é para ela um atraso; ela sofre-lhe as consequências, e aprende à sua custa o que deve evitar. É assim que pouco a pouco se desenvolve, se aperfeiçoa e avança na hierarquia espiritual, até que tenha chegado ao estado de puro Espírito ou de anjo. Os anjos são, pois, as almas dos homens chegadas ao grau de perfeição que comporta a criatura, e gozando da plenitude da felicidade prometida. Antes de ter alcançado o grau supremo, eles gozam de uma felicidade relativa ao seu adiantamento, mas essa felicidade não está na ociosidade; está nas funções que agrada a Deus confiar-lhes, e que eles ficam felizes de cumprir, porque essas ocupações são um meio de progredir. (Ver cap. III, “O Céu”.)
+13. Entretanto, a alma, qual criança, é inexperiente nas primeiras fases da existência, e daí o ser falível. Não lhe dá Deus essa experiência, mas dá-lhe meios de adquiri-la. Assim, um passo em falso na senda do mal é um atraso para a alma, que, sofrendo-lhe as consequências, aprende à sua custa o que importa evitar.
+Deste modo, pouco a pouco, se desenvolve, aperfeiçoa e adianta na hierarquia espiritual até o estado de *puro Espírito* ou *anjo*. Os anjos são, pois, as almas dos homens chegados ao grau de perfeição que a criatura comporta, fruindo em sua plenitude a prometida felicidade. Antes, porém, de atingir o grau supremo, gozam de felicidade relativa ao seu adiantamento, felicidade que consiste, não na ociosidade, mas nas funções que a Deus apraz confiar-lhes, e por cujo desempenho se sentem ditosas, tendo ainda nele um meio de progresso. (Vede Primeira Parte, cap. III, *O céu*.)
 
 ## item 14
 
-14. A humanidade não está limitada à terra; ela ocupa os inúmeros mundos que circulam no espaço; ocupou aqueles que desapareceram, e ocupará os que se formarão. Deus criou por toda a eternidade e cria incessantemente. Portanto, muito tempo antes que a terra existisse, seja qual for a antiguidade que se lhe atribua, houvera em outros mundos Espíritos encarnados que percorreram as mesmas etapas que nós, Espíritos de formação mais recente, percorremos neste momento, e que chegaram ao objetivo antes mesmo que tivéssemos saído das mãos do Criador. Por toda a eternidade, houve então anjos ou puros Espíritos; mas perdendo-se sua existência humanitária no infinito do passado, é para nós como se eles sempre tivessem sido anjos.
+14. A humanidade não se limita à Terra: habita inúmeros mundos, que no Espaço circulam, já habitou os desaparecidos, e habitará os que se formarem. Tendo-a criado de toda a eternidade, Deus jamais cessa de criá-la. Muito antes que a Terra existisse e por mais remota que a suponhamos, outros mundos havia, nos quais Espíritos encarnados percorreram as mesmas fases que ora percorrem os de mais recente formação, atingindo seu fim antes mesmo que houvéramos saído das mãos do Criador.
+De toda a eternidade têm havido, pois, puros Espíritos ou anjos, mas, como a sua existência humana se passou num infinito passado, eis que os supomos como se tivessem sido sempre anjos de todos os tempos.
 
 ## item 15
 
-15. Assim se acha realizada a grande lei de unidade da criação; Deus nunca esteve inativo; teve sempre puros Espíritos experientes e esclarecidos para a transmissão de suas ordens e para a direção de todas as partes do universo, desde o governo dos mundos até os mais ínfimos detalhes. Não precisou, portanto, criar seres privilegiados, isentos de encargos; todos, antigos ou novos, conquistaram seus graus na luta e por seu próprio mérito; todos, enfim, são os filhos de suas obras. Assim se cumpre igualmente a soberana justiça de Deus.
+15. Realiza-se assim a grande lei de unidade da Criação; Deus nunca esteve inativo e sempre teve puros Espíritos, experimentados e esclarecidos, para transmissão de suas ordens e direção do universo, desde o governo dos mundos até os mais ínfimos detalhes. Tampouco teve Deus necessidade de criar seres privilegiados, isentos de obrigações; todos, antigos e novos, adquiriram suas posições na luta e por mérito próprio; todos, enfim, são filhos de suas obras.
+E, desse modo, completa-se com igualdade a soberana Justiça do Criador.

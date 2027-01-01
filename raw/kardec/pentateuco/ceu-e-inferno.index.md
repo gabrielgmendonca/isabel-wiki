@@ -2,32 +2,32 @@
 
 > Pré-resumo gerado por `scripts/generate_obra_index.py`. Para ler um capítulo específico sem carregar o arquivo todo, usar `mcp__qmd__get raw/kardec/pentateuco/ceu-e-inferno.md:<linha-inicial>-<linha-final>`.
 
-**Arquivo**: `raw/kardec/pentateuco/ceu-e-inferno.md` (3500 linhas, 21 seções)
+**Arquivo**: `raw/kardec/pentateuco/ceu-e-inferno.md` (2657 linhas, 21 seções)
 
 ## Estrutura
 
 ### Primeira parte — Doutrina
-_Linhas 31–31_
+_Linhas 10–10_
 
-- **Capítulo I — O futuro e o nada** (linhas 32–257) — 1. Nós vivemos, pensamos, agimos, o que é positivo; morremos, não é menos
-- **Capítulo II — Da apreensão diante da morte** (linhas 258–400) — 1. O homem, seja qual for o grau da escala a que pertença, desde o
-- **Capítulo III — O céu** (linhas 401–508) — 1. A palavra céu aplica-se em geral ao espaço indefinido que circunda a
-- **Capítulo IV — O inferno** (linhas 509–651) — 1. Em todos os tempos o homem acreditou, por intuição, que a vida futura devia ser bem-aventurada ou desventurada em razão do bem e do mal que se r...
-- **Capítulo V — O Purgatório** (linhas 652–805) — 1. O Evangelho não faz nenhuma menção ao purgatório, que só foi admitido
-- **Capítulo VI — Doutrina das penas eternas** (linhas 806–1320) — 1. A crença na eternidade das penas perde a cada dia tanto terreno
-- **Capítulo VII — As penas futuras segundo o Espiritismo** (linhas 1321–1417) — A carne é fraca: Estudo fisiológico e moral.
-- **Capítulo VIII — Os anjos** (linhas 1418–1757) — 1. Todas as religiões tiveram, sob diversos nomes, anjos, ou seja, seres
-- **Capítulo IX — Os demônios** (linhas 1758–1983) — 1. Os demônios desempenharam, em todas as épocas, um grande papel nas
-- **Capítulo X — Intervenção dos demônios nas manifestações modernas** (linhas 1984–2043) — 1. Os fenômenos espíritas modernos chamaram a atenção para os fatos análogos que ocorreram em todas as épocas, e a história nunca foi tão consultada a esse respeito quanto nestes últimos tempos.
-- **Capítulo XI — Da proibição de evocar os mortos** (linhas 2044–2293) — 1. A Igreja não nega absolutamente o fato das manifestações; ela admite-as
+- **Capítulo I — O porvir e o nada** (linhas 11–64) — 1. Vivemos, pensamos e operamos — eis o que é positivo; e que morremos, não é menos certo.
+- **Capítulo II — Temor da morte** (linhas 65–98) — 1. O homem, seja qual for a escala de sua posição social, desde selvagem tem o sentimento inato do futuro; diz-lhe a intuição que a morte não é a ú...
+- **Capítulo III — O céu** (linhas 99–169) — 1. Em geral, a palavra céu designa o espaço indefinido que circunda a Terra, e mais particularmente a parte que está acima do nosso horizonte.
+- **Capítulo IV — O inferno** (linhas 170–256) — 1. Desde todas as épocas o homem acreditou, por intuição, que a vida futura seria feliz ou infeliz, conforme o bem ou o mal praticado neste mundo.
+- **Capítulo V — O purgatório** (linhas 257–284) — 1. O Evangelho não faz menção alguma do purgatório, que só foi admitido pela Igreja no ano de 593.
+- **Capítulo VI — Doutrina das penas eternas** (linhas 285–390) — 1. A crença na eternidade das penas perde terreno dia a dia, de modo que, sem ser profeta, pode prever-se-lhe o fim próximo.
+- **Capítulo VII — As penas futuras segundo o Espiritismo** (linhas 391–482) — Há tendências viciosas que são evidentemente próprias do Espírito, porque se apegam mais ao moral do que ao físico; outras parecem antes dependente...
+- **Capítulo VIII — Os anjos** (linhas 483–534) — 1. Todas as religiões têm tido anjos sob vários nomes, isto é, seres superiores à humanidade, intermediários entre Deus e os homens.
+- **Capítulo IX — Os demônios** (linhas 535–614) — 1. Em todos os tempos os demônios representaram papel saliente nas diversas teogonias, e, posto que consideravelmente decaídos no conceito geral, a...
+- **Capítulo X — Intervenção dos demônios nas modernas manifestações** (linhas 615–701) — 1. Os modernos fenômenos do Espiritismo têm atraído a atenção sobre fatos análogos de todos os tempos, e nunca a História foi tão compulsada neste sentido como ultimamente.
+- **Capítulo XI — Da proibição de evocar os mortos** (linhas 702–745) — 1. A Igreja de modo algum nega a realidade das manifestações.
 ### Segunda parte — Exemplos
-_Linhas 2294–2294_
+_Linhas 746–746_
 
-- **Capítulo I — A passagem** (linhas 2295–2318) — 1. A confiança na vida futura não exclui as apreensões da passagem desta vida à outra.
-- **Capítulo II — Espíritos felizes** (linhas 2319–2647) — Sr. Sanson O Sr. Sanson, antigo membro da Sociedade Espírita de Paris, morreu no dia 21 de abril de 1862, depois de um ano de cruéis sofrimentos.
-- **Capítulo III - Espíritos em uma condição média** (linhas 2648–2760) — Joseph Bré Morto em 1840, evocado em Bordeaux em 1862 pela neta.
-- **Capítulo IV - Espíritos sofredores** (linhas 2761–2877) — O castigo Exposição geral do estado dos culpados ao entrarem no mundo dos Espíritos, ditado à Sociedade Espírita de Paris, em outubro de 1860.
-- **Capítulo V - Suicidas** (linhas 2878–3042) — O suicida da Samaritaine No dia 7 de abril de 1858, por volta das sete horas da noite, um homem de cerca de cinquenta anos, vestido convenientement...
-- **Capítulo VI - Criminosos arrependidos** (linhas 3043–3211) — Verger. Assassino do arcebispo de Paris.
-- **Capítulo VII - Espíritos endurecidos** (linhas 3212–3299) — Lapommeray Castigo pela luz. Numa das sessões da Sociedade de Paris em que se discutira a questão da perturbação que segue geralmente a morte, um E...
-- **Capítulo VIII - Expiações terrestres** (linhas 3300–3500) — Marcel O menino do n° 4 Num hospital de província estava uma criança de oito a dez anos, num estado difícil de descrever; era designada apenas sob o n0 4.
+- **Capítulo I — O passamento** (linhas 747–774) — 1. A certeza da vida futura não exclui as apreensões quanto à passagem desta para a outra vida.
+- **Capítulo II — Espíritos felizes** (linhas 775–1228) — Este antigo membro da Sociedade Espírita de Paris faleceu a 21 de abril de 1862, depois de um ano de atrozes padecimentos.
+- **Capítulo III — Espíritos em condições medianas** (linhas 1229–1358) — (Falecido em 1840 e evocado em Bordeaux, por sua neta, em 1862.)
+- **Capítulo IV — Espíritos sofredores** (linhas 1359–1552) — Exposição geral do estado dos culpados por ocasião da entrada no mundo dos Espíritos, ditada à Sociedade Espírita de Paris, em outubro de 1860.
+- **Capítulo V — Suicidas** (linhas 1553–1832) — A 7 de abril de 1858, pelas 7 horas da noite, um homem de cerca de 50 anos e decentemente trajado apresentou-se no estabelecimento da Samaritana, de Paris, e mandou que lhe preparassem um banho.
+- **Capítulo VI — Criminosos arrependidos** (linhas 1833–2150) — (Assassino do arcebispo de Paris.) A 3 de janeiro de 1857, Mons.
+- **Capítulo VII — Espíritos endurecidos** (linhas 2151–2356) — (Castigo pela luz.) Em uma das sessões da Sociedade de Paris, durante a qual se discutira a perturbação que geralmente acompanha a morte, um Espíri...
+- **Capítulo VIII — Expiações terrestres** (linhas 2357–2657) — Havia num hospital de província um menino de 8 a 10 anos, cujo estado era difícil precisar.

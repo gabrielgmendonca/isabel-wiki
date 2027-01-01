@@ -2,7 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Céu e o Inferno
 sigla: C&I
-traducao: Maria Leonor Loureiro (IPEAK)
+traducao: Manuel Quintão (FEB)
 parte: 1
 capitulo: XI
 fontes: [C&I]
@@ -15,294 +15,88 @@ status: ativo
 
 ## item 1
 
-1. A Igreja não nega absolutamente o fato das manifestações; ela admite-as
-todas, ao contrário, como se viu nas citações precedentes, mas
-atribui-as à intervenção exclusiva dos demônios. É erradamente que
-alguns evocam o Evangelho para proibi-las, pois o Evangelho não diz uma
-palavra sobre isso. O supremo argumento brandido é a proibição de Moisés. Eis em que termos se exprime a este respeito a pastoral citada nos artigos precedentes:
-“Não
-é permitido colocar-se em relação com eles (os Espíritos), quer
-imediatamente, quer por intermédio daqueles que os invocam e os
-interrogam. A lei mosaica punia com a morte essas práticas detestáveis,
-correntes entre os gentios.” “Não vades encontrar os mágicos, está dito
-no livro do Levítico, e não dirijais aos adivinhos pergunta nenhuma, por
-medo de incorrer na mácula dirigindo-vos a eles.” (Cap. XIX, v. 31.) —
-“Se um homem ou uma mulher tem um Espírito de Píton ou de adivinhação,
-que sejam punidos com a morte; serão lapidados, e seu sangue recairá
-sobre suas cabeças.” (Cap. XX, v. 27.) E no livro do Deuteronômio: “Que
-não haja entre vós ninguém que consulte os adivinhos, que observe os
-sonhos e os augúrios, ou que use de malefícios, sortilégios e
-encantamentos, ou que consulte aqueles que têm o Espírito de Píton e que
-praticam a adivinhação, ou que interrogam os mortos para saber a
-verdade; pois o Senhor tem em abominação todas essas coisas, e
-destruirá, à vossa chegada, as nações que cometem esses crimes.” (Cap.
-XVIII, vv. 10, 11, 12.)
+1. A Igreja de modo algum nega a realidade das manifestações. Ao contrário, como vimos nas citações precedentes, admite-as totalmente, atribuindo-as à exclusiva intervenção dos demônios. É debalde invocar os Evangelhos como fazem alguns para justificar a sua interdição, visto que os Evangelhos nada dizem a esse respeito. O supremo argumento que prevalece é a proibição de Moisés. A seguir damos os termos nos quais se refere ao assunto a mesma pastoral que citamos nos capítulos precedentes:
+“Não é permitido entreter relações com eles (os Espíritos), seja imediatamente, seja por intermédio dos que os evocam e interrogam. A lei mosaica punia com a morte essas práticas detestáveis, usadas entre os gentios. Não procureis os mágicos, diz o *Levítico*, nem procureis saber coisa alguma dos adivinhos, de maneira a vos contaminardes por meio deles.” (19:31.) “Morra de morte o homem ou a mulher em quem houver Espírito pitônico; sejam apedrejados e sobre eles recaia seu sangue.” (20:27.) “O *Deuteronômio* diz: — Nunca exista entre vós quem consulte adivinhos, quem observe sonhos e agouros, quem use de malefícios, sortilégios, encantamentos, ou consultem os que têm o Espírito pitônico e se dão a práticas de adivinhação interrogando os mortos. O Senhor abomina todas essas coisas e destruirá, na vossa entrada, as nações que cometem tais crimes.” (18:10 a 12.)
 
 ## item 2
 
-2. É útil, para a inteligência do verdadeiro sentido das palavras de
-Moisés, relembrar o texto completo, um pouco abreviado nessa citação:
-“Não vos afasteis de vosso Deus, para ir procurar os mágicos, e não
-consulteis os adivinhos, de medo de vos maculardes dirigindo-vos a eles.
-Eu sou o Senhor vosso Deus.” (Levítico, cap. XIX, v. 31.)
-“Se um
-homem ou uma mulher tem um Espírito de Píton, ou um espírito de
-adivinhação, que sejam punidos com a morte; serão lapidados, e seu
-sangue recairá sobre suas cabeças.” (Id., cap. XX, v. 27.)
-“Quando
-tiverdes entrado no país que o Senhor vosso Deus vos dará, ficai muito
-atentos a não querer imitar as abominações desses povos; — e que não se
-encontre ninguém entre vós que pretenda purificar seu filho ou sua
-filha, fazendo-os passar pelo fogo, ou que consulte os adivinhos, ou que
-observe os sonhos e os augúrios, ou que use de malefícios, de
-sortilégios e encantamentos, ou que consulte aqueles que têm o espírito
-de Píton, e que se dedicam a adivinhar, ou que interrogam os mortos para
-aprender a verdade. — Pois o Senhor tem em abominação todas essas
-coisas, e ele exterminará todos esses povos à vossa entrada, por causa
-desses tipos de crimes que eles cometeram.” (Deuteronômio, cap. XVIII,
-vv. 9, 10, 11 e 12.)
+2. É útil, para melhor compreensão do verdadeiro sentido das palavras de Moisés, reproduzir por completo o texto um tanto abreviado na citação antecedente. Ei-lo:
+“Não vos desvieis do vosso Deus para procurar mágicos; não consulteis os adivinhos, e receai que vos contamineis dirigindo-vos a eles. Eu sou o Senhor vosso Deus.” (Levítico, 19:31.) “O homem ou a mulher que tiver Espírito pitônico, ou de adivinho, morra de morte. Serão apedrejados, e o seu sangue recairá sobre eles.” (Levítico, 20:27.) “Quando houverdes entrado na terra que o Senhor vosso Deus vos há de dar, guardai-vos; tomai cuidado em não imitar as abominações de tais povos; e entre vós ninguém haja que pretenda *purificar filho ou filha passando-os pelo fogo*; que use de malefícios, sortilégios e encantamentos; que consulte os que têm o Espírito de Píton e se propõem adivinhar, interrogando os mortos para saber a verdade. O Senhor abomina todas essas coisas e exterminará todos esses povos, à vossa entrada, por causa dos crimes que têm cometido.” (Deuteronômio, 18:9 a 12.)
 
 ## item 3
 
-3. Se a lei de Moisés deve ser rigorosamente observada sobre este ponto,
-ela o deve ser sobre todos os outros, pois por que ela seria boa no que
-se refere às evocações, e má em outras partes? É preciso ser coerente;
-se se reconhece que sua lei não está mais em harmonia com nossos
-costumes e nossa época para certas coisas, não há razão para que não
-ocorra o mesmo com a proibição de que se trata.
-É preciso, aliás, se
-reportar aos motivos que provocaram essa proibição, motivos que tinham
-então sua razão de ser, mas que não mais existem seguramente hoje em
-dia. O legislador hebreu queria que seu povo rompesse com todos os
-costumes trazidos do Egito, onde aquele das evocações era usual e um
-motivo de abuso, como provam estas palavras de Isaías: “O Espírito do
-Egito se aniquilará nela, e derrubarei sua prudência; eles consultarão
-seus ídolos, seus adivinhos, seus pítons e seus mágicos.” (Cap. XIX, v.
-3.)
-Além disso, os israelitas não deviam contrair nenhuma aliança com as
-nações estrangeiras; ora, eles iam encontrar as mesmas práticas entre
-aquelas onde iam entrar e que deviam combater. Moisés precisou então,
-por política, inspirar ao povo hebreu aversão por todos seus costumes
-que tivessem tido pontos de contato se eles os tivessem assimilado. Para
-motivar essa aversão, era preciso apresentá-los como reprovados pelo
-próprio Deus; é por isso que ele disse: “O Senhor tem em abominação
-todas essas coisas, e ele destruirá, à vossa chegada, as nações que
-cometem esses crimes.”
+3. Se a lei de Moisés deve ser tão rigorosamente observada neste ponto, força é que o seja igualmente em todos os outros. Por que seria ela boa no tocante às evocações e má em outras de suas partes? É preciso ser consequente. Desde que se reconhece que a lei mosaica não está mais de acordo com a nossa época e costumes em dados casos, a mesma razão procede para a proibição de que tratamos.
+Ademais, é preciso expender os motivos que justificavam essa proibição e que hoje se anularam completamente. O legislador hebreu queria que o seu povo abandonasse todos os costumes adquiridos no Egito, onde as evocações estavam em uso e facilitavam abusos, como se infere destas palavras de Isaías: “O Espírito do Egito se aniquilará de si mesmo e eu precipitarei seu conselho; eles consultarão seus ídolos, seus adivinhos, seus pítons e seus mágicos.” (19:3.)
+Os israelitas não deviam contratar alianças com as nações estrangeiras, e sabido era que naquelas nações que iam combater encontrariam as mesmas práticas. Moisés devia pois, por política, inspirar aos hebreus aversão a todos os costumes que pudessem ter semelhanças e pontos de contato com o inimigo. Para justificar essa aversão, preciso era que apresentasse tais práticas como reprovadas pelo próprio Deus, e daí estas palavras: “O Senhor abomina todas essas coisas e destruirá, *na vossa chegada*, as nações que cometem tais crimes.”
 
 ## item 4
 
-4. A proibição de Moisés era tanto mais justificada quanto não se evocavam
-os mortos por respeito ou afeição a eles, nem com um sentimento de
-piedade; era um meio de adivinhação, da mesma maneira que os augúrios e
-os presságios, explorado pelo charlatanismo e a superstição. Por mais
-tenha feito, não conseguiu desenraizar esse hábito tornado objeto de
-tráfico, assim como o atestam as passagens seguintes do mesmo profeta:
-“E
-quando eles vos disserem: Consultai os mágicos e os adivinhos que falam
-baixinho em seus encantamentos, respondei-lhes: Cada povo não consulta
-seu Deus? E vai-se falar aos mortos do que diz respeito aos vivos?”
-(Isaías, cap. VIII, v. 19.)
-“Sou eu que faço ver a falsidade dos
-prodígios da magia; que torno insensatos aqueles que se dedicam a
-adivinhar; que confundo o espírito dos sábios, e que provo ser loucura a
-sua vã ciência.” (Cap. XLIV, v. 25.)
-“Que esses augúrios que estudam
-o céu, que contemplam os astros, e que contam os meses para tirar daí
-as predições que querem dar-vos do futuro, venham agora, e que eles vos
-salvem. – Eles se tornaram como a palha, o fogo os devorou; não poderão
-livrar suas almas das chamas ardentes; nem mesmo restará de seu
-abrasamento carvões com os quais se possa aquecer, nem fogo diante do
-qual se possa sentar. – Eis o que se tornarão todas essas coisas nas
-quais vós vos empregáveis com tanto trabalho: esses mercadores que
-traficaram convosco desde vossa juventude fugirão todos, um para um
-lado, o outro para o outro, sem que se encontre um único que vos tire de
-vossos males.” (Cap. XLVII, vv. 13, 14, 15.)
-Neste capítulo, Isaías
-dirige-se aos babilônios, sob a figura alegórica da “virgem filha de
-Babilônia, filha dos caldeus.” (Vers. 1.) Ele diz que os encantadores
-não impedirão a ruína de sua monarquia. No capítulo seguinte, ele se
-dirige diretamente aos israelitas.
-“Vinde aqui, vós, filhos de uma
-adivinha, raça de um homem adúltero e de uma mulher prostituída. — De
-quem troçastes? Contra quem abristes a boca, e lançastes vossas línguas
-penetrantes? Não sois filhos pérfidos e rebentos bastardos, — vós que
-procurais vosso consolo em vossos deuses debaixo de todas as árvores
-carregadas de folhagens, que sacrificais vossas criancinhas nas
-torrentes sob as rochas proeminentes? — Pusestes vossa confiança nas
-pedras da torrente; espalhastes licores para venerá-las; ofereceste-lhes
-sacrifícios. Depois disso, minha indignação não se inflamará?” (Cap.
-LVII, vv. 3, 4, 5, 6.)
-Estas palavras são inequívocas; provam
-claramente que, naquele tempo, as evocações tinham por finalidade a
-adivinhação, e que se fazia comércio delas; estavam associadas às
-práticas da magia e da bruxaria, e mesmo acompanhadas de sacrifícios
-humanos. Moisés tinha portanto razão de proibir essas coisas, e de dizer
-que Deus as tinha em abominação. Essas práticas supersticiosas se
-perpetuaram até a Idade Média; mas hoje a razão lhes fez justiça, e o
-Espiritismo veio mostrar a finalidade exclusivamente moral, consoladora e
-religiosa das relações de além-túmulo; uma vez que os espíritas não
-“sacrificam as criancinhas e não espalham licores para venerar os
-deuses,” não interrogam nem os astros, nem os mortos, nem os augúrios
-para conhecer o futuro que Deus sabiamente escondeu aos homens; repudiam
-todo tráfico da faculdade que alguns receberam de comunicar-se com os
-Espíritos; não são movidos nem pela curiosidade, nem pela cupidez, mas
-por um sentimento piedoso e unicamente pelo desejo de se instruir, de se
-aperfeiçoar e de aliviar as almas sofredoras, a proibição de Moisés, pois, não
-lhes diz respeito de maneira nenhuma; é o que teriam visto aqueles que a
-invocam contra eles, se tivessem aprofundado melhor o sentido das
-palavras bíblicas; teriam reconhecido que não existe nenhuma analogia
-entre o que ocorria entre os hebreus e os princípios do Espiritismo;
-muito mais: que o Espiritismo condena precisamente o que motivava a
-proibição de Moisés; mas, cegos pelo desejo de encontrar um argumento
-contra as ideias novas, eles não se aperceberam de que esse argumento
-não se sustenta.
-A lei civil atual pune todos os abusos que Moisés
-queria reprimir. Se Moisés pronunciou o supremo suplício contra os
-delinquentes, é porque precisava de meios rigorosos para governar aquele
-povo indisciplinado; assim a pena de morte é prodigada em sua
-legislação; não havia de resto grande escolha em seus meios de
-repressão; não havia prisões, nem casas de correção no deserto, e seu
-povo não era de natureza a temer penas puramente disciplinares; ele não
-podia graduar sua penalidade como se faz em nossos dias. É portanto
-injustamente que se considera a severidade do castigo para provar o grau
-de culpa da evocação dos mortos. Seria preciso por respeito à lei de
-Moisés manter a pena capital para todos os casos em que ele a aplicava?
-Por que, aliás, se faz reviver com tanta insistência este artigo, ao
-passo que não se fala do começo do capítulo que proíbe aos padres
-possuir os bens da terra, e ter parte em qualquer herança, porque o
-Senhor é ele próprio sua herança? (Deuteronômio, cap. XXVIII, vv. 1 e 2.)
+4. A proibição de Moisés era assaz justa, porque a evocação dos mortos não se originava nos sentimentos de respeito, afeição ou piedade para com eles, sendo antes um recurso para adivinhações, tal como nos augúrios e presságios explorados pelo charlatanismo e pela superstição. Essas práticas, ao que parece, também eram objeto de negócio, e Moisés, por mais que fizesse, não conseguiu desentranhá-las dos costumes populares.
+As seguintes palavras do profeta justificam o asserto: “Quando vos disserem: — Consultai os mágicos e adivinhos que balbuciam encantamentos, respondei: — *Não consulta cada povo ao seu Deus? E aos mortos se fala do que compete aos vivos?*” (Isaías, 8:19.) “Sou eu quem aponta a falsidade dos prodígios mágicos; quem enlouquece os que se propõem adivinhar, quem transtorna o espírito dos sábios e confunde a sua ciência vã.” (44:25.)
+“Que esses adivinhos, que estudam o céu, contemplam os astros e contam os meses para fazer predições, dizendo revelar-vos o futuro, venham agora salvar-vos. — Eles tornaram-se como a palha, e o fogo os devorou; não poderão livrar suas almas do fogo ardente; não restarão das chamas que despedirem, nem carvões que possam aquecer, nem fogo ao qual se possam sentar. — Eis ao que ficarão reduzidas todas essas coisas das quais vos tendes ocupado com tanto afinco: *os comerciantes* que convosco negociavam desde a infância foram-se, cada qual para seu lado, sem que um só deles se encontre que vos tire os vossos males.” (47:13 a 15.)
+Neste capítulo, Isaías dirige-se aos babilônios sob a figura alegórica “*da virgem filha de Babilônia, filha de caldeus*”. (v. 1.) Diz ele que os adivinhos não impedirão a ruína da monarquia. No seguinte capítulo dirige-se diretamente aos israelitas.
+“Vinde aqui vós outros, filhos de uma agoureira, raça dum homem adúltero e de uma mulher prostituída. — De quem rides vós? Contra quem abristes a boca e mostrastes ferinas línguas? Não sois vós filhos perversos de bastarda raça — vós que procurais conforto em vossos deuses debaixo de todas as frontes, *sacrificando-lhes os tenros filhinhos* nas torrentes, sob os rochedos sobranceiros? Depositastes a vossa confiança nas pedras da torrente, espalhastes e bebestes licores em sua honra, oferecestes sacrifícios. Depois disso como não se acender a minha indignação?” (57:3 a 6.)
+Estas palavras são inequívocas e provam claramente que nesse tempo as evocações tinham por fim a adivinhação, ao mesmo tempo que constituíam comércio, associadas às práticas da magia e do sortilégio, acompanhadas até de sacrifícios humanos. Moisés tinha razão, portanto, proibindo tais coisas e afirmando que Deus as abominava.
+Essas práticas supersticiosas perpetuaram-se até a Idade Média, mas hoje a razão predomina, ao mesmo tempo que o Espiritismo veio mostrar o fim exclusivamente moral, consolador e religioso das relações de além-túmulo.
+Uma vez, porém, que os espíritas *não sacrificam criancinhas nem fazem libações para honrar deuses*; uma vez que não interrogam astros, mortos e áugures para adivinhar a verdade sabiamente velada aos homens; uma vez que repudiam qualquer transação com a faculdade de comunicar com os Espíritos; uma vez que os não move a curiosidade nem a cupidez, mas um sentimento de piedade, um desejo de instruir-se e melhorar-se, aliviando as almas sofredoras; uma vez que assim é, porque o é — a proibição de Moisés não lhes pode ser extensiva.
+Se os que clamam injustamente contra os espíritas se aprofundassem mais no sentido das palavras bíblicas, reconheceriam que nada existe de análogo, nos princípios do Espiritismo, com o que se passava entre os hebreus. A verdade é que o Espiritismo condena tudo que motivou a interdição de Moisés, mas os seus adversários, no afã de encontrar argumentos com que rebatam as novas ideias, nem se apercebem que tais argumentos são negativos, por serem completamente falsos.
+A lei civil contemporânea pune todos os abusos que Moisés tinha em vista reprimir.
+Contudo, se ele pronunciou a pena última contra os delinquentes, é porque lhe faleciam meios brandos para governar um povo tão indisciplinado. Esta pena, ademais, era muito prodigalizada na legislação mosaica, pois não havia muito onde escolher nos meios de repressão. Sem prisões nem casas de correção no deserto, Moisés não podia graduar a penalidade como se faz em nossos dias, além de que o seu povo não era de natureza a atemorizar-se com penas puramente disciplinares. Carecem portanto de razão os que se apoiam na severidade do castigo para provar o grau de culpabilidade da evocação dos mortos. Conviria, por consideração à lei de Moisés, manter a pena capital em todos os casos nos quais ele a prescrevia? Por que, então, reviver com tanta insistência este artigo, silenciando ao mesmo tempo o princípio do capítulo que proíbe *aos sacerdotes a posse de bens terrenos e partilhar de qualquer herança, porque o Senhor é a sua própria herança?* (Deuteronômio, 28:1 e 2.)
 
 ## item 5
 
-5. Há duas partes distintas na lei de Moisés: a lei de Deus propriamente dita, promulgada no monte Sinai, e a lei civil ou disciplinar apropriada aos costumes e ao caráter do povo; uma é invariável, a outra se modifica de acordo com os tempos, e não pode vir ao pensamento de ninguém que possamos ser governados pelos mesmos meios que os hebreus no deserto, como também os capitulares de Carlos Magno não se poderiam aplicar à França do século dezenove. Quem sonharia, por exemplo, fazer reviver hoje este artigo da lei mosaica: “Se um boi ferir com seu chifre um homem ou uma mulher, e eles morrerem por isso, o boi será lapidado, e não se comerá sua carne; mas o dono do boi será julgado inocente.” (Êxodo, cap. XXI, v. 28 e seg.)
-Este artigo, que nos parece tão absurdo, não tinha porém por objeto punir o boi e absolver seu dono; ele equivalia simplesmente ao confisco do animal, causa do acidente, para obrigar o proprietário a ser mais vigilante. A perda do boi era a punição do dono, punição que devia ser bastante sensível para um povo pastor, para que não fosse necessário infligir-lhe outra; mas ela não devia beneficiar ninguém, por isso era proibido comer-lhe a carne. Outros artigos estipulam o caso em que o dono é responsável.
-Tudo tinha sua razão de ser na legislação de Moisés, pois tudo está aí previsto até nos menores detalhes; mas a forma assim como o fundo eram segundo as circunstâncias em que ele se achava. Decerto, se Moisés voltasse hoje para dar um código a uma nação civilizada da Europa, não lhe daria o dos hebreus.
+5. Há duas partes distintas na lei de Moisés: a Lei de Deus propriamente dita, promulgada sobre o Sinai, e a lei civil ou disciplinar, apropriada aos costumes e caráter do povo. Uma dessas leis é invariável, ao passo que a outra se modifica com o tempo, e a ninguém ocorre que possamos ser governados pelos mesmos meios por que o eram os judeus no deserto e tampouco que os capitulares de Carlos Magno se moldem à França do século XIX. Quem pensaria hoje, por exemplo, em reviver este artigo da lei mosaica: “Se um boi escornar um homem ou mulher, que disso morram, seja o boi apedrejado e ninguém coma de sua carne, mas o dono do boi será julgado inocente?” (Êxodo, 21:28 e seguintes.)
+Este artigo, que nos parece tão absurdo, não tinha, no entanto, outro objetivo que o de punir o boi e inocentar o dono, equivalendo simplesmente à confiscação do animal, causa do acidente, para obrigar o proprietário a maior vigilância. A perda do boi era a punição que devia ser bem sensível para um povo de pastores, a ponto de dispensar outra qualquer; entretanto, essa perda a ninguém aproveitava, por ser proibido comer a carne. Outros artigos prescrevem o caso em que o proprietário é responsável.
+Tudo tinha sua razão de ser na legislação de Moisés, uma vez que tudo ela previa em detalhes, mas a forma, bem como o fundo, adaptavam-se às circunstâncias ocasionais. Se Moisés voltasse em nossos dias para legislar sobre uma nação civilizada, decerto não lhe daria um código igual ao dos hebreus.
 
 ## item 6
 
-6. A isso objeta-se que todas as leis de Moisés são editadas em nome de
-Deus, assim como a do Sinai. Se todas são julgadas de fonte divina, por
-que os mandamentos se limitam ao Decálogo? É portanto porque se
-diferenciaram; se todas emanam de Deus, todas são igualmente
-obrigatórias; por que não são todas observadas? Por que, além disso, não
-se conservou a circuncisão que Jesus sofreu e não aboliu? Esquece-se
-que todos os legisladores antigos, para dar mais autoridade às suas
-leis, disseram que elas provinham de uma divindade. Moisés tinha mais do
-qualquer outro necessidade desse apoio, por causa do caráter de seu
-povo; se, apesar disso, teve tanta dificuldade para se fazer obedecer, teria sido bem pior, se as tivesse promulgado em seu próprio nome.
-Não
-veio Jesus modificar a lei mosaica, e não é sua lei o código dos
-cristãos? Não disse ele: “Aprendestes que foi dito aos antigos tal e
-qual coisa, e eu vos digo tal outra coisa?” Mas tocou ele na lei do
-Sinai? De modo nenhum; ele a sanciona, e toda sua doutrina moral não é
-senão o desenvolvimento daquela. Ora, ele não fala em nenhum lugar da
-proibição de evocar os mortos. Era porém uma questão bastante grave,
-para que ele a tivesse omitido em suas instruções, enquanto tratou de
-outras mais secundárias.
+6. A esta objeção opõem a afirmativa de que todas as leis de Moisés foram ditadas em nome de Deus, assim como as do Sinai, mas, julgando-as todas de fonte divina, por que ao decálogo limitam os mandamentos? Qual a razão de ser da diferença? Pois não é certo que se todas essas leis emanam de Deus devem todas ser igualmente obrigatórias? E por que não conservaram a circuncisão, à qual Jesus se submeteu e não aboliu? Ah! esquecem que, para dar autoridade às suas leis, todos os legisladores antigos lhes atribuíam uma origem divina. Pois bem: Moisés, mais que nenhum outro, tinha necessidade desse recurso, atento o caráter do seu povo; e se, a despeito disso, ele teve dificuldade em se fazer obedecer, que não sucederia se as leis fossem promulgadas em seu próprio nome!
+Não veio Jesus modificar a lei mosaica, fazendo da sua lei o código dos cristãos?
+Não disse Ele: “Vós sabeis o que foi dito aos antigos, tal e tal coisa, e Eu vos digo tal outra coisa?” Entretanto Jesus não proscreveu, antes sancionou a lei do Sinai, da qual toda a sua doutrina moral é um desdobramento. Ora, Jesus nunca aludiu em parte alguma à proibição de evocar os mortos, quando este era um assunto bastante grave para ser omitido nas suas prédicas, mormente tendo Ele tratado de outros assuntos secundários.
 
 ## item 7
 
-7. Em resumo, trata-se de saber se a Igreja põe a lei mosaica acima da
-lei evangélica, dito de outro modo, se ela é mais judia do que cristã.
-Deve-se mesmo observar que, de todas as religiões, aquela que menos
-oposição fez ao Espiritismo é a judia, e que ela não invocou contra as
-relações com os mortos a lei de Moisés sobre a qual se apoiam as seitas
-cristãs.
+7. Finalmente convém saber se a Igreja coloca a lei mosaica acima da evangélica, ou por outra, se é mais judia que cristã. Convém também notar que, de todas as religiões, precisamente a judia é que faz menos oposição ao Espiritismo, porquanto não invoca a lei de Moisés contrária às relações com os mortos, como fazem as seitas cristãs.
 
 ## item 8
 
-8. Outra contradição. Se Moisés proibiu evocar os Espíritos dos mortos, é portanto porque esses Espíritos podem vir, de outro modo sua proibição teria sido inútil. Se eles podiam vir no tempo dele, ainda o podem hoje; se são os Espíritos dos mortos, então não são exclusivamente demônios. De resto, Moisés não fala absolutamente destes últimos.
-Logo, é evidente que não se poderia logicamente apoiar-se na lei de Moisés nesta circunstância, pelo duplo motivo de que ela não rege o Cristianismo, e não é apropriada aos costumes da nossa época. Mas, supondo-lhe toda a autoridade que alguns lhe concedem, ela não pode, assim como vimos, aplicar-se ao Espiritismo.
-Moisés, é verdade, engloba a interrogação dos mortos na sua proibição; mas é apenas de maneira secundária, e como acessório das práticas da magia. A própria palavra *interrogar*, posta ao lado dos adivinhos e dos augúrios, prova que, entre os hebreus, as evocações eram um meio de adivinhação; ora, os espíritas não evocam os mortos para obter deles revelações ilícitas, mas para receber sábios conselhos e obter alívio para os que sofrem. Decerto, se os hebreus se tivessem servido das comunicações de além-túmulo unicamente com esse objetivo, longe de proibi-las, Moisés as teria encorajado, porque elas teriam tornado seu povo mais dócil.
+8. Mas temos ainda outra contradição: Se Moisés proibiu evocar os mortos, é que estes podiam vir, pois do contrário inútil fora a proibição. Ora, se os mortos podiam vir naqueles tempos, também o podem hoje; e se são Espíritos de mortos os que vêm, não são exclusivamente demônios. Ademais, Moisés de modo algum fala nesses últimos.
+É duplo, portanto, o motivo pelo qual não se pode aceitar logicamente a autoridade de Moisés na espécie, a saber: primeiro, porque a sua lei não rege o Cristianismo; e, segundo, porque é imprópria aos costumes da nossa época. Suponhamos, então, que essa lei tem a plenitude da autoridade por alguns outorgada, e ainda assim ela não poderá, como vimos, aplicar-se ao Espiritismo. É verdade que a proibição de Moisés abrange a interrogação dos mortos, porém de modo secundário, como acessória às práticas da feitiçaria.
+O próprio vocábulo *interrogação*, junto aos de adivinho e agoureiro, prova que entre os hebreus as evocações eram um meio de adivinhar; entretanto, os espíritas só evocam mortos para receber sábios conselhos e obter alívio em favor dos que sofrem, nunca para conseguir revelações ilícitas. Certo, se os hebreus usassem das comunicações como fazem os espíritas, longe de as proibir, Moisés acoroçoá-las-ia, porque o seu povo só teria que lucrar.
 
 ## item 9
 
-9.
-Se alguns críticos jocosos ou mal intencionados se deleitaram em
-apresentar as reuniões espíritas como assembleias de feiticeiros e de
-necromantes, e os médiuns como adivinhos; se alguns charlatães misturam
-esse nome a práticas ridículas que ele desaprova, bastante gente conhece
-perfeitamente o caráter essencialmente moral e grave das reuniões do
-espiritismo sério; a doutrina escrita para toda gente, protesta
-suficientemente contra os abusos de todo gênero para que a calúnia
-recaia sobre quem a merece.
+9. É certo que alguns críticos jucundos ou mal-intencionados têm descrito as reuniões espíritas como assembleias de nigromantes ou feiticeiros, e os médiuns como astrólogos e ciganos, isto porque talvez quaisquer charlatães tenham afeiçoado tais nomes às suas práticas, que o Espiritismo não pode, aliás, aprovar.
+Em compensação, há também muita gente que faz justiça e testemunha o caráter essencialmente moral e grave das reuniões sérias. Além disso, a Doutrina, escrita em livros ao alcance de todo o mundo, protesta bem alto contra os abusos, para que a calúnia recaia sobre quem a merece.
 
 ## item 10
 
-10.
-A evocação, diz-se, é uma falta de respeito pelos mortos cuja cinza
-não se deve perturbar. Quem diz isso? Os adversários de dois campos
-opostos que se dão as mãos: os incrédulos que não creem nas almas, e
-aqueles que, crendo, pretendem que elas não podem vir e que unicamente o
-demônio se apresenta.
-Quando a evocação é feita religiosamente e com
-recolhimento; quando os Espíritos são chamados, não por curiosidade,
-mas por um sentimento de afeição e de simpatia, e com o desejo sincero
-de se instruir e de se tornar melhor, não vemos o que haveria de mais
-desrespeitoso em chamar as pessoas após sua morte do que enquanto vivas.
-Mas há outra resposta peremptória a esta objeção, é que os Espíritos
-vêm livremente e não por coerção; que eles vêm mesmo espontaneamente sem
-ser chamados; que eles testemunham sua satisfação de se comunicar com
-os homens, e se queixam com frequência do esquecimento em que por vezes
-são deixados. Se fossem perturbados em sua quietude ou ficassem
-descontentes com nosso chamado eles o diriam, ou não viriam. Visto que
-são livres, quando vêm, é que isso lhes convém.
+10. A evocação, dizem, é uma falta de consideração para com os mortos, cujas cinzas devem ser respeitadas. Mas quem é que diz tal? São os antagonistas de dois campos opostos, isto é, os incrédulos, *que nas almas não creem*, e os crédulos que pretendem que *só os demônios, e não as almas, podem vir*.
+Quando a evocação é feita com recolhimento e religiosamente; quando os Espíritos são chamados, não por curiosidade, mas por um sentimento de afeição e simpatia, com desejo sincero de instrução e progresso, não vemos nada de irreverente em apelar-se para as pessoas *depois de mortas, como se fizera com os vivos*. Há, contudo, uma outra resposta peremptória a essa objeção, e é que os Espíritos se apresentam espontaneamente, sem constrangimento, muitas vezes mesmo sem que sejam chamados. Eles também dão testemunho da satisfação que experimentam por comunicar-se com os homens, e queixam-se às vezes do esquecimento em que os deixam. Se os Espíritos se perturbassem ou se agastassem com os nossos chamados, certo o diriam e não retornariam; porém, nessas evocações, livres como são, se se manifestam, é porque lhes convém.
 
 ## item 11
 
-11.
-Alega-se outra razão: “As almas, diz-se, permanecem na morada que a
-justiça de Deus lhes designou, ou seja, no inferno ou no paraíso;” assim
-aquelas que estão no inferno não podem sair de lá, embora a esse
-respeito toda liberdade seja deixada aos demônios; aquelas que estão no
-paraíso estão inteiramente na sua beatitude; estão demasiado acima dos
-mortais para se ocuparem deles, e demasiado felizes para voltarem a esta
-terra de miséria se interessar pelos parentes e amigos que aqui
-deixaram. Elas são, portanto, como esses ricos que afastam a vista dos
-pobres, de medo que isso lhes perturbe a digestão? Se assim fosse, elas
-seriam pouco dignas da felicidade suprema, que nesse caso seria o prêmio
-do egoísmo. Restam aquelas que estão no purgatório; mas essas são
-sofredoras e têm de pensar em sua salvação antes de tudo; portanto, não
-podendo vir nem umas nem outras, unicamente o diabo vem em lugar delas.
-Se elas não podem vir, não se deve temer perturbar-lhes o repouso.
+11. Ainda uma outra razão é alegada: As almas permanecem na morada que a Justiça divina lhes designa — o que equivale dizer no Céu ou no inferno. Assim, as que estão no inferno, de lá não podem sair, posto que para tanto a mais ampla liberdade seja outorgada aos demônios. As do Céu, inteiramente entregues à sua beatitude, estão muito superiores aos mortais para deles se ocuparem, e são bastante felizes para não voltarem a esta terra de misérias, no interesse de parentes e amigos que aqui deixassem. Então essas almas podem ser comparadas aos nababos que dos pobres desviam a vista com receio de perturbar a digestão? Mas se assim fora essas almas se mostrariam pouco dignas da suprema bem-aventurança, transformando-se em padrão de egoísmo!
+Restam ainda as almas do purgatório, porém, estas, sofredoras como devem ser, antes que doutra coisa, devem cuidar da sua salvação. Deste modo, não podendo nem umas nem outras almas corresponder ao nosso apelo, somente o demônio se apresenta em seu lugar.
+Então é o caso de dizer: se as almas não podem vir, não há de que recear pela perturbação do seu repouso.
 
 ## item 12
 
-12. Mas aqui se apresenta outra dificuldade. Se as almas que estão na
-beatitude não podem deixar sua morada afortunada para vir em socorro dos
-mortais, por que a Igreja invoca a assistência dos santos, que devem
-gozar da maior soma possível de beatitude? Por que diz ela aos fiéis
-para invocá-los nas doenças, aflições, e para se preservar dos flagelos?
-Por que, segundo ela, os santos, a própria Virgem, vêm mostrar-se aos
-homens e fazer milagres? Portanto, eles deixam o céu para vir à terra.
-Se aqueles que estão no mais alto dos céus podem deixá-lo, por que os
-que são menos elevados não o poderiam?
+12. Mas aqui reponta uma outra dificuldade. Se as almas bem-aventuradas não podem deixar a mansão gloriosa para socorrer os mortais, por que invoca a Igreja a assistência dos santos que devem fruir ainda maior soma de beatitude? Por que aconselha invocá-los em casos de moléstia, de aflição, de flagelos? Por que razão e segundo essa mesma Igreja os santos e a própria Virgem aparecem aos homens e fazem milagres? Estes deixam o Céu para baixar à Terra; entretanto os que estão menos elevados não o podem fazer!
 
 ## item 13
 
-13. Que os incrédulos neguem a manifestação das almas, isso se concebe, visto que não creem na alma; mas o que é estranho é ver aqueles cujas crenças repousam sobre sua existência e seu futuro, se encarniçarem contra os meios de provar que ela existe, e esforçarem-se por demonstrar que isso é impossível. Pareceria natural, ao contrário, que aqueles que mais têm interesse na sua existência devessem acolher com alegria, e como um benefício da Providência, os meios de confundir os negadores por provas irrefutáveis, visto que são os negadores da religião. Eles deploram sem cessar a invasão da incredulidade que dizima o rebanho dos fiéis, e quando o meio mais poderoso de combatê-la se apresenta, eles o repelem com mais obstinação do que os próprios incrédulos. Depois, quando as provas transbordam a ponto de não deixar nenhuma dúvida, recorre-se, como argumento supremo, à proibição de se ocupar disso, e para justificá-la vai-se buscar um artigo da lei de Moisés, com que ninguém nem sonhava, e onde se quer ver, por toda força, uma aplicação que não existe. Fica-se tão contente com esta descoberta, que não se percebe que esse artigo é uma justificação da doutrina espírita.
+13. Que os céticos neguem a manifestação das almas, vá, isto que nelas não acreditam, mas o que se torna estranhável *é ver encarniçar-se contra os meios de provar a sua existência, esforçando-se por demonstrar a impossibilidade desses meios*, aqueles mesmos cujas crenças repousam na existência e no futuro das almas! Parece que seria mais natural acolherem como benefício da Providência os meios de confundir os céticos com provas irrecusáveis, pois que são os negadores da própria religião. Os que têm interesse na existência da alma deploram constantemente a avalancha da incredulidade que invade, dizimando-o, o rebanho de fiéis: entretanto, quando se lhes apresenta o meio mais poderoso de combatê-la, eles recusam-no com tanta ou mais obstinação que os próprios incrédulos. Depois, quando as provas avultam de modo a não deixar dúvidas, eis que procuram como recurso de supremo argumento a interdição do assunto, buscando, para justificá-la, um artigo da lei mosaica do qual ninguém cogitara, emprestando-lhe, à força, um sentido e aplicação inexistentes. E tão felizes se julgam com a descoberta, que não percebem que esse artigo é ainda uma justificativa da Doutrina Espírita.
 
 ## item 14
 
-14. Todos os motivos alegados contra as relações com os Espíritos não
-podem resistir a um exame sério; da obstinação posta nisso, no entanto,
-pode-se inferir que a essa questão se vincula um grande interesse, sem
-isso não haveria tanta insistência. A ver essa cruzada de todos os
-cultos contra as manifestações, dir-se-ia que eles as temem. O
-verdadeiro motivo poderia bem ser o temor de que os Espíritos, muito
-clarividentes, viessem esclarecer os homens sobre os pontos que se faz
-questão de deixar na sombra, e fazer-lhes conhecer exatamente o que
-ocorre no outro mundo e as verdadeiras condições para ser ali feliz ou
-infeliz. É por isso que, assim como se diz a uma criança: “Não vás lá; há um lobisomem”, diz-se aos homens: “Não chameis os Espíritos; é o
-diabo.” Mas por mais que se faça, se proibirem os homens de chamar os
-Espíritos, não impedirão os Espíritos de vir aos homens tirar a lâmpada
-de sob o alqueire.
-O culto que estiver na verdade absoluta não terá
-nada a temer da luz, pois a luz fará sobressair a verdade, e o demônio
-não poderia prevalecer contra a verdade.
+14. Todas as razões alegadas para condenar as relações com os Espíritos não resistem a um exame sério. Pelo ardor com que se combate nesse sentido é fácil deduzir o grande interesse ligado ao assunto. Daí a insistência. Vendo esta cruzada de todos os cultos contra as manifestações, dir-se-ia que *delas se atemorizam*.
+O verdadeiro motivo poderia bem ser o receio de que os Espíritos muito esclarecidos viessem instruir os homens sobre pontos que se pretende obscurecer, dando-lhes conhecimento, ao mesmo tempo, e certeza de um outro mundo, *a par das verdadeiras condições para nele serem felizes ou desgraçados*. A razão deve ser a mesma por que se diz à criança: “Não vá lá, que há lobisomens.” Ao homem dizem: “Não chameis os Espíritos: São o diabo.” Não importa, porém: impedem os homens de os evocar, mas não poderão impedi-los de vir aos homens *para levantar a lâmpada de sob o alqueire.*
+O culto que estiver com a verdade absoluta nada terá que temer da luz, pois a luz faz brilhar a verdade e o demônio nada pode contra esta.
 
 ## item 15
 
-15. Repelir as comunicações de além-túmulo é rejeitar o poderoso meio de instrução que resulta para si mesmo da iniciação à vida futura, e dos exemplos que elas nos fornecem. Ensinando-nos a experiência, além disso, o bem que se pode fazer afastando do mal os Espíritos imperfeitos, ajudando os que sofrem a se libertar da matéria e a se melhorar, proibi-las é privar almas infelizes da assistência que lhes podemos dar. As seguintes palavras de um Espírito resumem admiravelmente as consequências da evocação praticada com um objetivo caridoso:
-“Cada Espírito sofredor e queixoso vos contará a causa de sua queda, os arrastamentos a que sucumbiu; ele vos falará de suas esperanças, seus combates, seus terrores; ele vos contará seus remorsos, suas dores, seus desesperos; ele vos mostrará Deus, justamente irritado, punindo o culpado com toda a severidade de sua justiça.
-Escutando-o, ficareis tomados de compaixão por ele e de temor por vós mesmos; seguindo-o em suas queixas, vereis Deus não o perdendo de vista, aguardando o pecador arrependido, estendendo-lhe os braços tão logo ele tente avançar. Vereis os progressos do culpado, para os quais tereis a felicidade e a glória de ter contribuído; vós os acompanhareis com solicitude, como o cirurgião acompanha os progressos do ferimento que ele trata diariamente.” (Bordeaux, 1861.)
+15. Repelir as comunicações de além-túmulo é repudiar o meio mais poderoso de instruir-se, já pela iniciação nos conhecimentos da vida futura, já pelos exemplos que tais comunicações nos fornecem. A experiência nos ensina, além disso, o bem que podemos fazer, desviando do mal os Espíritos imperfeitos, ajudando os que sofrem a desprenderem-se da matéria e a se aperfeiçoarem. Interdizer as comunicações é, portanto, privar as almas sofredoras da assistência que lhes podemos e devemos dispensar.
+As seguintes palavras de um Espírito resumem admiravelmente as consequências da evocação, quando praticada com fim caritativo:
+“Todo Espírito sofredor e desolado vos contará a causa da sua queda, os desvarios que o perderam. Esperanças, combates e terrores; remorsos, desesperos e dores, tudo vos dirá, mostrando Deus justamente irritado a punir o culpado com toda a severidade. Ao ouvi-lo, dois sentimentos vos acometerão: o da compaixão e o do temor! compaixão por ele, temor por vós mesmos. E se o seguirdes nos seus queixumes, vereis então que Deus jamais o perde de vista, esperando o pecador arrependido e estendendo-lhe os braços logo que procure regenerar-se. Do culpado vereis, enfim, os progressos benéficos para os quais tereis a felicidade e a glória de contribuir, com a solicitude e o carinho do cirurgião acompanhando a cicatrização da ferida que pensa diariamente.” (Bordeaux, 1861.)

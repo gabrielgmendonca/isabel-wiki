@@ -2,7 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Céu e o Inferno
 sigla: C&I
-traducao: Maria Leonor Loureiro (IPEAK)
+traducao: Manuel Quintão (FEB)
 parte: 1
 capitulo: VI
 fontes: [C&I]
@@ -13,592 +13,183 @@ status: ativo
 
 # O Céu e o Inferno — 1ª parte — Cap. VI — Doutrina das penas eternas
 
-## Origem da doutrina das penas eternas.
+## Origem da doutrina das penas eternas
 
 ## item 1
 
-1.
-A crença na eternidade das penas perde a cada dia tanto terreno
-que, sem ser profeta, se pode prever seu fim próximo. Ela foi combatida
-por
-argumentos tão poderosos e tão peremptórios que parece quase supérfluo
-ocupar-se dela doravante, e que basta deixá-la extinguir-se. No entanto,
-não se
-pode dissimular que, por mais caduca que esteja, ainda constitui o ponto
-de reunião dos adversários das ideias novas, aquele que eles defendem
-com mais
-obstinação, porque é um dos lados mais vulneráveis e eles preveem as
-consequências de sua queda. Deste ponto de vista, esta questão merece um
-exame sério.
+1. A crença na eternidade das penas perde terreno dia a dia, de modo que, sem ser profeta, pode prever-se-lhe o fim próximo.
+Tais e de tal ordem poderosos e peremptórios têm sido os argumentos a ela opostos, que nos parece quase supérfluo ocuparmo-nos de tal doutrina de ora em diante, deixando que por si mesma se extinga.
+Não se pode contestar, porém, que, apesar de caduca, ainda constitui o baluarte dos adversários das ideias novas, o ponto que defendem com mais obstinação, convictos aliás da vulnerabilidade que ela apresenta, e não menos convictos das consequências dessa queda.
+Por este lado, a questão merece sério exame.
 
 ## item 2
 
-2.
-A doutrina das penas eternas, como a do inferno material, teve sua
-razão de ser, enquanto esse temor podia ser um freio para os homens
-pouco avançados intelectual e moralmente. Assim como teriam ficado
-apenas pouco ou nada impressionados pela ideia de penas morais, não
-teriam ficado mais impressionados pela de penas temporais; nem mesmo
-teriam compreendido a justiça das penas graduais e proporcionais, porque
-não estavam aptos a apreender as nuances muitas vezes delicadas do bem e
-do mal, nem o valor relativo das circunstâncias atenuantes ou
-agravantes.
+2. A doutrina das penas eternas teve sua razão de ser, como a do inferno material, enquanto o temor podia constituir um freio para os homens pouco adiantados intelectual e moralmente.
+Na impossibilidade de apreenderem as nuanças tantas vezes delicadas do bem e do mal, bem como o valor relativo das atenuantes e agravantes, os homens não se impressionariam, então, a não ser pouco ou mesmo nada com a ideia das penas morais.
+Tampouco compreenderiam a temporalidade dessas penas e a justiça decorrente das suas gradações e proporções.
 
 ## item 3
 
-3.
-Quanto mais próximos os homens estão do estado primitivo, mais são
-materiais; o senso moral é o que neles se desenvolve mais tardiamente.
-Por esta mesma razão, só podem fazer uma ideia muito imperfeita de Deus e
-de seus atributos, e uma ideia não menos vaga da vida futura.
-Identificam Deus à sua própria natureza; é para eles um soberano
-absoluto, tanto mais temível quanto invisível, como um monarca déspota
-que, oculto em seu palácio, nunca se mostra aos súditos. Ele é poderoso
-somente por sua força material, pois eles não compreendem o poder moral;
-veem-no apenas armado com o raio, ou no meio dos relâmpagos e das
-tempestades, semeando à sua passagem ruína e desolação, segundo o
-exemplo dos guerreiros invencíveis. Um Deus de brandura e de
-misericórdia não seria um Deus, mas um ser fraco que não poderia
-fazer-se obedecer. A vingança implacável, os castigos terríveis,
-eternos, não tinham nada contrário à ideia que eles faziam de Deus, nada
-que repugnasse à sua razão. Eles mesmos implacáveis em seus
-ressentimentos, cruéis com os inimigos, sem compaixão pelos vencidos,
-Deus, que lhes era superior, devia ser ainda mais terrível.
-Para tais
-homens, precisava-se de crenças religiosas assimiláveis à sua natureza
-ainda rude. Uma religião completamente espiritual, toda de amor e
-caridade, não se podia aliar com a brutalidade dos costumes e das
-paixões. Portanto, não censuremos Moisés por sua legislação draconiana,
-que mal bastava para conter seu povo indócil, nem por ter feito de Deus
-um Deus vingativo. Precisava-se disso naquela época; a doce doutrina de
-Jesus não teria encontrado eco e teria sido impotente.
+3. Quanto mais próximo do estado primitivo, mais material é o homem.
+O senso moral é o que de mais tardio nele se desenvolve, razão pela qual também não pode fazer de Deus, dos seus atributos e da vida futura, senão uma ideia muito imperfeita e vaga.
+Assimilando-o à sua própria natureza, Deus não passa para ele de um soberano absoluto, tanto mais terrível quanto invisível, como um rei despótico que, fechado no seu palácio, jamais se mostrasse aos súditos. Deus só é então poderoso pela força material, porque eles não compreendem o poder espiritual. Só o concebem armado com o raio, ou no meio de relâmpagos e tempestades, semeando de passagem a destruição, a ruína, semelhantemente aos guerreiros invencíveis.
+Um Deus de mansuetude e cordura não seria um Deus, porém um ser fraco e sem meios de se fazer obedecer. A vingança implacável, os castigos terríveis, eternos, nada tinham de incompatíveis com a ideia que se fazia de Deus, não lhes repugnavam à razão. Implacável também ele, homem, nos seus ressentimentos, cruel para os inimigos e inexorável para os vencidos, Deus, que lhe era superior, deveria ser ainda mais terrível.
+Para tais homens eram precisas crenças religiosas assimiladas à sua natureza rústica. Uma religião toda espiritual, toda amor e caridade não podia aliar-se à brutalidade dos costumes e das paixões.
+Não censuremos, pois, a Moisés sua legislação draconiana, apenas bastante para conter o povo indócil, nem o haver feito de Deus um Deus vingativo. A época assim o exigia, essa época em que a doutrina de Jesus não encontraria eco e até se anularia.
 
 ## item 4
 
-4. À medida que o Espírito se desenvolveu, o véu material dissipou-se
-pouco a pouco, e os homens tornaram-se mais aptos a compreender as
-coisas espirituais; mas isso aconteceu apenas gradualmente. Quando Jesus
-veio, pôde anunciar um Deus clemente, falar de seu reino que não é
-deste mundo, e dizer aos homens: “Amai-vos uns aos outros, fazei o bem
-aos que vos odeiam”; ao passo que os antigos diziam: “Olho por olho,
-dente por dente.”
-Ora, quais eram os homens que viviam no tempo de
-Jesus? Eram almas recém criadas e encarnadas? Se assim era, Deus teria
-então criado no tempo de Jesus almas mais avançadas do que no tempo de
-Moisés. Mas, então, o que teria acontecido a estas últimas? Teriam
-permanecido durante a eternidade no embrutecimento? O simples bom senso
-repele essa suposição. Não; eram as mesmas almas que, depois de terem
-vivido sob o império da lei mosaica, tinham, ao longo de várias
-existências, adquirido um desenvolvimento suficiente para compreender
-uma doutrina mais elevada, e que hoje estão suficientemente avançadas
-para receber um ensinamento ainda mais completo.
+4. À medida que o Espírito se desenvolvia, o véu material ia-se-lhe dissipando pouco a pouco, e os homens habilitavam-se a compreender as coisas espirituais. Mas isso não aconteceu senão lenta e gradualmente. Por ocasião de sua vinda, já Jesus pôde proclamar um Deus clemente, falando do seu reino, não deste mundo, e acrescentando: «Amai-vos uns aos outros e fazei bem aos que vos odeiam” (Lucas, 6:27), ao passo que os antigos diziam: *“*olho por olho, dente por dente”.
+Ora, quais eram os homens que viviam no tempo de Jesus?
+Seriam almas novamente criadas e encarnadas? Mas se assim fosse, Deus teria criado para o tempo de Jesus almas mais adiantadas que para o tempo de Moisés? E daí o que teria decorrido para estas últimas? Consumir-se-iam por toda a eternidade no embrutecimento? O mais comezinho bom senso repele essa suposição. Não; essas almas eram as mesmas que viviam sob o império das leis mosaicas e que tinham adquirido, em várias existências, o desenvolvimento suficiente à compreensão de uma doutrina mais elevada, assim como hoje mais adiantadas se encontram para receber um ensino ainda mais completo.
 
 ## item 5
 
-5. No entanto, o Cristo não pôde revelar a seus contemporâneos todos os
-mistérios do futuro; ele mesmo disse: “Teria ainda muitas coisas a
-dizer-vos, mas não as compreenderíeis; é por isso que vos falo por
-parábolas.” Sobre tudo o que se refere à moral, ou seja, os deveres de
-homem para homem, ele foi muito explícito, porque, tocando na corda
-sensível da vida material, ele sabia ser compreendido; sobre os outros
-pontos, ele se limita a semear, sob forma alegórica, os germes do que
-deverá ser desenvolvido mais tarde.
-A doutrina das penas e das
-recompensas futuras pertence a esta última ordem de ideias. A respeito
-das penas, sobretudo, não podia romper bruscamente com as ideias
-estabelecidas. Ele vinha traçar aos homens novos deveres: a caridade e o
-amor ao próximo substituindo o espírito de ódio e de vingança, a
-abnegação substituindo o egoísmo: já era muito; ele não podia
-racionalmente enfraquecer o temor do castigo reservado aos
-prevaricadores, sem enfraquecer ao mesmo tempo a ideia do dever.
-Prometia o reino dos céus aos bons; esse reino era, portanto, proibido
-aos maus; para onde iriam eles? Era preciso uma contrapartida de
-natureza a impressionar inteligências ainda demasiado materiais para se
-identificarem com a vida espiritual; pois não se deve perder de vista
-que Jesus se dirigia ao povo, à parte menos esclarecida da sociedade,
-para a qual se precisava de imagens de algum modo palpáveis, e não
-ideias sutis. É por isso que ele não entra a esse respeito em detalhes
-supérfluos: bastava-lhe opor uma punição à recompensa; não era
-necessário acrescentar mais naquela época.
+5. O Cristo não pôde, no entanto, revelar aos seus contemporâneos todos os mistérios do futuro. Ele próprio o disse: *Muitas outras coisas vos diria se estivésseis em estado de as compreender, e eis por que vos falo em parábolas.* Sobretudo no que diz respeito à moral, isto é, aos deveres do homem, foi o Cristo muito explícito porque, tocando na corda sensível da vida material, sabia fazer-se compreender; quanto a outros pontos, limitou-se a semear sob a forma alegórica os germens que deveriam ser desenvolvidos mais tarde.
+A doutrina das penas e recompensas futuras pertence a esta última ordem de ideias. Sobretudo, em relação às penas, Ele não poderia romper bruscamente com as ideias preconcebidas. Vindo traçar aos homens novos deveres, substituir o ódio e a vingança pelo amor do próximo e pela caridade, o egoísmo pela abnegação, era já muito; além disso, não podia racionalmente enfraquecer o temor do castigo reservado aos prevaricadores, sem enfraquecer ao mesmo tempo a ideia do dever.
+Se o Cristo prometia o reino dos Céus aos bons, esse reino estaria interdito aos maus, e para onde iriam eles? Ademais, seria necessária a inversão da natureza para que inteligências ainda muito rudimentares pudessem ser impressionadas de feição a identificarem-se com a vida espiritual, levando-se em conta a circunstância de Jesus se dirigir ao povo, à parte menos esclarecida da sociedade, que não podia prescindir de imagens de alguma sorte palpáveis, e não de ideias sutis.
+Eis a razão por que Jesus não entrou em minúcias supérfluas a este respeito; nessa época não era preciso mais do que opor uma punição à recompensa.
 
 ## item 6
 
-6. Se Jesus ameaçou os culpados com o fogo eterno, ameaçou-os também de
-serem jogados na Geena; ora, o que era a Geena? Um lugar nos arredores
-de Jerusalém, um vale onde se jogavam as imundícies da cidade. Seria
-preciso então tomar também isso ao pé da letra? Era uma dessas figuras
-enérgicas com o auxílio das quais ele impressionava as massas. Ocorre o
-mesmo com o fogo eterno. Se seu pensamento não fosse esse, estaria em
-contradição consigo mesmo exaltando a clemência e a misericórdia de
-Deus, pois a clemência e a inexorabilidade são contrários que se anulam.
-Seria enganar-se estranhamente sobre o sentido das palavras de Jesus
-ver nelas a sanção do dogma das penas eternas, enquanto todo seu
-ensinamento proclama a brandura do Criador.
-Na oração dominical, ele nos
-ensina a dizer: “Senhor, perdoai as nossas ofensas, como nós perdoamos
-aqueles que nos ofenderam.” Se o culpado não tivesse nenhum perdão a
-esperar, seria inútil pedi-lo. Mas esse perdão é sem condição? É uma
-graça, uma remissão pura e simples da pena incorrida? Não; a medida
-desse perdão está subordinada à maneira pela qual tivermos perdoado; ou
-seja, se não perdoarmos, não seremos perdoados. Deus, fazendo do
-esquecimento das ofensas uma condição absoluta, não podia exigir que o
-homem fraco fizesse o que ele, onipotente, não faria. A oração dominical
-é um protesto diário contra a eterna vingança de Deus.
+6. Se Jesus ameaçou os culpados com o fogo eterno, também os ameaçou de serem lançados na *Geena*. Ora, que vem a ser a *Geena*? Nada mais nada menos que um lugar nos arredores de Jerusalém, um monturo onde se despejavam as imundícies da cidade.
+Dever-se-ia interpretar isso também ao pé da letra? Entretanto era uma dessas figuras enérgicas de que Ele se servia para impressionar as massas. O mesmo se dá com o fogo eterno. E se tal não fora o seu pensar, Jesus estaria em contradição, exaltando a clemência e misericórdia de Deus, pois clemência e inexorabilidade são sentimentos antagônicos, que se anulam. Desconhecer-se-ia, pois, o sentido das palavras de Jesus, atribuindo-lhes a sanção do dogma das penas eternas, quando todo o seu ensino proclamou a mansidão do Criador.
+No *Pai-nosso* Jesus nos ensina a dizer: “Perdoai-nos, Senhor, as nossas faltas, assim como nós perdoamos aos nossos devedores” (Lucas, 11:4; Mateus, 6:12). Pois se o culpado não devesse esperar algum perdão, inútil seria pedi-lo.
+Esse perdão é, porém, incondicional? É uma remissão pura e simples da pena em que se incorre? Não; a medida desse perdão subordina-se ao modo pelo qual se haja perdoado, o que equivale dizer que não seremos perdoados desde que não perdoemos. Deus, fazendo do esquecimento das ofensas uma condição absoluta, não podia exigir do homem fraco o que Ele, onipotente, não fizesse.
+O *Pai-nosso* é um protesto cotidiano contra a eterna vingança de Deus.
 
 ## item 7
 
-7. Para homens que tinham apenas uma noção confusa da espiritualidade da alma, a ideia do fogo material não tinha nada de chocante, tanto menos que ela estava na crença vulgar tirada da crença no inferno dos pagãos, difundida quase universalmente. A eternidade da pena também não tinha nada que repugnasse a pessoas submetidas há séculos à legislação do terrível Jeová. No pensamento de Jesus, o fogo eterno podia então ser apenas uma figura; pouco lhe importava que essa figura fosse tomada ao pé da letra, se devia servir de freio; ele sabia bem que o tempo e o progresso deviam encarregar-se de fazer compreender seu sentido alegórico, sobretudo quando, segundo sua predição, o Espírito de Verdade viria esclarecer os homens sobre todas as coisas.
-O caráter essencial das penas irrevogáveis é a ineficácia do arrependimento; ora, Jesus nunca disse que o arrependimento não encontraria graça diante de Deus. Em todas as ocasiões, ao contrário, ele mostra Deus clemente, misericordioso, pronto a receber o filho pródigo que voltou ao lar paterno. Não o mostra inflexível a não ser para o pecador endurecido; mas, se tem o castigo em uma mão, na outra tem sempre o perdão pronto a se estender sobre o culpado tão logo este volte sinceramente para ele. Esse não é certamente o quadro de um Deus sem compaixão. Também se deve observar que Jesus nunca pronunciou contra ninguém, nem mesmo contra os maiores culpados, uma condenação irremissível.
+7. Para homens que só possuíam da espiritualidade da alma uma ideia confusa, o fogo material nada tinha de improcedente, mesmo porque já participava da crença pagã, quase universalmente propagada. Igualmente a eternidade das penas nada tinha que pudesse repugnar a homens desde muitos séculos submetidos à legislação do terrível Jeová. No pensamento de Jesus o fogo eterno não podia passar, portanto, de simples figura, pouco lhe importando fosse essa figura interpretada à letra, desde que ela servisse de freio às paixões humanas. Sabia Ele ademais que o tempo e o progresso se incumbiriam de explicar o sentido alegórico, mesmo porque, segundo a sua predição, o *Espírito de Verdade* viria esclarecer aos homens todas as coisas. O caráter essencial das penas irrevogáveis é a *ineficácia do arrependimento*, e Jesus nunca disse que o arrependimento não mereceria a graça do Pai.
+Ao contrário, sempre que se lhe deparou ensejo, Ele falou de um Deus clemente, misericordioso, solícito em receber o filho pródigo que voltasse ao lar paterno; inflexível, sim, para o pecador obstinado, porém, pronto sempre a trocar o castigo pelo perdão do culpado sinceramente arrependido. Este não é, por certo, o traço de um Deus sem piedade. Também convém assinalar que Jesus nunca pronunciou contra quem quer que fosse, mesmo contra os maiores culpados, a condenação irremissível.
 
 ## item 8
 
-8. Todas as religiões primitivas, de acordo com o caráter dos povos,
-tiveram deuses guerreiros que combatiam à frente dos exércitos. O Jeová
-dos hebreus fornecia-lhes mil meios de exterminarem os inimigos;
-recompensava-os pela vitória ou punia-os pela derrota. Segundo a ideia
-que se fazia de Deus, acreditava-se reverenciá-lo ou apaziguá-lo com o
-sangue dos animais ou dos homens: daí os sacrifícios sangrentos que
-desempenharam papel tão importante em todas as religiões antigas. Os
-judeus haviam abolido os sacrifícios humanos; os cristãos, apesar dos
-ensinamentos do Cristo, durante muito tempo acreditaram reverenciar o
-Criador entregando por milhares às chamas e às torturas aqueles que
-denominavam hereges; eram, sob outra forma, verdadeiros sacrifícios
-humanos, visto que eles o faziam para a maior glória de Deus, e com
-acompanhamento de cerimônias religiosas. Hoje mesmo, invocam o Deus dos
-exércitos antes do combate e glorificam-no depois da vitória, e isso
-frequentemente pelas causas mais injustas e mais anticristãs.
+8. Todas as religiões primitivas, revestindo o caráter dos povos, tiveram deuses guerreiros que combatiam à frente dos exércitos.
+O Jeová dos hebreus facultava-lhes mil modos de exterminar os inimigos; recompensava-os com a vitória ou punia-nos com a derrota. Tal ideia a respeito de Deus levava a honrá-lo ou apaziguá-lo com sangue de animais ou de homens, e daí os sacrifícios sangrentos que representavam papel tão saliente em todas as religiões da Antiguidade. Os judeus tinham abolido os sacrifícios humanos; os cristãos, apesar dos ensinamentos do Cristo, por muito tempo julgaram honrar o Criador votando, aos milhares, às chamas e às torturas, os que denominavam hereges, o que constituía sob outra forma verdadeiros sacrifícios humanos, pois que os promoviam para *a maior glória de Deus*, e com acompanhamento de cerimônias religiosas. Hoje, ainda invocam o *Deus dos exércitos* antes do combate, glorificam-no após a vitória, e quantas vezes por causas as mais injustas e anticristãs.
 
 ## item 9
 
-9.
-Como o homem é lento para se desfazer de seus preconceitos, de seus
-hábitos, de suas ideias primeiras! Quarenta séculos nos separam de
-Moisés, e nossa geração cristã ainda vê traços dos antigos usos bárbaros
-consagrados, ou pelo menos aprovados pela religião atual! Foi preciso o
-poder da opinião dos não ortodoxos, daqueles que são vistos como
-hereges, para pôr fim às fogueiras, e fazer compreender a verdadeira
-grandeza de Deus. Mas, no lugar das fogueiras, as perseguições materiais
-e morais ainda vigoram plenamente, tão enraizada está no homem a ideia
-de um Deus cruel. Alimentado por sentimentos que lhe são inculcados
-desde a infância, pode o homem se espantar de que o Deus que lhe
-apresentam como glorificado por atos bárbaros condene a torturas
-eternas, e veja sem compaixão os sofrimentos dos condenados?
-Sim, foram
-filósofos, ímpios, segundo alguns, que ficaram escandalizados de ver o
-nome de Deus profanado por atos indignos dele; foram eles que o
-mostraram aos homens em toda a sua grandeza, despojando-o das paixões e
-das fraquezas humanas que uma crença não esclarecida lhe emprestava. A
-religião ganhou em dignidade o que perdeu em prestígio externo; pois
-se há menos homens apegados à forma, há mais homens mais sinceramente
-religiosos de coração e sentimentos.
-Mas, ao lado desses, quantos há
-que, detendo-se na superfície, foram conduzidos à negação de toda
-providência! Por não se ter sabido pôr convenientemente as crenças
-religiosas em harmonia com o progresso da razão humana, fez-se nascer em
-alguns o deísmo, em outros a incredulidade absoluta, em outros o
-panteísmo, ou seja, o homem fez-se ele mesmo deus, na falta de ver um
-deus suficientemente perfeito.
-## Argumentos a favor das penas eternas.
+9. Quão tardo é o homem em desfazer-se dos seus hábitos, prejuízos e primitivas ideias! Quarenta séculos nos separam de Moisés, e a nossa geração cristã ainda vê traços de antigos usos bárbaros, senão consagrados, ao menos aprovados pela Religião atual! Foi preciso a poderosa opinião dos *não-ortodoxos* para acabar com as fogueiras e fazer compreender a verdadeira grandeza de Deus. À falta de fogueiras, porém, prevalecem ainda as perseguições materiais e morais, tão radicada está no homem a ideia da crueldade divina. Nutrido por sentimentos inculcados desde a infância, poderá o homem estranhar que o Deus que lhe apresentam, lisonjeado por atos bárbaros, condene a eternas torturas e veja sem piedade o sofrimento dos culpados? Sim, são filósofos, ímpios como querem alguns, que se hão escandalizado vendo o nome de Deus profanado por atos indignos dele. São eles que o mostram aos homens na plenitude da sua grandeza, despojando-o de paixões e baixezas atribuídas por uma crença menos esclarecida.
+Neste ponto a Religião tem ganho em dignidade o que tem perdido em prestígio exterior, porque se homens há devotados à forma, maior é o número dos sinceramente religiosos pelo sentimento, pelo coração.
+Ao lado destes, porém, quantos não têm sido levados, sem mais reflexão, a negarem toda a Providência! O modo por que a Religião tem estacionado, em antagonismo com os progressos da razão humana, sem saber conciliá-los com as crenças, degenerou em deísmo para uns, em ceticismo absoluto para outros, sem esquecermos o panteísmo, isto é, o homem fazendo-se deus ele próprio, à falta de um mais perfeito.
+## Argumentos a favor das penas eternas
 
 ## item 10
 
-10. Voltemos ao dogma da eternidade das penas. O principal argumento que
-se invoca em seu favor é este:
-“Admite-se, entre os homens, que a
-gravidade da ofensa é proporcional à qualidade do ofendido. A que é
-cometida contra um soberano, sendo considerada como mais grave do que
-aquela que atinge um simples particular, é punida mais severamente. Ora,
-Deus é mais do que um soberano; visto que ele é infinito, a ofensa a
-ele é infinita, e deve ter um castigo infinito, ou seja, eterno.”
-Refutação. — Toda refutação é um raciocínio que deve ter seu ponto de
-partida, uma base sobre a qual ele se apoia: premissas, numa palavra.
-Tiramos essas premissas dos próprios atributos de Deus:
-Deus é único,
-eterno, imutável, imaterial, onipotente, soberanamente justo e bom,
-infinito em todas as suas perfeições.
-É impossível conceber Deus a
-não ser com o infinito das perfeições; sem o quê ele não seria Deus,
-pois se poderia conceber um ser que possuísse o que lhe faltasse. Para
-que ele esteja acima de todos os seres, é preciso que nenhum possa
-sobrepujá-lo nem igualá-lo no que quer que seja. Portanto, é preciso que
-ele seja infinito em tudo.
-Os atributos de Deus, sendo infinitos, não
-são susceptíveis nem de aumento nem de diminuição; sem isso, não seriam
-infinitos e Deus não seria perfeito. Se se retirasse a menor parcela de
-um único de seus atributos, não se teria mais Deus, visto que poderia
-existir um ser mais perfeito.
-O infinito de uma qualidade exclui a
-possibilidade da existência de uma qualidade contrária que a diminuiria
-ou a anularia. Um ser infinitamente bom não pode ter a menor parcela de
-maldade, nem o ser infinitamente mau ter a menor parcela de bondade;
-assim como um objeto não poderia ser de um preto absoluto com a mais
-ligeira nuance de branco, nem de um branco absoluto com a menor mancha
-de preto.
-Estabelecido este ponto de partida, ao argumento acima opõem-se os argumentos seguintes:
+10. Voltemos ao dogma das penas eternas. Eis o principal argumento invocado em seu favor: “É doutrina sancionada entre os homens que a gravidade da ofensa é proporcionada à qualidade do ofendido. O crime de lesa-majestade, por exemplo, o atentado à pessoa de um soberano, sendo considerado mais grave do que o fora em relação a qualquer súdito, é, por isso mesmo, mais severamente punido. E sendo Deus muito mais que um soberano, pois é Infinito, deve ser infinita a ofensa a Ele, como infinito o respectivo castigo, isto é, eterno.”
+Refutação: Toda refutação é um raciocínio que deve ter seu ponto de partida, uma base sobre a qual se apoie, premissas, enfim. Tomemos essas premissas aos próprios atributos de Deus: — *único, eterno, imutável, imaterial, onipotente, soberanamente justo e bom, infinito em todas as perfeições.*
+É impossível conceber Deus de outra maneira, visto como, sem a infinita perfeição, poder-se-ia conceber outro ser que lhe fosse superior. Para que seja único acima de todos os seres, faz-se mister que ninguém possa excedê-lo ou sequer igualá-lo em qualquer coisa. Logo, é necessário que seja de todo infinito.
+E porque são infinitos, os atributos divinos não sofrem aumento nem diminuição, sem o que não seriam infinitos e Deus perfeito tampouco. Se se tirasse a menor parcela de um só dos seus atributos, não haveria mais Deus, por isso que poderia coexistir um ser mais perfeito. O infinito de uma qualidade exclui a possibilidade da existência de outra qualidade contrária que pudesse diminuí-la ou anulá-la. Um ser *infinitamente bom* não pode ter a menor parcela de maldade, nem o ser *infinitamente mau* pode ter a menor parcela de bondade. Assim também um objeto não seria de um negro absoluto com a mais leve nuança de branco, e vice-versa. Estabelecido este ponto de partida, oporemos aos argumentos supra os seguintes:
 
 ## item 11
 
-11. Só um ser infinito pode fazer algo infinito. O homem, sendo limitado em
-suas virtudes, em seus conhecimentos, em seu poder, em suas aptidões,
-em sua existência terrestre, pode produzir apenas coisas limitadas.
-Se o
-homem pudesse ser infinito no mal que faz, sê-lo-ia igualmente no bem, e
-então seria igual a Deus. Mas, se o homem fosse infinito no bem que
-faz, não faria nenhum mal, pois o bem absoluto é a exclusão de todo mal.
-Admitindo que uma ofensa temporária à Divindade possa ser infinita,
-Deus, vingando-se por um castigo infinito, seria infinitamente
-vingativo; se ele é infinitamente vingativo, não pode ser infinitamente
-bom e misericordioso, pois um desses atributos é a negação do outro. Se
-ele não é infinitamente bom, não é perfeito, e se não é perfeito, não é
-Deus.
-Se Deus é inexorável para com o culpado arrependido, não é
-misericordioso; se não é misericordioso, não é infinitamente bom.
-Por
-que Deus faria para o homem uma lei do perdão, se não devesse ele mesmo
-perdoar? Daí resultaria que o homem que perdoa a seus inimigos, e lhes
-faz o bem em troca do mal, seria melhor do que Deus que permanece surdo
-ao arrependimento daquele que o ofendeu, e que lhe recusa, pela
-eternidade, a mais leve atenuação!
-Deus, que está em toda a parte e vê
-tudo, deve ver as torturas dos condenados às penas eternas. Se ele é
-insensível a seus gemidos durante a eternidade, é eternamente sem
-compaixão; se é sem compaixão, não é infinitamente bom.
+11. Só um ser infinito pode fazer algo de infinito. O homem, finito nas virtudes, nos conhecimentos, no poderio, nas aptidões e na existência terrestre, não pode produzir senão coisas limitadas.
+Se o homem pudesse ser infinito no mal que faz, sê-lo-ia igualmente no bem, igualando-se, então, a Deus. Se o homem, porém, fosse infinito no bem não praticaria o mal, pois o bem absoluto é a exclusão de todo o mal.
+Admitindo-se que uma ofensa temporária à Divindade pudesse ser infinita, Deus, vingando-se por um castigo *infinito*, seria logo infinitamente *vingativo*; e sendo Deus infinitamente vingativo não pode ser infinitamente bom e misericordioso, visto como um destes atributos exclui o outro. Se não for infinitamente bom não é perfeito; e não sendo perfeito deixa de ser Deus.
+Se Deus é inexorável para o culpado que se arrepende, não é misericordioso; e se não é misericordioso, deixa de ser infinitamente bom. E por que daria Deus aos homens uma lei de perdão, se Ele próprio não perdoasse? Resultaria daí que o homem que perdoa aos seus inimigos e lhes retribui o mal com o bem, seria melhor que Deus, surdo ao arrependimento dos que o ofendem, negando-lhes por *todo o sempre* o mais ligeiro carinho.
+Achando-se em toda parte e tudo vendo, Deus deve ver também as torturas dos condenados; e se Ele se conserva insensível aos gemidos por toda a eternidade, será eternamente impiedoso; ora, sem piedade, não há bondade infinita.
 
 ## item 12
 
-12.
-A isso, responde-se que o pecador que se arrepende antes de morrer
-sente a misericórdia de Deus, e que então o maior culpado pode cair em
-graça.
-Isto não é posto em dúvida, e concebe-se que Deus perdoe apenas
-ao arrependido, e seja inflexível para com os endurecidos; mas, se ele é
-cheio de misericórdia para com a alma que se arrepende antes de ter
-deixado o corpo, por que deixa de sê-lo para com aquela que se arrepende
-depois da morte? Por que o arrependimento não teria eficácia a não ser
-durante a vida, que é apenas um instante, e não a teria mais durante a
-eternidade, que não tem fim? Se a bondade e a misericórdia de Deus são
-circunscritas a um determinado tempo, não são infinitas, e Deus não é
-infinitamente bom.
+12. A isto se responde que o pecador arrependido, antes da morte, tem a misericórdia de Deus, e que mesmo o maior culpado pode receber essa graça. Quanto a isto não há dúvida, e compreende-se que Deus só perdoe ao arrependido, mantendo-se inflexível para com os obstinados; mas se Ele é todo misericordioso para a alma arrependida antes da morte, por que deixará de o ser para quem se arrepende depois dela? Por que a eficácia do arrependimento só durante a vida, um breve instante, e não na eternidade que não tem fim? Circunscritas *a um dado tempo*, a bondade e Misericórdia divinas teriam limites, e Deus não seria infinitamente bom.
 
 ## item 13
 
-13. Deus é soberanamente justo. A soberana justiça não é a justiça mais
-inexorável, nem aquela que deixa toda falta impune; é aquela que tem em
-conta rigorosamente o bem e o mal, que recompensa um e pune o outro na
-proporção mais equitativa, e nunca se engana.
-Se, por uma falta
-temporária, que sempre é o resultado da natureza imperfeita do homem, e
-com frequência do meio em que ele se encontra, a alma pode ser punida
-eternamente, sem esperança de atenuação nem de perdão, não há nenhuma
-proporção entre a falta e a punição: portanto, não há justiça.
-Se o
-culpado volta para Deus, arrepende-se e pede para reparar o mal que
-fez, é um retorno ao bem, aos bons sentimentos. Se o castigo é
-irrevogável, esse retorno ao bem é sem fruto; visto que não tem em conta
-o bem, não é justiça. Entre os homens, o condenado que se emenda vê sua
-pena comutada, por vezes até perdoada; logo, haveria na justiça humana
-mais equidade do que na justiça divina!
-Se a condenação é irrevogável, o
-arrependimento é inútil; o culpado, não tendo nada a esperar de seu
-retorno ao bem, persiste no mal; de modo que não só Deus o condena a
-sofrer perpetuamente, mas ainda a permanecer no mal pela eternidade.
-Isso não seria justiça nem bondade.
+13. Deus é soberanamente justo. A soberana justiça não é inexorável absolutamente, nem leva a complacência ao ponto de deixar impunes todas as faltas; ao contrário, pondera rigorosamente o bem e o mal, recompensando um e punindo outro equitativa e proporcionalmente, sem se enganar jamais na aplicação.
+Se por uma falta passageira, resultante sempre da natureza imperfeita do homem e muitas vezes do meio em que vive, a alma pode ser castigada eternamente, sem esperança de clemência ou de perdão, não há proporção entre a falta e o castigo — não há justiça. Reconciliando-se com Deus, arrependendo-se, e pedindo para reparar o mal praticado, o culpado deve subsistir para o bem, para os bons sentimentos. Se, porém, o castigo é irrevogável, esta subsistência para o bem não frutifica, e um bem não considerado significa injustiça. Entre os homens, o condenado que se corrige tem por comutada e às vezes mesmo perdoada a sua pena; e, assim, haveria mais equidade na justiça humana que na divina.
+Se a pena é irrevogável, inútil será o arrependimento, e o culpado, nada tendo a esperar de sua correção, persiste no mal, de modo que Deus não só o condena a sofrer perpetuamente, mas ainda a permanecer no mal por toda a eternidade. Nisso não há nem bondade nem justiça.
 
 ## item 14
 
-14.
-Sendo infinito em todas as coisas, Deus deve conhecer tudo, o passado
-e o futuro; ele deve saber, no momento da criação de uma alma, se ela
-falhará tão gravemente para ser condenada eternamente. Se não o sabe,
-seu saber não é infinito, e então não é Deus. Se o sabe, cria
-voluntariamente um ser destinado, desde a formação, a torturas sem fim, e
-então ele não é bom.
-Se Deus, tocado pelo arrependimento de um
-condenado, pode estender sobre ele sua misericórdia e retirá-lo do
-inferno, não há mais penas eternas, e o julgamento pronunciado pelos
-homens é revogado.
+14. Sendo em tudo infinito, Deus deve abranger o passado e o futuro; deve saber, ao criar uma alma, se ela virá a falir, assaz gravemente, para ser eternamente condenada. Se o não souber, a sua sabedoria deixará de ser infinita, e Ele deixará de ser Deus. Sabendo-o, cria voluntariamente uma alma desde logo votada ao eterno suplício, e, nesse caso, deixa de ser bom.
+Uma vez que Deus pode conferir a graça ao pecador arrependido, *tirando-o do inferno*, deixam de existir penas eternas, e o juízo dos homens está revogado.
 
 ## item 15
 
-15.
-A doutrina das penas eternas absolutas conduz portanto forçosamente à
-negação ou à diminuição de alguns atributos de Deus; ela é, por
-conseguinte, inconciliável com a perfeição infinita; de onde se chega a
-esta conclusão: Se Deus é perfeito, a condenação eterna não existe; se
-ela existe, Deus não é perfeito.
+15. Conseguintemente, a doutrina das penas eternas absolutas conduz à negação, ou, pelo menos, ao enfraquecimento de alguns atributos de Deus, sendo incompatível com a perfeição absoluta, donde resulta este dilema: Ou Deus é perfeito e não há penas eternas, ou há penas eternas e Deus não é perfeito.
 
 ## item 16
 
-16. Invoca-se ainda a favor do dogma da eternidade das penas o argumento seguinte:
-“A
-recompensa concedida aos bons, sendo eterna, deve ter como
-contrapartida uma punição eterna. É justo proporcionar a punição à
-recompensa.”
-Refutação. — Deus cria a alma visando a torná-la feliz ou
-desgraçada! Evidentemente, a felicidade da criatura deve ser a
-finalidade de sua criação, de outro modo Deus não seria bom. Ela atinge a
-felicidade por seu próprio mérito; adquirido o mérito, ela não pode
-perder o seu fruto, de outro modo degeneraria; a eternidade da
-felicidade é então a consequência de sua imortalidade.
-Mas, antes de
-chegar à perfeição, ela tem lutas a sustentar, combates a travar com as
-paixões más. Não a tendo Deus criado perfeita, mas susceptível de se
-tornar perfeita, a fim de que ela tenha o mérito de suas obras, ela pode
-falhar. Suas quedas são as consequências de sua fraqueza natural. Se,
-por uma queda, ela devesse ser punida eternamente, poder-se-ia perguntar
-por que Deus não a criou mais forte. A punição que ela sofre é um aviso
-de que agiu mal, e que deve ter por resultado conduzi-la de volta ao
-bom caminho. Se a pena fosse irremissível, seu desejo de fazer melhor
-seria supérfluo; desde logo a finalidade providencial da criação não
-poderia ser alcançada, pois haveria seres predestinados à felicidade e
-outros à desgraça. Se uma alma culpada se arrepende, pode tornar-se boa;
-podendo tornar-se boa, ela pode aspirar à felicidade; Deus seria justo
-recusando-lhe os meios para isso?
-Sendo o bem a meta final da criação, a
-felicidade, que é seu prêmio, deve ser eterna; o castigo, que é um meio
-de lá chegar, deve ser temporário. A mais vulgar noção de justiça,
-mesmo entre os homens, diz que não se pode castigar perpetuamente aquele
-que tem o desejo e a vontade de fazer o bem.
+16. Também se invoca a favor do dogma da eternidade das penas o seguinte argumento:
+“A recompensa conferida aos bons, sendo eterna, deve ter por corolário a eterna punição. Justo é proporcionar a punição à recompensa.”
+Refutação: Deus criou as almas para fazê-las felizes ou desgraçadas?
+Evidentemente a felicidade da criatura deve ser o fito do Criador, ou Ele não seria bom. Ela atinge a felicidade pelo próprio mérito, que, adquirido, não mais o perde. O contrário seria a sua degeneração. A felicidade eterna é, pois, a consequência da sua imortalidade.
+Antes, porém, de chegar à perfeição, tem lutas a sustentar, combates a travar com as más paixões. Não tendo sido criada perfeita, mas *suscetível de o ser*, a fim de que tenha o mérito de suas obras, a alma pode cair em faltas, que são consequentes à sua natural fraqueza. E se por esta fraqueza fora eternamente punida, era caso de perguntar por que não a criou Deus mais forte?
+A punição é antes uma advertência do mal já praticado, devendo ter por fim reconduzi-la ao bom caminho. Se a pena fosse irremissível, o desejo de melhorar seria supérfluo; nem o fim da criação seria alcançado, porquanto haveria seres predestinados à felicidade ou à desgraça. Se uma alma se arrepende, pode regenerar-se, e podendo regenerar-se pode aspirar à felicidade.
+E Deus seria justo se lhe recusasse os respectivos meios?
+Sendo o bem o fim supremo da Criação, a felicidade, que é o seu prêmio, deve ser eterna; e o castigo, como meio de alcançá-la, temporário. A noção mais comezinha da justiça humana prescreve que se não pode castigar perpetuamente quem se mostra desejoso de praticar o bem.
 
 ## item 17
 
-17.
-O último argumento a favor da eternidade das penas é este: “O temor
-de um castigo eterno é um freio; se for retirado, o homem, sem temer
-mais nada, entregar-se-á a todos os excessos.”
-Refutação. — Esse
-raciocínio seria correto, se o fato das penas não serem eternas
-acarretasse a supressão de toda sanção penal. O estado bem aventurado ou
-desgraçado na vida futura é uma consequência rigorosa da justiça de
-Deus, pois uma identidade de situação entre o homem bom e o perverso
-seria a negação dessa justiça. Mas, embora não sendo eterno, o castigo
-não é menos penoso; quanto mais nele se crê mais ele é temido, e quanto
-mais racional ele é mais se crê nele. Uma penalidade na qual não se crê
-não é mais um freio, e a eternidade das penas é uma delas.
-A crença nas
-penas eternas, como dissemos, teve sua utilidade e sua razão de ser numa
-certa época; hoje em dia, não só ela não toca mais, como faz
-incrédulos. Antes de colocá-la como uma necessidade, seria preciso
-demonstrar sua realidade. Seria preciso, acima de tudo, que se visse sua
-eficácia naqueles que a preconizam e se esforçam para demonstrá-la.
-Infelizmente, entre esses, demasiados provam por seus atos que não a
-temem de modo algum. Se ela é impotente para reprimir o mal naqueles que
-dizem crer nela, que domínio pode ter sobre aqueles que não acreditam
-nela?
-## Impossibilidade material das penas eternas.
+17. Um último argumento a favor das penas eternas é este:
+“O temor das penas eternas é um freio; anulado este, o homem, por nada temer, entregar-se-ia a todos os excessos.”
+Refutação: Esse raciocínio procederia se a temporalidade das penas importasse, de fato, na supressão de toda sanção penal.
+A felicidade ou infelicidade futura é consequência rigorosa da Justiça de Deus, pois a identidade de condições para o bom e para o mau seria a negação dessa justiça.
+E não sendo eterno, nem por isso o castigo deixa de ser temeroso, e tanto maior será o temor quanto maior a convicção.
+Esta, por sua vez, tanto mais profunda será, quanto mais racional a procedência do castigo. Uma penalidade, em que se não crê, não pode ser um freio, e a eternidade das penas está nesse caso.
+A crença nessa penalidade, já o afirmamos, teve a sua utilidade, a sua razão de ser em dada época; hoje, não somente deixa de impressionar os ânimos, mas até produz descrentes.
+Antes de a preconizar como necessidade, fora mister demonstrar a sua realidade. Seria preciso, além disso, inferir a sua eficácia relativamente aos que a preconizam e se esforçam por demonstrá-la.
+E, desgraçadamente, entre esses, muitos provam pelos atos que nada temem das penas eternas.
+Assim, impotente para reprimir os próprios profitentes, que império poderá exercer sobre os descrentes e refratários?
+## Impossibilidade material das penas eternas
 
 ## item 18
 
-18. Até aqui, o dogma da eternidade das penas foi combatido unicamente
-pelo raciocínio; vamos mostrá-lo em contradição com os fatos positivos
-que temos sob os olhos, e provar sua impossibilidade.
-Segundo este
-dogma, o destino da alma é fixado irremediavelmente depois da morte.
-Portanto, é um ponto de parada definitivo oposto ao progresso. Ora, a
-alma progride, sim ou não? Toda a questão reside nisso. Se ela progride,
-a eternidade das penas é impossível.
-Será que se pode duvidar desse
-progresso, quando se vê a imensa variedade de aptidões morais e
-intelectuais que existem na terra, desde o selvagem até o homem
-civilizado? Quando se vê a diferença que um mesmo povo apresenta de um
-século para outro? Se se admitir que não são mais as mesmas almas, é
-preciso admitir então que Deus cria almas em todos os graus de avanço,
-segundo os tempos e os lugares; que ele favorece umas, ao passo que
-destina as outras a uma inferioridade perpétua: o que é incompatível com
-a justiça, que deve ser a mesma para todas as criaturas.
+18. Até aqui, só temos combatido o dogma das penas eternas com o raciocínio. Demonstremo-lo agora em contradição com os fatos positivos que observamos, provando-lhe a impossibilidade.
+Por este dogma a sorte das almas, irrevogavelmente fixada depois da morte, é, como tal, um travão definitivo aplicado ao progresso.
+Ora, a alma progride ou não? Eis a questão: Se progride, a eternidade das penas é impossível.
+E poder-se-á duvidar desse progresso, vendo a variedade enorme de aptidões morais e intelectuais existentes sobre a Terra, desde o selvagem ao homem civilizado, aferindo a diferença apresentada por um povo de um a outro século? Se se admite não ser das mesmas almas, é força admitir que Deus criou almas em todos os graus de adiantamento, segundo os tempos e lugares, favorecendo umas e destinando outras à perpétua inferioridade — o que seria incompatível com a justiça, que, aliás, deve ser igual para todas as criaturas.
 
 ## item 19
 
-19. É incontestável que a alma, atrasada intelectual e moralmente, como a
-dos povos bárbaros, não pode ter os mesmos elementos de bem aventurança,
-as mesmas aptidões para gozar dos esplendores do infinito, do que
-aquela cujas faculdades são todas amplamente desenvolvidas. Portanto, se
-as almas não progridem, não podem, nas condições mais favoráveis, gozar
-perpetuamente senão de uma bem-aventurança por assim dizer negativa.
-Logo, chega-se forçosamente, para estar de acordo com a rigorosa
-justiça, a esta consequência de que as almas mais avançadas são as
-mesmas que as que estavam atrasadas e que progrediram. Mas aqui tocamos
-na grande questão da pluralidade das existências, como único meio
-racional de resolver a dificuldade. Porém, faremos abstração dela, e
-consideraremos a alma numa única existência.
+19. É incontestável que a alma atrasada moral e intelectualmente, como a dos povos bárbaros, não pode ter os mesmos elementos de felicidade, as mesmas aptidões para gozar dos esplendores do Infinito, como a alma cujas faculdades estão largamente desenvolvidas. Se, portanto, estas almas não progredirem, não podem em condições mais favoráveis gozar na eternidade senão de uma felicidade, por assim dizer, negativa.
+Para estar de acordo com a rigorosa justiça, chegaremos, pois, à conclusão de que as almas mais adiantadas são as atrasadas de outro tempo, com progressos posteriormente realizados. Aqui, então, atingimos a questão magna da *pluralidade das existências* como meio único e racional de resolver a dificuldade. Façamos abstração, porém, dessa questão e consideremos a alma sob o ponto de vista de uma única existência.
 
 ## item 20
 
-20. Eis então, como se veem tantos outros, um jovem de vinte anos,
-ignorante, de instintos viciosos, negando Deus e sua alma, entregando-se
-à dissipação moral e cometendo toda sorte de más ações. No entanto, ele
-está num meio favorável; trabalha, instruí-se, pouco a pouco corrige-se
-e finalmente torna-se piedoso. Não é um exemplo palpável do progresso
-da alma durante a vida, e não se veem todos os dias casos semelhantes?
-Este homem morre santamente numa idade avançada, e naturalmente sua
-salvação está assegurada. Mas qual teria sido seu destino, se um
-acidente o tivesse feito morrer quarenta ou cinquenta anos mais cedo?
-Preenchia todas as condições para ser condenado; ora, uma vez condenado,
-todo progresso parava. Eis então um homem salvo porque viveu muito
-tempo, e que, segundo a doutrina das penas eternas, estaria perdido para
-sempre se tivesse vivido menos, o que podia resultar de um acidente
-fortuito. Uma vez que sua alma pôde progredir num tempo dado, por que
-não teria ela progredido no mesmo tempo após a morte, se uma causa
-independente de sua vontade o tivesse impedido de fazê-lo durante a
-vida? Por que Deus lhe teria recusado os meios para tanto? O
-arrependimento, ainda que tardio, não teria deixado de vir a seu tempo;
-mas se, desde o instante da morte, uma condenação irremissível o tivesse
-atingido, seu arrependimento teria sido infrutífero por toda a
-eternidade, e sua aptidão para progredir destruída para sempre.
+20. Figuremos um rapaz de 20 anos, desses que comumente se encontram, ignorante, viciado por índole, cético, negando-se a sua alma e a Deus, entregue à desordem e cometendo toda sorte de malvadeza. Esse rapaz encontra-se, depois, num meio favorável, melhor; trabalha, instrui-se, corrige-se gradualmente e acaba por tornar-se crente e piedoso. Eis aí um exemplo palpável do progresso da alma durante a vida, exemplo que se reproduz todos os dias. Esse homem morre em avançada idade, como um santo, e naturalmente certa se lhe torna a salvação; mas qual seria a sua sorte se um acidente lhe pusesse termo à existência, trinta ou quarenta anos mais cedo? Ele estava nas condições exigidas para ser condenado, e, se o fosse, todo o progresso se lhe tornaria impossível.
+E assim, segundo a doutrina das penas eternas, teremos um homem salvo somente pela circunstância de viver mais tempo, circunstância, aliás, fragilíssima, uma vez que um acidente qualquer poderia tê-la anulado fortuitamente. Desde que sua alma pôde progredir em um tempo dado, por que razão não mais poderia progredir depois da morte, se uma causa alheia à sua vontade a tivesse impedido de fazê-lo durante a vida? Por que lhe recusaria Deus os meios de regenerar-se na outra vida, concedendo-lhos nesta? Neste caso, o arrependimento veio, posto que tardio, mas se desde o momento da morte se impusesse irrevogável condenação, esse arrependimento seria infrutífero por todo o sempre, como destruídas seriam as aptidões dessa alma para o progresso, para o bem.
 
 ## item 21
 
-21.
-O dogma da eternidade absoluta das penas é, portanto, inconciliável
-com o progresso da alma, visto que lhe oporia um obstáculo invencível.
-Esses dois princípios se anulam forçosamente um ao outro; se um existe, o
-outro não pode existir. Qual dos dois existe? A lei do progresso é
-patente: não é uma teoria, é um fato constatado pela experiência; é uma
-lei natural, lei divina, imprescritível; logo, visto que ela existe, e
-que não se pode conciliar com a outra, é que a outra não existe. Se o
-dogma da eternidade das penas fosse uma verdade, Santo Agostinho, São
-Paulo e muitos outros jamais teriam visto o céu se tivessem morrido
-antes do progresso que os levou à conversão.
-A esta última asserção,
-responde-se que a conversão desses santos personagens não é um resultado
-do progresso da alma, mas da graça que lhes foi concedida e pela qual
-foram tocados.
-Mas aqui trata-se de um jogo de palavras. Se fizeram o
-mal, e mais tarde o bem, é porque se tornaram melhores; logo,
-progrediram. Deus lhes teria então, por um favor especial, concedido a
-graça de se corrigirem? Por que a eles e não a outros? É sempre a
-doutrina dos privilégios, incompatível com a justiça de Deus e seu igual
-amor por todas as suas criaturas.
-Segundo a doutrina espírita, de
-acordo com as próprias palavras do Evangelho, com a lógica e a mais
-rigorosa justiça, o homem é filho de suas obras, durante esta vida e
-após a morte; ele não deve nada ao favor: Deus recompensa-o pelos seus
-esforços, e pune-o pela negligência enquanto for negligente.
-## A doutrina das penas eternas está ultrapassada.
+21. O dogma da eternidade absoluta das penas é, portanto, incompatível com o progresso das almas, ao qual opõe uma barreira insuperável. Esses dois princípios destroem-se, e a condição indeclinável da existência de um é o aniquilamento do outro. Qual dos dois existe de fato? A lei do progresso é evidente: não é uma teoria, é um fato corroborado pela experiência: é uma Lei da natureza, divina, imprescritível. E, pois, que esta lei existe inconciliável com a outra, é porque a outra não existe. Se o dogma das penas eternas existisse verdadeiramente, Santo Agostinho, Paulo e tantos outros jamais teriam visto o Céu, caso morressem antes de realizar o progresso que lhes trouxe a conversão.
+A esta última asserção respondem que a conversão dessas santas personagens não é um resultado do progresso da alma, porém, da graça que lhes foi concedida e de que foram tocadas.
+Porém, isto é simples jogo de palavras. Se esses santos praticaram o mal e depois o bem, é que melhoraram; logo, progrediram. E por que lhes teria Deus concedido como especial favor a graça de se corrigirem? Sim, por que a eles, e não a outros? Sempre, sempre a doutrina dos privilégios, incompatível com a Justiça de Deus e com seu igual amor por todas as criaturas.
+Segundo a Doutrina Espírita, de acordo mesmo com as palavras do Evangelho, com a lógica e com a mais rigorosa justiça, o homem só merece por suas obras, durante esta vida e depois da morte, nada devendo ao favoritismo: Deus o recompensa pelos esforços e pune pela negligência, isto por tanto tempo quanto nela persistir.
+## A doutrina das penas eternas fez sua época
 
 ## item 22
 
-22.
-A crença na eternidade das penas materiais permaneceu como uma crença
-salutar até que os homens estivessem aptos a compreender o poder moral.
-Tal como as crianças que se contêm durante um tempo pela ameaça de
-certos seres quiméricos com a ajuda dos quais as assustam; mas chega um
-momento em que a razão da criança lhe mostra a verdade dos contos com
-que a embalavam, e em que seria absurdo pretender governá-la pelos
-mesmos meios. Se aqueles que a dirigem persistissem em afirmar-lhe que
-essas fábulas são verdades que é preciso tomar ao pé da letra, perderiam
-sua confiança.
-O mesmo ocorre hoje com a humanidade; ela saiu da
-infância e não se deixa mais levar pela mão. O homem não é mais aquele
-instrumento passivo que se dobrava à força material, nem aquele ser
-crédulo que aceitava tudo de olhos fechados.
+22. A crença na eternidade das penas prevaleceu salutarmente enquanto os homens não tiveram ao seu alcance a compreensão do poder moral. É o que sucede com as crianças durante certo tempo contidas pela ameaça de seres quiméricos com os quais são intimidadas; chegadas ao período do raciocínio, repelem por si mesmas essas quimeras da infância, tornando-se absurdo o querer governá-las por tais meios. Se os que as dirigem pretendessem incutir-lhes ainda a veracidade de tais fábulas, certo decairiam da sua confiança. É isso que se dá hoje com a humanidade, saindo da infância e abandonando, por assim dizer, os cueiros. O homem não é mais passivo instrumento vergado à força material, nem o ente crédulo de outrora que tudo aceitava de olhos fechados.
 
 ## item 23
 
-23.
-A crença é um ato do entendimento, é por isso que não pode ser
-imposta. Se, durante certo período da humanidade, o dogma da eternidade
-das penas pôde ser inofensivo, até mesmo saudável, chega um momento em
-que se torna perigoso. Com efeito, desde o instante em que o impondes
-como verdade absoluta, quando a razão o repele, resulta daí
-necessariamente uma destas duas coisas: ou o homem que quer crer cria
-uma crença mais racional, e então se separa de vós; ou então não crê em
-mais nada. É evidente que, para quem quer que seja que estudou a questão
-com sangue frio, em nossos dias, o dogma da eternidade das penas fez
-mais materialistas e ateus do que todos os filósofos.
-As ideias seguem
-um curso incessantemente progressivo; só se pode governar os homens
-seguindo esse curso; querer detê-lo ou fazê-lo recuar, ou simplesmente
-ficar para trás, enquanto ele avança, é perder-se. Seguir ou não seguir
-esse movimento é uma questão de vida ou morte, tanto para as religiões
-quanto para os governos. É um bem? É um mal? Seguramente, é um mal aos
-olhos daqueles que, vivendo no passado, veem esse passado lhes escapar;
-para aqueles que veem o futuro, é a lei do progresso que é uma lei de
-Deus, e, contra as leis de Deus, toda resistência é inútil; lutar contra
-sua vontade é querer destruir-se.
-Por que então querer, a toda força,
-manter uma crença que cai em desuso, e que, em última análise, faz
-mais mal do que bem à religião? Infelizmente, é triste dizer, mas uma
-questão material domina aqui a questão religiosa. Esta crença foi
-amplamente explorada, com auxílio do pensamento de que com dinheiro se
-podia fazer abrir as portas do céu, e se preservar do inferno. As
-quantias que ela rendeu, e que ainda rende, são incalculáveis; é o imposto
-cobrado sobre o medo da eternidade. Sendo esse imposto facultativo, o
-produto é proporcional à crença; se a crença não existe mais, o produto
-torna-se nulo. A criança dá de bom grado seu bolo a quem lhe prometer
-expulsar o lobisomem; mas quando a criança não acredita mais no
-lobisomem, fica com o bolo.
+23. A crença é um ato de entendimento que, por isso mesmo, não pode ser imposta. Se, durante certo período da humanidade, o dogma da eternidade das penas se manteve inofensivo e benéfico mesmo, chegou o momento de tornar-se perigoso. Imposto como verdade absoluta, quando a razão o repele, ou o homem quer acreditar e procura uma crença mais racional, afastando-se dos que o professam, ou, então, descrê absolutamente de tudo. Quem quer que estude o assunto, calmamente, verá que, em nossos dias, o dogma da eternidade das penas tem feito mais ateus e materialistas do que todos os filósofos.
+As ideias seguem um curso incessantemente progressivo, e absurdo é querer governar os homens desviando-os desse curso; pretender contê-los, retroceder ou simplesmente parar enquanto o curso avança, é condenar e perder os homens. Seguir ou deixar de seguir essa evolução é uma questão de vida ou de morte para as religiões como para os governos.
+Este fatalismo é um bem ou um mal? Para os que vivem do passado, vendo-o aniquilar-se, será um mal, mas para os que vivem pelo futuro é uma lei do progresso, de Deus em suma.
+E contra uma Lei de Deus é inútil toda revolta, impossível a luta. Para que, pois, sustentar a todo o transe uma crença que se dissolve em desuso, fazendo mais danos que benefícios à Religião? Ah! contrista dizê-lo, mas uma questão material domina aqui a questão religiosa.
+Esta crença tem sido grandemente explorada pela ideia de que com dinheiro se abrem as portas do Céu, livrando das do inferno. As quantias por estes meios arrecadadas, outrora e ainda hoje, são incalculáveis, e verdadeiramente fabuloso o imposto prévio pago ao temor da eternidade. E sendo facultativo tal imposto, a renda é sempre proporcional à crença; extinta esta, improdutivo será aquele.
+De bom grado cede a criança o bolo a quem lhe promete afugentar o lobisomem, mas se a criança já não acreditar em lobisomens, guardará o bolo.
 
 ## item 24
 
-24.
-Dando a nova revelação ideias mais sãs da vida futura, e provando que
-se pode obter a salvação por suas próprias obras, ela deve encontrar
-uma oposição tanto mais viva quanto seca uma fonte mais importante de
-produtos. Assim é a cada vez que uma descoberta ou uma invenção vêm
-mudar os hábitos. Aqueles que vivem dos antigos procedimentos custosos
-defendem-nos e criticam os novos, mais econômicos. Acredita-se, por
-exemplo, que a imprensa, apesar dos serviços que devia prestar à
-humanidade, deve ter sido aclamada pela numerosa classe dos copistas?
-Claro que não; eles devem tê-la amaldiçoado. Foi assim com as máquinas,
-as estradas de ferro e cem outras coisas.
-Aos olhos dos incrédulos, o
-dogma da eternidade das penas é uma questão fútil da qual se riem; aos
-olhos do filósofo, tem uma gravidade social pelos abusos a que dá
-ensejo; o homem verdadeiramente religioso vê a dignidade da religião
-interessada na destruição desses abusos e de sua causa.
-## Ezequiel contra a eternidade das penas e o pecado original.
+24. A Nova Revelação, dando noções mais sensatas da vida futura e provando que podemos, cada um de nós, promover a felicidade pelas próprias obras, deve encontrar tremenda oposição, tanto mais viva por estancar uma das mais rendosas fontes de receita. E assim tem sido, sempre que uma nova descoberta ou invento abala costumes inveterados e preestabelecidos.
+Quem vive de antigos e custosos costumes sempre os defendem, alegando a superioridade e excelência deles, e assim desabonam as novidades, por melhores que sejam.
+Acreditar-se-ia, por exemplo, que a imprensa, apesar dos benefícios prestados à sociedade, tenha sido aclamada pela classe dos copistas?
+Não, certamente eles deveriam profligá-la. O mesmo se tem dado em relação a maquinismos, caminho de ferro e centenárias de outras descobertas e aplicações.
+Aos olhos dos incrédulos o dogma da eternidade das penas afigura-se futilidade da qual se riem; para o filósofo esse dogma tem uma gravidade social pelos abusos que acoroçoa, ao passo que o homem verdadeiramente religioso tem a dignidade da Religião interessada na destruição dos abusos que tal dogma origina, e da sua causa, enfim.
+## Ezequiel contra a eternidade das penas e o pecado original
 
 ## item 25
 
-25.
-Àqueles que pretendem encontrar na Bíblia a justificação da
-eternidade das penas, podem-se opor textos contrários que não deixam
-nenhuma ambiguidade. As palavras seguintes de Ezequiel são a negação
-mais explícita não só das penas irremissíveis, mas da responsabilidade
-que a falta do pai do gênero humano teria feito pesar sobre sua raça:
-1.
-O Senhor me falou de novo e disse-me:
-— De onde vem que vos servis
-entre vós desta parábola, e que a tornastes provérbio em Israel: Os
-pais, dizeis, comeram uvas verdes, e os dentes dos filhos sentem a
-acidez? — Juro por mim mesmo, disse o Senhor Deus, que essa parábola
-não passará mais entre vós a provérbio em Israel; — Pois todas as
-almas são minhas; a alma do filho é minha como a alma do pai; a alma que
-pecou morrerá ela mesma. — Se um homem é justo, se ele age segundo a
-equidade e a justiça; — Se não entristece nem oprime ninguém; se
-devolve a seu devedor a caução que ele lhe dera; se não toma nada do bem
-de outrem pela violência; se dá do seu pão àquele que tem fome; se
-cobre de vestes aqueles que estavam nus; — Se não empresta a juros e
-não recebe mais do que deu; se desvia sua mão da iniquidade, e se
-profere um julgamento equitativo entre dois homens que pleiteiam juntos; — Se ele anda pelo caminho de meus preceitos, e respeita minhas
-determinações para agir segundo a verdade: esse é justo, e viverá muito
-certamente, disse o Senhor Deus. — Se esse homem tiver um filho que
-seja um ladrão e que derrame sangue, ou que cometa alguma dessas faltas;
-— Esse filho morrerá muito certamente, visto que fez todas essas
-ações detestáveis, e seu sangue estará em sua cabeça. —
-Se esse homem
-tiver um filho que, vendo todos os crimes que o pai cometera, seja presa
-de temor, e se abstenha de imitá-lo;
-— Esse não morrerá por causa
-da iniquidade do pai, mas viverá muito certamente. — O pai, que
-oprimira os outros com calúnias, e que cometera ações criminosas no meio
-de seu povo, morreu por causa de sua própria iniquidade. — Se
-disserdes: Por que o filho não carregou a iniquidade do pai? É porque o
-filho agiu segundo a equidade e a justiça; que ele manteve todos os meus
-preceitos, e praticou-os; é por isso que ele viverá muito certamente. — A alma que pecou morrerá ela mesma: O filho não carregará a
-iniquidade do pai, e o pai não carregará a iniquidade do filho; a
-justiça do justo estará sobre ele, e a impiedade do ímpio estará sobre
-ele. —
-Se o ímpio fizer penitência de todos os pecados que cometera;
-se mantiver todos os meus preceitos, e se agir segundo a equidade e a
-justiça, ele viverá certamente e não morrerá.
-— Não me lembrarei
-mais de todas as iniquidades que ele cometera; ele viverá nas obras de
-justiça que tiver feito. — Quero eu a morte do ímpio? disse o Senhor
-Deus; e não quero antes que ele se converta, e que se retire de seu mau
-caminho, e que viva? (Ezequiel, cap. XXVIII.)
-Dizei-lhes estas palavras:
-Juro por mim mesmo, disse o Senhor Deus, que não quero a morte do
-ímpio, mas quero que o ímpio se converta, que deixe seu mau caminho e
-que viva. (Ezequiel, cap. XXXIII, v. 11.)
+25. A quem pretenda encontrar na *Bíblia* a justificação da eternidade das penas, pode-se opor os textos contrários que a tal respeito não comportam ambiguidades. As seguintes palavras de Ezequiel são a mais explícita negação, não somente das penas irremissíveis, mas da responsabilidade que o pecado do pai do gênero humano acarretasse à sua raça:
+1. O Senhor novamente me falou e disse: — 2. Donde vem o uso desta parábola entre vós e consagrada proverbialmente em Israel: Os pais, dizeis, comeram uvas verdes, e os dentes dos filhos ficaram estragados? — 3. Por mim juro, disse o Senhor Deus, que essa parábola não passará mais entre vós, como provérbio em Israel: — 4. Pois todas as almas me pertencem; a do filho está comigo como a do pai; a alma que tiver pecado morrerá ela própria.
+5. Se um homem for justo, se proceder segundo a equidade e a justiça; — 7. Se não magoar nem oprimir ninguém; se entregar ao seu devedor o penhor que este lhe houver dado; se não tomar nada do bem de outrem por violência; se dá o seu pão a quem tem fome; se veste os que estão nus; — 8. Se não se presta à usura e não percebe mais do que tem dado; se desvia sua mão da iniquidade e promove um juízo conciliatório entre dois que contendem; — 9. Se caminha segundo a pauta dos meus preceitos e observa as minhas ordens para obrar conforme a verdade, esse homem é justo e viverá mui certamente, disse o Senhor Deus.
+10. Se esse homem tem um filho que dê em ladrão, e derrame sangue, ou que cometa algumas destas faltas; — 13. Esse filho morrerá mui certamente, pois tem praticado todas essas ações detestáveis, e seu sangue permanecerá sobre a terra.
+14. Se esse homem tem um filho que, vendo todos os crimes por seu pai cometidos, se aterrorize e evite imitá-lo; — 17. Este não morrerá por causa da iniquidade de seu pai, mas viverá mui certamente. — 18. Seu pai, que tinha oprimido os outros por calúnias e que tinha praticado ações criminosas no meio do seu povo, morreu por causa da sua própria iniquidade.
+19. Se dizes: Por que o filho não tem suportado a iniquidade de seu pai? É porque o filho tem obrado segundo a equidade e a justiça; tem guardado todos os meus preceitos; e porque os tem praticado viverá mui certamente.
+20. A alma que tem pecado morrerá ela mesma: *o filho não sofrerá pela iniquidade do pai e o pai não sofrerá pela iniquidade do filho*; a justiça do justo verterá sobre ele mesmo, a impiedade do ímpio verterá sobre ele.
+21. Se o ímpio fez penitência de todos os pecados que tem cometido, se observou todos os meus preceitos, se obra segundo a equidade e a justiça, ele viverá certamente e não morrerá. — 22. *Eu não me lembrarei mais de todas as iniquidades que ele tenha cometido; viverá nas obras de justiça que houver praticado*.
+23. É que Eu quero a morte do ímpio? — disse o Senhor Deus —, e não quero antes que se converta e desgarre do mau caminho que trilha? (Ezequiel, 18.)
+Dizei-lhes estas palavras: Eu juro por mim mesmo que não quero a morte do ímpio, mas que o ímpio se converta, que abandone o mau caminho e que viva. (Ezequiel, 33:11.)

@@ -85,7 +85,7 @@ TRADUCAO = {
     "LE": "Guillon Ribeiro (FEB)",
     "LM": "Guillon Ribeiro (FEB)",
     "ESE": "Guillon Ribeiro (FEB)",
-    "C&I": "Maria Leonor Loureiro (IPEAK)",
+    "C&I": "Manuel Quintão (FEB)",
     "Genese": "Guillon Ribeiro (FEB)",
 }
 

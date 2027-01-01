@@ -2,7 +2,7 @@
 tipo: capitulo-pentateuco
 obra: O Céu e o Inferno
 sigla: C&I
-traducao: Maria Leonor Loureiro (IPEAK)
+traducao: Manuel Quintão (FEB)
 parte: 2
 capitulo: VII
 fontes: [C&I]
@@ -13,126 +13,244 @@ status: ativo
 
 # O Céu e o Inferno — 2ª parte — Cap. VII — Espíritos endurecidos
 
-**Lapommeray**
-**Castigo pela luz**.
-Numa das sessões da Sociedade de Paris em que se discutira a questão da perturbação que segue geralmente a morte, um Espírito ao qual ninguém fizera alusão e que não se pensava evocar, manifesta-se espontaneamente pela comunicação seguinte; embora não fosse assinada, reconheceu-se aí sem dificuldade um grande criminoso que a justiça humana acabara de castigar.
-“O que dizeis da perturbação? Por que essas palavras vãs? Vós sois sonhadores e utopistas. Ignorais perfeitamente as coisas das quais pretendeis ocupar-vos. Não, senhores, a perturbação não existe, exceto talvez nos vossos cérebros. Eu estou morto tão francamente quanto possível, e vejo claro em mim, à minha volta, em toda a parte!... A vida é uma lúgubre comédia! Inábeis, aqueles que são retirados de cena antes que a cortina caia!... A morte é um terror, um castigo, um desejo, segundo a fraqueza ou a força daqueles que a temem, a enfrentam ou a imploram. Para todos, ela é uma amarga zombaria!... A luz me ofusca, e penetra, como uma flecha pontiaguda, a sutileza de meu ser... Castigaram-me com as trevas da prisão, e acreditaram castigar-me com as trevas do túmulo, ou aquelas sonhadas pelas superstições católicas. Pois bem, sois vós, senhores, que sofreis com a obscuridade, e eu, o degradado social, pairo acima de vós... quero permanecer, eu!... Fortalecido pelo pensamento, desdenho dos avisos que soam à minha volta... Vejo claramente... Um crime! É uma palavra! O crime existe em toda a parte. Quando é executado por massas de homens é glorificado; no particular, é banido. Absurdo!
-“Não quero ser lastimado... não peço nada... basto-me a mim mesmo e saberei lutar contra esta odiosa luz.
-“Aquele que ontem era um homem.”
-Tendo esta comunicação sido analisada na sessão seguinte, reconheceuse, no próprio cinismo da linguagem, um grave ensinamento, e viu-se na situação desse infeliz uma nova fase do castigo que aguarda o culpado. Com efeito, ao passo que uns estão mergulhados nas trevas ou num isolamento absoluto, outros suportam, durante longos anos, as angústias de sua última hora, ou creem estar ainda neste mundo, a luz brilha para este; seu Espírito goza da plenitude de suas faculdades; ele sabe perfeitamente que morreu, e não se queixa de nada; não pede nenhuma assistência, e desafia ainda as leis divinas e humanas. Então ele escaparia à punição? Não, mas a justiça de Deus cumpre-se de todas as formas, e o que causa a alegria de uns é para outros um tormento; esta luz constitui o suplício contra o qual ele se obstina, e apesar de seu orgulho, ele o confessa quando diz: “Eu me basto e saberei lutar contra estaodiosa luz;” e nesta outra frase: “A luz me ofusca e penetra, como uma flecha pontiaguda, a sutileza de meu ser.” Estas palavras: sutileza de meu ser, são características; ele reconhece que seu corpo é fluídico e penetrável pela luz da qual não pode escapar, e essa luz o transpassa como uma flecha pontiaguda.
-Este Espírito está colocado aqui entre os endurecidos porque ficou muito tempo sem manifestar o menor arrependimento. É um exemplo desta verdade que o progresso moral nem sempre acompanha o progresso intelectual. Pouco a pouco, no entanto, ele se emendou, e mais tarde deu comunicações sabiamente ponderadas e instrutivas. Hoje em dia ele pode ser colocado entre os Espíritos arrependidos.
-Nossos guias espirituais, solicitados a dar sua apreciação sobre este assunto, ditaram as três comunicações a seguir, e que merecem uma atenção séria.
+## Lapommeray
+(Castigo pela luz.)
+Em uma das sessões da Sociedade de Paris, durante a qual se discutira a perturbação que geralmente acompanha a morte, um Espírito, ao qual ninguém fizera alusão e muito menos se pretendera evocar, manifestou-se espontaneamente pela seguinte comunicação, que, conquanto não assinada, se reconheceu como de um grande criminoso recentemente atingido pela justiça humana:
+— Que dizeis da perturbação? Para que essas palavras ocas? Sois sonhadores e utopistas. Ignorais redondamente o assunto do qual vos ocupais. Não, senhores, a perturbação não existe, a não ser nos vossos cérebros. Estou bem morto, tão morto quanto possível e vejo claro em mim, ao derredor de mim, por toda parte!... A vida é uma comédia lúgubre! Insensatos os que se retiram da cena antes que o pano caia. A morte é terror, aspiração ou castigo, conforme a fraqueza ou a força dos que a temem, afrontam ou imploram. Mas é também para todos amarga irrisão.
+“*A luz ofusca-me e penetra, qual flecha aguda, a sutileza do meu ser*. Castigaram-me com as trevas do cárcere e acreditavam castigar-me ainda com as trevas do túmulo, senão com as sonhadas pelas superstições católicas...
+“Pois bem, sois vós que padeceis da obscuridade, enquanto eu, degredado social, me coloco em plano superior. Eu quero ser o que sou!... Forte pelo pensamento, desdenhando os conselhos que zumbem aos meus ouvidos... Vejo claro... Um crime! É uma palavra! O crime existe em toda parte. Quando executado pelas massas, glorificam-no, e, individualizado, consideram-no infâmia. Absurdo!
+“Não quero que me deplorem... nada peço... lutarei por mim mesmo, só, contra *esta luz odiosa*.”
+*Aquele que ontem era um homem*
+Analisada esta comunicação na assembleia seguinte, reconheceu-se no próprio cinismo da sua linguagem um profundo ensinamento, patenteando na situação desse infeliz uma nova fase do castigo que espera o culpado. Efetivamente, enquanto alguns são imersos em trevas ou num absoluto insulamento, outros sofrem por longos anos as angústias da extrema hora, ou acreditam-se ainda encarnados.
+Para estes, a luz brilha, gozando o Espírito, e plenamente, das suas faculdades, sabendo-se morto e não se lastimando, antes repelindo qualquer assistência e afrontando ainda as Leis divinas e humanas. Quererá isto dizer que escapassem à punição? De modo algum; é que a Justiça de Deus completa-se sob todas as formas, e o que a uns causa alegria é para outros um tormento. A luz faz o suplício desse Espírito, e é ele próprio que o confessa, em que pese ao seu orgulho, quando diz que lutará por si mesmo, só, contra essa luz odiosa. E ainda nesta frase: “a luz ofusca-me e penetra, qual flecha aguda, a sutileza do meu ser”.
+Essas palavras: “sutileza do meu ser”, são características, dando a entender que sabe que o seu corpo é fluídico e penetrável à luz, à qual não pode escapar, luz que o penetra qual aguda flecha. Este Espírito aqui está colocado entre os endurecidos, em razão do muito tempo que levou, antes que manifestasse arrependimento — o que é também um exemplo a mais para provar que o progresso moral nem sempre acompanha o progresso intelectual. Entretanto, pouco a pouco se foi corrigindo esse Espírito, e deu mais tarde ditados instrutivos e sensatos. Hoje, ele poderá ser colocado entre os Espíritos arrependidos. Convidados a emitirem a sua apreciação a respeito, os nossos guias espirituais ditaram as três seguintes comunicações, aliás dignas da mais séria atenção.
 **I**
-Os Espíritos na erraticidade estão evidentemente, do ponto de vista das existências, inativos e à espera; porém, eles podem expiar, desde que seu orgulho, a tenacidade formidável e renitente de seus erros não os retenham, no momento de sua ascensão progressiva. Tendes um exemplo terrível disso na última comunicação desse criminoso endurecido se debatendo contra a justiça divina que o constrange após a justiça dos homens. Então, neste caso, a expiação, ou antes o sofrimento fatal que os oprime, em vez de lhes trazer proveito e fazê-los sentir o profundo significado das suas penas, exalta-os na revolta, e fá-los lançar esses murmúrios que as Escrituras, na sua poética eloquência, chamam ranger de dentes; imagem por excelência! Sinal do sofrimento abatido, mas insubmisso! Perdido na dor, mas cuja revolta é ainda bastante forte para recusar reconhecer a verdade da pena e a verdade da recompensa!
-Os grandes erros continuam frequentemente, e mesmo quase sempre, no mundo dos Espíritos; igualmente as grandes consciências criminosas. Ser ele mesmo apesar de tudo, e pavonear-se diante do Infinito, parece-se com essa cegueira do homem que contempla as estrelas e que as toma pelos arabescos de um teto, tal como o temiam os gauleses do tempo de Alexandre.
-Existe o infinito moral! Miserável, ínfimo é aquele que, sob o pretexto de continuar as lutas e as bravatas abjetas da terra, não vê mais longe no outro mundo do que via aqui embaixo! Àquele a cegueira, o desprezo dos outros, a egoísta e mesquinha personalidade e o cessar do progresso! É mais do que verdadeiro, ó homens, que há um acordo secreto entre a imortalidade de um nome puro deixado na terra, e a imortalidade que guardam realmente os Espíritos em suas provas sucessivas.
-LAMENNAIS.
+Sob o ponto de vista das existências, os Espíritos na erraticidade podem considerar-se inativos e na expectativa; mas, ainda assim, podem expiar, uma vez que o orgulho e a tenacidade formidável dos seus erros não os tolham no momento da progressiva ascensão. Tivestes disso um exemplo terrível na última comunicação desse criminoso impenitente, debatendo-se com a Justiça divina a constringi-lo depois da dos homens.
+Neste caso a expiação ou, antes, o sofrimento fatal que os oprime, em vez de lhes ser útil, inculcando-lhes a profunda significação de suas penas, exacerba-os na rebeldia, e dá azo às murmurações que a escritura em sua poética eloquência denomina *ranger de dentes*.
+Esta frase, simbólica por excelência, é o sinal do sofredor abatido, porém insubmisso, isolado na própria dor, mas bastante forte ainda para recusar a verdade do castigo e da recompensa! Os grandes erros perduram no mundo espiritual quase sempre, assim como as consciências grandemente criminosas. Lutar, apesar de tudo, e desafiar o infinito, pode comparar-se à cegueira do homem que, contemplando as estrelas, as tivesse por arabescos de um teto, tal como temiam os gauleses do tempo de Alexandre.
+O infinito moral existe! E miserável e mesquinho é quem, a pretexto de continuar as lutas e imposturas abjetas da Terra, não vê mais longe no outro mundo, do que neste.
+Para esse a cegueira, o desprezo alheio, o egoístico sentimento da personalidade, são empecilhos ao seu progresso. Homem! é bem verdade que existe um acordo secreto entre a imortalidade de um nome puro, legado à Terra, e a imortalidade realmente conservada pelos Espíritos nas suas sucessivas provações.
+*Lamennais*
 **II**
-Precipitar um homem nas trevas ou nas ondas de claridade: o resultado não é o mesmo? Em ambos os casos, ele não vê nada daquilo que o rodeia, e habituar-se-á mesmo mais rapidamente à escuridão do que à triste claridade elétrica na qual pode estar imerso. Portanto, o Espírito que se comunicou na última sessão exprime bem a verdade da sua situação, quando exclama: “Oh! livrar-me-ei desta odiosa luz!” Com efeito, essa luz é tanto mais terrível, tanto mais assustadora, quanto ela o transpassa completamente, e torna visíveis e aparentes seus mais secretos pensamentos. Está aí um dos lados mais rudes de seu castigo espiritual. Ele se acha, por assim dizer, internado na casa de vidro que Sócrates pedia, e aí está ainda um ensinamento, pois o que teria sido a alegria e a consolação do sábio, se torna a punição infamante e contínua do mau, do criminoso, do parricida, assustado com sua própria personalidade. Compreendeis vós, meus filhos, a dor e o terror que devem constranger aquele que, durante uma existência sinistra, se comprazia a combinar, a maquinar os mais tristes crimes no fundo do seu ser, onde ele se refugiava como uma fera na sua caverna, e o qual, hoje, se acha expulso desse covil íntimo, no qual se furtava aos olhares e à investigação de seus contemporâneos? Agora sua máscara de impassibilidade lhe é arrancada, e cada um dos seus pensamentos se reflete sucessivamente na sua fronte! Sim, doravante, nenhum repouso, nenhum asilo para esse formidável criminoso. Cada mau pensamento, e Deus sabe se sua alma os exprime, se trai fora e dentro dele, como a um choque elétrico superior. Ele quer se ocultar da multidão, e a luz odiosa o transpassa continuamente. Ele quer fugir, ele foge numa corrida arquejante e desesperada através dos espaços incomensuráveis, e em toda parte a luz! Em toda parte os olhares que mergulham nele! E ele se precipita de novo perseguindo a escuridão, em busca da noite, e a sombra e a noite não existem mais para ele. Ele pede o auxílio da morte; mas a morte não é senão uma palavra vazia de sentido. O desafortunado continua a fugir! Caminha para a loucura espiritual, castigo terrível! dor pavorosa! na qual ele se debaterá consigo mesmo para se livrar de si mesmo. Pois tal é a lei suprema para além da terra: é o culpado que se torna para si mesmo seu mais inexorável castigo. Quanto tempo durará isso? Até à hora em que a sua vontade, por fim vencida, se curvar sob o aperto pungente do remorso, e em que sua fronte soberba se humilhar diante de suas vítimas apaziguadas e diante dos Espíritos de justiça. E notai a alta lógica das leis imutáveis, ainda nisso ele cumprirá o que escrevia nessa altiva comunicação, tão nítida, tão lúcida e tão tristemente plena de si mesmo, que ele deu sexta-feira passada, entregando-se por um ato de sua própria vontade.
-ERASTO.
+Precipitar um homem nas trevas ou em ondas de luz não dará o mesmo resultado? Num como noutro caso, esse homem nada vê do que o cerca, e habituar-se-á mesmo mais facilmente à sombra do que à monótona claridade elétrica, na qual pode estar submerso. O Espírito manifestado na última sessão exprime bem a verdade quando diz: “Oh! eu saberei libertar-me dessa odiosa luz.” De fato, essa luz é tanto mais terrível, horrorosa, quanto ela o penetra completamente e lhe devassa os pensamentos mais recônditos. Aí está uma das circunstâncias mais rudes de tal castigo espiritual. O Espírito encontra-se, por assim dizer, na casa de vidro pedida por Sócrates. Disso decorre ainda um ensinamento, visto como o que seria alegria e consolo para o sábio, transforma-se em punição infamante e contínua para o perverso, para o criminoso, para o parricida, sobressaltado em sua própria personalidade. Meus filhos, calculai o sofrimento, o terror dos hipócritas que se compraziam em toda uma existência sinistra a planejar, a combinar os mais hediondos crimes no seu foro íntimo, quais feras refugiadas no seu antro, e que hoje, expulsas desse covil íntimo, não se podem furtar à investigação dos seus pares...
+Arrancada que lhe seja a máscara da impassibilidade, todos os pensamentos se lhe estampam na fronte! Sim, e além de tudo nenhum repouso, nada de asilo para esse formidando criminoso. Todo pensamento mau — e Deus sabe se a sua alma o exprime — se lhe trai por fora e por dentro, como impelido por choque elétrico irresistível. Procura esquivar-se à multidão, e a luz odiosa o devassa continuamente. Quer fugir, e desanda numa carreira infrene, desesperada, através dos espaços incomensuráveis, e por toda a parte luz, olhares que o observam. E corre, e voa novamente em busca da sombra, em busca da noite, e sombra e noite não mais existem para ele! Chama pela morte... Mas a morte não é mais que palavra sem sentido. E o infeliz foge sempre, a *caminho da loucura espiritual* — castigo tremendo, dor horrível, a debater-se consigo para se desembaraçar de si mesmo, porque tal é a lei suprema para além da Terra, isto é: o culpado busca por si mesmo o seu mais inexorável castigo.
+Quanto tempo durará esse estado? Até o momento em que a vontade, por fim vencida, se curve constrangida pelo remorso, humilhada a fronte altiva ante os Espíritos de justiça e ante as suas vítimas apaziguadas.
+Notai a lógica profunda das leis imutáveis; com isso o Espírito realizará o que escrevia nessa altaneira comunicação tão clara, tão lúcida, tão desconsoladoramente egoística, comunicação que vos deu na sexta-feira passada, redigindo-a por um ato da sua própria vontade.
+*Erasto*
 **III**
-A justiça humana não leva em conta a individualidade dos seres que castiga; medindo o crime pelo próprio crime, ela atinge indistintamente aqueles que o cometeram, e a mesma pena atinge o culpado sem distinção de sexo, e seja qual for sua educação. A justiça divina procede de outro modo; as punições correspondem ao grau de avanço dos seres aos quais elas são infligidas; a igualdade do crime não constitui a igualdade entre os indivíduos; dois homens culpados pelo mesmo artigo podem ficar separados pela distância das provas que mergulham um na opacidade intelectual dos primeiros círculos iniciadores, ao passo que o outro, tendo-os ultrapassado, possui a lucidez que libera o Espírito da perturbação. Não são mais então as trevas que castigam, mas a acuidade da luz espiritual; ela transpassa a inteligência terrestre, e fá-lo sentir a angústia de uma ferida exposta. Os seres desencarnados perseguidos pela representação material de seu crime, sofrem o choque da eletricidade física: eles sofrem pelos sentidos; aqueles que já estão desmaterializados pelo Espírito sentem uma dor muito superior, que aniquila, em suas ondas amargas, a lembrança dos fatos, para deixar subsistir apenas a ciência de suas causas.
-O homem pode, portanto, apesar da criminalidade de suas ações, possuir um avanço interior, e, enquanto as paixões o faziam agir como um bruto, suas faculdades aguçadas o elevam acima da espessa atmosfera das camadas inferiores. A ausência de ponderação, de equilíbrio entre o progresso moral e o progresso intelectual, produz as anomalias muito frequentes nas épocas de materialismo e de transição.
-A luz que tortura o Espírito culpado é, portanto, o raio espiritual inundando de claridade os refúgios secretos do seu orgulho, e descobrindo-lhe a inanidade de seu ser fragmentário. Esses são os primeiros sintomas e as primeiras angústias da agonia espiritual que anunciam a separação ou dissolução dos elementos intelectuais, materiais, que compõem a primitiva dualidade humana, e devem desaparecer na grande unidade do ser acabado.
-JEAN REYNAUD.
-Observação: Estas três comunicações obtidas simultaneamente completam-se umas às outras, e apresentam o castigo sob um novo aspecto eminentemente filosófico e racional. É provável que os Espíritos, querendo tratar esta questão a partir de um exemplo, tenham provocado, com essa finalidade, a comunicação espontânea do Espírito culpado.
-Ao lado deste quadro apanhado em flagrante, eis, para estabelecer um paralelo, o que um pregador, pregando a quaresma em Montreuil-sur-Mer, em
-1864, traçava do inferno:
-“O fogo do inferno é milhões de vezes mais intenso do que o da terra, e se um dos corpos que ali queimam sem se consumir viesse a ser lançado no nosso planeta, ele o empestaria de uma ponta a outra! O inferno é uma vasta e sombria caverna, eriçada de pregos pontiagudos, de lâminas de espadas bem aceradas, de lâminas de navalhas bem afiladas, na qual são precipitadas as almas dos condenados eternos.” (Ver a Revista espírita, julho de 1864, página 199.)
-**Angèle - Nulidade sobre a terra**
-Um Espírito se apresenta espontaneamente ao médium sob o nome de Angèle.
+A justiça humana não faz distinção de individualidades, quanto aos seres que castiga; medindo o crime pelo próprio crime, fere indistintamente os infratores, e a mesma pena atinge o paciente sem distinção de sexo, qualquer que seja a sua educação. De modo diverso procede a Justiça divina, *cujas punições correspondem ao grau de progresso dos seres aos quais elas são infligidas*. Igualdade de crimes não importa, de fato, igualdade individual, visto como dois homens culpados, sob o mesmo ponto de vista, podem separar-se pela dessemelhança de provações, imergindo um deles na opacidade intelectiva dos primeiros círculos iniciadores, enquanto o outro dispõe, por haver ultrapassado esses círculos, da lucidez que isenta o Espírito da perturbação. E nesse caso não são mais as trevas a puni-lo, mas a agudeza da luz espiritual que vara a inteligência terrena e lhe faz sentir as dores de uma chaga viva.
+Os seres desencarnados que presenciam a representação material dos seus crimes, sofrem o choque da eletricidade física: padecem pelos sentidos. E aqueles que pelo Espírito estejam desmaterializados sofrem uma dor muito superior que lhes aniquila, por assim dizer, em seus amargores, a lembrança dos fatos, deixando subsistir a noção de suas respectivas causas.
+Assim, pode o homem, a despeito da sua criminalidade, possuir um progresso interno e elevar-se acima da espessa atmosfera das baixas camadas, isto pelas faculdades intelectuais sutilizadas, embora tivesse, sob o jugo das paixões, procedido como um bruto. A ausência de ponderação, o desequilíbrio entre o progresso moral e o intelectual, produzem essas tão frequentes anomalias nas épocas de materialismo e transição. A luz que tortura o Espírito é, portanto e precisamente, o raio espiritual inundando de claridades os secretos recessos do seu orgulho e descobrindo-lhe a inanidade do seu fragmentário ser. Aí estão os primeiros sintomas e as primeiras angústias da agonia espiritual, que anunciam a separação ou dissolução dos elementos intelectuais e materiais componentes da primitiva dualidade humana, e que devem desaparecer na unidade grandiosa do ser acabado.
+*Jean Reynaud*
+Além de se completarem reciprocamente, estas três comunicações, obtidas simultaneamente, apresentam o castigo debaixo de um novo prisma, aliás eminentemente filosófico e racional. É provável que os Espíritos, querendo tratar do assunto de acordo com um exemplo, tivessem provocado a manifestação do culpado.
+Ao lado dessa descrição baseada sobre um fato, eis aqui, para estabelecer um paralelo, a que foi feita por um pregador durante a quaresma, em Montreuil-sur-Mer, em 1864, sobre o inferno:
+“O fogo do inferno é milhões de vezes mais intenso que o da Terra, e se acaso um dos corpos que lá se queimam, sem se consumirem, fosse lançado ao planeta, empestá-lo-ia de um a outro extremo! O inferno é vasta e sombria caverna, eriçada de agudas pontas de lâminas de espadas aceradas, de lâminas de navalhas afiadíssimas, nas quais são precipitadas as almas dos condenados.”
+(Ver a *Revista Espírita*, julho de 1864.)
+## Angèle, nulidade sobre a Terra
+(Bordeaux, 1862.)
+Com este nome, um Espírito se apresentou espontaneamente ao médium.
 
 ## item 1
 
-1. Vós vos arrependeis de vossas faltas? – R. Não. – Então por que vindes a mim? – R. Para fazer uma tentativa. – Então não sois feliz? – R. Não. – Estais sofrendo? – R. Não. – O que vos falta então? – R. A paz.
-Observação: Certos Espíritos não consideram como sofrimentos senão os que lhes lembram as dores físicas, embora convindo que seu estado moral é intolerável.
+1. Arrependei-vos das vossas faltas?
+— R. Não.
+— P. Então por que me procurais?
+— R. Para experimentar.
+— P. Acaso não sois feliz?
+— R. Não.
+— P. Sofreis?
+— R. Não.
+— P. Que vos falta, pois?
+— R. A paz.
+Certos Espíritos só consideram sofrimento o que lhes lembra as suas dores físicas, convindo, não obstante, ser intolerável o seu estado moral.
 
 ## item 2
 
-2. Como pode faltar-vos a paz na vida espiritual? – R. Um arrependimento do passado. P. – O arrependimento do passado é um remorso; vós vos arrependeis então? – R. Não; é por temor do futuro. P. – Que temeis vós? – R. O desconhecido.
+2. Como pode faltar-vos a paz na vida espiritual?
+— R. Uma mágoa do passado.
+— P. A mágoa do passado é remorso; estareis, pois, arrependida?
+— R. Não; temor do futuro é o que experimento.
+— P. Que temeis?
+— R. O desconhecido.
 
 ## item 3
 
-3. Quereis dizer-me o que fizestes em vossa última existência? Isso talvez me ajude a vos esclarecer. – R. Nada.
+3. Estais disposta a dizer-me o que fizestes na última encarnação? Isso talvez me facilite a orientar-vos.
+— R. Nada.
 
 ## item 4
 
-4. Em que posição social estáveis? – R. Média. P. – Fostes casada? – R. Casada e mãe. P. – Cumpristes com zelo os deveres dessa dupla posição? – R. Não; meu marido me aborrecia, meus filhos também.
+4. Qual a vossa posição social?
+— R. Mediana.
+— P. Fostes casada?
+— R. Sim; fui esposa e mãe.
+— P. E cumpristes zelosa os deveres decorrentes desse duplo encargo?
+— R. Não; meu marido entediava-me, bem como meus filhos.
 
 ## item 5
 
-5. Como se passou vossa vida? – R. A divertir-me enquanto solteira, a aborrecer-me casada. P. – Quais eram vossas ocupações? – R. Nenhuma. P. – Então quem cuidava de vossa casa? – R. A doméstica.
+5. E de que modo preenchestes a existência?
+— R. Divertindo-me em solteira e enfadando-me como mulher.
+— P. Quais eram as vossas ocupações?
+— R. Nenhuma.
+— P. E quem cuidava da vossa casa?
+— R. A criada.
 
 ## item 6
 
-6. Não é nessa inutilidade que é preciso procurar a causa de vossos arrependimentos e de vossos temores? – R. Talvez tenhas razão. P. – Não basta convir. Quereis, para reparar essa existência inútil, ajudar os Espíritos culpados que sofrem à vossa volta? – R. Como? – Ajudando-os a se aperfeiçoarem pelos vossos conselhos e vossas preces. – R. Não sei rezar. P. – Nós o faremos juntos, aprendereis; quereis? – R. Não. P. – Por quê? – R. O fadiga. Instrução do guia do médium.
-Nós damos-te instruções pondo-te sob os olhos os diversos graus de sofrimento e de posição dos Espíritos condenados à expiação em consequência de suas faltas.
-Angèle era uma dessas criaturas sem iniciativa, cuja vida é tão inútil para os outros quanto para elas mesmas. Amando apenas o prazer, incapaz de procurar no estudo, no cumprimento dos deveres da família e da sociedade essas satisfações do coração que são as únicas que podem dar encanto à vida, porque pertencem a todas as idades, ela não pôde empregar seus jovens anos senão em distrações frívolas; depois, quando os deveres sérios chegaram, o mundo havia feito o vazio em torno dela, porque ela havia feito o vazio no seu coração. Sem defeitos sérios, mas sem qualidades, ela fez a infelicidade do marido, perdeu o futuro de seus filhos, arruinou o bem-estar deles por sua incúria e sua preguiça. Falseou o julgamento e o coração deles, primeiro pelo seu exemplo, depois abandonando-os aos cuidados dos domésticos que nem mesmo tomava o cuidado de escolher. Sua vida foi inútil para o bem e por isso mesmo culpada, pois o mal nasce do bem negligenciado. Compreendei bem todos que não basta abster-vos das faltas: é preciso praticar as virtudes que lhes são opostas. Estudai os mandamentos do
-Senhor, meditai sobre eles, e compreendei que, se eles vos colocam uma barreira que vos detém à beira do mau caminho, eles vos forçam ao mesmo tempo a voltar atrás para tomar o caminho oposto que leva ao bem. O mal é oposto ao bem; portanto, aquele que o quer evitar deve entrar no caminho oposto, sem o quê sua vida é nula; suas obras estão mortas e Deus nosso pai não é o Deus dos mortos, mas o Deus dos vivos.
-P. Posso vos perguntar qual fora a existência anterior de Angèle? A última devia ser sua consequência.
-R. Ela havia vivido na preguiça beata e na inutilidade da vida monástica.
-Preguiçosa e egoísta por gosto, ela quis tentar a vida de família, mas o Espírito progrediu muito pouco. Ela repeliu sempre a voz íntima que lhe mostrava o perigo; o declive era suave, ela preferiu deixar-se ir a fazer um esforço para se deter no início. Hoje ela ainda compreende o perigo que existe em se manter nessa neutralidade, mas não se sente com força para tentar o menor esforço para daí sair. Orai por ela, despertai-a; forçai seus olhos a se abrirem para a luz: é um dever, não negligencieis nenhum. O homem foi criado para a atividade: atividade de espírito, é sua essência; atividade do corpo, é uma necessidade. Preenchei, portanto, as condições de vossa existência, como Espírito destinado à paz eterna. Como corpo destinado ao serviço do Espírito, vosso corpo não é senão uma máquina submetida à vossa inteligência; trabalhai, cultivai então a inteligência, a fim de que ela dê uma impulsão salutar ao instrumento, que deve ajudar o Espírito a cumprir sua tarefa; não lhe deis repouso nem trégua, e lembrai-vos de que a paz à qual aspirais não vos será dada senão depois do trabalho; portanto, durante todo o tempo em que tiverdes negligenciado o trabalho, todo esse tempo durará para vós a ansiedade da espera.
-Trabalhai, trabalhai sem cessar; cumpri todos os vossos deveres sem exceção; cumpri-os com zelo, com coragem, com perseverança, e vossa fé vos sustentará. Aquele que cumpre com consciência a tarefa mais ingrata, mais vil em vossa sociedade, é cem vezes mais elevado aos olhos do Altíssimo, do que aquele que impõe essa tarefa aos outros e negligencia a sua. Tudo consiste em degraus para subir ao céu: não os quebreis, pois, sob vossos pés, e contai que estais cercados de amigos que vos estendem a mão, e apoiam aqueles que põem sua força no Senhor.
-MONOD
-**Um Espírito aborrecido**
-Este Espírito apresenta-se espontaneamente ao médium, e reclama preces.
-1. O que vos leva a pedir preces? – R. Estou cansado de vagar sem objetivo. P. – Há muito tempo que estais nessa posição? – R. Cento e oitenta anos aproximadamente. – O que fizestes na terra? – R. Nada de bom.
-2. Qual é vossa posição entre os Espíritos? – R. Estou entre os entediados. P. – Isso não forma uma categoria. – R. Tudo forma categoria entre nós. Cada sensação encontra ou seus semelhantes, ou seus simpatizantes que se reúnem.
-3. Por que, se não estáveis condenado ao sofrimento, permanecestes tanto tempo sem vos aperfeiçoardes? – R. Estava condenado ao tédio, é um sofrimento entre nós; tudo o que não é alegria é dor. P. – Fostes, portanto, forçado a permanecer errante contra vossa vontade? – R. São causas demasiado sutis para vossa inteligência material. P. – Tentai fazer-me compreendê-las; será um começo de utilidade para vós. – R. Eu não poderia, porque não tem termo de comparação. Uma vida extinta na terra deixa ao Espírito que não a aproveitou, o que o fogo deixa ao papel que consumiu: faíscas, que lembram às cinzas ainda unidas entre si o que foram e a causa do seu nascimento, ou se quiseres, da destruição do papel. Essas faíscas são a lembrança dos laços terrestres que percorrem o Espírito até que ele tenha dispersado as cinzas de seu corpo. Somente então ele se reencontra, essência etérea, e deseja o progresso.
-4. Quem pode vos ocasionar o tédio de que vos queixais? – R. Consequência da existência. O tédio é o filho da ociosidade; eu não soube empregar os longos anos que passei na terra, sua consequência se faz sentir em nosso mundo.
-5. Os Espíritos que, como vós, vagam atormentados pelo tédio, não podem fazer cessar esse estado quando querem? – R. Não, eles nem sempre podem, porque o tédio lhes paralisa a vontade. Eles sofrem as consequências de sua existência; foram inúteis, não tiveram nenhuma iniciativa, não encontram nenhuma ajuda entre si. Ficam abandonados a si mesmos até que a lassidão desse estado neutro os faça desejar mudar; então, à menor vontade que desperta neles, eles encontram apoio e bons conselhos para auxiliar seus esforços e perseverar.
-6. Podeis dizer-me alguma coisa sobre a vossa vida terrestre? – R. Ah, bem pouca coisa, deves compreendê-lo. O tédio, a inutilidade, a ociosidade provêm da preguiça; a preguiça é mãe da ignorância.
+6. Não será cabível atribuir a essa inércia a causa dos vossos pesares e temores?
+— R. Talvez tenhais razão, mas não basta concordar.
+— P. Quereis reparar a inutilidade dessa existência e auxiliar os Espíritos sofredores que nos cercam?
+— R. Como?
+— P. Ajudando-os a aperfeiçoarem-se pelos vossos conselhos e pelas vossas preces.
+— R. Eu não sei orar.
+— P. Fá-lo-emos juntos e aprendereis. Sim?
+— R. Não.
+— P. Mas por quê?
+— R. Cansa.
+Instruções do guia do médium – Damos-te instrução, facultando-te o conhecimento prático dos diversos estados de sofrimento, bem como da situação dos Espíritos condenados à expiação das próprias faltas.
+Angèle era uma dessas criaturas sem iniciativa, cuja existência é tão inútil a si como ao próximo. Amando apenas o prazer, incapaz de procurar no estudo, no cumprimento dos deveres domésticos e sociais as únicas satisfações do coração, que fazem o encanto da vida, porque são de todas as épocas, ela não pôde empregar a juventude senão em distrações frívolas; e quando deveres mais sérios se lhe impuseram, *já o mundo se lhe havia feito um vácuo, porque vazio também estava o seu coração*. Sem faltas graves, mas também sem méritos, ela fez a infelicidade do marido, comprometendo pela sua incúria e desleixo o futuro dos próprios filhos.
+Deturpou-lhes o coração e os sentimentos, já por seu exemplo, já pelo abandono em que os deixou, entregues a fâmulos, que ela nem sequer se dava ao trabalho de escolher. A sua existência foi improfícua e, por isso mesmo, culposa, visto que o *mal é oriundo da negligência do bem*. Ficai bem certos de que não basta abster-vos de faltas: é preciso praticar as virtudes que lhes são opostas.
+Estudai os ensinamentos do Senhor: meditai-os e compenetrai-vos de que eles, se vos fazem estacar na senda do mal, também vos impõem voltar atrás, a fim de tomardes o caminho oposto que conduz ao bem. O mal é a antítese do bem; logo, quem quiser evitar o primeiro deve seguir o segundo, sem o qual a vida se torna nula, mortas as suas obras, e Deus, nosso pai, não é o Deus dos mortos, mas dos vivos.
+— P. Ser-me-á permitido saber qual teria sido a penúltima existência de Angèle? A última deveria ter sido consequência dela, isto é, da penúltima.
+— R. Ela viveu na indolência beatífica, na inutilidade da vida monástica. Preguiçosa e egoísta por gosto, quis experimentar a vida doméstica, mas seu Espírito pouco progrediu.
+Sempre repeliu a voz íntima que lhe apontava o perigo, e, como a propensão era suave, preferiu abandonar-se a ela, a fazer um esforço para sustá-la em começo. Hoje ainda compreende o perigo dessa neutralidade, mas não se sente com forças para tentar o mínimo esforço. Orai por ela, procurai despertá-la e fazer que seus olhos se abram à luz. É um dever, e dever algum se despreza.
+O homem foi criado para a atividade; a atividade do Espírito é da sua própria essência; e a do corpo, uma necessidade.
+Cumpri, portanto, as prescrições da existência, como Espírito votado à paz eterna. A serviço do Espírito, o corpo mais não é que máquina submetida à inteligência: trabalhai, cultivai, portanto, a inteligência, para que dê salutar impulso ao instrumento que deve auxiliá-la no cumprimento de sua missão. Não lhe concedais tréguas nem repouso, tendo em mente que essa paz a que aspirais não vos será concedida senão pelo trabalho. Assim, quanto mais protelardes este, tanto mais durará para vós a ansiedade de espera.
+Trabalhai, trabalhai incessantemente; cumpri todos os deveres sem exceção, isto com zelo, com coragem, com perseverança.
+A fé vos alentará. Todo aquele que desempenha conscientemente o papel mais ingrato e vil da vossa sociedade, é cem vezes mais elevado aos olhos do Onipotente do que aquele que, impondo esse papel aos outros, despreza o seu.
+Tudo é degrau que dá acesso ao Céu: não quebreis a lápide sob os pés e contai com o concurso de amigos que vos estendem a mão, sustentáculos que são dos que vão haurir suas forças na crença do Senhor.
+*Monod*
+## Um Espírito aborrecido
+(Bordeaux, 1862.)
+Este Espírito apresenta-se espontaneamente ao médium, reclamando preces.
+1. Que vos leva a pedir preces?
+— R. Estou farto de vagar sem objetivo.
+— P. Estais há muito em tal situação?
+— R. Faz 180 anos mais ou menos.
+— P. Que fizestes na Terra?
+— R. Nada de bom.
+2. Qual a vossa posição entre os Espíritos?
+— R. Estou entre os entediados.
+— P. Mas isso não forma categoria...
+— R. Entre nós, tudo forma categoria. Cada sensação encontra suas semelhantes, ou suas simpatias que se reúnem.
+3. Por que permanecestes tanto tempo estacionário, sem que fôsseis condenado a sofrer?
+— R. É que eu estava votado ao tédio, que entre nós é um sofrimento. Tudo o que não é alegria, é dor.
+— P. Fostes, pois, forçado à erraticidade contra a vontade?
+— R. São coisas sutilíssimas para vossa inteligência material.
+— P. Procurando explicar-me essas coisas, talvez comeceis a beneficiar-vos a vós mesmos...
+— R. Faltando-me termos de comparação, não poderei fazê-lo. Uma vida sem proveito, extinguindo-se, lega ao Espírito, que encarnou, o mesmo que ao papel pode legar o fogo quando o consome — fagulhas, que lembram às cinzas ainda compactas a sua proveniência, a causa do seu nascimento, ou, se o quiseres, da destruição do papel. Essas fagulhas são a lembrança dos laços terrestres que vinculam o Espírito, até que este disperse as cinzas do seu corpo. Então, e só então, tem ele, eterizada essência, o conhecimento de si mesmo, desejando o progresso.
+4. Qual poderia ter sido a causa desse aborrecimento de que vos acusais?
+— R. Consequências da existência. O tédio é filho da inação; por não ter eu sabido utilizar o longo tempo de encarnação, as consequências vieram refletir-se neste mundo.
+5. Os Espíritos que, como vós, foram tomados de tédio, não podem libertar-se de tal contingência desde que o desejem?
+— R. Não, nem sempre, porque o tédio lhes paralisa a vontade. Sofrem as consequências da vida que levaram, e, como foram inúteis, desprovidos de iniciativa, assim também não encontram entre si concurso algum. Entregues a si mesmos, nesse estado permanecem, até que o cansaço, decorrente de tal neutralidade, os agite em sentido contrário, momento no qual a sua menor vontade vai encontrar apoio e bons conselhos e secundar-lhes o esforço e a perseverança.
+6. Podeis dizer-me algo da vossa existência terrena?
+— R. Oh! Deveis compreender que pouco me é dado dizer, visto como o tédio, a nulidade e a inação provêm da preguiça, que, por sua vez, é mãe da ignorância.
 
 ## item 7
 
-7. Vossas existências anteriores não vos fizeram avançar? – R. Sim, todas, mas muito fracamente, pois todas foram o reflexo umas das outras. Sempre há progresso, mas tão pouco sensível, que é inapreciável para nós.
+7. E não vos aproveitaram as existências anteriores?
+— R. Sim, todas, porém, parcamente, visto serem reflexos umas das outras. O progresso existe sempre, porém tão insensível que se nos torna inapreciável.
 
 ## item 8
 
-8. Aguardando que recomeceis uma outra existência, quereis vir mais frequentemente perto de mim? – R. Chama-me para me coagires a isso; prestarme- ás um favor.
+8. Enquanto esperais uma nova encarnação, apraz-vos repetir as vossas comunicações?
+— R. Evocai-me para me obrigardes a vir, pois com isso me prestareis um benefício.
 
 ## item 9
 
-9. Podeis dizer-me por que vossa letra muda frequentemente? – R. Porque perguntas muito; isso me cansa, e preciso de ajuda.
-O guia do médium. É o trabalho da inteligência que o cansa e que nos obriga a lhe prestar ajuda para que ele possa responder às tuas perguntas. É um desocupado do mundo dos Espíritos como o foi do mundo terrestre. Trouxemo-lo para tentar tirá-lo da apatia desse tédio que é um verdadeiro sofrimento, mais penoso às vezes do que os sofrimentos agudos, pois ela pode prolongar-se indefinidamente. Consegues imaginar a tortura da perspectiva de um tédio sem fim? A maioria dos Espíritos dessa categoria busca uma existência terrestre apenas como distração, e para romper a insuportável monotonia de sua existência espiritual; assim eles chegam aí muitas vezes sem resoluções tomadas para o bem, é por isso que devem recomeçar até que, enfim, o progresso real se faça sentir neles.
-**A rainha de Oude**
-Morta na França em 1858.
-1. Que sensação experimentastes ao deixar a vida terrestre? – R. Não saberia dizê-lo; ainda experimento perturbação. P. – Sois feliz? – R. Lamento a vida... não sei... sinto uma dor pungente; a vida me teria libertado dela... gostaria que meu corpo se levantasse do sepulcro.
-2. Lamentais não ter sido sepultada no vosso país e de tê-lo sido entre os cristãos? – R. Sim, a terra indiana pesaria menos sobre o meu corpo. P. – O que pensais da cerimônia fúnebre prestada aos vossos restos mortais? – R. Foi bem pouca coisa; eu era rainha, e nem todos se ajoelharam diante de mim... Deixaime... obrigam-me a falar... não quero que saibais o que sou agora... eu fui rainha, sabei-o bem.
-3. Respeitamos vossa posição, e pedimos-vos que aceiteis responder para nossa instrução. Pensais que vosso filho recuperará um dia os Estados de seu pai? – R. Certamente, meu sangue reinará; ele é digno disso. P. – Atribuís à reintegração de vosso filho a mesma importância que quando viva? – R. Meu sangue não pode ser confundido na multidão.
-4. Não foi possível escrever na vossa certidão de óbito o vosso lugar de nascimento; poderíeis dizê-lo agora? – R. Nasci do mais nobre sangue da Índia. Creio que nasci em Delhi.
-5. Vós que vivestes nos esplendores do luxo, e que estivestes rodeada de honras, o que pensais disso agora? – R. Elas me eram devidas. P. – A posição que ocupastes na terra vos dá uma posição mais elevada no mundo em que estais hoje? – R. Sou sempre rainha... enviem-me escravos para me servir!... Não sei: não parece que se preocupem comigo aqui... no entanto, eu sou sempre eu.
-6. Pertencíeis à religião muçulmana, ou a uma religião hindu? – R. Muçulmana; mas eu era demasiado grande para me ocupar de Deus. P. – Que diferença fazeis entre a religião que professáveis e a religião cristã, para a felicidade da humanidade. – R. A religião cristã é absurda; diz que todos são irmãos. P. – Qual é vossa opinião sobre Maomé? – R. Ele não era filho de rei. P.
-– Credes que ele tinha uma missão divina? – R. Que me importa isso! P. – Qual é vossa opinião sobre o Cristo? – R. O filho do carpinteiro não é digno de ocupar meu pensamento.
-7. O que pensais do uso que subtrai as mulheres muçulmanas dos olhares dos homens? – R. Penso que as mulheres são feitas para dominar: eu era mulher. P. – Invejastes algumas vezes a liberdade de que gozam as mulheres na Europa? – R. Não; que me importava a liberdade delas! São servidas de joelhos?
-8. Recordais-vos de ter tido outras existências na terra antes desta que acabais de deixar? – R. Devo ter sido sempre rainha.
-9. Por que viestes tão prontamente ao nosso apelo? – R. Eu não o quis; forçaram-me a isso... Pensas que eu me teria dignado a responder? O que sois vós perto de mim? P. – Quem vos forçou a vir? – R. Não o sei... porém, não deve haver alguém maior do que eu.
+9. Podeis dizer-nos por que tão frequentemente varia a vossa caligrafia?
+— R. Porque interrogais muito, o que aliás me fatiga, quando tenho necessidade de auxílio.
+O guia do médium. — O trabalho intelectual é que o fatiga, obrigando-nos a prestar o nosso concurso para que possa dar resposta às tuas perguntas. Este é um ocioso no mundo espiritual, assim como o foi no planeta. Trouxemo-lo a ti para que tentasses arrancá-lo dessa apatia, desse tédio que constitui verdadeiro sofrimento, às vezes mais doloroso que os sofrimentos agudos, por se poder prolongar indefinidamente.
+Imagina a perspectiva de um tédio sem-fim. A maior parte das vezes são os Espíritos dessa categoria que *buscam as vidas terrestres apenas como passatempo* e para interromper a monotonia da vida espiritual. Assim acontece aí chegarem frequentemente sem resoluções definidas para o bem, obrigados a recomeçarem sucessivamente, até atingirem a compreensão do verdadeiro progresso.
+## A rainha de Oude
+(Falecida em França, em 1858.)
+1. Quais as vossas sensações ao deixardes o mundo terrestre?
+— R. Ainda perturbada, torna-se-me impossível explicá-las.
+— P. Sois feliz?
+— R. Tenho saudades da vida... não sei... experimento acerba dor da qual a vida me libertaria... quisera que o corpo se levantasse do túmulo...
+2. Lamentais o ter sido sepultada entre cristãos, que não no vosso país?
+— R. Sim, a terra indiana menos me pesaria sobre o corpo.
+— P. Que pensais das honras fúnebres tributadas aos vossos despojos?
+— R. Não foram grande coisa, pois eu era rainha e nem todos se curvaram diante de mim... Deixai-me... forçam-me a falar, quando não quero que saibais o que ora sou... Asseguro-vos, eu era rainha...
+3. Respeitamos a vossa hierarquia e só insistimos para que nos respondais no propósito de nos instruirmos. Acreditais que vosso filho recupere de futuro os Estados de seu pai?
+— R. Meu sangue reinará, por certo, visto como é digno disso.
+— P. Ligais a essa reintegração de vosso filho a mesma importância que lhe dáveis quando encarnada?
+— R. Meu sangue não pode confundir-se na multidão.
+4. Não se pôde fazer constar na respectiva certidão de óbito o lugar do vosso nascimento; podereis no-lo dizer, agora?
+— R. Sou oriunda do mais nobre dos sangues da Índia. Penso que nasci em Delhi.
+5. Vós, que vivestes nos esplendores do luxo, cercada de honras, que pensais hoje de tudo isso?
+— R. Que tenho direito.
+— P. A vossa hierarquia terrestre concorreu para que tivésseis outra mais elevada nesse mundo em que ora estais?
+— R. Continuo a ser rainha... que se enviem escravas para me servirem!... Mas... não sei... parece-me que pouco se preocupam com a minha pessoa aqui... e contudo eu... sou sempre a mesma.
+6. Professáveis a religião muçulmana ou a hindu?
+— R. Muçulmana; eu, porém, era bastante poderosa para que me ocupasse de Deus.
+— P. No ponto de vista da felicidade humana, quais as diferenças que assinalais entre a vossa religião e o Cristianismo?
+— R. A religião cristã é absurda; diz que todos são irmãos.
+— P. Qual a vossa opinião a respeito de Maomé?
+— R. Não era filho de rei.
+— P. Acreditais que ele tenha tido uma missão divina?
+— R. Isso que me importa?!
+— P. Qual a vossa opinião quanto ao Cristo?
+— R. O filho do carpinteiro não é digno de preocupar meus pensamentos.
+7. Que pensais desse uso pelo qual as mulheres muçulmanas se furtam aos olhos masculinos?
+— R. Penso que as mulheres nasceram para dominar: eu era mulher.
+— P. Tendes inveja da liberdade de que gozam as europeias?
+— R. Que poderia importar-me tal liberdade? Servem-nas, acaso, de joelhos?
+8. Tendes reminiscências de encarnações anteriores a esta que vindes de deixar?
+— R. Deveria ter sido sempre rainha.
+9. Por que acudistes tão prontamente ao nosso apelo?
+— R. Não queria fazê-lo, mas forçaram-me. Acaso julgarás que eu me dignaria responder-te? Que és tu a meu lado?
+— P. E quem vos forçou a vir?
+— R. Eu mesma não sei... posto que não deva existir ninguém mais poderoso do que eu.
 
 ## item 10
 
-10. Sob que forma estais aqui? – R. Sou sempre rainha... pensas que cessei de sê-lo? Vós sois pouco respeitosos... sabei que se fala de outro modo com rainhas.
+10. Sob que forma vos apresentais aqui?
+— R. Sempre rainha... e pensas que eu tenha deixado de o ser? És pouco respeitoso... fica sabendo que não é desse modo que se fala a rainhas.
 
 ## item 11
 
-11. Se pudéssemos ver-vos, ver-vos-íamos com vossos adornos, vossas joias? – R. Certamente! P. – Como explicar que tendo deixado tudo isso, vosso Espírito lhes tenha conservado a aparência, sobretudo de vossos adornos? – R. Eles não me deixaram... Continuo tão bela como era... não sei que ideia fazeis de mim! É verdade que jamais me vistes.
+11. Se nos fosse dado enxergar-vos, ver-vos-íamos com os vossos ornatos e pedrarias?
+— R. Certamente...
+— P. E como se explica o fato de, despojado de tudo isso, conservar o vosso Espírito tais aparatos, sobretudo os ornamentos?
+— R. É que eles me não deixaram. Sou tão bela quanto era, e não compreendo o juízo que de mim fazeis! É verdade que nunca me vistes.
 
 ## item 12
 
-12. Que impressão experimentais de vos encontrardes entre nós? – R. Se eu pudesse, não estaria aqui; vós me tratais com tão pouco respeito!
-São Luís. Deixai-a, pobre desorientada; tende compaixão de sua cegueira; que ela vos sirva de exemplo, não sabeis quanto sofre seu orgulho.
-Observação: Ao evocar essa grandeza decaída, agora no túmulo, não esperávamos respostas de grande profundidade, tendo em vista o gênero de educação das mulheres daquele país; mas pensávamos encontrar nesse Espírito, senão filosofia, ao menos um sentimento mais verdadeiro da realidade, e ideias mais sãs sobre as vaidades e as grandezas daqui debaixo. Longe disso: nele as ideias terrestres conservaram toda a sua força; é o orgulho que nada perdeu de suas ilusões, que luta contra sua própria fraqueza, e que deve efetivamente sofrer muito com a sua impotência.
-**Xumène**
+12. Qual a impressão que vos causa em vos achardes entre nós?
+— R. Se eu pudesse evitá-la... Tratam-me com tão pouca cortesia...
+(São Luís.) — Deixai-a, a pobre perturbada. Tende compaixão da sua cegueira e oxalá vos sirva de exemplo. Não sabeis quanto padece o seu orgulho.
+Evocando esta grandeza decaída ao túmulo, não esperávamos respostas de grande alcance, dado o gênero da educação feminina nesse país; julgávamos, porém, encontrar nesse Espírito, não diremos filosofia, mas pelo menos uma noção mais aproximada da realidade, e ideias mais sensatas relativamente a vaidades e grandezas terrenas. Longe disso, vimos que o Espírito conservava todos os preconceitos terrestres na plenitude da sua força; que o orgulho nada perdeu das suas ilusões; que lutava contra a própria fraqueza e, finalmente, que muito devia sofrer pela sua impotência.
+## Xumène
 (Bordeaux, 1862.)
-Sob este nome, um Espírito se apresenta espontaneamente ao médium habituado a este gênero de manifestações, pois sua missão parece ser a de assistir os Espíritos inferiores que seu guia espiritual lhe traz, com o duplo objetivo de sua própria instrução e do adiantamento deles.
-P. Quem sois? Este nome é de um homem ou de uma mulher? – R. Homem, e tão desgraçado quanto possível. Sofro todos os tormentos do inferno.
-P. Se o inferno não existe, como podeis experimentar-lhe os tormentos? –
-R. Pergunta inútil. P. – Se eu o entendo, outros podem ter necessidade de explicações. – R. Não me incomodo com isso.
-P. O egoísmo não está entre as causas de vossos sofrimentos? – R. Talvez.
-P. Se quereis ser aliviado, começai por repudiar vossas más inclinações. –
-R. Não te incomodes com isso, não te diz respeito; começa orando por mim como pelos outros, depois veremos. P. – Se não me ajudardes com vosso arrependimento, a prece será pouco eficaz. – R. Se falares em vez de orar, avançar-me-ás pouco.
-P. Desejais então avançar? – R. Talvez; não se sabe. Vejamos se a prece alivia os sofrimentos; é o essencial. P. – Então juntai-vos a mim com a vontade firme de obter dela algum alívio. – R. Vai em frente.
-P. (Após uma prece do médium.) Estais satisfeito? – R. Não como eu gostaria. P. – Um remédio aplicado pela primeira vez não pode curar imediatamente uma doença antiga. – R. É possível. P. – Quereis voltar? – R. Sim, se me chamares.
-O guia do médium. Minha filha, terás dificuldades com esse Espírito endurecido, mas não haveria mérito em salvar aqueles que não se perderam! Coragem! Persevera, e conseguirás. Não há tamanhos culpados que não se possa reconduzir pela persuasão e pelo exemplo, pois os Espíritos mais perversos acabam por se emendar com o tempo; se não se consegue imediatamente reconduzi-los aos bons sentimentos, o que muitas vezes é impossível, o esforço feito não será em vão. As ideias que a eles forem lançadas agitam-nos e fazem-nos refletir mesmo a seu malgrado; são sementes que cedo ou tarde darão seus frutos. Não se abate uma rocha ao primeiro golpe de picareta.
-Isto que te digo, minha filha, aplica-se também aos encarnados, e deves compreender porque o Espiritismo, mesmo entre firmes crentes, não faz imediatamente homens perfeitos. A crença é um primeiro passo; a fé vem em seguida, e a transformação terá sua vez; mas para muitos será necessário vir retemperar-se no mundo dos Espíritos.
-Observação: Entre os endurecidos, não há somente Espíritos perversos e maus. Há muitos que, sem procurar fazer mal, ficam para trás por orgulho, indiferença ou apatia. Não são menos infelizes por isso, pois sofrem tanto mais com sua inércia quanto não têm por compensação as distrações do mundo; a perspectiva do infinito torna sua posição intolerável, e, no entanto, eles não têm a força nem a vontade de sair disso. São aqueles que, na encarnação, levam essas existências ociosas, inúteis para eles mesmos e para os outros, e que muitas vezes acabam por se suicidar, sem motivos sérios, por desgosto da vida.
-Esses Espíritos são em geral mais difíceis de trazer de volta ao bem do que aqueles que são francamente maus, porque, nestes últimos, há energia; uma vez esclarecidos, são tão ardentes para o bem quanto o foram para o mal. Aos outros, será talvez preciso de muitas existências para progredirem sensivelmente; mas pouco a pouco, vencidos pelo tédio, como outros pelo sofrimento, procurarão uma distração numa ocupação qualquer que, mais tarde, se tornará para eles uma necessidade.
+Sob este nome, um Espírito se apresenta espontaneamente ao médium habituado a este gênero de manifestações, pois sua missão parece ser a de assistir os Espíritos inferiores que o seu guia espiritual lhe conduz, no duplo propósito da sua própria instrução e do progresso deles.
+— P. Quem sois? Este nome é de homem ou de mulher?
+— R. De homem, e tão infeliz quanto possível. Sofro todos os tormentos do inferno.
+— P. Mas se o inferno não existe, como podeis sofrer-lhe as torturas?
+— R. Pergunta inútil.
+— P. Compreendo, mas outros precisam de explicações...
+— R. Isso pouco me incomoda.
+— P. O egoísmo não será uma das causas do vosso sofrimento?
+— R. Pode ser.
+— P. Se quiserdes ser aliviado, começai repudiando as más tendências...
+— R. Não te incomodes com o que não é da tua conta; principia orando por mim, como praticas com os outros, e depois veremos.
+— P. A não me auxiliardes com o vosso arrependimento, a prece pouco valor poderá ter.
+— R. Mas falando, em vez de orares, menos ainda me adiantarás.
+— P. Então desejais adiantar-vos?
+— R. Talvez... não sei. Vejamos o essencial, isto é, se a prece alivia os sofrimentos.
+— P. Unamos então os nossos pensamentos com a firme vontade de obter o vosso alívio.
+— R. Vá lá.
+— P. (Depois da prece.) Estais satisfeito?
+— R. Não como fora para desejar.
+— P. Mas o remédio, aplicado pela primeira vez, não pode curar imediatamente um mal antigo...
+— R. É possível...
+— P. Quereis voltar?
+— R. Se me chamares...
+O guia da médium. — Filha, terás muito trabalho com este Espírito endurecido, mas o maior mérito não advém de salvar os não perdidos. Coragem, perseverança, e triunfarás afinal. Não há culpados que se não possam regenerar por meio da persuasão e do exemplo, visto como os Espíritos, por mais perversos, acabam por corrigir-se com o tempo. O fato de muitas vezes ser impossível regenerá-los prontamente, não importa na inutilidade de tais esforços. Mesmo a contragosto, as ideias sugeridas a tais Espíritos fazem-nos refletir. São como sementes que, cedo ou tarde, tivessem de frutificar. Não se arrebenta a pedra com a primeira marretada.
+Isto que te digo pode aplicar-se também aos encarnados e tu deves compreender a razão por que o Espiritismo não faz imediatamente homens perfeitos, mesmo entre os adeptos mais crentes.
+A crença é o primeiro passo; vindo em seguida a fé e a transformação a seu turno; mas, além disso, força é que muitos venham revigorar-se no mundo espiritual.
+Entre os Espíritos endurecidos, não há só perversos e maus. Grande é o número dos que, sem fazer o mal, estacionam por orgulho, indiferença ou apatia. Estes, nem por isso, são menos infelizes, pois tanto mais os aflige a inércia quanto mais se veem privados das mundanas compensações.
+Intolerável, por certo, se lhes torna a perspectiva do infinito, porém eles não têm nem a força nem a vontade para romper com essa situação. Referimo-nos a esses indivíduos que levam uma existência ociosa, inútil a si como ao próximo, acabando muita vez no suicídio, sem motivos sérios, por aborrecimento da vida.
+Em regra, tais Espíritos são menos passíveis de imediata regeneração, do que os positivamente maus, visto como estes ao menos dispõem de energia, e, uma vez doutrinados, votam-se ao bem com o mesmo ardor que lhes inspirava o mal.
+Aos outros, muitas encarnações se fazem precisas para que progridam, e isto pouco a pouco, domados pelo tédio, procurando, para se distraírem, qualquer ocupação que mais tarde venha transformar-se em necessidade.
