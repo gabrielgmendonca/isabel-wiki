@@ -108,5 +108,7 @@
   {"consulta": "viver isolado dos outros", "espera": ["wiki/pentateuco/livro-dos-espiritos/parte-3-cap-vii", "wiki/conceitos/leis-morais/lei-de-sociedade"], "ate": 3, "trecho": ["q-766", "q-767", "q-768", "q-769", "q-770", "q-771", "q-772"]},
   {"consulta": "fim do mundo", "espera": ["wiki/pentateuco/genese/cap-xvii", "wiki/conceitos/transicao-planetaria", "wiki/conceitos/geracao-nova"], "ate": 3, "trecho": ["item-47", "item-48", "item-49", "item-50", "item-51", "item-52", "item-53", "item-54", "item-55", "item-56", "item-57", "item-58", "item-59", "item-60", "item-61", "item-62", "item-63", "item-64", "item-65", "item-66", "item-67"]},
   {"consulta": "vi o espírito do meu avô no quarto", "espera": ["wiki/conceitos/aparicoes", "wiki/conceitos/manifestacoes-espiritas"], "ate": 3},
+  {"consulta": "quem escreveu o livro dos espíritos", "espera": ["wiki/pentateuco/livro-dos-espiritos/prolegomenos", "wiki/obras/livro-dos-espiritos"], "ate": 3},
+  {"consulta": "como saber se uma mensagem espírita é verdadeira", "espera": ["wiki/pentateuco/evangelho-segundo-o-espiritismo/introducao", "wiki/sinteses/veracidade-das-mensagens-psicografadas", "wiki/conceitos/identidade-dos-espiritos"], "ate": 3},
   {"consulta": "criança que lembra de outra vida", "espera": ["wiki/conceitos/reencarnacao", "wiki/conceitos/pluralidade-das-existencias", "wiki/questoes/esquecimento-do-passado"], "ate": 3}
 ]

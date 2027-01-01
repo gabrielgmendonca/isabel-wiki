@@ -1086,6 +1086,45 @@ body[data-slug="index"] article h2 {
     margin: 0.15rem 0 0;
     font-weight: 600;
   }
+  // a definição da página, quando a busca é o assunto dela
+  .result-card.resposta {
+    border-left: 4px solid var(--vinho);
+    > p {
+      margin: 0.4rem 0 0;
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+  }
+  > #sugestoes {
+    display: flex;
+    gap: 0.5rem;
+    margin: -1.25rem 0 1rem;
+    overflow-x: auto; // uma linha só: no celular, três empurravam os resultados
+    scrollbar-width: none;
+    background: none;
+    box-shadow: none;
+    :root:not([data-w="2"]) & {
+      margin: 0 0 0.75rem;
+    }
+    &:empty {
+      display: none;
+    }
+    > button {
+      flex: none;
+      padding: 0.5rem 0.9rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 999px;
+      background: var(--light);
+      color: var(--dark);
+      font: inherit;
+      font-size: 0.95rem;
+      cursor: pointer;
+      &:hover,
+      &:focus-visible {
+        border-color: var(--secondary);
+      }
+    }
+  }
   :root:not([data-w="2"]) & {
     width: 94%;
     margin-top: 1rem;

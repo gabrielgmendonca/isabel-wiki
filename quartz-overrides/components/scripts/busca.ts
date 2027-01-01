@@ -3,7 +3,7 @@
 // das melhores, a seção em que as palavras aparecem juntas decide a ordem e onde abrir.
 // Títulos e seções bastam para começar; o texto chega depois, por grupo (`juntarTexto`).
 // `buscas` são as palavras do leitor para cada página (campo `buscas:` do frontmatter,
-// reunido por scripts/gerar_buscas.py).
+// reunido por scripts/gerar_buscas.py); `trechos`, as de cada questão e item de Kardec.
 import MiniSearch, { type SearchResult } from "minisearch"
 
 export interface Pagina {
@@ -11,6 +11,10 @@ export interface Pagina {
   tags: string[]
 }
 export type Buscas = Record<string, string[]>
+/** slug → âncora → buscas que a questão ou o item responde */
+export type Trechos = Record<string, Record<string, string[]>>
+/** slug → definição da página, com a citação de Kardec */
+export type Respostas = Record<string, string>
 /** [âncora, título]. A primeira de cada página é a abertura: ["", ""] */
 export type Secao = [string, string]
 export interface Achado {
@@ -72,6 +76,8 @@ const PESO_TITULO_CONTEM = 1.5
 
 // A frase do campo `buscas:` é o trecho ideal: foi escrita para ser achada
 const PESO_FRASE = 1.4
+// As de cada questão são muitas e mais genéricas: valem um pouco menos que as da página
+const PESO_FRASE_TRECHO = 0.9
 const PESO_SECOES = 1.5
 // Quanto o melhor trecho pode aumentar a nota da página, e em quantas páginas procurá-lo
 const PESO_TRECHO = 2
@@ -123,6 +129,7 @@ export function criarBusca(
   paginas: Record<string, Pagina>,
   buscas: Buscas = {},
   secoes: Record<string, Secao[]> = {},
+  respostas: Respostas = {},
 ) {
   const slugs = Object.keys(paginas)
   const idDe = new Map(slugs.map((s, id) => [s, id]))
@@ -130,6 +137,7 @@ export function criarBusca(
   const indice = new MiniSearch({ fields: ["title", "buscas", "tags", "secoes"], ...opcoes })
   const indiceTexto = new MiniSearch({ fields: ["content"], ...opcoes })
   const textos = new Map<string, string[]>()
+  let trechos: Trechos = {}
   indice.addAll(
     slugs.map((s, id) => ({
       id,
@@ -141,13 +149,18 @@ export function criarBusca(
     })),
   )
 
+  /** As buscas de cada questão e item; antes do texto do grupo "kardec", que as leva ao índice */
+  function juntarTrechos(t: Trechos) {
+    trechos = t
+  }
+
   /** Texto de um grupo de páginas (slug → texto de cada seção) */
   function juntarTexto(grupo: Record<string, string[]>): Promise<void> {
     const novos = Object.keys(grupo).filter((s) => idDe.has(s) && !textos.has(s))
     for (const s of novos) textos.set(s, grupo[s])
     // em fatias, para não travar a tela do celular
     return indiceTexto.addAllAsync(
-      novos.map((s) => ({ id: idDe.get(s), content: grupo[s].join(" ") })),
+      novos.map((s) => ({ id: idDe.get(s), content: [...grupo[s], ...Object.values(trechos[s] ?? {}).flat()].join(" ") })),
       { chunkSize: 25 },
     )
   }
@@ -212,6 +225,18 @@ export function criarBusca(
     return r
   }
 
+  const cacheTrechos = new Map<string, (string | null)[][][]>()
+  /** As buscas de cada seção, na ordem de `secoes` */
+  function frasesDasSecoes(slug: string) {
+    let r = cacheTrechos.get(slug)
+    if (!r) {
+      const t = trechos[slug]
+      r = t ? (secoes[slug] ?? []).map(([a]) => (t[a] ?? []).map((f) => palavras(f).map(termo))) : []
+      if (t) cacheTrechos.set(slug, r)
+    }
+    return r
+  }
+
   const frases = slugs.map((s) => [paginas[s].title ?? "", ...(buscas[s] ?? [])].map((f) => palavras(f).map(termo)))
 
   /** De 0 a 1: quanto do que foi pedido está na seção, e quão junto */
@@ -246,13 +271,17 @@ export function criarBusca(
     const secs = secoes[slug] ?? []
     let r = { secao: 0, nota: 0 }
     const todas = palavrasDasSecoes(slug)
+    const doLeitor = frasesDasSecoes(slug)
     todas.forEach((ws, i) => {
       // a abertura do capítulo é o sumário: tem todas as palavras e não responde a nada
       if (i === 0 && todas.length > 1 && slug.startsWith("wiki/pentateuco/")) return
       if (SO_LINKS.test(semAcento(secs[i][1]))) return
       const titulo = palavras(secs[i][1]).map(termo)
-      const nota =
-        0.75 * notaDaSecao(ws, ps, total) + 0.25 * notaDaSecao(titulo, ps, total)
+      const frase = Math.max(0, ...(doLeitor[i] ?? []).map((f) => notaDaSecao(f, ps, total)))
+      const nota = Math.max(
+        0.75 * notaDaSecao(ws, ps, total) + 0.25 * notaDaSecao(titulo, ps, total),
+        PESO_FRASE_TRECHO * frase,
+      )
       if (nota > r.nota) r = { secao: i, nota }
     })
     return r
@@ -302,6 +331,41 @@ export function criarBusca(
       .map((slug) => ({ slug, secao: 0 }))
   }
 
+  /** A definição da página, quando a consulta é o assunto dela e não só o menciona */
+  function resposta(consulta: string, slug: string): string | undefined {
+    const texto = respostas[slug]
+    if (!texto) return
+    const ps = [...new Set(termos(consulta))].map(conhecer)
+    const igual = (f: (string | null)[]) => {
+      const ws = f.filter((w): w is string => w !== null)
+      return ws.length > 0 && ps.every((p) => ws.some((w) => casa(p, w) === 1 || p.grafias?.has(w))) &&
+        ws.every((w) => ps.some((p) => casa(p, w) === 1 || p.grafias?.has(w)))
+    }
+    return frases[idDe.get(slug)!].some(igual) ? texto : undefined
+  }
+
+  // título primeiro: é o nome do assunto; depois as buscas dos leitores
+  const completar = [
+    ...slugs.filter((s) => grupoDe(s) === "estudos").map((s) => paginas[s].title ?? ""),
+    ...Object.values(buscas).flat(),
+  ].map((frase) => ({ frase, alvo: palavras(frase).join(" ") }))
+
+  /** Buscas que continuam o que foi digitado: "por que so" → "por que sofremos" */
+  function sugerir(consulta: string, limite: number): string[] {
+    const inicio = palavras(consulta).join(" ")
+    if (inicio.length < 3) return []
+    const achadas = new Map<string, { frase: string; ordem: number }>()
+    for (const { frase, alvo } of completar) {
+      const ordem = alvo.startsWith(inicio) ? 0 : alvo.includes(` ${inicio}`) ? 1 : 2
+      if (ordem === 2 || alvo === inicio || achadas.has(alvo)) continue
+      achadas.set(alvo, { frase, ordem })
+    }
+    return [...achadas.values()]
+      .sort((a, b) => a.ordem - b.ordem || a.frase.length - b.frase.length)
+      .slice(0, limite)
+      .map((x) => x.frase)
+  }
+
   /** A referência digitada, se existir no site */
   function referencia(consulta: string): Achado | undefined {
     const r = lerReferencia(consulta)
@@ -320,7 +384,10 @@ export function criarBusca(
   }
 
   return {
+    juntarTrechos,
     juntarTexto,
+    resposta,
+    sugerir,
     buscar,
     buscarTag,
     referencia,

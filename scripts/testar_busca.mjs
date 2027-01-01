@@ -23,7 +23,10 @@ const { criarBusca, GRUPOS } = await import(
   pathToFileURL(join(quartz, "quartz/components/scripts/busca.ts")).href
 )
 const secoes = estatico("busca/secoes.json")
-const busca = criarBusca(estatico("contentIndex.json"), estatico("buscas.json"), secoes)
+const busca = criarBusca(
+  estatico("contentIndex.json"), estatico("buscas.json"), secoes, estatico("busca/respostas.json"),
+)
+busca.juntarTrechos(estatico("buscas-trechos.json"))
 for (const g of GRUPOS) await busca.juntarTexto(estatico(`busca/texto-${g}.json`))
 
 const ancora = (a) => secoes[a.slug][a.secao][0]
@@ -32,7 +35,10 @@ const endereco = (a) => a.slug + (ancora(a) && `#${ancora(a)}`)
 if (consultas.length > 0) {
   for (const c of consultas) {
     const r = busca.referencia(c)
-    console.log(`\n${c}\n  ${[...(r ? [r] : []), ...busca.buscar(c, 8)].map(endereco).join("\n  ") || "(nada)"}`)
+    const achados = busca.buscar(c, 8)
+    const destaque = achados[0] && busca.resposta(c, achados[0].slug)
+    console.log(`\nsugestões: ${busca.sugerir(c, 4).join(" · ") || "(nenhuma)"}\nresposta: ${destaque ?? "(nenhuma)"}`)
+    console.log(`\n${c}\n  ${[...(r ? [r] : []), ...achados].map(endereco).join("\n  ") || "(nada)"}`)
   }
 } else {
   const casos = json(new URL("../data/busca-casos.json", import.meta.url))
@@ -52,6 +58,12 @@ if (consultas.length > 0) {
     }
   }
   console.log(`busca: ${certos} de ${casos.length} consultas trazem a página esperada; ${trechosCertos} de ${trechos} abrem no trecho esperado`)
+  const falhas = []
+  if (!busca.sugerir("por que so", 4).some((s) => /^por que so/.test(s))) falhas.push("sugestões ao digitar")
+  if (!busca.resposta("o que é perispírito", "wiki/conceitos/perispirito")) falhas.push("resposta em destaque")
+  if (busca.resposta("perispírito dos animais", "wiki/conceitos/perispirito")) falhas.push("resposta em destaque fora do assunto")
+  for (const f of falhas) console.log(`::error::busca: ${f}`)
+  if (falhas.length) process.exit(1)
   if (certos < MINIMO * casos.length) {
     console.log(`::error::busca abaixo de ${MINIMO * 100}% dos casos`)
     process.exit(1)

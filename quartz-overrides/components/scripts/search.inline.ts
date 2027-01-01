@@ -5,7 +5,8 @@
 // (c) cada resultado abre na seção que responde; "LE 150" ou "ESE XVII, 4" leva ao ponto;
 // (d) cada resultado diz de que seção do site é; (e) textos em português;
 // (f) qualquer [data-busca] abre a busca; (g) sem espaço para a prévia, o cartão mostra o
-// trecho (antes, só abaixo de 600px); (h) o destaque ignora acento e plural.
+// trecho (antes, só abaixo de 600px); (h) o destaque ignora acento e plural; (i) buscas que
+// completam o que se digita; (j) a definição da página acima da lista, quando a busca é o assunto dela.
 import { ContentDetails } from "../../plugins/emitters/contentIndex"
 import { registerEscapeHandler, removeAllChildren } from "./util"
 import { Achado, GRUPOS, Secao, criarBusca } from "./busca"
@@ -20,6 +21,8 @@ interface Item {
   ancora: string
   content: string
   tags: string[]
+  /** definição da página, com a citação */
+  resposta?: string
 }
 
 // Can be expanded with things like "term" in the future
@@ -56,10 +59,11 @@ const garantirIndice = () => {
     // sem estes arquivos a busca ainda funciona, só com menos pistas
     baixar("busca/secoes").catch(() => ({})),
     baixar("buscas").catch(() => ({})),
-  ]).then(([d, s, b]) => {
+    baixar("busca/respostas").catch(() => ({})),
+  ]).then(([d, s, b, r]) => {
     data = d
     secoes = s
-    busca = criarBusca(d, b, s)
+    busca = criarBusca(d, b, s, r)
   }))
 }
 
@@ -71,8 +75,14 @@ function pedirTexto() {
   for (const g of GRUPOS) {
     if (gruposPedidos.has(g)) continue
     gruposPedidos.add(g)
-    baixar(`busca/texto-${g}`)
-      .then((t) => busca!.juntarTexto(t))
+    Promise.all([
+      baixar(`busca/texto-${g}`),
+      g === "kardec" ? baixar("buscas-trechos").catch(() => ({})) : undefined,
+    ])
+      .then(([texto, trechos]) => {
+        if (trechos) busca!.juntarTrechos(trechos)
+        return busca!.juntarTexto(texto)
+      })
       .then(() => {
         gruposFaltando.delete(g)
         aoChegarTexto()
@@ -162,6 +172,27 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
   const results = document.createElement("div")
   results.id = "results-container"
   appendLayout(results)
+  // entre a caixa de busca e a lista
+  document.getElementById("sugestoes")?.remove()
+  const sugestoes = document.createElement("div")
+  sugestoes.id = "sugestoes"
+  sugestoes.setAttribute("role", "group")
+  sugestoes.setAttribute("aria-label", "Completar a busca")
+  searchLayout?.before(sugestoes)
+  const mostrarSugestoes = (frases: string[]) =>
+    sugestoes.replaceChildren(
+      ...frases.map((frase) => {
+        const b = document.createElement("button")
+        b.type = "button"
+        b.textContent = frase
+        b.addEventListener("click", () => {
+          searchBar!.value = frase
+          searchBar!.focus()
+          procurar()
+        })
+        return b
+      }),
+    )
 
   if (enablePreview) {
     preview = document.createElement("div")
@@ -183,6 +214,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     if (preview) {
       removeAllChildren(preview)
     }
+    mostrarSugestoes([])
     if (searchLayout) {
       searchLayout.classList.remove("display-results")
     }
@@ -227,6 +259,8 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
 
     // If search is active, then we will render the first result and display accordingly
     if (!container?.classList.contains("active")) return
+    // numa sugestão, Enter e Tab são do próprio botão
+    if (sugestoes.contains(document.activeElement)) return
     if (e.key === "Enter") {
       // If result has focus, navigate to that one, otherwise pick first result
       if (results?.contains(document.activeElement)) {
@@ -303,7 +337,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     return new URL(resolveRelative(currentSlug, slug), location.toString())
   }
 
-  const resultToHTML = ({ slug, title, trecho, ancora, content, tags }: Item) => {
+  const resultToHTML = ({ slug, title, trecho, ancora, content, tags, resposta }: Item) => {
     const htmlTags = tags.length > 0 ? `<ul class="tags">${tags.join("")}</ul>` : ``
     const itemTile = document.createElement("a")
     itemTile.classList.add("result-card")
@@ -311,8 +345,11 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     itemTile.href = resolveUrl(slug).toString() + (ancora && `#${ancora}`)
     itemTile.dataset.ancora = ancora
     const secao = SECOES[slug.split("/")[1]] ?? ""
+    itemTile.classList.toggle("resposta", !!resposta)
     itemTile.innerHTML = `<small>${secao}</small><h3>${title}</h3>${trecho && `<p class="trecho">${trecho}</p>`}${htmlTags}${
-      enablePreview && preview && getComputedStyle(preview).display !== "none" ? "" : `<p>${content}</p>`
+      resposta
+        ? `<p>${escapeHTML(resposta)}</p>`
+        : enablePreview && preview && getComputedStyle(preview).display !== "none" ? "" : `<p>${content}</p>`
     }`
     itemTile.addEventListener("click", (event) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -429,8 +466,9 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     if (searchBar.value !== digitado) return // já digitou mais: vale a última
     currentSearchTerm = digitado
     searchLayout.classList.toggle("display-results", digitado !== "")
-    if (digitado === "") return
+    if (digitado === "") return mostrarSugestoes([])
     pedirTexto()
+    mostrarSugestoes(digitado.startsWith("#") || busca.referencia(digitado) ? [] : busca.sugerir(digitado, 4))
     searchType = digitado.startsWith("#") ? "tags" : "basic"
 
     let achados: Achado[]
@@ -462,7 +500,13 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     if (referencia) {
       achados = [referencia, ...achados.filter((a) => a.slug !== referencia.slug)]
     }
-    await displayResults(achados.map(formatForDisplay))
+    const itens = achados.map(formatForDisplay)
+    if (!referencia && searchType === "basic" && achados.length > 0) {
+      const resposta = busca.resposta(consulta, achados[0].slug)
+      // a definição é o começo da página: abrir lá, não na seção
+      if (resposta) itens[0] = { ...itens[0], resposta, ancora: "", trecho: "" }
+    }
+    await displayResults(itens)
   }
 
   aoChegarTexto = () => {

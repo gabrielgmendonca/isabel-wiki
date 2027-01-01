@@ -28,6 +28,20 @@ class BuscaDadosTests(unittest.TestCase):
             self.assertTrue((ROOT / f"{slug}.md").is_file(), slug)
             self.assertTrue(termos, slug)
 
+    def test_trechos_cobrem_cada_questao_e_item(self):
+        feitos = gb.ler_trechos()
+        paginas = {gb.slug(p): gb.trechos_de(p) for p in gb.capitulos()}
+        self.assertEqual(feitos.keys() - paginas.keys(), set())
+        for slug, ancoras in paginas.items():
+            # âncora que sobrou ou que falta: rodar gerar_buscas.py --gerar-trechos
+            self.assertEqual(set(feitos.get(slug, {})), set(ancoras), slug)
+
+    def test_trechos_leem_numero_e_romano(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "x.md"
+            p.write_text("# X\n\n## q. 1\n\n1. A?\n\n## Da morte.\n\ntexto\n\n## item IV\n\nB\n", encoding="utf-8")
+            self.assertEqual(gb.trechos_de(p), {"q-1": "1. A?", "item-iv": "B"})
+
     def test_limpar_deixa_o_termo_seguro_para_o_yaml(self):
         self.assertEqual(gb.limpar(['Lei: "do" retorno, já?', "carma", "Carma", " ", "além-túmulo"]),
                          ["lei do retorno já", "carma", "além-túmulo"])
