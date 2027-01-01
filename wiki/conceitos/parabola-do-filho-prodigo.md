@@ -11,7 +11,7 @@ buscas: [filho que gastou toda a herança, pai perdoa filho que voltou, filho qu
 
 ## Definição
 
-Parábola narrada por Jesus sobre o filho mais novo que, havendo reclamado sua herança, parte para terra distante, desperdiça os bens e, reduzido à miséria, retorna arrependido à casa paterna, onde é acolhido com festa pelo pai, para escândalo do irmão mais velho. Ensina sobre a eficácia do arrependimento, a misericórdia do Pai celestial e a certeza de que o futuro permanece aberto ao Espírito que decide reerguer-se. Kardec não lhe dedica comentário versículo a versículo, mas recorre a ela várias vezes contra as penas irrevogáveis: Jesus mostra Deus "pronto a receber o filho pródigo que voltou ao lar paterno" (C&I, 1ª parte, cap. VI) e "pronto sempre a estender os braços ao filho pródigo" (Gênese, cap. XVII, item 66). A imagem volta em instruções dos Espíritos (LE, q. 1009; ESE, cap. XIV, item 9).
+Parábola narrada por Jesus sobre o filho mais novo que, havendo reclamado sua herança, parte para terra distante, desperdiça os bens e, reduzido à miséria, retorna arrependido à casa paterna, onde é acolhido com festa pelo pai, para escândalo do irmão mais velho. Ensina sobre a eficácia do arrependimento, a misericórdia do Pai celestial e a certeza de que o futuro permanece aberto ao Espírito que decide reerguer-se. Kardec não lhe dedica comentário versículo a versículo, mas recorre a ela várias vezes contra as penas irrevogáveis: Jesus mostra Deus "solícito em receber o filho pródigo que voltasse ao lar paterno" (C&I, 1ª parte, cap. VI) e "pronto sempre a estender os braços ao filho pródigo" (Gênese, cap. XVII, item 66). A imagem volta em instruções dos Espíritos (LE, q. 1009; ESE, cap. XIV, item 9).
 
 ## Texto da parábola
 
@@ -72,5 +72,5 @@ Para Joanna, a parábola é, portanto, *"todo um conjunto de lições psicoterap
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V; cap. XXVII, item 4. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (Almeida Corrigida Fiel). S. Lucas, 15:11–32.
 - Kardec, Allan. *O Livro dos Espíritos*, q. 1000–1009. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII ("Código penal da vida futura"). Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII ("Código penal da vida futura"). Trad. Manuel Quintão. FEB.
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *[[wiki/obras/em-busca-da-verdade|Em Busca da Verdade]]*. Salvador: LEAL, 2009. Série Psicológica vol. 15. Caps. 1–3 (leitura junguiana extensa: ambos os filhos doentes; irmão mais velho como Abel mitológico; tradução do original grego pelas Sociedades Bíblicas Unidas).

@@ -18,7 +18,7 @@ Passou por perturbação intensa e prolongada. Dias após a morte, ainda se sent
 
 ## Lições principais
 
-1. **A vida inútil como falta grave.** Não ter feito mal não basta; não ter feito bem é faltar com o dever. Auguste reconhece: "Fui um ser inútil no mundo; não fiz nenhum bom emprego de minhas faculdades" (C&I, 2ª parte, cap. IV, "Auguste Michel").
+1. **A vida inútil como falta grave.** Não ter feito mal não basta; não ter feito bem é faltar com o dever. Auguste reconhece: "Fui no mundo um ser inútil; não fiz uso algum proveitoso das minhas faculdades" (C&I, 2ª parte, cap. IV, "Auguste Michel").
 2. **A prece junto ao túmulo tem efeito real.** A insistência do Espírito para que orassem sobre seu corpo sugere uma ação magnética mais poderosa para auxiliar o desprendimento quando a prece é feita nas proximidades dos restos mortais (C&I, 2ª parte, cap. IV, "Auguste Michel").
 3. **A materialidade da existência prolonga o apego ao corpo.** A separação difícil e a longa perturbação são consequência direta de uma vida inteiramente voltada para os gozos materiais (C&I, 2ª parte, cap. IV, "Auguste Michel").
 
@@ -31,4 +31,4 @@ Passou por perturbação intensa e prolongada. Dias após a morte, ainda se sent
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Auguste Michel". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Auguste Michel". Trad. Manuel Quintão. FEB.

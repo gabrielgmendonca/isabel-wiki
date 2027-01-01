@@ -28,7 +28,7 @@ Chico começa dizendo que o Espiritismo não traz a solução como novidade, poi
 
 **Nas obras de Chico Xavier.** Emmanuel afirma que "a morte não apresenta perturbações à consciência reta e ao coração amante da verdade e do amor, dos que viveram na Terra tão somente para o cultivo da prática do bem" (Emmanuel / Chico Xavier, [[wiki/obras/o-consolador|*O Consolador*]], sem numeração no raw).
 
-**No Pentateuco.** Kardec liga a rapidez do desprendimento à elevação moral: a "atividade intelectual e moral" opera "um começo de desprendimento, mesmo durante a vida do corpo", de modo que, na morte, ele é "quase instantâneo" (LE, q. 155a). Também escreve que, à medida que compreende a vida futura, o homem espera o fim "com mais calma, resignação e sem temor" (C&I, 1ª parte, cap. II, item 3). Ver [[wiki/conceitos/desligamento-do-espirito]] e [[wiki/conceitos/medo]].
+**No Pentateuco.** Kardec liga a rapidez do desprendimento à elevação moral: a "atividade intelectual e moral" opera "um começo de desprendimento, mesmo durante a vida do corpo", de modo que, na morte, ele é "quase instantâneo" (LE, q. 155a). Também escreve que, à medida que compreende a vida futura, o homem espera o fim "calmo, resignado e serenamente" (C&I, 1ª parte, cap. II, item 3). Ver [[wiki/conceitos/desligamento-do-espirito]] e [[wiki/conceitos/medo]].
 
 ### O avião de 1959: "morra com educação"
 
@@ -43,7 +43,7 @@ Chico conta, com humor, o voo de 1959 de Uberaba a Belo Horizonte: o avião incl
 
 **Nas obras de Chico Xavier.** Emmanuel reconhece que a desencarnação por acidente traz dor: "A desencarnação por acidentes, os casos fulminantes de desprendimento proporcionam sensações muito dolorosas à alma desencarnada, em vista da situação de surpresa" (Emmanuel / Chico Xavier, [[wiki/obras/o-consolador|*O Consolador*]], sem numeração no raw). O conselho do episódio é preparar-se antes.
 
-**No Pentateuco.** Kardec reconhece que o temor da passagem é comum mesmo a quem crê na vida futura e que "a morte pode ser mais ou menos penosa" conforme a lentidão da separação (C&I, 2ª parte, cap. I, itens 1 e 4). A resposta é a mesma de Chico: encarar a morte "de seu verdadeiro ponto de vista" (C&I, 1ª parte, cap. II, item 4).
+**No Pentateuco.** Kardec reconhece que o temor da passagem é comum mesmo a quem crê na vida futura e que "a morte pode ser mais ou menos penosa" conforme a lentidão da separação (C&I, 2ª parte, cap. I, itens 1 e 4). A resposta é a mesma de Chico: encarar a morte "sob o seu verdadeiro ponto de vista" (C&I, 1ª parte, cap. II, item 4).
 
 ### Mortes coletivas: provações que coletivamente adquirimos
 
@@ -103,7 +103,7 @@ Chico atribui a Emmanuel a legitimidade da cremação para quem a deseja, com a 
 
 Aqui Chico remete expressamente a *O Consolador* e acrescenta a razão climática: nos climas tropicais e subtropicais a espera deve ser maior. Repete o mínimo de 72 horas em câmara fria.
 
-Kardec não trata da cremação e afirma que, depois da separação completa, o corpo "pode ser impunemente mutilado, pois não sente nada" (C&I, 2ª parte, cap. I, item 3). A orientação de Emmanuel e Chico não contradiz isso: a cautela vale enquanto restam elos entre o perispírito e o corpo, o que concorda com a separação gradual descrita em LE, q. 155a e C&I, 2ª parte, cap. I, item 4. O prazo de 72 horas é a forma prática que Chico dá, em 1971, a essa cautela.
+Kardec não trata da cremação e afirma que, depois da separação completa, o corpo "pode ser impunemente mutilado que nada sentirá" (C&I, 2ª parte, cap. I, item 3). A orientação de Emmanuel e Chico não contradiz isso: a cautela vale enquanto restam elos entre o perispírito e o corpo, o que concorda com a separação gradual descrita em LE, q. 155a e C&I, 2ª parte, cap. I, item 4. O prazo de 72 horas é a forma prática que Chico dá, em 1971, a essa cautela.
 
 **Nas obras de Chico Xavier.** Ver o trecho de *O Consolador* citado acima: a piedade com o cadáver nas primeiras horas, "em vista dos fluidos orgânicos que ainda solicitam a alma para as sensações da existência material" (Emmanuel / Chico Xavier, [[wiki/obras/o-consolador|*O Consolador*]], sem numeração no raw).
 

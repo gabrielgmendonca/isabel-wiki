@@ -95,5 +95,5 @@ Status: tratamento concluído por referência (mesma decisão de [[wiki/obras/ep
 - *Bíblia Sagrada* (Almeida Corrigida Fiel). Epístola a Filêmon (capítulo único, 25 versículos). Edição: [[wiki/biblia/filemom/1]].
 - *Bíblia Sagrada* (ACF). Epístola aos Colossenses 4:7–17 (círculo de cooperadores; Onésimo em Cl 4:9).
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 909 (esforço próprio), q. 803–824 (Lei de Igualdade), q. 829–832 (escravidão contra a lei natural), q. 843 ss. (livre-arbítrio e mérito).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII, item 21 (cada um responde só pelas próprias faltas).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. VII, item 21 (cada um responde só pelas próprias faltas).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. V (bem-aventurados os aflitos; a Providência); cap. XI (amar o próximo); cap. XIII (fazer o bem sem ostentação); cap. XV (fora da caridade não há salvação); cap. XVII (sede perfeitos).

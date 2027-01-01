@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, C&I, Gênese, Léon Denis]
 tags: [morte, desencarnacao, separacao-alma-corpo, perispirito, vida-espirita, perturbacao, obra/le, obra/ci, obra/genese, autor/kardec, autor/leon-denis, grau/intermediario, tema/vida-futura, tema/encarnacao]
-atualizado_em: 2026-06-10
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [o que acontece quando morremos espiritismo, alma se separa do corpo, perturbação espiritual depois da morte, individualidade após a morte, o que espíritos sentem ao morrer, apreensão diante da morte]
 ---
@@ -37,15 +37,15 @@ Após a morte, há um período de **perturbação** em que o Espírito, ainda co
 
 ### Apreensão diante da morte (1ª parte, cap. II)
 
-Kardec analisa por que os homens temem a morte: a incerteza do futuro, o medo do nada e as ameaças de castigo eterno. Mostra que o espírita, por compreender a continuidade da vida e a temporalidade das penas, não se apreende diante da morte: ela lhe chega "como a porta da vida, e não como a porta do nada" (C&I, 1ª parte, cap. II).
+Kardec analisa por que os homens temem a morte: a incerteza do futuro, o medo do nada e as ameaças de castigo eterno. Mostra que o espírita, por compreender a continuidade da vida e a temporalidade das penas, não se apreende diante da morte: ele a espera "como quem aguarda a libertação pela porta da vida, e não do nada" (C&I, 1ª parte, cap. II).
 
 ### Mecanismo fluídico da passagem (2ª parte, cap. I)
 
-A separação alma-corpo é um processo **gradual**, não instantâneo: "o fluido perispiritual se liberta pouco a pouco de todos os órgãos, de modo que a separação não é completa e absoluta a não ser quando não resta mais um único átomo do perispírito unido a uma molécula do corpo" (C&I, 2ª parte, cap. I, item 4).
+A separação alma-corpo é um processo **gradual**, não instantâneo: "o fluido perispiritual só pouco a pouco se desprende de todos os órgãos, de sorte que a separação só é completa e absoluta quando não mais reste um átomo do perispírito ligado a uma molécula do corpo" (C&I, 2ª parte, cap. I, item 4).
 
 Quatro casos extremos (item 5): (1) desprendimento completo antes da morte — nenhum sofrimento; (2) coesão máxima — dilaceramento doloroso; (3) coesão fraca — separação fácil; (4) pontos de contato residuais após a morte — a alma sente os efeitos da decomposição.
 
-O **estado moral** é a causa principal: "A afinidade entre o corpo e o perispírito é proporcional ao apego do Espírito à matéria" (C&I, 2ª parte, cap. I, item 8). Para o Espírito desmaterializado, a morte é "um sono de alguns instantes, isento de todo sofrimento, e cujo despertar é cheio de suavidade" (C&I, 2ª parte, cap. I, item 13).
+O **estado moral** é a causa principal: "A afinidade entre o corpo e o perispírito é proporcional ao apego à matéria" (C&I, 2ª parte, cap. I, item 8). Para o Espírito desmaterializado, a morte é "qual um sono breve, isento de agonia, e cujo despertar é suavíssimo" (C&I, 2ª parte, cap. I, item 13).
 
 Ver [[wiki/conceitos/perturbacao]] para o estado pós-morte detalhado.
 
@@ -80,5 +80,5 @@ Tese clínica: **psicoterapia preventiva** da educação contínua sobre a morte
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*, Parte 2, Cap. III (q. 149–165). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. II; 2ª parte, cap. I. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. II; 2ª parte, cap. I. Trad. Manuel Quintão. FEB.
 - Denis, Léon. *O Grande Enigma*, cap. XV. Trad. Maria Lucia Alcantara de Carvalho. CELD, 2011.

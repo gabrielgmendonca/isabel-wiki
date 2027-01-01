@@ -2,7 +2,7 @@
 tipo: divergencia
 fontes: [LE, C&I, OPS, NT, Emmanuel/Chico Xavier, André Luiz/Chico Xavier+Waldo Vieira, Chico Xavier]
 tags: [reencarnacao, sexo, homossexualidade, leon-denis, paulo, romanos, emmanuel, andre-luiz, obra/le, obra/ci, autor/chico-xavier, autor/emmanuel, autor/andre-luiz, autor/kardec, autor/leon-denis, autor/paulo, grau/avancado, lei/justica-amor-caridade, tema/encarnacao, tema/moral]
-atualizado_em: 2026-10-04
+atualizado_em: 2027-01-01
 status: aberta
 ---
 
@@ -29,9 +29,9 @@ O argumento de Kardec é pedagógico-evolutivo: ambos os sexos oferecem "provaç
 
 Em *O Céu e o Inferno*, o Espírito do Sr. Sanson confirma e aprofunda:
 
-> "Não fazemos questão de ser de natureza masculina ou feminina: os Espíritos não se reproduzem. Deus cria-os à sua vontade, e se, para seus desígnios maravilhosos, ele quis que os Espíritos se reencarnem na terra, ele precisou acrescentar a reprodução das espécies pelo macho e a fêmea. Mas, vós o sentis, sem que seja preciso nenhuma explicação, os Espíritos não podem ter sexo." (C&I, 2ª parte, cap. II, item 11 — diálogo com o Sr. Sanson)
+> "Não temos motivo para ser de natureza masculina ou feminina: os Espíritos não se reproduzem. Deus criou-os como quis, e tendo segundo seus maravilhosos desígnios de dar-lhes a encarnação, sobre a Terra, subordinou-os aí às leis de reprodução das espécies, caracterizada pela junção dos sexos. Mas vós deveis senti-lo, sem mais explicação, que os Espíritos não podem ter sexo." (C&I, 2ª parte, cap. II, item 11 — diálogo com o Sr. Sanson)
 
-Na observação de Kardec a essa resposta, ele esclarece que Espíritos inferiores — ainda não desmaterializados — podem crer que ainda são homens ou mulheres, conservando "as mesmas paixões e os mesmos desejos". São esses que, ao se comunicarem, afirmam a existência de sexo nos Espíritos, gerando contradição aparente. Kardec explica: "o erro não é dos Espíritos, mas daqueles que os interrogam e não se dão ao trabalho de aprofundar as questões" (C&I, 2ª parte, cap. II, item 11).
+Na observação de Kardec a essa resposta, ele esclarece que Espíritos inferiores — ainda não desmaterializados — podem crer que ainda são homens ou mulheres, conservando "as mesmas paixões e desejos". São esses que, ao se comunicarem, afirmam a existência de sexo nos Espíritos, gerando contradição aparente. Kardec explica: "sendo o erro menos deles que de quem os interroga sem se dar ao trabalho de aprofundar as questões" (C&I, 2ª parte, cap. II, item 11).
 
 ## Posição de Léon Denis
 
@@ -238,7 +238,7 @@ Para a sistematização completa da doutrina joanniana sobre sexualidade (oito e
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*, q. 200–202. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 2ª parte, cap. II — "Espíritos felizes", item 11 (diálogo com o Sr. Sanson). Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 2ª parte, cap. II — "Espíritos felizes", item 11 (diálogo com o Sr. Sanson). Trad. Manuel Quintão. FEB.
 - Denis, Léon. *O Problema do Ser e do Destino*, cap. 13 — "As Vidas Sucessivas. A Reencarnação e suas Leis". Trad. Homero Dias de Carvalho. CELD, 2011.
 - *Bíblia Sagrada* (ACF). Epístola aos Romanos, 1:26–27.
 - XAVIER, Francisco Cândido; VIEIRA, Waldo (André Luiz). *Sexo e Destino*, Parte 2, cap. 9. Rio de Janeiro: FEB, 1963. Edição: [[raw/mediuns/chico-xavier/andre-luiz/sexo-e-destino]].

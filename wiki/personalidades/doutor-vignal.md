@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I, RE]
 tags: [ceu-e-inferno, espiritos-felizes, doutor-vignal, espirito-vivo, desprendimento, obra/ci, obra/re, autor/kardec, grau/intermediario, tema/mediunidade]
-atualizado_em: 2026-05-02
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -10,7 +10,7 @@ status: ativo
 
 ## Identificação
 
-Membro titular da Sociedade Parisiense de Estudos Espíritas. Residente em **Sully**. Faleceu em **25 de março de 1865**, segundo a *Revista Espírita* (mai/1865); C&I traz 27 de março. Na véspera do enterro, um sonâmbulo lúcido descreveu o trabalho de separação do Espírito como "uma massa que se agita, e como algo que faz esforços para se desprender". Evocado na Sociedade de Paris em **31 de março de 1865** (médium Sr. Diesliens) — caso publicado em [[wiki/obras/revista-espirita-1865|RE mai/1865]] ("Palestras de além-túmulo - O Doutor Vignal") e registrado em [[wiki/obras/ceu-e-inferno]].
+Membro titular da Sociedade Parisiense de Estudos Espíritas. Residente em **Sully**. Faleceu em **25 de março de 1865**, segundo a *Revista Espírita* (mai/1865); C&I traz 27 de março. Na véspera do enterro, um sonâmbulo lúcido descreveu o trabalho de separação do Espírito como "uma quantidade de massa que se agita e alguma coisa que parece fazer esforços para se lhe desprender". Evocado na Sociedade de Paris em **31 de março de 1865** (médium Sr. Diesliens) — caso publicado em [[wiki/obras/revista-espirita-1865|RE mai/1865]] ("Palestras de além-túmulo - O Doutor Vignal") e registrado em [[wiki/obras/ceu-e-inferno]].
 
 **Cinco anos antes**, em **3 de fevereiro de 1860**, o Dr. Vignal foi voluntariamente o **segundo sócio** a oferecer-se para o estudo experimental do Espírito de pessoa viva, na esteira do precedente do [[wiki/personalidades/conde-de-r-c|Conde de R… C…]] (jan/1860). A sessão é publicada em [[wiki/obras/revista-espirita-1860]] (mar/1860, "Estudo sobre o Espírito das pessoas vivas").
 
@@ -44,15 +44,15 @@ Caso material para [[wiki/conceitos/emancipacao-da-alma]] e [[wiki/conceitos/bic
 
 Feliz. Encontrou confirmação plena de todos os pensamentos que emitira sobre a doutrina espírita. O dilaceramento foi bastante rápido, mais do que seu "pouco mérito" fazia esperar, graças ao concurso das preces dos colegas:
 
-> "Sou tão feliz quanto se pode ser, quando se vê plenamente confirmados todos os pensamentos secretos que emitimos sobre uma doutrina consoladora e reparadora." (C&I, 2ª parte, cap. II, "O Doutor Vignal")
+> "Sou tão feliz quanto possível, vendo plenamente confirmados os secretos pensamentos concebíveis em relação a uma doutrina confortante e consoladora." (C&I, 2ª parte, cap. II, "O doutor Vignal")
 
-Descreveu a separação como uma "oscilação descontínua, uma espécie de arrastamento em dois sentidos opostos" até que o Espírito triunfou. Não deixou completamente o corpo senão no momento em que foi baixado à terra. Expressou desejo ardente de continuar frequentando as sessões da Sociedade.
+Descreveu a separação como uma "oscilação intermitente, um como arrastamento em sentidos opostos" até que o Espírito triunfou. Não deixou completamente o corpo senão no momento em que foi baixado à terra. Expressou desejo ardente de continuar frequentando as sessões da Sociedade.
 
 ## Lições principais
 
-1. **A diferença entre o desprendimento em vida e a libertação definitiva.** Vignal comparou o estudo feito com ele vivo (em 1860) com seu estado atual: antes a matéria o apertava com "rede inflexível"; agora estava livre, com um vasto campo à frente (C&I, 2ª parte, cap. II, "O Doutor Vignal").
-2. **O papel das preces na facilitação do desencarne.** As preces e a assistência dos colegas espíritas aceleraram seu dilaceramento, confirmando a eficácia da oração pelos moribundos e recém-desencarnados (C&I, 2ª parte, cap. II, "O Doutor Vignal").
-3. **A humildade diante do caminho a percorrer.** Mesmo feliz, reconheceu ter muito a aprender e submeteu-se ao guia espiritual que moderava seu entusiasmo, mostrando que a felicidade não exclui a necessidade de progresso (C&I, 2ª parte, cap. II, "O Doutor Vignal").
+1. **A diferença entre o desprendimento em vida e a libertação definitiva.** Vignal comparou o estudo feito com ele vivo (em 1860) com seu estado atual: antes a matéria o apertava com "rede inflexível"; agora estava livre, com um vasto campo à frente (C&I, 2ª parte, cap. II, "O doutor Vignal").
+2. **O papel das preces na facilitação do desencarne.** As preces e a assistência dos colegas espíritas aceleraram seu dilaceramento, confirmando a eficácia da oração pelos moribundos e recém-desencarnados (C&I, 2ª parte, cap. II, "O doutor Vignal").
+3. **A humildade diante do caminho a percorrer.** Mesmo feliz, reconheceu ter muito a aprender e submeteu-se ao guia espiritual que moderava seu entusiasmo, mostrando que a felicidade não exclui a necessidade de progresso (C&I, 2ª parte, cap. II, "O doutor Vignal").
 
 ## Páginas relacionadas
 
@@ -69,6 +69,6 @@ Descreveu a separação como uma "oscilação descontínua, uma espécie de arra
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "O Doutor Vignal". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "O doutor Vignal". Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *Revista Espírita*, mar/1860, "Estudo sobre o Espírito das pessoas vivas — O Dr. Vignal" (sessão de 03/02/1860). Edição local: [[raw/kardec/revista-espirita/1860/01-janeiro|raw/kardec/revista-espirita/1860/]].
 - Kardec, Allan. *Revista Espírita*, mai/1865, "Palestras de além-túmulo - O Doutor Vignal" (evocação de 31/03/1865 na SPEE, médium Sr. Diesliens). Edição local: [[raw/kardec/revista-espirita/1865/05-maio|raw/kardec/revista-espirita/1865/05-maio]].

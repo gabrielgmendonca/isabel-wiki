@@ -14,12 +14,12 @@ François-Victor-Simon Louvet, antigo puxador de sirga, 67 anos. Vivia em misér
 
 ## Situação no mundo espiritual
 
-Mesmo após quase seis anos, Louvet ainda revive incessantemente a queda da torre: vê o vazio abaixo de si, sente-se caindo e despedaçando-se nas pedras. Suplica por preces e compara seu sofrimento a uma fome invisível. A incerteza sobre quanto tempo durará essa condição agrava suas angústias (C&I, 2ª parte, cap. V, "Louvet François-Simon").
+Mesmo após quase seis anos, Louvet ainda revive incessantemente a queda da torre: vê o vazio abaixo de si, sente-se caindo e despedaçando-se nas pedras. Suplica por preces e compara seu sofrimento a uma fome invisível. A incerteza sobre quanto tempo durará essa condição agrava suas angústias (C&I, 2ª parte, cap. V, "François-Simon Louvet").
 
 ## Lições principais
 
-1. **Repetição indefinida do ato** — O suicida revive o momento da morte como um suplício contínuo, sem saber quando cessará. Kardec observa que isso "não equivale ao inferno e suas chamas?" (C&I, 2ª parte, cap. V, "Louvet François-Simon").
-2. **Miséria não justifica o suicídio** — Faltou-lhe coragem e fé; em vez de olhar para o alto, entregou-se ao desespero. O guia do médium esclareceu que ele "pôs fim à sua triste prova" prematuramente (C&I, 2ª parte, cap. V, "Louvet François-Simon").
+1. **Repetição indefinida do ato** — O suicida revive o momento da morte como um suplício contínuo, sem saber quando cessará. Kardec observa que isso "não equivale ao inferno com suas chamas?" (C&I, 2ª parte, cap. V, "François-Simon Louvet").
+2. **Miséria não justifica o suicídio** — Faltou-lhe coragem e fé; em vez de olhar para o alto, entregou-se ao desespero. O guia do médium esclareceu que ele pôs termo prematuramente "à sua triste provação" (C&I, 2ª parte, cap. V, "François-Simon Louvet").
 3. **Espontaneidade das comunicações** — Louvet veio por iniciativa própria, sem que ninguém pensasse nele, o que exclui a hipótese de imaginação dos presentes.
 
 ## Páginas relacionadas
@@ -31,4 +31,4 @@ Mesmo após quase seis anos, Louvet ainda revive incessantemente a queda da torr
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V, "Louvet François-Simon (do Havre)". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V, "François-Simon Louvet". Trad. Manuel Quintão. FEB.

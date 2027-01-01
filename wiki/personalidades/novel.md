@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-sofredores, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura, tema/sofrimento]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -19,7 +19,7 @@ Sofreu intensamente após a morte. O desprendimento foi difícil por causa dos f
 ## Lições principais
 
 1. **A consciência desperta como castigo.** Após a morte, a revelação súbita de todas as faltas cometidas em todas as encarnações produz vergonha esmagadora e dilaceramento da consciência (C&I, 2ª parte, cap. IV, "Novel").
-2. **Sofrimento espiritual supera o físico.** "Vossas frágeis dores, abrandadas pela esperança, temperadas pelas distrações, mortas pelo esquecimento, jamais poderão fazer-vos compreender as angústias de uma alma que sofre sem trégua" (C&I, 2ª parte, cap. IV, "Novel").
+2. **Sofrimento espiritual supera o físico.** "As vossas frágeis dores, amenizadas pela esperança, atenuadas por distrações ou mortas pelo esquecimento, não vos darão nunca a ideia das angústias de uma alma que sofre sem tréguas" (C&I, 2ª parte, cap. IV, "Novel").
 3. **A evocação como instrumento de salvação.** O primeiro sentimento doce e terno veio quando o médium o chamou; a verdade penetrou-o, orou, e Deus o ouviu (C&I, 2ª parte, cap. IV, "Novel").
 
 ## Páginas relacionadas
@@ -31,4 +31,4 @@ Sofreu intensamente após a morte. O desprendimento foi difícil por causa dos f
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Novel". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Novel". Trad. Manuel Quintão. FEB.

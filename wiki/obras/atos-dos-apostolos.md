@@ -199,5 +199,5 @@ Passagens-chave para a leitura espírita (convergência nossa; Kardec não as ci
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. I, XI, XIII, XVII, XIX, XXIII.
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, caps. XIV, XVI, XXIII, XXIX.
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. caps. XIV–XV.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. Esp. 1ª parte, caps. III, VI–VII.
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. Esp. 1ª parte, caps. III, VI–VII.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 400–418, 658–664, 1006–1009.

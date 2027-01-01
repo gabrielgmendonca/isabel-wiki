@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, criminosos-arrependidos, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -14,9 +14,9 @@ Espírito que se apresentou espontaneamente a um médium em Bordeaux, em março 
 
 ## Situação no mundo espiritual
 
-Benoist descrevia sofrimentos semelhantes às pinturas tradicionais do inferno: "fogo que me devora", sede que irrita meus lábios, "todos os elementos se encarniçam contra mim". Via seus carrascos — as próprias vítimas — com aparências conhecidas. Não conseguia pronunciar o nome de Deus. Seu arrependimento veio apenas após longo sofrimento. Com a ajuda da prece e da evocação, começou a sentir esperança e a compreender que suas penas não seriam eternas (C&I, 2ª parte, cap. VI, "Benoist").
+Benoist descrevia sofrimentos semelhantes às pinturas tradicionais do inferno: "fogo que me devora", sede que irrita meus lábios, "os elementos todos se encarniçam contra mim". Via seus carrascos — as próprias vítimas — com aparências conhecidas. Não conseguia pronunciar o nome de Deus. Seu arrependimento veio apenas após longo sofrimento. Com a ajuda da prece e da evocação, começou a sentir esperança e a compreender que suas penas não seriam eternas (C&I, 2ª parte, cap. VI, "Benoist").
 
-O guia espiritual do médium (Paulin) explicou que Benoist era "tanto mais culpado quanto tinha a inteligência, a instrução e o esclarecimento para se guiar", tendo falhado com conhecimento de causa.
+O guia espiritual do médium (Paulin) explicou que a culpa de Benoist era maior porque "possuía inteligência, instrução e luzes para guiar-se", tendo falhado com conhecimento de causa.
 
 ## Lições principais
 
@@ -34,4 +34,4 @@ O guia espiritual do médium (Paulin) explicou que Benoist era "tanto mais culpa
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Benoist". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VI, "Benoist". Trad. Manuel Quintão. FEB.

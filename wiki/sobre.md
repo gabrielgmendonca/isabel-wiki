@@ -39,7 +39,7 @@ Os livros de Kardec e o Novo Testamento são transcrições das edições citada
 | *O Livro dos Espíritos* | Guillon Ribeiro (FEB) |
 | *O Livro dos Médiuns* | Guillon Ribeiro (FEB) |
 | *O Evangelho segundo o Espiritismo* | Guillon Ribeiro (FEB) |
-| *O Céu e o Inferno* | Maria Leonor Loureiro (IPEAK) |
+| *O Céu e o Inferno* | Manuel Quintão (FEB) |
 | *A Gênese* | Guillon Ribeiro (FEB) |
 | Novo Testamento | Almeida Corrigida e Fiel |
 

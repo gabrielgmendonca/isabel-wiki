@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, ESE, C&I, André Luiz/Chico Xavier, Chico Xavier]
 tags: [suicidio, morte, lei-de-conservacao, sofrimento, expiacao, suicidio-moral, suicidio-indireto, alienacao-mental, andre-luiz, nosso-lar, no-mundo-maior, obra/le, obra/ese, obra/ci, lei/conservacao, autor/andre-luiz, autor/chico-xavier, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-10-04
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [quem se mata sofre depois, suicida sofre depois da morte, suicida vai para o umbral, consequências espirituais do suicídio, suicídio é pecado espiritual, suicida reencontra a família, alienação mental e suicídio disfarçado, deformidade de nascença por suicídio, suicídio não resolve nada]
 ---
@@ -73,17 +73,17 @@ Ver [[wiki/obras/evangelho-segundo-o-espiritismo]].
 
 A 2ª parte, cap. V de *O Céu e o Inferno* apresenta **nove relatos de Espíritos suicidas** evocados após a morte — a demonstração empírica mais extensa do Pentateuco sobre o tema. Os casos ilustram:
 
-- **Persistência do laço corpo-perispírito** — o suicida da Samaritaine sente-se ainda preso ao corpo: asfixia no caixão e sente os vermes que o roem (C&I, 2ª parte, cap. V, "O suicida da Samaritaine").
-- **Separação em vez de reencontro** — uma mãe se enforca logo após a morte do filho, para segui-lo, e a pena é justamente não o encontrar no mundo espiritual (C&I, 2ª parte, cap. V, "Uma mãe e seu filho").
-- **A intenção atenua, mas não absolve** — o pai que se mata para livrar o filho do serviço militar terá a punição "menos longa", mas "a ação praticada não é menos má" (C&I, 2ª parte, cap. V, "O pai e o recruta", q. 3).
-- **Incredulidade desmentida** — um ateu que se matou por "tédio da vida sem esperança" sofre por ser "obrigado a crer em tudo que negava" (C&I, 2ª parte, cap. V, "Um ateu", q. 5 e 7).
+- **Persistência do laço corpo-perispírito** — o suicida da Samaritaine sente-se ainda preso ao corpo: asfixia no caixão e sente os vermes que o roem (C&I, 2ª parte, cap. V, "O suicida da Samaritana").
+- **Separação em vez de reencontro** — uma mãe se enforca logo após a morte do filho, para segui-lo, e a pena é justamente não o encontrar no mundo espiritual (C&I, 2ª parte, cap. V, "Mãe e filho").
+- **A intenção atenua, mas não absolve** — o pai que se mata para livrar o filho do serviço militar terá a punição "menos longa", mas "nem por isso a ação deixa de ser má" (C&I, 2ª parte, cap. V, "O pai e o conscrito", q. 3).
+- **Incredulidade desmentida** — um ateu que se matou por "tédio de uma vida sem esperança" sofre pelo constrangimento de "crer em tudo quanto negava" (C&I, 2ª parte, cap. V, "Um ateu", q. 5 e 7).
 - **Nenhuma circunstância justifica** — miséria, tédio, paixão amorosa: em nenhum dos casos o suicídio alivia o Espírito.
 
 Todos os relatos confirmam o princípio do LE: o suicídio não liberta, aprisiona. Ver as entidades individuais em [[wiki/obras/ceu-e-inferno]].
 
 **Suicídio moral em C&I.** Os 9 casos do cap. V são todos suicídios voluntários diretos; nenhum é tipificado como suicídio moral da q. 952. A dinâmica de vida materializada que esse conceito pressupõe aparece, contudo, em dois Espíritos sofredores do cap. IV — embora Kardec não os classifique tecnicamente como suicidas:
 
-- **[[wiki/personalidades/auguste-michel]]** — "moço rico, estroina, gozando à larga e exclusivamente da vida material" (C&I, 2ª parte, cap. IV, "Auguste Michel"). A morte foi por acidente (queda de carro), não consequência médica direta dos excessos; o paralelo com o suicídio moral está na materialidade da existência e na perturbação prolongada que daí decorre.
+- **[[wiki/personalidades/auguste-michel]]** — "moço rico, boêmio, gozando larga e exclusivamente a vida material" (C&I, 2ª parte, cap. IV, "Auguste Michel"). A morte foi por acidente (queda de carro), não consequência médica direta dos excessos; o paralelo com o suicídio moral está na materialidade da existência e na perturbação prolongada que daí decorre.
 - **[[wiki/personalidades/arrependimento-de-um-dissoluto]]** — vida sacrificada aos instintos brutais e aos gozos materiais (C&I, 2ª parte, cap. IV). Causa da morte não especificada; o relato ilustra o que LE q. 952 chama de bestialidade acrescida do esquecimento de Deus.
 
 ## Desdobramentos
@@ -178,7 +178,7 @@ O tema é central em palestras espíritas sobre prevenção e acolhimento. A abo
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 4, cap. I — "Das penas e gozos terrestres", q. 943–957 (q. 952 = suicídio moral); também Parte 3, cap. V — "Lei de conservação", q. 702–727.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V, itens 14–16 — "Suicídio e loucura". Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V — "Suicidas"; cap. IV — "Auguste Michel" e "Arrependimento de um dissoluto". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. V — "Suicidas"; cap. IV — "Auguste Michel" e "Exprobrações de um boêmio". Trad. Manuel Quintão. FEB.
 - Xavier, Francisco Cândido (André Luiz). *Nosso Lar*. Rio de Janeiro: FEB, 1944. Caps. 1–4 (suicida inconsciente; diagnóstico perispiritual). Edição: [[raw/mediuns/chico-xavier/andre-luiz/nosso-lar]].
 - Xavier, Francisco Cândido (André Luiz). *No Mundo Maior*. Rio de Janeiro: FEB, 1947. Cap. 16 (alienação mental como suicídio dissimulado). Edição: [[raw/mediuns/chico-xavier/andre-luiz/no-mundo-maior]].
 - PEREIRA, Yvonne do Amaral (Camilo Castelo Branco / Léon Denis). *Memórias de um Suicida*. Rio de Janeiro: FEB, 1955. Referência mediúnica clássica sobre o tema (Vale dos Suicidas; reencarnação como retomada da prova; causa pregressa). Ver [[wiki/obras/memorias-de-um-suicida]].

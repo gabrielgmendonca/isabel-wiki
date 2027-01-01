@@ -2,7 +2,7 @@
 tipo: divergencia
 fontes: [LE, C&I, ESE, Gênese, NT]
 tags: [divergencia, justica-divina, penas-temporarias, atos, ananias, obra/le, obra/ci, obra/ese, obra/genese, autor/kardec, grau/avancado, tema/sofrimento, tema/vida-futura]
-atualizado_em: 2026-12-25
+atualizado_em: 2027-01-01
 status: aberta
 ---
 
@@ -26,13 +26,13 @@ Lida à letra, a passagem apresenta:
 
 A justiça divina, na doutrina de Kardec, é **progressiva, reparadora e nunca sumária**:
 
-1. **Penas temporárias e educativas.** As penas futuras são proporcionais e corretivas, jamais eternas: "Estando a duração do castigo subordinada à melhoria, daí resulta que o Espírito culpado que jamais se melhorasse sofreria sempre" (C&I, 1ª parte, cap. VII, item 14.º). Elas "são ao mesmo tempo castigos e remédios que devem ajudar a curar as feridas do mal" (item 30.º), e não condenações arbitrárias: "toda imperfeição, e toda falta que dela decorre, traz consigo seu próprio castigo, por suas consequências naturais e inevitáveis, [...] sem que haja necessidade de uma condenação especial para cada falta e cada indivíduo" (item 33.º). A eternidade das penas, ensina Kardec, "é, pois, relativa e não absoluta" (LE, q. 1009).
+1. **Penas temporárias e educativas.** As penas futuras são proporcionais e corretivas, jamais eternas: "Dependendo da melhoria do Espírito a duração do castigo, o culpado que jamais melhorasse sofreria sempre" (C&I, 1ª parte, cap. VII, item 14.º). Elas "constituem concomitantemente castigos e remédios auxiliares à cura do mal" (item 30.º), e não condenações arbitrárias: "toda imperfeição, assim como toda falta dela promanada, traz consigo o próprio castigo nas consequências naturais e inevitáveis [...] sem que haja mister de uma condenação especial para cada falta ou indivíduo" (item 33.º). A eternidade das penas, ensina Kardec, "é, pois, relativa e não absoluta" (LE, q. 1009).
 
-2. **Oportunidade permanente de reparação.** "Deus não repudia nenhum de seus filhos; recebe-os no seu seio à medida que atingem a perfeição" (C&I, 1ª parte, cap. VII, item 4.º); ele "acolhe sempre o [[wiki/conceitos/arrependimento|arrependimento]], e infrutífero jamais fica o desejo que o Espírito manifeste de se melhorar" (LE, q. 1008). A morte como **ponto final punitivo imediato** pela mentira contraria esse princípio.
+2. **Oportunidade permanente de reparação.** "Deus não repudia nenhum de seus filhos, antes recebe-os em seu seio à medida que atingem a perfeição" (C&I, 1ª parte, cap. VII, item 4.º); ele "acolhe sempre o [[wiki/conceitos/arrependimento|arrependimento]], e infrutífero jamais fica o desejo que o Espírito manifeste de se melhorar" (LE, q. 1008). A morte como **ponto final punitivo imediato** pela mentira contraria esse princípio.
 
 3. **Recusa ao Deus vingativo.** Kardec distingue o Deus que "os antigos" imaginaram — "um Deus terrível, cioso e vingativo", a quem "atribuíam à divindade as paixões dos homens" — do "Deus dos cristãos, que classifica como virtudes primordiais o amor, a caridade, a misericórdia, o esquecimento das ofensas" (LE, q. 1009). Um Deus que fulminasse por uma mentira seria justamente a projeção das paixões humanas que a doutrina recusa.
 
-4. **Mentira é falta moral grave, mas não capital.** O Evangelho reconhece que "desmascarar a hipocrisia e a mentira pode constituir um dever" (ESE, cap. X, item 21) — são faltas reais, mas reparáveis pela **[[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]]**: "toda falta cometida, todo mal realizado, é uma dívida contraída que deve ser paga; se não o for numa existência, sê-lo-á na seguinte" (C&I, 1ª parte, cap. VII, item 9.º). Remorso, reencarnações [[wiki/conceitos/expiacao|expiatórias]] e provas morais — jamais morte instantânea decretada por voz apostólica.
+4. **Mentira é falta moral grave, mas não capital.** O Evangelho reconhece que "desmascarar a hipocrisia e a mentira pode constituir um dever" (ESE, cap. X, item 21) — são faltas reais, mas reparáveis pela **[[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|lei de causa e efeito]]**: "toda falta cometida, todo mal realizado é uma dívida contraída que deverá ser paga; se o não for em uma existência, sê-lo-á na seguinte ou seguintes" (C&I, 1ª parte, cap. VII, item 9.º). Remorso, reencarnações [[wiki/conceitos/expiacao|expiatórias]] e provas morais — jamais morte instantânea decretada por voz apostólica.
 
 5. **Pedro não é juiz de morte.** Os apóstolos recebem "poder sobre os espíritos imundos" (Mt 10:1) e de cura, nunca poder de **fulminar** encarnados. Admitir tal poder seria aceitar uma magia punitiva incompatível com Gênese, cap. XIV (a ação mediúnica segue lei natural).
 
@@ -74,7 +74,7 @@ A divergência é **real quanto à atribuição causal** (morte como castigo div
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). Atos dos Apóstolos, 5:1–11.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII (Código penal da vida futura, itens 4.º, 9.º, 14.º, 30.º, 33.º). Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII (Código penal da vida futura, itens 4.º, 9.º, 14.º, 30.º, 33.º). Trad. Manuel Quintão. FEB.
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 1008–1009. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. X, item 21. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *A Gênese*. Cap. XIV. Trad. Guillon Ribeiro. FEB.

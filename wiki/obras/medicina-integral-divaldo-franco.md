@@ -130,4 +130,4 @@ Kardec liga parte das doenças aos excessos (LE, q. 964), sem reduzir todas a is
 - Franco, Divaldo Pereira. *Medicina Integral*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=b9QWPHKLW6w>.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.

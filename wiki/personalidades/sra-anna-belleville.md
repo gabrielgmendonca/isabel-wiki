@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-condicao-media, obra/ci, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -19,7 +19,7 @@ Perturbação breve apesar do apego à vida. Reconheceu-se feliz e curada logo a
 ## Lições principais
 
 1. **A vontade pode retardar a separação.** Anna resistiu à morte por três meses, obstinando-se em viver pelos filhos; São Luís confirma que, em casos excepcionais, a vontade pode adiar momentaneamente o desprendimento (C&I, 2ª parte, cap. III, "Sra. Anna Belleville").
-2. **Expiação pelo sofrimento físico.** Sua longa doença expiou a indiferença diante do sofrimento materno numa vida anterior: "Desconhecera o sofrimento; vira minha mãe sofrer sem sentir compaixão" (C&I, 2ª parte, cap. III, "Sra. Anna Belleville").
+2. **Expiação pelo sofrimento físico.** Sua longa doença expiou a indiferença diante do sofrimento materno numa vida anterior: "Eu tinha desprezado o sofrimento alheio, vendo indiferente os sofrimentos da minha mãe" (C&I, 2ª parte, cap. III, "Sra. Anna Belleville").
 3. **O Espiritismo facilita a transição.** Ela mesma reconheceu que, se tivesse compreendido a doutrina em vida, seus sofrimentos teriam sido atenuados e a separação mais fácil (C&I, 2ª parte, cap. III, "Sra. Anna Belleville").
 
 ## Páginas relacionadas
@@ -31,4 +31,4 @@ Perturbação breve apesar do apego à vida. Reconheceu-se feliz e curada logo a
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sra. Anna Belleville". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sra. Anna Belleville". Trad. Manuel Quintão. FEB.

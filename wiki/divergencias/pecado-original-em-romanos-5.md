@@ -122,4 +122,4 @@ Leituras tipológicas ou retóricas de Paulo atenuam o conflito, mas a tradiçã
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 122, 262, 617–621, 636–640, 642. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - KARDEC, Allan. *A Gênese*. Cap. III (origem do mal), itens 1–12; cap. XI (raça adâmica), itens 38–44. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V — "Bem-aventurados os aflitos", esp. itens 3–12. Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII (penas temporárias e reparadoras; rejeição das penas eternas). Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII (penas temporárias e reparadoras; rejeição das penas eternas). Trad. Manuel Quintão. FEB.

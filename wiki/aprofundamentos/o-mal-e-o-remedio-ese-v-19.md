@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [ESE, LE, C&I, NT, AT, Emmanuel/Chico Xavier, André Luiz/Chico Xavier]
 tags: [bem-aventurancas, aflição, fé, murmuração, escolha-de-provas, planejamento-reencarnatorio, santo-agostinho, obra/ese, obra/le, obra/ci, autor/kardec, autor/emmanuel, autor/chico-xavier, autor/andre-luiz, grau/avancado, tema/sofrimento, tema/encarnacao]
-atualizado_em: 2026-09-27
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [por que sofremos na terra, terra é lugar de sofrimento, jó e o sofrimento espiritismo, por que murmurar da vida, a fé remove montanhas o que significa, não mais sofrerá promessa espiritismo, o mal e o remédio ese, sofrimento tem remédio segundo espiritismo]
 ---
@@ -212,9 +212,9 @@ Convém distinguir, portanto, **dor** e **sofrimento** (ver [[wiki/conceitos/dor
 
 A segunda imagem — a alma que "se desprenderá de tal maneira do corpo" durante a dor — tem correspondência nos casos de *O Céu e o Inferno* já estudados em [[wiki/aprofundamentos/bem-e-mal-sofrer-ese-v-18#Casos para o mau e o bom sofrer|Bem e mal sofrer]]:
 
-- **[[wiki/personalidades/sr-letil|Sr. Letil]]** — doze horas de agonia após queimaduras terríveis; o Espírito diz de si: "Ele sofreu sem murmurar, assim Deus vai dar-lhe seu perdão" (C&I, 2ª parte, cap. VIII, "Sr. Letil"). A dor foi extrema; o sofrimento moral, não.
-- **[[wiki/personalidades/joseph-maitre|Joseph Maître]]** — cego e surdo na segunda existência, depois de ter blasfemado e se suicidado na primeira pela mesma cegueira: "O isolamento em que fiquei nos últimos anos não foi nada desesperador, porque eu tinha fé no futuro e na misericórdia de Deus" (C&I, 2ª parte, cap. VIII, "Joseph Maître"). É a demonstração do item 19: **a mesma prova, com e sem fé, produz dois sofrimentos diferentes**.
-- **[[wiki/personalidades/marcel|Marcel, o menino n.º 4]]** — quatro anos de dor, sempre doce; comunica que "não há dor que não se possa suportar com a ajuda do Onipotente e dos bons Espíritos" (C&I, 2ª parte, cap. VIII, "Marcel").
+- **[[wiki/personalidades/sr-letil|Sr. Letil]]** — doze horas de agonia após queimaduras terríveis; o Espírito diz de si: "Ele a sofreu sem murmurações e por isso vai receber de Deus o seu perdão" (C&I, 2ª parte, cap. VIII, "Letil"). A dor foi extrema; o sofrimento moral, não.
+- **[[wiki/personalidades/joseph-maitre|Joseph Maître]]** — cego e surdo na segunda existência, depois de ter blasfemado e se suicidado na primeira pela mesma cegueira: "O insulamento dos meus derradeiros anos nada tinha de desesperador, porquanto me bafejava a fé no futuro e na misericórdia de Deus" (C&I, 2ª parte, cap. VIII, "Joseph Maître, o cego"). É a demonstração do item 19: **a mesma prova, com e sem fé, produz dois sofrimentos diferentes**.
+- **[[wiki/personalidades/marcel|Marcel, o menino n.º 4]]** — quatro anos de dor, sempre doce; comunica que "não há dor insuperável, desde que tenhamos o auxílio do Onipotente e dos seus bons Espíritos" (C&I, 2ª parte, cap. VIII, "Marcel, o menino do nº 4").
 
 ### A tribulação que fortalece
 
@@ -275,7 +275,7 @@ Arco sugerido em perguntas (padrão socrático), pensado para dar sequência à 
 
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. II, item 5; cap. III, itens 4, 17, 19 (Santo Agostinho, Paris, 1862); cap. V, itens 6, 12, 13, 18, 19 (Santo Agostinho, Paris, 1863), 26; cap. XIX, itens 1, 2, 12. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 258, 259, 262a. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 2ª parte, cap. VIII ("Marcel", "Sr. Letil", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 2ª parte, cap. VIII ("Marcel, o menino do nº 4", "Letil", "Joseph Maître, o cego"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - *Bíblia Sagrada*. Trad. Almeida Corrigida Fiel. Jó 1:21–22; 2:8. S. Mateus, 5:4; 8:12; 13:42; 17:14–20. S. Marcos, 11:22–23. S. Lucas, 8:22–25; 22:32. Edição: [[raw/biblia-acf/jo/1]].
 - XAVIER, Francisco Cândido (André Luiz). *Missionários da Luz*. FEB, 1945. Caps. 12–13. Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - XAVIER, Francisco Cândido (Emmanuel). *Caminho, Verdade e Vida*. FEB, 1949. Cap. 40. Edição: [[raw/mediuns/chico-xavier/emmanuel/caminho-verdade-e-vida]].

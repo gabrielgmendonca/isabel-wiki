@@ -271,7 +271,7 @@ Outras tensões menores **não** justificam callout próprio:
   - **Epístolas paulinas autobiográficas:** Gálatas 1:11-24 (vocação e ida à Arábia); 2:11-14 (incidente de Antioquia); 1 Coríntios 15:8-10 (*"como a um abortivo", me apareceu também*); Filipenses 3:4-14 (currículo pré-conversão); 1 Timóteo 1:12-16 (memória da misericórdia); 2 Timóteo 4:6-21 (vigília do martírio e cooperadores romanos); 2 Coríntios 11:22-33 (catálogo de sofrimentos); 12:1-4 (arrebatamento ao terceiro céu).
   - **Outras passagens:** Mc 6:3 / Mt 13:55 (Jesus carpinteiro); Lc 23:34 (oração de Jesus na cruz, paralelo a At 7:60); Gl 3:24 (a Lei como aio); 2 Co 3:6 (*"a letra mata e o espírito vivifica"*).
 - Eusébio de Cesareia, *Historia Ecclesiastica* II.22; 1 Clemente 5 — tradição patrística das **duas prisões romanas** de Paulo, base histórica do segundo cativeiro narrado no cap. 10 da segunda parte.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII, item 21 (cada um responde só pelas próprias faltas).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. VII, item 21 (cada um responde só pelas próprias faltas).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. V, X (item 13: 2 Co 3:6), XII, XV, XVII.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 400-418 (emancipação da alma), 1009 (duração das penas futuras).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. XIV (perispírito e ação fluídica).

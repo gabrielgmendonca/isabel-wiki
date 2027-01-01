@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I, RE]
 tags: [ceu-e-inferno, espiritos-felizes, jobard, incrustacao-planetaria, obra/ci, obra/re, autor/kardec, grau/intermediario, tema/historia-doutrina]
-atualizado_em: 2026-04-30
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -26,15 +26,15 @@ A relação entre Jobard e Kardec **não foi prejudicada** pelo episódio. Em ou
 
 Feliz, embora reconheça não ser um "eleito" e precisar ainda aprender muito. Descreveu o momento da separação com vivacidade: toda a vida lhe veio à memória, sentiu o piedoso desejo de alcançar as regiões reveladas pela crença espírita, e experimentou a embriaguez de se ver livre do peso do corpo:
 
-> "Ah! meus caros amigos, que inebriante é tirar o peso do corpo! Que inebriante abarcar o espaço!" (C&I, 2ª parte, cap. II, "Sr. Jobard")
+> "Ah! meus caros amigos, que prazer se experimenta sem o peso do corpo! quanta alegria no abranger o Espaço!" (C&I, 2ª parte, cap. II, "Jobard")
 
 Recordava-se de suas existências anteriores, inclusive de ter sido operário mecânico em sua penúltima encarnação, cujos sonhos realizou como Jobard. Após os primeiros tempos, obteve lugar reservado entre os Espíritos que trabalham ativamente na renovação social.
 
 ## Lições principais
 
-1. **Progresso gradual entre encarnações.** Jobard ilustra como as aspirações de uma existência se realizam na seguinte — o pobre operário mecânico tornou-se o diretor de museu, cumprindo os sonhos anteriores (C&I, 2ª parte, cap. II, "Sr. Jobard").
-2. **Humildade diante do mundo espiritual.** Mesmo feliz, reconheceu estar entre os que "devem ainda aprender muito", demonstrando que a felicidade no além comporta graus e que o progresso é contínuo (C&I, 2ª parte, cap. II, "Sr. Jobard").
-3. **Identidade espiritual e usurpação de nome.** Alertou sobre Espíritos que tomavam seu nome em evocações alheias, mostrando a importância do discernimento mediúnico (C&I, 2ª parte, cap. II, "Sr. Jobard").
+1. **Progresso gradual entre encarnações.** Jobard ilustra como as aspirações de uma existência se realizam na seguinte — o pobre operário mecânico tornou-se o diretor de museu, cumprindo os sonhos anteriores (C&I, 2ª parte, cap. II, "Jobard").
+2. **Humildade diante do mundo espiritual.** Mesmo feliz, reconheceu estar entre os que "tendo aprendido um pouco, muito devem aprender ainda", demonstrando que a felicidade no além comporta graus e que o progresso é contínuo (C&I, 2ª parte, cap. II, "Jobard").
+3. **Identidade espiritual e usurpação de nome.** Alertou sobre Espíritos que tomavam seu nome em evocações alheias, mostrando a importância do discernimento mediúnico (C&I, 2ª parte, cap. II, "Jobard").
 
 ## Necrologia em RE dez/1861
 
@@ -71,6 +71,6 @@ A [[wiki/obras/revista-espirita-1864|*Revista Espírita* de 1864]] traz duas apa
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sr. Jobard". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Jobard". Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *Revista Espírita*, abr/1860, "Formação da Terra — Teoria da incrustação planetária"; out/1860, "Sobre o valor das comunicações espíritas (pelo Sr. Jobard)". Edição local: [[raw/kardec/revista-espirita/1860/10-outubro|raw/kardec/revista-espirita/1860/]].
 - KARDEC, Allan. *Revista Espírita*, dezembro de 1861, "Necrologia — Morte do Sr. Jobard". Edição local: [[raw/kardec/revista-espirita/1861/01-janeiro|raw/kardec/revista-espirita/1861/]].

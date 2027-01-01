@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [RE, C&I]
 tags: [ceu-e-inferno, espiritos-felizes, sanson, spee, exequias-espiritas, transicao-morte, leymarie, vida-futura, obra/ci, obra/re, tema/vida-futura, tema/historia-doutrina, autor/kardec, grau/intermediario]
-atualizado_em: 2026-05-01
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -40,11 +40,11 @@ Material das palestras é integralmente reaproveitado em [[wiki/obras/ceu-e-infe
 
 **Feliz.** Recuperou a lucidez em apenas oito horas após a morte — tempo excepcionalmente curto. Descreveu com perfeita clareza o instante da transição, vendo-se morrer e renascer. Declarou-se regenerado e livre de dores:
 
-> *"Minha posição é bem feliz, pois não sinto mais nada de minhas antigas dores; estou regenerado e novo em folha."* (C&I, 2ª parte, cap. II, "Sr. Sanson")
+> *"A minha situação é bem-ditosa; acho-me regenerado, renovado, como se diz entre vós, nada mais sentindo das antigas dores."* (C&I, 2ª parte, cap. II, "Sanson")
 
 Sobre o momento da morte:
 
-> *"A vida se rompe e [...] a visão do Espírito se extingue; encontra-se o vazio, o desconhecido, e, levado por não sei qual prestígio, encontramo-nos num mundo onde tudo é alegria e grandeza."* (C&I, 2ª parte, cap. II)
+> *"Parte-se a vida e a vista, ou antes, a vista do Espírito se extingue; encontra-se o vácuo, o ignoto, e arrastada por não sei que poder, encontra-se a gente num mundo de alegria e grandeza."* (C&I, 2ª parte, cap. II)
 
 Viu-se rodeado de Espíritos protetores que lhe sorriam. Pôde contemplar seu próprio corpo e agradecer-lhe pelos sofrimentos purificadores.
 
@@ -98,5 +98,5 @@ Viu-se rodeado de Espíritos protetores que lhe sorriam. Pôde contemplar seu pr
 - KARDEC, Allan. "Exéquias do Sr. Sanson (membro da Sociedade Espírita de Paris)". *Revista Espírita*, maio de 1862.
 - KARDEC, Allan. "Palestras familiares de além túmulo — Sr. Sanson, 2ª palestra". *Revista Espírita*, junho de 1862.
 - KARDEC, Allan. "Papel da sociedade de Paris [...] médium: Sr. Leymarie)". *Revista Espírita*, novembro de 1862.
-- KARDEC, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sr. Sanson". Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Sanson". Trad. Manuel Quintão. FEB.
 - Edição local integral: [[raw/kardec/revista-espirita/1862/01-janeiro|raw/kardec/revista-espirita/1862/]].

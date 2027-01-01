@@ -116,7 +116,7 @@ class CiteGeneseOrdinalAsciiTests(unittest.TestCase):
         # C&I 1ª parte cap. VII: os itens canônicos SÃO ordinais ("7.º —").
         code, out, _ = _run(["C&I", "1ª parte, cap. VII, item 7"])
         self.assertEqual(code, 0)
-        self.assertIn("O Espírito sofre pelo próprio mal", out)
+        self.assertIn("O Espírito sofre pelo mal que fez", out)
 
 
 class CiteESEMarcadorNegritoTests(unittest.TestCase):
@@ -180,23 +180,23 @@ class CiteCeuInfernoSegundaParteTests(unittest.TestCase):
     wiki) caía no texto errado."""
 
     def test_segunda_parte_cap_v_e_suicidas_nao_purgatorio(self):
-        # 2ª parte cap. V = "Suicidas" (linhas 2878–3042); 1ª parte cap. V =
-        # "O Purgatório" (linhas 652–805). Não pode devolver o purgatório.
+        # 2ª parte cap. V = "Suicidas" (linhas 1553–1832); 1ª parte cap. V =
+        # "O purgatório". Não pode devolver o purgatório.
         code, out, err = _run(["C&I", "2ª parte, cap. V"])
         self.assertEqual(code, 0)
         self.assertIn("(C&I, 2ª parte, cap. V)", out)
-        self.assertIn(":2878-3042", out)
-        self.assertNotIn("O Purgatório", out)
+        self.assertIn(":1553-1832", out)
+        self.assertNotIn("O purgatório", out)
 
     def test_primeira_parte_cap_v_continua_purgatorio(self):
         # Regressão: a 1ª parte não pode quebrar com a correção.
         code, out, _ = _run(["C&I", "1ª parte, cap. V"])
         self.assertEqual(code, 0)
         self.assertIn("(C&I, 1ª parte, cap. V)", out)
-        self.assertIn("O Purgatório", out)
+        self.assertIn("O purgatório", out)
 
     def test_segunda_parte_cap_i_item_8_e_a_passagem(self):
-        # 2ª parte cap. I = "A passagem"; item 8 fala do estado moral da alma.
+        # 2ª parte cap. I = "O passamento"; item 8 fala do estado moral da alma.
         code, out, _ = _run(["C&I", "2ª parte, cap. I, item 8"])
         self.assertEqual(code, 0)
         self.assertIn("(C&I, 2ª parte, cap. I, item 8)", out)
@@ -229,7 +229,7 @@ class CiteFalsosItensTests(unittest.TestCase):
         code, out, _ = _run(["C&I", "1ª parte, cap. VII, item 17"])
         self.assertEqual(code, 0)
         self.assertIn("(C&I, 1ª parte, cap. VII, item 17)", out)
-        self.assertIn("O arrependimento pode ocorrer em todo lugar", out)
+        self.assertIn("O arrependimento pode dar-se por toda parte", out)
 
     def test_numero_decimal_de_tabela_nao_sombreia_item_real(self):
         # O cap. X da Gênese traz uma tabela de composição química cujas linhas

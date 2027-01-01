@@ -93,12 +93,12 @@ Segundo Divaldo, o código penal da vida futura, exposto por Kardec em O Céu e 
 
 A palestra percorre os 33 artigos com que Kardec encerra o exame das penas futuras. O eixo é o artigo 16:
 
-> "º — O arrependimento é o primeiro passo para o aperfeiçoamento; mas sozinho não basta; são precisas ainda a expiação e a reparação." (C&I, 1ª parte, cap. VII, item 16)
+> "º — O arrependimento, conquanto seja o primeiro passo para a regeneração, não basta por si só; são precisas a expiação e a reparação." (C&I, 1ª parte, cap. VII, item 16)
 
 A duração do sofrimento também não é fixada por sentença: depende "do tempo que ele gaste em melhorar-se" (LE, q. 1004). Por isso os Espíritos rejeitam a condenação eterna como negação da bondade de Deus (LE, q. 1009).
 
 > [!note] O suicídio no código penal
-> Kardec o menciona só como exemplo, no artigo 21, ao tratar da responsabilidade pessoal: quem leva outro ao desespero sofre "uma pena ainda maior". O estudo dos casos está na 2ª parte, cap. V. Não há pena fixada conforme o método; as consequências variam com as causas (LE, q. 957).
+> Kardec o menciona só como exemplo, no artigo 21, ao tratar da responsabilidade pessoal: quem leva outro ao desespero sofre "ainda maior pena". O estudo dos casos está na 2ª parte, cap. V. Não há pena fixada conforme o método; as consequências variam com as causas (LE, q. 957).
 
 ## Pontos a conferir ao usar esta palestra
 
@@ -127,6 +127,6 @@ A duração do sofrimento também não é fixada por sentença: depende "do temp
 ## Fontes
 
 - Franco, Divaldo Pereira. *Código Penal da Vida Futura*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=8z4hMc5rbRQ>.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB.

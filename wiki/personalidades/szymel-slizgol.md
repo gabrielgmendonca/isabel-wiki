@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, expiacoes-terrestres, obra/ci, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -14,14 +14,14 @@ Pobre israelita de Vilna, morto em maio de 1865. Durante trinta anos, mendigou d
 
 ## Situação no mundo espiritual
 
-Declarou-se "bastante feliz" e tendo "alcançado a plenitude de minha ambição". Revelou que, séculos antes, vivera como rei ou príncipe soberano — tirano, carrasco, avaro e sensual, que oprimia os fracos e taxava até o produto da mendicância dos seus súditos (C&I, 2ª parte, cap. VIII, "Szymel Slizgol"). Morreu em tormentos, permaneceu três séculos e meio como Espírito errante, ligado ao corpo em decomposição e depois confrontado periodicamente com todas as suas vítimas. Ao compreender o verdadeiro objetivo da encarnação, obteve permissão para renascer suportando os mesmos sofrimentos que infligira.
+Declarou-se "Excessivamente feliz" e chegado à "plenitude do que mais ambicionava". Revelou que, séculos antes, vivera como rei ou príncipe soberano — tirano, carrasco, avaro e sensual, que oprimia os fracos e taxava até o produto da mendicância dos seus súditos (C&I, 2ª parte, cap. VIII, "Szymel Slizgol"). Morreu em tormentos, permaneceu três séculos e meio como Espírito errante, ligado ao corpo em decomposição e depois confrontado periodicamente com todas as suas vítimas. Ao compreender o verdadeiro objetivo da encarnação, obteve permissão para renascer suportando os mesmos sofrimentos que infligira.
 
 ## Lições principais
 
-1. **A lei de causa e efeito é rigorosa, mas reparadora.** Slizgol escolheu voluntariamente a vida de mendigo como reparação: obtive "a permissão de tomar a tarefa material de suportar os mesmos sofrimentos [...] que eu fizera sofrer" (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
-2. **A expiação no mundo espiritual pode ser terrível.** Durante séculos, foi posto na presença de todas as vítimas que torturara: "quão terrível é a visão constante daqueles a quem se fez mal!" (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
+1. **A lei de causa e efeito é rigorosa, mas reparadora.** Slizgol escolheu voluntariamente a vida de mendigo como reparação: obtive "a permissão de suportar materialmente os mesmos sofrimentos que infligira" (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
+2. **A expiação no mundo espiritual pode ser terrível.** Durante séculos, foi posto na presença de todas as vítimas que torturara: "que terrível é a visão constante daqueles a quem fizemos mal!" (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
 3. **O livre-arbítrio amplia o mérito.** Deus lhe deixou o direito de ampliar os sofrimentos morais e físicos por decisão própria, e ele perseverou na resolução de praticar o bem graças ao auxílio dos bons Espíritos.
-4. **"Todo aquele que se elevar será abaixado e que aquele que se humilhar será elevado"** — máxima evangélica confirmada pela trajetória de tirano a mendigo caridoso.
+4. **"Todos quantos se elevam serão humilhados, como elevados serão todos quantos se humilharem"** — máxima evangélica confirmada pela trajetória de tirano a mendigo caridoso.
 
 ## Páginas relacionadas
 
@@ -34,4 +34,4 @@ Declarou-se "bastante feliz" e tendo "alcançado a plenitude de minha ambição"
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Szymel Slizgol". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Szymel Slizgol". Trad. Manuel Quintão. FEB.

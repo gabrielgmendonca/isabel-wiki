@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, LM, Gênese, C&I, Chico Xavier]
 tags: [perispirito, corpo-espiritual, fluidos, fluido-cosmico, obra/le, obra/lm, obra/genese, obra/ci, autor/kardec, grau/intermediario, tema/espiritos]
-atualizado_em: 2026-10-04
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [corpo espiritual o que é, corpo espiritual depois da morte, envoltório do espírito, o que liga a alma ao corpo, corpo astral existe, corpo bioplasmico kirlian, substância do espírito kardec]
 ---
@@ -95,11 +95,11 @@ A diferenciação paulina dos "corpos" segundo o "mundo" habitado articula-se co
 
 *O Céu e o Inferno* (2ª parte, cap. I) apresenta o papel do perispírito no momento da morte como chave para compreender o processo da passagem:
 
-> "A extinção da vida orgânica traz a separação da alma e do corpo pela ruptura do laço fluídico que os une; mas esta separação nunca é brusca; o fluido perispiritual se liberta pouco a pouco de todos os órgãos." (C&I, 2ª parte, cap. I, item 4)
+> "A extinção da vida orgânica acarreta a separação da alma em consequência do rompimento do laço fluídico que a une ao corpo, mas essa separação nunca é brusca. O fluido perispiritual só pouco a pouco se desprende de todos os órgãos." (C&I, 2ª parte, cap. I, item 4)
 
-A **dificuldade do desprendimento** depende da força de aderência entre corpo e perispírito, que é proporcional ao apego à matéria. No homem materialista, "tudo contribuiu para apertar os laços que o prendem à matéria; nada veio afrouxá-los durante a vida" (C&I, 2ª parte, cap. I, item 9). No Espírito desmaterializado, os laços são tão fracos que "se rompem sem nenhum abalo" (C&I, 2ª parte, cap. I, item 11).
+A **dificuldade do desprendimento** depende da força de aderência entre corpo e perispírito, que é proporcional ao apego à matéria. No homem materialista, "tudo contribui para estreitar os laços materiais" (C&I, 2ª parte, cap. I, item 9). No Espírito desmaterializado, os laços são tão fracos que "rompem-se suavemente" (C&I, 2ª parte, cap. I, item 11).
 
-Na morte violenta, como nenhuma desagregação parcial ocorreu, o desprendimento é mais penoso: "O Espírito, pego de improviso, fica como que atordoado; mas, sentindo que pensa, acredita que ainda está vivo" (C&I, 2ª parte, cap. I, item 12).
+Na morte violenta, como nenhuma desagregação parcial ocorreu, o desprendimento é mais penoso: "O Espírito, colhido de improviso, fica como que aturdido e sente, e pensa, e acredita-se vivo" (C&I, 2ª parte, cap. I, item 12).
 
 Ver [[wiki/conceitos/perturbacao]] e [[wiki/conceitos/morte]].
 
@@ -170,4 +170,4 @@ A obra acrescenta uma ilustração marcante da **correlação perispírito–cor
 - Kardec, Allan. *O Livro dos Espíritos*, q. 93–94, q. 135, q. 150. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*. 1ª parte, cap. I, item 3; 2ª parte, caps. IV, VI–VII. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*, cap. XIV, itens 7–12, 18, 21. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "A passagem". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "O passamento". Trad. Manuel Quintão. FEB.

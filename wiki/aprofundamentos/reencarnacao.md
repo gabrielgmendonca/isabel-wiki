@@ -189,7 +189,7 @@ A subseção fecha com um símile químico que Kardec deixa fixado para a memór
 
 ### Aprofundamento
 
-A metáfora médica de [[wiki/aprofundamentos/expiacao-e-arrependimento|*Céu e Inferno*, 1ª parte, cap. VII, item 30]] — os Espíritos em punição como "doentes no hospital" que "saram tanto mais depressa se seguirem mais exatamente as prescrições do médico" — articula-se diretamente com o alambique da q. 196: ambos descrevem o sofrimento como remédio, não como vingança. O conceito completo de progresso é tratado em [[wiki/conceitos/progresso-espiritual]]; a articulação reencarnação–expiação–reparação está em [[wiki/aprofundamentos/expiacao-e-arrependimento]].
+A metáfora médica de [[wiki/aprofundamentos/expiacao-e-arrependimento|*Céu e Inferno*, 1ª parte, cap. VII, item 30]] — os Espíritos em punição como "doentes de hospital", "esperando alta tanto mais pronta quanto mais estritamente observadas as prescrições do solícito médico assistente" — articula-se diretamente com o alambique da q. 196: ambos descrevem o sofrimento como remédio, não como vingança. O conceito completo de progresso é tratado em [[wiki/conceitos/progresso-espiritual]]; a articulação reencarnação–expiação–reparação está em [[wiki/aprofundamentos/expiacao-e-arrependimento]].
 
 ---
 

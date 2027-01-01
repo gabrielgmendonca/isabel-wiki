@@ -285,7 +285,7 @@ O que João via como evento iminente, Kardec projeta para o futuro reinado moral
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Primeira Epístola Universal de S. João, caps. 1–5. Edição: [[wiki/biblia/1-joao/1]] · [[wiki/biblia/1-joao/2]] · [[wiki/biblia/1-joao/3]] · [[wiki/biblia/1-joao/4]] · [[wiki/biblia/1-joao/5]]. Disponível em [https://bibliaestudos.com/acf/1-joao/1/](https://bibliaestudos.com/acf/1-joao/1/).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII, item 21 (cada um responde só pelas próprias faltas).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. VII, item 21 (cada um responde só pelas próprias faltas).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. caps. XI ("Amar o próximo como a si mesmo"), XV ("Fora da caridade não há salvação"), XVI ("Não se pode servir a Deus e a Mamon"), XVII ("Sede perfeitos"), XIX ("A fé transporta montanhas"), XXI ("Haverá falsos cristos e falsos profetas"), XXVII ("Pedi e obtereis").
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 1–13 (atributos divinos), q. 100–113 (escala espírita), q. 131 (rejeição do diabo ontológico), q. 614–635 (lei natural), q. 649–673 (Lei de Adoração), q. 873–892 (Lei de Justiça, Amor e Caridade), q. 1006–1009 (universalismo da salvação).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIV ("Da identidade dos Espíritos"), itens 265–268.

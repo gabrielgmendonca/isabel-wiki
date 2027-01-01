@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [Joanna de Ângelis/Divaldo Franco, ESE, LE, C&I]
 tags: [sofrimento, dor, sombra, complexo, resignacao-dinamica, acomodacao, autoamor, culpa, autopunicao, perfeccionismo, perispirito, joanna-de-angelis, divaldo-franco, obra/le, obra/ese, obra/ci, autor/kardec, autor/joanna-de-angelis, autor/divaldo-franco, grau/avancado, lei/liberdade, tema/sofrimento, tema/encarnacao, lei/justica-amor-caridade]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [por que sofro tanto espiritismo, sofrimento tem sentido na vida, resignação e acomodação espirita, culpa e autopunição espirita, autoamor como cura do sofrimento, por que o sofrimento não me transforma, dor tem um propósito segundo joanna]
 ---
@@ -117,9 +117,9 @@ A expressão "cabeça dura" é de Cristiane Beira (T10:E14), não de Joanna. O e
 
 **Kardec — Espíritos endurecidos** (O Céu e o Inferno, 2ª parte, cap. VII). Comunicações de espíritos que recusam combativamente a luz no plano espiritual:
 
-> "... basto-me a mim mesmo e saberei lutar contra esta odiosa luz." (C&I, 2ª parte, cap. VII)
+> "lutarei por mim mesmo, só, contra esta luz odiosa." (C&I, 2ª parte, cap. VII)
 
-E o caso de Angèle, que viveu vida de tédio e omissão e, perguntada sobre o que fizera na última existência, responde "Nada" — o guia do médium conclui que essa vida "foi inútil para o bem e por isso mesmo culpada, pois **o mal nasce do bem negligenciado**" (C&I, 2ª parte, cap. VII).
+E o caso de Angèle, que viveu vida de tédio e omissão e, perguntada sobre o que fizera na última existência, responde "Nada" — o guia do médium conclui que essa existência "foi improfícua e, por isso mesmo, culposa, visto que o **mal é oriundo da negligência do bem**" (C&I, 2ª parte, cap. VII).
 
 **Léon Denis — "A ação misteriosa da dor em nós"** (*[[wiki/obras/o-problema-do-ser-e-do-destino|O Problema do Ser, do Destino e da Dor]]*, cap. 26). A mão que dirige o cinzel é a de um artista incomparável, que *"não se cansa de agir, até que as arestas de nosso caráter tenham sido aparadas, polidas, suavizadas"*. Para uns, derruba a arrogância; para outros, dissolve a moleza ou a dureza. E *"voltará a atuar, enquanto for necessário"* — não como punição, mas como chamado reiterado para a lição.
 
@@ -213,7 +213,7 @@ A doutrina é coerente com Kardec em substância (LE q. 614, q. 919; ESE caps. V
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *[[wiki/obras/encontro-com-a-paz-e-a-saude|Encontro com a Paz e a Saúde]]*. Salvador: LEAL, 2007. Cap. 3 (autodesamor). Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-encontro-com-a-paz-e-a-saude/joanna-de-angelis-encontro-com-a-paz-e-a-saude]].
 - Kardec, Allan. *O Livro dos Espíritos*, q. 614, q. 919. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V (itens 5, 12, 24), cap. IX (item 8), cap. XIV (item 9), cap. XVII (item 4). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 2ª parte, cap. VII (Espíritos endurecidos). Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 2ª parte, cap. VII (Espíritos endurecidos). Trad. Manuel Quintão. FEB.
 - Denis, Léon. *O Problema do Ser, do Destino e da Dor*, cap. 26. Trad. Homero Dias de Carvalho. CELD, 2011.
 - Beira, Cristiane (apresentadora). *A Cultura do Sofrimento Evitado*, web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]], temporada 10, episódios 5–15, ~2025. 11 sessões disponíveis em [[raw/palestras/mansao-do-caminho/a-cultura-do-sofrimento-evitado-t10-e05-perguntas-e-respostas]] até [[raw/palestras/mansao-do-caminho/a-cultura-do-sofrimento-evitado-t10-e15-perguntas-e-respostas]].
 - Valadares, Artur. *A dor e as potências da alma*. Palestra oral, 28ª Conferência Estadual Espírita do Paraná, mar/2026 (evento inferido das referências cruzadas entre as palestras), publicada pela web TV [[wiki/personalidades/mansao-do-caminho|Mansão do Caminho]]. Transcrição: [[raw/palestras/mansao-do-caminho/artur-valadares-a-dor-e-as-potencias-da-alma]].

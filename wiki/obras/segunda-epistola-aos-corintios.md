@@ -270,5 +270,5 @@ A bênção final (13:14) é o texto mais antigo do NT a formular a tríade que 
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 131 (Satanás como figura alegórica), 150 (perispírito após a morte), 154–155 (morte como libertação), 258–266 (provas escolhidas), 400–418 (emancipação da alma), 467 (afinidades), 637 (responsabilidade), 748 (legítima defesa), 776–802 (Lei do Progresso), 803–824 (Lei de Igualdade), 825–872 (Lei de Liberdade), 888–890 (caridade ativa), 920–921 (sofrimento como meio de progresso), 994 (arrependimento).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. XIX (médium como intérprete), cap. XX (influência moral do médium), cap. XXIII (obsessão e sintonia), cap. XXIV (identificação dos Espíritos).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. XIV (perispírito), itens 7, 10, 18.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. Esp. 2ª parte, cap. I (a passagem).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. Esp. 2ª parte, cap. I (a passagem).
 - XAVIER, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944, cap. 3 — diálogo de Tobias com André Luiz sobre as "cartas vivas de Jesus" como recepção espírita de 2 Co 3:2–3. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].

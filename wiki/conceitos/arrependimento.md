@@ -27,7 +27,7 @@ Se o arrependimento for tardio, o culpado sofre por mais longo tempo, pois perma
 
 O arrependimento é o primeiro estágio de uma tríade indissociável:
 
-> "Arrependimento, expiação e reparação são as três condições necessárias para apagar os traços de uma falta e suas consequências." (C&I, 1ª parte, cap. VII, item 16)
+> "Arrependimento, expiação e reparação constituem, portanto, as três condições necessárias para apagar os traços de uma falta e suas consequências." (C&I, 1ª parte, cap. VII, item 16)
 
 O arrependimento abre a porta; a expiação purifica pelo sofrimento; a reparação destrói a causa fazendo o bem a quem se fez o mal. Sem reparação, o arrependimento é apenas o começo do caminho (C&I, 1ª parte, cap. VII, item 16).
 
@@ -55,4 +55,4 @@ O arrependimento sincero é sempre acolhido — ensino que deve permear as pales
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 4, cap. II, q. 990–1009. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, itens 16–17. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, itens 16–17. Trad. Manuel Quintão. FEB.

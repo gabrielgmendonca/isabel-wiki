@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [Emmanuel/Chico Xavier, Humberto de Campos/Chico Xavier, LE, C&I, RE, Cairbar Schutel, NT]
 tags: [ano-novo, recomeço, reforma-íntima, arrependimento, reparação, emmanuel, chico-xavier, públio-lêntulus, maria-de-magdala, paulo-de-tarso, obra/le, obra/ci, obra/re, autor/kardec, autor/emmanuel, autor/chico-xavier, autor/humberto-de-campos, autor/cairbar-schutel, grau/avancado, tema/moral, tema/livre-arbitrio]
-atualizado_em: 2026-12-31
+atualizado_em: 2027-01-01
 status: ativo
 revisao_humana: 2026-12-31
 buscas: [mensagem espírita de ano novo, ano novo no espiritismo, começar de novo depois de errar, promessas de fim de ano, como deixar o passado para trás, remendo novo em pano velho significado, retrospectiva do ano espírita, nunca é tarde para mudar]
@@ -54,7 +54,7 @@ A sua história ajuda a entender a frase que encerra o capítulo de ano novo:
 
 > "tudo volta, menos a oportunidade esquecida, que será sempre uma perda real." (Emmanuel / Chico Xavier, *Palavras de Vida Eterna*, cap. 1)
 
-Perder uma oportunidade não é perder todas. A porta não se fechou para Públio, mas o caminho ficou mais longo. Em *O Céu e o Inferno* (C&I), Kardec ensina as duas coisas: "o futuro não está fechado a nenhuma criatura" (C&I, 1ª parte, cap. VII, item 4), mas o Espírito sofre também "por todo o bem que poderia ter feito e não fez" (C&I, 1ª parte, cap. VII, item 6). E mostra a saída: também se repara "fazendo o que se devia fazer e que não se fez" (C&I, 1ª parte, cap. VII, item 17).
+Perder uma oportunidade não é perder todas. A porta não se fechou para Públio, mas o caminho ficou mais longo. Em *O Céu e o Inferno* (C&I), Kardec ensina as duas coisas: "o futuro é aberto a todas as criaturas" (C&I, 1ª parte, cap. VII, item 4), mas o Espírito sofre também "pelo bem que deixou de fazer na vida terrestre" (C&I, 1ª parte, cap. VII, item 6). E mostra a saída: também se repara "fazendo-se o que se deveria fazer e foi descurado" (C&I, 1ª parte, cap. VII, item 17).
 
 ## 3. O recomeço que transforma
 
@@ -78,7 +78,7 @@ Públio também chorou diante do Cristo, mas voltou à vida de antes. Maria e Pa
 
 "Esquecendo-me das coisas que atrás ficam", escreve Paulo. "Esquece os enganos que te assaltaram", pede Emmanuel. Nenhum dos dois ensina que basta esquecer. Deixam para trás o que os prenderia, e Paulo passou a vida servindo à causa que havia perseguido.
 
-As obras de Kardec ajudam a separar as duas coisas. Os Espíritos dizem que Deus não dá valor a "um arrependimento estéril, sempre fácil e que apenas custa o esforço de bater no peito" (LE, q. 1000). O que permanece é o dever de reparar, que "consiste em fazer bem àquele a quem se fez mal" (C&I, 1ª parte, cap. VII, item 17). [[wiki/questoes/arrependimento-expiacao-e-reparacao|Arrependimento, expiação e reparação]] andam juntos (C&I, 1ª parte, cap. VII, item 16).
+As obras de Kardec ajudam a separar as duas coisas. Os Espíritos dizem que Deus não dá valor a "um arrependimento estéril, sempre fácil e que apenas custa o esforço de bater no peito" (LE, q. 1000). O que permanece é o dever de reparar, que "consiste em fazer o bem àqueles a quem se havia feito o mal" (C&I, 1ª parte, cap. VII, item 17). [[wiki/questoes/arrependimento-expiacao-e-reparacao|Arrependimento, expiação e reparação]] andam juntos (C&I, 1ª parte, cap. VII, item 16).
 
 ### Um esforço pequeno, todos os dias
 
@@ -125,7 +125,7 @@ E deixou, na mesma carta, um propósito que serve a qualquer janeiro:
 
 - *Bíblia Sagrada*, trad. João Ferreira de Almeida. Mt 9:14-17; Lc 8:2; Jo 20:17-18; At 9:6; Fp 1:13 e 3:13-14.
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 171, 258, 909, 919 e 1000. Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, itens 4, 6, 16 e 17. Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, itens 4, 6, 16 e 17. Trad. Manuel Quintão. FEB.
 - KARDEC, Allan. *Revista Espírita*, fevereiro de 1862, "Resposta à mensagem de ano novo dos Espíritas lioneses". Edição: [[raw/kardec/revista-espirita/1862/02-fevereiro]].
 - SCHUTEL, Cairbar. *Parábolas e Ensinos de Jesus*, "Odres novos — vinho novo; odres velhos — panos novos e vestidos velhos". Edição: [[raw/autores/cairbar-schutel/parabolas-e-ensinos-de-jesus]].
 - XAVIER, Francisco Cândido (Emmanuel). *Palavras de Vida Eterna*, cap. 1. Uberaba: CEC, 1965. Edição: [[raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna]].

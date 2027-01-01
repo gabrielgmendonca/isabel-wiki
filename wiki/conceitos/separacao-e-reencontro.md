@@ -48,4 +48,4 @@ O conceito de separação e reencontro é um dos mais consoladores do Espiritism
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. IV, q. 205; cap. VI, q. 278–290; cap. IX, q. 488–495. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II — "Espíritos felizes". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II — "Espíritos felizes". Trad. Manuel Quintão. FEB.

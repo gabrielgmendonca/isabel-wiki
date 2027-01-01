@@ -60,6 +60,6 @@ Na seção sobre as aristocracias, Kardec prevê a substituição das aristocrac
 
 - Kardec, Allan. *O Livro dos Espíritos*. Introdução, item V; Parte 2, cap. I; q. 147; Parte 3, cap. XII, q. 893–919; Conclusão, item III. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. VII — "Bem-aventurados os pobres de espírito". Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII — "Espíritos endurecidos". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII — "Espíritos endurecidos". Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *Obras Póstumas*, "O egoísmo e o orgulho" e "As aristocracias". FEB.
 - ESPÍRITO SANTO NETO, Francisco do (Hammed). *As Dores da Alma*. 8ª ed. Catanduva: Boa Nova, ago/2000. Tema "Orgulho" (LE q. 558, q. 559).

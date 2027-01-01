@@ -77,6 +77,6 @@ A figura é a **tutela inversa**: a vítima reconciliada se torna o instrumento 
 
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, caps. X (Bem-aventurados os misericordiosos), XII (Amai os vossos inimigos), XIII (Não saiba a vossa mão esquerda o que dê a vossa mão direita). Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*, q. 873-892 (Lei de Justiça, Amor e Caridade). Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Manuel Quintão. FEB.
 - XAVIER, Francisco Cândido (André Luiz). *Os Mensageiros*. Rio de Janeiro: FEB, 1944, caps. 17 e 27. Edição: [[raw/mediuns/chico-xavier/andre-luiz/os-mensageiros]].
 - Bíblia ACF — Tiago 3 (Sobre a língua); Atos 5:1-11. Edição: [[wiki/biblia/tiago/3]].

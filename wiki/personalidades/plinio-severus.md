@@ -26,7 +26,7 @@ Filho mais moço de [[wiki/personalidades/flaminio-severus|Flamínio Severus]] e
 
 ## Leitura doutrinária
 
-O romance usa para Plínio a mesma expressão do ESE. Nas instruções do Espírito Lázaro, os "tiranos domésticos" são os que "fazem que suas famílias e seus subordinados lhes sofram o peso do orgulho e do despotismo" (ESE, cap. IX, item 6). Sua volta segue o roteiro do código penal da vida futura: o arrependimento vale em qualquer tempo, mas, "se for tardio, o culpado sofre por mais longo tempo" (C&I, 1ª parte, cap. VII, item 17). Ver [[wiki/conceitos/arrependimento]] e [[wiki/conceitos/codigo-penal-da-vida-futura]].
+O romance usa para Plínio a mesma expressão do ESE. Nas instruções do Espírito Lázaro, os "tiranos domésticos" são os que "fazem que suas famílias e seus subordinados lhes sofram o peso do orgulho e do despotismo" (ESE, cap. IX, item 6). Sua volta segue o roteiro do código penal da vida futura: o arrependimento vale em qualquer tempo; "se for tarde, porém, o culpado sofre por mais tempo" (C&I, 1ª parte, cap. VII, item 17). Ver [[wiki/conceitos/arrependimento]] e [[wiki/conceitos/codigo-penal-da-vida-futura]].
 
 ## Páginas relacionadas
 

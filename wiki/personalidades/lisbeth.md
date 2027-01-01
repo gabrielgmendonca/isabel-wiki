@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-sofredores, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -18,7 +18,7 @@ Sofre intensamente, sem ter feito progresso desde a morte, pois o orgulho contin
 
 ## Lições principais
 
-1. **Arrependimento estéril versus produtivo.** "O arrependimento é estéril quando não é senão a consequência do sofrimento. O arrependimento produtivo é aquele que tem por base o pesar de ter ofendido Deus, e o ardente desejo de reparar" (C&I, 2ª parte, cap. IV, "Lisbeth").
+1. **Arrependimento estéril versus produtivo.** "O arrependimento é inútil quando apenas produzido pelo sofrimento. O arrependimento profícuo tem por base a mágoa de haver ofendido a Deus, e importa no desejo ardente de uma reparação" (C&I, 2ª parte, cap. IV, "Lisbeth").
 2. **O orgulho como "hidra de cem cabeças".** Lisbeth descreve o orgulho como demônio múltiplo que se disfarça de música celeste, penetra nas veias e arrasta para trevas de martírio eterno (C&I, 2ª parte, cap. IV, "Lisbeth").
 3. **A presença do guia como sinal de esperança.** A chegada do Espírito protetor coincide com o início do arrependimento, mostrando que Deus não abandona nenhuma criatura (C&I, 2ª parte, cap. IV, "Lisbeth").
 
@@ -31,4 +31,4 @@ Sofre intensamente, sem ter feito progresso desde a morte, pois o orgulho contin
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Lisbeth". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Lisbeth". Trad. Manuel Quintão. FEB.

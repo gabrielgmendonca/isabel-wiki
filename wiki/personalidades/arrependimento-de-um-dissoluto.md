@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-sofredores, obra/ci, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -18,9 +18,9 @@ Encontra-se no caminho do arrependimento. Livre da cadeia que o prendia ao corpo
 
 ## Lições principais
 
-1. **As paixões terrestres despojem o Espírito.** "As paixões terrestres vos despojam antes de vos deixarem, e chegais ao Senhor nus, inteiramente nus" (C&I, 2ª parte, cap. IV, "Arrependimento de um dissoluto").
-2. **Boas obras como manto protetor.** O Espírito exorta a cobrir-se de boas obras e de caridade, "vestes divinas que nada retira" (C&I, 2ª parte, cap. IV, "Arrependimento de um dissoluto").
-3. **O vazio do materialismo após a morte.** Quem não deu ao espírito outra atividade senão inventar gozos fica preso à ansiedade, ao tédio mortal e ao vazio, sem poder satisfazer nem o corpo nem a alma (C&I, 2ª parte, cap. IV, "Arrependimento de um dissoluto").
+1. **As paixões terrestres despojem o Espírito.** "As paixões humanas vos despem antes mesmo de vos deixarem, de modo a chegardes nus, completamente nus, ante o Senhor" (C&I, 2ª parte, cap. IV, "Exprobrações de um boêmio").
+2. **Boas obras como manto protetor.** O Espírito exorta a cobrir-se de boas obras e de caridade, "vestes divinas que duram eternamente" (C&I, 2ª parte, cap. IV, "Exprobrações de um boêmio").
+3. **O vazio do materialismo após a morte.** Quem não deu ao espírito outra atividade senão inventar gozos fica preso à ansiedade, ao tédio mortal e ao vazio, sem poder satisfazer nem o corpo nem a alma (C&I, 2ª parte, cap. IV, "Exprobrações de um boêmio").
 
 ## Páginas relacionadas
 
@@ -31,4 +31,4 @@ Encontra-se no caminho do arrependimento. Livre da cadeia que o prendia ao corpo
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Arrependimento de um dissoluto". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Exprobrações de um boêmio". Trad. Manuel Quintão. FEB.

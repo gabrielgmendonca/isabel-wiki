@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, expiacoes-terrestres, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -14,13 +14,13 @@ Escritor de mérito da Lombardia, estimado por seus concidadãos, que exercera f
 
 ## Situação no mundo espiritual
 
-Confirmou ter sido enterrado vivo e que esse fim fora previsto e aceito antes do nascimento. Revelou que, em existência anterior, emparedara viva a própria esposa num jazigo: "foi a lei do talião que tive de aplicar a mim mesmo. Dente por dente, olho por olho" (C&I, 2ª parte, cap. VIII, "Antonio B..."). Erasto, guia do médium, explicou que Antonio solicitara ele próprio essa morte terrível para abreviar a erraticidade e alcançar esferas mais elevadas. Sua vítima já o havia perdoado.
+Confirmou ter sido enterrado vivo e que esse fim fora previsto e aceito antes do nascimento. Revelou que, em existência anterior, emparedara viva a própria esposa num jazigo: "a pena de talião devia ser-me aplicada. Olho por olho, dente por dente" (C&I, 2ª parte, cap. VIII, "Antonio B..."). Erasto, guia do médium, explicou que Antonio solicitara ele próprio essa morte terrível para abreviar a erraticidade e alcançar esferas mais elevadas. Sua vítima já o havia perdoado.
 
 ## Lições principais
 
 1. **A justiça divina atinge sempre o culpado, ainda que tardiamente.** Uma existência honrosa não isenta das provas escolhidas como complemento de expiação (C&I, 2ª parte, cap. VIII, "Antonio B...").
 2. **A lei de talião espiritual opera pela escolha do próprio Espírito.** Antonio não foi condenado por um tribunal externo, mas escolheu voluntariamente a forma de expiação proporcional à falta cometida.
-3. **Todas as existências se encadeiam.** Erasto ensina: "todas as vossas existências dependem umas das outras, e que nenhuma é independente das outras."
+3. **Todas as existências se encadeiam.** Erasto ensina: "podeis inferir a correlatividade e dependência imediata das vossas existências entre si."
 
 ## Páginas relacionadas
 
@@ -33,4 +33,4 @@ Confirmou ter sido enterrado vivo e que esse fim fora previsto e aceito antes do
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Antonio B...". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Antonio B...". Trad. Manuel Quintão. FEB.

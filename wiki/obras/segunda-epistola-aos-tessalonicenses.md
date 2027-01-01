@@ -150,6 +150,6 @@ A passagem é **passagem-chave para palestra** sobre a Lei do Trabalho — texto
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Segunda Epístola aos Tessalonicenses, caps. 1–3. Edições: [[wiki/biblia/2-tessalonicenses/1]] · [[wiki/biblia/2-tessalonicenses/2]] · [[wiki/biblia/2-tessalonicenses/3]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 13 (atributos divinos), 621 (a lei de Deus na consciência), 626–627 (as leis divinas ao alcance de todos), 674–685 (Lei do Trabalho), 776–802 (Lei do Progresso), 911 (vontade e paixões), 919 (conhecimento de si mesmo), 1003–1009 (provas e penas — refutação da eternidade).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. XX (influência moral do médium), item 230; cap. XXIV (identificação dos Espíritos).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. VI–VII (duração das penas).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, caps. VI–VII (duração das penas).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. V (bem-aventurados os aflitos); cap. IX (mansidão e paciência); cap. X (misericórdia); cap. XI (raiz dos males sociais); cap. XV (caridade); cap. XVII (sede perfeitos); cap. XXV (buscai e achareis).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. **cap. XVII (Predições do Cristo)**; **cap. XVIII (Os tempos chegados)**.

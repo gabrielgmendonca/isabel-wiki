@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [C&I]
 tags: [ceu-e-inferno, demonios, sata, dualismo, mal, espiritos-imperfeitos, obra/ci, autor/kardec, grau/intermediario, tema/espiritos, tema/vida-futura]
-atualizado_em: 2026-06-10
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [existe diabo no espiritismo, demônio segundo kardec, espíritos maus existem, o diabo existe para espíritas, inferno e demônios espiritismo, espíritos malignos são eternos, kardec e o diabo]
 ---
@@ -23,7 +23,7 @@ O duplo princípio foi personificado sob diversos nomes: Oromaz e Arimã entre o
 
 ### Demônios segundo a Igreja
 
-A Igreja ensina que Satã não é uma personificação alegórica do mal, mas um ser real, fazendo exclusivamente o mal. A pastoral do cardeal Gousset (1865) descreve os anjos caídos como seres que foram criados perfeitos e cumulados dos dons mais magníficos, mas que se revoltaram por orgulho e ciúme diante do projeto de mediação do Cristo. Lúcifer, o mais belo arcanjo, teria exclamado: "Sou eu que subirei ao céu [...] sentar-me-ei na montanha da aliança" (C&I, 1ª parte, cap. IX, itens 7-8).
+A Igreja ensina que Satã não é uma personificação alegórica do mal, mas um ser real, fazendo exclusivamente o mal. A pastoral do cardeal Gousset (1865) descreve os anjos caídos como seres que foram criados perfeitos e cumulados dos dons mais magníficos, mas que se revoltaram por orgulho e ciúme diante do projeto de mediação do Cristo. Lúcifer, o mais belo arcanjo, teria exclamado: "Sou eu quem ao Céu subirá [...] sentar-me-ei sobre o monte da aliança" (C&I, 1ª parte, cap. IX, itens 7-8).
 
 Segundo essa doutrina:
 
@@ -45,11 +45,11 @@ Kardec desenvolve uma refutação rigorosa, partindo sempre dos atributos de Deu
 
 4. **Os demônios como agentes provocadores.** Deus permite que eles impilam os homens ao mal, sabendo que as vítimas serão condenadas eternamente. A vítima é punida mais severamente que o agente provocador, pois vai para o inferno para sempre, ao passo que o demônio goza de liberdade até o fim do mundo. A justiça de Deus seria então inferior à dos homens? (C&I, 1ª parte, cap. IX, itens 14-15)
 
-> "Os demônios são assim os agentes provocadores predestinados a recrutar almas para o inferno, e isso com a permissão de Deus, que sabia, criando essas almas, o destino que lhes estava reservado. O que se diria, na terra, de um juiz que fizesse isso para povoar as prisões?" (C&I, 1ª parte, cap. IX, item 15)
+> "Os demônios não passam portanto de agentes provocadores e de antemão destinados a recrutar almas para o inferno, isto com a permissão de Deus, que antevia, ao criar estas almas, a sorte que as aguardava. Que se diria na Terra de um juiz que recorresse a tal expediente para abarrotar prisões?" (C&I, 1ª parte, cap. IX, item 15)
 
 5. **Inutilidade do arrependimento.** Se a porta da esperança está fechada, o demônio persevera no mal porque o retorno ao bem não teria nenhum fruto. Deus prefere vê-los fazer o mal a conceder um perdão condicional subordinado ao retorno ao bem (C&I, 1ª parte, cap. IX, item 19).
 
-> "E em nome de Jesus Cristo, daquele que não pregou senão o amor, a caridade e o perdão, que se ensinam semelhantes doutrinas!" (C&I, 1ª parte, cap. IX, item 15)
+> "E dizer-se que é em nome de Jesus, daquele que só pregou amor, perdão e caridade, que tais doutrinas são ensinadas!" (C&I, 1ª parte, cap. IX, item 15)
 
 ### Demônios segundo o Espiritismo
 
@@ -57,7 +57,7 @@ Segundo a doutrina espírita, a criação dos seres inteligentes é una. Não h�
 
 Desde o embrião do ser inteligente até o anjo, há uma cadeia ininterrupta na qual cada elo marca um grau no progresso. Existem Espíritos em todos os graus de avanço: nos mais inferiores, há os profundamente inclinados ao mal. Pode-se chamá-los demônios, se se quiser, pois são capazes das maldades atribuídas a estes. Mas o Espiritismo não lhes dá esse nome porque se vincula a ele a ideia de seres de natureza essencialmente perversa, devotados ao mal por toda a eternidade e incapazes de progredir (C&I, 1ª parte, cap. IX, item 20).
 
-> "Segundo a doutrina da Igreja, os demônios foram criados bons, e tornaram-se maus por sua desobediência: são anjos caídos; foram colocados por Deus no alto da escala, e desceram. Segundo o Espiritismo, são Espíritos imperfeitos, mas que se aperfeiçoarão; ainda estão na parte inferior da escala, e subirão." (C&I, 1ª parte, cap. IX, item 21)
+> "Segundo a doutrina da Igreja os demônios foram criados bons e tornaram-se maus por sua desobediência: são anjos colocados primitivamente por Deus no ápice da escala, tendo dela decaído. Segundo o Espiritismo os demônios são Espíritos imperfeitos, suscetíveis de regeneração e que, colocados na base da escala, hão de nela graduar-se." (C&I, 1ª parte, cap. IX, item 21)
 
 Os que permanecem mais tempo nas posições inferiores carregam essa pena, e o hábito do mal torna-lhes mais difícil sair dele. Mas chega um tempo em que se cansam dessa existência penosa; comparando sua situação com a dos bons Espíritos, compreendem que seu interesse está no bem, e procuram aperfeiçoar-se por sua própria vontade (C&I, 1ª parte, cap. IX, item 21).
 
@@ -67,7 +67,7 @@ A Igreja atribui as manifestações espíritas modernas exclusivamente à ação
 
 Se o demônio não existe como ser real e distinto, não pode ser a causa das manifestações. Além disso, atribuir ao demônio fenômenos que reconduzem incrédulos a Deus e viciosos ao bem é fazer dele um verdadeiro néscio que trabalha contra seus próprios interesses (C&I, 1ª parte, cap. X, item 7).
 
-> "Veem-se todos os dias incrédulos e ateus levados de volta a Deus e rezarem com fervor, o que nunca tinham feito; pessoas viciosas trabalharem com ardor no seu aperfeiçoamento. Pretender que essa é a obra dos ardis do demônio é fazer dele um verdadeiro néscio." (C&I, 1ª parte, cap. X, item 7)
+> "As instruções emanadas do mundo invisível têm regenerado incrédulos e ateus, insuflando-lhes na alma fervor e crenças nunca havidos. Ainda por influência dessas manifestações têm-se visto — e veem-se diariamente — regenerarem-se viciosos contumazes, procurando melhorarem-se a si mesmos. Ora, atribuir ao demônio tão benéfica propaganda e salutar resultado é conferir-lhe diploma de tolo." (C&I, 1ª parte, cap. X, item 7)
 
 Kardec também demonstra que o Espiritismo não tem nenhuma relação com a magia: não há meios de coagir Espíritos, não há fórmulas cabalísticas, não há talismãs, não há descoberta de tesouros. A única disposição necessária é o recolhimento, a fé e o desejo do bem (C&I, 1ª parte, cap. X, itens 9-11).
 
@@ -91,6 +91,6 @@ Para o estudo pessoal, este conceito traz consolação e responsabilidade em par
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. IX e X. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. IX e X. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. 2ª parte, cap. I. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, caps. XVII e XXV. FEB.

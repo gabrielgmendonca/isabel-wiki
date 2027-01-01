@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-endurecidos, obra/ci, lei/trabalho, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -14,15 +14,15 @@ Espírito não identificado por nome que se apresentou espontaneamente ao médiu
 
 ## Situação no mundo espiritual
 
-O Espírito encontrava-se num estado de tédio crônico e paralisante, vagando sem objetivo. Explicou que o tédio é "filho da ociosidade" e consequência direta de uma existência inútil na Terra. Comparou sua condição a cinzas ainda unidas que lembram ao papel destruído o que foi — faíscas de memória terrestre que o percorriam sem que pudesse progredir. O trabalho intelectual durante a evocação já o cansava, exigindo ajuda de outros Espíritos para sustentar as respostas (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
+O Espírito encontrava-se num estado de tédio crônico e paralisante, vagando sem objetivo. Explicou que o tédio é "filho da inação" e consequência direta de uma existência inútil na Terra. Comparou sua condição a cinzas ainda unidas que lembram ao papel destruído o que foi — faíscas de memória terrestre que o percorriam sem que pudesse progredir. O trabalho intelectual durante a evocação já o cansava, exigindo ajuda de outros Espíritos para sustentar as respostas (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
 
-O guia do médium o definiu como "um desocupado do mundo dos Espíritos como o foi do mundo terrestre", e alertou que o tédio sem fim pode ser mais penoso que sofrimentos agudos, prolongando-se indefinidamente.
+O guia do médium o definiu como "um ocioso no mundo espiritual, assim como o foi no planeta", e alertou que o tédio sem fim pode ser mais penoso que sofrimentos agudos, prolongando-se indefinidamente.
 
 ## Lições principais
 
-1. **O tédio como castigo.** A ociosidade na Terra gera tédio no mundo espiritual — um sofrimento sutil mas terrível pela perspectiva do infinito: "Consegues imaginar a tortura da perspectiva de um tédio sem fim?" (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
-2. **Paralisia da vontade.** Os Espíritos entediados "nem sempre podem" sair desse estado, pois o tédio lhes paralisa a vontade; "ficam abandonados a si mesmos até que a lassidão desse estado neutro os faça desejar mudar" (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
-3. **Reencarnação como distração, não como progresso.** Muitos Espíritos nessa condição buscam nova encarnação apenas para romper a monotonia, "sem resoluções tomadas para o bem", e por isso devem recomeçar indefinidamente (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
+1. **O tédio como castigo.** A ociosidade na Terra gera tédio no mundo espiritual — um sofrimento sutil mas terrível pela perspectiva do infinito: "Imagina a perspectiva de um tédio sem-fim?" (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
+2. **Paralisia da vontade.** Os Espíritos entediados nem sempre podem sair desse estado, pois o tédio lhes paralisa a vontade; "nesse estado permanecem, até que o cansaço, decorrente de tal neutralidade, os agite em sentido contrário" (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
+3. **Reencarnação como distração, não como progresso.** Muitos Espíritos nessa condição buscam nova encarnação apenas para romper a monotonia, "sem resoluções definidas para o bem", e por isso devem recomeçar indefinidamente (C&I, 2ª parte, cap. VII, "Um Espírito aborrecido").
 
 ## Páginas relacionadas
 
@@ -34,4 +34,4 @@ O guia do médium o definiu como "um desocupado do mundo dos Espíritos como o f
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Um Espírito aborrecido". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VII, "Um Espírito aborrecido". Trad. Manuel Quintão. FEB.

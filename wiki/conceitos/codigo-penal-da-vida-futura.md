@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [C&I]
 tags: [ceu-e-inferno, penas-futuras, codigo-penal, expiacao, reparacao, livre-arbitrio, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-16
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [33 princípios penas depois da morte, carne é fraca desculpa para pecar, código penal da vida futura, o que acontece com quem faz o mal depois da morte, leis que governam penas após a morte, o corpo molda o espírito ou o contrário]
 ---
@@ -17,7 +17,7 @@ Conjunto de 33 princípios deduzidos das observações espíritas que governam a
 
 Antes de enunciar o código, Kardec refuta o pretexto de que a "carne é fraca" desculparia as más ações. Demonstra que o Espírito é o artesão de seu próprio corpo, moldando-o conforme suas necessidades e tendências. Não é o temperamento bilioso que torna o homem colérico, mas o Espírito irascível que impele ao temperamento bilioso (C&I, 1ª parte, cap. VII, "A carne é fraca").
 
-> "Lançar a culpa de suas más ações à fraqueza da carne não é, portanto, senão um subterfúgio para escapar da responsabilidade. A carne só é fraca porque o Espírito é fraco." (C&I, 1ª parte, cap. VII)
+> "Escusar-se de seus erros por fraqueza da carne não passa de sofisma para escapar a responsabilidades. A carne só é fraca porque o Espírito é fraco." (C&I, 1ª parte, cap. VII)
 
 A responsabilidade moral é, pois, total, mas proporcional ao desenvolvimento intelectual do Espírito: quanto mais esclarecido, menos desculpável.
 
@@ -41,11 +41,11 @@ O código penal da vida futura resume-se em 33 pontos. Eis os mais centrais:
 
 8. **Penas subordinadas ao aperfeiçoamento (13º).** A duração do castigo está subordinada ao aperfeiçoamento do Espírito culpado. Nenhuma condenação por tempo determinado é pronunciada. O Espírito é sempre o árbitro de seu próprio destino (C&I, 1ª parte, cap. VII, 13º).
 
-> "Deus, que é justo, pune o mal enquanto ele existe; cessa de punir quando o mal não existe mais." (C&I, 1ª parte, cap. VII, 13º)
+> "Deus, que é justo, só pune o mal enquanto existe, e deixa de o punir quando não existe mais." (C&I, 1ª parte, cap. VII, 13º)
 
 9. **Arrependimento, expiação e reparação (16º-17º).** O arrependimento é o primeiro passo, mas sozinho não basta; são precisas a expiação e a reparação. A reparação consiste em fazer bem àquele a quem se fez mal. Quem não repara suas faltas nesta vida encontrar-se-á, numa existência ulterior, em contato com as mesmas pessoas (C&I, 1ª parte, cap. VII, 16º-17º).
 
-> "A necessidade da reparação é um princípio de rigorosa justiça que se pode considerar como a verdadeira lei de reabilitação moral dos Espíritos." (C&I, 1ª parte, cap. VII, 17º, nota)
+> "A necessidade da reparação é um princípio de rigorosa justiça, que se pode considerar verdadeira lei de reabilitação moral dos Espíritos." (C&I, 1ª parte, cap. VII, 17º, nota)
 
 10. **Deus nunca abandona (20º).** Sejam quais forem a inferioridade e a perversidade dos Espíritos, Deus nunca os abandona. Todos têm seu anjo guardião que vela por eles, espia os movimentos de sua alma e esforça-se para suscitar bons pensamentos. O guia age quase sempre de maneira oculta, sem exercer nenhuma pressão (C&I, 1ª parte, cap. VII, 20º).
 
@@ -57,13 +57,13 @@ O código penal da vida futura resume-se em 33 pontos. Eis os mais centrais:
 
 O item 33 condensa todo o código em três princípios-síntese:
 
-> "*O sofrimento está vinculado à imperfeição.*"
+> "*O sofrimento é inerente à imperfeição.*"
 >
-> "*Toda imperfeição, e toda falta que dela decorre, traz consigo seu próprio castigo, por suas consequências naturais e inevitáveis, como a doença é decorrente dos excessos, o tédio da ociosidade, sem que haja necessidade de uma condenação especial para cada falta e cada indivíduo.*"
+> "*Toda imperfeição, assim como toda falta dela promanada, traz consigo o próprio castigo nas consequências naturais e inevitáveis: assim, a moléstia pune os excessos e da ociosidade nasce o tédio, sem que haja mister de uma condenação especial para cada falta ou indivíduo.*"
 >
-> "*Todo homem, podendo desfazer-se das imperfeições pelo efeito de sua vontade, pode poupar a si mesmo os males que delas decorrem, e assegurar sua felicidade futura.*" (C&I, 1ª parte, cap. VII, 33º)
+> "*Podendo todo homem libertar-se das imperfeições por efeito da vontade, pode igualmente anular os males consecutivos e assegurar a futura felicidade.*" (C&I, 1ª parte, cap. VII, 33º)
 
-E conclui: tal é a lei da justiça divina --- *a cada um segundo suas obras, no céu como na terra*.
+E conclui: tal é a lei da justiça divina --- *a cada um segundo as suas obras, no Céu como na Terra*.
 
 ## Aplicação prática
 
@@ -84,5 +84,5 @@ O conceito de que o sofrimento é inerente à imperfeição --- e não uma puni�
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V. FEB.

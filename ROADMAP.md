@@ -153,7 +153,7 @@ Quem pergunta a um assistente de IA, pesquisa na web ou navega no Instagram deve
 
 Política de citação, aviso ao leitor, `direitos:` e exclusão de `raw/` do build estão entregues (ver [Concluído](#concluído)).
 
-- [ ] **Tradução de *O Céu e o Inferno*** — o site publica na íntegra a tradução de Maria Leonor Loureiro (IPEAK), e não há autorização registrada. A consulta ao IPEAK está redigida em `docs/divulgacao.md`; com a resposta, registrar a permissão aqui e na página Sobre ou, se negada, trocar por tradução livre de direitos (conferindo as âncoras com `publish_pentateuco.py --check` e as aspas da wiki). **Motivo:** quem consulta é o Gabriel, e a decisão depende da resposta do IPEAK.
+- [x] **Tradução de *O Céu e o Inferno*** (2027-01-01) — decisão do Gabriel: usar a tradução da FEB. O texto de Maria Leonor Loureiro (IPEAK), publicado sem autorização registrada, deu lugar ao de Manuel Quintão, transcrito do PDF que a própria FEB oferece (61ª ed., 15ª impr., Edição Histórica, 2026), sem as notas da editora, a Nota Explicativa e o índice. A numeração dos itens é a mesma, e as 198 âncoras não mudaram. O PDF traz "© 1944 FEB, todos os direitos reservados"; pelas biografias, Quintão morreu em dezembro de 1954 ou de 1955, o que põe a tradução em domínio público desde 2025 ou 2026 (Lei 9.610, art. 41), mas a data ainda não foi confirmada em documento. Pedido de autorização à FEB, se o Gabriel quiser, em `docs/divulgacao.md`.
 
 A marca `revisao_humana: AAAA-MM-DD` já aparece no rodapé, mas nenhuma página a tem ainda: só o Gabriel pode preenchê-la, ao revisar.
 

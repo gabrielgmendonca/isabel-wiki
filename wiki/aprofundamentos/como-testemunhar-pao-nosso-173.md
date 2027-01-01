@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [Emmanuel/Chico Xavier, ESE, LE, C&I, André Luiz/Chico Xavier, Humberto de Campos/Chico Xavier, NT]
 tags: [testemunho, exemplificacao, pao-nosso, atos-dos-apostolos, pentecostes, consolador, reforma-íntima, serviço, pregação, emmanuel, chico-xavier, obra/ese, obra/le, obra/ci, autor/emmanuel, autor/chico-xavier, autor/andre-luiz, autor/humberto-de-campos, autor/kardec, grau/avancado, lei/trabalho, lei/justica-amor-caridade, tema/moral, tema/jesus]
-atualizado_em: 2026-09-04
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [como ser testemunha de jesus, o que é receber o poder do espírito santo, não basta não fazer o mal, ser bom não é suficiente pra salvação, ser cristão de verdade na prática, pão nosso 173 testemunhar, não preciso de título pra servir, o que é um preposto de jesus]
 ---
@@ -95,9 +95,9 @@ Isso ilumina o "sem a contribuição" de Emmanuel: a contribuição não é gest
 
 O Pentateuco oferece o caso clínico. Em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]], entre os **Espíritos endurecidos**, Kardec apresenta [[wiki/personalidades/angele|Angèle]] — mulher sem vícios notáveis, sem crimes, sem escândalo, e mesmo assim em sofrimento. O comentário é um dos mais severos da obra:
 
-> "Sua vida foi inútil para o bem e por isso mesmo culpada, pois o mal nasce do bem negligenciado. Compreendei bem todos que não basta abster-vos das faltas: é preciso praticar as virtudes que lhes são opostas." (C&I, 2ª parte, cap. VII, "Angèle")
+> "A sua existência foi improfícua e, por isso mesmo, culposa, visto que o mal é oriundo da negligência do bem. Ficai bem certos de que não basta abster-vos de faltas: é preciso praticar as virtudes que lhes são opostas." (C&I, 2ª parte, cap. VII, "Angèle, nulidade sobre a Terra")
 
-*"O mal nasce do bem negligenciado"* resume em uma frase o que LE q. 642 ensina, e o antídoto exato contra a leitura confortável do cap. 173.
+*"O mal é oriundo da negligência do bem"* resume em uma frase o que LE q. 642 ensina, e o antídoto exato contra a leitura confortável do cap. 173.
 
 O nível 3 dá o mesmo caso em registro narrativo. O próprio [[wiki/personalidades/andre-luiz|André Luiz]] de [[wiki/obras/nosso-lar|*Nosso Lar*]] (1944) desperta em sofrimento nas zonas inferiores **sem ter sido, aos olhos do mundo, uma má pessoa**: médico respeitado, sem crime que a lei alcançasse. O diagnóstico é de imprevidência moral, não de perversidade — e a lição que Clarêncio dá à mãe queixosa do cap. 13 vale para todo o eixo: *"Os que não cooperam não recebem cooperação. Isso é da lei eterna."*
 
@@ -220,13 +220,13 @@ Emmanuel registra o saldo em duas colunas simétricas: com as vitórias, garanti
 
 *O Céu e o Inferno* fornece o par ideal, e ele funciona muito bem em palestra porque os dois casos são de Kardec, não de literatura posterior.
 
-**A coluna da esquerda** — a rainha de Oude, soberana indiana morta na França em 1858. Evocada, permanece rainha diante da própria impotência: *"eu era demasiado grande para me ocupar de Deus"*; sobre o Cristo, *"o filho do carpinteiro não é digno de ocupar meu pensamento"*; e o pedido que resume tudo, *"sou sempre rainha… enviem-me escravos para me servir!"*. São Luís encerra a sessão: *"Deixai-a, pobre desorientada; tende compaixão de sua cegueira; que ela vos sirva de exemplo, não sabeis quanto sofre seu orgulho."* (C&I, 2ª parte, cap. VII, "A rainha de Oude")
+**A coluna da esquerda** — a rainha de Oude, soberana indiana morta na França em 1858. Evocada, permanece rainha diante da própria impotência: *"eu, porém, era bastante poderosa para que me ocupasse de Deus"*; sobre o Cristo, *"o filho do carpinteiro não é digno de preocupar meus pensamentos"*; e o pedido que resume tudo, *"continuo a ser rainha... que se enviem escravas para me servirem!"*. São Luís encerra a sessão: *"Deixai-a, a pobre perturbada. Tende compaixão da sua cegueira e oxalá vos sirva de exemplo. Não sabeis quanto padece o seu orgulho."* (C&I, 2ª parte, cap. VII, "A rainha de Oude")
 
-**A coluna da direita** — [[wiki/personalidades/szymel-slizgol|Szymel Slizgol]], mendigo de Vilna morto em 1865. Durante trinta anos pediu esmola de gamela na mão, ao grito de "lembrai-vos dos pobres, das viúvas e dos órfãos!"; reuniu 90.000 rublos e **não guardou um copeque para si**, sustentando-se com a venda noturna de rapé. Evocado, revela que em existência anterior fora príncipe soberano: *"Eu abusava do meu poder para oprimir o fraco"* — e chegara a taxar o produto da mendicância dos próprios súditos. O fecho é a maxima de Lucas 14 na boca de quem a viveu dos dois lados:
+**A coluna da direita** — [[wiki/personalidades/szymel-slizgol|Szymel Slizgol]], mendigo de Vilna morto em 1865. Durante trinta anos pediu esmola de gamela na mão, ao grito de "lembrai-vos dos pobres, das viúvas e dos órfãos!"; reuniu 90.000 rublos e **não guardou um copeque para si**, sustentando-se com a venda noturna de rapé. Evocado, revela que em existência anterior fora príncipe soberano: *"Além de abusar do poder para oprimir o fraco, eu subordinava empregos, trabalhos e dores ao serviço das próprias paixões"* — e chegara a taxar o produto da mendicância dos próprios súditos. O fecho é a maxima de Lucas 14 na boca de quem a viveu dos dois lados:
 
-> "sou recompensado além de minhas secretas aspirações. Sou hoje feliz, muito feliz por poder dizer-vos que todo aquele que se elevar será abaixado, e que aquele que se humilhar será elevado." (C&I, 2ª parte, cap. VIII, "Szymel Slizgol")
+> "sou premiado muito mais do que poderiam ter cogitado as minhas secretas aspirações. Hoje sou feliz, felicíssimo, podendo afirmar-vos que todos quantos se elevam serão humilhados, como elevados serão todos quantos se humilharem." (C&I, 2ª parte, cap. VIII, "Szymel Slizgol")
 
-O detalhe mais fino do relato é a virada moral. Slizgol conta que, um dia antes de começar a estender a mão, ouviu *"Não façais aos outros aquilo que não gostaríeis que vos fizessem"* — e que se surpreendia acrescentando: *"Mas fazei-lhes ao contrário o que gostaríeis que vos fosse feito."* É a passagem da regra negativa à positiva, exatamente o movimento de LE q. 642, encontrado pelo mendigo de Vilna.
+O detalhe mais fino do relato é a virada moral. Slizgol conta que, um dia antes de começar a estender a mão, ouviu *"Não façais a outrem o que não quiserdes que vos façam"* — e que se surpreendia acrescentando: *"Mas fazei, ao contrário, o que quiserdes que vos façam."* É a passagem da regra negativa à positiva, exatamente o movimento de LE q. 642, encontrado pelo mendigo de Vilna.
 
 São dois Espíritos distintos, um em cada coluna da tabela. Mas o segundo já esteve na primeira: antes de ser mendigo, Slizgol fora ele próprio soberano. Ele mostra que se pode passar de uma coluna à outra.
 
@@ -285,7 +285,7 @@ O capítulo responde "como testemunhar" por eliminação, e o resultado cabe em 
 | pregar com excelência | a palavra opera fora do registro do testemunho (sent. 8; ESE, cap. XXI, item 8) |
 | escrever com brilho | idem |
 | simpatizar com a doutrina cristã | simpatia é adesão, não cooperação (sent. 1–2; ESE, cap. XV, item 10) |
-| abster-se do mal | *"o mal nasce do bem negligenciado"* (C&I, 2ª parte, cap. VII, "Angèle"); responde-se pelo bem omitido (LE, q. 642) |
+| abster-se do mal | *"o mal é oriundo da negligência do bem"* (C&I, 2ª parte, cap. VII, "Angèle, nulidade sobre a Terra"); responde-se pelo bem omitido (LE, q. 642) |
 
 E o critério positivo é um só: **refletir o Cristo pelo esforço constante de aplicação pessoal do Evangelho** — exercido no poder de obedecer ensinando, amar construindo, esperar trabalhando e ajudar desinteressadamente.
 
@@ -406,7 +406,7 @@ Dois recursos de reserva, conforme o tempo e a plateia: o caso do **Nobel** de C
 
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*, cap. VI, itens 3–4; cap. VII, itens 4 e 6; cap. XV, item 10; cap. XVII, itens 3 e 4; cap. XX, itens 3 e 5; cap. XXI, item 8; cap. XXIV, itens 13–16. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 132, q. 625, q. 642–643, q. 685 e q. 919. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- KARDEC, Allan. *O Céu e o Inferno*, 2ª parte, cap. VII ("Angèle"; "A rainha de Oude") e cap. VIII ("Szymel Slizgol"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*, 2ª parte, cap. VII ("Angèle, nulidade sobre a Terra"; "A rainha de Oude") e cap. VIII ("Szymel Slizgol"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 
 ### Fonte primordial — Evangelhos e escritos apostólicos
 

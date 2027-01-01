@@ -4,7 +4,7 @@ fontes: [Emmanuel/Chico Xavier, C&I]
 tags: [emmanuel, chico-xavier, ha-dois-mil-anos, rapto, escravidão, destruição-de-jerusalém, autor/emmanuel, autor/chico-xavier, grau/intermediario, tema/sofrimento, tema/livre-arbitrio, obra/ci]
 aliases:
   - "Marcus Lentulus"
-atualizado_em: 2026-10-16
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -26,7 +26,7 @@ Consumada a pena, André começa a revelar "quem é Ítalo", mas é derrubado po
 
 ## Leitura doutrinária
 
-O romance amarra na cena de Jerusalém a pena de Públio ao seu passado. Em Pompeia, o senador lembra-se dos sonhos em que, como o cônsul Lêntulus Sura, infligia "aos inimigos políticos o suplício da cegueira, a ferro incandescente" (2ª parte, cap. IX), e conclui que talvez tivesse evitado a prova "se abandonasse o meu orgulho para ser um homem humilde e bom" (2ª parte, cap. IX). Kardec não trata a pena como fatalidade cega: o Espírito "pode prolongar seus sofrimentos pela persistência no mal, aliviá-los ou abreviá-los por seus esforços para fazer o bem" (C&I, 1ª parte, cap. VII, item 13). Ver [[wiki/conceitos/provas-e-expiacoes]].
+O romance amarra na cena de Jerusalém a pena de Públio ao seu passado. Em Pompeia, o senador lembra-se dos sonhos em que, como o cônsul Lêntulus Sura, infligia "aos inimigos políticos o suplício da cegueira, a ferro incandescente" (2ª parte, cap. IX), e conclui que talvez tivesse evitado a prova "se abandonasse o meu orgulho para ser um homem humilde e bom" (2ª parte, cap. IX). Kardec não trata a pena como fatalidade cega: o Espírito "é sempre o árbitro da própria sorte, podendo prolongar os sofrimentos pela pertinácia no mal, ou suavizá-los e anulá-los pela prática do bem" (C&I, 1ª parte, cap. VII, item 13). Ver [[wiki/conceitos/provas-e-expiacoes]].
 
 Em *50 anos depois*, Emmanuel registra que "Flávia e Márcus Lêntulus" estavam encarnados no tempo de Nestório, "em outros setores de sofrimentos abençoados" (Emmanuel / Chico Xavier, *50 anos depois*, Carta ao leitor).
 

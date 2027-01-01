@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [RE, C&I]
 tags: [jean-reynaud, ceu-e-terra, reencarnacao, pluralidade-mundos, espiritos-felizes, ceu-e-inferno, revista-espirita, precursores, swedenborg, fourier, obra/ci, obra/re, autor/kardec, grau/intermediario, tema/historia-doutrina]
-atualizado_em: 2026-05-01
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -41,21 +41,21 @@ Jean Reynaud é tratado por Kardec como **antecedente filosófico explícito da 
 
 A **carta ao *Journal des Débats*** (RE ago/1862) é resposta ao Sr. Franck, que o tomara por partidário do panteísmo e da metempsicose. Reynaud repele as duas acusações e apresenta a vida atual como termo de uma série de existências análogas. Kardec a comenta como prova de que não foi o primeiro a proclamar a pluralidade das existências.
 
-Posteriormente (após sua morte em 28/06/1863), Reynaud dá comunicações espontâneas em três contextos diferentes — Sociedade Espírita de Paris, reunião familiar em Paris, e Bordeaux — por intermédio de **três médiuns diferentes e desconhecidos entre si**, do que Kardec, sem "provas materiais da identidade", tira apenas uma **"presunção de identidade"** pela analogia dos pensamentos e da linguagem (ver [[wiki/conceitos/identidade-dos-espiritos]]). As comunicações entram em [[wiki/obras/ceu-e-inferno|C&I]], 2ª parte, cap. II ("Espíritos felizes").
+Posteriormente (após sua morte em 28/06/1863), Reynaud dá comunicações espontâneas em três contextos diferentes — Sociedade Espírita de Paris, reunião familiar em Paris, e Bordeaux — por intermédio de **três médiuns diferentes e desconhecidos entre si**, do que Kardec, sem "provas materiais da identidade", admite **"ao menos como presunção"** a autenticidade pela analogia dos pensamentos e da linguagem (ver [[wiki/conceitos/identidade-dos-espiritos]]). As comunicações entram em [[wiki/obras/ceu-e-inferno|C&I]], 2ª parte, cap. II ("Espíritos felizes").
 
 ## Situação no mundo espiritual (após 28/06/1863)
 
 Feliz, com perturbação praticamente inexistente. Declarou-se "exilado voluntário" na Terra, onde lançara a primeira semente séria das grandes verdades espíritas. Sempre teve consciência da pátria espiritual e se reconheceu depressa entre os seus:
 
-> *"Passei das sombras da matéria à aurora resplandecente que anuncia o Onipotente. Estou salvo, não pelo mérito de minhas obras, mas pelo conhecimento do princípio eterno."* (C&I, 2ª parte, cap. II, "Jean Reynaud")
+> *"Passei das sombras da matéria à aurora brilhante que faz antever o Onipotente. (...) Salvei-me, não pelo mérito dos meus serviços, mas pelo conhecimento do princípio eterno."* (C&I, 2ª parte, cap. II, "Jean Reynaud")
 
 Descreveu o despertar como uma admiração imensa diante dos esplendores celestes, com a confirmação de tudo o que afirmara em vida sobre a pluralidade dos mundos e a marcha progressiva da alma.
 
 ## Lições principais
 
-1. **A prática vale mais que a profissão de fé.** Reynaud distinguiu entre professar e praticar o Espiritismo: *"Eu praticava e não professava. (...) Todo homem que crê em sua alma imortal, nas suas reexistências, na sua marcha progressiva incessante (...) pode ser espírita"* (C&I, 2ª parte, cap. II).
+1. **A prática vale mais que a profissão de fé.** Reynaud distinguiu entre professar e praticar o Espiritismo: *"Eu praticava e não professava. Assim como cristão é todo homem que segue as leis do Cristo, mesmo sem conhecê-las, assim também podemos ser espíritas, acreditando na imortalidade da alma, nas reencarnações, no progresso incessante"* (C&I, 2ª parte, cap. II).
 2. **A morte a serviço da causa espírita.** Sua morte prematura não foi inútil: reavivou a atenção dos letrados para sua obra capital, trazendo-os de volta à questão espírita que afetavam desconhecer.
-3. **A erraticidade como estágio de purificação.** Comparou o estado intermediário entre encarnações a um momento em que o Espírito culpado se despoja de roupas maculadas e o em progresso *"tece com cuidado a veste que vai usar de novo"*.
+3. **A erraticidade como estágio de purificação.** Comparou o estado intermediário entre encarnações a um momento em que o Espírito culpado se despoja de roupas maculadas e o em progresso *"tece cuidadosamente essa toga que há de carregar no intuito de conservá-la pura"*.
 
 ## Obras associadas
 
@@ -80,6 +80,6 @@ Descreveu o despertar como uma admiração imensa diante dos esplendores celeste
 - KARDEC, Allan. "Carta do Sr. Jean Reynaud ao *Journal des Débats*". *Revista Espírita*, agosto de 1862.
 - KARDEC, Allan. "Charles Fourier, Louis Jourdain e a reencarnação". *Revista Espírita*, dezembro de 1862.
 - KARDEC, Allan. "Jean Reynaud e os precursores do Espiritismo". *Revista Espírita*, agosto de 1863.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Jean Reynaud". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Jean Reynaud". Trad. Manuel Quintão. FEB.
 - REYNAUD, Jean. *Terre et Ciel*. Paris: Furne, 1854.
 - Edição local integral: [[raw/kardec/revista-espirita/1862/01-janeiro|raw/kardec/revista-espirita/1862/]], [[raw/kardec/revista-espirita/1863/01-janeiro|raw/kardec/revista-espirita/1863/]].

@@ -43,13 +43,15 @@ Em espera: o Gabriel decidiu em 2027-01-01 não divulgar por ora.
 >
 > Se acharem útil aos grupos de estudo, agradeço a indicação no site ou nas redes de vocês. Críticas e correções são muito bem-vindas: contato@isabel.wiki.br.
 
-## Consulta ao IPEAK sobre a tradução de *O Céu e o Inferno*
+## Pedido à FEB sobre a tradução de *O Céu e o Inferno*
 
-> Prezados amigos do IPEAK,
+Opcional: pelas datas que temos da morte de Manuel Quintão, a tradução já estaria em domínio público. O contato da editora que consta no livro é editorial@febnet.org.br.
+
+> Prezados amigos da FEB Editora,
 >
-> Mantenho a IsAbel (https://isabel.wiki.br), uma wiki gratuita e sem fins comerciais de estudo da Doutrina Espírita. Ela publica os capítulos de *O Céu e o Inferno* na tradução de Maria Leonor Loureiro, com o crédito à tradutora e ao IPEAK: https://isabel.wiki.br/wiki/pentateuco/ceu-e-inferno/
+> Mantenho a IsAbel (https://isabel.wiki.br), uma wiki gratuita e sem fins comerciais de estudo da Doutrina Espírita. Ela publica o texto de *O Céu e o Inferno* na tradução de Manuel Quintão, com o crédito ao tradutor e à FEB, a partir do PDF que vocês oferecem: https://isabel.wiki.br/wiki/pentateuco/ceu-e-inferno/
 >
-> Reconheço que deveria ter consultado vocês antes de publicar. Gostaria de saber se autorizam essa publicação e, em caso positivo, em que condições (texto do crédito, link para o site de vocês ou outra). Se preferirem que o texto não fique no ar, eu o retiro e o substituo por outra tradução.
+> Gostaria de confirmar se concordam com essa publicação e se preferem outra forma de crédito ou um link para a página de vocês. As notas da editora não foram reproduzidas.
 >
 > Obrigado pelo trabalho de vocês e pela atenção.
 >

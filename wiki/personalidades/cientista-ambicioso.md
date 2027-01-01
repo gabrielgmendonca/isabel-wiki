@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, expiacoes-terrestres, obra/ci, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -14,12 +14,12 @@ Identificado em vida como Sra. B..., de Bordeaux, que sofreu durante setenta ano
 
 ## Situação no mundo espiritual
 
-O guia explicou que a Sra. B... fora outrora um médico renomado, ambicioso de glória e riquezas, que não tinha nenhuma filantropia: realizava experiências cruéis em doentes indefesos — mães, crianças, velhos, homens vigorosos — para avançar em sua ciência e reputação (C&I, 2ª parte, cap. VIII, "Um cientista ambicioso"). Foram precisos séculos e terríveis provas para domar esse Espírito orgulhoso. Após arrependimento, a reparação estava se completando na última existência.
+O guia explicou que a Sra. B... fora outrora um médico renomado, ambicioso de glória e riquezas, que não tinha nenhuma filantropia: realizava experiências cruéis em doentes indefesos — mães, crianças, velhos, homens vigorosos — para avançar em sua ciência e reputação (C&I, 2ª parte, cap. VIII, "Um sábio ambicioso"). Foram precisos séculos e terríveis provas para domar esse Espírito orgulhoso. Após arrependimento, a reparação estava se completando na última existência.
 
 ## Lições principais
 
-1. **Nenhum sofrimento é sem causa.** O guia ensina: "não há um único dos sofrimentos que causastes que não encontre um eco nos sofrimentos que suportais" (C&I, 2ª parte, cap. VIII, "Um cientista ambicioso").
-2. **A resignação torna a expiação fecunda.** "Somente a falta de resignação torna o sofrimento estéril, pois então as provas deverão recomeçar."
+1. **Nenhum sofrimento é sem causa.** O guia ensina: "não há um só dos vossos sofrimentos, que não corresponda aos sofrimentos por vós causados" (C&I, 2ª parte, cap. VIII, "Um sábio ambicioso").
+2. **A resignação torna a expiação fecunda.** "A falta de resignação esteriliza o sofrimento, que, por isso mesmo, teria de ser recomeçado."
 3. **Ambição e orgulho científico sem caridade geram graves débitos espirituais.** A busca de conhecimento motivada exclusivamente por vaidade pessoal, à custa do sofrimento alheio, resulta em expiações proporcionais.
 
 ## Páginas relacionadas
@@ -31,4 +31,4 @@ O guia explicou que a Sra. B... fora outrora um médico renomado, ambicioso de g
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Um cientista ambicioso". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. VIII, "Um sábio ambicioso". Trad. Manuel Quintão. FEB.

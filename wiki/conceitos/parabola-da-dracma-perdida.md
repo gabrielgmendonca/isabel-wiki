@@ -37,6 +37,6 @@ Consolida a atitude espírita diante do erro alheio: não há pecador desprezív
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*, q. 1009. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). S. Lucas, 15:8–10.

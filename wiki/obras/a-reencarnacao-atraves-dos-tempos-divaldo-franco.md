@@ -131,4 +131,4 @@ Sobre os judeus, o ESE afirma que a ideia fazia parte dos seus dogmas "sob o nom
 - Franco, Divaldo Pereira. *A Reencarnação através dos Tempos*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=QevQcGNGJKQ>.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.

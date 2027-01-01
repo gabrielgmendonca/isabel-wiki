@@ -125,5 +125,5 @@ O perdão que os discípulos demoram a dar a Maria é o que Jesus pede a Pedro s
 
 - Franco, Divaldo Pereira. *Nunca Desista do Amor*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=g0hj9QNUiTo>.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.

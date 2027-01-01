@@ -7,7 +7,7 @@ aliases:
   - "Le Ciel et l'Enfer ou la Justice divine selon le Spiritisme"
 direitos:
   detentor: dominio-publico
-atualizado_em: 2026-05-04
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -21,7 +21,7 @@ Quarta obra do Pentateuco de Kardec, publicada em Paris em agosto de 1865 (4ª e
 
 - **Autor:** Allan Kardec ([[wiki/personalidades/allan-kardec|Hippolyte Léon Denizard Rivail]])
 - **Publicação original:** Agosto de 1865, Paris; 4ª edição (definitiva): 1869.
-- **Tradução usada nesta wiki:** Maria Leonor Loureiro, a partir da 4ª edição francesa (IPEAK).
+- **Tradução usada nesta wiki:** Manuel Quintão (FEB).
 - **Texto integral:** [[raw/kardec/pentateuco/ceu-e-inferno]]
 - **Dossiê preparatório:** [[wiki/obras/revista-espirita-1865]] — dois capítulos foram **publicados como artigos antecipados** na *Revista*: "Da apreensão da morte" (RE fev/1865, → cap. II) e "Onde é o Céu?" (RE mar/1865, → cap. III), com nota editorial explícita de Kardec (*"extraídos da nova obra que o Sr. Allan Kardec publicará proximamente"*). Casuística pós-publicação ([[wiki/personalidades/doutor-vignal|Dr. Vignal]] mai/1865, padre Dégenettes ago/1865) prolonga os exemplos da 2ª parte; só o caso Vignal está na obra.
 - **Nível na [[wiki/sinteses/hierarquia-de-autoridade|hierarquia de autoridade]]:** **1 — Pentateuco** (autoridade normativa máxima).
@@ -34,34 +34,34 @@ A obra se divide em **duas partes**: a primeira doutrinária (11 capítulos), a 
 
 | Cap. | Título | Temas centrais |
 |------|--------|----------------|
-| I | O futuro e o nada | Refutação do niilismo, do panteísmo e da absorção no Todo Universal; necessidade da individualidade da alma |
-| II | Da apreensão diante da morte | Causas do medo da morte; por que os espíritas não se apreendem |
+| I | O porvir e o nada | Refutação do niilismo, do panteísmo e da absorção no Todo Universal; necessidade da individualidade da alma |
+| II | Temor da morte | Causas do medo da morte; por que os espíritas não temem a morte |
 | III | O céu | Desmaterialização do céu; felicidade proporcional ao adiantamento; o céu está em toda parte |
 | IV | O inferno | Inferno pagão vs. cristão; Satã como imitação de Plutão; visões extáticas não provam o inferno material |
-| V | O Purgatório | Purgatório como vida terrestre; a Terra é mundo de expiação; reencarnação como purificação |
+| V | O purgatório | Purgatório como vida terrestre; a Terra é mundo de expiação; reencarnação como purificação |
 | VI | Doutrina das penas eternas | Origem histórica; refutação por incompatibilidade com os atributos de Deus (justiça, bondade, misericórdia); impossibilidade material; a doutrina está ultrapassada; Ezequiel contra as penas eternas |
 | VII | As penas futuras segundo o Espiritismo | "A carne é fraca" (estudo fisiológico-moral); código penal da vida futura (33 princípios); tríade arrependimento-expiação-reparação |
 | VIII | Os anjos | Anjos segundo a Igreja vs. segundo o Espiritismo: são Espíritos que atingiram a perfeição pelo progresso |
 | IX | Os demônios | Origem da crença nos dois princípios; demônios segundo a Igreja vs. segundo o Espiritismo: são Espíritos imperfeitos, não seres eternamente maus |
-| X | Intervenção dos demônios nas manifestações modernas | A Igreja atribui as manifestações ao demônio; refutação |
+| X | Intervenção dos demônios nas modernas manifestações | A Igreja atribui as manifestações ao demônio; refutação |
 | XI | Da proibição de evocar os mortos | Contextualização da lei mosaica; o Evangelho não proíbe as evocações |
 
 **Destaques:**
 
-- **Refutação das penas eternas** — argumento central da obra: "Se Deus é perfeito, a condenação eterna não existe; se ela existe, Deus não é perfeito" (C&I, 1ª parte, cap. VI, item 15).
-- **Código penal da vida futura** — princípio-síntese: "O sofrimento está vinculado à imperfeição. Toda imperfeição, e toda falta que dela decorre, traz consigo seu próprio castigo, por suas consequências naturais e inevitáveis" (C&I, 1ª parte, cap. VII, item 33).
-- **O céu desmaterializado**: "Nesta imensidão sem limites, onde está então o céu? Está em toda a parte; nenhuma cerca lhe impõe limites; os mundos felizes são as últimas estações que a ele conduzem; as virtudes abrem-lhe o caminho, os vícios proíbem-lhe o acesso" (C&I, 1ª parte, cap. III, item 18).
+- **Refutação das penas eternas** — argumento central da obra: "Ou Deus é perfeito e não há penas eternas, ou há penas eternas e Deus não é perfeito" (C&I, 1ª parte, cap. VI, item 15).
+- **Código penal da vida futura** — princípio-síntese: "O sofrimento é inerente à imperfeição. [...] Toda imperfeição, assim como toda falta dela promanada, traz consigo o próprio castigo nas consequências naturais e inevitáveis" (C&I, 1ª parte, cap. VII, item 33).
+- **O céu desmaterializado**: "Nessa imensidade ilimitada, onde está o Céu? Em toda parte. Nenhum contorno lhe traça limites. Os mundos adiantados são as últimas estações do seu caminho, que as virtudes franqueiam e os vícios interditam" (C&I, 1ª parte, cap. III, item 18).
 - **Anjos = puros Espíritos**: Kardec demonstra que os anjos não são seres criados à parte, mas Espíritos que, pelo progresso, atingiram a perfeição (C&I, 1ª parte, cap. VIII).
 - **Demônios = Espíritos imperfeitos**: o dualismo bem/mal como poderes rivais é herança pagã; Satã é personificação alegórica do mal, não ser real (C&I, 1ª parte, cap. IX).
-- **Tríade arrependimento–expiação–reparação**: "Arrependimento, expiação e reparação são as três condições necessárias para apagar os traços de uma falta e suas consequências" (C&I, 1ª parte, cap. VII, item 16).
+- **Tríade arrependimento–expiação–reparação**: "Arrependimento, expiação e reparação constituem, portanto, as três condições necessárias para apagar os traços de uma falta e suas consequências" (C&I, 1ª parte, cap. VII, item 16).
 
 ### 2ª Parte — Exemplos
 
 | Cap. | Título | Conteúdo |
 |------|--------|----------|
-| I | A passagem | Mecanismo fluídico da separação alma-corpo; perturbação; influência do grau moral sobre o desprendimento |
+| I | O passamento | Mecanismo fluídico da separação alma-corpo; perturbação; influência do grau moral sobre o desprendimento |
 | II | Espíritos felizes | 17 relatos de Espíritos em estado de felicidade |
-| III | Espíritos em uma condição média | 6 relatos de Espíritos nem plenamente felizes, nem sofredores |
+| III | Espíritos em condições medianas | 6 relatos de Espíritos nem plenamente felizes, nem sofredores |
 | IV | Espíritos sofredores | 10 relatos de Espíritos em sofrimento |
 | V | Suicidas | 9 relatos de Espíritos que se suicidaram |
 | VI | Criminosos arrependidos | 5 relatos de Espíritos que cometeram crimes graves e se arrependeram |
@@ -191,7 +191,7 @@ A obra se divide em **duas partes**: a primeira doutrinária (11 capítulos), a 
 Formato padrão desta wiki:
 
 - 1ª parte: `(C&I, 1ª parte, cap. VI, item 10)`
-- 2ª parte: `(C&I, 2ª parte, cap. II, "Sr. Sanson")`
+- 2ª parte: `(C&I, 2ª parte, cap. II, "Sanson")`
 - Prefácio: `(C&I, Prefácio)`
 
 ## Entidades relacionadas

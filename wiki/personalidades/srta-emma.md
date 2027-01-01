@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-felizes, obra/ci, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -16,7 +16,7 @@ Srta. Emma Livry. Jovem mulher morta em consequência de acidente causado pelo f
 
 Feliz, serena. Não conheceu a perturbação e entrou recolhida no dia radioso reservado aos que sofreram muito com esperança. Sua fé católica original transmutou-se em compreensão espiritual — o fogo que consumiu seu corpo a despojou do apego às coisas passageiras:
 
-> "A chama que consumiu meu fraco corpo despojou-me do apego àquilo que passa; assim morri já vivendo a verdadeira vida." (C&I, 2ª parte, cap. II, "A Srta. Emma")
+> "A chama que me consumia o corpo débil também me despojou das suas cadeias, e, assim, morri vivendo já a verdadeira vida." (C&I, 2ª parte, cap. II, "A Srta. Emma")
 
 Reconheceu que o anjo guardião e Espíritos amigos a assistiram durante as longas noites de insônia e febre, murmurando-lhe palavras de esperança. Bendisse a chama, os sofrimentos e a prova como expiação purificadora.
 
@@ -34,4 +34,4 @@ Reconheceu que o anjo guardião e Espíritos amigos a assistiram durante as long
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A Srta. Emma". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "A Srta. Emma". Trad. Manuel Quintão. FEB.

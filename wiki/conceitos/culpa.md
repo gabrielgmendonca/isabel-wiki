@@ -17,7 +17,7 @@ Sentimento de responsabilidade por falta cometida. Em chave doutrinária, a culp
 
 Kardec não usa o termo "culpa" como categoria psicológica autônoma — opera com a tríade **arrependimento → expiação → reparação** (C&I, 1ª parte, cap. VII, item 16):
 
-> "Arrependimento, expiação e reparação são as três condições necessárias para apagar os traços de uma falta e suas consequências." (C&I, 1ª parte, cap. VII, item 16)
+> "Arrependimento, expiação e reparação constituem, portanto, as três condições necessárias para apagar os traços de uma falta e suas consequências." (C&I, 1ª parte, cap. VII, item 16)
 
 A **culpa saudável** corresponde, neste quadro, ao **estado moral do arrependimento sincero** — primeiro reconhecimento da falta. Sem ela, o Espírito não dá início ao processo reparador. Ver [[wiki/conceitos/arrependimento]] e [[wiki/conceitos/expiacao-e-reparacao]].
 
@@ -87,7 +87,7 @@ Caso clínico tratado em Conflitos cap. 6: *"Quando, num acidente, alguém morre
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 621 (consciência), q. 919 (Conhece-te a ti mesmo), q. 990–1009 (arrependimento), Parte 4 cap. II.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. X "Bem-aventurados os misericordiosos"; cap. XI "Amar o próximo como a si mesmo".
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII, itens 16-17 (arrependimento, expiação, reparação).
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. VII, itens 16-17 (arrependimento, expiação, reparação).
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/conflitos-existenciais|Conflitos Existenciais]]*. LEAL, 2005. Cap. 6 (Culpa).
 - Joanna de Ângelis / Franco, Divaldo Pereira. *[[wiki/obras/o-despertar-do-espirito|O Despertar do Espírito]]*. LEAL, 2000. Cap. 2 (autoperdão; substituição "pecado" → "responsabilidade").
 - Bíblia. Mateus 6:14-15; Mateus 7:1-5; 1 João 1:9.

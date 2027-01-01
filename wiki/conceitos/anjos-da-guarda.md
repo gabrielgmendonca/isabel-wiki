@@ -331,7 +331,7 @@ Não há divergência interna à Doutrina: o tratamento do LE e do ESE é conver
 - Kardec, Allan. *O Livro dos Espíritos*. 2ª parte, cap. IX (q. 489–521; e q. 522–524, seção "Pressentimentos"). FEB. Ver [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - Kardec, Allan. *O Evangelho segundo o Espiritismo*. Cap. VIII, item 11 (Mt 18:6-11); cap. XXVIII, item 11. FEB. Ver [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - Kardec, Allan. *A Gênese*. Cap. III, item 14. FEB. Ver [[raw/kardec/pentateuco/genese]].
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VIII ("Os anjos"). Trad. Maria Leonor Loureiro. IPEAK. Ver [[raw/kardec/pentateuco/ceu-e-inferno]].
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VIII ("Os anjos"). Trad. Manuel Quintão. FEB. Ver [[raw/kardec/pentateuco/ceu-e-inferno]].
 - *Bíblia Sagrada*, tradução Almeida Corrigida Fiel. Mt 18:10; At 12:15; Hb 1:14; Sl 34:7; Sl 91:11; Gn 48:16. Ver [[wiki/biblia/mateus/18]], [[wiki/biblia/atos/12]], [[wiki/biblia/hebreus/1]] e, para o Antigo Testamento, [[raw/biblia-acf/index]].
 
 **Nível 2 — Kardec complementar**

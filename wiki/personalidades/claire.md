@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-sofredores, obra/ci, autor/kardec, grau/intermediario, tema/moral]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -18,9 +18,9 @@ Sofre intensamente o isolamento e o desamparo: ninguém pensa nela, ninguém se 
 
 ## Lições principais
 
-1. **O egoísmo como castigo de si mesmo.** São Luís ensina: "Não amou senão a si mesma, agora não é amada por ninguém; nada deu, não lhe dão nada; está isolada, desamparada, abandonada" -- o egoísmo se autoexecuta no mundo espiritual (C&I, 2ª parte, cap. IV, "Claire").
-2. **Carregamos em nós nosso céu e nosso inferno.** Claire reconhece: "O mal está em mim e não fora de mim; sou portanto eu que devo mudar." Cada Espírito se move no meio que corresponde às suas faculdades (C&I, 2ª parte, cap. IV, "Claire").
-3. **As trevas espirituais.** Claire descreve as trevas como "a ignorância, o vazio e o horror do desconhecido" -- não chamas físicas, mas a noite da alma para quem ignorou a caridade e desconheceu Deus (C&I, 2ª parte, cap. IV, "Claire").
+1. **O egoísmo como castigo de si mesmo.** São Luís ensina: "Não tendo amado senão a si mesma, agora não encontra ninguém que a ame e vê-se insulada, abandonada, ao desamparo no Espaço" -- o egoísmo se autoexecuta no mundo espiritual (C&I, 2ª parte, cap. IV, "Claire").
+2. **Carregamos em nós nosso céu e nosso inferno.** Claire reconhece: "O mal não está fora de mim, reside em mim, devendo ser eu a me transformar, e não as coisas exteriores." Cada Espírito se move no meio que corresponde às suas faculdades (C&I, 2ª parte, cap. IV, "Claire").
+3. **As trevas espirituais.** Claire descreve as trevas como "a ignorância, o vácuo, o horror ao desconhecido" -- não chamas físicas, mas a noite da alma para quem ignorou a caridade e desconheceu Deus (C&I, 2ª parte, cap. IV, "Claire").
 
 ## Páginas relacionadas
 
@@ -31,4 +31,4 @@ Sofre intensamente o isolamento e o desamparo: ninguém pensa nela, ninguém se 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Claire". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Claire". Trad. Manuel Quintão. FEB.

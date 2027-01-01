@@ -138,7 +138,7 @@ Ver [[wiki/conceitos/potencias-da-alma]].
 
 - Kardec, Allan. *O Livro dos Espíritos*, q. 258–259, 920, 998. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*, cap. V — "Bem-aventurados os aflitos". Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII — "Código penal da vida futura". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII — "Código penal da vida futura". Trad. Manuel Quintão. FEB.
 - Denis, Léon. *O Problema do Ser e do Destino*, caps. 26–27. Trad. Homero Dias de Carvalho. CELD, 2011.
 - XAVIER, Francisco Cândido (André Luiz). *Ação e Reação*, cap. 19. Rio de Janeiro: FEB, 1957.
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Momentos de Felicidade*, cap. 4 — "Benfeitora". Salvador: LEAL, 1990.

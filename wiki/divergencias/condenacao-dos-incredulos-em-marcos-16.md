@@ -55,7 +55,7 @@ Trata-se, portanto, de **divergência com a tradição dogmática literalista**,
 ## Fontes
 
 - *Bíblia Sagrada* (ACF). S. Marcos, 16:15–16.
-- KARDEC, Allan. *O Céu e o Inferno*, 1ª parte, caps. IV–VII. Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*, 1ª parte, caps. IV–VII. Trad. Manuel Quintão. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*, cap. XIX. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Livro dos Espíritos*, q. 621, 1009. Trad. Guillon Ribeiro. FEB.
 - *Novum Testamentum Graece* (Nestle-Aland, 28. ed.). Stuttgart: Deutsche Bibelgesellschaft, 2012. Aparato crítico em Mc 16:9–20.

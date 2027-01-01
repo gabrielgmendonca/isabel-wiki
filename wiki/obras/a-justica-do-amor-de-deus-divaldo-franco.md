@@ -6,7 +6,7 @@ url: https://www.youtube.com/watch?v=E2FPSalVNHI
 direitos:
   detentor: desconhecido
   observacao: "Palestra de Divaldo Franco publicada pela Federação Espírita do Paraná"
-atualizado_em: 2026-12-26
+atualizado_em: 2027-01-01
 status: rascunho
 ---
 
@@ -91,7 +91,7 @@ Segundo Divaldo, ao pessimismo e ao vazio existencial herdados de correntes filo
 
 ## À luz de Kardec
 
-A mãe perguntou se o Deus do Espiritismo perdoava. O código penal da vida futura responde que as penas são "ao mesmo tempo castigos e remédios" e que Deus "deixa sempre aberta a porta do retorno ao bem" (C&I, 1ª parte, cap. VII, itens 29 e 30). A eternidade das penas é repelida pelo próprio bom senso:
+A mãe perguntou se o Deus do Espiritismo perdoava. O código penal da vida futura responde que as penas são "castigos e remédios auxiliares à cura do mal" e que Deus "não é inexorável, deixando sempre viável o caminho da redenção" (C&I, 1ª parte, cap. VII, itens 29 e 30). A eternidade das penas é repelida pelo próprio bom senso:
 
 > "Interrogai o vosso bom senso, a vossa razão, e perguntai-lhes se uma condenação perpétua, motivada por alguns momentos de erro, não seria a negação da bondade de Deus." (LE, q. 1009)
 
@@ -127,4 +127,4 @@ A citação de Lázaro também confere: "Em sua origem, o homem só tem instinto
 - Franco, Divaldo Pereira. *A Justiça do Amor de Deus*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=E2FPSalVNHI>.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.

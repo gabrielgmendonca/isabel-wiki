@@ -26,7 +26,7 @@ Anos depois, Fúlvia, delirante no leito de morte, ainda o vê: "Sulpício Tarqu
 
 ## Leitura doutrinária
 
-Sulpício é, depois de Pilatos, o caso mais nítido do chamado recebido em pessoa e recusado. Ouviu o Mestre, comoveu-se e escolheu o interesse e a sensualidade. *O Céu e o Inferno* lembra que o Espírito é "sempre o árbitro de seu próprio destino" e "pode prolongar seus sofrimentos pela persistência no mal" (C&I, 1ª parte, cap. VII, item 13). Ver [[wiki/conceitos/livre-arbitrio]] e [[wiki/sinteses/chamado-do-cristo-em-ha-dois-mil-anos]].
+Sulpício é, depois de Pilatos, o caso mais nítido do chamado recebido em pessoa e recusado. Ouviu o Mestre, comoveu-se e escolheu o interesse e a sensualidade. *O Céu e o Inferno* lembra que o Espírito é "sempre o árbitro da própria sorte", "podendo prolongar os sofrimentos pela pertinácia no mal" (C&I, 1ª parte, cap. VII, item 13). Ver [[wiki/conceitos/livre-arbitrio]] e [[wiki/sinteses/chamado-do-cristo-em-ha-dois-mil-anos]].
 
 ## Páginas relacionadas
 

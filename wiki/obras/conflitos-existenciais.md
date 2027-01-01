@@ -177,7 +177,7 @@ Nenhuma divergência doutrinária com Kardec identificada. A obra cita literalme
 
 - Joanna de Ângelis / Franco, Divaldo Pereira (psicografia). *Conflitos Existenciais*. Salvador: LEAL — Livraria Espírita Alvorada Editora, 2005 (1ª ed.). 6. ed., 2014, 240 p. Série Psicológica - Especial vol. 13. ISBN 978-85-8266-057-7. Edição: [[raw/mediuns/divaldo-franco/joanna-de-angelis/joanna-de-angelis-conflitos-existenciais/joanna-de-angelis-conflitos-existenciais]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. **Introdução** (diálogo de Sócrates com seus juízes — citado literalmente no cap. 20 da obra).
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK (1ª ed. francesa: 1865). **Homenagem declarada no prefácio** (140º aniversário em ago/2005).
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB (1ª ed. francesa: 1865). **Homenagem declarada no prefácio** (140º aniversário em ago/2005).
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 919 (Conhece-te a ti mesmo — programa terapêutico subjacente).
 - Bíblia. Mateus 10:28; 1 João 4:18 (paralelos doutrinários da tese medo×amor); João 18:10-11 (Pedro/Malco no cap. 18); Marcos 12:29-31 e ESE caps. XI-XII (mandamento do amor invertido pedagogicamente no cap. 19).
 - Spinoza, Baruch. *Ética*. (Citado no cap. 5: "a emoção que é sofrimento deixa de sê-lo no momento em que dela formarmos uma ideia clara e nítida".)

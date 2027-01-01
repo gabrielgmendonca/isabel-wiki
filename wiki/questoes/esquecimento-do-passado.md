@@ -2,7 +2,7 @@
 tipo: questao
 fontes: [LE, C&I, OQE, André Luiz/Chico Xavier, Léon Denis]
 tags: [esquecimento, reencarnacao, intuicao, voz-da-consciencia, livre-arbitrio, providencia, missionarios-da-luz, obra/le, obra/ci, obra/oqe, autor/kardec, autor/andre-luiz, autor/chico-xavier, autor/leon-denis, grau/introdutorio, tema/encarnacao]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [por que não lembro de vidas passadas, esquecer o passado de vidas anteriores espiritismo, por que esqueço quem fui antes, memória de encarnações anteriores kardec, lembranças de outras vidas espiritismo, não lembro de quem fui em outra vida, vidas passadas sem memória kardec]
 ---
@@ -78,7 +78,7 @@ A 2ª parte de [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]], cap. VIII, tra
 
 Ex-juiz inquisidor que, dois séculos antes, condenara uma jovem inocente à fogueira. Reencarnado como fabricante honrado, morre queimado pelo verniz em ebulição que se derrama sobre ele. Na evocação após a morte, comenta o próprio caso:
 
-> "Se ele [Deus] vos tivesse deixado a lembrança, não haveria para vós nenhum repouso na terra. Incessantemente perseguidos pelo remorso e pela vergonha." (C&I, 2ª parte, cap. VIII, "Sr. Letil")
+> "[...] se tal lembrança vos acompanhasse à Terra, não mais haveria aí repouso em vossos corações. Como poderíeis vós, constantemente assediados pela vergonha, pelo remorso, fruir um só momento de paz?" (C&I, 2ª parte, cap. VIII, "Letil")
 
 O esquecimento não cancelou a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeito|expiação]] — o fogo voltou. Mas permitiu que ele a atravessasse como homem honrado, sem o peso esmagador da memória do crime.
 
@@ -86,7 +86,7 @@ O esquecimento não cancelou a [[wiki/conceitos/leis-morais/lei-de-causa-e-efeit
 
 Jovem servo que escolhera renascer em condição servil para expiar a vaidade da educação recebida em vida anterior. Seu patrão atual, o Sr. de G..., fora antes o protetor que o acolhera. Se a lembrança fosse clara, o Sr. de G... ficaria constrangido e a prova de ambos seria comprometida. O servo declarou:
 
-> "Tive mais mérito ao lutar assim do que se me tivesse lembrado claramente do passado." (C&I, 2ª parte, cap. VIII, "História de um empregado doméstico")
+> "Tive mais mérito lutando assim, do que se tivesse a lembrança do passado." (C&I, 2ª parte, cap. VIII, "História de um criado")
 
 O esquecimento aqui não é privação — é o **espaço operacional** em que a expiação pode ser autêntica.
 
@@ -149,7 +149,7 @@ A frase que sintetiza o capítulo está no comentário final de Kardec à q. 399
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, Cap. VII — "Esquecimento do passado", q. 392–399. Trad. Guillon Ribeiro. FEB. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, Cap. VIII — "Expiações terrestres": "Sr. Letil"; "História de um empregado doméstico". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, Cap. VIII — "Expiações terrestres": "Sr. Letil"; "História de um criado". Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Que é o Espiritismo?*. Cap. III, q. 126–127 (esquecimento do passado e origem da consciência). Trad. FEB. Edição: [[raw/kardec/complementares/o-que-e-o-espiritismo]].
 - DENIS, Léon. *O Problema do Ser, do Destino e da Dor* (1908). Cap. sobre lembrança das vidas anteriores. Trad. FEB. Cf. [[wiki/obras/o-problema-do-ser-e-do-destino]].
 - DENIS, Léon. *Depois da Morte* (1890). Trad. João Lourenço de Souza. FEB. Edição: [[raw/autores/leon-denis/depois-da-morte/depois-da-morte]].

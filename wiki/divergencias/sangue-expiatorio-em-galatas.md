@@ -172,7 +172,7 @@ A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia, m
 - *Bíblia Sagrada* (ACF). Epístola do Apóstolo S. Paulo aos Gálatas, 3:10–14; 5:6; 6:7–8. Deuteronômio 21:23; 27:26. Romanos 3:25; 5:12–21. 1 João 1:7; 2:1–2; 4:10. 1 Pedro 1:18–19; 2:24; 3:18. Hebreus 9:11–14. Tiago 2:14–24.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 11–13 (atributos divinos), q. 625 (Jesus modelo), q. 636 (responsabilidade individual), q. 1000 (reparação pelo próprio esforço), q. 999–1002 (arrependimento e reparação), q. 1006–1009 (nenhuma pena eterna), q. 116 (universalismo da perfeição final).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XV ("Fora da caridade não há salvação"), itens 4–10.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. caps. XI e XIV.
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo".
 - ANSELMO DE CANTUÁRIA. *Cur Deus Homo* (1098). Documento histórico da formulação clássica da satisfação.

@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-felizes, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -16,15 +16,15 @@ Filho único, morto de tuberculose aos dezoito anos. Inteligência rara, razão 
 
 Feliz. Descreve a passagem como um sonho delicioso:
 
-> "[...] um dia, adormeci sem pensar na morte. Sonhei; oh! um sonho delicioso! [...] era transportado através do espaço por uma força desconhecida; uma luz brilhante resplandecia à minha volta, mas sem me cansar a vista. Vi meu avô; ele não tinha mais a figura descarnada, mas sim um ar de frescor e de juventude [...]" (C&I, 2ª parte, cap. II, "Maurice Gontran")
+> "um dia, adormeci sem pensar na morte. E tive então um sonho delicioso! [...] transportava-me através do Espaço uma força desconhecida. Brilhante luz resplandecia em torno, mas sem cansar-me a vista! Vi meu avô, não mais esquálido, alquebrado, porém, com aspecto juvenil e loução" (C&I, 2ª parte, cap. II, "Maurice Gontran")
 
-Dirige-se aos pais para consolá-los: "Consolai-vos, portanto, pois não morri; estou mais vivo do que vós; só meu corpo morreu, mas meu Espírito vive sempre" (C&I, 2ª parte, cap. II, "Maurice Gontran").
+Dirige-se aos pais para consolá-los: "Consolai-vos, pois, porque eu não estou morto, ou antes, estou mais vivo que vós. Apenas o corpo morreu, mas o Espírito, esse, vive sempre" (C&I, 2ª parte, cap. II, "Maurice Gontran").
 
 ## Lições principais
 
-1. **Desespero como revolta contra Deus** — Maurice adverte que o desespero "é uma revolta contra a vontade do Onipotente, e que é sempre punida pelo prolongamento da causa que trouxe esse desespero"; equipara-o a "um verdadeiro suicídio" moral.
-2. **Morte prematura como graça** — "Não lastimeis aqueles que morrem prematuramente; é uma graça que Deus lhes concede, poupar-lhes as atribulações da vida." A vida breve pode ser exatamente o necessário para o progresso do Espírito.
-3. **Estudo nunca é perdido** — os pais lamentavam os anos de estudo, mas Maurice confirma: "Os estudos sérios que fiz fortaleceram minha alma e aumentaram meus conhecimentos; [...] aplicá-los-ei mais tarde com maior proveito."
+1. **Desespero como revolta contra Deus** — Maurice adverte que o desespero "é uma rebeldia à vontade do Onipotente, sempre punido com o prolongamento da causa que o produziu"; equipara-o a "um verdadeiro suicídio" moral.
+2. **Morte prematura como graça** — "Não deploreis os que morrem precocemente, porque isto é uma graça que Deus lhes concede, poupando-os às tribulações da vida terrena." A vida breve pode ser exatamente o necessário para o progresso do Espírito.
+3. **Estudo nunca é perdido** — os pais lamentavam os anos de estudo, mas Maurice confirma: "Os sérios estudos feitos fortificaram-me a alma, aumentando-lhe os conhecimentos, e se em virtude da minha curta existência não pude dar-lhes aplicação, nem por isso deixarei de o fazer mais tarde e com maior utilidade."
 4. **Passagem suave para o Espírito desmaterializado** — a descrição da morte como sonho delicioso ilustra o princípio do cap. I sobre a facilidade de desprendimento para Espíritos purificados.
 
 ## Páginas relacionadas
@@ -37,4 +37,4 @@ Dirige-se aos pais para consolá-los: "Consolai-vos, portanto, pois não morri; 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Maurice Gontran". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Maurice Gontran". Trad. Manuel Quintão. FEB.

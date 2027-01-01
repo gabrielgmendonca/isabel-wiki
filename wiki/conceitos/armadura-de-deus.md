@@ -106,4 +106,4 @@ A imagem em si não diverge — ela traduz em vocabulário militar a disciplina 
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 100–113 (escala espírita), 622–625 (fé), 873–892 (Lei de Justiça, Amor e Caridade), 909, 911 (vontade firme contra más inclinações).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. 2ª parte, cap. XXIII (obsessão; combate moral — itens 249, 252 e 254).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Caps. IX, X, XV, XVII (sede perfeitos), XIX (fé viva), XXVII–XXVIII (prece).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IX–X (demônios = Espíritos imperfeitos).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, caps. IX–X (demônios = Espíritos imperfeitos).

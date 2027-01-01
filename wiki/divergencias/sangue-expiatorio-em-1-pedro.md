@@ -2,7 +2,7 @@
 tipo: divergencia
 fontes: [LE, ESE, C&I, NT]
 tags: [divergencia, pedro, expiacao, propiciacao, sangue, salvacao, lei-de-causa-e-efeito, sacrificio-vicario, obra/le, obra/ese, obra/ci, autor/kardec, autor/pedro, grau/avancado, lei/justica-amor-caridade, tema/jesus]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: aberta
 ---
 
@@ -40,7 +40,7 @@ A posição de Kardec é a mesma já desenvolvida em [[wiki/divergencias/sangue-
 
 ### 1. Cada Espírito é responsável pelos próprios atos
 
-> "Cada um é responsável apenas por suas faltas pessoais; ninguém carrega a pena das faltas de outrem, a menos que tenha dado lugar a tal, seja provocando-as por seu exemplo, seja não as impedindo quando tinha esse poder." (C&I, 1ª parte, cap. VII, item 21)
+> "A responsabilidade das faltas é toda pessoal, ninguém sofre por erros alheios, salvo se a eles deu origem, quer provocando-os pelo exemplo, quer não os impedindo quando poderia fazê-lo." (C&I, 1ª parte, cap. VII, item 21)
 
 > "O homem é quase sempre o obreiro da sua própria infelicidade. Pela prática da lei de Deus, a muitos males pode forrar-se, proporcionando a si mesmo felicidade tão grande quanto o comporte a sua existência grosseira." ([[wiki/obras/livro-dos-espiritos|LE]], q. 921)
 
@@ -182,7 +182,7 @@ A tarefa espírita é dupla: (a) preservar a centralidade do Cristo como guia e 
 - *Bíblia Sagrada* (ACF). Primeira Epístola Universal de S. Pedro, 1:18–19; 2:24; 3:18. Êxodo 12; Levítico 16; Hebreus 9:11–14; Romanos 3:25; 1 João 1:7; 2:1–2; 4:10.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 11–13 (atributos divinos), q. 625 (Jesus modelo), q. 636 (responsabilidade individual), q. 1000 (reparação pelo próprio esforço), q. 999–1002 (arrependimento e reparação), q. 1006–1009 (nenhuma pena eterna), q. 116 (universalismo da perfeição final).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. XV ("Fora da caridade não há salvação"), itens 4–10; cap. XXVII ("Pedi e obtereis"), item 14.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, caps. IV–VII (inferno, código penal da vida futura, penas futuras segundo o Espiritismo).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB. "Estudo sobre a natureza do Cristo".
 - ACHTEMEIER, Paul J. *1 Peter: A Commentary on First Peter*. Hermeneia. Minneapolis: Fortress Press, 1996. (sobre a função pastoral, não jurídica, da linguagem sacrificial)
 - ELLIOTT, John H. *1 Peter: A New Translation with Introduction and Commentary*. Anchor Bible 37B. New York: Doubleday, 2000.

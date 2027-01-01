@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [C&I, NT]
 tags: [ceu-e-inferno, anjos, puros-espiritos, progresso, escala-espirita, hebreus, paulo, obra/ci, autor/kardec, autor/paulo, grau/intermediario, tema/espiritos]
-atualizado_em: 2026-04-21
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [o que são anjos segundo espiritismo, anjos são espíritos perfeitos, anjos da igreja catolica versus kardec, todos os espíritos chegam a anjo, anjos e lei de unidade, hebreus anjos espiritismo]
 ---
@@ -23,7 +23,7 @@ Kardec apresenta a doutrina oficial da Igreja, extraída da pastoral do cardeal 
 - Distribuídos em três hierarquias (Serafins, Querubins, Tronos; Dominações, Virtudes, Potestades; Principados, Arcanjos, Anjos da Guarda);
 - Puros Espíritos sem mistura com a matéria, intermediários entre Deus e os homens (C&I, 1ª parte, cap. VIII, itens 1-2).
 
-A Igreja vê três ordens na criação: a criatura espiritual (anjos), a criatura humana (almas unidas a corpos), e a criatura corporal (matéria). Um plano "majestoso e completo, como convinha à sabedoria eterna" (C&I, 1ª parte, cap. VIII, item 2).
+A Igreja vê três ordens na criação: a criatura espiritual (anjos), a criatura humana (almas unidas a corpos), e a criatura corporal (matéria). Um plano "majestoso e completo como convinha à eterna sabedoria" (C&I, 1ª parte, cap. VIII, item 2).
 
 ### Refutação de Kardec
 
@@ -35,7 +35,7 @@ Kardec levanta diversas objeções a essa doutrina:
 
 3. **A alma pode progredir?** Se a alma, após a morte, não adquire mais nada, a alma de uma criança ou de um ignorante permaneceria eternamente no estado em que se encontrava ao morrer --- uma nulidade eterna. Se ela adquire novos conhecimentos, pode progredir. Se progride, onde se detém o progresso? Não há razão para que não atinja o grau dos anjos (C&I, 1ª parte, cap. VIII, item 8).
 
-> "Se ela pode chegar lá, não havia nenhuma necessidade de criar seres especiais e privilegiados, isentos de todo labor, e gozando da bem-aventurança eterna sem ter feito nada para conquistá-la." (C&I, 1ª parte, cap. VIII, item 8)
+> "Com tal possibilidade não se justificaria a criação de seres especiais e privilegiados, isentos de qualquer labor, gozando incondicionalmente de eterna felicidade." (C&I, 1ª parte, cap. VIII, item 8)
 
 4. **Anjos como cortesãos divinos.** Comparar a grandeza de Deus ao fausto dos soberanos terrestres, cercados de milhões de adoradores prosternados, é rebaixar a Divindade. O que faz Deus verdadeiramente grande é sua bondade e sua justiça, não uma corte celestial (C&I, 1ª parte, cap. VIII, item 9).
 
@@ -43,11 +43,11 @@ Kardec levanta diversas objeções a essa doutrina:
 
 A revelação espírita confirma que existem seres dotados de todas as qualidades atribuídas aos anjos, mas revela sua verdadeira natureza e origem:
 
-> "As almas ou Espíritos são criados simples ou ignorantes, ou seja, sem conhecimentos e sem consciência do bem e do mal, mas aptos a adquirir tudo o que lhes falta; eles o adquirem pelo trabalho." (C&I, 1ª parte, cap. VIII, item 12)
+> "As almas ou Espíritos são criados simples e ignorantes, isto é, sem conhecimentos nem consciência do bem e do mal, porém, aptos para adquirir o que lhes falta. O trabalho é o meio de aquisição." (C&I, 1ª parte, cap. VIII, item 12)
 
 O objetivo é a perfeição, e é o mesmo para todos. Chegam lá mais ou menos rapidamente em virtude de seu livre-arbítrio. Todos têm os mesmos graus a percorrer. Deus não faz a porção maior nem mais fácil para uns do que para outros, porque, sendo justo, não tem preferência por nenhum (C&I, 1ª parte, cap. VIII, item 12).
 
-> "Os anjos são, pois, as almas dos homens chegadas ao grau de perfeição que comporta a criatura, e gozando da plenitude da felicidade prometida." (C&I, 1ª parte, cap. VIII, item 13)
+> "Os anjos são, pois, as almas dos homens chegados ao grau de perfeição que a criatura comporta, fruindo em sua plenitude a prometida felicidade." (C&I, 1ª parte, cap. VIII, item 13)
 
 A alma, nas primeiras fases de sua existência, carece de experiência e é falível. Cada passo errado é um atraso; ela sofre as consequências e aprende à sua custa. Pouco a pouco desenvolve-se, aperfeiçoa-se e avança na hierarquia espiritual, até chegar ao estado de puro Espírito ou de anjo (C&I, 1ª parte, cap. VIII, item 13).
 
@@ -55,7 +55,7 @@ A alma, nas primeiras fases de sua existência, carece de experiência e é fal�
 
 A humanidade não está limitada à terra; ocupa inúmeros mundos. Muito antes que a terra existisse, houve Espíritos encarnados em outros mundos que percorreram as mesmas etapas e chegaram ao objetivo. Por toda a eternidade, houve então puros Espíritos --- mas perdendo-se sua existência humanitária no infinito do passado, é para nós como se eles sempre tivessem sido anjos (C&I, 1ª parte, cap. VIII, item 14).
 
-> "Não precisou, portanto, criar seres privilegiados, isentos de encargos; todos, antigos ou novos, conquistaram seus graus na luta e por seu próprio mérito; todos, enfim, são os filhos de suas obras." (C&I, 1ª parte, cap. VIII, item 15)
+> "Tampouco teve Deus necessidade de criar seres privilegiados, isentos de obrigações; todos, antigos e novos, adquiriram suas posições na luta e por mérito próprio; todos, enfim, são filhos de suas obras." (C&I, 1ª parte, cap. VIII, item 15)
 
 ### Base neotestamentária direta — Hebreus
 
@@ -93,6 +93,6 @@ Para estudos comparativos entre Espiritismo e Cristianismo tradicional, este cap
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VIII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VIII. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. 2ª parte, cap. I. FEB.
 - *Bíblia Sagrada* (ACF). Epístola aos Hebreus, 1:14; 12:22–23; 13:2. Ver [[wiki/obras/epistola-aos-hebreus]].

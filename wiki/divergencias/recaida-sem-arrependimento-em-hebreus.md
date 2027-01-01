@@ -2,7 +2,7 @@
 tipo: divergencia
 fontes: [LE, ESE, C&I, NT]
 tags: [divergencia, hebreus, arrependimento, misericordia, penas-temporarias, progresso, paulo, obra/le, obra/ese, obra/ci, autor/kardec, autor/paulo, grau/avancado, tema/sofrimento, tema/vida-futura]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: aberta
 ---
 
@@ -46,7 +46,7 @@ O pressuposto é claro: o Espírito, ainda que tenha caído, **retoma o caminho*
 
 [[wiki/obras/ceu-e-inferno|C&I]] 1ª parte caps. VI–VII é consagrado à demonstração de que as penas são **temporárias e reparadoras**, não eternas. Toda pena é pedagogicamente orientada à recuperação do Espírito, e **termina quando o Espírito se arrepende e repara**:
 
-> "A duração do castigo está subordinada ao aperfeiçoamento do Espírito culpado. Nenhuma condenação por um tempo determinado é pronunciada contra ele. O que Deus exige para pôr um fim aos sofrimentos, é um aperfeiçoamento sério, efetivo, e um retorno sincero ao bem." (C&I, 1ª parte, cap. VII, item 13)
+> "A duração do castigo depende da melhoria do Espírito culpado. Nenhuma condenação por tempo determinado lhe é prescrita. O que Deus exige por termo de sofrimentos é um melhoramento sério, efetivo, sincero, de volta ao bem." (C&I, 1ª parte, cap. VII, item 13)
 
 ### 3. Universalismo da salvação
 
@@ -138,6 +138,6 @@ A tarefa espírita é dupla: (a) respeitar a seriedade da advertência do texto 
 
 - *Bíblia Sagrada* (ACF). Epístola aos Hebreus, 6:4–12; 10:26–39. Evangelhos: Mt 12:31–32; 18:8–9.
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 166–173 (reencarnação), 1006–1009 (universalismo da salvação e rejeição das penas eternas). Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. IV (inferno), VI (doutrina das penas eternas), VII (penas futuras segundo o Espiritismo; código penal da vida futura); 2ª parte cap. VII (Espíritos endurecidos — e sua eventual evolução). Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. IV (inferno), VI (doutrina das penas eternas), VII (penas futuras segundo o Espiritismo; código penal da vida futura); 2ª parte cap. VII (Espíritos endurecidos — e sua eventual evolução). Trad. Manuel Quintão. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V ("Bem-aventurados os aflitos"), itens 3–12; cap. XV ("Fora da caridade não há salvação"). Trad. Guillon Ribeiro. FEB.
 - JOHNSON, Luke Timothy. *Hebrews: A Commentary*. Louisville: Westminster John Knox, 2006 — sobre o gênero parenético das passagens de advertência em Hebreus.

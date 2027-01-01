@@ -130,4 +130,4 @@ A doutrina espírita não precisa de Hb 9:27 como inimigo. Pode reconhecer a pas
 - *Bíblia Sagrada* (ACF). Epístola aos Hebreus, 9:27–28; 10:1–14; 11:5, 13, 16; 12:22–23. Evangelhos: Jo 3:3–7; 9:1–3; Mt 11:14; 17:10–13; 16:13–14. Tiago 3:6.
 - KARDEC, Allan. *O Livro dos Espíritos*. Q. 166–173 (reencarnação), 222 (pluralidade nas tradições antigas), 1006–1009 (universalismo). Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Cap. IV — "Ninguém poderá ver o reino de Deus se não nascer de novo" (itens 1–26). Cap. V — "Bem-aventurados os aflitos". Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII (penas temporárias e reparadoras); 2ª parte, cap. I (a passagem). Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII (penas temporárias e reparadoras); 2ª parte, cap. I (a passagem). Trad. Manuel Quintão. FEB.

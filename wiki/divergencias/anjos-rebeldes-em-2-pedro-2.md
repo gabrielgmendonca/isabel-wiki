@@ -2,7 +2,7 @@
 tipo: divergencia
 fontes: [LE, "C&I", NT]
 tags: [divergencia, anjos, anjos-caidos, demonios, dualismo, vigilantes, enoque, pedro, judas, autor/pedro, autor/kardec, obra/le, obra/ci, grau/avancado, tema/espiritos, lei/justica-amor-caridade]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: aberta
 ---
 
@@ -38,15 +38,15 @@ A refutação detalhada está em [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*
 
 1. **Se anjos foram criados perfeitos e caíram, a queda é incompreensível** — perfeição infalível não cai; perfeição falível não é perfeição. A doutrina da queda angélica acusa a obra criadora de **defeito** (C&I 1ª parte cap. IX, item 9).
 
-2. **A presciência divina** torna o problema mais grave: Deus sabia que esses anjos cairiam, e os criou assim mesmo "para sua perda" irremediável — seria criar para condenar (C&I 1ª parte cap. IX, item 11).
+2. **A presciência divina** torna o problema mais grave: Deus sabia que esses anjos cairiam, e os criou assim mesmo, "de caso pensado", para uma perda irremediável — seria criar para condenar (C&I 1ª parte cap. IX, item 11).
 
 3. **Se anjos rebelados são incriados e eternos, são iguais a Deus, e Deus já não é único (C&I 1ª parte cap. IX, itens 6–7; LE q. 13)**.
 
-4. **A inutilidade do arrependimento angélico** (Satanás e seus anjos não podem se arrepender, dizem) destrói o princípio evangélico universal do perdão e da regeneração: *"Em nome de Jesus Cristo, daquele que não pregou senão o amor, a caridade e o perdão, que se ensinam semelhantes doutrinas!"* (C&I 1ª parte cap. IX, item 15).
+4. **A inutilidade do arrependimento angélico** (Satanás e seus anjos não podem se arrepender, dizem) destrói o princípio evangélico universal do perdão e da regeneração: *"É em nome de Jesus, daquele que só pregou amor, perdão e caridade, que tais doutrinas são ensinadas!"* (C&I 1ª parte cap. IX, item 15).
 
 5. **A criação dos seres inteligentes é una** (C&I 1ª parte cap. IX, itens 20–21):
 
-    > "Segundo o Espiritismo, nem os anjos nem os demônios são seres à parte; **a criação dos seres inteligentes é una**. [...] existem Espíritos em todos os graus de avanço moral e intelectual [...]. Nas posições inferiores, há os que estão ainda profundamente inclinados ao mal, e nele se comprazem. Pode-se chamá-los demônios, se se quiser, pois são capazes de todas as maldades atribuídas a estes últimos. Se o Espiritismo não lhes dá esse nome, é que se vincula a ele a ideia de seres distintos da humanidade, de uma natureza essencialmente perversa, devotados ao mal por toda a eternidade e incapazes de progredir no bem. [...] **Segundo o Espiritismo, são Espíritos imperfeitos, mas que se aperfeiçoarão**; ainda estão na parte inferior da escala, e subirão."
+    > "Segundo o Espiritismo, nem anjos nem demônios são entidades distintas, por isso que a criação de seres inteligentes é uma só. [...] há Espíritos em todos os graus de adiantamento, moral e intelectual [...]. Nas classes inferiores destacam-se Espíritos ainda profundamente propensos ao mal e comprazendo-se com o mal. A estes pode-se denominar demônios, pois são capazes de todos os malefícios aos ditos atribuídos. O Espiritismo não lhes dá tal nome por se prender ele à ideia de uma criação distinta do gênero humano, como seres de natureza essencialmente perversa, votados ao mal eternamente e incapazes de qualquer progresso para o bem. [...] Segundo o Espiritismo os demônios são Espíritos imperfeitos, suscetíveis de regeneração e que, colocados na base da escala, hão de nela graduar-se."
 
 A doutrina da [[wiki/conceitos/escala-espirita|escala espírita]] (LE q. 100–113) substitui a dicotomia anjos/demônios pela **gradação contínua dos Espíritos em três ordens: Espíritos puros (1ª), bons Espíritos (2ª) e Espíritos imperfeitos (3ª)** — todos da **mesma origem**, apenas em diferentes graus de progresso.
 
@@ -115,6 +115,6 @@ Em chave histórica: a doutrina dos anjos caídos foi consolidada por **Agostinh
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). 2 Pedro 2:4; Judas 6, 14–15.
 - *1 Enoque* 6–10 (texto judaico apocalíptico do III–II a.C.; fonte literária comum a 2 Pe 2:4 e Jd 6, citado explicitamente em Jd 14–15).
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. **Q. 115** (criação dos Espíritos simples e ignorantes); **q. 128–131** (anjos e demônios); q. 100–113 (escala espírita).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte cap. IX ("Os demônios")**, itens 4–21 — refutação sistemática da doutrina dos anjos caídos; 1ª parte caps. VI–VII (penas temporárias e medicinais).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. **1ª parte cap. IX ("Os demônios")**, itens 4–21 — refutação sistemática da doutrina dos anjos caídos; 1ª parte caps. VI–VII (penas temporárias e medicinais).
 - BAUCKHAM, Richard. *Jude, 2 Peter*. Word Biblical Commentary 50. Waco: Word, 1983. (Análise crítica clássica da relação 2 Pe 2 ≈ Jd e da dependência comum de 1 Enoque.)
 - XAVIER, Francisco Cândido (médium); EMMANUEL (espírito). *A Caminho da Luz*. FEB, 1939. Cap. 3 (o exílio dos Espíritos de Capela).

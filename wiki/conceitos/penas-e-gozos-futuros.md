@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, C&I]
 tags: [penas, gozos, vida-futura, eternidade, inferno, paraiso, purgatorio, expiacao, obra/le, obra/ci, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-30
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [o que acontece após a morte, existe inferno segundo o espiritismo, felicidade dos espíritos bons, sofrimento dos espíritos imperfeitos, purgatório existe no espiritismo, paraíso e inferno são alegorias, as penas são eternas kardec, como é o céu espírita]
 ---
@@ -55,15 +55,15 @@ O dogma da ressurreição da carne é "a consagração da reencarnação ensinad
 
 ### Refutação das penas eternas
 
-O cap. VI da 1ª parte refuta sistematicamente a eternidade das penas: "Se Deus é perfeito, a condenação eterna não existe; se ela existe, Deus não é perfeito" (C&I, 1ª parte, cap. VI, item 15). A refutação se apoia na incompatibilidade com os atributos divinos (justiça infinita, bondade infinita, misericórdia) e com a lei do progresso. Ver [[wiki/conceitos/penas-eternas]].
+O cap. VI da 1ª parte refuta sistematicamente a eternidade das penas: "Ou Deus é perfeito e não há penas eternas, ou há penas eternas e Deus não é perfeito" (C&I, 1ª parte, cap. VI, item 15). A refutação se apoia na incompatibilidade com os atributos divinos (justiça infinita, bondade infinita, misericórdia) e com a lei do progresso. Ver [[wiki/conceitos/penas-eternas]].
 
 ### Código penal da vida futura
 
 O cap. VII formula 33 princípios que sintetizam a doutrina espírita sobre as penas:
 
-> "O sofrimento está vinculado à imperfeição. Toda imperfeição, e toda falta que dela decorre, traz consigo seu próprio castigo, por suas consequências naturais e inevitáveis." (C&I, 1ª parte, cap. VII, item 33)
+> "O sofrimento é inerente à imperfeição. [...] Toda imperfeição, assim como toda falta dela promanada, traz consigo o próprio castigo nas consequências naturais e inevitáveis." (C&I, 1ª parte, cap. VII, item 33)
 
-A duração do castigo é subordinada ao aperfeiçoamento do culpado: "Nenhuma condenação por um tempo determinado é pronunciada contra ele. O que Deus exige para pôr um fim aos sofrimentos, é um aperfeiçoamento sério, efetivo, e um retorno sincero ao bem" (C&I, 1ª parte, cap. VII, item 13). Ver [[wiki/conceitos/codigo-penal-da-vida-futura]].
+A duração do castigo é subordinada ao aperfeiçoamento do culpado: "Nenhuma condenação por tempo determinado lhe é prescrita. O que Deus exige por termo de sofrimentos é um melhoramento sério, efetivo, sincero, de volta ao bem" (C&I, 1ª parte, cap. VII, item 13). Ver [[wiki/conceitos/codigo-penal-da-vida-futura]].
 
 ### Demonstração empírica
 
@@ -102,4 +102,4 @@ Este conjunto de ensinos é central para a consolação espírita: a certeza de 
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 4, cap. II — "Das penas e gozos futuros", q. 958–1.019.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII. Trad. Manuel Quintão. FEB.

@@ -4,6 +4,14 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2027-01-01] refactor | *O Céu e o Inferno* na tradução da FEB
+
+Decisão do Gabriel: o texto de [[wiki/obras/ceu-e-inferno]] passou da tradução de Maria Leonor Loureiro (IPEAK) para a de Manuel Quintão (FEB), como os outros quatro livros seguem a FEB.
+
+- **Estrutura:** 19 capítulos e numeração de itens iguais; nenhum link mudou.
+- **Citações:** cerca de 500 trechos literais, em mais de 150 páginas, trocados pelas palavras de Quintão e conferidos por código com o texto novo; títulos dos casos e créditos acompanham.
+- **Prefácio:** não consta da edição da FEB nem da 4ª edição francesa.
+
 ## [2026-12-31] revisão | Títulos longos demais
 
 As 1.153 páginas do site foram medidas em tela larga (1440 px) e no celular (390 px), com a letra no tamanho padrão. Foram encurtados 59 títulos, em 36 páginas, que ocupavam 3 linhas ou mais na tela larga ou 4 ou mais no celular; a obra, o ano e o capítulo que só estavam no título passaram para o texto da seção. Ficaram como estão os títulos de capítulo de Kardec, os títulos de obras, de partes de obras e de palestras, quatro perguntas e [[wiki/aprofundamentos/expiacao-e-arrependimento]], de nome decidido pelo Gabriel no mesmo dia. [[wiki/aprofundamentos/reencarnacao]] passou a se chamar "Estudo das questões 166 a 222: reencarnação", porque "Pluralidade das existências" já é o nome de outra página.

@@ -2,7 +2,7 @@
 tipo: sintese
 fontes: [Emmanuel/Chico Xavier, ESE, LE, C&I, NT, AT]
 tags: [ha-dois-mil-anos, chamado-do-cristo, minuto-glorioso, publio-lentulus, lívia, orgulho, humildade, perdão, escolhas, esde, emmanuel, chico-xavier, tema/livre-arbitrio, tema/moral, tema/jesus, obra/ese, obra/le, obra/ci, autor/chico-xavier, autor/emmanuel, grau/avancado]
-atualizado_em: 2026-10-16
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [há dois mil anos publio e livia, publio lentulus livia chamado cristo, livia e publio resumo do livro, por que livia não atendeu ao chamado, luta contra orgulho publio, chamado de jesus em há dois mil anos, livro há dois mil anos personagens livia]
 ---
@@ -108,7 +108,7 @@ Ambos eram patrícios, educados no culto dos deuses domésticos, com a filha doe
 Três traços do chamado aparecem na cena, todos de acordo com o Evangelho:
 
 - **É o Mestre quem vem.** Públio sai decidido a não abordar o profeta; é Jesus quem caminha até ele: "venho ao encontro do teu coração desfalecido". É o Pastor que busca a ovelha (Mt 18:12-14).
-- **Não força.** "Ninguém poderá agir contra a tua própria consciência." O convite bate e espera: "Eis que estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei em sua casa" (Ap 3:20). Kardec diz o mesmo da ação de Deus sobre todo Espírito: "O Espírito deve aperfeiçoar-se pelo fato de sua própria vontade, e não em decorrência de qualquer coerção" (C&I, 1ª parte, cap. VII, item 20).
+- **Não força.** "Ninguém poderá agir contra a tua própria consciência." O convite bate e espera: "Eis que estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei em sua casa" (Ap 3:20). Kardec diz o mesmo da ação de Deus sobre todo Espírito: "O Espírito deve progredir por impulso da própria vontade, nunca por qualquer sujeição" (C&I, 1ª parte, cap. VII, item 20).
 - **Aumenta a responsabilidade de quem o recebe.** Jesus despede o senador avisando que a cura da filha "representa um agravo de deveres para o teu coração" — aplicação direta de Lc 12:48.
 
 A luta está descrita com precisão. Públio ajoelha e chora; depois sente a cena como "dolorosa humilhação", atribui a cura ao clima e ao tratamento, repreende a esposa pela gratidão e a serva pela "ousadia". Na mesma noite, o tribunal do sonho lhe resume a escolha: "Estiveste, esta noite, entre dois caminhos — o do servo de Jesus e o do servo do mundo. No primeiro, o jugo seria suave e o fardo leve" — e acrescenta que ele agiu "com liberdade de consciência" (1ª parte, cap. V). É o que Kardec descreve nos orgulhosos diante das coisas divinas:
@@ -166,19 +166,19 @@ São Luís diz o mesmo em termos gerais: "Há Espíritos de arrependimento muito
 
 O código penal descreve esse desfecho em termos que parecem o resumo do romance:
 
-> "Ele pode persistir anos e séculos; mas chega sempre um momento em que sua teimosia em enfrentar a justiça de Deus se dobra diante do sofrimento, e em que, apesar de sua soberba, reconhece o poder superior que o domina." (C&I, 1ª parte, cap. VII, item 19)
+> "Nesse estado pode persistir anos e séculos, vindo por fim um momento em que a sua contumácia se modifica pelo sofrimento, e, a despeito da sua jactância, reconhece o poder superior que o domina." (C&I, 1ª parte, cap. VII, item 19)
 
-E dá a razão da insistência do Pastor: "Sejam quais forem a inferioridade e a perversidade dos Espíritos, Deus nunca os abandona" (C&I, 1ª parte, cap. VII, item 20).
+E dá a razão da insistência do Pastor: "Quaisquer que sejam a inferioridade e perversidade dos Espíritos, Deus jamais os abandona" (C&I, 1ª parte, cap. VII, item 20).
 
 #### A regra e os casos em *O Céu e o Inferno*
 
-O [[wiki/conceitos/codigo-penal-da-vida-futura|código penal da vida futura]] dá a regra de que o caso de Públio é exemplo. O arrependimento vale em qualquer tempo, mas, "se for tardio, o culpado sofre por mais longo tempo" (C&I, 1ª parte, cap. VII, item 17). E sozinho não basta: "Arrependimento, expiação e reparação são as três condições necessárias para apagar os traços de uma falta e suas consequências" (C&I, 1ª parte, cap. VII, item 16). A reparação consiste em praticar "o bem contrário ao que se fez de mal: isto é, sendo humilde se foi orgulhoso, terno se foi duro" (item 17) — o programa de Nestório, palavra por palavra.
+O [[wiki/conceitos/codigo-penal-da-vida-futura|código penal da vida futura]] dá a regra de que o caso de Públio é exemplo. O arrependimento vale em qualquer tempo; "se for tarde, porém, o culpado sofre por mais tempo" (C&I, 1ª parte, cap. VII, item 17). E sozinho não basta: "Arrependimento, expiação e reparação constituem, portanto, as três condições necessárias para apagar os traços de uma falta e suas consequências" (C&I, 1ª parte, cap. VII, item 16). A reparação consiste em praticar "o bem em compensação ao mal praticado, isto é, tornando-se humilde se foi orgulhoso, amável se foi austero" (item 17) — o programa de Nestório, palavra por palavra.
 
 A segunda parte do livro registra o mesmo percurso em casos colhidos por Kardec:
 
 - **[[wiki/personalidades/szymel-slizgol|Szymel Slizgol]]**, o esmoler de Vilna que por trinta anos pediu para os pobres, fora séculos antes um príncipe tirano e pediu para renascer mendigo (C&I, 2ª parte, cap. VIII, "Szymel Slizgol").
-- **O [[wiki/personalidades/empregado-domestico|empregado doméstico]]** de uma família de alta posição explica que quis "expiar meu orgulho nascendo numa condição servil" (C&I, 2ª parte, cap. VIII, "História de um empregado doméstico").
-- **A [[wiki/personalidades/rainha-de-oude|rainha de Oude]]** é o contraste: o orgulho que nem a morte desfez. Ainda exigindo escravos, declara "eu era demasiado grande para me ocupar de Deus", e São Luís comenta: "não sabeis quanto sofre seu orgulho" (C&I, 2ª parte, cap. VII, "A rainha de Oude").
+- **O [[wiki/personalidades/empregado-domestico|empregado doméstico]]** de uma família de alta posição explica que quis "expiar o orgulho, na última existência, sob a condição de servo" (C&I, 2ª parte, cap. VIII, "História de um criado").
+- **A [[wiki/personalidades/rainha-de-oude|rainha de Oude]]** é o contraste: o orgulho que nem a morte desfez. Ainda exigindo escravos, declara "eu, porém, era bastante poderosa para que me ocupasse de Deus", e São Luís comenta: "não sabeis quanto padece o seu orgulho" (C&I, 2ª parte, cap. VII, "A rainha de Oude").
 
 Os dois primeiros fizeram o caminho de Nestório. A terceira mostra o que esperava o senador, se a dor não o tivesse dobrado ainda em vida.
 
@@ -210,7 +210,7 @@ Sim, e em sentidos opostos. Os dissabores foram em grande parte comuns ao casal:
 
 Em Públio, cada reação orgulhosa fechou uma porta e criou a dor seguinte; o perdão a André, primeiro ato público contrário ao orgulho, é também o primeiro passo efetivo de sua volta. Em Lívia, a mesma dor serviu de degrau. O romance resume com a imagem de Mt 11:30: o jugo de Jesus "fora suave e leve" para ela, enquanto ele ficou preso "ao terrível jugo do mundo" (2ª parte, cap. VIII). É a regra geral que Kardec enuncia:
 
-> "O Espírito é assim sempre o árbitro de seu próprio destino; pode prolongar seus sofrimentos pela persistência no mal, aliviá-los ou abreviá-los por seus esforços para fazer o bem." (C&I, 1ª parte, cap. VII, item 13)
+> "Deste modo o Espírito é sempre o árbitro da própria sorte, podendo prolongar os sofrimentos pela pertinácia no mal, ou suavizá-los e anulá-los pela prática do bem." (C&I, 1ª parte, cap. VII, item 13)
 
 Emmanuel descreveria mais tarde, em termos gerais, a mesma diferença de ritmo entre quem sofre a ofensa e quem a comete:
 
@@ -236,7 +236,7 @@ Lívia reatou o serviço no próprio dia da injustiça; a visão de Públio levo
 
 6. **A dor não escolhida ainda deixa uma escolha.** A mesma prova endureceu um e elevou a outra. Não escolhemos todas as circunstâncias, mas a resposta é nossa (LE, q. 851).
 
-7. **Nunca é tarde, mas adiar custa.** Públio foi alcançado, e isso consola: o Pai não quer que nenhum se perca (Mt 18:14). Mas ele mesmo calcula que teria evitado mais de metade das suas dores. O meio que os Espíritos indicam para não repetir o adiamento é o exame diário da consciência (LE, q. 919) — o que Públio só fez cego, em Pompeia. E Kardec previne contra o cálculo de quem conta com a volta futura: "aquele que se desvia do caminho ou perde tempo retarda a chegada, e só pode acusar a si mesmo" (C&I, 1ª parte, cap. VII, item 32).
+7. **Nunca é tarde, mas adiar custa.** Públio foi alcançado, e isso consola: o Pai não quer que nenhum se perca (Mt 18:14). Mas ele mesmo calcula que teria evitado mais de metade das suas dores. O meio que os Espíritos indicam para não repetir o adiamento é o exame diário da consciência (LE, q. 919) — o que Públio só fez cego, em Pompeia. E Kardec previne contra o cálculo de quem conta com a volta futura: "o romeiro que se desgarra, ou em caminho perde tempo, retarda a marcha e não pode queixar-se senão de si mesmo" (C&I, 1ª parte, cap. VII, item 32).
 
 8. **O serviço discreto conta.** [[wiki/personalidades/ana-samaritana|Ana]], sem cargo nem nome, evangelizou a senhora e, por ela, o senador. Ninguém é pequeno demais para ser instrumento do chamado.
 
@@ -270,7 +270,7 @@ O chamado do Cristo é universal e se repete: vem de antes do Evangelho, pelos p
 - *Novo Testamento*. S. Mateus, 6:24; 7:21; 11:28-30; 18:12-14, 21-22; 19:21-22; 21:34-37; 22:3, 14; 23:37; 27:22. S. Lucas, 9:23; 12:48; 19:6-8. S. João, 3:1-2; 5:40; 7:24. Hebreus, 1:1. 1 Pedro, 1:11. Apocalipse, 3:20.
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. I, item 9; cap. V, itens 4, 5 e 12; cap. VII, itens 2 e 11; cap. X, itens 4, 11 e 15; cap. XVI, itens 1, 4 e 7; cap. XVII, item 4; cap. XVIII, itens 2 e 12; cap. XX, item 2. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. q. 625, 785, 843, 851, 908, 909, 919, 1000 e 1007. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VI, item 25; cap. VII, itens 13, 16, 17, 19, 20 e 32. 2ª parte, cap. VII, "A rainha de Oude"; cap. VIII, "Szymel Slizgol" e "História de um empregado doméstico". Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*. 1ª parte, cap. VI, item 25; cap. VII, itens 13, 16, 17, 19, 20 e 32. 2ª parte, cap. VII, "A rainha de Oude"; cap. VIII, "Szymel Slizgol" e "História de um criado". Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* Rio de Janeiro: FEB, 1939. "Ao leitor"; 1ª parte, caps. I, II, V, VI, VIII, IX e X; 2ª parte, caps. II, III, IV, V, VII, VIII, IX e X. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. Rio de Janeiro: FEB, 1940. Carta ao leitor. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].
 - XAVIER, Francisco Cândido (Emmanuel). *A Caminho da Luz*. Rio de Janeiro: FEB, 1939. Caps. 7 e 8. Edição: [[raw/mediuns/chico-xavier/emmanuel/a-caminho-da-luz]].

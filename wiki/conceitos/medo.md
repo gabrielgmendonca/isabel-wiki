@@ -19,7 +19,7 @@ Kardec dedica trato sistemático ao **medo da morte** — uma das formas mais ar
 
 > "O sentimento de uma existência melhor reside no foro íntimo de todos os homens e não é possível que Deus aí o tenha colocado em vão." (LE, q. 959, comentário)
 
-A repugnância à morte que muitos experimentam é, segundo a Doutrina, **proporcional à imperfeição moral e à atadura aos bens terrenos**: quanto mais ligado o homem aos bens da Terra, tanto mais teme deixá-los (cf. LE, q. 941). Para o espírita, em contraste, a certeza do futuro muda o olhar sobre a morte: *"vemo-la chegar com sangue frio, como uma libertação, como a porta da vida, e não como a porta do nada"* (C&I, 1ª parte, cap. II, item 10).
+A repugnância à morte que muitos experimentam é, segundo a Doutrina, **proporcional à imperfeição moral e à atadura aos bens terrenos**: quanto mais ligado o homem aos bens da Terra, tanto mais teme deixá-los (cf. LE, q. 941). Para o espírita, em contraste, a certeza do futuro muda o olhar sobre a morte: *"encara-se a sua aproximação a sangue-frio, como quem aguarda a libertação pela porta da vida, e não do nada"* (C&I, 1ª parte, cap. II, item 10).
 
 ### Confiança em Deus como antídoto natural do medo
 

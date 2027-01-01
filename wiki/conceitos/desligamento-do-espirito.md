@@ -44,4 +44,4 @@ O conceito de desligamento gradual tem implicações práticas: justifica a prec
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. III, q. 149–165. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "Da passagem". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "Da passagem". Trad. Manuel Quintão. FEB.

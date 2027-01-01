@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-felizes, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -16,15 +16,15 @@ Médico homeopata muito distinto de Albi (Tarn). Morreu em 25 de janeiro de 1865
 
 Feliz, com lucidez rara para um Espírito recém-desencarnado. Sacudiu rapidamente o torpor letárgico que se segue à morte:
 
-> "Como sou feliz! Não estou mais velho nem enfermo; meu corpo não era senão um disfarce imposto; sou jovem e belo, belo dessa eterna juventude dos Espíritos cujas rugas jamais franzem o rosto." (C&I, 2ª parte, cap. II, "O Doutor Demeure")
+> "Como sou feliz! Não mais velho nem enfermo. O corpo, esse, era apenas um disfarce. Jovem e belo, dessa beleza eternamente juvenil dos Espíritos, cujos cabelos não encanecem sob a ação do tempo." (C&I, 2ª parte, cap. II, "O doutor Demeure")
 
 Tão logo se libertou, dedicou-se a cuidar espiritualmente de doentes, inclusive curando um entorse por meio de fricções fluídicas numa médium sonâmbula de Montauban. Comprometeu-se também a velar pela saúde de Allan Kardec.
 
 ## Lições principais
 
-1. **A atividade espiritual como felicidade.** Demeure demonstra que a bem-aventurança no mundo espiritual não é inação, mas atividade voluntária e prazerosa a serviço do bem — continuou exercendo a medicina como Espírito (C&I, 2ª parte, cap. II, "O Doutor Demeure").
-2. **A caridade desinteressada e seus frutos.** Sua vida inteira de dedicação gratuita aos pobres lhe valeu posição elevada e lucidez quase imediata no desencarne (C&I, 2ª parte, cap. II, "O Doutor Demeure").
-3. **A fé espírita como facilitadora do despertar.** Tendo abraçado o Espiritismo com ardor, sua perturbação foi mínima, confirmando que o conhecimento prévio da vida espiritual abrevia a transição (C&I, 2ª parte, cap. II, "O Doutor Demeure").
+1. **A atividade espiritual como felicidade.** Demeure demonstra que a bem-aventurança no mundo espiritual não é inação, mas atividade voluntária e prazerosa a serviço do bem — continuou exercendo a medicina como Espírito (C&I, 2ª parte, cap. II, "O doutor Demeure").
+2. **A caridade desinteressada e seus frutos.** Sua vida inteira de dedicação gratuita aos pobres lhe valeu posição elevada e lucidez quase imediata no desencarne (C&I, 2ª parte, cap. II, "O doutor Demeure").
+3. **A fé espírita como facilitadora do despertar.** Tendo abraçado o Espiritismo com ardor, sua perturbação foi mínima, confirmando que o conhecimento prévio da vida espiritual abrevia a transição (C&I, 2ª parte, cap. II, "O doutor Demeure").
 
 ## Páginas relacionadas
 
@@ -36,4 +36,4 @@ Tão logo se libertou, dedicou-se a cuidar espiritualmente de doentes, inclusive
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "O Doutor Demeure". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "O doutor Demeure". Trad. Manuel Quintão. FEB.

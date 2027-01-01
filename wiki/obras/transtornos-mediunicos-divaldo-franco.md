@@ -130,5 +130,5 @@ Sobre Gadara, a palestra coincide com Kardec: que os Espíritos tenham entrado n
 - Franco, Divaldo Pereira. *Transtornos Mediúnicos*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=VvoUe32JE8I>.
 - Kardec, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.

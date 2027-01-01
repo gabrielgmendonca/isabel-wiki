@@ -19,7 +19,7 @@ Encontra-se em profundo sofrimento, revivendo continuamente as angústias do nau
 ## Lições principais
 
 1. **A lei de causa e efeito opera com precisão.** Quem mandou afogar outros pereceu afogado e revive indefinidamente a agonia das águas, demonstrando a correspondência entre a falta e a expiação (C&I, 2ª parte, cap. IV, "Ferdinand Bertin").
-2. **A confissão sincera alivia o sofrimento.** São Luís afirma que a confissão será para este Espírito "uma causa de grande alívio"; a transparência perante si mesmo e os outros é parte do processo de reparação (C&I, 2ª parte, cap. IV, "Ferdinand Bertin").
+2. **A confissão sincera alivia o sofrimento.** São Luís afirma que a confissão "trará grande alívio ao Espírito"; a transparência perante si mesmo e os outros é parte do processo de reparação (C&I, 2ª parte, cap. IV, "Ferdinand Bertin").
 3. **O devotamento como reparação.** A existência honrada e o heroísmo do naufrágio foram fruto de boas resoluções tomadas antes de reencarnar, constituindo reparação parcial das faltas passadas, embora insuficiente para dispensar a última expiação (C&I, 2ª parte, cap. IV, "Ferdinand Bertin").
 
 ## Páginas relacionadas
@@ -31,4 +31,4 @@ Encontra-se em profundo sofrimento, revivendo continuamente as angústias do nau
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Ferdinand Bertin". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Ferdinand Bertin". Trad. Manuel Quintão. FEB.

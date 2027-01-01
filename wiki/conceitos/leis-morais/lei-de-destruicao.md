@@ -3,7 +3,7 @@ title: "Lei de destruição"
 tipo: conceito
 fontes: [LE, ESE, C&I, Gênese, RE, NT, Irmão X/Chico Xavier, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, Chico Xavier, Yvonne Pereira]
 tags: [destruicao, guerra, pena-de-morte, crueldade, flagelos, duelo, assassínio, legítima-defesa, lei-moral, obra/le, lei/destruicao, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/moral, tema/sociedade, obra/ese, obra/genese, obra/ci, obra/re]
-atualizado_em: 2026-12-07
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [é pecado matar em guerra segundo espiritismo, a pena de morte é permitida por deus, duelo é lei de destruição, por que existem flagelos e catástrofes, destruição é lei natural de deus, matar bandido em legítima defesa espírita, o que acontece com quem é executado, guerra em nome de deus é certa]
 ---
@@ -98,7 +98,7 @@ A culpa varia: "Deus é justo, julga mais pela intenção do que pelo fato" (LE,
 
 Parricídio e infanticídio são igualmente condenáveis, "porque todo crime é um crime" (LE, q. 750). E a inteligência não garante o bem: "O desenvolvimento intelectual não implica a necessidade do bem. Um Espírito superior em inteligência pode ser mau. Isso se dá com aquele que muito tem vivido sem se melhorar: apenas sabe." (LE, q. 751). Ver [[wiki/aprofundamentos/aborto]] e [[wiki/conceitos/suicidio]].
 
-O assassínio não está escrito no destino. Em *O Céu e o Inferno*, perguntou-se a um Espírito se o homicida sabe, ao escolher a existência, que vai matar: "Não; ele sabe que, escolhendo uma vida de luta, há para ele probabilidade de matar um de seus semelhantes; mas ignora se o fará, pois quase sempre houve nele a luta." (C&I, 2ª parte, cap. VI, "Verger"). A prova pode trazer a tentação, mas a decisão de matar é sempre do homem. Ver [[wiki/conceitos/livre-arbitrio]].
+O assassínio não está escrito no destino. Em *O Céu e o Inferno*, perguntou-se a um Espírito se o homicida sabe, ao escolher a existência, que vai matar: "Não; ele sabe que, escolhendo uma vida de luta, tem probabilidades de matar um semelhante, ignorando porém se o fará, pois está quase sempre em luta consigo mesmo." (C&I, 2ª parte, cap. VI, "Verger"). A prova pode trazer a tentação, mas a decisão de matar é sempre do homem. Ver [[wiki/conceitos/livre-arbitrio]].
 
 Jesus leva o mandamento à raiz interior: "Ouvistes que foi dito aos antigos: Não matarás; mas qualquer que matar será réu de juízo" (Mt 5:21), e no versículo seguinte estende o juízo a quem se encoleriza contra o irmão (Mt 5:22).
 
@@ -136,8 +136,8 @@ Na *Revista Espírita*, Kardec aplica essa distinção diretamente à pena de mo
 
 *O Céu e o Inferno* traz comunicações de criminosos executados na guilhotina (C&I, 2ª parte, cap. VI, "Criminosos arrependidos"). Elas mostram na prática o argumento da q. 761: a morte do corpo não resolve o crime, e o arrependimento continua possível depois dela.
 
-- **Verger**, padre que matou o arcebispo de Paris, foi executado sem demonstrar arrependimento. Evocado no dia da execução, estava perturbado e sem saber se tinha morrido. Três dias depois já dizia: "Lamento o que fiz, mas meu Espírito está mais livre". O arcebispo, evocado também, "disse que perdoava a seu assassino e rezava pelo seu retorno ao bem". Kardec comenta: "Por que Deus, que teria sido misericordioso antes da morte, seria sem compaixão algumas horas mais tarde?" (C&I, 2ª parte, cap. VI, "Verger").
-- **Lemaire**, executado em 1857, conta que ao se ver livre do corpo sentiu "um remorso, uma grande dor moral", e que via suas vítimas, felizes. Perguntado sobre o que elas sentiam ao vê-lo, respondeu: "Compaixão." Não pediam vingança: "seus desejos chamam sobre mim a expiação" (C&I, 2ª parte, cap. VI, "Lemaire").
+- **Verger**, padre que matou o arcebispo de Paris, foi executado sem demonstrar arrependimento. Evocado no dia da execução, estava perturbado e sem saber se tinha morrido. Três dias depois já dizia: "Pesa-me o que fiz, porém meu Espírito está mais livre". O arcebispo, evocado também, "disse que perdoava o assassino e orava para que ele se arrependesse". Kardec comenta: "Por que, finalmente, o Deus misericordioso para o penitente, em vida, deixaria de o ser, por questão de horas, mais tarde?" (C&I, 2ª parte, cap. VI, "Verger").
+- **Lemaire**, executado em 1857, conta que ao se ver livre do corpo sentiu "um remorso, uma grande dor moral", e que via suas vítimas, felizes. Perguntado sobre o que elas sentiam ao vê-lo, respondeu: "Compaixão." Não pediam vingança: "os olhares que volvem lembram-me a minha expiação" (C&I, 2ª parte, cap. VI, "Lemaire").
 
 Os dois casos confirmam a q. 764. A justiça que de fato alcança o criminoso é a de Deus, pela consciência e pela expiação. Para isso, a execução não acrescenta nada. Já as vítimas dão o exemplo do perdão.
 

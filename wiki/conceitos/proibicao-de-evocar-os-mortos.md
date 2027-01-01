@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [C&I]
 tags: [ceu-e-inferno, evocacao, lei-mosaica, mediunidade, manifestacoes-espiritas, obra/ci, autor/kardec, grau/intermediario, tema/espiritos, tema/mediunidade]
-atualizado_em: 2026-06-10
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [espiritismo pode falar com mortos, lei de moisés proíbe espíritos, bíblia proíbe chamar os mortos, levítico proíbe médium, é pecado conversar com espíritos, deuteronômio feitiçaria espiritismo, igreja proíbe contato com mortos, necromancia e espiritismo]
 ---
@@ -19,7 +19,7 @@ A Igreja admite a realidade das manifestações espirituais, porém as atribui e
 
 Kardec observa que, se a lei de Moisés deve ser rigorosamente observada no tocante às evocações, deveria sê-lo igualmente em tudo o mais:
 
-> "Se a lei de Moisés deve ser rigorosamente observada sobre este ponto, ela o deve ser sobre todos os outros, pois por que ela seria boa no que se refere às evocações, e má em outras partes?" (C&I, 1ª parte, cap. XI, item 3)
+> "Se a lei de Moisés deve ser tão rigorosamente observada neste ponto, força é que o seja igualmente em todos os outros. Por que seria ela boa no tocante às evocações e má em outras de suas partes?" (C&I, 1ª parte, cap. XI, item 3)
 
 Kardec cita exemplos que evidenciam o absurdo de aplicar literalmente a legislação mosaica à época moderna, como o artigo que manda lapidar o boi que mata alguém e proíbe comer-lhe a carne (Êxodo, cap. XXI, v. 28), e a proibição de os sacerdotes possuírem bens (Deuteronômio, cap. XXVIII, vv. 1-2) — norma que a própria Igreja não observa (C&I, 1ª parte, cap. XI, itens 4-5).
 
@@ -27,7 +27,7 @@ Kardec cita exemplos que evidenciam o absurdo de aplicar literalmente a legisla�
 
 A proibição tinha razão de ser no contexto particular dos hebreus. Moisés queria romper com os costumes trazidos do Egito, onde as evocações eram habituais e objeto de abuso. Tratava-se de um meio de adivinhação, associado à magia, à bruxaria e até a sacrifícios humanos — não de comunicações com finalidade moral e consoladora (C&I, 1ª parte, cap. XI, itens 3-4).
 
-> "Naquele tempo, as evocações tinham por finalidade a adivinhação, e que se fazia comércio delas; estavam associadas às práticas da magia e da bruxaria, e mesmo acompanhadas de sacrifícios humanos. Moisés tinha portanto razão de proibir essas coisas." (C&I, 1ª parte, cap. XI, item 4)
+> "Nesse tempo as evocações tinham por fim a adivinhação, ao mesmo tempo que constituíam comércio, associadas às práticas da magia e do sortilégio, acompanhadas até de sacrifícios humanos. Moisés tinha razão, portanto, proibindo tais coisas." (C&I, 1ª parte, cap. XI, item 4)
 
 ### Lei de Deus vs. lei civil de Moisés
 
@@ -37,7 +37,7 @@ Kardec distingue duas partes na legislação mosaica: a lei de Deus, promulgada 
 
 Jesus modificou a lei mosaica em diversos pontos, mas jamais mencionou a proibição de evocar os mortos — omissão significativa, pois tratou de questões bem menos relevantes. Kardec conclui:
 
-> "Não veio Jesus modificar a lei mosaica? [...] Ora, ele não fala em nenhum lugar da proibição de evocar os mortos. Era porém uma questão bastante grave, para que ele a tivesse omitido em suas instruções, enquanto tratou de outras mais secundárias." (C&I, 1ª parte, cap. XI, item 6)
+> "Não veio Jesus modificar a lei mosaica [...]? Ora, Jesus nunca aludiu em parte alguma à proibição de evocar os mortos, quando este era um assunto bastante grave para ser omitido nas suas prédicas, mormente tendo Ele tratado de outros assuntos secundários." (C&I, 1ª parte, cap. XI, item 6)
 
 ### Contradição interna do argumento eclesiástico
 
@@ -49,13 +49,13 @@ Além disso, se as almas bem-aventuradas não pudessem deixar o céu para socorr
 
 Kardec ressalta a diferença fundamental entre a evocação espírita e as práticas condenadas por Moisés. Os espíritas não interrogam os mortos para adivinhar o futuro, não fazem comércio da faculdade mediúnica, não praticam sacrifícios nem sortilégios. A motivação é piedosa: instruir-se, aperfeiçoar-se e aliviar as almas sofredoras (C&I, 1ª parte, cap. XI, item 4).
 
-> "Os espíritas não 'sacrificam as criancinhas e não espalham licores para venerar os deuses,' não interrogam nem os astros, nem os mortos, nem os augúrios para conhecer o futuro [...]; não são movidos nem pela curiosidade, nem pela cupidez, mas por um sentimento piedoso e unicamente pelo desejo de se instruir, de se aperfeiçoar e de aliviar as almas sofredoras." (C&I, 1ª parte, cap. XI, item 4)
+> "Os espíritas não sacrificam criancinhas nem fazem libações para honrar deuses; uma vez que não interrogam astros, mortos e áugures para adivinhar a verdade sabiamente velada aos homens [...]; uma vez que os não move a curiosidade nem a cupidez, mas um sentimento de piedade, um desejo de instruir-se e melhorar-se, aliviando as almas sofredoras." (C&I, 1ª parte, cap. XI, item 4)
 
 ### O verdadeiro motivo do temor
 
-Kardec sugere que a insistência em proibir as comunicações espirituais revela o temor de que os Espíritos "viessem esclarecer os homens sobre os pontos que se faz questão de deixar na sombra" (C&I, 1ª parte, cap. XI, item 14). E conclui:
+Kardec sugere que a insistência em proibir as comunicações espirituais revela o temor de que os Espíritos "viessem instruir os homens sobre pontos que se pretende obscurecer" (C&I, 1ª parte, cap. XI, item 14). E conclui:
 
-> "O culto que estiver na verdade absoluta não terá nada a temer da luz, pois a luz fará sobressair a verdade, e o demônio não poderia prevalecer contra a verdade." (C&I, 1ª parte, cap. XI, item 14)
+> "O culto que estiver com a verdade absoluta nada terá que temer da luz, pois a luz faz brilhar a verdade e o demônio nada pode contra esta." (C&I, 1ª parte, cap. XI, item 14)
 
 ## Aplicação prática
 
@@ -79,4 +79,4 @@ Ver [[wiki/obras/viagem-espirita-em-1862]].
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. XI — "Da proibição de evocar os mortos". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. XI — "Da proibição de evocar os mortos". Trad. Manuel Quintão. FEB.

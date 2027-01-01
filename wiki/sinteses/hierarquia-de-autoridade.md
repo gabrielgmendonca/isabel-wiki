@@ -2,7 +2,7 @@
 tipo: sintese
 fontes: [LE, LM, ESE, C&I, Gênese, OPE, OQE, Léon Denis]
 tags: [hierarquia, autoridade, evangelhos, novo-testamento, jesus, paulo, apostolos, pentateuco, codificacao, fontes, obra/le, obra/lm, obra/ese, obra/ci, obra/genese, obra/ope, obra/oqe, lei/justica-amor-caridade, autor/kardec, autor/leon-denis, autor/paulo, grau/avancado, tema/historia-doutrina]
-atualizado_em: 2026-12-25
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [ordem de importância das fontes espíritas, quem tem mais autoridade kardec ou chico, evangelhos ou kardec qual vale mais, hierarquia das obras espíritas, regra de ouro kardec prevalece, sol e telescópio analogia espiritismo, paulo pedro tiago autoridade espiritismo]
 ---
@@ -174,7 +174,7 @@ Ver [[wiki/obras/evangelho-segundo-o-espiritismo]].
 
 Justiça divina segundo o Espiritismo. 2 partes: a primeira (11 capítulos) refuta doutrinariamente as penas eternas, desmaterializa o céu e o inferno, e demonstra que anjos e demônios são Espíritos em diferentes graus de progresso; a segunda (8 capítulos) apresenta dezenas de relatos de Espíritos evocados — felizes, sofredores, suicidas, criminosos arrependidos, endurecidos — como demonstração empírica dos princípios expostos.
 
-> "Se Deus é perfeito, a condenação eterna não existe; se ela existe, Deus não é perfeito." (C&I, 1ª parte, cap. VI, item 15)
+> "Ou Deus é perfeito e não há penas eternas, ou há penas eternas e Deus não é perfeito." (C&I, 1ª parte, cap. VI, item 15)
 
 Estabelece o código penal da vida futura em 33 princípios e a tríade arrependimento–expiação–reparação (C&I, 1ª parte, cap. VII).
 
@@ -375,7 +375,7 @@ A exclusão não implica juízo de valor sobre essas tradições — apenas deli
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução, itens I–XVII (método); q. 1 (Deus); q. 625 (Jesus como modelo); q. 886 (caridade segundo Jesus).
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução; 1ª parte, cap. II (sobrenatural), cap. III (método); 2ª parte, cap. XXXI (Erasto).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Introdução; cap. I, item 7 (três revelações; "não venho destruir a lei cristã"); cap. IV (reencarnação no Evangelho); cap. XV (caridade, Paulo); cap. XXI, item 6 (1 João 4:1); cap. XXIV, item 3 (por que Jesus fala por parábolas).
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VI (penas eternas); cap. VII (código penal da vida futura).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. VI (penas eternas); cap. VII (código penal da vida futura).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Epígrafes; Introdução (concordância universal); cap. I, item 55 (caráter progressivo e científico); cap. VI (fluido cósmico); cap. XI (raça adâmica); cap. XV (natureza de Jesus); cap. XVII (Consolador).
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. "Estudo sobre a natureza do Cristo", §I–IX (§I: autoridade dos escritos apostólicos; §VI: opinião dos apóstolos).
 - KARDEC, Allan. *O Que é o Espiritismo*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Preâmbulo (definições do Espiritismo).

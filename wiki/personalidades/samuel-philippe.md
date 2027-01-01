@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-felizes, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -16,7 +16,7 @@ Homem de bem em todas as acepções da palavra, de devotamento sem limites para 
 
 Feliz. Descreveu em detalhes notáveis a passagem da vida corporal à espiritual. A morte veio como o sono, sem luta nem abalos. O despertar foi de calma contrastante com os sofrimentos anteriores:
 
-> "Não sentia mais dor e regozijava-me por isso; queria levantar-me, andar, mas um entorpecimento que não tinha nada de desagradável, que tinha mesmo certo encanto, me retinha." (C&I, 2ª parte, cap. II, "Samuel Philippe")
+> "Não sentia mais dores e exultava de alegria; queria erguer-me, caminhar, mas um torpor nada desagradável, antes deleitoso, me prendia." (C&I, 2ª parte, cap. II, "Samuel Philippe")
 
 Viu-se rodeado de pessoas queridas já falecidas. A comunicação de pensamentos se fazia pelo olhar e por penetração fluídica, sem palavras. Perdoou plenamente todos que lhe haviam feito mal em vida, agradecendo-lhes por terem fornecido ocasião de exercitar a paciência e a caridade.
 
@@ -35,4 +35,4 @@ Viu-se rodeado de pessoas queridas já falecidas. A comunicação de pensamentos
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Samuel Philippe". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Samuel Philippe". Trad. Manuel Quintão. FEB.

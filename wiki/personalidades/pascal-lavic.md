@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-sofredores, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -19,7 +19,7 @@ Sofreu terrivelmente. Seu Espírito permaneceu preso ao corpo e vagueou com ele 
 ## Lições principais
 
 1. **O Espírito pode permanecer junto ao corpo mesmo após a morte.** Pascal vagueou com seu corpo no mar, incapaz de se desprender, numa terrível prova que prolongou a agonia espiritual muito além da morte física (C&I, 2ª parte, cap. IV, "Pascal Lavic").
-2. **O reconhecimento das faltas como condição para o desprendimento.** A separação do Espírito só se consumou quando ele reconheceu suas faltas: "Se, por muito tempo, meu Espírito vagueou com meu corpo, é porque eu tinha que expiar" (C&I, 2ª parte, cap. IV, "Pascal Lavic").
+2. **O reconhecimento das faltas como condição para o desprendimento.** A separação do Espírito só se consumou quando ele reconheceu suas faltas: "Por muito tempo, juntos erraram o corpo e o Espírito, sendo essa a minha expiação" (C&I, 2ª parte, cap. IV, "Pascal Lavic").
 3. **A prece como socorro eficaz.** As preces dos que ficaram na Terra o tiraram do estado de perturbação e incerteza, demonstrando o poder da intercessão dos encarnados (C&I, 2ª parte, cap. IV, "Pascal Lavic").
 
 ## Páginas relacionadas
@@ -31,4 +31,4 @@ Sofreu terrivelmente. Seu Espírito permaneceu preso ao corpo e vagueou com ele 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Pascal Lavic". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Pascal Lavic". Trad. Manuel Quintão. FEB.

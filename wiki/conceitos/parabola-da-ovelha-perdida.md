@@ -45,5 +45,5 @@ Orienta o trabalho de evangelização e de acolhimento: não se abandonam os que
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*, q. 1009. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII. Trad. Manuel Quintão. FEB.
 - *Bíblia Sagrada* (ACF). S. Mateus, 18:12–14.

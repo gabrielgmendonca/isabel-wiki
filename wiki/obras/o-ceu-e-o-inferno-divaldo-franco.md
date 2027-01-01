@@ -95,7 +95,7 @@ A tese de que céu e inferno são estados de consciência está na resposta dos 
 
 > "Cada um tira de si mesmo o princípio de sua felicidade ou de sua desgraça." (LE, q. 1012)
 
-O tripé da palestra é o artigo 16 do código penal: arrependimento, expiação e reparação "são as três condições necessárias para apagar os traços de uma falta". Só a última fecha a conta, porque "somente a reparação pode anular o efeito, destruindo a causa" (C&I, 1ª parte, cap. VII, item 16). Sobre a eternidade das penas, a q. 1009 diz que a condenação perpétua seria "a negação da bondade de Deus".
+O tripé da palestra é o artigo 16 do código penal: arrependimento, expiação e reparação "constituem, portanto, as três condições necessárias para apagar os traços de uma falta". Só a última fecha a conta, porque "só a reparação, contudo, pode anular o efeito destruindo-lhe a causa" (C&I, 1ª parte, cap. VII, item 16). Sobre a eternidade das penas, a q. 1009 diz que a condenação perpétua seria "a negação da bondade de Deus".
 
 ## Pontos a conferir ao usar esta palestra
 
@@ -130,5 +130,5 @@ O tripé da palestra é o artigo 16 do código penal: arrependimento, expiação
 ## Fontes
 
 - Franco, Divaldo Pereira. *O Céu e o Inferno*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=WcPLc-dOq-o>.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.

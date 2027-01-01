@@ -18,9 +18,9 @@ Não goza ainda da felicidade que entreviu, pois se rebelou contra os pensamento
 
 ## Lições principais
 
-1. **Experiência de quase-morte como graça divina.** Durante uma morte aparente, seu Espírito se desprendeu momentaneamente e contemplou esplendores celestes, retornando para exclamar: "Não temais a morte, é a libertação!" (C&I, 2ª parte, cap. III, "Sr. Cardon").
-2. **Conversão do materialismo pela experiência espiritual.** Após uma vida de incredulidade, a razão divina se impôs onde a ciência terrestre se esgotou, mostrando que a fé pode nascer mesmo no fim da existência (C&I, 2ª parte, cap. III, "Sr. Cardon").
-3. **Caridade como dever supremo.** Suas últimas palavras aos filhos resumem o ensinamento moral: perdoar os inimigos, dar aos que carecem, ajudar-se mutuamente e ser humilde (C&I, 2ª parte, cap. III, "Sr. Cardon").
+1. **Experiência de quase-morte como graça divina.** Durante uma morte aparente, seu Espírito se desprendeu momentaneamente e contemplou esplendores celestes, retornando para exclamar: "Não lamenteis a minha morte, que é a libertação!" (C&I, 2ª parte, cap. III, "Sr. Cardon, médico").
+2. **Conversão do materialismo pela experiência espiritual.** Após uma vida de incredulidade, a razão divina se impôs onde a ciência terrestre se esgotou, mostrando que a fé pode nascer mesmo no fim da existência (C&I, 2ª parte, cap. III, "Sr. Cardon, médico").
+3. **Caridade como dever supremo.** Suas últimas palavras aos filhos resumem o ensinamento moral: perdoar os inimigos, dar aos que carecem, ajudar-se mutuamente e ser humilde (C&I, 2ª parte, cap. III, "Sr. Cardon, médico").
 
 ## Páginas relacionadas
 
@@ -31,4 +31,4 @@ Não goza ainda da felicidade que entreviu, pois se rebelou contra os pensamento
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sr. Cardon". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. III, "Sr. Cardon, médico". Trad. Manuel Quintão. FEB.

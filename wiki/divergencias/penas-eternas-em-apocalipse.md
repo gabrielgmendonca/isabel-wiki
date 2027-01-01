@@ -2,7 +2,7 @@
 tipo: divergencia
 fontes: ["C&I", LE, NT]
 tags: [divergencia, penas-eternas, lago-de-fogo, segunda-morte, apocalipse, joao, autor/joao, autor/kardec, obra/ci, obra/le, grau/avancado, tema/vida-futura]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: aberta
 ---
 
@@ -28,7 +28,7 @@ A leitura literalista entende: punição **eterna**, **irreversível** e em **lu
 
 Kardec dedica os capítulos IV, VI e VII da 1ª parte de [[wiki/obras/ceu-e-inferno|*O Céu e o Inferno*]] à refutação **sistemática e exaustiva** das penas eternas, sustentando cinco argumentos convergentes:
 
-1. **Incompatibilidade com a justiça divina.** *"Se Deus é perfeito, a condenação eterna não existe; se ela existe, Deus não é perfeito"* (C&I, 1ª parte, cap. VI, item 15). Punição infinita por falta finita não é justa — fere a proporcionalidade que Kardec extrai do conjunto do Evangelho.
+1. **Incompatibilidade com a justiça divina.** *"Ou Deus é perfeito e não há penas eternas, ou há penas eternas e Deus não é perfeito"* (C&I, 1ª parte, cap. VI, item 15). Punição infinita por falta finita não é justa — fere a proporcionalidade que Kardec extrai do conjunto do Evangelho.
 
 2. **Incompatibilidade com a bondade divina.** A bondade infinita exclui o abandono perpétuo: *"Deus não criou seres tendo por destino permanecerem votados perpetuamente ao mal"* (LE q. 1006).
 
@@ -48,7 +48,7 @@ A síntese de Kardec das características das penas futuras (C&I, 1ª parte, cap
 | Natureza | **Medicinais**, não vingativas |
 | Lugar | **Estado moral**, não lugar físico ([[wiki/conceitos/inferno]]) |
 
-Kardec observa que "eterno e perpétuo empregam-se portanto no sentido de indeterminado" (C&I, 1ª parte, cap. VII, item 15, nota); ele fala do uso comum das palavras, não do grego. O termo do texto grego, *aiōnios* (traduzido por "eterno"), também admite o sentido de **duração longa e indeterminada** — observação filológica, não de Kardec. A construção apocalíptica *"para todo o sempre"* (gr. *eis aiōnas aiōnōn*, "pelos séculos dos séculos") tem na linguagem judaico-cristã do I século o sentido de **duração extensa**, paralela ao "eternamente" hebraico (*'olam*) — não infinitude metafísica em sentido tomista posterior.
+Kardec observa que "eterno e perpétuo se empregam, pois, no sentido de indeterminado" (C&I, 1ª parte, cap. VII, item 15, nota); ele fala do uso comum das palavras, não do grego. O termo do texto grego, *aiōnios* (traduzido por "eterno"), também admite o sentido de **duração longa e indeterminada** — observação filológica, não de Kardec. A construção apocalíptica *"para todo o sempre"* (gr. *eis aiōnas aiōnōn*, "pelos séculos dos séculos") tem na linguagem judaico-cristã do I século o sentido de **duração extensa**, paralela ao "eternamente" hebraico (*'olam*) — não infinitude metafísica em sentido tomista posterior.
 
 ## Posição tradicional (leitura literal)
 
@@ -110,7 +110,7 @@ A divergência companheira em cap. 12 e 20 sobre o **diabo nomeado como entidade
 ## Fontes
 
 - *Bíblia Sagrada* (Almeida Corrigida e Fiel). Apocalipse 14:10–11; 19:20; 20:6, 10, 14–15; 21:8.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. **1ª parte caps. VI–VII** (refutação das penas eternas; código penal da vida futura); 2ª parte caps. IV–VII (relatos de Espíritos sofredores).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. **1ª parte caps. VI–VII** (refutação das penas eternas; código penal da vida futura); 2ª parte caps. IV–VII (relatos de Espíritos sofredores).
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 100–113 (escala espírita); q. 964 (as leis de Deus regem todas as ações); **q. 1009**; q. 116 (universalidade do progresso).
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Esp. cap. V (bem-aventurados os aflitos); cap. XVII (sede perfeitos).
 - AUNE, David E. *Revelation 17–22*. Word Biblical Commentary 52C. Dallas: Word, 1998. (Análise da linguagem apocalíptica de juízo; *aiōnios*; tradição de Daniel e 1 Enoque.)

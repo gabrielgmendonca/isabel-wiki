@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [C&I]
 tags: [ceu-e-inferno, penas-eternas, justica-divina, progresso, atributos-de-deus, refutacao, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-06-10
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [inferno é eterno segundo kardec, deus castiga para sempre, existe castigo eterno para a alma, deus pode condenar alguém para sempre, por que deus não castigaria para sempre, fogo do inferno dura para sempre, céu e inferno kardec castigo eterno]
 ---
@@ -19,7 +19,7 @@ A crença na eternidade das penas teve sua razão de ser enquanto o temor podia 
 
 Jesus, ao vir, trouxe a ideia de um Deus clemente. Quando ameaçou os culpados com o "fogo eterno", usou figuras enérgicas para impressionar as massas, do mesmo modo que ameaçou jogá-los na Geena --- um vale nos arredores de Jerusalém onde se lançavam as imundícies da cidade. Tomar essas expressões ao pé da letra seria colocá-lo em contradição consigo mesmo, pois todo o seu ensinamento proclama a brandura do Criador (C&I, 1ª parte, cap. VI, itens 5-7).
 
-> "Na oração dominical, ele nos ensina a dizer: 'Senhor, perdoai as nossas ofensas, como nós perdoamos aqueles que nos ofenderam.' Se o culpado não tivesse nenhum perdão a esperar, seria inútil pedi-lo." (C&I, 1ª parte, cap. VI, item 6)
+> "No Pai-nosso Jesus nos ensina a dizer: 'Perdoai-nos, Senhor, as nossas faltas, assim como nós perdoamos aos nossos devedores' [...]. Pois se o culpado não devesse esperar algum perdão, inútil seria pedi-lo." (C&I, 1ª parte, cap. VI, item 6)
 
 ### Refutação pelos atributos de Deus
 
@@ -39,7 +39,7 @@ A partir dessas premissas, Kardec desenvolve uma refutação ponto a ponto:
 
 Kardec sintetiza com rigor lógico:
 
-> "Se Deus é perfeito, a condenação eterna não existe; se ela existe, Deus não é perfeito." (C&I, 1ª parte, cap. VI, item 15)
+> "Ou Deus é perfeito e não há penas eternas, ou há penas eternas e Deus não é perfeito." (C&I, 1ª parte, cap. VI, item 15)
 
 ### Incompatibilidade com o progresso
 
@@ -47,7 +47,7 @@ O dogma da eternidade absoluta das penas é inconciliável com o progresso da al
 
 A lei do progresso é patente --- não é uma teoria, mas um fato constatado pela experiência. Se o dogma das penas eternas fosse verdade, Santo Agostinho e São Paulo jamais teriam visto o céu, caso tivessem morrido antes da conversão que os fez progredir (C&I, 1ª parte, cap. VI, item 21).
 
-> "Se o dogma da eternidade das penas fosse uma verdade, Santo Agostinho, São Paulo e muitos outros jamais teriam visto o céu se tivessem morrido antes do progresso que os levou à conversão." (C&I, 1ª parte, cap. VI, item 21)
+> "Se o dogma das penas eternas existisse verdadeiramente, Santo Agostinho, Paulo e tantos outros jamais teriam visto o Céu, caso morressem antes de realizar o progresso que lhes trouxe a conversão." (C&I, 1ª parte, cap. VI, item 21)
 
 Kardec apresenta o caso hipotético de um jovem de vinte anos, vicioso e negando Deus, que pouco a pouco se corrige e morre santamente em idade avançada. Se um acidente o tivesse feito morrer quarenta anos antes, estaria condenado para sempre. Sua alma pode progredir num tempo dado durante a vida; por que não poderia progredir depois da morte? (C&I, 1ª parte, cap. VI, item 20)
 
@@ -61,7 +61,7 @@ Se se admite que Deus cria almas em todos os graus de avanço segundo os tempos 
 
 A crença nas penas eternas permaneceu salutar até que os homens estivessem aptos a compreender o poder moral. Tal como crianças contidas pela ameaça de seres quiméricos, chega um momento em que a razão mostra a verdade (C&I, 1ª parte, cap. VI, item 22).
 
-> "O dogma da eternidade das penas fez mais materialistas e ateus do que todos os filósofos." (C&I, 1ª parte, cap. VI, item 23)
+> "O dogma da eternidade das penas tem feito mais ateus e materialistas do que todos os filósofos." (C&I, 1ª parte, cap. VI, item 23)
 
 A nova revelação, dando ideias mais sãs da vida futura e provando que se pode obter a salvação por suas próprias obras, vem substituir o medo pela compreensão racional da justiça divina (C&I, 1ª parte, cap. VI, item 24).
 
@@ -69,11 +69,11 @@ A nova revelação, dando ideias mais sãs da vida futura e provando que se pode
 
 Kardec encerra o capítulo com a longa citação de Ezequiel (cap. XVIII), que constitui a negação mais explícita não só das penas irremissíveis, como da responsabilidade hereditária pelo pecado original:
 
-> "A alma que pecou morrerá ela mesma: o filho não carregará a iniquidade do pai, e o pai não carregará a iniquidade do filho." (Ezequiel, XVIII, citado em C&I, 1ª parte, cap. VI, item 25)
+> "A alma que tem pecado morrerá ela mesma: o filho não sofrerá pela iniquidade do pai e o pai não sofrerá pela iniquidade do filho." (Ezequiel, XVIII, citado em C&I, 1ª parte, cap. VI, item 25)
 
-> "Se o ímpio fizer penitência de todos os pecados que cometera; se mantiver todos os meus preceitos, e se agir segundo a equidade e a justiça, ele viverá certamente e não morrerá. Não me lembrarei mais de todas as iniquidades que ele cometera." (Ezequiel, XVIII, citado em C&I, 1ª parte, cap. VI, item 25)
+> "Se o ímpio fez penitência de todos os pecados que tem cometido, se observou todos os meus preceitos, se obra segundo a equidade e a justiça, ele viverá certamente e não morrerá. [...] Eu não me lembrarei mais de todas as iniquidades que ele tenha cometido." (Ezequiel, XVIII, citado em C&I, 1ª parte, cap. VI, item 25)
 
-> "Quero eu a morte do ímpio? disse o Senhor Deus; e não quero antes que ele se converta, e que se retire de seu mau caminho, e que viva?" (Ezequiel, XVIII, citado em C&I, 1ª parte, cap. VI, item 25)
+> "É que Eu quero a morte do ímpio? — disse o Senhor Deus —, e não quero antes que se converta e desgarre do mau caminho que trilha?" (Ezequiel, XVIII, citado em C&I, 1ª parte, cap. VI, item 25)
 
 ## Aplicação prática
 
@@ -94,6 +94,6 @@ Para o estudante kardecista, este tema reafirma que o Espiritismo não suprime o
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VI. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VI. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V. FEB.
 - Ezequiel, caps. XVIII e XXXIII.

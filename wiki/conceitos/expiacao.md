@@ -19,7 +19,7 @@ Sofrimento físico e moral que resulta das faltas cometidas e leva o Espírito a
 
 A expiação consiste nos sofrimentos físicos e morais consequentes à falta cometida. Pode dar-se na vida presente, na vida espiritual ou numa nova existência corpórea, e dura até que os traços da falta sejam completamente apagados (C&I, 1ª parte, cap. VII, item 17).
 
-Kardec distingue expiação de castigo divino: o Espírito sofre pelo próprio mal que fez, de modo que sua atenção, concentrada nas consequências desse mal, o leve a compreender seus inconvenientes e a corrigir-se (C&I, 1ª parte, cap. VII, item 7). A duração do sofrimento está subordinada ao aperfeiçoamento: cessa "quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13).
+Kardec distingue expiação de castigo divino: o Espírito sofre pelo próprio mal que fez, de modo que sua atenção, concentrada nas consequências desse mal, o leve a compreender seus inconvenientes e a corrigir-se (C&I, 1ª parte, cap. VII, item 7). A duração do sofrimento está subordinada ao aperfeiçoamento: Deus deixa de punir o mal "quando não existe mais" (C&I, 1ª parte, cap. VII, item 13).
 
 ### Expiação e reencarnação
 
@@ -52,5 +52,5 @@ Compreender a expiação à luz espírita transforma a visão sobre o sofrimento
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. I; Parte 4, cap. II, q. 984–1009. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, caps. VI–VII. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Cap. V, itens 4–21. Trad. Guillon Ribeiro. FEB.

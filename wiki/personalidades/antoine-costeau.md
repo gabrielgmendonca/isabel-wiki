@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-felizes, obra/ci, autor/kardec, grau/intermediario, tema/prece-caridade]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -14,9 +14,9 @@ Membro da Sociedade Espírita de Paris. Simples operário calceteiro, inumado em
 
 ## Situação no mundo espiritual
 
-Feliz, surpreendido pela magnitude das graças recebidas, considerando que fizera tão pouco. Comparou a morte a um sonho — "uma espécie de pesadelo que dura pelo espaço de um minuto" — do qual se sai cercado de amigos que estendem os braços:
+Feliz, surpreendido pela magnitude das graças recebidas, considerando que fizera tão pouco. Comparou a morte a um sonho — "espécie de pesadelo que dura o espaço de um minuto" — do qual se sai cercado de amigos que estendem os braços:
 
-> "A morte é a vida (...) é um sonho, uma espécie de pesadelo que dura pelo espaço de um minuto, e do qual se sai para se ver cercado de amigos que vos saúdam e estão felizes por vos estender os braços." (C&I, 2ª parte, cap. II, "Antoine Costeau")
+> "A morte é a vida, ou antes um sonho, espécie de pesadelo que dura o espaço de um minuto, e do qual despertamos para nos vermos rodeados de amigos que nos felicitam, ditosos por nos abraçarem." (C&I, 2ª parte, cap. II, "Antoine Costeau")
 
 Sobre seu túmulo, dirigiu palavras tocantes à esposa e aos presentes, pedindo orações pelas almas que sofrem. Disse estar frequentemente em companhia do Sr. Sanson.
 
@@ -36,4 +36,4 @@ Sobre seu túmulo, dirigiu palavras tocantes à esposa e aos presentes, pedindo 
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Antoine Costeau". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Antoine Costeau". Trad. Manuel Quintão. FEB.

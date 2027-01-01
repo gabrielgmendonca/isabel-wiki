@@ -26,7 +26,7 @@ tags:
   - autor/kardec
   - tema/sofrimento
   - tema/livre-arbitrio
-atualizado_em: 2026-12-31
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [arrependimento e expiação espiritismo, como reparar o mal que fiz, sofrimento como castigo deus espiritismo, tenho esperança de perdão espírita, reparação de falta espiritismo, arrependimento não basta espiritismo, quando começa a reparação depois da morte, céu e inferno arrependimento kardec]
 ---
@@ -45,11 +45,11 @@ Subseção completa do Cap. II — Das penas e gozos futuros, **Parte Quarta —
 
 O *Céu e o Inferno* enuncia com precisão o princípio que rege toda esta subseção:
 
-> "Arrependimento, expiação e reparação são as três condições necessárias para apagar os traços de uma falta e suas consequências." (C&I, 1ª parte, cap. VII, item 16)
+> "Arrependimento, expiação e reparação constituem, portanto, as três condições necessárias para apagar os traços de uma falta e suas consequências." (C&I, 1ª parte, cap. VII, item 16)
 
 Cada elemento da tríade é distinto e insubstituível. O arrependimento é o primeiro passo — suaviza as dores e prepara os caminhos da reabilitação, mas sozinho não basta. A expiação consiste nos sofrimentos físicos e morais consequentes à falta (C&I, 1ª parte, cap. VII, item 17). A reparação, por fim, é o ato concreto que destrói a causa:
 
-> "Somente a reparação pode anular o efeito, destruindo a causa; o perdão seria uma graça e não uma anulação." (C&I, 1ª parte, cap. VII, item 16)
+> "Só a reparação, contudo, pode anular o efeito destruindo-lhe a causa. Do contrário, o perdão seria uma graça, não uma anulação." (C&I, 1ª parte, cap. VII, item 16)
 
 ### A Terra como mundo de expiação e provas
 
@@ -75,7 +75,7 @@ A *Gênese* confirma que o sofrimento cessa com o arrependimento e a reparação
 
 O arrependimento pode ocorrer em ambos os estados, mas é no mundo espiritual — despido do véu da matéria — que o Espírito percebe com clareza a extensão de suas faltas. No estado corporal, a percepção é filtrada pela matéria, e o arrependimento ocorre quando o homem "bem compreende" a diferença entre o bem e o mal.
 
-O *Céu e o Inferno* complementa: "O arrependimento pode ocorrer em todo lugar e a qualquer tempo; se for tardio, o culpado sofre por mais longo tempo" (C&I, 1ª parte, cap. VII, item 17).
+O *Céu e o Inferno* complementa: "O arrependimento pode dar-se por toda parte e em qualquer tempo; se for tarde, porém, o culpado sofre por mais tempo" (C&I, 1ª parte, cap. VII, item 17).
 
 ---
 
@@ -85,9 +85,9 @@ O *Céu e o Inferno* complementa: "O arrependimento pode ocorrer em todo lugar e
 
 > "Desejar o arrependido uma nova encarnação para se purificar. O Espírito compreende as imperfeições que o privam de ser feliz e por isso aspira a uma nova existência em que possa expiar suas faltas." (LE, q. 991; remissão a LE, q. 332 e 975.)
 
-O arrependimento na erraticidade gera no Espírito o desejo de reencarnar para reparar — ligação direta com o mecanismo da [[wiki/conceitos/reencarnacao]] como instrumento de justiça e progresso. O *Céu e o Inferno* detalha o mecanismo: "O Espírito culpado sofre primeiro na vida espiritual em razão do grau de suas imperfeições; depois, a vida corpórea lhe é dada como meio de reparação; é por isso que ele se reencontra aí, seja com as pessoas que ofendeu, seja em meios análogos àqueles onde cometeu o mal" (C&I, 1ª parte, cap. V, item 6).
+O arrependimento na erraticidade gera no Espírito o desejo de reencarnar para reparar — ligação direta com o mecanismo da [[wiki/conceitos/reencarnacao]] como instrumento de justiça e progresso. O *Céu e o Inferno* detalha o mecanismo: "Devido às suas imperfeições, o Espírito culpado sofre primeiro na vida espiritual, sendo-lhe depois facultada a vida corporal como meio de reparação. É por isso que ele se acha nessa nova existência, quer com as pessoas a quem ofendeu, quer em meios análogos àqueles em que praticou o mal" (C&I, 1ª parte, cap. V, item 6).
 
-Quem não repara suas faltas nesta vida encontrar-se-á, "numa existência ulterior, em contato com as mesmas pessoas que tiveram queixas dele, e em condições escolhidas por ele mesmo, de maneira a poder provar-lhes sua dedicação, e fazer-lhes tanto bem quanto lhes fez mal" (C&I, 1ª parte, cap. VII, item 17). A reencarnação, portanto, não é castigo cego — é oportunidade de justiça restaurativa.
+Quem não repara suas faltas nesta vida encontrar-se-á, "numa existência ulterior em contato com as mesmas pessoas que de si tiverem queixas, e em condições voluntariamente escolhidas, de modo a demonstrar-lhes reconhecimento e fazer-lhes tanto bem quanto mal lhes tenha feito" (C&I, 1ª parte, cap. VII, item 17). A reencarnação, portanto, não é castigo cego — é oportunidade de justiça restaurativa.
 
 ---
 
@@ -111,7 +111,7 @@ O arrependimento em vida é especialmente valioso porque permite a reparação i
 
 Nenhum Espírito é criado para o mal perpétuo. A progressão é lei universal — o que varia é o tempo, conforme o uso do [[wiki/conceitos/livre-arbitrio]]. O *Céu e o Inferno* reforça com clareza meridiana:
 
-> "Nenhum Espírito está na condição de jamais aperfeiçoar-se; de outro modo, estaria destinado a uma eterna inferioridade, e escaparia à lei do progresso que rege providencialmente todas as criaturas." (C&I, 1ª parte, cap. VII, item 19)
+> "Nem há Espírito incapaz de nunca progredir, votado a eterna inferioridade, o que seria a negação da lei de progresso, que providencialmente rege todas as criaturas." (C&I, 1ª parte, cap. VII, item 19)
 
 Essa afirmação é pedra angular da doutrina: destrói a noção de condenação eterna e fundamenta a esperança como elemento constitutivo da justiça divina. A diferença entre os Espíritos não é de natureza, mas de esforço e tempo.
 
@@ -125,9 +125,9 @@ Essa afirmação é pedra angular da doutrina: destrói a noção de condenaçã
 
 A morte do corpo não opera transformação instantânea. O Espírito pode persistir em seus erros até que o estudo, a reflexão e o sofrimento o esclareçam. Abre-se aqui o campo da [[wiki/conceitos/caridade]] dos encarnados para com os desencarnados — preces e bons pensamentos.
 
-O *Céu e o Inferno* descreve os mecanismos desse sofrimento pós-morte: "Para o criminoso, a visão incessante de suas vítimas e das circunstâncias do crime é um cruel suplício" (C&I, 1ª parte, cap. VII, item 24). Certos Espíritos "estão mergulhados em espessas trevas; outros estão num isolamento absoluto no meio do espaço, atormentados pela ignorância de sua posição e de seu destino" (C&I, 1ª parte, cap. VII, item 25). Esses sofrimentos duram "até que o arrependimento e o desejo de reparação venham trazer um alívio, fazendo entrever a possibilidade de pôr, por si mesmo, um fim a essa situação" (C&I, 1ª parte, cap. VII, item 25).
+O *Céu e o Inferno* descreve os mecanismos desse sofrimento pós-morte: "Para o criminoso, a presença incessante das vítimas e das circunstâncias do crime é um suplício cruel" (C&I, 1ª parte, cap. VII, item 24). Certos Espíritos estão "mergulhados em densa treva; outros se encontram em absoluto insulamento no Espaço, atormentados pela ignorância da própria posição, como da sorte que os aguarda" (C&I, 1ª parte, cap. VII, item 25). Esses sofrimentos duram "até que o arrependimento e o desejo de reparação lhes traga a calma para entrever a possibilidade de, por eles mesmos, pôr um termo à sua situação" (C&I, 1ª parte, cap. VII, item 25).
 
-Contudo, nenhum Espírito é abandonado: "Sejam quais forem a inferioridade e a perversidade dos Espíritos, Deus nunca os abandona. Todos têm seu anjo guardião que vela por eles, espia os movimentos de sua alma e esforça-se para suscitar neles bons pensamentos" (C&I, 1ª parte, cap. VII, item 20).
+Contudo, nenhum Espírito é abandonado: "Quaisquer que sejam a inferioridade e perversidade dos Espíritos, Deus jamais os abandona. Todos têm seu anjo da guarda (guia) que por eles vela, espreita-lhe os movimentos da alma, e se esforçam por suscitar-lhes bons pensamentos" (C&I, 1ª parte, cap. VII, item 20).
 
 ---
 
@@ -143,7 +143,7 @@ Contudo, nenhum Espírito é abandonado: "Sejam quais forem a inferioridade e a 
 
 A inércia espiritual é também fonte de sofrimento. A dor funciona como agulhão do progresso quando falta ao Espírito a vontade própria de avançar. A analogia com a preguiça material é significativa: assim como na Terra há quem prefira morrer de miséria a trabalhar, no plano espiritual há quem prefira o sofrimento passivo ao esforço de reformar-se.
 
-A reparação indireta descrita em C&I aplica-se aqui: quando a falta não causou prejuízo direto a outrem, a reparação se realiza "cumprindo os deveres que foram negligenciados ou ignorados" — "sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta, benevolente se foi malevolente, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17). O antídoto da inércia é o trabalho ativo no bem.
+A reparação indireta descrita em C&I aplica-se aqui: quando a falta não causou prejuízo direto a outrem, a reparação se realiza "cumprindo os deveres desprezados" — "tornando-se humilde se foi orgulhoso, amável se foi austero, caridoso se foi egoísta, benigno se foi perverso, laborioso se foi ocioso, útil se foi inútil, frugal se foi intemperante" (C&I, 1ª parte, cap. VII, item 17). O antídoto da inércia é o trabalho ativo no bem.
 
 ---
 
@@ -169,9 +169,9 @@ Comentário de Kardec após a resposta: "Não se deve perder de vista que o Esp�
 
 O orgulho é o obstáculo mais resistente ao arrependimento. A prece age como estímulo, mas depende de uma centelha interior de abertura no Espírito.
 
-O *Céu e o Inferno* descreve o suplício específico do orgulhoso: "É um suplício para o orgulhoso ver acima de si, na glória, rodeados e festejados, aqueles que ele desprezara na terra, ao passo que ele é relegado às últimas fileiras" (C&I, 1ª parte, cap. VII, item 26). Mesmo assim, Deus não desiste: "Tendo sempre o Espírito seu livre-arbítrio, seu melhoramento é por vezes lento, e sua obstinação no mal muito tenaz. Ele pode persistir anos e séculos; mas chega sempre um momento em que sua teimosia em enfrentar a justiça de Deus se dobra diante do sofrimento. (...) Assim que se manifestam nele as primeiras luzes do arrependimento, Deus lhe faz entrever a esperança" (C&I, 1ª parte, cap. VII, item 19).
+O *Céu e o Inferno* descreve o suplício específico do orgulhoso: "Para o orgulhoso relegado às classes inferiores, é suplício ver acima dele colocados, cheios de glória e bem-estar, os que na Terra desprezara" (C&I, 1ª parte, cap. VII, item 26). Mesmo assim, Deus não desiste: "Como o Espírito tem sempre o livre-arbítrio, o progresso por vezes se lhe torna lento, e tenaz a sua obstinação no mal. Nesse estado pode persistir anos e séculos, vindo por fim um momento em que a sua contumácia se modifica pelo sofrimento (...) Então, desde que se manifestam os primeiros vislumbres de arrependimento, Deus lhe faz entrever a esperança" (C&I, 1ª parte, cap. VII, item 19).
 
-O Espírito Lisbeth, evocado em Bordeaux (1862), oferece testemunho tocante sobre o arrependimento estéril: "O arrependimento é estéril quando não é senão a consequência do sofrimento. O arrependimento produtivo é aquele que tem por base o pesar de ter ofendido Deus, e o ardente desejo de reparar" (C&I, 2ª parte, "Espíritos sofredores", evocação de Lisbeth).
+O Espírito Lisbeth, evocado em Bordeaux (1862), oferece testemunho tocante sobre o arrependimento estéril: "O arrependimento é inútil quando apenas produzido pelo sofrimento. O arrependimento profícuo tem por base a mágoa de haver ofendido a Deus, e importa no desejo ardente de uma reparação" (C&I, 2ª parte, "Espíritos sofredores", evocação de Lisbeth).
 
 ---
 
@@ -183,7 +183,7 @@ O Espírito Lisbeth, evocado em Bordeaux (1862), oferece testemunho tocante sobr
 
 A expiação opera nos dois planos: provas materiais durante a encarnação e sofrimentos morais na erraticidade. Ambas contribuem para o [[wiki/conceitos/progresso-espiritual]].
 
-Não se trata de duplo castigo, mas de continuidade: "A expiação, no mundo dos Espíritos e na terra, não é um duplo castigo para o Espírito; é o mesmo castigo que continua na terra, como complemento, visando facilitar-lhe o aperfeiçoamento por um trabalho efetivo; depende dele aproveitá-lo" (C&I, 1ª parte, cap. V, item 6).
+Não se trata de duplo castigo, mas de continuidade: "A expiação no mundo dos Espíritos e na Terra não constitui duplo castigo para o Espírito, porém um complemento, um desdobramento do trabalho efetivo a facilitar o progresso. Do Espírito depende aproveitá-lo" (C&I, 1ª parte, cap. V, item 6).
 
 O ESE aprofunda a distinção entre prova e expiação: "A expiação serve sempre de prova, mas nem sempre a prova é uma expiação. Provas e expiações, todavia, são sempre sinais de relativa inferioridade, porquanto o que é perfeito não precisa ser provado" (ESE, cap. V, item 9). Isso ajuda a compreender que o sofrimento nunca é arbitrário — seja expiação do passado ou prova para o futuro, tem sempre finalidade educativa.
 
@@ -201,7 +201,7 @@ O ESE aprofunda a distinção entre prova e expiação: "A expiação serve semp
 
 O arrependimento é necessário mas não suficiente: ele predispõe o Espírito ao bem, mas a expiação — a reparação efetiva — permanece como exigência. Sem arrependimento, porém, a expiação se torna mais dura e prolongada.
 
-O *Céu e o Inferno* é categórico: as penas são "ao mesmo tempo castigos e remédios que devem ajudar a curar as feridas do mal. Os Espíritos em punição são, portanto, não como condenados às galés por tempo, mas como doentes no hospital, que sofrem da doença que quase sempre é culpa deles (...) mas que têm esperança de sarar, e que saram tanto mais depressa se seguirem mais exatamente as prescrições do médico que vela por eles com solicitude" (C&I, 1ª parte, cap. VII, item 30). A metáfora médica — doença/cura em vez de crime/castigo — é central para o tom da palestra.
+O *Céu e o Inferno* é categórico: as penas são "castigos e remédios auxiliares à cura do mal. Os Espíritos, em prova, não são, pois, quais galés por certo tempo condenados, mas como doentes de hospital sofrendo de moléstias resultantes da própria incúria (...) esperando alta tanto mais pronta quanto mais estritamente observadas as prescrições do solícito médico assistente" (C&I, 1ª parte, cap. VII, item 30). A metáfora médica — doença/cura em vez de crime/castigo — é central para o tom da palestra.
 
 ---
 
@@ -223,11 +223,11 @@ Princípio da **reparação ativa**: o resgate das faltas exige ação concreta 
 
 O *Céu e o Inferno* formula esse princípio como lei:
 
-> "A necessidade da reparação é um princípio de rigorosa justiça que se pode considerar como a verdadeira lei de reabilitação moral dos Espíritos. É uma doutrina que nenhuma religião proclamou ainda." (C&I, 1ª parte, cap. VII, item 17, nota)
+> "A necessidade da reparação é um princípio de rigorosa justiça, que se pode considerar verdadeira lei de reabilitação moral dos Espíritos. Entretanto, essa doutrina Religião alguma ainda a proclamou." (C&I, 1ª parte, cap. VII, item 17, nota)
 
 E Kardec desafia as objeções dos que prefeririam fórmulas sacramentais:
 
-> "Poder-se-ia perguntar-lhes se esse princípio não é consagrado pela lei humana, e se a justiça de Deus pode ser inferior à dos homens? Se elas se achariam satisfeitas com um indivíduo que, tendo-as arruinado por abuso de confiança, se limitasse a dizer que lamenta infinitamente." (C&I, 1ª parte, cap. VII, item 17, nota)
+> "Nós poderíamos perguntar se esse princípio não é consagrado pela lei humana, e se a Justiça divina pode ser inferior à dos homens? E mais, se essas leis se dariam por desafrontadas desde que o indivíduo que as transgredisse, por abuso de confiança, se limitasse a dizer que as respeita infinitamente." (C&I, 1ª parte, cap. VII, item 17, nota)
 
 Quando a falta não acarretou prejuízo direto a alguém, a reparação se dá praticando o contrário do mal cometido: humildade se foi orgulhoso, caridade se foi egoísta, labor se foi preguiçoso (C&I, 1ª parte, cap. VII, item 17).
 
@@ -241,7 +241,7 @@ Quando a falta não acarretou prejuízo direto a alguém, a reparação se dá p
 
 O verdadeiro mérito está na generosidade **em vida**, que implica sacrifício real. O egoísmo é identificado como raiz da retenção dos bens — "a verdadeira chaga da sociedade" (LE, q. 913). A prova da riqueza é "escorregadia e perigosa", mas Deus oferece como compensação "a ventura da generosidade".
 
-A punição do egoísta na vida espiritual é descrita em C&I com força plástica: "Para o egoísta, ser abandonado por todos e sofrer tudo o que outros sofreram por sua causa: terá sede, e ninguém lhe dará de beber; terá fome, e ninguém lhe dará de comer; nenhuma mão amiga vem apertar a sua, nenhuma voz compassiva o vem consolar; não pensou senão em si próprio durante a vida, ninguém pensa nele nem o lastima depois da morte" (C&I, 1ª parte, cap. VII, item 26). O contraste com a "ventura da generosidade" prometida na q. 1001 é eloquente.
+A punição do egoísta na vida espiritual é descrita em C&I com força plástica: "O egoísta, desamparado de todos, sofre as consequências da sua atitude terrena; nem a sede nem a fome lhe serão mitigadas, nem amigas mãos se lhe estenderão às suas mãos súplices; e pois que em vida só de si cuidara, ninguém dele se compadecerá na morte" (C&I, 1ª parte, cap. VII, item 26). O contraste com a "ventura da generosidade" prometida na q. 1001 é eloquente.
 
 ---
 
@@ -258,7 +258,7 @@ Dois princípios:
 
 A frase final — "Diante dele não se desdobra o futuro, que jamais se lhe fecha?" — é afirmação de esperança: o futuro está sempre aberto. Nenhum Espírito está condenado em definitivo. Sustenta a rejeição da eternidade das penas (LE, q. 1006).
 
-A *Gênese* ecoa essa ideia com força: Deus "nunca fecha a porta ao arrependimento e estende constantemente a mão ao náufrago" (Gênese, cap. I, item 33). E o *Céu e o Inferno*: "A misericórdia de Deus é infinita, sem dúvida, mas não é cega. O culpado que ele perdoa não é exonerado, e enquanto não satisfez a justiça sofre as consequências de suas faltas. Por misericórdia infinita, é preciso entender que Deus não é inexorável, e que deixa sempre aberta a porta do retorno ao bem" (C&I, 1ª parte, cap. VII, item 29).
+A *Gênese* ecoa essa ideia com força: Deus "nunca fecha a porta ao arrependimento e estende constantemente a mão ao náufrago" (Gênese, cap. I, item 33). E o *Céu e o Inferno*: "A misericórdia de Deus é infinita, mas não é cega. O culpado que ela atinge não fica exonerado, e, enquanto não houver satisfeito à justiça, sofre a consequência dos seus erros. Por infinita misericórdia, devemos ter que Deus não é inexorável, deixando sempre viável o caminho da redenção" (C&I, 1ª parte, cap. VII, item 29).
 
 ---
 
@@ -284,11 +284,11 @@ Estas treze questões formam um arco completo: do reconhecimento da falta (arrep
 
 ### 1. O sofrimento como remédio, não como vingança
 
-A visão espírita do sofrimento distingue-se radicalmente da teologia do castigo eterno. C&I usa a metáfora médica: os Espíritos em punição são "como doentes no hospital" que "saram tanto mais depressa se seguirem mais exatamente as prescrições do médico" (C&I, 1ª parte, cap. VII, item 30). A duração do sofrimento está subordinada ao aperfeiçoamento — cessa "quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13). O sofrimento não é fim em si mesmo: é instrumento pedagógico a serviço do progresso.
+A visão espírita do sofrimento distingue-se radicalmente da teologia do castigo eterno. C&I usa a metáfora médica: os Espíritos em punição são "como doentes de hospital", "esperando alta tanto mais pronta quanto mais estritamente observadas as prescrições do solícito médico assistente" (C&I, 1ª parte, cap. VII, item 30). A duração do sofrimento está subordinada ao aperfeiçoamento — Deus deixa de punir o mal "quando não existe mais" (C&I, 1ª parte, cap. VII, item 13). O sofrimento não é fim em si mesmo: é instrumento pedagógico a serviço do progresso.
 
 ### 2. Arrependimento estéril vs. arrependimento produtivo
 
-A doutrina distingue dois tipos de arrependimento. O arrependimento estéril — que "não é senão a consequência do sofrimento" (C&I, 2ª parte, evocação de Lisbeth) — resume-se a lamentar por se estar sofrendo. O arrependimento produtivo tem "por base o pesar de ter ofendido Deus, e o ardente desejo de reparar". A q. 1000 do LE desenvolve esse contraste com exemplos práticos: bater no peito é fácil; perder o dedo mínimo prestando serviço é o que realmente apaga faltas.
+A doutrina distingue dois tipos de arrependimento. O arrependimento estéril — que "é inútil quando apenas produzido pelo sofrimento" (C&I, 2ª parte, evocação de Lisbeth) — resume-se a lamentar por se estar sofrendo. O arrependimento produtivo tem "por base a mágoa de haver ofendido a Deus, e importa no desejo ardente de uma reparação". A q. 1000 do LE desenvolve esse contraste com exemplos práticos: bater no peito é fácil; perder o dedo mínimo prestando serviço é o que realmente apaga faltas.
 
 ### 3. Reparação direta e indireta
 
@@ -299,7 +299,7 @@ A reparação tem duas modalidades (C&I, 1ª parte, cap. VII, item 17):
 
 ### 4. Urgência da reparação
 
-> "O meio de evitar ou atenuar as consequências de seus defeitos na vida futura é desfazer-se deles o máximo possível na vida presente; é reparar o mal, para não ter de repará-lo mais tarde de maneira horrível. Quanto mais se demora a se desfazer dos defeitos, mais as consequências são penosas e mais a reparação que se deve realizar é rigorosa." (C&I, 1ª parte, cap. VII, item 27)
+> "O único meio de evitar ou atenuar as consequências futuras de uma falta, está no repará-la, desfazendo-a no presente. Quanto mais nos demorarmos na reparação de uma falta, tanto mais penosas e rigorosas serão, no futuro, as suas consequências." (C&I, 1ª parte, cap. VII, item 27)
 
 Há, portanto, interesse real em não protelar: não se trata de ameaça, mas de economia espiritual — reparar agora, com as facilidades da vida presente, é menos penoso do que ser obrigado a fazê-lo em condições mais severas no futuro.
 
@@ -307,7 +307,7 @@ Há, portanto, interesse real em não protelar: não se trata de ameaça, mas de
 
 Kardec vislumbra o impacto coletivo da compreensão desse princípio:
 
-> "Quando essa perspectiva da reparação for inculcada na crença das massas, será um freio muito mais poderoso do que a do inferno e das penas eternas, porque se refere à atualidade da vida, e o homem compreenderá a razão de ser das circunstâncias penosas em que se acha colocado." (C&I, 1ª parte, cap. VII, item 17, nota)
+> "Quando esta perspectiva de reparação for inculcada na crença das massas, será um outro freio aos seus desmandos, e bem mais poderoso que o inferno e respectivas penas eternas, visto como interessa à vida em sua plena atualidade, podendo o homem compreender a procedência das circunstâncias que a tornam penosa, ou a sua verdadeira situação." (C&I, 1ª parte, cap. VII, item 17, nota)
 
 A reparação, ao contrário do medo do inferno, é motor de ação positiva: não se trata de evitar um castigo abstrato, mas de transformar a realidade presente pelo bem.
 
@@ -328,16 +328,16 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 ### Parábolas evangélicas (ESE)
 
 - **[[wiki/conceitos/parabola-do-filho-prodigo]]** (Lc 15:11–32) — imagem central do retorno do Espírito faltoso. Ilustra o princípio da q. 1002: "diante dele não se desdobra o futuro, que jamais se lhe fecha". O pai corre ao encontro do filho antes mesmo da reparação — o arrependimento abre a porta, e a festa (reabilitação) pressupõe o caminho de volta (reparação). Útil na abertura e no encerramento.
-- **[[wiki/conceitos/parabola-do-credor-incompassivo]]** (ESE, cap. XI, item 3) — articula perdão e reparação: quem recebeu misericórdia e nega-a ao próximo reativa sua própria dívida. Ilumina a q. 997 (a prece só age sobre quem se abre ao arrependimento) e a distinção entre perdão, que "seria uma graça e não uma anulação", e reparação, que anula o efeito "destruindo a causa" (C&I, 1ª parte, cap. VII, item 16).
+- **[[wiki/conceitos/parabola-do-credor-incompassivo]]** (ESE, cap. XI, item 3) — articula perdão e reparação: quem recebeu misericórdia e nega-a ao próximo reativa sua própria dívida. Ilumina a q. 997 (a prece só age sobre quem se abre ao arrependimento) e a distinção entre perdão, que "seria uma graça, não uma anulação", e reparação, que anula o efeito "destruindo-lhe a causa" (C&I, 1ª parte, cap. VII, item 16).
 - **[[wiki/conceitos/parabola-dos-trabalhadores-da-ultima-hora]]** (ESE, cap. XX) — misericórdia divina e pluralidade das existências. Sustenta a q. 993 (nenhum Espírito é irrecuperável) e a q. 1002 (futuro sempre aberto): a "última hora" não é hora cronológica, é qualquer momento em que o Espírito volta-se ao bem.
 - **[[wiki/conceitos/parabola-do-rico-insensato]]** + **[[wiki/personalidades/zaqueu]]** (ESE, cap. XVI) — contraste direto para ilustrar q. 1000–1001. O rico insensato acumula sem partilhar e morre antes de "dar o fruto"; Zaqueu, ainda em vida, restitui quádruplo o que extorquiu — protótipo evangélico da **reparação ativa em vida**. Bloco forte para a q. 1001.
 - **[[wiki/conceitos/parabola-da-figueira-seca]]** (ESE, cap. XIX) — a árvore que tem folhas mas não frutos é imagem do arrependimento estéril (q. 1000, Lisbeth): piedade exterior sem obras que a traduzam.
-- **[[wiki/conceitos/parabola-dos-talentos]]** (ESE, cap. XVI, item 6) — reparação como uso ativo dos dons recebidos. Dialoga com a q. 995 (a inércia é sofrimento) e com a reparação indireta de C&I (item 17): "laborioso se foi preguiçoso, útil se foi inútil".
+- **[[wiki/conceitos/parabola-dos-talentos]]** (ESE, cap. XVI, item 6) — reparação como uso ativo dos dons recebidos. Dialoga com a q. 995 (a inércia é sofrimento) e com a reparação indireta de C&I (item 17): "laborioso se foi ocioso, útil se foi inútil".
 
 ### Casos espíritas (C&I, 2ª parte)
 
-- **[[wiki/personalidades/lisbeth]]** (Bordeaux, 13/02/1862) — o caso paradigmático do arrependimento estéril × produtivo. Mulher rica, nobre, orgulhosa, que persiste no orgulho mesmo desencarnada. É da sua comunicação a definição de arrependimento estéril e arrependimento produtivo (C&I, 2ª parte, cap. IV, "Lisbeth") citada nesta página junto da q. 997. A chegada recente de um Espírito protetor ilustra "Deus nunca os abandona" (C&I, 1ª parte, cap. VII, item 20). Narrativa muito viva para a palestra.
-- **[[wiki/personalidades/arrependimento-de-um-dissoluto]]** (Bordeaux, 19/04/1862) — contraponto a Lisbeth: Espírito já no caminho do arrependimento, acrescentando à dor interior o conselho aos vivos — sinal de progresso real. Frase central: "As paixões terrestres vos despojam antes de vos deixarem, e chegais ao Senhor nus, inteiramente nus." Ilustra q. 994 e a transição do arrependimento estéril para a reparação indireta.
+- **[[wiki/personalidades/lisbeth]]** (Bordeaux, 13/02/1862) — o caso paradigmático do arrependimento estéril × produtivo. Mulher rica, nobre, orgulhosa, que persiste no orgulho mesmo desencarnada. É da sua comunicação a definição de arrependimento estéril e arrependimento produtivo (C&I, 2ª parte, cap. IV, "Lisbeth") citada nesta página junto da q. 997. A chegada recente de um Espírito protetor ilustra "Deus jamais os abandona" (C&I, 1ª parte, cap. VII, item 20). Narrativa muito viva para a palestra.
+- **[[wiki/personalidades/arrependimento-de-um-dissoluto]]** (Bordeaux, 19/04/1862) — contraponto a Lisbeth: Espírito já no caminho do arrependimento, acrescentando à dor interior o conselho aos vivos — sinal de progresso real. Frase central: "As paixões humanas vos despem antes mesmo de vos deixarem, de modo a chegardes nus, completamente nus, ante o Senhor." Ilustra q. 994 e a transição do arrependimento estéril para a reparação indireta.
 
 ### Referências complementares (nível 3)
 
@@ -386,6 +386,6 @@ Material curado na wiki para ilustrar cada eixo da tríade arrependimento–expi
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte Quarta, Cap. II — Das penas e gozos futuros, seção "Expiação e arrependimento", q. 990–1002. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII — "Código penal da vida futura", itens 6–7, 13, 16–20, 24–32. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. VII — "Código penal da vida futura", itens 6–7, 13, 16–20, 24–32. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. III, itens 4, 18; Cap. V — "Bem-aventurados os aflitos", itens 7–12, 27. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Cap. I, itens 32–34. Edição: [[raw/kardec/pentateuco/genese]].

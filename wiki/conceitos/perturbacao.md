@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [C&I, LE, LM]
 tags: [ceu-e-inferno, perturbacao, morte, desencarnacao, perispirito, desprendimento, obra/ci, obra/le, obra/lm, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-06-10
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [o que acontece após a morte, a alma sente dor na morte, espírito demora a perceber que morreu, morte violenta como fica o espírito, tempo confuso depois da morte, desmaio na hora da morte espírito, espírito não sabe que está morto]
 ---
@@ -17,9 +17,9 @@ Estado de entorpecimento que paralisa momentaneamente as faculdades da alma no i
 
 Na passagem da vida corpórea à vida espiritual, a alma experimenta um entorpecimento que paralisa suas faculdades e neutraliza, ao menos parcialmente, as sensações. Kardec compara esse estado a uma catalepsia:
 
-> "Nesse momento, a alma experimenta um entorpecimento que paralisa momentaneamente suas faculdades e neutraliza, ao menos parcialmente, as sensações; ela fica, por assim dizer, em estado cataléptico, de sorte que quase nunca é testemunha consciente do último suspiro." (C&I, 2ª parte, cap. I, item 6)
+> "Nesse instante a alma experimenta um torpor que paralisa momentaneamente as suas faculdades, neutralizando, ao menos em parte, as sensações. É como se disséssemos um estado de catalepsia, de modo que a alma quase nunca testemunha conscientemente o derradeiro suspiro." (C&I, 2ª parte, cap. I, item 6)
 
-À medida que a perturbação se dissipa, a alma se encontra "na situação de um homem que sai de um sono profundo": as ideias são confusas e vagas, a vista clareia progressivamente, a memória retorna. O despertar, porém, é muito diferente de indivíduo para indivíduo — calmo e delicioso para uns, cheio de terror e ansiedade para outros (C&I, 2ª parte, cap. I, item 6).
+À medida que a perturbação se dissipa, a alma se encontra "numa situação comparável à de um homem que desperta de profundo sono": as ideias são confusas e vagas, a vista clareia progressivamente, a memória retorna. O despertar, porém, é muito diferente de indivíduo para indivíduo — calmo e delicioso para uns, cheio de terror e ansiedade para outros (C&I, 2ª parte, cap. I, item 6).
 
 ### O desprendimento do perispírito
 
@@ -36,25 +36,25 @@ Kardec estabelece quatro situações-limite, entre as quais há inúmeras nuance
 
 ### O estado moral como causa principal
 
-> "O estado moral da alma é a causa principal que influi sobre a maior ou menor facilidade do desprendimento. A afinidade entre o corpo e o perispírito é proporcional ao apego do Espírito à matéria." (C&I, 2ª parte, cap. I, item 8)
+> "A causa principal da maior ou menor facilidade de desprendimento é o estado moral da alma. A afinidade entre o corpo e o perispírito é proporcional ao apego à matéria." (C&I, 2ª parte, cap. I, item 8)
 
 A afinidade atinge seu máximo naquele cujas preocupações se concentram exclusivamente na vida e nos gozos materiais; é quase inexistente naquele cuja alma purificada se identificou por antecipação com a vida espiritual. Depende de cada um, portanto, tornar essa passagem mais ou menos fácil — agradável ou dolorosa (C&I, 2ª parte, cap. I, item 8).
 
 ### Morte natural vs. morte violenta
 
-Na **morte natural** (por doença ou velhice), o desprendimento é gradual. No Espírito desmaterializado, pode estar quase completo antes da morte real: o corpo ainda vive a vida orgânica, mas a alma já entrou na vida espiritual. A perturbação é quase nula — "não é mais do que um momento de sono tranquilo" (C&I, 2ª parte, cap. I, item 9).
+Na **morte natural** (por doença ou velhice), o desprendimento é gradual. No Espírito desmaterializado, pode estar quase completo antes da morte real: o corpo ainda vive a vida orgânica, mas a alma já entrou na vida espiritual. A perturbação é quase nula — "não passa de ligeiro sono calmo, do qual desperta com indizível impressão de esperança e ventura" (C&I, 2ª parte, cap. I, item 9).
 
 No Espírito materialista e sensual, ao contrário, tudo contribui para apertar os laços; o desprendimento exige esforços contínuos, e as convulsões da agonia são indício da luta travada (C&I, 2ª parte, cap. I, item 8).
 
-Na **morte violenta**, nenhuma desagregação parcial preparou a separação. A vida orgânica, em plena força, é subitamente interrompida. O Espírito fica atordoado, acredita ainda estar vivo, e essa ilusão pode durar desde breves instantes até anos, conforme o grau de adiantamento moral. No caso do suicídio, a situação é especialmente penosa: "O corpo, ligado ao perispírito por todas as suas fibras, todas as convulsões do corpo repercutem na alma" (C&I, 2ª parte, cap. I, item 12).
+Na **morte violenta**, nenhuma desagregação parcial preparou a separação. A vida orgânica, em plena força, é subitamente interrompida. O Espírito fica atordoado, acredita ainda estar vivo, e essa ilusão pode durar desde breves instantes até anos, conforme o grau de adiantamento moral. No caso do suicídio, a situação é especialmente penosa: "Preso ao corpo por todas as suas fibras, o perispírito faz repercutir na alma todas as sensações daquele" (C&I, 2ª parte, cap. I, item 12).
 
 ### Duração da perturbação
 
-A duração é indeterminada: "varia de algumas horas a alguns anos" (C&I, 2ª parte, cap. I, item 6). A rapidez do despertar é proporcional ao grau de desmaterialização alcançado durante a vida terrestre. O Espiritismo, através da prece e da evocação conduzida com sabedoria, pode abreviar a perturbação e ajudar o Espírito a se reconhecer mais cedo (C&I, 2ª parte, cap. I, item 15).
+A duração é indeterminada: "variando de algumas horas a alguns anos" (C&I, 2ª parte, cap. I, item 6). A rapidez do despertar é proporcional ao grau de desmaterialização alcançado durante a vida terrestre. O Espiritismo, através da prece e da evocação conduzida com sabedoria, pode abreviar a perturbação e ajudar o Espírito a se reconhecer mais cedo (C&I, 2ª parte, cap. I, item 15).
 
 ### Síntese de Kardec
 
-> "O Espírito sofre tanto mais quanto o desprendimento do perispírito é mais lento; a prontidão do desprendimento é proporcional ao grau de adiantamento moral do Espírito; para o Espírito desmaterializado cuja consciência é pura, a morte é um sono de alguns instantes, isento de todo sofrimento, e cujo despertar é cheio de suavidade." (C&I, 2ª parte, cap. I, item 13)
+> "Tanto maior é o sofrimento, quanto mais lento for o desprendimento do perispírito; a presteza deste desprendimento está na razão direta do adiantamento moral do Espírito; para o Espírito desmaterializado, de consciência pura, a morte é qual um sono breve, isento de agonia, e cujo despertar é suavíssimo." (C&I, 2ª parte, cap. I, item 13)
 
 ## Aplicação prática
 
@@ -72,6 +72,6 @@ Para palestras e estudos, o tema é particularmente útil para desfazer dois equ
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "A passagem". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. I — "O passamento". Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. q. 155, 163-165. FEB.
 - Kardec, Allan. *O Livro dos Médiuns*. 2ª parte, cap. III. FEB.

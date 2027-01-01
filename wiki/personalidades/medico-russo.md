@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-felizes, obra/ci, autor/kardec, grau/intermediario, tema/vida-futura]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -14,11 +14,11 @@ O Sr. P..., médico de Moscou, distinto tanto por suas eminentes qualidades mora
 
 ## Situação no mundo espiritual
 
-Feliz, em posição elevada. A separação não foi dolorosa — sentiu apenas um "estalido muito curto" e logo se viu desembaraçado do corpo. Foi recebido por amigos, especialmente aqueles que ajudara em vida. Habita no espaço (não num planeta), num dos degraus já elevados da escala espiritual, alcançado após muitas encarnações e provas.
+Feliz, em posição elevada. A separação não foi dolorosa — sentiu apenas um "rápido abalo" e logo se viu desembaraçado do corpo. Foi recebido por amigos, especialmente aqueles que ajudara em vida. Habita no espaço (não num planeta), num dos degraus já elevados da escala espiritual, alcançado após muitas encarnações e provas.
 
 Sobre a natureza de sua felicidade:
 
-> "A felicidade de que gozo é um contentamento extremo de mim mesmo (...) dizer, no amor de Deus, no reconhecimento de sua bondade infinita; é a alegria profunda de ver o bom, o bem." (C&I, 2ª parte, cap. II, "Um médico russo")
+> "Essa ventura que gozo é uma espécie de contentamento extremo de mim mesmo (...) imerso no amor de Deus, no reconhecimento da sua infinita bondade. Em suma, é a alegria que nos infunde o bem." (C&I, 2ª parte, cap. II, "Um médico russo")
 
 Descreveu regiões tão resplandecentes do fogo divino que ofuscam mesmo através do véu que as cobre, mas advertiu que as palavras humanas não podem expressar o que ultrapassa a experiência terrestre.
 
@@ -37,4 +37,4 @@ Descreveu regiões tão resplandecentes do fogo divino que ofuscam mesmo atravé
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Um médico russo". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. II, "Um médico russo". Trad. Manuel Quintão. FEB.

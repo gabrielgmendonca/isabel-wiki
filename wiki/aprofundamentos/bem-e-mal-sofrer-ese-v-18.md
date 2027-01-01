@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [ESE, LE, C&I, NT, Emmanuel/Chico Xavier, André Luiz/Chico Xavier]
 tags: [bem-aventurancas, sermao-da-montanha, aflição, resignação, coragem, desânimo, prece, lacordaire, martírio, obra/ese, obra/le, obra/ci, autor/kardec, autor/emmanuel, autor/chico-xavier, autor/andre-luiz, grau/avancado, tema/sofrimento, tema/jesus]
-atualizado_em: 2026-09-27
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [sofrer bem o que significa, bem-aventurados os aflitos explicação, deus não dá consolo sem coragem, sofrimento com resignação não é passividade, por que a oração não resolve meu sofrimento, lacordaire sofrimento palestra, sofrimento proporcional a força da pessoa, mal sofrer o que é]
 ---
@@ -106,7 +106,7 @@ A literatura de nível 3 dramatiza os três pontos:
 - **André Luiz no Umbral** — em *Nosso Lar*, cap. 2, o narrador reconhece que, "firme e resoluto a princípio", entregou-se "a longos períodos de desânimo"; só quando, esgotado, pede com humildade o amparo de Deus a prece se torna eficaz — "é preciso haver sofrido muito, para entender todas as misteriosas belezas da oração" —, e a primeira palavra do socorro que chega é: *"Coragem, meu filho! O Senhor não te desampara."* (André Luiz / Chico Xavier, *Nosso Lar*, cap. 2). Desânimo como falta, coragem como condição do consolo — na ordem de Lacordaire. Ver [[wiki/obras/nosso-lar]] e [[wiki/personalidades/clarencio]].
 - **Druso, em *Ação e Reação*** — a prece "não poderá modificar o curso das leis", mas "renova-nos o modo de ser", valendo "como vacina contra reincidência no mal" (André Luiz / Chico Xavier, *Ação e Reação*, cap. 19). Ver [[wiki/obras/acao-e-reacao]].
 - **Nestório, em *50 anos depois*** — a uma senhora que lhe pede "Rogai por mim para que Jesus me atenda às rogativas", o velho liberto responde que, "no problema da fé, somente vós mesma podereis dar a Jesus o testemunho do vosso amor e da vossa confiança" (Emmanuel / Chico Xavier, *50 anos depois*). A prece alheia não substitui o testemunho próprio. Ver [[wiki/personalidades/nestorio]].
-- **O contraexemplo de Xumène** — em *O Céu e o Inferno*, o Espírito endurecido quer ser ajudado sem mover-se: convidado ao arrependimento, responde *"Se falares em vez de orar, avançar-me-ás pouco"* (C&I, 2ª parte, cap. VII, "Xumène"). É a caricatura do que Lacordaire recusa: prece como serviço terceirizado, sem adesão interior. Ver [[wiki/personalidades/xumene]].
+- **O contraexemplo de Xumène** — em *O Céu e o Inferno*, o Espírito endurecido quer ser ajudado sem mover-se: convidado ao arrependimento, responde *"Mas falando, em vez de orares, menos ainda me adiantarás"* (C&I, 2ª parte, cap. VII, "Xumène"). É a caricatura do que Lacordaire recusa: prece como serviço terceirizado, sem adesão interior. Ver [[wiki/personalidades/xumene]].
 
 ---
 
@@ -151,7 +151,7 @@ A última frase da tradução de Lacordaire aponta para além da Terra. Na escal
 Dois cuidados de leitura:
 
 1. **O repouso não é ociosidade.** O mesmo item 18 acabou de condenar o "repouso em que o vosso corpo se enervaria e se entorpeceria a vossa alma". O repouso prometido é *convalescença* — alívio das "pungentes angústias da expiação" —, não férias do progresso: nos mundos regeneradores o homem "ainda tem de suportar provas" (ESE, cap. III, item 17), e quem não se firmar no bem pode recair nos mundos de expiação (ESE, cap. III, item 18).
-2. **O repouso começa antes.** Não é preciso esperar outro planeta: os casos da seção seguinte mostram Espíritos que, tendo sofrido bem, encontram paz logo após a desencarnação — Joseph Maître, ao fim do seu "exílio", diz que o mundo dos Espíritos "não teve para mim senão esplendores e inefáveis prazeres" (C&I, 2ª parte, cap. VIII, "Joseph Maître").
+2. **O repouso começa antes.** Não é preciso esperar outro planeta: os casos da seção seguinte mostram Espíritos que, tendo sofrido bem, encontram paz logo após a desencarnação — Joseph Maître, ao fim do seu "exílio", diz que o mundo dos Espíritos "só me proporcionou esplendores, inefáveis gozos" (C&I, 2ª parte, cap. VIII, "Joseph Maître, o cego").
 
 Em *50 anos depois*, depois que o grupo de Cneio Lucius atravessa calúnias, assassínios e martírios, o mentor espiritual formula a promessa nos termos de Kardec: *"Depois de todas as conquistas que o Plano terrestre vos possa proporcionar, sereis, então, promovidos aos mundos de regeneração e de paz"* (Emmanuel / Chico Xavier, *50 anos depois*, "Nas Esferas Espirituais"). É a versão narrativa de "depois do labor virá o repouso".
 
@@ -167,7 +167,7 @@ A segunda parte de [[wiki/obras/ceu-e-inferno]] funciona como laboratório do it
 
 | Caso | Capítulo | O que ilustra |
 |------|----------|---------------|
-| [[wiki/personalidades/lapommeray\|Lapommeray]] | VII, Espíritos endurecidos | Revolta lúcida: vê tudo com clareza e ainda assim desafia a lei ("A vida é uma lúgubre comédia"). O orgulho transforma a própria luz em suplício. |
+| [[wiki/personalidades/lapommeray\|Lapommeray]] | VII, Espíritos endurecidos | Revolta lúcida: vê tudo com clareza e ainda assim desafia a lei ("A vida é uma comédia lúgubre"). O orgulho transforma a própria luz em suplício. |
 | [[wiki/personalidades/rainha-de-oude\|A rainha de Oude]] | VII | O orgulho sobrevive à morte; a condição perdida continua reivindicada. Nenhuma aceitação, logo nenhum alívio. |
 | [[wiki/personalidades/xumene\|Xumène]] | VII | Quer a prece dos outros sem o próprio arrependimento — a *prece que não basta* (seção 3). |
 | [[wiki/personalidades/angele\|Angèle]] · [[wiki/personalidades/espirito-aborrecido\|Um Espírito aborrecido]] | VII | O "repouso no campo" que Lacordaire condena: vidas inúteis que viram tédio e inércia no além. O militar que fugiu da linha de fogo. |
@@ -177,9 +177,9 @@ A segunda parte de [[wiki/obras/ceu-e-inferno]] funciona como laboratório do it
 
 | Caso | Capítulo | O que ilustra |
 |------|----------|---------------|
-| [[wiki/personalidades/sr-letil\|Sr. Letil]] | VIII | Doze horas de agonia após queimaduras terríveis. O Espírito diz de si: "Ele sofreu sem murmurar, assim Deus vai dar-lhe seu perdão"; Kardec nota que o Espiritismo contribuiu "para manter-lhe a coragem pela fé sincera que lhe dera no futuro" (C&I, 2ª parte, cap. VIII, "Sr. Letil"). |
-| [[wiki/personalidades/marcel\|Marcel, o menino n.º 4]] | VIII | Criança deformada e abandonada, quatro anos de dor, sempre doce. Comunica que "na cama onde jaz a miséria, estão os enviados de Deus, cuja missão é ensinar à humanidade que não há dor que não se possa suportar com a ajuda do Onipotente e dos bons Espíritos" (C&I, 2ª parte, cap. VIII, "Marcel"). O fardo proporcionado às forças em primeira pessoa. |
-| [[wiki/personalidades/julienne-marie\|Julienne-Marie]] | VIII | Mendiga resignada que depois vem, resplandecente, proteger seu benfeitor. Kardec vê no caso a aplicação de "bem-aventurados os aflitos, pois eles serão consolados" (C&I, 2ª parte, cap. VIII, "Julienne-Marie"). |
+| [[wiki/personalidades/sr-letil\|Sr. Letil]] | VIII | Doze horas de agonia após queimaduras terríveis. O Espírito diz de si: "Ele a sofreu sem murmurações e por isso vai receber de Deus o seu perdão"; Kardec nota que o Espiritismo contribuiu "para sustentar-lhe a fé, a coragem oriunda da esperança de um futuro" (C&I, 2ª parte, cap. VIII, "Letil"). |
+| [[wiki/personalidades/marcel\|Marcel, o menino n.º 4]] | VIII | Criança deformada e abandonada, quatro anos de dor, sempre doce. Comunica que "sobre o catre da miséria, estão os enviados do Senhor, cuja missão consiste na exemplificação de que não há dor insuperável, desde que tenhamos o auxílio do Onipotente e dos seus bons Espíritos" (C&I, 2ª parte, cap. VIII, "Marcel, o menino do nº 4"). O fardo proporcionado às forças em primeira pessoa. |
+| [[wiki/personalidades/julienne-marie\|Julienne-Marie]] | VIII | Mendiga resignada que depois vem, resplandecente, proteger seu benfeitor. Kardec vê no caso a aplicação de "felizes os aflitos, porque serão consolados" (C&I, 2ª parte, cap. VIII, "Julienne-Marie, a mendiga"). |
 | [[wiki/personalidades/szymel-slizgol\|Szymel Slizgol]] | VIII | Antigo tirano que escolhe renascer mendigo e distribui tudo o que recolhe. A prova assumida vira serviço. |
 | [[wiki/personalidades/clara-rivier\|Clara Rivier]] | VIII | Menina de dez anos, quatro de doença, nenhuma queixa; consolava a família falando da vida futura. |
 | [[wiki/personalidades/adelaide-marguerite-gosse\|Adélaïde-Marguerite Gosse]] | VIII | Pede uma existência humilde e de privações para avançar mais depressa — a prova *escolhida*, suportada com alegria. |
@@ -191,13 +191,13 @@ Nenhum caso de *O Céu e o Inferno* ilustra o item 18 tão bem quanto o de [[wik
 
 Na existência anterior, ficou cego aos trinta anos por excessos, e reagiu com revolta:
 
-> "Blasfemei contra Deus, reneguei-o, acuseio, dizendo que, se ele existisse, devia ser injusto e mau, já que fazia sofrer assim as suas criaturas." (C&I, 2ª parte, cap. VIII, "Joseph Maître")
+> "Anatematizei Deus, reneguei-o, acusei-o, acrescentando que, se acaso existisse, devia ser injusto e mau, por deixar assim penar as criaturas." (C&I, 2ª parte, cap. VIII, "Joseph Maître, o cego")
 
-Tornou-se "rabugento, exigente, numa palavra, insuportável", e acabou por suicidar-se (*ibid.*). Voltou cego outra vez — e, nos últimos anos, também surdo. Dessa vez:
+Tornou-se "frenético, exigente, numa palavra, insuportável", e acabou por suicidar-se (*ibid.*). Voltou cego outra vez — e, nos últimos anos, também surdo. Dessa vez:
 
-> "Voltei aqui com a fé inata, por isso não murmurei mais contra ele, e aceitei minha dupla enfermidade com resignação e como uma expiação que devia ter sua origem na soberana justiça. O isolamento em que fiquei nos últimos anos não foi nada desesperador, porque eu tinha fé no futuro e na misericórdia de Deus (...)." (C&I, 2ª parte, cap. VIII, "Joseph Maître")
+> "Reencarnei trazendo a fé inata, razão por que não murmurei, antes aceitei a dupla enfermidade resignado, como expiação que era, oriunda da soberana justiça. O insulamento dos meus derradeiros anos nada tinha de desesperador, porquanto me bafejava a fé no futuro e na misericórdia de Deus." (C&I, 2ª parte, cap. VIII, "Joseph Maître, o cego")
 
-O mesmo fato — a cegueira — produziu, na primeira vez, revolta, suicídio e trevas; na segunda, elevação e "esplendores". É a demonstração empírica do item 12 ("nova dívida contraímos") e do item 18 ("poucos sofrem bem"). Joseph acrescenta ainda a distinção que impede o bem sofrer de virar ponto de chegada: "Expiei, preciso reparar agora" (*ibid.*) — a resignação quitou o passado, mas a vida útil ainda está por fazer. Ver [[wiki/aprofundamentos/expiacao-e-arrependimento]].
+O mesmo fato — a cegueira — produziu, na primeira vez, revolta, suicídio e trevas; na segunda, elevação e "esplendores". É a demonstração empírica do item 12 ("nova dívida contraímos") e do item 18 ("poucos sofrem bem"). Joseph acrescenta ainda a distinção que impede o bem sofrer de virar ponto de chegada: "Tendo já expiado, ainda me faltava reparar" (*ibid.*) — a resignação quitou o passado, mas a vida útil ainda está por fazer. Ver [[wiki/aprofundamentos/expiacao-e-arrependimento]].
 
 ### Série André Luiz
 
@@ -251,7 +251,7 @@ Arco sugerido em perguntas (padrão socrático):
 
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. III, itens 4, 17–18; cap. V, itens 3, 12, 18 (Lacordaire, Havre, 1863), 19, 24, 26; cap. XXVII, item 7. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Q. 997. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 2ª parte, cap. II ("Samuel Philippe", "Sixdeniers"); cap. VII ("Lapommeray", "Angèle", "Um Espírito aborrecido", "A rainha de Oude", "Xumène"); cap. VIII ("Marcel", "Szymel Slizgol", "Julienne-Marie", "Sr. Letil", "Adélaïde-Marguerite Gosse", "Clara Rivier", "Anna Bitter", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 2ª parte, cap. II ("Samuel Philippe", "Sixdeniers"); cap. VII ("Lapommeray", "Angèle", "Um Espírito aborrecido", "A rainha de Oude", "Xumène"); cap. VIII ("Marcel", "Szymel Slizgol", "Julienne-Marie", "Sr. Letil", "Adélaïde-Marguerite Gosse", "Clara Rivier", "Anna Bitter", "Joseph Maître"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - *Novo Testamento*. S. Mateus, 4:23–25; 5:1–4, 10. S. Lucas, 6:17–21.
 - XAVIER, Francisco Cândido (Emmanuel). *Há Dois Mil Anos…* FEB, 1939. Edição: [[raw/mediuns/chico-xavier/emmanuel/ha-dois-mil-anos]].
 - XAVIER, Francisco Cândido (Emmanuel). *50 anos depois*. FEB, 1940. Edição: [[raw/mediuns/chico-xavier/emmanuel/50-anos-depois]].

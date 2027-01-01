@@ -91,7 +91,7 @@ TRADUCAO = {
 
 # Partes fora dos capítulos: sigla → [(arquivo, título, início, fim, marcador de item)].
 # A seção vai da linha de `início` até a de `fim` (exclusive; None = fim da obra).
-# O Prefácio de C&I fica de fora enquanto não houver autorização da tradução (ROADMAP §8).
+# C&I não tem seção: a edição da FEB (trad. Quintão) não traz o Prefácio, ausente também da 4ª ed. francesa.
 SECOES: dict[str, list[tuple[str, str, re.Pattern, re.Pattern | None, re.Pattern | None]]] = {
     "LE": [
         ("nota-sobre-esta-nova-edicao", "Nota sobre esta nova edição",

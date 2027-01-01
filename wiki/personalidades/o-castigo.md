@@ -20,7 +20,7 @@ Descreve o percurso do Espírito mau após a morte: isolamento inicial, desesper
 
 1. **O isolamento como primeiro castigo.** Ao entrar no mundo espiritual, os Espíritos maus se veem privados de objetos sobre os quais exercer sua maldade, e o desespero se apodera deles (C&I, 2ª parte, cap. IV, "O castigo").
 2. **O ciclo do mal não traz felicidade.** O mau Espírito que exerce sua raiva é "quase feliz", mas sofre nos momentos de inação e quando o bem triunfa sobre o mal (C&I, 2ª parte, cap. IV, "O castigo").
-3. **A reencarnação como instrumento de justiça.** Chegado o momento da expiação, o Espírito vê "como uma miragem, as provas terríveis que o aguardam" e é precipitado na nova existência (C&I, 2ª parte, cap. IV, "O castigo").
+3. **A reencarnação como instrumento de justiça.** Chegado o momento da expiação, o Espírito vê "como num espelho as provações terríveis que o aguardam" e é precipitado na nova existência (C&I, 2ª parte, cap. IV, "O castigo").
 
 ## Páginas relacionadas
 
@@ -31,4 +31,4 @@ Descreve o percurso do Espírito mau após a morte: isolamento inicial, desesper
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "O castigo". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "O castigo". Trad. Manuel Quintão. FEB.

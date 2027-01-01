@@ -3,7 +3,7 @@ title: "Lei de causa e efeito"
 tipo: conceito
 fontes: [LE, C&I, Gênese, NT]
 tags: [lei-de-causa-e-efeito, justica-divina, reencarnacao, leis-morais, consequencias, obra/le, obra/ci, obra/genese, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/livre-arbitrio]
-atualizado_em: 2026-05-02
+atualizado_em: 2027-01-01
 status: ativo
 buscas: [o que acontece com quem faz o mal, lei de causa e efeito espiritismo, colho o que plantei kardec, deus castiga o sofrimento, reencarnação e justiça divina explicação, o carma existe no espiritismo, fatalismo ou justiça de deus sofrimento, cada um colhe o que semeia]
 ---
@@ -18,7 +18,7 @@ Princípio fundamental segundo o qual toda ação produz uma reação proporcion
 
 A lei de causa e efeito é a aplicação moral do axioma de que não há efeito sem causa. Kardec não a enuncia sob esse nome específico num artigo isolado, mas ela permeia toda a codificação como fundamento da justiça divina. Cada sofrimento tem uma causa; cada mérito, uma consequência:
 
-> "O Espírito sofre pelo próprio mal que fez, de maneira que sua atenção estando incessantemente concentrada nas consequências desse mal, ele compreenda melhor seus inconvenientes e seja motivado a corrigir-se." (C&I, 1ª parte, cap. VII, item 7)
+> "O Espírito sofre pelo mal que fez, de maneira que, sendo a sua atenção constantemente dirigida para as consequências desse mal, melhor compreende os seus inconvenientes e trata de corrigir-se." (C&I, 1ª parte, cap. VII, item 7)
 
 ### Aplicação pela reencarnação
 
@@ -76,6 +76,6 @@ A compreensão da lei de causa e efeito é libertadora: transforma o sofrimento 
 ## Fontes
 
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. I (Introdução); Parte 3, cap. I, q. 614–618; Parte 4, cap. II, q. 984–986. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *A Gênese*. Cap. I, itens 14–16. Trad. Guillon Ribeiro. FEB.
 - *Bíblia Sagrada* (ACF). Gálatas 6:7–8; 1 Pedro 1:17; Romanos 14:12; Atos 10:34.

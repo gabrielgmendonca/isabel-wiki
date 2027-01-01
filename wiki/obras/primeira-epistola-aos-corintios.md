@@ -216,4 +216,4 @@ Ver [[wiki/biblia/1-corintios/15]].
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB. Esp. q. 93, 135, 150, 172, 400–418, 658–664, 686–701 (Lei de Reprodução — esp. q. 698–699 sobre celibato), 775, 817–822 (igualdade dos sexos), 886–892, 919 (Conhece-te a ti mesmo), 1006–1009.
 - KARDEC, Allan. *O Livro dos Médiuns*. Trad. Guillon Ribeiro. FEB. Esp. 2ª parte, cap. XVI (quadro sinótico), XIX (o médium como intérprete), XXIII (obsessão), XXIV (identificação dos Espíritos), XXVIII (desinteresse).
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB. Esp. cap. XIV (perispírito), itens 7–10, 18, 21.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. Esp. 1ª parte, caps. VI–VII (penas temporárias e reparadoras).
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. Esp. 1ª parte, caps. VI–VII (penas temporárias e reparadoras).

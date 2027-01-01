@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [LE, ESE, C&I, NT, Hammed/Francisco do Espírito Santo Neto, André Luiz/Chico Xavier]
 tags: [rigidez, dores-da-alma, paixoes, teimosia, severidade, fanatismo, pena-de-morte, flexibilidade, espiritos-endurecidos, conversao-de-saulo, hammed, francisco-espirito-santo-neto, obra/le, obra/ese, obra/ci, lei/conservacao, lei/destruicao, lei/justica-amor-caridade, autor/kardec, autor/hammed, autor/paulo, autor/andre-luiz, autor/chico-xavier, grau/avancado, tema/moral, tema/sofrimento, tema/jesus]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [rigidez e dor da alma, pessoa teimosa sofre espiritismo, autopunição e espiritismo, pena de morte espiritismo kardec, paixão e inflexibilidade, dores da alma hammed rigidez, legalismo e cristianismo espiritismo, pessoa muito severa consigo mesma]
 ---
@@ -155,11 +155,11 @@ Paulo descreve em primeira pessoa a luta interior que sobrevive mesmo após a co
 
 A 2ª parte de *O Céu e o Inferno* dedica o cap. VII inteiro aos **Espíritos endurecidos** — casos em que a paixão já não é dor evolutiva mas obstinação cristalizada (cf. [[wiki/obras/ceu-e-inferno]]). O capítulo apresenta cinco relatos (Lapommeray, Angèle, "Um Espírito aborrecido", Rainha de Oude, Xumène); todos têm página própria nesta wiki, e três funcionam como demonstrações diretas do diagnóstico de Hammed:
 
-- **[[wiki/personalidades/lapommeray]]** — assassino sem remorso, comunicação espontânea logo após a execução. A obstinação no mal prolonga indefinidamente o sofrimento até que "a sua vontade, por fim vencida, se curvar sob o aperto pungente do remorso" (Erasto, em C&I, 2ª parte, cap. VII).
+- **[[wiki/personalidades/lapommeray]]** — assassino sem remorso, comunicação espontânea logo após a execução. A obstinação no mal prolonga indefinidamente o sofrimento até que "a vontade, por fim vencida, se curve constrangida pelo remorso" (Erasto, em C&I, 2ª parte, cap. VII).
 - **[[wiki/personalidades/rainha-de-oude]]** — orgulho régio cristalizado. Poder terreno nada vale no além — comprovação empírica de q. 762 (a rigidez institucional é ignorância, não virtude).
-- **[[wiki/personalidades/angele]]** — nulidade moral; vida inútil como falta grave. "Não basta abster-vos das faltas: é preciso praticar as virtudes que lhes são opostas" (Monod, em C&I, 2ª parte, cap. VII) — formulação que ecoa diretamente a tese de Hammed sobre **substituição** (não repressão) como saída da rigidez.
+- **[[wiki/personalidades/angele]]** — nulidade moral; vida inútil como falta grave. "Não basta abster-vos de faltas: é preciso praticar as virtudes que lhes são opostas" (Monod, em C&I, 2ª parte, cap. VII) — formulação que ecoa diretamente a tese de Hammed sobre **substituição** (não repressão) como saída da rigidez.
 
-Os outros dois casos do capítulo — [[wiki/personalidades/espirito-aborrecido|"Um Espírito aborrecido"]] (tédio que paralisa a vontade por 180 anos) e [[wiki/personalidades/xumene|Xumène]] (endurecido que aceita prece mas recusa o trabalho íntimo) — são igualmente pertinentes: o primeiro como retrato da **rigidez como apatia** (espelho doentio da preocupação do tema 7), o segundo como **rigidez recalcitrante** que só cede pela persistência da caridade (cf. a instrução do guia do médium no caso de Xumène: "não há tamanhos culpados que não se possa reconduzir pela persuasão e pelo exemplo").
+Os outros dois casos do capítulo — [[wiki/personalidades/espirito-aborrecido|"Um Espírito aborrecido"]] (tédio que paralisa a vontade por 180 anos) e [[wiki/personalidades/xumene|Xumène]] (endurecido que aceita prece mas recusa o trabalho íntimo) — são igualmente pertinentes: o primeiro como retrato da **rigidez como apatia** (espelho doentio da preocupação do tema 7), o segundo como **rigidez recalcitrante** que só cede pela persistência da caridade (cf. a instrução do guia do médium no caso de Xumène: "não há culpados que se não possam regenerar por meio da persuasão e do exemplo").
 
 A escala se gradua para os **Espíritos sofredores** do cap. IV — não tão endurecidos, mas presos a paixão dominante:
 
@@ -235,7 +235,7 @@ O autoexame proposto por Santo Agostinho vale como fecho: "Dirigi, pois, a vós 
 ### Pentateuco
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Questões 631, 636, 713, 762, 893–919 (esp. 908), 1006; Conclusão, item III. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. VII ("Bem-aventurados os pobres de espírito"), cap. IX ("Bem-aventurados os que são brandos e pacíficos"), cap. X ("Bem-aventurados os que são misericordiosos"), cap. XI ("Amar o próximo como a si mesmo" — parábola do credor incompassivo), cap. XV ("Fora da caridade não há salvação"), cap. XVII ("Sede perfeitos"). Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. VII (as penas futuras, proporcionais e temporárias); 2ª parte, cap. IV ("Lisbeth"), cap. VI ("Jacques Latour"), cap. VII (Espíritos endurecidos: "Lapommeray", "Angele", "Rainha de Oude"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. VII (as penas futuras, proporcionais e temporárias); 2ª parte, cap. IV ("Lisbeth"), cap. VI ("Jacques Latour"), cap. VII (Espíritos endurecidos: "Lapommeray", "Angele", "Rainha de Oude"). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 
 ### Novo Testamento
 - *Bíblia Sagrada* (ACF). S. Mateus 5:3–12 (bem-aventuranças); 18:23–35 (credor incompassivo). S. Lucas 15:11–32 (filho pródigo); 18:9–14 (fariseu e publicano). Atos dos Apóstolos 9:1–9 (caminho de Damasco). Romanos 7:19; 14:12. 2 Coríntios 3:6. Gálatas 3:28; 5:1; 5:6; 5:22–23.

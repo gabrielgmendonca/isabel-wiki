@@ -2,7 +2,7 @@
 tipo: questao
 fontes: [C&I, LE, ESE, NT]
 tags: [arrependimento, expiacao, reparacao, triade, justica-divina, penas-futuras, obra/ci, obra/le, obra/ese, autor/kardec, grau/introdutorio, lei/justica-amor-caridade, tema/sofrimento, tema/livre-arbitrio]
-atualizado_em: 2026-12-31
+atualizado_em: 2027-01-01
 status: ativo
 revisao_humana: 2026-12-31
 buscas: [o que é expiar um erro, pagar pelos erros da vida espiritismo, não basta pedir perdão para ser perdoado, consertar o mal que fiz espiritismo, arrependimento não é suficiente para apagar erro, diferença entre pedir perdão e reparar dano, como apagar as consequências dos meus erros]
@@ -20,17 +20,17 @@ Segundo *O Céu e o Inferno*, qual a diferença entre arrependimento, expiação
 
 ## Resposta de Kardec
 
-> "O arrependimento é o primeiro passo para o aperfeiçoamento; mas sozinho não basta; são precisas ainda a expiação e a reparação. Arrependimento, expiação e reparação são as três condições necessárias para apagar os traços de uma falta e suas consequências. O arrependimento suaviza as dores da expiação, dando esperança e preparando as vias da reabilitação; mas somente a reparação pode anular o efeito, destruindo a causa; o perdão seria uma graça e não uma anulação." (C&I, 1ª parte, cap. VII, item 16)
+> "O arrependimento, conquanto seja o primeiro passo para a regeneração, não basta por si só; são precisas a expiação e a reparação. Arrependimento, expiação e reparação constituem, portanto, as três condições necessárias para apagar os traços de uma falta e suas consequências. O arrependimento suaviza os travos da expiação, abrindo pela esperança o caminho da reabilitação; só a reparação, contudo, pode anular o efeito destruindo-lhe a causa. Do contrário, o perdão seria uma graça, não uma anulação." (C&I, 1ª parte, cap. VII, item 16)
 
-> "O arrependimento pode ocorrer em todo lugar e a qualquer tempo; se for tardio, o culpado sofre por mais longo tempo. A expiação consiste nos sofrimentos físicos e morais que são a consequência da falta cometida, seja desde a vida presente, seja, após a morte, na vida espiritual, seja numa nova existência corpórea, até que os traços da falta sejam apagados. A reparação consiste em fazer bem àquele a quem se fez mal. Quem não repara suas faltas nesta vida, por impotência ou má vontade, encontrar-se-á, numa existência ulterior, em contato com as mesmas pessoas que tiveram queixas dele, e em condições escolhidas por ele mesmo, de maneira a poder provar-lhes sua dedicação, e fazer-lhes tanto bem quanto lhes fez mal." (C&I, 1ª parte, cap. VII, item 17)
+> "O arrependimento pode dar-se por toda parte e em qualquer tempo; se for tarde, porém, o culpado sofre por mais tempo. [...] a expiação consiste nos sofrimentos físicos e morais que lhe são consequentes, seja na vida atual, seja na vida espiritual após a morte, ou ainda em nova existência corporal. A reparação consiste em fazer o bem àqueles a quem se havia feito o mal. Quem não repara os seus erros numa existência, por fraqueza ou má vontade, achar-se-á numa existência ulterior em contato com as mesmas pessoas que de si tiverem queixas, e em condições voluntariamente escolhidas, de modo a demonstrar-lhes reconhecimento e fazer-lhes tanto bem quanto mal lhes tenha feito." (C&I, 1ª parte, cap. VII, item 17)
 
 ## Comentário de Kardec
 
 Em nota ao item 17, Kardec dá à reparação um lugar central:
 
-> "A necessidade da reparação é um princípio de rigorosa justiça que se pode considerar como a verdadeira lei de reabilitação moral dos Espíritos. É uma doutrina que nenhuma religião proclamou ainda." (C&I, 1ª parte, cap. VII, item 17, nota)
+> "A necessidade da reparação é um princípio de rigorosa justiça, que se pode considerar verdadeira lei de reabilitação moral dos Espíritos. Entretanto, essa doutrina Religião alguma ainda a proclamou." (C&I, 1ª parte, cap. VII, item 17, nota)
 
-Kardec responde a quem acha mais cômodo apagar as más ações "com um simples arrependimento, que custa apenas palavras, e com a ajuda de algumas fórmulas". Ninguém ficaria satisfeito se um homem que o arruinou por abuso de confiança se limitasse a dizer que lamenta. A justiça de Deus, pergunta ele, poderia ser inferior à dos homens? (C&I, 1ª parte, cap. VII, item 17, nota)
+Kardec responde a quem acha mais cômodo apagar as más ações "por um simples arrependimento, que não custa mais que palavras, por meio de algumas fórmulas". Ninguém ficaria satisfeito se um homem que o arruinou por abuso de confiança se limitasse a dizer que lamenta. A justiça de Deus, pergunta ele, poderia ser inferior à dos homens? (C&I, 1ª parte, cap. VII, item 17, nota)
 
 ## Análise
 
@@ -42,12 +42,12 @@ Kardec responde a quem acha mais cômodo apagar as más ações "com um simples 
 | **Expiação** | Sofrimento físico e moral que resulta da falta | Faz o Espírito compreender o mal que causou e o motiva a corrigir-se |
 | **Reparação** | Fazer o bem a quem se fez mal | Anula o efeito da falta, destruindo a causa |
 
-O papel educativo da expiação está no item 7 do mesmo capítulo: o Espírito sofre pelo mal que fez para que, com a atenção concentrada nas consequências desse mal, "compreenda melhor seus inconvenientes e seja motivado a corrigir-se" (C&I, 1ª parte, cap. VII, item 7).
+O papel educativo da expiação está no item 7 do mesmo capítulo: o Espírito sofre pelo mal que fez para que, com a atenção concentrada nas consequências desse mal, "melhor compreende os seus inconvenientes e trata de corrigir-se" (C&I, 1ª parte, cap. VII, item 7).
 
 ### Quando e onde cada um acontece
 
 - O **arrependimento** pode ocorrer na vida corporal ou na espiritual (LE, q. 990). Quando tarda, o sofrimento se prolonga, mas o caminho nunca se fecha: dizer que certos Espíritos nunca se melhorarão "seria negar a lei do progresso" (LE, q. 1007).
-- A **expiação** pode acontecer nesta vida, na vida espiritual ou em nova existência corporal, "até que os traços da falta sejam apagados" (C&I, 1ª parte, cap. VII, item 17). Sua duração depende da melhora do próprio Espírito, porque Deus "cessa de punir quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13).
+- A **expiação** pode acontecer nesta vida, na vida espiritual ou em nova existência corporal, "até que os últimos vestígios da falta desapareçam" (C&I, 1ª parte, cap. VII, item 17). Sua duração depende da melhora do próprio Espírito, porque Deus "só pune o mal enquanto existe, e deixa de o punir quando não existe mais" (C&I, 1ª parte, cap. VII, item 13).
 - A **reparação** pode começar já nesta vida (LE, q. 1000). Se não for feita agora, o Espírito reencontrará as mesmas pessoas em outra existência, em condições escolhidas por ele mesmo, para lhes fazer tanto bem quanto lhes fez mal (C&I, 1ª parte, cap. VII, item 17).
 
 ### Por que o arrependimento sozinho não basta
@@ -62,7 +62,7 @@ Isso não diminui o valor do arrependimento. A quem só reconhece suas faltas na
 
 **Quando a pessoa prejudicada já não está ao alcance**, porque morreu ou não pode ser encontrada, a dívida não desaparece nem fica sem solução. O reencontro em outra existência dará ocasião de repará-la (C&I, 1ª parte, cap. VII, item 17). *O Livro dos Espíritos* ensina que, de volta à vida espiritual, o Espírito vê as faltas que cometeu e "busca então uma existência capaz de reparar a que vem de transcorrer" (LE, q. 393). E o *Evangelho* fala do reencontro: frequentemente o Espírito renasce no mesmo meio, "estabelecendo de novo relações com as mesmas pessoas, a fim de reparar o mal que lhes haja feito" (ESE, cap. V, item 11).
 
-**Quando a falta não causou prejuízo direto a alguém**, a reparação se faz cumprindo os deveres negligenciados e praticando o bem contrário ao mal que se fez: "sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta, benevolente se foi malevolente, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17).
+**Quando a falta não causou prejuízo direto a alguém**, a reparação se faz cumprindo os deveres negligenciados e praticando o bem contrário ao mal que se fez: "tornando-se humilde se foi orgulhoso, amável se foi austero, caridoso se foi egoísta, benigno se foi perverso, laborioso se foi ocioso, útil se foi inútil, frugal se foi intemperante" (C&I, 1ª parte, cap. VII, item 17).
 
 ### No Novo Testamento
 
@@ -78,7 +78,7 @@ Outras duas cartas ajudam nessa leitura. A [[wiki/obras/epistola-de-tiago|de Tia
 
 Kardec esperava que essa compreensão tivesse efeito sobre toda a sociedade:
 
-> "Quando essa perspectiva da reparação for inculcada na crença das massas, será um freio muito mais poderoso do que a do inferno e das penas eternas, porque se refere à atualidade da vida, e o homem compreenderá a razão de ser das circunstâncias penosas em que se acha colocado." (C&I, 1ª parte, cap. VII, item 17, nota)
+> "Quando esta perspectiva de reparação for inculcada na crença das massas, será um outro freio aos seus desmandos, e bem mais poderoso que o inferno e respectivas penas eternas, visto como interessa à vida em sua plena atualidade, podendo o homem compreender a procedência das circunstâncias que a tornam penosa, ou a sua verdadeira situação." (C&I, 1ª parte, cap. VII, item 17, nota)
 
 As circunstâncias difíceis da vida presente podem, assim, ser vistas como ocasião de reparar e progredir, e não como castigo cruel ou acaso. E não é preciso esperar outra existência: quem reconhece um erro hoje pode começar a repará-lo hoje.
 
@@ -96,7 +96,7 @@ As circunstâncias difíceis da vida presente podem, assim, ser vistas como ocas
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, "Código penal da vida futura", itens 7, 13, 16 e 17 (com a nota). Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, "Código penal da vida futura", itens 7, 13, 16 e 17 (com a nota). Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. VII, q. 393; Parte 4, cap. II, q. 990, 1000, 1002 e 1007. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *O Evangelho segundo o Espiritismo*. Cap. V, item 11; cap. X, "O sacrifício mais agradável a Deus", itens 7 e 8. Trad. Guillon Ribeiro. FEB.
 - Bíblia, Almeida Corrigida Fiel: Mateus 5:23-24; Tiago 2:26; 1 Pedro 4:8; 1 João 4:20; Provérbios 10:12.

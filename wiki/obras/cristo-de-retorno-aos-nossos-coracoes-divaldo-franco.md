@@ -90,7 +90,7 @@ Pela trajetória de Maria de Magdala, Divaldo apresenta o encontro com Jesus com
 
 Ao comentar o ladrão na cruz, Divaldo cita Kardec sobre as três condições para apagar uma falta. O texto é este:
 
-> "º — O arrependimento é o primeiro passo para o aperfeiçoamento; mas sozinho não basta; são precisas ainda a expiação e a reparação." (C&I, 1ª parte, cap. VII, item 16)
+> "º — O arrependimento, conquanto seja o primeiro passo para a regeneração, não basta por si só; são precisas a expiação e a reparação." (C&I, 1ª parte, cap. VII, item 16)
 
 A explicação de que Lázaro sofrera catalepsia acompanha a de Kardec, para quem ele não estava morto, mas em letargia (Gênese, cap. XV, item 40).
 
@@ -120,6 +120,6 @@ Sobre o aborto, a palestra fala em direito que ninguém possui. A base é a q. 3
 ## Fontes
 
 - Franco, Divaldo Pereira. *Cristo de Retorno aos Nossos Corações*. Palestra oral. Federação Espírita do Paraná, CanalFEP. Disponível em: <https://www.youtube.com/watch?v=2lPiKvcP2Mc>.
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.
 - Kardec, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB.

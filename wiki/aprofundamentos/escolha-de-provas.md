@@ -353,7 +353,7 @@ Material curado para ilustrar cada eixo. Critério de uso: sempre abrir pelo LE/
 
 - Kardec, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. Rio de Janeiro: FEB. Parte 2, Cap. VI — "Da vida espírita", seção "Escolha de provas", q. 258–273. Edição: [[raw/kardec/pentateuco/livro-dos-espiritos]].
 - Kardec, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB. Cap. V — "Bem-aventurados os aflitos", itens 4–5 ("Causas atuais das aflições") e item 12. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
-- Kardec, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK. 1ª parte, cap. III (o céu) e cap. VII (provas escolhidas e faltas atuais). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
+- Kardec, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB. 1ª parte, cap. III (o céu) e cap. VII (provas escolhidas e faltas atuais). Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - Denis, Léon. *O Problema do Ser e do Destino*. Trad. Homero Dias de Carvalho. CELD, 2011. Parte 2 (defesa filosófica da escolha; antecedentes históricos; provas experimentais).
 - Xavier, Francisco Cândido (André Luiz). *Missionários da Luz*. Rio de Janeiro: FEB, 1945. Caps. 13–15 (engenharia da reencarnação assistida). Edição: [[raw/mediuns/chico-xavier/andre-luiz/missionarios-da-luz]].
 - Xavier, Francisco Cândido (André Luiz). *Entre a Terra e o Céu*. Rio de Janeiro: FEB, 1954. Cap. 28 (reencarnação automática vs assistida). Edição: [[raw/mediuns/chico-xavier/andre-luiz/entre-a-terra-e-o-ceu]].

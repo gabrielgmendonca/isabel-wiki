@@ -115,5 +115,5 @@ A obra nomeia ainda esse limiar de "umbral do Além", "antecâmara" onde o recé
 - XAVIER, Francisco Cândido (André Luiz). *Obreiros da Vida Eterna*. Rio de Janeiro: FEB, 1946. Caps. 4–10. Edição: [[raw/mediuns/chico-xavier/andre-luiz/obreiros-da-vida-eterna]].
 - XAVIER, Francisco Cândido (André Luiz). *Ação e Reação*. Rio de Janeiro: FEB, 1957. Caps. 1, 2, 9, 19. Edição: [[raw/mediuns/chico-xavier/andre-luiz/acao-e-reacao]].
 - Kardec, Allan. *O Livro dos Espíritos*, q. 100–113, 149–165. Trad. Guillon Ribeiro. FEB.
-- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, caps. III, VI, VII; 2ª parte, caps. IV–V. Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*, 1ª parte, caps. III, VI, VII; 2ª parte, caps. IV–V. Trad. Manuel Quintão. FEB.
 - PEREIRA, Yvonne do Amaral (Camilo Castelo Branco / Léon Denis). *Memórias de um Suicida*. Rio de Janeiro: FEB, 1955 (o "Vale dos Suicidas"). Edição: [[raw/autores/yvonne-pereira/memorias-de-um-suicida]].

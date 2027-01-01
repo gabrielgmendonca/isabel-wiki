@@ -208,5 +208,5 @@ Bloco central da moral cristã; núcleo doutrinário do ESE.
 - KARDEC, Allan. *O Evangelho Segundo o Espiritismo*. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *O Livro dos Espíritos*. Trad. Guillon Ribeiro. FEB.
 - KARDEC, Allan. *A Gênese*. Trad. Guillon Ribeiro. FEB.
-- KARDEC, Allan. *O Céu e o Inferno*. Trad. Maria Leonor Loureiro. IPEAK.
+- KARDEC, Allan. *O Céu e o Inferno*. Trad. Manuel Quintão. FEB.
 - KARDEC, Allan. *Obras Póstumas*. Trad. Guillon Ribeiro. FEB.

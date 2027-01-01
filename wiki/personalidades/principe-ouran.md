@@ -2,7 +2,7 @@
 tipo: personalidade
 fontes: [C&I]
 tags: [ceu-e-inferno, espiritos-sofredores, obra/ci, autor/kardec, grau/intermediario, tema/moral]
-atualizado_em: 2026-04-06
+atualizado_em: 2027-01-01
 status: ativo
 ---
 
@@ -19,8 +19,8 @@ Sofre profundamente, com consciência de suas faltas. O orgulho o fez sucumbir e
 ## Lições principais
 
 1. **O orgulho como fio condutor de múltiplas quedas.** Em três encarnações sucessivas -- poderoso romano, estudante ambicioso e príncipe déspota -- o orgulho foi sempre a causa da queda, mostrando como um defeito não superado se repete (C&I, 2ª parte, cap. IV, "Príncipe Ouran").
-2. **A riqueza e o poder como provas perigosas.** "Não sabeis os carvões ardentes que eles [os ricos] juntam sobre a cabeça; não sabeis os sacrifícios que a riqueza impõe quando se quer aproveitá-la para a salvação eterna" (C&I, 2ª parte, cap. IV, "Príncipe Ouran").
-3. **A humildade como condição para chegar a Deus.** Conforme o guia do médium: "Não lhe faltava senão a humildade sem a qual nenhum Espírito pode chegar a Deus" (C&I, 2ª parte, cap. IV, "Príncipe Ouran").
+2. **A riqueza e o poder como provas perigosas.** "não sabeis o estado a que ficou reduzido um desses que na Terra são considerados felizes; não avaliais o fogo que o abrasa nem os sacrifícios impostos pela riqueza quando por ela se quer obter a salvação!" (C&I, 2ª parte, cap. IV, "Príncipe Ouran").
+3. **A humildade como condição para chegar a Deus.** Conforme o guia do médium: "O que lhe faltava era apenas a humildade, sem a qual nenhum Espírito pode chegar a Deus" (C&I, 2ª parte, cap. IV, "Príncipe Ouran").
 
 ## Páginas relacionadas
 
@@ -31,4 +31,4 @@ Sofre profundamente, com consciência de suas faltas. O orgulho o fez sucumbir e
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Príncipe Ouran". Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Céu e o Inferno*. 2ª parte, cap. IV, "Príncipe Ouran". Trad. Manuel Quintão. FEB.
