@@ -26,14 +26,16 @@ tags:
   - autor/kardec
   - tema/sofrimento
   - tema/livre-arbitrio
-atualizado_em: 2026-06-03
+atualizado_em: 2026-12-31
 status: rascunho
 buscas: [arrependimento e expiação espiritismo, como reparar o mal que fiz, sofrimento como castigo deus espiritismo, tenho esperança de perdão espírita, reparação de falta espiritismo, arrependimento não basta espiritismo, quando começa a reparação depois da morte, céu e inferno arrependimento kardec]
 ---
 
-# Expiação e Arrependimento (LE, q. 990–1002)
+# Estudo das questões 990 a 1002: arrependimento e expiação
 
-Subseção completa do Cap. II — Das penas e gozos futuros, **Parte Quarta — Das esperanças e consolações**. Trata da natureza do arrependimento, de suas consequências nos estados corporal e espiritual, da expiação como processo ativo de reparação e da esperança sempre aberta ao Espírito faltoso.
+Subseção completa do Cap. II — Das penas e gozos futuros, **Parte Quarta — Das esperanças e consolações**. Trata da natureza do arrependimento, de suas consequências nos estados corporal e espiritual, da expiação, da reparação e da esperança sempre aberta ao Espírito faltoso.
+
+**Nesta página:** estudo de cada questão, com casos e parábolas, útil para preparar palestras. Para uma resposta curta, comece por [[wiki/questoes/arrependimento-expiacao-e-reparacao|Qual a diferença entre arrependimento, expiação e reparação?]]
 
 ---
 

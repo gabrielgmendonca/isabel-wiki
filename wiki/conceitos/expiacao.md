@@ -2,14 +2,16 @@
 tipo: conceito
 fontes: [LE, C&I, ESE]
 tags: [expiacao, justica-divina, sofrimento, reencarnacao, progresso-espiritual, obra/le, obra/ci, obra/ese, lei/justica-amor-caridade, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-16
+atualizado_em: 2026-12-31
 status: ativo
 buscas: [sofrimento é castigo de deus, por que sofro tanto, expiação dos erros espírita, sofrimento tem fim no espiritismo, dor como consequência do mal, expiação e reencarnação]
 ---
 
 # Expiação
 
-Sofrimento decorrente das faltas cometidas, pelo qual o Espírito repara o mal praticado e progride moralmente. A expiação não é castigo arbitrário, mas consequência natural da imperfeição — cessa quando a causa que a produziu deixa de existir.
+Sofrimento físico e moral que resulta das faltas cometidas e leva o Espírito a compreender o mal que fez e a corrigir-se. Não é castigo arbitrário, mas consequência natural da imperfeição, e cessa quando a causa que a produziu deixa de existir. Sofrer, por si só, não repara o dano: isso cabe à [[wiki/conceitos/expiacao-e-reparacao|reparação]].
+
+**Nesta página:** por que se sofre pelas faltas, onde e por quanto tempo. Para comparar com o [[wiki/conceitos/arrependimento|arrependimento]] e a [[wiki/conceitos/expiacao-e-reparacao|reparação]], veja [[wiki/questoes/arrependimento-expiacao-e-reparacao|Qual a diferença entre arrependimento, expiação e reparação?]]
 
 ## Ensino de Kardec
 

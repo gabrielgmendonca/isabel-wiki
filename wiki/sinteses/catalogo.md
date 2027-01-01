@@ -637,7 +637,7 @@ buscas: [lista de todos os livros espíritas, catálogo de obras espíritas wiki
 - [[wiki/conceitos/purgatorio]] — purgatório = vida terrestre, reencarnação como purificação (C&I, 1ª parte, cap. V).
 - [[wiki/conceitos/penas-eternas]] — refutação da eternidade das penas pelos atributos de Deus e pela lei do progresso (C&I, 1ª parte, cap. VI).
 - [[wiki/conceitos/codigo-penal-da-vida-futura]] — 33 princípios das penas e recompensas futuras segundo o Espiritismo (C&I, 1ª parte, cap. VII).
-- [[wiki/conceitos/expiacao-e-reparacao]] — tríade arrependimento-expiação-reparação (C&I, 1ª parte, cap. VII).
+- [[wiki/conceitos/expiacao-e-reparacao]] — fazer o bem a quem se fez mal: como e quando se repara (C&I, 1ª parte, cap. VII; LE, q. 1000).
 - [[wiki/conceitos/anjos]] — anjos como Espíritos que atingiram a perfeição, não seres criados à parte (C&I, 1ª parte, cap. VIII).
 - [[wiki/conceitos/demonios]] — demônios como Espíritos imperfeitos que podem progredir, não seres eternamente maus (C&I, 1ª parte, caps. IX–X).
 - [[wiki/conceitos/proibicao-de-evocar-os-mortos]] — refutação da lei mosaica como argumento contra as evocações (C&I, 1ª parte, cap. XI).
@@ -691,7 +691,7 @@ Estudos sistemáticos de temas ou blocos doutrinários (subseções do LE, capí
 - [[wiki/aprofundamentos/anjos-guardiaes-e-espiritos-protetores]] — Anjos guardiães e Espíritos protetores: 6 eixos do bloco LE 2ª parte, cap. IX (q. 489–521) — quem é o protetor, missão voluntária→obrigatória, afastamento e retorno (é "o homem quem tapa os ouvidos"), ação oculta e delegação, as quatro categorias (protetor/familiar/simpático/mau gênio), coletividades (famílias, povos, artes); com ESE cap. XXVIII item 11 e Gênese cap. III item 14.
 - [[wiki/aprofundamentos/continuidade-do-principio-inteligente-ate-o-homem]] — As duas teorias de Kardec sobre a origem do Espírito (LE, q. 613); o ensino dos Espíritos (LE, q. 540, 606–609; Gênese, cap. VI, item 19) e de Denis, Delanne, Cairbar, Emmanuel, André Luiz, Joanna e Philomeno reforça a elaboração nos seres inferiores, com a ressalva do mistério.
 - [[wiki/aprofundamentos/elementos-gerais-do-universo]] — Elementos gerais do Universo: a trindade universal Deus–espírito–matéria em 7 eixos (LE, 1ª parte, caps. II–III, q. 17–49; Gênese, caps. VI, XI e XIV), com o fluido universal como intermediário, a tensão aparente universo eterno × criado, e, no aprofundamento, Léon Denis, André Luiz (*Evolução em Dois Mundos*, *Mecanismos da Mediunidade*: plasma divino, matéria mental, cocriação) e Emmanuel (*O Consolador*, *A Caminho da Luz*: éter, "Santíssima Trindade", Jesus como agente da criação da Terra).
-- [[wiki/aprofundamentos/expiacao-e-arrependimento]] — Expiação e arrependimento: arrependimento, reparação ativa, futuro sempre aberto (LE, q. 990–1002).
+- [[wiki/aprofundamentos/expiacao-e-arrependimento]] — estudo questão a questão, com casos e parábolas para palestra (LE, q. 990–1002).
 - [[wiki/aprofundamentos/fora-da-caridade-nao-ha-salvacao]] — "Fora da caridade não há salvação": a divisa de Kardec percorrida pelos itens 1–10 do ESE cap. XV, ancorada na Lei de Justiça, Amor e Caridade (LE, q. 873–892) e prolongada em *Viagem Espírita em 1862*.
 - [[wiki/aprofundamentos/reencarnacao]] — Pluralidade das existências: 7 eixos doutrinários de LE Parte 2, caps. IV–V (q. 166–222).
 - [[wiki/aprofundamentos/sexualidade-em-andre-luiz]] — Sexualidade em André Luiz: centro genésico, matrimônio, divórcio, aborto à luz de *Evolução em Dois Mundos* (1959).

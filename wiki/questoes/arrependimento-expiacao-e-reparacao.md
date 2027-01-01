@@ -12,6 +12,8 @@ buscas: [o que é expiar um erro, pagar pelos erros da vida espiritismo, não ba
 
 Em *O Céu e o Inferno*, Kardec ensina que arrependimento, expiação e reparação são as **três condições necessárias** para apagar os traços de uma falta e suas consequências (C&I, 1ª parte, cap. VII, item 16). Arrepender-se é reconhecer o erro, expiar é sofrer as consequências dele e reparar é fazer o bem a quem se fez mal. Nenhuma das três substitui as outras.
 
+**Nesta página:** a comparação entre as três. Para saber mais de cada uma, veja [[wiki/conceitos/arrependimento|arrependimento]], [[wiki/conceitos/expiacao|expiação]] e [[wiki/conceitos/expiacao-e-reparacao|reparação]]; para estudar o tema a fundo ou preparar uma palestra, veja o [[wiki/aprofundamentos/expiacao-e-arrependimento|estudo das questões 990 a 1002]] de *O Livro dos Espíritos*.
+
 ## Pergunta
 
 Segundo *O Céu e o Inferno*, qual a diferença entre arrependimento, expiação e reparação?

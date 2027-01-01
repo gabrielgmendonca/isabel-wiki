@@ -2,7 +2,7 @@
 tipo: conceito
 fontes: [LE, C&I]
 tags: [arrependimento, expiacao, moral, justica-divina, progresso-espiritual, obra/le, obra/ci, autor/kardec, grau/intermediario, tema/sofrimento]
-atualizado_em: 2026-04-16
+atualizado_em: 2026-12-31
 status: ativo
 buscas: [remorso depois de errar, pedir perdão a deus espírita, arrependimento depois da morte, arrependimento basta para ser perdoado, o que acontece com quem se arrepende, reparar o erro não basta arrependimento, remorso no mundo espiritual, arrependimento suaviza sofrimento]
 ---
@@ -10,6 +10,8 @@ buscas: [remorso depois de errar, pedir perdão a deus espírita, arrependimento
 # Arrependimento
 
 Primeiro movimento da alma em direção ao bem após a falta cometida. O arrependimento suaviza as dores da expiação e abre os caminhos da reabilitação, mas sozinho não basta — é necessário, porém não suficiente, sem a expiação e a reparação que o completam.
+
+**Nesta página:** quando e onde o arrependimento acontece, e o que ele muda, mesmo quando é tardio. Para comparar com a [[wiki/conceitos/expiacao|expiação]] e a [[wiki/conceitos/expiacao-e-reparacao|reparação]], veja [[wiki/questoes/arrependimento-expiacao-e-reparacao|Qual a diferença entre arrependimento, expiação e reparação?]]
 
 ## Ensino de Kardec
 
