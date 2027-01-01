@@ -4,6 +4,12 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2027-01-01] revisão | Aborto, reescrito
+
+[[wiki/aprofundamentos/aborto]] foi reescrita e continua em rascunho. Correções: Joanna de Ângelis trata do tema (*Constelação Familiar*, cap. 23), ao contrário do que diziam a página e [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]]; a causa mais comum da perda antes do nascimento é "as imperfeições da matéria" (LE, q. 346, a); a *Revista Espírita* de mar/1858 repete a exceção do perigo de vida da mãe. Entraram dois avisos de divergência com Kardec (Apuleio, em *Missionários da Luz*; aborto terapêutico, em Manoel Philomeno de Miranda) e uma parte para quem já passou por um aborto.
+
+- **Citações no site:** "(q. N)" sem sigla abre *O Livro dos Espíritos* quando é dele que o texto fala; citação da *Revista* com título abre o artigo, e não o primeiro do mês; o painel mostra o intervalo inteiro, sem parar em dez questões.
+
 ## [2027-01-01] refactor | *O Céu e o Inferno* na tradução da FEB
 
 Decisão do Gabriel: o texto de [[wiki/obras/ceu-e-inferno]] passou da tradução de Maria Leonor Loureiro (IPEAK) para a de Manuel Quintão (FEB), como os outros quatro livros seguem a FEB.

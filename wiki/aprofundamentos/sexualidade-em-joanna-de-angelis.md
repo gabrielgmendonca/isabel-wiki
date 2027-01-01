@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [Joanna de Ângelis/Divaldo Franco, LE, ESE, LM]
 tags: [sexualidade, sexo, casamento, separacao, homossexualidade, amor-eros, anima-animus, self-assexuado, sublimacao, sexolatria, neurobiologia, joanna-de-angelis, divaldo-franco, lei/reproducao, obra/le, obra/ese, obra/lm, autor/joanna-de-angelis, autor/divaldo-franco, autor/kardec, grau/avancado, lei/igualdade, lei/justica-amor-caridade, tema/sociedade, tema/moral, lei/destruicao, tema/encarnacao]
-atualizado_em: 2026-06-03
+atualizado_em: 2027-01-01
 status: rascunho
 buscas: [joanna de angelis sobre homossexualidade, amor e eros segundo joanna, edipo e electra espiritismo, sexolatria o que é joanna, joanna de angelis separacao de casal, diferença de sexo masculino feminino encarnação, sexualidade e self espiritual]
 ---
@@ -213,7 +213,7 @@ A doutrina é coerente com Kardec em substância (LE q. 200–202, q. 686–701,
 | Modelo do vínculo | "Amor × Eros"; Self assexuado integrando anima/animus | "Circuito magnético" entre parceiros | Centro genésico do psicossoma; "almas irmãs" |
 | Sexualidade e biologia | Neuroendócrino integrado (luliberina, oxitocina, vasopressina, endorfina) | Sem detalhamento fisiológico | Centros vitais e fisiologia sutil |
 | Homossexualidade | **Explícita despatologização (caução OMS)**; sem caráter cármico-punitivo | Cap. 21: dignidade pastoral; bissexualidade adquirida; teses reparativa **e** missionária | *Sexo e Destino* Parte 2 cap. 9: dignidade reencarnatória, igualdade ante a Justiça Divina |
-| Aborto | Não tratado em capítulo monográfico específico (ver aprofundamento próprio) | Cap. 17: sequela obsessiva (relacional) | Parte II cap. 14: sequela orgânica em vidas futuras |
+| Aborto | *Constelação Familiar*, cap. 23: condenado, "com exceção daquele que tem por objetivo salvar a existência da gestante" | Cap. 17: sequela obsessiva (relacional) | Parte II cap. 14: sequela orgânica em vidas futuras |
 | Divórcio | Tipologia clínica das separações; harmônica preservada | "Bênção necessária" contra dilapidação moral | "Mal menor" entre males maiores |
 | Tom geral | Terapêutico, integrativo, contemporâneo | Indulgência, anti-censura | Disciplina, anatomia das consequências |
 | Chave hermenêutica | Jung + Wilber + Maslow + Reich (criticamente) ancorados em LE | Kardec + tradição evangélica | Narrativa evolutiva + medicina sutil |
