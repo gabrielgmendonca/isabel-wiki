@@ -2,7 +2,7 @@
 """Posts do Instagram: confere o texto e monta as imagens de um lote.
 
 Um lote é uma pasta em `instagram/` com `posts.json`. A conferência vem antes e barra:
-aspa que não está na passagem citada, página fora de `wiki/instagram.md` (o link da bio), página em rascunho ou inexistente, texto que não
+aspa que não está na passagem citada, aspa dentro de explicação nossa (o leitor precisa saber quem fala), página fora de `wiki/instagram.md` (o link da bio), página em rascunho ou inexistente, texto que não
 cabe no quadro, legenda acima do limite e sem o aviso de IA, e página já usada em outro lote.
 
     uv run python scripts/gerar_posts.py instagram/2027-01-piloto-1 --checar
@@ -35,7 +35,7 @@ from prepare_reader import fm_value, split_frontmatter  # noqa: E402
 # o Chrome comum antes do CHROME_PATH: o "for Testing" do puppeteer trava ao fotografar no macOS
 _CHROME_MAC = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 CHROME = _CHROME_MAC if Path(_CHROME_MAC).exists() else os.environ.get("CHROME_PATH", "google-chrome")
-AVISO = "Texto preparado com ajuda de IA"
+AVISO = "Post feito com ajuda de IA e revisão humana"
 MAX = {"capa": 60, "chamada": 70, "citacao": 260, "texto": 260, "titulo": 45, "credito": 110, "convite": 60}
 MAX_LEGENDA = 2200  # limite do Instagram
 LARGURA, ALTURA = 1080, 1350
@@ -53,10 +53,18 @@ def rico(s: str) -> str:
     return LIVRO_RE.sub(r"<i>\1</i>", html.escape(s, quote=False))
 
 
+def quebras(s: str) -> str:
+    """Título em HTML; `\\n` no JSON fixa a quebra de linha."""
+    return html.escape(s, quote=False).replace("\n", "<br>")
+
+
 def aspa_confere(trecho: str, fonte: str) -> bool:
-    """Cada pedaço entre `[...]` está na fonte, na ordem."""
-    alvo, pos = normal(fonte), 0
-    for parte in filter(None, (normal(p) for p in trecho.split("[...]"))):
+    """Cada pedaço entre `[...]` está na fonte, na ordem. Aspa dentro de aspa vira simples: não é diferença."""
+    def sem_tipo(s: str) -> str:
+        return normal(s).replace('"', "'")
+
+    alvo, pos = sem_tipo(fonte), 0
+    for parte in filter(None, (sem_tipo(p) for p in trecho.split("[...]"))):
         i = alvo.find(parte, pos)
         if i < 0:
             return False
@@ -92,8 +100,10 @@ def erros_do_post(post: dict, usadas: dict[str, str], raiz: Path = ROOT) -> list
             if len(quadro.get(campo, "")) > limite:
                 erros.append(f"{campo} com mais de {limite} caracteres: {quadro[campo][:40]}…")
     for q in post["quadros"]:
-        # no texto da wiki, só o que está entre aspas é literal
-        trechos = [q["citacao"]] if "citacao" in q else re.findall(r"“([^”]+)”", q["texto"])
+        # um quadro é citação ou explicação nossa, nunca os dois: misturadas, o leitor não sabe quem fala
+        trechos = [q["citacao"]] if "citacao" in q else []
+        if re.search(r"[“”\"]", q.get("texto", "")):
+            erros.append(f"explicação com aspa (usar um quadro de citação): {q['titulo']}")
         if not q.get("credito"):
             erros.append(f"quadro sem fonte: {q['titulo']}")
         if trechos and not q.get("fonte"):
@@ -132,6 +142,8 @@ h2{font-size:58px;line-height:1.15;font-weight:600;color:#28583a;text-wrap:balan
 p{font-size:66px;line-height:1.3;text-wrap:pretty}
 .longo p{font-size:58px}
 .chamada{font-size:50px;color:#2f362e}
+blockquote{border-left:10px solid #c9899b;padding-left:44px}
+.nosso p{font-family:'Source Sans 3',sans-serif;font-size:54px;line-height:1.38}
 .credito{font-size:40px;line-height:1.35;text-wrap:balance;color:#7d2f48}
 .fim{background:#28583a;color:#fcfcf9;border-color:#28583a}
 .fim main{align-items:center;text-align:center;gap:44px}
@@ -150,14 +162,19 @@ def quadros_html(post: dict) -> list[tuple[str, str]]:
     logo = re.sub(r"<rect [^>]*/>", "", (ROOT / "logo-isabel.svg").read_text(encoding="utf-8"), count=1)
     marca = (ROOT / "static/marca-isabel.svg").read_text(encoding="utf-8")
     total = len(post["quadros"]) + 2
-    corpos = [("capa", f'<div class="logo">{logo}</div><main><h1>{e(post["capa"])}</h1><p class="chamada">{rico(post["chamada"])}</p></main>',
-               f"{post['capa']} {post['chamada']}.")]
+    corpos = [("capa", f'<div class="logo">{logo}</div><main><h1>{quebras(post["capa"])}</h1><p class="chamada">{rico(post["chamada"])}</p></main>',
+               f"{normal(post['capa'])} {post['chamada']}.")]
     for q in post["quadros"]:
-        texto = f"“{q['citacao']}”" if "citacao" in q else q["texto"]
-        corpos.append(("longo" if len(texto) > 125 else "", f'<main><h2>{e(q["titulo"])}</h2><p>{rico(texto)}</p><div class="credito">{rico(q["credito"])}</div></main>',
-                       f"{q['titulo']}: {texto} Fonte: {q['credito']}."))
-    corpos.append(("fim", f'<main><div class="marca">{marca}</div><h1>{e(post["convite"])}</h1><p>Continue a leitura no link da bio</p><div class="site">isabel.wiki.br</div></main>',
-                   f"{post['convite']} Continue a leitura em isabel.wiki.br, no link da bio. {AVISO}."))
+        if "citacao" in q:
+            texto, credito = f"“{q['citacao']}”", q["credito"]
+            classe, miolo = "longo" if len(texto) > 125 else "", f"<blockquote><p>{rico(texto)}</p></blockquote>"
+        else:
+            texto, credito = q["texto"], f"Explicação nossa, com base em: {q['credito']}"
+            classe, miolo = "nosso", f"<p>{rico(texto)}</p>"
+        corpos.append((classe, f'<main><h2>{e(q["titulo"])}</h2>{miolo}<div class="credito">{rico(credito)}</div></main>',
+                       f"{q['titulo']} {texto} {credito}."))
+    corpos.append(("fim", f'<main><div class="marca">{marca}</div><h1>{quebras(post["convite"])}</h1><p>Continue a leitura no link da bio</p><div class="site">isabel.wiki.br</div></main>',
+                   f"{normal(post['convite'])} Continue a leitura em isabel.wiki.br, no link da bio. {AVISO}."))
     saida = []
     for i, (classe, corpo, alt) in enumerate(corpos, 1):
         esquerda = AVISO if classe == "fim" else "isabel.wiki.br"

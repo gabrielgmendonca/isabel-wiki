@@ -12,7 +12,7 @@ index: false
 
 Veio do perfil [@isabel.wiki.br](https://www.instagram.com/isabel.wiki.br/)? Aqui estão as páginas de cada publicação, da mais recente para a mais antiga.
 
-- **Ano novo: dá para recomeçar?** [[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1|Ano Novo: recomeçar]]
+- **Ano novo, vida nova?** [[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1|Ano Novo: recomeçar]]
 - **Por que Jesus pediu para não julgar?** [[wiki/conceitos/nao-julgar|Não julgar]]
 - **Os animais têm alma?** [[wiki/conceitos/alma-dos-animais|Alma dos animais]]
 - **O que é Deus?** [[wiki/conceitos/deus|Deus]]

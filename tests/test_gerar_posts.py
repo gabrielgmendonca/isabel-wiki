@@ -31,6 +31,7 @@ class GerarPostsTests(unittest.TestCase):
 
     def test_aspa_com_corte(self):
         self.assertTrue(aspa_confere("um [...] três", "“um, dois, três”"))
+        self.assertTrue(aspa_confere("diz: ‘vem.’", "diz: “vem.”"))
         self.assertFalse(aspa_confere("três [...] um", "um, dois, três"))
         self.assertFalse(aspa_confere("quatro", "um, dois, três"))
 
@@ -61,8 +62,9 @@ class GerarPostsTests(unittest.TestCase):
         self.assertIn("mais de 60", self._erros(capa="a" * 61))
         self.assertIn("não confere", self._erros(quadros=[q | {"citacao": "Deus é amor infinito"}]))
         aspa = {"titulo": "t", "texto": "Kardec diz “qualquer coisa”.", "credito": "LE"}
-        self.assertIn("sem passagem", self._erros(quadros=[aspa]))
-        self.assertIn("não confere", self._erros(quadros=[aspa | {"fonte": ["LE", "q. 1"]}]))
+        self.assertIn("explicação com aspa", self._erros(quadros=[aspa]))
+        self.assertEqual("", self._erros(quadros=[aspa | {"texto": "Deus é a causa de tudo."}]))
+        self.assertIn("sem passagem", self._erros(quadros=[{k: v for k, v in q.items() if k != "fonte"}]))
 
 
 if __name__ == "__main__":

@@ -5,12 +5,12 @@
       "id": "1-recomecar",
       "tipo": "autor ou obra",
       "pagina": "wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1",
-      "capa": "Ano novo: dá para recomeçar?",
-      "chamada": "Uma página de Emmanuel e três ensinos de Kardec",
+      "capa": "Ano novo,\nvida nova?",
+      "chamada": "O que Emmanuel e Kardec dizem sobre recomeçar",
       "quadros": [
         {
-          "titulo": "Um novo ciclo",
-          "citacao": "Janeiro a Janeiro, renova-se o ano, oferecendo novo ciclo ao trabalho.",
+          "titulo": "O que o ano novo nos oferece?",
+          "citacao": "Janeiro a Janeiro, renova-se o ano, oferecendo novo ciclo ao trabalho. É como se tudo estivesse a dizer: ‘Se quiseres, podes recomeçar.’",
           "fonte": [
             "raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna.md",
             "1"
@@ -18,35 +18,44 @@
           "credito": "Emmanuel / Chico Xavier, Palavras de Vida Eterna, cap. 1"
         },
         {
-          "titulo": "O que deixar para trás",
-          "texto": "As mágoas e as aflições que não levam a nada. Já o mal que fizemos pede reparação, que “consiste em fazer bem àquele a quem se fez mal”.",
+          "titulo": "Que peso podemos deixar para trás?",
+          "citacao": "[...] desfaze-te do imprestável. Desvencilha-te do inútil. [...] Deita fora as aflições improfícuas.",
           "fonte": [
-            "C&I",
-            "1ª parte, cap. VII, item 17"
+            "raw/mediuns/chico-xavier/emmanuel/palavras-de-vida-eterna.md",
+            "1"
           ],
-          "credito": "Palavras de Vida Eterna, cap. 1; O Céu e o Inferno, 1ª parte, cap. VII, item 17"
+          "credito": "Emmanuel / Chico Xavier, Palavras de Vida Eterna, cap. 1"
         },
         {
-          "titulo": "Podemos vencer as más inclinações?",
-          "citacao": "Sim, e por vezes fazendo esforços bem pequenos. O que lhe falta é a vontade.",
-          "fonte": [
-            "LE",
-            "q. 909"
-          ],
-          "credito": "O Livro dos Espíritos, questão 909"
-        },
-        {
-          "titulo": "E se eu já errei muito?",
-          "citacao": "[...] o futuro não está fechado a nenhuma criatura. Deus não repudia nenhum de seus filhos [...]",
+          "titulo": "E se já erramos muito?",
+          "citacao": "[...] o futuro não está fechado a nenhuma criatura. Deus não repudia nenhum de seus filhos [...]",
           "fonte": [
             "C&I",
             "1ª parte, cap. VII, item 4"
           ],
-          "credito": "O Céu e o Inferno, 1ª parte, cap. VII, item 4"
+          "credito": "Allan Kardec, O Céu e o Inferno, 1ª parte, cap. VII, item 4"
+        },
+        {
+          "titulo": "Como reparamos o mal que fizemos?",
+          "citacao": "A reparação consiste em fazer bem àquele a quem se fez mal.",
+          "fonte": [
+            "C&I",
+            "1ª parte, cap. VII, item 17"
+          ],
+          "credito": "Allan Kardec, O Céu e o Inferno, 1ª parte, cap. VII, item 17"
+        },
+        {
+          "titulo": "Podemos vencer nossas más inclinações?",
+          "citacao": "Sim, e por vezes fazendo esforços bem pequenos. [...]",
+          "fonte": [
+            "LE",
+            "q. 909"
+          ],
+          "credito": "Resposta dos Espíritos a Kardec, O Livro dos Espíritos, questão 909"
         }
       ],
-      "convite": "Que esforço pequeno começa hoje?",
-      "legenda": "O ano novo não muda a nossa vida sozinho. Ele nos oferece, como escreveu Emmanuel, um “novo ciclo ao trabalho”.\n\nLargar o peso, reparar o que for possível e começar por um esforço pequeno: é um bom plano para janeiro.\n\nQual é o seu primeiro passo?\n\n📖 Palavras de Vida Eterna, cap. 1 (Emmanuel / Chico Xavier); O Livro dos Espíritos, questão 909; O Céu e o Inferno, 1ª parte, cap. VII\n🔗 A página completa, com um exame para a virada do ano, está no link da bio.\n\nTexto preparado com ajuda de IA. Confira sempre no livro.\n\n#espiritismo #doutrinaespirita #anonovo #chicoxavier #allankardec"
+      "convite": "Qual será o seu\nprimeiro passo\nem 2027?",
+      "legenda": "O ano novo não muda a nossa vida sozinho. Ele nos oferece “novo ciclo ao trabalho”, como escreveu o Espírito Emmanuel, pelo médium Chico Xavier.\n\nUm bom plano para janeiro: parar de alimentar mágoas e preocupações inúteis, reparar com respeito o que for possível e começar por um esforço pequeno.\n\nQual será o seu primeiro passo em 2027? Se quiser, conte nos comentários.\n\n📖 Palavras de Vida Eterna, cap. 1 (Emmanuel / Chico Xavier); O Livro dos Espíritos, questão 909; O Céu e o Inferno, 1ª parte, cap. VII, itens 4 e 17\n🔗 A página completa, com perguntas para a virada do ano, está no link da bio.\n\nPost feito com ajuda de IA e revisão humana. As citações são literais; nas obras de Kardec, as palavras podem variar conforme a tradução.\n\n#espiritismo #doutrinaespirita #anonovo #chicoxavier #allankardec"
     }
   ]
 }
