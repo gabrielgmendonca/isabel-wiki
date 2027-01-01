@@ -22,11 +22,10 @@ Garantias (é o ponto da Fase 2 — não perder informação nem alterar o Karde
    bloco sob ela for byte-a-byte igual ao que `cite.py:literal_text` extrai do
    raw (a mesma verdade-fonte que o `/critica` usa). Loci onde o `cite.py` não
    resolve limpo (C&I 2ª parte nominal, ESE cap. XXVIII coletânea de preces)
-   simplesmente não recebem âncora — a citação cai no link externo (Kardecpedia),
-   cobertura idêntica à de hoje, zero regressão.
+   simplesmente não recebem âncora — a citação abre a página do capítulo.
 
 Saída adicional: `data/pentateuco-anchors.json` — mapa (sigla → questão/item →
-caminho#âncora) consumido por `link_citations.py` para preferir o link interno.
+caminho#âncora; sigla → capítulo → caminho) consumido por `link_citations.py` para preferir o link interno.
 
 Idempotente: re-rodar reconstrói o derivado a partir do raw.
 
@@ -174,6 +173,11 @@ def _manifest_key(sigla: str, chap: Chapter, n: int) -> str:
     return f"{chap.roman}:{n}"
 
 
+def _chapter_key(chap: Chapter) -> str:
+    """Chave de capítulo no manifest: "PARTE:ROMAN" ou "ROMAN"."""
+    return f"{chap.part}:{chap.roman}" if chap.has_part else chap.roman
+
+
 def _cite_ref(sigla: str, chap: Chapter, n: int) -> str:
     """Referência no formato que o cite.py entende, para o round-trip."""
     if sigla == "LE":
@@ -246,7 +250,7 @@ def _register_anchors(
         my_block = "\n".join(all_lines[i:end]).strip()
         truth = literal_text(sigla, _cite_ref(sigla, chap, n))
         if truth is None or truth.strip() != my_block:
-            continue  # locus irregular → sem âncora interna (fallback externo)
+            continue  # locus irregular → sem âncora interna (a citação abre o capítulo)
         registered[_manifest_key(sigla, chap, n)] = f"{rel}#{_anchor(unidade, n)}"
     return registered
 
@@ -369,12 +373,14 @@ def publish(check_only: bool) -> int:
 
         unit_key = "questions" if unidade == "q" else "items"
         book_anchors: dict[str, str] = {}
+        book_chapters: dict[str, str] = {}
 
         for chap in chapters:
             content, registered = build_chapter_page(
                 sigla, obra_nome, unidade, obra_slug, chap, all_lines
             )
             book_anchors.update(registered)
+            book_chapters[_chapter_key(chap)] = f"{obra_slug}/{chap.filename()[:-3]}"
             out = WIKI_PENTATEUCO / obra_slug / chap.filename()
             if check_only:
                 if not out.exists() or out.read_text(encoding="utf-8") != content:
@@ -384,7 +390,7 @@ def publish(check_only: bool) -> int:
                 out.write_text(content, encoding="utf-8")
                 written += 1
 
-        manifest[sigla] = {unit_key: book_anchors}
+        manifest[sigla] = {unit_key: book_anchors, "chapters": book_chapters}
         total_anchors += len(book_anchors)
 
         if not check_only:

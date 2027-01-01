@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import publish_pentateuco as pp  # noqa: E402
 from cite import literal_text  # noqa: E402
-from link_citations import kardec_internal_path, link_kardec  # noqa: E402
+from link_citations import kardec_internal_path, KARDEC_RE, link_kardec  # noqa: E402
 
 ANCHORS = json.loads((ROOT / "data" / "pentateuco-anchors.json").read_text(encoding="utf-8"))
 WIKI = ROOT / "wiki" / "pentateuco"
@@ -171,6 +171,40 @@ class InternalLinkTests(unittest.TestCase):
 
     def test_internal_none_for_conclusion(self):
         self.assertIsNone(kardec_internal_path(ANCHORS, "LE", ", Conclusão, IX"))
+
+    def test_capitulo_sem_item_abre_o_capitulo(self):
+        self.assertEqual(kardec_internal_path(ANCHORS, "ESE", ", cap. IV"),
+                         "evangelho-segundo-o-espiritismo/cap-iv")
+        self.assertEqual(kardec_internal_path(ANCHORS, "C&I", ", 1ª parte, cap. VII"),
+                         "ceu-e-inferno/parte-1-cap-vii")
+        self.assertEqual(kardec_internal_path(ANCHORS, "Gênese", " caps. I–II"), "genese/cap-i")
+
+    def test_itens_no_plural_abre_o_primeiro(self):
+        self.assertEqual(kardec_internal_path(ANCHORS, "ESE", ", cap. V, itens 4 e 6"),
+                         "evangelho-segundo-o-espiritismo/cap-v#item-4")
+
+    def test_item_sem_ancora_abre_o_capitulo(self):
+        self.assertEqual(kardec_internal_path(ANCHORS, "C&I", ", 2ª parte, cap. I, item 4"),
+                         "ceu-e-inferno/parte-2-cap-i")
+
+    def test_citacao_composta_nao_mistura_obras(self):
+        casos = {
+            "(Gênese, cap. XVIII; ESE, cap. III, item 18)": "genese/cap-xviii",
+            "(ESE, cap. III; C&I, 1ª parte, cap. III)": "evangelho-segundo-o-espiritismo/cap-iii",
+            "(ESE, cap. XIII; cap. XVI, itens 8–10)": "evangelho-segundo-o-espiritismo/cap-xiii",
+            "(LE, Introdução, item VI; q. 132)": "livro-dos-espiritos/parte-2-cap-ii#q-132",
+        }
+        for texto, alvo in casos.items():
+            out = KARDEC_RE.sub(link_kardec({"_base": "", "books": {}}, ANCHORS), texto)
+            self.assertEqual(out, f"[[wiki/pentateuco/{alvo}|{texto}]]")
+
+    def test_todo_capitulo_do_manifest_tem_pagina(self):
+        total = 0
+        for sigla in ("LE", "LM", "ESE", "C&I", "Genese"):
+            for rel in ANCHORS[sigla]["chapters"].values():
+                total += 1
+                self.assertTrue((ROOT / "wiki" / "pentateuco" / f"{rel}.md").exists(), rel)
+        self.assertEqual(total, 130)
 
     def test_link_kardec_prefers_internal(self):
         repl = link_kardec({"books": {}}, ANCHORS)

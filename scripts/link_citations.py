@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Pré-processa páginas da wiki transformando citações inline em links.
 
-- Citações Kardec (LE, LM, ESE, C&I, Gênese) → link Markdown para Kardecpedia
-  no nível do capítulo (LE também resolve via questão).
+- Citações Kardec (LE, LM, ESE, C&I, Gênese) → página interna em
+  `wiki/pentateuco/`, na questão ou item quando há âncora, senão no capítulo.
+  Só o que não está publicado aqui (Introduções) abre a Kardecpédia.
 - Citações da *Revista Espírita* `(RE, mês/ano, …)` → link para o primeiro
   artigo do mês na Kardecpédia (ou para o índice do ano, se o mês não casar).
 - Kardec complementar `(OPE, …)`, `(OQE, …)`, `(Viagem Espírita em 1862, …)` →
@@ -54,11 +55,14 @@ KARDEC_RE = re.compile(
 )
 
 PART_NUM_RE = re.compile(r"(?P<n>[1-5])\s*[ªa°]?\s*parte", re.IGNORECASE)
-CAP_RE      = re.compile(r"cap\.\s*(?P<r>[ivxlcdm]+)\b", re.IGNORECASE)
+CAP_RE      = re.compile(r"caps?\.\s*(?P<r>[ivxlcdm]+)\b", re.IGNORECASE)
 Q_RE        = re.compile(r"q\.\s*(?P<n>\d+)")
-ITEM_RE     = re.compile(r"item\s+(?P<n>\d+)", re.IGNORECASE)
+ITEM_RE     = re.compile(r"ite(?:m|ns)\s+(?P<n>\d+)", re.IGNORECASE)
 INTRO_RE    = re.compile(r"introdu[çc][ãa]o", re.IGNORECASE)
 INTRO_IT_RE = re.compile(r"introdu[çc][ãa]o[^,]*,\s*item\s+(?P<r>[ivxlcdm]+)", re.IGNORECASE)
+
+# Trecho de citação composta que já é de outra obra: "(ESE, cap. X; LE, q. 999)".
+OUTRA_OBRA_RE = re.compile(r"\b(?:LE|LM|ESE|C&I|G[êe]nese|RE|OPE|OQE)\b|\*")
 
 SIGLA_NORM = {"Gênese": "Genese"}
 
@@ -205,6 +209,15 @@ def resolve_obra_slug(obra_title: str, obras_index: set[str]) -> str | None:
     return None
 
 
+def trechos_da_obra(rest: str) -> list[str]:
+    """Trechos de `rest`, separados por `;`, que pertencem à obra da sigla.
+
+    Sem isto, "(Gênese, cap. XVIII; ESE, cap. III, item 18)" abria o item 18 da
+    Gênese: capítulo de um trecho, item do outro."""
+    primeiro, *demais = rest.split(";")
+    return [primeiro] + [d for d in demais if not OUTRA_OBRA_RE.search(d)]
+
+
 def kardec_url(mapping: dict, sigla_raw: str, rest: str) -> str | None:
     sigla = SIGLA_NORM.get(sigla_raw, sigla_raw)
     book = mapping["books"].get(sigla)
@@ -264,10 +277,10 @@ def kardec_url(mapping: dict, sigla_raw: str, rest: str) -> str | None:
 
 
 def kardec_internal_path(anchors: dict, sigla_raw: str, rest: str) -> str | None:
-    """Caminho interno (`<obra>/<cap>#<âncora>`) para `(sigla, rest)` quando o
-    locus tem âncora publicada em wiki/pentateuco/ (manifest
-    data/pentateuco-anchors.json). `None` quando não há — o caller cai no link
-    externo (Kardecpedia). Espelha a precedência de `kardec_url`."""
+    """Caminho interno para `(sigla, rest)` em wiki/pentateuco/ (manifest
+    data/pentateuco-anchors.json): `<obra>/<cap>#<âncora>` quando a questão ou o
+    item tem âncora, senão `<obra>/<cap>`. `None` quando a wiki não publica o
+    trecho (Introduções) — o caller cai no link externo (Kardecpedia)."""
     sigla = SIGLA_NORM.get(sigla_raw, sigla_raw)
     book = anchors.get(sigla)
     if not book:
@@ -296,23 +309,35 @@ def kardec_internal_path(anchors: dict, sigla_raw: str, rest: str) -> str | None
         p = items.get(item_m.group("n"))  # LM contínuo
         if p:
             return p
+
+    # Capítulo: citação sem item, ou item sem âncora (C&I 2ª parte, preces do ESE).
+    cap_m = CAP_RE.search(rest)
+    if cap_m and not INTRO_RE.search(rest):
+        cap = cap_m.group("r").upper()
+        part_m = PART_NUM_RE.search(rest)
+        key = f"{part_m.group('n')}:{cap}" if part_m else cap
+        return book.get("chapters", {}).get(key)
     return None
 
 
 def link_kardec(mapping: dict, anchors: dict | None = None) -> callable:
-    """Prefere link interno (wikilink p/ wiki/pentateuco/) quando o locus tem
-    âncora publicada; senão, link externo p/ Kardecpedia; senão, deixa intacto."""
+    """Prefere link interno (wikilink p/ wiki/pentateuco/) quando a wiki publica
+    o trecho; senão, link externo p/ Kardecpedia; senão, deixa intacto."""
     prefix = (anchors or {}).get("_prefix", "wiki/pentateuco")
 
     def repl(m: re.Match) -> str:
         original = m.group(0)
-        if anchors:
-            ipath = kardec_internal_path(anchors, m.group("sigla"), m.group("rest"))
+        trechos = trechos_da_obra(m.group("rest"))
+        for trecho in trechos if anchors else []:
+            ipath = kardec_internal_path(anchors, m.group("sigla"), trecho)
             if ipath:
                 label = original.replace("|", r"\|")
                 return f"[[{prefix}/{ipath}|{label}]]"
-        url = kardec_url(mapping, m.group("sigla"), m.group("rest"))
-        return f"[{original}]({url})" if url else original
+        for trecho in trechos:
+            url = kardec_url(mapping, m.group("sigla"), trecho)
+            if url:
+                return f"[{original}]({url})"
+        return original
     return repl
 
 

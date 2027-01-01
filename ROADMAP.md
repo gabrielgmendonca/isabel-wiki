@@ -48,7 +48,7 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 - [~] **Tags `tema/*`** — os 12 valores foram auditados em 2026-12-25 e ficam: nenhum par coincide em mais de 45% das páginas, e `obsessao` é tag livre, dentro de `tema/mediunidade` só em parte. As 5 páginas acima do teto de 3 foram corrigidas, e 2 marcações sem apoio no texto, retiradas. Falta reler as demais marcações fracas. **Motivo:** contar palavras não decide (parábola fala de Jesus sem nomeá-lo); fazer ao tocar cada página.
 
 - [ ] **E-mail `contato@isabel.wiki.br`** — ativar o recebimento: o endereço aparece no rodapé e na página Sobre, mas em 2026-12-26 o domínio não aceitava mensagens. **Motivo:** depende da configuração do domínio, que só o Gabriel acessa.
-- [ ] **Citações de Kardec que abrem a Kardecpédia em vez da wiki** — em 2026-12-31 eram 837 no site. `scripts/link_citations.py` só usa o link interno quando acha uma âncora de questão ou de item; ficam de fora as citações de capítulo sem item (667) e as que usam "itens" no plural (131, ex.: "itens 4 e 6"). Verificar também as demais (39) e os links externos escritos à mão que tenham equivalente interno. **Motivo:** achado pelo Gabriel ao revisar a página de Ano Novo; na página, foi contornado citando cada item em separado.
+- [ ] **Introduções de Kardec ainda abrem a Kardecpédia** — 32 citações em 2027-01-01 (LE, LM, ESE e Gênese), porque `publish_pentateuco.py` só publica capítulos; Prolegômenos e Conclusão do LE, também fora, ficam sem link. **Motivo:** exige publicar páginas novas com o texto dessas partes, não só ajustar o link.
 - [ ] **Novo desenho: ver leitores usando** — pedir a duas ou três pessoas idosas que achem uma resposta e aumentem a letra, sem ajuda. **Motivo:** foi conferido só em navegador de computador e em simulação de celular.
 
 ---
@@ -382,6 +382,7 @@ Revisar a cada trimestre.
 - Kardecpedia: deep-link por questão/item (2026-06-05).
 - Pentateuco publicado em `wiki/pentateuco/` com âncora por questão/item e link interno preferencial; round-trip byte a byte contra o `cite.py` (2026-06-05).
 - 2026-12-25: índices do NT com tema por capítulo e as passagens que Kardec comenta (`build_nt_index.py`); auto-link de OPE, OQE e Viagem Espírita; voltas das epístolas em 7 conceitos.
+- 2027-01-01: citação de capítulo sem item, de "itens" no plural ou de item sem âncora abre a página da wiki, não a Kardecpédia (817 links); citação composta não mistura mais o capítulo de uma obra com o item de outra.
 
 **§5 — Qualidade e automação**
 - Lint em CI; métricas (`stats_wiki.py`); lint evolutivo; testes do `link_citations.py`; backup e portabilidade (`docs/migracao.md`).
