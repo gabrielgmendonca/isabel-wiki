@@ -1,16 +1,16 @@
 ---
-title: "Páginas citadas no Instagram"
+title: "Páginas citadas nas redes"
 tipo: sintese
 fontes: [meta]
 tags: [meta]
-atualizado_em: 2026-12-31
+atualizado_em: 2027-01-01
 status: ativo
 index: false
 ---
 
-# Páginas citadas no Instagram
+# Páginas citadas nas redes
 
-Veio do perfil [@isabel.wiki.br](https://www.instagram.com/isabel.wiki.br/)? Continue aqui a leitura.
+Veio do [Instagram](https://www.instagram.com/isabel.wiki.br/) ou do Facebook? Continue aqui a leitura.
 
 ## Ano novo, vida nova?
 
