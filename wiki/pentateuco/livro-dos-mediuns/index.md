@@ -12,6 +12,10 @@ status: ativo
 
 Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/livro-dos-mediuns|apresentação]]. Nas referências desta wiki, a sigla é **LM**. Tradução de Guillon Ribeiro (FEB).
 
+## Abertura
+
+- [[wiki/pentateuco/livro-dos-mediuns/introducao|Introdução]]
+
 ## Capítulos
 
 ### 1ª parte

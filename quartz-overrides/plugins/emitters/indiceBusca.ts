@@ -20,7 +20,7 @@ function texto(no: RootContent | ElementContent): string {
 }
 const enxuto = (s: string) => s.replace(/\s+/g, " ").trim()
 
-const NUMERADA = /^(q\.|item) \d/
+const NUMERADA = /^(q\. \d|item (\d|[IVX]+$))/
 
 /** Título sem texto próprio passa ao que vem abaixo: "Pena de morte." + "q. 760" → "Pena de morte · questão 760" */
 export function secoesDe(tree: Root): { secoes: Secao[]; textos: string[] } {

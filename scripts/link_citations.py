@@ -2,8 +2,9 @@
 """Pré-processa páginas da wiki transformando citações inline em links.
 
 - Citações Kardec (LE, LM, ESE, C&I, Gênese) → página interna em
-  `wiki/pentateuco/`, na questão ou item quando há âncora, senão no capítulo.
-  Só o que não está publicado aqui (Introduções) abre a Kardecpédia.
+  `wiki/pentateuco/`, na questão ou item quando há âncora, senão no capítulo;
+  Introdução, Prolegômenos e Conclusão também têm página. Só o que não está
+  publicado aqui abre a Kardecpédia.
 - Citações da *Revista Espírita* `(RE, mês/ano, …)` → link para o primeiro
   artigo do mês na Kardecpédia (ou para o índice do ano, se o mês não casar).
 - Kardec complementar `(OPE, …)`, `(OQE, …)`, `(Viagem Espírita em 1862, …)` →
@@ -60,6 +61,17 @@ Q_RE        = re.compile(r"q\.\s*(?P<n>\d+)")
 ITEM_RE     = re.compile(r"ite(?:m|ns)\s+(?P<n>\d+)", re.IGNORECASE)
 INTRO_RE    = re.compile(r"introdu[çc][ãa]o", re.IGNORECASE)
 INTRO_IT_RE = re.compile(r"introdu[çc][ãa]o[^,]*,\s*item\s+(?P<r>[ivxlcdm]+)", re.IGNORECASE)
+
+# Partes fora dos capítulos → nome da página em wiki/pentateuco/<obra>/.
+SECAO_RES = [
+    (re.compile(r"introdu[çc][ãa]o", re.IGNORECASE), "introducao"),
+    (re.compile(r"proleg[ôo]menos", re.IGNORECASE), "prolegomenos"),
+    (re.compile(r"conclus[ãa]o", re.IGNORECASE), "conclusao"),
+    (re.compile(r"pref[áa]cio", re.IGNORECASE), "prefacio"),
+    (re.compile(r"nota sobre esta nova edi[çc][ãa]o", re.IGNORECASE), "nota-sobre-esta-nova-edicao"),
+]
+# "Introdução, item IV" · "Conclusão, IX"
+SECAO_ITEM_RE = re.compile(r"^\s*,?\s*(?:ite(?:m|ns)\s+)?(?P<r>[IVX]+)\b")
 
 # Trecho de citação composta que já é de outra obra: "(ESE, cap. X; LE, q. 999)".
 OUTRA_OBRA_RE = re.compile(r"\b(?:LE|LM|ESE|C&I|G[êe]nese|RE|OPE|OQE)\b|\*")
@@ -279,12 +291,21 @@ def kardec_url(mapping: dict, sigla_raw: str, rest: str) -> str | None:
 def kardec_internal_path(anchors: dict, sigla_raw: str, rest: str) -> str | None:
     """Caminho interno para `(sigla, rest)` em wiki/pentateuco/ (manifest
     data/pentateuco-anchors.json): `<obra>/<cap>#<âncora>` quando a questão ou o
-    item tem âncora, senão `<obra>/<cap>`. `None` quando a wiki não publica o
-    trecho (Introduções) — o caller cai no link externo (Kardecpedia)."""
+    item tem âncora, senão `<obra>/<cap>`; partes fora dos capítulos, `<obra>/<seção>`.
+    `None` quando a wiki não publica o trecho — o caller cai no link externo (Kardecpédia)."""
     sigla = SIGLA_NORM.get(sigla_raw, sigla_raw)
     book = anchors.get(sigla)
     if not book:
         return None
+
+    for secao_re, nome in SECAO_RES:
+        m = secao_re.match(rest.lstrip(" ,"))
+        if m:
+            secao = book.get("sections", {}).get(nome)
+            if not secao:
+                return None
+            item = SECAO_ITEM_RE.match(rest.lstrip(" ,")[m.end():])
+            return secao["items"].get(item.group("r") if item else "", secao["path"])
 
     # Questão (LE) — numeração global.
     q_m = Q_RE.search(rest)
@@ -312,7 +333,7 @@ def kardec_internal_path(anchors: dict, sigla_raw: str, rest: str) -> str | None
 
     # Capítulo: citação sem item, ou item sem âncora (C&I 2ª parte, preces do ESE).
     cap_m = CAP_RE.search(rest)
-    if cap_m and not INTRO_RE.search(rest):
+    if cap_m:
         cap = cap_m.group("r").upper()
         part_m = PART_NUM_RE.search(rest)
         key = f"{part_m.group('n')}:{cap}" if part_m else cap

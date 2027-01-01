@@ -79,6 +79,15 @@ const ArticleTitle: QuartzComponent = ({ fileData, tree, displayClass }: QuartzC
         </>
       )
     }
+    // "O Livro dos Espíritos — Introdução"
+    if (fileData.frontmatter.secao && pedacos.length === 2) {
+      return (
+        <>
+          <p class="article-sobretitulo">{pedacos[0]}</p>
+          <h1 class={classNames(displayClass, "article-title")}>{pedacos[1]}</h1>
+        </>
+      )
+    }
   }
 
   if (title) {

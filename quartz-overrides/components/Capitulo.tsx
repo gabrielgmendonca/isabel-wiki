@@ -13,13 +13,13 @@ const Capitulo: QuartzComponent = ({ fileData, tree, displayClass }: QuartzCompo
   for (const no of (tree as any).children ?? []) {
     const texto = no.tagName === "h2" && no.children?.[0]
     if (texto?.type !== "text") continue
-    texto.value = texto.value.replace(/^q\. (?=\d+$)/, "Questão ").replace(/^item (?=\d+$)/, "Item ")
+    texto.value = texto.value.replace(/^q\. (?=\d+$)/, "Questão ").replace(/^item (?=(?:\d+|[IVX]+)$)/, "Item ")
   }
   const fm = (fileData.frontmatter ?? {}) as Record<string, any>
   const biblia = slug.startsWith("wiki/biblia/")
   const sigla = fm.sigla === "Genese" ? "Gênese" : fm.sigla
   // prefixo da referência: "LE, q. 93" · "LM, 2ª parte, cap. IV, item 74"
-  const local = sigla === "LE" ? "LE" : `${sigla}, ${fm.parte ? `${fm.parte}ª parte, ` : ""}cap. ${fm.capitulo}`
+  const local = fm.secao ? `${sigla}, ${fm.secao}` : sigla === "LE" ? "LE" : `${sigla}, ${fm.parte ? `${fm.parte}ª parte, ` : ""}cap. ${fm.capitulo}`
   return (
     <p class={classNames(displayClass, "capitulo")} data-ref={biblia ? undefined : local}>
       Texto integral.{" "}

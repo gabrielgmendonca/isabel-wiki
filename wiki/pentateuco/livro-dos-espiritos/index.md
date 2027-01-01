@@ -12,6 +12,12 @@ status: ativo
 
 Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/livro-dos-espiritos|apresentação]]. Nas referências desta wiki, a sigla é **LE**. Tradução de Guillon Ribeiro (FEB).
 
+## Abertura
+
+- [[wiki/pentateuco/livro-dos-espiritos/nota-sobre-esta-nova-edicao|Nota sobre esta nova edição]]
+- [[wiki/pentateuco/livro-dos-espiritos/introducao|Introdução]]
+- [[wiki/pentateuco/livro-dos-espiritos/prolegomenos|Prolegômenos]]
+
 ## Capítulos
 
 ### 1ª parte
@@ -54,3 +60,7 @@ Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki
 
 - [[wiki/pentateuco/livro-dos-espiritos/parte-4-cap-i|Cap. I — Das penas e gozos terrestres]]
 - [[wiki/pentateuco/livro-dos-espiritos/parte-4-cap-ii|Cap. II — Das penas e gozos futuros]]
+
+## Encerramento
+
+- [[wiki/pentateuco/livro-dos-espiritos/conclusao|Conclusão]]

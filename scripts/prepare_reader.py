@@ -180,10 +180,17 @@ class Site:
         out: dict[str, list[dict]] = {}
         for key, text in texts.items():
             if re.fullmatch(r"wiki/(pentateuco|biblia)/[^/]+/index", key):
-                chapters = text.partition("\n## Capítulos\n")[2]
-                links = [self.resolve(m.group(2)) for m in WIKILINK_RE.finditer(chapters)]
-                pages = [p for p in links if p and p.startswith(key.removesuffix("index"))]
-                self._add_sequence(out, key, "capítulo", list(enumerate(pages, 1)), len(pages))
+                def paginas(secao: str) -> list[str]:
+                    trecho = text.partition(f"\n## {secao}\n")[2].partition("\n## ")[0]
+                    links = [self.resolve(m.group(2)) for m in WIKILINK_RE.finditer(trecho)]
+                    return [p for p in links if p and p.startswith(key.removesuffix("index"))]
+
+                capitulos = paginas("Capítulos")
+                # número 0: faz parte da leitura, mas não é capítulo (Introdução, Conclusão)
+                seq = [(0, p) for p in paginas("Abertura")]
+                seq += enumerate(capitulos, 1)
+                seq += [(0, p) for p in paginas("Encerramento")]
+                self._add_sequence(out, key, "capítulo", seq, len(capitulos))
         for slug in TRILHAS_SEQUENCIAIS:
             key = f"wiki/trilhas/{slug}"
             if key not in texts:

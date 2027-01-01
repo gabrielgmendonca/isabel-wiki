@@ -5,7 +5,7 @@ Cobre:
   (garantia de "não perder informação") e que rodar o publisher em modo --check
   não toca em `raw/` (garantia de "não alterar o Kardec").
 - `link_citations`: preferência por link interno quando há âncora, com fallback
-  ao Kardecpedia nos loci sem âncora (Introdução-item, Conclusão).
+  ao Kardecpedia no que a wiki não publica.
 """
 from __future__ import annotations
 
@@ -165,12 +165,35 @@ class InternalLinkTests(unittest.TestCase):
         p = kardec_internal_path(ANCHORS, "Gênese", ", cap. XI, item 13")
         self.assertEqual(p, "genese/cap-xi#item-13")
 
-    def test_internal_none_for_intro_item(self):
-        # (LE, Introdução, item IV) não tem âncora → None (fallback externo).
-        self.assertIsNone(kardec_internal_path(ANCHORS, "LE", ", Introdução, item IV"))
+    def test_partes_fora_dos_capitulos(self):
+        casos = {
+            ("LE", ", Introdução, item IV"): "livro-dos-espiritos/introducao#item-iv",
+            ("LE", ", Introdução"): "livro-dos-espiritos/introducao",
+            ("LE", ", Conclusão, IX"): "livro-dos-espiritos/conclusao#item-ix",
+            ("LE", ", Conclusão, item VII"): "livro-dos-espiritos/conclusao#item-vii",
+            ("LE", ", Prolegômenos — mesma assinatura coletiva"): "livro-dos-espiritos/prolegomenos",
+            ("LE", ", Nota sobre esta nova edição"): "livro-dos-espiritos/nota-sobre-esta-nova-edicao",
+            ("ESE", ", Introdução, item II; cf. 1 Jo 4:1"):
+                "evangelho-segundo-o-espiritismo/introducao#item-ii",
+            ("LM", ", Introdução"): "livro-dos-mediuns/introducao",
+            ("Gênese", ", Introdução"): "genese/introducao",
+        }
+        for (sigla, resto), alvo in casos.items():
+            self.assertEqual(kardec_internal_path(ANCHORS, sigla, resto), alvo)
 
-    def test_internal_none_for_conclusion(self):
-        self.assertIsNone(kardec_internal_path(ANCHORS, "LE", ", Conclusão, IX"))
+    def test_prefacio_de_ci_nao_e_publicado(self):
+        # a autorização da tradução está pendente (ROADMAP §8)
+        self.assertIsNone(kardec_internal_path(ANCHORS, "C&I", ", Prefácio"))
+
+    def test_toda_secao_do_manifest_tem_pagina_e_ancora(self):
+        for sigla in pp.SECOES:
+            for nome, secao in ANCHORS[sigla]["sections"].items():
+                texto = (WIKI / f"{secao['path']}.md").read_text(encoding="utf-8")
+                for romano in secao["items"]:
+                    self.assertIn(f"\n## item {romano}\n", texto, nome)
+        self.assertEqual(len(ANCHORS["LE"]["sections"]["introducao"]["items"]), 17)
+        self.assertEqual(len(ANCHORS["LE"]["sections"]["conclusao"]["items"]), 9)
+        self.assertEqual(len(ANCHORS["ESE"]["sections"]["introducao"]["items"]), 4)
 
     def test_capitulo_sem_item_abre_o_capitulo(self):
         self.assertEqual(kardec_internal_path(ANCHORS, "ESE", ", cap. IV"),
@@ -192,7 +215,8 @@ class InternalLinkTests(unittest.TestCase):
             "(Gênese, cap. XVIII; ESE, cap. III, item 18)": "genese/cap-xviii",
             "(ESE, cap. III; C&I, 1ª parte, cap. III)": "evangelho-segundo-o-espiritismo/cap-iii",
             "(ESE, cap. XIII; cap. XVI, itens 8–10)": "evangelho-segundo-o-espiritismo/cap-xiii",
-            "(LE, Introdução, item VI; q. 132)": "livro-dos-espiritos/parte-2-cap-ii#q-132",
+            "(LE, Introdução, item VI; q. 132)": "livro-dos-espiritos/introducao#item-vi",
+            "(ESE, cap. I; LE, Introdução)": "evangelho-segundo-o-espiritismo/cap-i",
         }
         for texto, alvo in casos.items():
             out = KARDEC_RE.sub(link_kardec({"_base": "", "books": {}}, ANCHORS), texto)

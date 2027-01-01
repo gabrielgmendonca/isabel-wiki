@@ -12,6 +12,11 @@ status: ativo
 
 Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/evangelho-segundo-o-espiritismo|apresentação]]. Nas referências desta wiki, a sigla é **ESE**. Tradução de Guillon Ribeiro (FEB).
 
+## Abertura
+
+- [[wiki/pentateuco/evangelho-segundo-o-espiritismo/prefacio|Prefácio]]
+- [[wiki/pentateuco/evangelho-segundo-o-espiritismo/introducao|Introdução]]
+
 ## Capítulos
 
 - [[wiki/pentateuco/evangelho-segundo-o-espiritismo/cap-i|Cap. I — Não vim destruir a Lei]]

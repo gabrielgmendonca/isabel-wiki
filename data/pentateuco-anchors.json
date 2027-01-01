@@ -1051,6 +1051,52 @@
       "3:XII": "livro-dos-espiritos/parte-3-cap-xii",
       "4:I": "livro-dos-espiritos/parte-4-cap-i",
       "4:II": "livro-dos-espiritos/parte-4-cap-ii"
+    },
+    "sections": {
+      "nota-sobre-esta-nova-edicao": {
+        "path": "livro-dos-espiritos/nota-sobre-esta-nova-edicao",
+        "items": {}
+      },
+      "introducao": {
+        "path": "livro-dos-espiritos/introducao",
+        "items": {
+          "I": "livro-dos-espiritos/introducao#item-i",
+          "II": "livro-dos-espiritos/introducao#item-ii",
+          "III": "livro-dos-espiritos/introducao#item-iii",
+          "IV": "livro-dos-espiritos/introducao#item-iv",
+          "V": "livro-dos-espiritos/introducao#item-v",
+          "VI": "livro-dos-espiritos/introducao#item-vi",
+          "VII": "livro-dos-espiritos/introducao#item-vii",
+          "VIII": "livro-dos-espiritos/introducao#item-viii",
+          "IX": "livro-dos-espiritos/introducao#item-ix",
+          "X": "livro-dos-espiritos/introducao#item-x",
+          "XI": "livro-dos-espiritos/introducao#item-xi",
+          "XII": "livro-dos-espiritos/introducao#item-xii",
+          "XIII": "livro-dos-espiritos/introducao#item-xiii",
+          "XIV": "livro-dos-espiritos/introducao#item-xiv",
+          "XV": "livro-dos-espiritos/introducao#item-xv",
+          "XVI": "livro-dos-espiritos/introducao#item-xvi",
+          "XVII": "livro-dos-espiritos/introducao#item-xvii"
+        }
+      },
+      "prolegomenos": {
+        "path": "livro-dos-espiritos/prolegomenos",
+        "items": {}
+      },
+      "conclusao": {
+        "path": "livro-dos-espiritos/conclusao",
+        "items": {
+          "I": "livro-dos-espiritos/conclusao#item-i",
+          "II": "livro-dos-espiritos/conclusao#item-ii",
+          "III": "livro-dos-espiritos/conclusao#item-iii",
+          "IV": "livro-dos-espiritos/conclusao#item-iv",
+          "V": "livro-dos-espiritos/conclusao#item-v",
+          "VI": "livro-dos-espiritos/conclusao#item-vi",
+          "VII": "livro-dos-espiritos/conclusao#item-vii",
+          "VIII": "livro-dos-espiritos/conclusao#item-viii",
+          "IX": "livro-dos-espiritos/conclusao#item-ix"
+        }
+      }
     }
   },
   "LM": {
@@ -1443,6 +1489,12 @@
       "2:XXX": "livro-dos-mediuns/parte-2-cap-xxx",
       "2:XXXI": "livro-dos-mediuns/parte-2-cap-xxxi",
       "2:XXXII": "livro-dos-mediuns/parte-2-cap-xxxii"
+    },
+    "sections": {
+      "introducao": {
+        "path": "livro-dos-mediuns/introducao",
+        "items": {}
+      }
     }
   },
   "ESE": {
@@ -1955,6 +2007,21 @@
       "XXVI": "evangelho-segundo-o-espiritismo/cap-xxvi",
       "XXVII": "evangelho-segundo-o-espiritismo/cap-xxvii",
       "XXVIII": "evangelho-segundo-o-espiritismo/cap-xxviii"
+    },
+    "sections": {
+      "prefacio": {
+        "path": "evangelho-segundo-o-espiritismo/prefacio",
+        "items": {}
+      },
+      "introducao": {
+        "path": "evangelho-segundo-o-espiritismo/introducao",
+        "items": {
+          "I": "evangelho-segundo-o-espiritismo/introducao#item-i",
+          "II": "evangelho-segundo-o-espiritismo/introducao#item-ii",
+          "III": "evangelho-segundo-o-espiritismo/introducao#item-iii",
+          "IV": "evangelho-segundo-o-espiritismo/introducao#item-iv"
+        }
+      }
     }
   },
   "C&I": {
@@ -2178,7 +2245,8 @@
       "2:VI": "ceu-e-inferno/parte-2-cap-vi",
       "2:VII": "ceu-e-inferno/parte-2-cap-vii",
       "2:VIII": "ceu-e-inferno/parte-2-cap-viii"
-    }
+    },
+    "sections": {}
   },
   "Genese": {
     "items": {
@@ -2848,6 +2916,12 @@
       "XVI": "genese/cap-xvi",
       "XVII": "genese/cap-xvii",
       "XVIII": "genese/cap-xviii"
+    },
+    "sections": {
+      "introducao": {
+        "path": "genese/introducao",
+        "items": {}
+      }
     }
   }
 }

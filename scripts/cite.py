@@ -432,7 +432,8 @@ def extract_le(ref: str) -> tuple[str, str]:
             (i for i, ln in enumerate(lines) if ln.startswith("## Introdução")), None
         )
         intro_end = next(
-            (i for i, ln in enumerate(lines) if i > (intro_start or 0) and ln.startswith("## Parte ")),
+            (i for i, ln in enumerate(lines) if i > (intro_start or 0)
+             and (ln.startswith("## Parte ") or _PROLEG_START_RE.match(ln))),
             len(lines),
         )
         if intro_start is None:
@@ -574,7 +575,7 @@ def _extract_named_section(
     sigla: str, md_path: Path, start_re: re.Pattern, label: str
 ) -> tuple[str, str]:
     """Dump de uma seção avulsa (Introdução, Prolegômenos), do marcador de início
-    (`start_re`) até o 1º `## Capítulo`/`## Parte`.
+    (`start_re`) até o 1º `## Capítulo`/`## Parte` ou, no LE, até os Prolegômenos.
 
     Itens internos NÃO são extraídos isoladamente: o markup mistura negrito inline
     (`**II —`), heading (`## III —`) e numeração arábica divergente nas citações;
@@ -585,7 +586,8 @@ def _extract_named_section(
     if start is None:
         return _err(f"{label} não localizada em {_rel(md_path)}")
     end = next(
-        (i for i in range(start + 1, len(lines)) if _SECTION_END_RE.match(lines[i])),
+        (i for i in range(start + 1, len(lines))
+         if _SECTION_END_RE.match(lines[i]) or _PROLEG_START_RE.match(lines[i])),
         len(lines),
     )
     header = (

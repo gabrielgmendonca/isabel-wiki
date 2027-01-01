@@ -12,6 +12,10 @@ status: ativo
 
 Texto integral. Para saber do que a obra trata e como se organiza, veja a [[wiki/obras/genese|apresentação]]. Nas referências desta wiki, a sigla é **Gênese**. Tradução de Guillon Ribeiro (FEB).
 
+## Abertura
+
+- [[wiki/pentateuco/genese/introducao|Introdução]]
+
 ## Capítulos
 
 - [[wiki/pentateuco/genese/cap-i|Cap. I — Caráter da revelação espírita]]

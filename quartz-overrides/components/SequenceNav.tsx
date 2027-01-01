@@ -26,7 +26,9 @@ const SequenceNav: QuartzComponent = ({ fileData, displayClass }: QuartzComponen
         <nav class="seq-nav" aria-label={`Continuar em ${s.origem.titulo}`}>
           <p>
             {s.unidade === "passo" && "Trilha "}
-            <a href={href(s.origem)}>{s.origem.titulo}</a> · {s.unidade} {s.numero} de {s.total}
+            <a href={href(s.origem)}>{s.origem.titulo}</a>
+            {/* Introdução, Prolegômenos e Conclusão entram na sequência, mas não são capítulo */}
+            {s.numero > 0 && ` · ${s.unidade} ${s.numero} de ${s.total}`}
           </p>
           <div>
             {s.anterior && (

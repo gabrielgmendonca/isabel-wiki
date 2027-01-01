@@ -24,8 +24,12 @@ Garantias (é o ponto da Fase 2 — não perder informação nem alterar o Karde
    resolve limpo (C&I 2ª parte nominal, ESE cap. XXVIII coletânea de preces)
    simplesmente não recebem âncora — a citação abre a página do capítulo.
 
+As partes fora dos capítulos (Introdução, Prolegômenos, Conclusão) vêm de
+`SECOES`, com âncora `## item IV` onde Kardec as numera em romanos.
+
 Saída adicional: `data/pentateuco-anchors.json` — mapa (sigla → questão/item →
-caminho#âncora; sigla → capítulo → caminho) consumido por `link_citations.py` para preferir o link interno.
+caminho#âncora; sigla → capítulo ou seção → caminho) consumido por
+`link_citations.py` para preferir o link interno.
 
 Idempotente: re-rodar reconstrói o derivado a partir do raw.
 
@@ -42,7 +46,15 @@ import sys
 from pathlib import Path
 
 # Reuso integral do parsing auditado — não duplicar regex de bloco.
-from cite import item_blocks, literal_text
+from cite import (
+    _BOLD_ROMAN_RE,
+    _ESE_INTRO_ITEM_RE,
+    _INTRO_START_RE,
+    _NOTA_ED_START_RE,
+    _PROLEG_START_RE,
+    item_blocks,
+    literal_text,
+)
 from kardec_structure import (
     INDEX_PART_RE,
     PART_ORDINAL,
@@ -76,6 +88,31 @@ TRADUCAO = {
     "C&I": "Maria Leonor Loureiro (IPEAK)",
     "Genese": "Guillon Ribeiro (FEB)",
 }
+
+# Partes fora dos capítulos: sigla → [(arquivo, título, início, fim, marcador de item)].
+# A seção vai da linha de `início` até a de `fim` (exclusive; None = fim da obra).
+# O Prefácio de C&I fica de fora enquanto não houver autorização da tradução (ROADMAP §8).
+SECOES: dict[str, list[tuple[str, str, re.Pattern, re.Pattern | None, re.Pattern | None]]] = {
+    "LE": [
+        ("nota-sobre-esta-nova-edicao", "Nota sobre esta nova edição",
+         _NOTA_ED_START_RE, _INTRO_START_RE, None),
+        ("introducao", "Introdução", _INTRO_START_RE, _PROLEG_START_RE, _BOLD_ROMAN_RE),
+        ("prolegomenos", "Prolegômenos", _PROLEG_START_RE, re.compile(r"^## Parte "), None),
+        ("conclusao", "Conclusão", re.compile(r"^## Conclusão"), None, _BOLD_ROMAN_RE),
+    ],
+    "LM": [("introducao", "Introdução", _INTRO_START_RE, re.compile(r"^## Primeira parte"), None)],
+    "ESE": [
+        ("prefacio", "Prefácio", re.compile(r"^\*\*PREFÁCIO\*\*"), _INTRO_START_RE, None),
+        ("introducao", "Introdução", _INTRO_START_RE, re.compile(r"^## Capítulo"), _ESE_INTRO_ITEM_RE),
+    ],
+    "Genese": [("introducao", "Introdução", _INTRO_START_RE, re.compile(r"^## A Gênese$"), None)],
+}
+# Depois dos capítulos, na lista da obra e na leitura em sequência.
+NO_FIM = {"conclusao"}
+# O título da seção já é o H1 da página ("**INTRODUÇÃO****I — Objetivo…**" perde só ele).
+_TITULO_SECAO_RE = re.compile(
+    r"^(?:## (?:Introdução|Conclusão).*|\*\*\s*(?:INTRODUÇÃO|PREFÁCIO|PROLEGÔMENOS|NOTA SOBRE ESTA NOVA EDIÇÃO)\s*\*\*(?:\\\*)?)"
+)
 
 # Linha de capítulo no .index.md, com título e range de linhas:
 #   "- **Capítulo I — De Deus** (linhas 178–226) — 1. Que é Deus?..."
@@ -232,6 +269,41 @@ def build_chapter_page(
     return content, registered
 
 
+def build_section_page(
+    sigla: str, obra_nome: str, obra_slug: str, secao: tuple, all_lines: list[str]
+) -> tuple[str, dict[str, str]]:
+    """Devolve (página, {romano do item: caminho#âncora}) de uma parte fora dos capítulos."""
+    arquivo, titulo, inicio, fim, marcador = secao
+    a = next(i for i, ln in enumerate(all_lines) if inicio.match(ln))
+    b = next((i for i in range(a + 1, len(all_lines)) if fim and fim.match(all_lines[i])), len(all_lines))
+
+    itens = [(i, m.group(1)) for i in range(a, b) if marcador and (m := marcador.match(all_lines[i]))]
+    ancoras: dict[str, str] = {}
+    for k, (i, romano) in enumerate(itens):
+        bloco = "\n".join(all_lines[i : itens[k + 1][0] if k + 1 < len(itens) else b]).strip()
+        verdade = literal_text(sigla, f"{titulo}, item {romano}")
+        if verdade is not None and verdade.strip() == bloco:
+            ancoras[romano] = f"{obra_slug}/{arquivo}#item-{romano.lower()}"
+
+    cabecalho = dict(itens)
+    out: list[str] = []
+    for i in range(a, b):
+        linha = all_lines[i]
+        if i <= a + 1:  # no ESE, o heading e o negrito repetem "Introdução"
+            linha = _TITULO_SECAO_RE.sub("", linha, count=1)
+        if i in cabecalho:
+            out += ["", f"## item {cabecalho[i]}", ""]
+            if _BOLD_ROMAN_RE.match(linha):  # só o romano: o cabeçalho acima já o traz
+                continue
+        out.append(linha)
+    fm = "\n".join([
+        "---", "tipo: capitulo-pentateuco", f"obra: {obra_nome}", f"sigla: {sigla}",
+        f"traducao: {TRADUCAO[sigla]}", f"secao: {titulo}", f"fontes: [{sigla}]", "tags: []",
+        "atualizado_em: 2027-01-01", "status: ativo", "---", "", "",
+    ])
+    return fm + f"# {obra_nome} — {titulo}\n\n" + "\n".join(out).strip() + "\n", ancoras
+
+
 def _register_anchors(
     sigla: str,
     unidade: str,
@@ -299,6 +371,11 @@ def _obra_index(sigla: str, obra_nome: str, obra_slug: str, chapters: list[Chapt
             "",
         ]
     )
+    secoes = SECOES.get(sigla, [])
+    def lista(no_fim: bool) -> list[str]:
+        return [f"- [[{WIKI_PREFIX}/{obra_slug}/{arq}|{titulo}]]"
+                for arq, titulo, *_ in secoes if (arq in NO_FIM) == no_fim]
+
     links = []
     part = None
     for c in chapters:
@@ -315,10 +392,12 @@ def _obra_index(sigla: str, obra_nome: str, obra_slug: str, chapters: list[Chapt
         f"[[wiki/obras/{obra_slug}|apresentação]]. Nas referências desta wiki, a sigla é "
         f"**{'Gênese' if sigla == 'Genese' else sigla}**. Tradução de {TRADUCAO[sigla]}.",
         "",
+        *(["## Abertura", "", *lista(False), ""] if lista(False) else []),
         "## Capítulos",
         "",
         *links,
         "",
+        *(["## Encerramento", "", *lista(True), ""] if lista(True) else []),
     ]
     return fm + "\n".join(body)
 
@@ -374,6 +453,7 @@ def publish(check_only: bool) -> int:
         unit_key = "questions" if unidade == "q" else "items"
         book_anchors: dict[str, str] = {}
         book_chapters: dict[str, str] = {}
+        paginas: list[tuple[str, str]] = []
 
         for chap in chapters:
             content, registered = build_chapter_page(
@@ -381,7 +461,17 @@ def publish(check_only: bool) -> int:
             )
             book_anchors.update(registered)
             book_chapters[_chapter_key(chap)] = f"{obra_slug}/{chap.filename()[:-3]}"
-            out = WIKI_PENTATEUCO / obra_slug / chap.filename()
+            paginas.append((chap.filename(), content))
+
+        book_sections: dict[str, dict] = {}
+        for secao in SECOES.get(sigla, []):
+            content, itens = build_section_page(sigla, obra_nome, obra_slug, secao, all_lines)
+            book_sections[secao[0]] = {"path": f"{obra_slug}/{secao[0]}", "items": itens}
+            paginas.append((f"{secao[0]}.md", content))
+            total_anchors += len(itens)
+
+        for nome, content in paginas:
+            out = WIKI_PENTATEUCO / obra_slug / nome
             if check_only:
                 if not out.exists() or out.read_text(encoding="utf-8") != content:
                     defasadas.append(str(out.relative_to(ROOT)))
@@ -390,14 +480,15 @@ def publish(check_only: bool) -> int:
                 out.write_text(content, encoding="utf-8")
                 written += 1
 
-        manifest[sigla] = {unit_key: book_anchors, "chapters": book_chapters}
+        manifest[sigla] = {unit_key: book_anchors, "chapters": book_chapters, "sections": book_sections}
         total_anchors += len(book_anchors)
 
         if not check_only:
             idx = WIKI_PENTATEUCO / obra_slug / "index.md"
             idx.parent.mkdir(parents=True, exist_ok=True)
             idx.write_text(_obra_index(sigla, obra_nome, obra_slug, chapters), encoding="utf-8")
-        print(f"  {sigla}: {len(chapters)} capítulos, {len(book_anchors)} âncoras")
+        print(f"  {sigla}: {len(chapters)} capítulos, {len(book_sections)} seções, "
+              f"{len(book_anchors)} âncoras")
 
     if not check_only:
         (WIKI_PENTATEUCO / "index.md").write_text(_top_index(), encoding="utf-8")
