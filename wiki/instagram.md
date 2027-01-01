@@ -24,6 +24,7 @@ Posts ainda não publicados: tirar daqui no dia de cada um; o mais recente fica 
 - **Por que Jesus pediu para não julgar?** [[wiki/conceitos/nao-julgar|Não julgar]]
 - **Os animais têm alma?** [[wiki/conceitos/alma-dos-animais|Alma dos animais]]
 - **O que é Deus?** [[wiki/conceitos/deus|Deus]]
+- **O que é a IsAbel?** [[wiki/sobre|Sobre a IsAbel]]
 %%
 
 ## Novo por aqui?

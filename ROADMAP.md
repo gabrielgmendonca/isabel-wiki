@@ -3,18 +3,18 @@
 > Estratégia e pendências abertas, organizadas por eixo (não por cronologia). Itens **concluídos** saem do corpo e viram uma linha no apêndice [Concluído](#concluído) — o detalhe vive no git e, quando é lição que precisa sobreviver, numa rule ou memória.
 > **Números operacionais vêm de script** (o comando fica ao lado) e não são congelados aqui: medição velha no ROADMAP envelhece em silêncio.
 > A numeração das seções é estável — código, testes e skills referenciam `§5`, `§10.3`, `§11`, `§12`.
-> Última revisão: 2026-12-25. Nesta revisão cada item aberto foi resolvido ou ganhou um **Motivo** para continuar aberto.
+> Última revisão: 2027-01-01. Nesta revisão cada item aberto foi implementado ou tem um **Motivo** para não ser feito agora.
 
 ---
 
 ## Prioridades
 
-O que dependia só de código foi feito em 2026-12-25. O que resta depende de uma pessoa:
+O que dependia só de código foi feito em 2026-12-25 e 2027-01-01. O que resta depende de uma pessoa:
 
 1. **★ Conferir uma amostra e promover os rascunhos** (§5) — é o que destrava o resto: enquanto a fila não baixa, conteúdo novo só a aumenta.
 2. **Escolher a próxima obra** (§1.1) e o próximo bloco do LE (§3) — as escolhas são editoriais; a escrita vem depois.
 3. **Testar com gente e aparelho** (§2, §7) — leitor de tela, celular e projetor.
-4. **Divulgar** (§7) — cadastrar o site nos buscadores; depois, revisar o piloto do Instagram.
+4. **Divulgar** (§7) — enviar o sitemap aos buscadores e as mensagens já redigidas; depois, revisar o piloto do Instagram.
 
 ---
 
@@ -28,7 +28,7 @@ Esta seção é **estratégia** (qual autor priorizar e por quê). O estado fact
 
 Pentateuco, Kardec complementar e Novo Testamento estão fechados.
 
-**Motivo comum dos ingests abertos:** o `/ingest` só escreve depois que o Gabriel aprova o plano (nível, conceitos, divergências), e cada obra gera páginas em rascunho, que hoje já passam de 150. Primeiro baixar a fila (§5). Ordem de prioridade:
+**Motivo comum dos ingests abertos (todos os itens abaixo):** o `/ingest` só escreve depois que o Gabriel aprova o plano (nível, conceitos, divergências), e cada obra gera páginas em rascunho, que já são 212 em 2027-01-01. Primeiro baixar a fila (§5). Ordem de prioridade:
 
 - [ ] **Nível 3 sem obra-âncora, com raw disponível** — **Gabriel Delanne** (discípulo direto de Kardec) e **Cairbar Schutel**; os títulos já estão em `.md`. Definition of done: ≥1 obra-âncora por autor.
 - [ ] **Nível 3 parciais** — André Luiz (títulos restantes da série) e Yvonne Pereira.
@@ -47,8 +47,8 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 - [~] **Acessibilidade para leitores de tela** — landmarks, `role="note"` nos avisos, `aria-live` no tamanho de letra, `title` nos vídeos e check `alt_text` entregues. Falta validar com VoiceOver e NVDA. **Motivo:** o teste é ouvir a página; código não o substitui.
 - [~] **Tags `tema/*`** — os 12 valores foram auditados em 2026-12-25 e ficam: nenhum par coincide em mais de 45% das páginas, e `obsessao` é tag livre, dentro de `tema/mediunidade` só em parte. As 5 páginas acima do teto de 3 foram corrigidas, e 2 marcações sem apoio no texto, retiradas. Falta reler as demais marcações fracas. **Motivo:** contar palavras não decide (parábola fala de Jesus sem nomeá-lo); fazer ao tocar cada página.
 
-- [ ] **E-mail `contato@isabel.wiki.br`** — ativar o recebimento: o endereço aparece no rodapé e na página Sobre, mas em 2026-12-26 o domínio não aceitava mensagens. **Motivo:** depende da configuração do domínio, que só o Gabriel acessa.
-- [ ] **Introduções de Kardec ainda abrem a Kardecpédia** — 32 citações em 2027-01-01 (LE, LM, ESE e Gênese), porque `publish_pentateuco.py` só publica capítulos; Prolegômenos e Conclusão do LE, também fora, ficam sem link. **Motivo:** exige publicar páginas novas com o texto dessas partes, não só ajustar o link.
+- [ ] **E-mail `contato@isabel.wiki.br`** — em 2027-01-01 o domínio já aponta para um serviço de encaminhamento (ImprovMX). Falta mandar uma mensagem de teste e ver se chega. **Motivo:** só o Gabriel vê a caixa de destino.
+- **Prefácio de *O Céu e o Inferno*: não publicar por ora** — as demais partes fora dos capítulos já têm página; esta é da tradução sem autorização registrada (§8), e não convém publicar mais texto dela antes da resposta. Uma citação fica sem link.
 - [ ] **Novo desenho: ver leitores usando** — pedir a duas ou três pessoas idosas que achem uma resposta e aumentem a letra, sem ajuda. **Motivo:** foi conferido só em navegador de computador e em simulação de celular.
 
 ---
@@ -57,7 +57,7 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 
 `questoes/` e `sinteses/` são as categorias mais valiosas para o leitor e as menos povoadas.
 
-**Motivo comum dos itens abertos:** são páginas doutrinárias novas; sínteses passam pelo Gabriel antes de publicar, e cada uma entra como rascunho na fila do §5. A ordem de escrita é escolha editorial.
+**Motivo comum dos itens abertos (todos os itens abaixo):** são páginas doutrinárias novas; sínteses passam pelo Gabriel antes de publicar, e cada uma entra como rascunho na fila do §5. A ordem de escrita é escolha editorial.
 
 - [ ] **Questões-chave dos blocos sub-cobertos do LE** — números atuais em `/stats`. Piores blocos em 2026-12-25: **301–400** (volta à vida corporal, q. 330–399), **401–500** (emancipação da alma, q. 400–455; intervenção dos Espíritos, q. 456–557) e **501–600** (intervenção; ocupações e missões, q. 558–584).
 - [ ] **Aprofundamentos dos conceitos centrais** — candidatos por PageRank e massa de vocabulário: `progresso-espiritual`, `livre-arbitrio`, `perispirito`, `caridade`, `atributos-de-deus` (LE Parte 1 + ESE I–III), `lugar-do-homem-na-criacao` (LE q. 132–144, Gênese XI), `morte-corporal-e-passagem` (LE q. 154–165, C&I 1ª parte III).
@@ -93,7 +93,7 @@ Sem item aberto. O que ficou de fora, e por quê:
 
 A tentativa de julho (`/preparo`: dossiê HTML e contenção automática) foi abandonada porque mantinha ~100 decisões item a item. A lição ficou: o que resolve é ter **menos decisões**, não uma fila mais bonita. A auditoria de dez/2026 e as decisões por classe de 2026-12-25 (cabeçalho do §11) fecharam quase tudo. Falta:
 
-- [ ] **★ Conferir por amostra e promover** — `raca-adamica` já decidida pelo Gabriel (2026-12-25). os itens fechados pela auditoria foram resolvidos pelo Claude, não por pessoa, e promover tira o aviso de rascunho do site. Ler uma amostra e só então rodar o `/dreno`. **Os `[x]` só podem ser arquivados depois da promoção**: sem eles, o `/dreno` lê a página como "rastro perdido". **Motivo:** é a revisão humana; se o Claude a fizesse, a promoção perderia o sentido.
+- [ ] **★ Conferir por amostra e promover** — os itens fechados pela auditoria foram resolvidos pelo Claude, não por pessoa, e promover tira o aviso de rascunho do site. São 64 páginas em 2027-01-01 (`dreno.py promover --dry-run`). Amostra sorteada, para ler só 6: `aprofundamentos/aborto`, `aprofundamentos/expiacao-e-arrependimento`, `aprofundamentos/sofrimento-em-joanna-de-angelis`, `conceitos/parabola-das-dez-virgens`, `conceitos/proibicao-de-evocar-os-mortos`, `sinteses/possessos-de-morzine`. Se estiverem boas, rodar o `/dreno`. **Os `[x]` só podem ser arquivados depois da promoção**: sem eles, o `/dreno` lê a página como "rastro perdido". **Motivo:** é a revisão humana; se o Claude a fizesse, a promoção perderia o sentido.
 - [ ] **Tirar o §11 do ROADMAP** — a fila em arquivo de dados (`data/diferidos.json` ou frontmatter) elimina o parse frágil de markdown. **Motivo:** depende da promoção; migrar antes levaria ~100 itens que vão sumir.
 
 **Hook que mostra o item aberto ao tocar a página: não fazer** — não resta item aberto. Reabrir só se a fila voltar a crescer.
@@ -112,13 +112,13 @@ Relatórios externos sobre LLM-Wiki: o que foi aproveitado e rejeitado está em 
 
 Motor: MiniSearch (`quartz-overrides/components/scripts/busca.ts`), com as palavras do leitor no campo `buscas:` de cada página (`scripts/gerar_buscas.py`) e o texto por seção, para abrir no trecho (`quartz-overrides/plugins/emitters/indiceBusca.ts`). Consulta que decepcionar entra em `data/busca-casos.json`; `scripts/testar_busca.mjs` confere no deploy.
 
-- **Palavras do leitor por assunto do Pentateuco**: as falhas que restam são de vocabulário ("talismã e amuleto", "prece para quem está morrendo"); um capítulo tem dezenas de questões e só ~10 `buscas:`. Gerar por seção, não por capítulo.
-- **Sugestões ao digitar** ("por que so…" → "por que sofremos"), a partir de títulos e `buscas:`.
-- **Resposta em destaque** acima da lista: a definição ou a fala de Kardec que já está na página, com a citação. Nunca texto gerado na hora.
-- **Aprender com o uso**: registrar de forma anônima as buscas sem clique. **Motivo da espera:** decisão do Gabriel (privacidade, serviço externo).
+Cada questão e item de Kardec tem as suas palavras do leitor (`data/buscas-trechos.json`, `gerar_buscas.py --gerar-trechos`); ao digitar, aparecem buscas que completam a frase; quando a consulta é o assunto de uma página ativa, a definição com a citação de Kardec aparece no primeiro resultado. Sem item aberto. O que ficou de fora, e por quê:
+
+- **Definição em destaque em mais páginas: não fazer em lote.** Só ~40 páginas têm, na abertura, definição curta com citação de Kardec. As outras citam mais adiante ou outro autor; completar é editar a doutrina de cada uma, e isso se faz ao tocar a página.
+- **Aprender com o uso**: registrar de forma anônima as buscas sem clique. **Motivo para não fazer:** pede serviço externo, e a página Sobre promete que o site não conta visitas; só com decisão do Gabriel.
 - **Indexar por seção no MiniSearch: não fazer.** Medido em 2026-12-29: não melhora a ordem e custa mais que o dobro para indexar; o trecho é escolhido depois, nas 30 melhores páginas.
 
-Em espera: **índice por conceito-raiz** (Deus > Leis Divinas > …).
+- **Índice por conceito-raiz** (Deus > Leis Divinas > …): não fazer. As trilhas, os temas da home e a busca já levam ao assunto; seria mais uma lista a manter.
 
 ---
 
@@ -130,15 +130,15 @@ Quem pergunta a um assistente de IA, pesquisa na web ou navega no Instagram deve
 
 **Ser encontrada por buscadores e assistentes.** Feito no código: `robots.txt` (busca e treinamento liberados), endereço canônico, dados estruturados e `llms.txt`, conferidos no deploy. Falta:
 
-- [ ] **Cadastrar o domínio** no Google Search Console e no Bing Webmaster Tools e enviar o sitemap. **Motivo:** depende das contas do Gabriel. É o item de maior efeito: em 2026-12-29 duas buscas na web não acharam o site.
-- [ ] **Links de outros sites** — casas espíritas, federativas, canais e blogs. **Motivo:** o contato é do Gabriel; a mensagem pode ser redigida aqui.
-- [ ] **Medir** — ~20 perguntas fixas em vários assistentes, agora e um a dois meses depois do cadastro.
+- [ ] **Cadastrar o domínio** — em 2027-01-01 o domínio já tem duas verificações do Google. Falta confirmar que o sitemap (`https://isabel.wiki.br/sitemap.xml`) foi enviado no Search Console e cadastrar no Bing Webmaster Tools, que importa do Google. **Motivo:** depende das contas do Gabriel. É o item de maior efeito: o site ainda não aparece nem quando se busca pelo nome.
+- [ ] **Links de outros sites** — casas espíritas, federativas, canais e blogs. A mensagem está pronta em `docs/divulgacao.md`. **Motivo:** quem envia é o Gabriel.
+- [ ] **Medir de novo** — as 20 perguntas e a primeira medição (0 de 6, só na busca do Claude) estão em `docs/divulgacao.md`. **Motivo:** repetir antes de um a dois meses do envio do sitemap só mostraria zero; e ChatGPT, Gemini e Perplexity pedem as contas do Gabriel.
 - **MCP em espera** — só alcança quem instala o conector e exige hospedagem. Reabrir se houver interesse; o diferencial seria conferir citação de Kardec. Plugin ou GPT próprio: não fazer antes disso.
 
 **Instagram (@isabel.wiki.br).** Carrossel com visual de página de livro, sem imagem gerada por IA; todo post avisa do uso de IA e aponta para uma página do site com os links citados. Só páginas ativas; obra protegida, só citação curta com autor e médium. Cada lote fica em `instagram/`; `scripts/gerar_posts.py` confere as citações e monta as imagens; `wiki/instagram.md` é a página do link da bio.
 
-- [ ] **Piloto** — 2 semanas, 3 posts por semana, publicados à mão. Post de Ano Novo (`instagram/2027-01-ano-novo`) publicado. Semana 1 (`instagram/2027-01-piloto-1`) montada, falta a revisão do Gabriel; antes dela, avaliar um post de apresentação ("O que é a IsAbel?"). **Motivo:** o Gabriel vai revisar com calma, depois do site; a semana 2 vem depois, com os ajustes de tom e formato.
-- [ ] **Ritmo diário** — depois do piloto: 3 perguntas, 2 conceitos, 1 ensino de Jesus e 1 autor ou obra por semana, aprovados de uma vez. Como há só 10 questões ativas, parte das perguntas sai de conceitos (campo `buscas:`).
+- [ ] **Piloto** — 2 semanas, 3 posts por semana, publicados à mão. Post de Ano Novo (`instagram/2027-01-ano-novo`) publicado. Semana 1 (`instagram/2027-01-piloto-1`) montada, falta a revisão do Gabriel. O post de apresentação ("O que é a IsAbel?", `instagram/2027-01-apresentacao`) está pronto para ele avaliar se sai antes. **Motivo:** o Gabriel vai revisar com calma, depois do site; a semana 2 vem depois, com os ajustes de tom e formato.
+- [ ] **Ritmo diário** — depois do piloto: 3 perguntas, 2 conceitos, 1 ensino de Jesus e 1 autor ou obra por semana, aprovados de uma vez. Como há só 10 questões ativas, parte das perguntas sai de conceitos (campo `buscas:`). **Motivo:** o tom e o formato saem do piloto; montar semanas antes dele seria refazê-las.
 - [ ] **Publicação automática** — tarefa diária no GitHub Actions, pela API oficial, só com o aprovado; dia sem aprovação fica sem post. Pede aplicativo na Meta, imagens JPEG em endereço público, rótulo de IA (`is_ai_generated`), texto alternativo e renovação do token (60 dias) com aviso de falha. **Motivo:** só vale automatizar o formato que o piloto confirmar.
 - **Comentários** — abertos; o Gabriel responde uma vez por semana. Nenhuma resposta é enviada por IA.
 
@@ -154,7 +154,7 @@ Quem pergunta a um assistente de IA, pesquisa na web ou navega no Instagram deve
 
 Política de citação, aviso ao leitor, `direitos:` e exclusão de `raw/` do build estão entregues (ver [Concluído](#concluído)).
 
-- [ ] **Tradução de *O Céu e o Inferno*** — o site publica na íntegra a tradução de Maria Leonor Loureiro (IPEAK), e não há autorização registrada. Consultar o IPEAK; com a resposta, registrar a permissão aqui e na página Sobre ou, se negada, trocar por tradução livre de direitos (conferindo as âncoras com `publish_pentateuco.py --check` e as aspas da wiki). **Motivo:** depende de resposta do IPEAK.
+- [ ] **Tradução de *O Céu e o Inferno*** — o site publica na íntegra a tradução de Maria Leonor Loureiro (IPEAK), e não há autorização registrada. A consulta ao IPEAK está redigida em `docs/divulgacao.md`; com a resposta, registrar a permissão aqui e na página Sobre ou, se negada, trocar por tradução livre de direitos (conferindo as âncoras com `publish_pentateuco.py --check` e as aspas da wiki). **Motivo:** quem consulta é o Gabriel, e a decisão depende da resposta do IPEAK.
 
 A marca `revisao_humana: AAAA-MM-DD` já aparece no rodapé, mas nenhuma página a tem ainda: só o Gabriel pode preenchê-la, ao revisar.
 
@@ -359,6 +359,8 @@ Revisar a cada trimestre.
 - Coautoria mediúnica em `evolucao-em-dois-mundos.md`; personalidades-âncora expandidas (>700 palavras).
 - Pre-flight no `/ingest` (2026-05-04); hook PreToolUse de pre-flight de branch, `qmd get` com offset, rule `convencoes-shell.md` (2026-05-18→20); ergonomia da revisão humana no `/ingest` (2026-05-19).
 - `yt-dlp[default]` + deno resolvem o 403 do YouTube (2026-09).
+- 2027-01-01: Introdução, Prolegômenos, Conclusão e Nota do LE, Introdução do LM e da Gênese, Prefácio e Introdução do ESE publicados (32 citações deixaram de abrir a Kardecpédia); `cite.py` separa os Prolegômenos do item XVII da Introdução.
+- 2027-01-01: busca com palavras do leitor por questão e item (99 → 102 das 110 consultas de conferência; 23 de 29 → 33 de 38 no trecho certo), sugestões ao digitar e definição em destaque; medição de visibilidade, mensagens de divulgação e post de apresentação redigidos.
 - 2026-12-25: *O Consolador* renumerado no raw (o trecho 383–391 fica sem número certo); 15 PDFs duplicados removidos (já tinham `.md`); `obras-pendentes-ingest` retirada; caminho único de áudio e vídeo na rule.
 
 **§2 — Leitor público**

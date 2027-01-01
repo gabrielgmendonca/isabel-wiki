@@ -1,0 +1,36 @@
+{
+  "titulo": "Apresentação (rascunho, falta a revisão do Gabriel)",
+  "posts": [
+    {
+      "id": "0-o-que-e-a-isabel",
+      "tipo": "apresentação",
+      "pagina": "wiki/sobre",
+      "capa": "O que é\na IsAbel?",
+      "chamada": "Uma wiki para estudar a Doutrina Espírita",
+      "quadros": [
+        {
+          "titulo": "O que há na IsAbel?",
+          "texto": "Os cinco livros fundamentais de Kardec, quase na íntegra, o Novo Testamento e páginas de estudo sobre temas como reencarnação, mediunidade e prece. É gratuita e não pede cadastro.",
+          "credito": "isabel.wiki.br, página Sobre a IsAbel"
+        },
+        {
+          "titulo": "Em que ela se apoia?",
+          "texto": "Nos ensinos morais de Jesus, lidos à luz de Kardec. Outros autores complementam. Quando algum diverge, a divergência fica registrada, com as duas posições.",
+          "credito": "isabel.wiki.br, página Sobre a IsAbel"
+        },
+        {
+          "titulo": "Quem escreve?",
+          "texto": "Uma inteligência artificial redige a maior parte das páginas de estudo. Uma pessoa escolhe as fontes, decide as questões doutrinárias e corrige. Os livros de Kardec são transcrições.",
+          "credito": "isabel.wiki.br, página Sobre a IsAbel"
+        },
+        {
+          "titulo": "Dá para confiar?",
+          "texto": "Confira sempre. Cada ensino traz a referência, e quase todas abrem o texto original. A maioria das páginas ainda não passou por revisão humana completa, e cada uma avisa. Na dúvida, vale o livro.",
+          "credito": "isabel.wiki.br, página Sobre a IsAbel"
+        }
+      ],
+      "convite": "Qual é a sua dúvida\nsobre o Espiritismo?",
+      "legenda": "A IsAbel nasceu como ferramenta pessoal de estudo da Doutrina Espírita e de preparação de palestras. Agora está aberta a quem quiser consultá-la.\n\nVocê pode procurar um assunto com as suas palavras, ler Kardec e abrir a passagem de onde vem cada ensino.\n\nO projeto é pessoal: não fala em nome de nenhuma casa ou instituição espírita.\n\nQual é a sua dúvida sobre o Espiritismo? Conte nos comentários.\n\n🔗 A página Sobre a IsAbel está no link da bio.\n\nPost feito com ajuda de IA e revisão humana.\n\n#espiritismo #doutrinaespirita #allankardec #estudoespirita"
+    }
+  ]
+}
