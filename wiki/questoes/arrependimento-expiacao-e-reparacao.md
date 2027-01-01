@@ -1,15 +1,16 @@
 ---
 tipo: questao
-fontes: [C&I, NT]
-tags: [arrependimento, expiacao, reparacao, triade, justica-divina, penas-futuras, obra/ci, autor/kardec, grau/introdutorio, lei/justica-amor-caridade, tema/sofrimento, tema/livre-arbitrio]
-atualizado_em: 2026-06-03
-status: rascunho
+fontes: [C&I, LE, ESE, NT]
+tags: [arrependimento, expiacao, reparacao, triade, justica-divina, penas-futuras, obra/ci, obra/le, obra/ese, autor/kardec, grau/introdutorio, lei/justica-amor-caridade, tema/sofrimento, tema/livre-arbitrio]
+atualizado_em: 2026-12-31
+status: ativo
+revisao_humana: 2026-12-31
 buscas: [o que é expiar um erro, pagar pelos erros da vida espiritismo, não basta pedir perdão para ser perdoado, consertar o mal que fiz espiritismo, arrependimento não é suficiente para apagar erro, diferença entre pedir perdão e reparar dano, como apagar as consequências dos meus erros]
 ---
 
 # Qual a diferença entre arrependimento, expiação e reparação?
 
-Conforme *O Céu e o Inferno* (1ª parte, cap. VII, itens 16–17), arrependimento, expiação e reparação são **três condições necessárias e complementares** para apagar os traços de uma falta. Cada uma cumpre um papel distinto e insubstituível; nenhuma substitui as outras.
+Em *O Céu e o Inferno*, Kardec ensina que arrependimento, expiação e reparação são as **três condições necessárias** para apagar os traços de uma falta e suas consequências (C&I, 1ª parte, cap. VII, item 16). Arrepender-se é reconhecer o erro, expiar é sofrer as consequências dele e reparar é fazer o bem a quem se fez mal. Nenhuma das três substitui as outras.
 
 ## Pergunta
 
@@ -23,54 +24,61 @@ Segundo *O Céu e o Inferno*, qual a diferença entre arrependimento, expiação
 
 ## Comentário de Kardec
 
-Kardec sublinha que a reparação é **a verdadeira lei de reabilitação moral, princípio que, a seu ver, "nenhuma religião proclamou ainda":**
+Em nota ao item 17, Kardec dá à reparação um lugar central:
 
 > "A necessidade da reparação é um princípio de rigorosa justiça que se pode considerar como a verdadeira lei de reabilitação moral dos Espíritos. É uma doutrina que nenhuma religião proclamou ainda." (C&I, 1ª parte, cap. VII, item 17, nota)
 
-Refuta-se assim a ideia de que o arrependimento sozinho — algumas palavras e algumas fórmulas — bastaria para absolver o culpado. A analogia é humana: ninguém se satisfaria com um devedor que, tendo arruinado outrem por abuso de confiança, se limitasse a lamentar sem restituir o que tomou. A justiça de Deus não pode ser inferior à dos homens (C&I, 1ª parte, cap. VII, item 17, nota).
+Kardec responde a quem acha mais cômodo apagar as más ações "com um simples arrependimento, que custa apenas palavras, e com a ajuda de algumas fórmulas". Ninguém ficaria satisfeito se um homem que o arruinou por abuso de confiança se limitasse a dizer que lamenta. A justiça de Deus, pergunta ele, poderia ser inferior à dos homens? (C&I, 1ª parte, cap. VII, item 17, nota)
 
 ## Análise
 
-### Os três papéis distintos
+### Os três papéis
 
-| Elemento | Natureza | Função na economia da justiça divina |
-|----------|----------|--------------------------------------|
-| **Arrependimento** | Movimento interior da alma — reconhecimento da falta | Abre a porta da reabilitação; suaviza a expiação; dá esperança |
-| **Expiação** | Sofrimento físico e moral consequente à falta | Purifica; concentra a atenção do Espírito nas consequências do mal, motivando-o a corrigir-se |
-| **Reparação** | Ato concreto de fazer bem a quem se fez mal | Destrói a causa; anula o efeito; reabilita efetivamente |
+| Elemento | O que é | Papel na justiça divina |
+|----------|---------|-------------------------|
+| **Arrependimento** | Reconhecimento sincero da falta | Dá esperança, suaviza a expiação e prepara a reabilitação |
+| **Expiação** | Sofrimento físico e moral que resulta da falta | Faz o Espírito compreender o mal que causou e o motiva a corrigir-se |
+| **Reparação** | Fazer o bem a quem se fez mal | Anula o efeito da falta, destruindo a causa |
 
-### Onde cada elemento se realiza
+O papel educativo da expiação está no item 7 do mesmo capítulo: o Espírito sofre pelo mal que fez para que, com a atenção concentrada nas consequências desse mal, "compreenda melhor seus inconvenientes e seja motivado a corrigir-se" (C&I, 1ª parte, cap. VII, item 7).
 
-- O **arrependimento** pode ocorrer em qualquer tempo e lugar — na vida corporal ou espiritual (LE, q. 990–994). Se tardio, apenas prolonga o sofrimento, mas nunca é tarde demais: pretender que certos Espíritos nunca se arrependerão seria negar a lei do progresso (LE, q. 1007).
-- A **expiação** pode dar-se em três esferas: nesta vida, na vida espiritual após a morte, ou numa nova existência corpórea. Dura "até que os traços da falta sejam apagados" (C&I, 1ª parte, cap. VII, item 17), e cessa quando o mal não existe mais (C&I, 1ª parte, cap. VII, item 13).
-- A **reparação**, quando não feita nesta vida, implica reencontro reencarnatório: o Espírito reencontra, em existência ulterior, as mesmas pessoas que lhe tiveram queixas, em condições escolhidas por ele mesmo, para fazer-lhes tanto bem quanto lhes fez mal (C&I, 1ª parte, cap. VII, item 17).
+### Quando e onde cada um acontece
 
-### A reparação quando não há vítima direta
-
-Quando a falta não atingiu outrem especificamente, a reparação se faz pela **prática da virtude oposta ao vício**: "cumprindo os deveres que foram negligenciados [...] sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta, benevolente se foi malevolente, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17).
+- O **arrependimento** pode ocorrer na vida corporal ou na espiritual (LE, q. 990). Quando tarda, o sofrimento se prolonga, mas o caminho nunca se fecha: dizer que certos Espíritos nunca se melhorarão "seria negar a lei do progresso" (LE, q. 1007).
+- A **expiação** pode acontecer nesta vida, na vida espiritual ou em nova existência corporal, "até que os traços da falta sejam apagados" (C&I, 1ª parte, cap. VII, item 17). Sua duração depende da melhora do próprio Espírito, porque Deus "cessa de punir quando o mal não existe mais" (C&I, 1ª parte, cap. VII, item 13).
+- A **reparação** pode começar já nesta vida (LE, q. 1000). Se não for feita agora, o Espírito reencontrará as mesmas pessoas em outra existência, em condições escolhidas por ele mesmo, para lhes fazer tanto bem quanto lhes fez mal (C&I, 1ª parte, cap. VII, item 17).
 
 ### Por que o arrependimento sozinho não basta
 
-A objeção recorrente — *basta pedir perdão para ser absolvido* — é respondida pela própria arquitetura moral da tríade: o arrependimento é *subjetivo* (altera o Espírito interiormente); a expiação é *passiva* (o sofrimento é sofrido); só a reparação é *ativa e objetiva* (destrói a causa externa do mal, restaurando o equilíbrio moral violado).
+É comum pensar que basta pedir perdão para ser absolvido. O arrependimento muda a disposição de quem errou, mas o dano feito ao outro continua. *O Livro dos Espíritos* pergunta de que serve humilhar-se diante de Deus ou privar-se de algumas superfluidades "se permanece integral o dano que causou a outrem", e resume: "Só por meio do bem se repara o mal" (LE, q. 1000).
 
-### O gancho neotestamentário: "o amor cobrirá a multidão de pecados" (1Pe 4:8)
+Isso não diminui o valor do arrependimento. A quem só reconhece suas faltas na hora da morte, sem tempo de repará-las, os Espíritos respondem que o arrependimento "lhe apressa a reabilitação, mas não o absolve", e lembram que o futuro jamais se fecha para ele (LE, q. 1002).
 
-A formulação petrina de [[wiki/obras/primeira-epistola-de-pedro|1 Pedro]] 4:8 — "**tende ardente amor uns para com os outros; porque o amor cobrirá a multidão de pecados**" (citação livre de Pv 10:12, retomada também em Tg 5:20) — é o gancho neotestamentário mais limpo da tríade de Kardec arrependimento → expiação → reparação. O "cobrir" petrino **não é apagamento mágico**: é a constatação moral-psicológica de que o **amor ativo opera reparação efetiva**.
+### Como reparar
 
-A articulação com a doutrina espírita é direta:
+**Quando a reparação direta é possível**, ela consiste em fazer o bem à própria pessoa prejudicada. Jesus manda deixar a oferta diante do altar e ir primeiro reconciliar-se com o irmão (Mateus 5:23-24). Kardec comenta essa passagem sob o título "O sacrifício mais agradável a Deus": antes de se apresentar para ser perdoado, "precisa o homem haver perdoado e reparado o agravo que tenha feito a algum de seus irmãos" (ESE, cap. X, item 8). A reconciliação vem antes da oferenda.
 
-- Quando a **reparação direta** é possível (o ofendido está vivo, a falta é localizável), Kardec a impõe como caminho preferencial — fazer bem àquele a quem se fez mal (C&I, 1ª parte, cap. VII, item 17).
-- Quando a reparação direta é **impossível** (o ofendido morreu, a falta foi coletiva e indeterminada, o tempo é irrecuperável, ou a falta atingiu apenas o próprio Espírito), abre-se o caminho da **reparação indireta pela virtude oposta** — "cumprindo os deveres que foram negligenciados [...] sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta" (item 17, in fine). É exatamente esse caminho que 1Pe 4:8 nomeia em vocabulário apostólico: o **amor ativo** "cobre" os pecados porque os **trabalha** — neutraliza-os pela edificação do bem oposto.
+**Quando a pessoa prejudicada já não está ao alcance**, porque morreu ou não pode ser encontrada, a dívida não desaparece nem fica sem solução. O reencontro em outra existência dará ocasião de repará-la (C&I, 1ª parte, cap. VII, item 17). *O Livro dos Espíritos* ensina que, de volta à vida espiritual, o Espírito vê as faltas que cometeu e "busca então uma existência capaz de reparar a que vem de transcorrer" (LE, q. 393). E o *Evangelho* fala do reencontro: frequentemente o Espírito renasce no mesmo meio, "estabelecendo de novo relações com as mesmas pessoas, a fim de reparar o mal que lhes haja feito" (ESE, cap. V, item 11).
 
-Para o estudante, é instrumento didático poderoso: a doutrina de Kardec da reabilitação **não está restrita ao Pentateuco** — tem âncora apostólica direta em Pedro, em [[wiki/obras/epistola-de-tiago|Tiago]] (Tg 2:14–26 — "fé sem obras é morta") e em [[wiki/obras/primeira-epistola-de-joao|João]] (1 Jo 4:7–21 — "Deus é amor"). Os três apóstolos convergem **na mesma tese**: o amor ativo, não a confissão verbal nem o ritual, é o que reabilita.
+**Quando a falta não causou prejuízo direto a alguém**, a reparação se faz cumprindo os deveres negligenciados e praticando o bem contrário ao mal que se fez: "sendo humilde se foi orgulhoso, terno se foi duro, caridoso se foi egoísta, benevolente se foi malevolente, laborioso se foi preguiçoso, útil se foi inútil, temperante se foi dissoluto" (C&I, 1ª parte, cap. VII, item 17).
 
-### Valor prático e social
+### No Novo Testamento
 
-Kardec vislumbra o efeito civilizador dessa compreensão:
+> "Mas, sobretudo, tende ardente amor uns para com os outros; porque o amor cobrirá a multidão de pecados." (1 Pedro 4:8)
+
+A [[wiki/obras/primeira-epistola-de-pedro|primeira carta de Pedro]] traz esse conselho, que ajuda a entender a reparação. A frase lembra um provérbio antigo, "o amor cobre todos os pecados" (Provérbios 10:12).
+
+À luz do ensino de Kardec, podemos ler esse "cobrir" como o trabalho do bem que repara o mal. O amor não esconde a falta nem dispensa de corrigi-la: ele leva a agir em favor do outro.
+
+Outras duas cartas ajudam nessa leitura. A [[wiki/obras/epistola-de-tiago|de Tiago]] afirma que "a fé sem obras é morta" (Tiago 2:26), e a [[wiki/obras/primeira-epistola-de-joao|primeira de João]] adverte que quem diz amar a Deus e odeia o irmão é mentiroso (1 João 4:20). Nos três textos, o amor e a fé se mostram na maneira de tratar o próximo.
+
+### Na vida de cada dia
+
+Kardec esperava que essa compreensão tivesse efeito sobre toda a sociedade:
 
 > "Quando essa perspectiva da reparação for inculcada na crença das massas, será um freio muito mais poderoso do que a do inferno e das penas eternas, porque se refere à atualidade da vida, e o homem compreenderá a razão de ser das circunstâncias penosas em que se acha colocado." (C&I, 1ª parte, cap. VII, item 17, nota)
 
-Para o estudo e a palestra, a tríade oferece chave interpretativa para as provas da vida presente: circunstâncias difíceis podem ser compreendidas não como castigo cruel ou acaso, mas como oportunidade de reparação ativa — o caminho concreto de progresso ao alcance de cada Espírito, a cada instante.
+As circunstâncias difíceis da vida presente podem, assim, ser vistas como ocasião de reparar e progredir, e não como castigo cruel ou acaso. E não é preciso esperar outra existência: quem reconhece um erro hoje pode começar a repará-lo hoje.
 
 ## Conceitos relacionados
 
@@ -86,5 +94,7 @@ Para o estudo e a palestra, a tríade oferece chave interpretativa para as prova
 
 ## Fontes
 
-- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII — "Código penal da vida futura", itens 16–17 (e nota). Trad. Maria Leonor Loureiro. IPEAK.
-- Kardec, Allan. *O Livro dos Espíritos*. Parte 4, cap. II, q. 990–994. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Céu e o Inferno*. 1ª parte, cap. VII, "Código penal da vida futura", itens 7, 13, 16 e 17 (com a nota). Trad. Maria Leonor Loureiro. IPEAK.
+- Kardec, Allan. *O Livro dos Espíritos*. Parte 2, cap. VII, q. 393; Parte 4, cap. II, q. 990, 1000, 1002 e 1007. Trad. Guillon Ribeiro. FEB.
+- Kardec, Allan. *O Evangelho segundo o Espiritismo*. Cap. V, item 11; cap. X, "O sacrifício mais agradável a Deus", itens 7 e 8. Trad. Guillon Ribeiro. FEB.
+- Bíblia, Almeida Corrigida Fiel: Mateus 5:23-24; Tiago 2:26; 1 Pedro 4:8; 1 João 4:20; Provérbios 10:12.

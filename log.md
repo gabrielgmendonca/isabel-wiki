@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2026-12-31] revisão | Arrependimento, expiação e reparação
+
+[[wiki/questoes/arrependimento-expiacao-e-reparacao]] passou de rascunho a ativo e foi lida por inteiro e aprovada pelo Gabriel: linguagem mais simples, sem travessões, e citações conferidas com o texto original. Entrou "O sacrifício mais agradável a Deus" (ESE, cap. X, item 8). Correção: a página aplicava a "virtude oposta" também a quando o ofendido já morreu; no item 17 de C&I, ela vale para faltas sem prejuízo direto, e a reparação não feita fica para o reencontro em outra existência. O mesmo acerto foi feito em [[wiki/obras/primeira-epistola-de-pedro]] (4:8).
+
 ## [2026-12-31] estudo | Ano Novo, a partir de *Palavras de Vida Eterna*, cap. 1
 
 Página nova: [[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1]], lida e aprovada pelo Gabriel depois de revisão com dois agentes (fidelidade às fontes e leitura). Correção em [[wiki/obras/revista-espirita-1862]]: a "Resposta à mensagem de ano novo dos Espíritas lioneses" (fev/1862) é carta assinada por Kardec, e não ditado de Erasto; a epístola de Erasto aos lioneses é de out/1861.
