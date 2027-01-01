@@ -10,7 +10,7 @@ index: false
 
 # Páginas citadas nas redes
 
-Veio do [Instagram](https://www.instagram.com/isabel.wiki.br/) ou do Facebook? Continue aqui a leitura.
+Veio do [Instagram](https://www.instagram.com/isabel.wiki.br/) ou do [Facebook](https://www.facebook.com/profile.php?id=61598096142231)? Continue aqui a leitura.
 
 ## Ano novo, vida nova?
 

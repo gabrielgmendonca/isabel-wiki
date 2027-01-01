@@ -1,3 +1,4 @@
+import { REDES } from "./redes"
 import { tagLabel } from "./tagLabels"
 import { i18n } from "../i18n"
 import { FullSlug, joinSegments, pathToRoot, simplifySlug } from "../util/path"
@@ -21,7 +22,7 @@ const LICENCA = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br"
 function dadosEstruturados(site: string, url: string, titulo: string, descricao: string, fileData: QuartzComponentProps["fileData"]) {
   const slug = fileData.slug!
   const comum = { "@context": "https://schema.org", url, name: titulo, description: descricao, inLanguage: "pt-BR", isAccessibleForFree: true }
-  const projeto = { "@type": "Organization", name: "IsAbel — Wiki Espírita", url: `${site}/`, logo: `${site}/static/icon.png` }
+  const projeto = { "@type": "Organization", name: "IsAbel — Wiki Espírita", url: `${site}/`, logo: `${site}/static/icon.png`, sameAs: Object.values(REDES) }
   if (slug === "index") return { ...comum, "@type": "WebSite", publisher: projeto, license: LICENCA }
   const pagina = { ...comum, isPartOf: { "@type": "WebSite", name: projeto.name, url: projeto.url } }
   if (slug.startsWith("tags/") || slug.endsWith("/index")) return { ...pagina, "@type": "CollectionPage" }

@@ -4,6 +4,7 @@ import glossaryStyle from "./styles/glossary.scss"
 import typographyStyle from "./styles/typography.scss"
 import { FullSlug, resolveRelative } from "../util/path"
 import { INTEGRAL, proveniencia } from "./origemTexto"
+import { REDES } from "./redes"
 
 interface Options {
   repositorio: string
@@ -25,6 +26,10 @@ export default ((opts: Options) => {
           <p>Um projeto pessoal de estudo da Doutrina Espírita, aberto a quem quiser consultar.</p>
           <p>
             <a href={sobre}>Quem faz, como é escrito e quais traduções usamos</a>
+          </p>
+          <p>
+            Acompanhe no <a rel="me" href={REDES.Instagram}>Instagram</a> e no{" "}
+            <a rel="me" href={REDES.Facebook}>Facebook</a>.
           </p>
         </div>
         <div>
