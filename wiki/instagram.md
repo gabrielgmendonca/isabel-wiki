@@ -10,14 +10,25 @@ index: false
 
 # Páginas citadas no Instagram
 
-Veio do perfil [@isabel.wiki.br](https://www.instagram.com/isabel.wiki.br/)? Aqui estão as páginas de cada publicação, da mais recente para a mais antiga.
+Veio do perfil [@isabel.wiki.br](https://www.instagram.com/isabel.wiki.br/)? Continue aqui a leitura.
 
-- **Ano novo, vida nova?** [[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1|Ano Novo: recomeçar]]
+## Ano novo, vida nova?
+
+O que Emmanuel e Kardec dizem sobre recomeçar, com perguntas para a virada do ano e uma canção.
+
+**[[wiki/aprofundamentos/ano-novo-recomecar-palavras-de-vida-eterna-1|Ler a página completa]]**
+
+%%
+Posts ainda não publicados: tirar daqui no dia de cada um; o mais recente fica no destaque acima.
+
 - **Por que Jesus pediu para não julgar?** [[wiki/conceitos/nao-julgar|Não julgar]]
 - **Os animais têm alma?** [[wiki/conceitos/alma-dos-animais|Alma dos animais]]
 - **O que é Deus?** [[wiki/conceitos/deus|Deus]]
+%%
 
-Tem outra dúvida? Procure na [[index|página inicial]] ou comece pelos [[wiki/trilhas/primeiros-passos|primeiros passos]].
+## Novo por aqui?
+
+Comece pelos [[wiki/trilhas/primeiros-passos|primeiros passos]] ou procure a sua dúvida na [[index|página inicial]].
 
 ## Fontes
 
