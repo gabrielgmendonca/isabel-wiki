@@ -31,9 +31,11 @@ Fazer as mesmas perguntas a cada rodada, em conversa nova, sem citar a IsAbel. A
 |---|---|---|---|
 | 2027-01-01 | busca na web do Claude | 1 a 5 e "isabel.wiki.br wiki espírita IsAbel" | 0 de 6: nem pelo próprio nome |
 
-As perguntas 6 a 20 não foram feitas em 2027-01-01: se o nome do site não o traz, ele não está nesse índice. Próxima rodada, com as 20 e em todos os assistentes: **um a dois meses depois do envio do sitemap**.
+As perguntas 6 a 20 não foram feitas em 2027-01-01: se o nome do site não o traz, ele não está nesse índice. Próxima rodada, com as 20 e em todos os assistentes: **um a dois meses depois do envio do sitemap** (enviado até 2027-01-01), ou seja, a partir de fevereiro de 2027.
 
 ## Mensagem a casas espíritas, canais e blogs
+
+Em espera: o Gabriel decidiu em 2027-01-01 não divulgar por ora.
 
 > Olá! Sou o Gabriel Mendonça, do Rio de Janeiro. Mantenho a IsAbel (https://isabel.wiki.br), uma wiki gratuita de estudo da Doutrina Espírita. Ela traz os livros fundamentais de Kardec com link para cada questão e item, o Novo Testamento e páginas de estudo por assunto, com a referência de cada ensino.
 >
@@ -52,5 +54,3 @@ As perguntas 6 a 20 não foram feitas em 2027-01-01: se o nome do site não o tr
 > Obrigado pelo trabalho de vocês e pela atenção.
 >
 > Gabriel Mendonça
-
-Antes de enviar, confirmar que `contato@isabel.wiki.br` recebe a resposta, ou escrever do e-mail pessoal.

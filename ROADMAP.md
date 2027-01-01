@@ -14,7 +14,7 @@ O que dependia só de código foi feito em 2026-12-25 e 2027-01-01. O que resta 
 1. **★ Conferir uma amostra e promover os rascunhos** (§5) — é o que destrava o resto: enquanto a fila não baixa, conteúdo novo só a aumenta.
 2. **Escolher a próxima obra** (§1.1) e o próximo bloco do LE (§3) — as escolhas são editoriais; a escrita vem depois.
 3. **Testar com gente e aparelho** (§2, §7) — leitor de tela, celular e projetor.
-4. **Divulgar** (§7) — enviar o sitemap aos buscadores e as mensagens já redigidas; depois, revisar o piloto do Instagram.
+4. **Divulgar** (§7) — revisar o piloto do Instagram; medir de novo a partir de fevereiro.
 
 ---
 
@@ -47,7 +47,6 @@ Sem item aberto. O caminho único de áudio e vídeo está em `.claude/regras/sc
 - [~] **Acessibilidade para leitores de tela** — landmarks, `role="note"` nos avisos, `aria-live` no tamanho de letra, `title` nos vídeos e check `alt_text` entregues. Falta validar com VoiceOver e NVDA. **Motivo:** o teste é ouvir a página; código não o substitui.
 - [~] **Tags `tema/*`** — os 12 valores foram auditados em 2026-12-25 e ficam: nenhum par coincide em mais de 45% das páginas, e `obsessao` é tag livre, dentro de `tema/mediunidade` só em parte. As 5 páginas acima do teto de 3 foram corrigidas, e 2 marcações sem apoio no texto, retiradas. Falta reler as demais marcações fracas. **Motivo:** contar palavras não decide (parábola fala de Jesus sem nomeá-lo); fazer ao tocar cada página.
 
-- [ ] **E-mail `contato@isabel.wiki.br`** — em 2027-01-01 o domínio já aponta para um serviço de encaminhamento (ImprovMX). Falta mandar uma mensagem de teste e ver se chega. **Motivo:** só o Gabriel vê a caixa de destino.
 - **Prefácio de *O Céu e o Inferno*: não publicar por ora** — as demais partes fora dos capítulos já têm página; esta é da tradução sem autorização registrada (§8), e não convém publicar mais texto dela antes da resposta. Uma citação fica sem link.
 - [ ] **Novo desenho: ver leitores usando** — pedir a duas ou três pessoas idosas que achem uma resposta e aumentem a letra, sem ajuda. **Motivo:** foi conferido só em navegador de computador e em simulação de celular.
 
@@ -130,8 +129,8 @@ Quem pergunta a um assistente de IA, pesquisa na web ou navega no Instagram deve
 
 **Ser encontrada por buscadores e assistentes.** Feito no código: `robots.txt` (busca e treinamento liberados), endereço canônico, dados estruturados e `llms.txt`, conferidos no deploy. Falta:
 
-- [ ] **Cadastrar o domínio** — em 2027-01-01 o domínio já tem duas verificações do Google. Falta confirmar que o sitemap (`https://isabel.wiki.br/sitemap.xml`) foi enviado no Search Console e cadastrar no Bing Webmaster Tools, que importa do Google. **Motivo:** depende das contas do Gabriel. É o item de maior efeito: o site ainda não aparece nem quando se busca pelo nome.
-- [ ] **Links de outros sites** — casas espíritas, federativas, canais e blogs. A mensagem está pronta em `docs/divulgacao.md`. **Motivo:** quem envia é o Gabriel.
+- [ ] **Bing Webmaster Tools** — o sitemap já foi enviado pelo Gabriel (confirmado em 2027-01-01). Falta confirmar se o Bing também foi cadastrado; ele importa do Google Search Console. **Motivo:** depende da conta do Gabriel.
+- **Links de outros sites: não fazer por ora** (decisão do Gabriel, 2027-01-01). A mensagem a casas espíritas, canais e blogs fica pronta em `docs/divulgacao.md`.
 - [ ] **Medir de novo** — as 20 perguntas e a primeira medição (0 de 6, só na busca do Claude) estão em `docs/divulgacao.md`. **Motivo:** repetir antes de um a dois meses do envio do sitemap só mostraria zero; e ChatGPT, Gemini e Perplexity pedem as contas do Gabriel.
 - **MCP em espera** — só alcança quem instala o conector e exige hospedagem. Reabrir se houver interesse; o diferencial seria conferir citação de Kardec. Plugin ou GPT próprio: não fazer antes disso.
 
@@ -361,6 +360,7 @@ Revisar a cada trimestre.
 - `yt-dlp[default]` + deno resolvem o 403 do YouTube (2026-09).
 - 2027-01-01: Introdução, Prolegômenos, Conclusão e Nota do LE, Introdução do LM e da Gênese, Prefácio e Introdução do ESE publicados (32 citações deixaram de abrir a Kardecpédia); `cite.py` separa os Prolegômenos do item XVII da Introdução.
 - 2027-01-01: busca com palavras do leitor por questão e item (99 → 102 das 110 consultas de conferência; 23 de 29 → 33 de 38 no trecho certo), sugestões ao digitar e definição em destaque; medição de visibilidade, mensagens de divulgação e post de apresentação redigidos.
+- 2027-01-01: `contato@isabel.wiki.br` recebendo mensagens; sitemap enviado (confirmados pelo Gabriel).
 - 2026-12-25: *O Consolador* renumerado no raw (o trecho 383–391 fica sem número certo); 15 PDFs duplicados removidos (já tinham `.md`); `obras-pendentes-ingest` retirada; caminho único de áudio e vídeo na rule.
 
 **§2 — Leitor público**
