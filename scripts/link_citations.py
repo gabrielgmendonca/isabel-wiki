@@ -55,6 +55,15 @@ KARDEC_RE = re.compile(
     r"\(\s*(?P<sigla>LE|LM|ESE|C&I|Gênese|Genese)\b(?P<rest>[^)]*)\)"
 )
 
+# Citação sem sigla, "(q. 330-343)": só obra com questões numeradas pode ser a dona, e
+# é a última citada antes dela no texto. Liga apenas quando essa obra é o LE.
+SEM_SIGLA_RE = re.compile(r"\((?P<rest>q\.\s*\d+[^()]*)\)")
+DONA_LE_RE = re.compile(r"\bLE\b|Livro dos Esp[íi]ritos")
+DONA_OUTRA_RE = re.compile(
+    r"Consolador|Leis de Amor|Plantão de Respostas|O que é o Espiritismo|\bOQE\b|\*[^*\n]+\*[^()\n]{0,40}\bq\.",
+    re.IGNORECASE,
+)
+
 PART_NUM_RE = re.compile(r"(?P<n>[1-5])\s*[ªa°]?\s*parte", re.IGNORECASE)
 CAP_RE      = re.compile(r"caps?\.\s*(?P<r>[ivxlcdm]+)\b", re.IGNORECASE)
 Q_RE        = re.compile(r"q\.\s*(?P<n>\d+)")
@@ -362,10 +371,32 @@ def link_kardec(mapping: dict, anchors: dict | None = None) -> callable:
     return repl
 
 
-def revista_url(mapping: dict, mes_raw: str, ano_raw: str) -> str | None:
+def link_sem_sigla(text: str, anchors: dict | None) -> str:
+    """"(q. 358)" → link para o LE, se o LE é a última obra de questões citada antes."""
+    if not anchors:
+        return text
+    prefix = anchors.get("_prefix", "wiki/pentateuco")
+    seguras = [m.span() for m in SAFE_RE.finditer(text)]
+    ultima = lambda rx, fim: max((m.start() for m in rx.finditer(text, 0, fim)), default=-1)
+
+    def repl(m: re.Match) -> str:
+        if any(a <= m.start() < b for a, b in seguras):
+            return m.group(0)
+        le = ultima(DONA_LE_RE, m.start())
+        if le < 0 or ultima(DONA_OUTRA_RE, m.start()) > le or OUTRA_OBRA_RE.search(m.group("rest")):
+            return m.group(0)
+        ipath = kardec_internal_path(anchors, "LE", m.group("rest"))
+        return f"[[{prefix}/{ipath}|{m.group(0)}]]" if ipath else m.group(0)
+
+    return SEM_SIGLA_RE.sub(repl, text)
+
+
+def revista_url(mapping: dict, mes_raw: str, ano_raw: str, titulo: str = "") -> str | None:
     """Resolve (RE, mês/ano) → URL.
 
     Estratégia:
+      0. Se a citação traz o título entre aspas e ele casa com um só artigo do
+         mês, retorna a URL desse artigo.
       1. Se o mês casa com algum artigo daquele ano, retorna a URL do
          **primeiro artigo do mês** (proximidade máxima dentro do que a
          Kardecpédia expõe — não há âncora por página da revista).
@@ -376,9 +407,15 @@ def revista_url(mapping: dict, mes_raw: str, ano_raw: str) -> str | None:
         return None
     mes = MONTHS_NORM.get(mes_raw.lower())
     if mes:
-        for art in ano.get("artigos", []):
-            if art.get("mes") == mes:
-                return art.get("url") or ano.get("url")
+        do_mes = [a for a in ano.get("artigos", []) if a.get("mes") == mes]
+        alvo = slugify(titulo)
+        if alvo:
+            urls = {a["url"] for a in do_mes if a.get("url")
+                    and f"-{alvo}-" in f"-{a['url'].rstrip('/').rsplit('/', 1)[-1]}-"}
+            if len(urls) == 1:
+                return urls.pop()
+        if do_mes:
+            return do_mes[0].get("url") or ano.get("url")
     return ano.get("url")
 
 
@@ -387,7 +424,8 @@ def link_revista(mapping: dict | None) -> callable:
         return lambda m: m.group(0)
     def repl(m: re.Match) -> str:
         original = m.group(0)
-        url = revista_url(mapping, m.group("mes"), m.group("ano"))
+        titulo = re.search(r'["“]([^"”]+)["”]', original)
+        url = revista_url(mapping, m.group("mes"), m.group("ano"), titulo.group(1) if titulo else "")
         return f"[{original}]({url})" if url else original
     return repl
 
@@ -448,6 +486,7 @@ def transform(
     biblia_mapping: dict | None = None,
     pentateuco_anchors: dict | None = None,
 ) -> str:
+    text = link_sem_sigla(text, pentateuco_anchors)
     repl_kardec = link_kardec(mapping, pentateuco_anchors)
     repl_revista = link_revista(revista_mapping)
     repl_biblia = link_biblia(biblia_mapping)

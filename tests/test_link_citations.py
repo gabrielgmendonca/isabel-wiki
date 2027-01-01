@@ -469,5 +469,45 @@ class DeepLinkTests(unittest.TestCase):
         self.assertIn("[(LM, item 230)](https://example.test/lm/230)", out)
 
 
+class RevistaPorTituloTests(unittest.TestCase):
+    REVISTA = {"anos": {"1858": {"url": "https://k.test/1858", "artigos": [
+        {"mes": "marco", "url": "https://k.test/1/a-pluralidade-dos-mundos"},
+        {"mes": "marco", "url": "https://k.test/2/o-dr-xavier-diversas-questoes"}]}}}
+
+    def ligar(self, t: str) -> str:
+        return transform(t, make_mapping(), set(), revista_mapping=self.REVISTA)
+
+    def test_titulo_abre_o_artigo(self) -> None:
+        self.assertIn("(https://k.test/2/", self.ligar('(RE, mar/1858, "O Dr. Xavier")'))
+
+    def test_titulo_desconhecido_cai_no_primeiro_do_mes(self) -> None:
+        self.assertIn("(https://k.test/1/", self.ligar('(RE, mar/1858, "Outro")'))
+
+
+class SemSiglaTests(unittest.TestCase):
+    """"(q. N)" sem a sigla abre o LE só quando o LE é a última obra de questões citada."""
+
+    ANCORAS = {"_prefix": "wiki/pentateuco", "LE": {"questions": {
+        "330": "livro-dos-espiritos/parte-2-cap-vii#q-330", "358": "livro-dos-espiritos/parte-2-cap-vii#q-358"}}}
+
+    def ligar(self, texto: str) -> str:
+        return transform(texto, make_mapping(), set(), pentateuco_anchors=self.ANCORAS)
+
+    def test_depois_do_le_vira_link(self) -> None:
+        out = self.ligar("No Livro dos Espíritos, o regresso ao corpo (q. 330-343).")
+        self.assertIn("[[wiki/pentateuco/livro-dos-espiritos/parte-2-cap-vii#q-330|(q. 330-343)]]", out)
+
+    def test_depois_do_consolador_fica_intacta(self) -> None:
+        t = "Como no LE, q. 358, *O Consolador* trata disso (q. 330)."
+        self.assertIn("disso (q. 330).", self.ligar(t))
+
+    def test_sem_obra_antes_fica_intacta(self) -> None:
+        self.assertEqual(self.ligar("O regresso (q. 330)."), "O regresso (q. 330).")
+
+    def test_em_titulo_e_codigo_fica_intacta(self) -> None:
+        t = "O LE ensina.\n\n### O aborto (q. 358)\n\n`(q. 358)`"
+        self.assertEqual(self.ligar(t), t)
+
+
 if __name__ == "__main__":
     unittest.main()

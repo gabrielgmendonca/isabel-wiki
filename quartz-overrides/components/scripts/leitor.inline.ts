@@ -44,17 +44,18 @@ const baixar = (url: string) => {
 /** número da âncora: "#q-93", "#item-7", "#42" (versículo) */
 const partes = (ancora: string) => ancora.match(/^((?:q|item)-)?(\d+)$/)
 
-/** o trecho sob a âncora; "42–44" na referência traz também os seguintes */
-function trecho(doc: Document, ancora: string, texto: string): { nos: HTMLElement[]; fim: number } {
+/** o trecho sob a âncora; "42–44" na referência traz também os seguintes, até onde o
+ * capítulo for. `pedido` é o fim citado: maior que `fim` quando a faixa passa do capítulo */
+function trecho(doc: Document, ancora: string, texto: string): { nos: HTMLElement[]; fim: number; pedido: number } {
   const [, prefixo = "", num] = partes(ancora) ?? []
   const inicio = Number(num)
   const ate = texto.match(new RegExp(`(?:^|\\D)${inicio}\\s*[–-]\\s*(\\d+)`))
-  const fim = ate && Number(ate[1]) > inicio ? Math.min(Number(ate[1]), inicio + 9) : inicio
+  const fim = ate && Number(ate[1]) > inicio ? Number(ate[1]) : inicio
   const nos: HTMLElement[] = []
   let ultimo = inicio
   for (let n = inicio; n <= fim; n++) {
     const h = doc.getElementById(prefixo + n)
-    if (!h) break
+    if (!h) continue // o LE salta o nº 1011; fora do capítulo, não há o que mostrar
     ultimo = n
     if (fim > inicio) nos.push(cria("h4", "", h.textContent ?? ""))
     for (let e = h.nextElementSibling; e && e.tagName !== "H2"; e = e.nextElementSibling) {
@@ -64,7 +65,7 @@ function trecho(doc: Document, ancora: string, texto: string): { nos: HTMLElemen
       nos.push(c)
     }
   }
-  return { nos, fim: ultimo }
+  return { nos, fim: ultimo, pedido: fim }
 }
 
 function copiar(botao: HTMLButtonElement, texto: () => string) {
@@ -88,7 +89,7 @@ async function montar(link: HTMLAnchorElement): Promise<{ titulo: string; corpo:
   const ancora = decodeURIComponent(url.hash.slice(1))
   url.hash = ""
   const doc = await baixar(url.toString())
-  const { nos, fim } = trecho(doc, ancora, link.textContent ?? "")
+  const { nos, fim, pedido } = trecho(doc, ancora, link.textContent ?? "")
   if (nos.length === 0) throw new Error("trecho não encontrado")
   const n = Number(partes(ancora)![2])
   const unidade = ancora.startsWith("q-") ? ["Questão", "Questões"] : ancora.startsWith("item-") ? ["Item", "Itens"] : ["Versículo", "Versículos"]
@@ -109,7 +110,10 @@ async function montar(link: HTMLAnchorElement): Promise<{ titulo: string; corpo:
   const ref = local ? `${local}, ${u} ${n}${fim > n ? `–${fim}` : ""}` : (link.textContent ?? "").replace(/[()]/g, "")
   copiar(cp, () => `${textoDe(nos)}\n(${ref})`)
   acoes.append(abrir, cp)
-  corpo.append(p, ...nos, acoes)
+  corpo.append(p, ...nos)
+  // a referência continua no capítulo seguinte: dizer, em vez de parar em silêncio
+  if (pedido > fim) corpo.append(cria("p", "nota", `A referência vai até ${pedido}; o restante está no capítulo seguinte do livro.`))
+  corpo.append(acoes)
   return { titulo: livro ?? capitulo ?? "Texto original", corpo }
 }
 
