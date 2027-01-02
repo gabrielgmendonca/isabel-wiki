@@ -6,7 +6,7 @@ Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
 ## [2027-01-02] revisão | Suicídio, reescrita
 
-[[wiki/conceitos/suicidio]] foi refeita contra as fontes e ainda não teve leitura humana. Abre com o CVV (188); distingue o que Kardec diz valer para todos do que só ocorre com alguns (LE, q. 957); traz a prece por quem partiu (ESE, cap. XXVIII, itens 71 e 72) e o que diminui a responsabilidade (LE, q. 944, a, 949 e 952, a); registra com aviso onde André Luiz e Léon Denis diferem de Kardec.
+[[wiki/conceitos/suicidio]] foi refeita contra as fontes e ajustada com as observações de Gabriel: doença e vício não servem de desculpa (LE, q. 848; RE, jul/1862), o suicídio como "mal social" e a fala de Chico Xavier no Pinga-Fogo com o tempo exato. Abre com o CVV (188); distingue o que Kardec diz valer para todos do que só ocorre com alguns (LE, q. 957); traz a prece por quem partiu (ESE, cap. XXVIII, itens 71 e 72) e o que diminui a responsabilidade (LE, q. 944, a, 949 e 952, a); registra com aviso onde André Luiz e Léon Denis diferem de Kardec.
 
 ## [2027-01-01] revisão | Aborto, reescrito
 
