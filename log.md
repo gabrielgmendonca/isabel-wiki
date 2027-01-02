@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2027-01-02] revisão | Aborto, ajustes
+
+[[wiki/aprofundamentos/aborto]] cita a resposta de Kardec aos que acusavam o Espiritismo de defender o aborto (RE, jun/1863), traz a fala de Chico Xavier com o tempo exato e apresenta Emmanuel, André Luiz e Joanna de Ângelis sem tom de crítica. Continua em rascunho.
+
 ## [2027-01-02] revisão | Suicídio, reescrita
 
 [[wiki/conceitos/suicidio]] foi refeita contra as fontes e ajustada com as observações de Gabriel: doença e vício não servem de desculpa (LE, q. 848; RE, jul/1862), o suicídio como "mal social" e a fala de Chico Xavier no Pinga-Fogo com o tempo exato. Abre com o CVV (188); distingue o que Kardec diz valer para todos do que só ocorre com alguns (LE, q. 957); traz a prece por quem partiu (ESE, cap. XXVIII, itens 71 e 72) e o que diminui a responsabilidade (LE, q. 944, a, 949 e 952, a); registra com aviso onde André Luiz e Léon Denis diferem de Kardec.

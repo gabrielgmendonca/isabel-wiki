@@ -2,7 +2,7 @@
 tipo: aprofundamento
 fontes: [LE, ESE, C&I, Gênese, RE, Emmanuel/Chico Xavier, André Luiz/Chico Xavier, André Luiz/Chico Xavier+Waldo Vieira, Joanna de Ângelis/Divaldo Franco, Manoel Philomeno de Miranda/Divaldo Franco, Chico Xavier, Divaldo Franco, FEB]
 tags: [aborto, encarnacao, perispirito, planejamento-reencarnatorio, lei/reproducao, lei/destruicao, obra/le, obra/ese, obra/ci, obra/genese, obra/re, autor/kardec, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/joanna-de-angelis, autor/divaldo-franco, grau/avancado, tema/encarnacao, tema/sociedade]
-atualizado_em: 2027-01-01
+atualizado_em: 2027-01-02
 status: rascunho
 buscas: [aborto antes de nascer, quando o espírito entra no corpo, feto tem alma, aborto em caso de risco pra mãe, espiritismo sobre aborto, aborto em caso de estupro espiritismo, anencéfalo espiritismo, fiz um aborto e me arrependi, perdi o bebê na gravidez, aborto terapêutico andré luiz]
 ---
@@ -47,6 +47,8 @@ O fundamento mais amplo está na [[wiki/conceitos/leis-morais/lei-de-justica-amo
 
 Crime, aqui, é falta perante a lei de Deus. E nem toda falta pesa igual: Deus "julga mais pela intenção do que pelo fato" (LE, q. 747), e a responsabilidade "é proporcional aos meios de que ele dispõe para compreender o bem e o mal" (LE, q. 637, comentário). O medo, o abandono e a pressão não tornam o ato um bem, mas Deus os conhece, e nós quase nunca.
 
+Kardec voltou ao assunto na *Revista Espírita*, ao responder a críticos que acusavam o Espiritismo de defender o aborto, o adultério e o suicídio. Segundo ele, a doutrina faz o contrário: "demonstra peremptoriamente a sua criminalidade e as funestas consequências para o futuro" (RE, jun/1863, "Algumas refutações").
+
 ### Quando a vida da mãe corre perigo
 
 Kardec perguntou se haveria crime em sacrificar a criança para salvar a mãe:
@@ -77,13 +79,13 @@ A Federação Espírita Brasileira reuniu no livreto [*Aborto, não!*](https://v
 
 Ele fala do aborto "praticado exclusivamente pela fuga ao dever" (Emmanuel / Chico Xavier, *Vida e Sexo*, cap. 17). Em outra página, que comenta a questão 358, repete a exceção de Kardec: erro deplorável é o aborto "sem apoio no impositivo de salvação da vida materna" (Emmanuel / Chico Xavier, *Chico Xavier pede licença*, cap. 31).
 
-Em *Religião dos Espíritos*, o tom é mais duro: "a vítima não tem voz para suplicar piedade" (Emmanuel / Chico Xavier, *Religião dos Espíritos*, cap. 2).
+Em *Religião dos Espíritos*, ele fala em defesa de quem não pode se defender: "a vítima não tem voz para suplicar piedade" (Emmanuel / Chico Xavier, *Religião dos Espíritos*, cap. 2).
 
 ### André Luiz: as marcas no perispírito
 
 [[wiki/personalidades/andre-luiz|André Luiz]] afirma que o aborto provocado "sem necessidade terapêutica" é sempre seguido, na mulher, de choques no corpo espiritual e de angústia depois da morte. O homem que participou também responde, em geral já na existência seguinte (André Luiz / Chico Xavier e Waldo Vieira, *Evolução em Dois Mundos*, 2ª parte, cap. 14). Em *Ação e Reação*, o assistente [[wiki/personalidades/silas|Silas]] chama o ato de "doloroso crime" e cita doenças que a mulher pode sofrer (André Luiz / Chico Xavier, *Ação e Reação*, cap. 15).
 
-Ele atribui à mulher uma responsabilidade "muito maior" que a do homem (André Luiz / Chico Xavier e Waldo Vieira, *Evolução em Dois Mundos*, 2ª parte, cap. 14). Kardec não faz essa diferença: diz "uma mãe, ou quem quer que seja" (LE, q. 358).
+Ele considera "muito maior" a responsabilidade da mulher (André Luiz / Chico Xavier e Waldo Vieira, *Evolução em Dois Mundos*, 2ª parte, cap. 14). Em Kardec, a resposta reúne todos os envolvidos, sem comparar o peso de cada um: "uma mãe, ou quem quer que seja" (LE, q. 358).
 
 Há também uma história em que o aborto foi indicado por médicos. Em *E a Vida Continua…*, [[wiki/personalidades/evelina-serpa|Evelina]] engravida com os rins e o coração comprometidos, e os ginecologistas aconselham o aborto terapêutico, que ela e o marido aceitam com "imensa mágoa" (André Luiz / Chico Xavier, *E a Vida Continua…*, cap. 1). O narrador não a acusa, e ela é uma das figuras mais nobres do livro. É o caso da questão 359 visto por dentro.
 
@@ -95,11 +97,16 @@ Há também uma história em que o aborto foi indicado por médicos. Em *E a Vid
 
 ### Joanna de Ângelis: prevenir e acolher
 
-[[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] também é severa e também mantém a exceção. Condena o abortamento "com exceção daquele que tem por objetivo salvar a existência da gestante" (Joanna de Ângelis / Divaldo Franco, *Constelação Familiar*, cap. 23). Recomenda recorrer antes aos meios que impedem a fecundação e pede que o Espírito de uma gestação não planejada seja "recebido com carinho" (Joanna de Ângelis / Divaldo Franco, *Constelação Familiar*, cap. 23).
+[[wiki/personalidades/joanna-de-angelis|Joanna de Ângelis]] também defende a vida que começa e mantém a exceção. Condena o abortamento "com exceção daquele que tem por objetivo salvar a existência da gestante" (Joanna de Ângelis / Divaldo Franco, *Constelação Familiar*, cap. 23). Recomenda recorrer antes aos meios que impedem a fecundação e pede que o Espírito de uma gestação não planejada seja "recebido com carinho" (Joanna de Ângelis / Divaldo Franco, *Constelação Familiar*, cap. 23).
 
 ### Um caso contado por Chico Xavier
 
-Na televisão, em 1971, [[wiki/personalidades/chico-xavier|Chico Xavier]] falou de uma senhora que conhecera em 1936 e que fizera seis abortos. "Não era uma criatura perversa, mas entendia que estava agindo bem." Ele a viu depois em sofrimento no mundo espiritual e, mais tarde, reencarnada e sem poder ter filhos. A explicação que recebeu de André Luiz termina em esperança: pelo desejo de ser mãe, ela se recuperaria "para ser mãe em vida próxima" (Chico Xavier, *Pinga-Fogo II*, 1:38:12–1:41:48). É a história de uma pessoa: a infertilidade de alguém não indica um aborto no passado. O relato completo está em [[wiki/obras/pinga-fogo/sexualidade-e-familia|Sexualidade e família no Pinga-Fogo]].
+Na televisão, em 1971, [[wiki/personalidades/chico-xavier|Chico Xavier]] falou de uma senhora que conhecera em 1936 e que fizera seis abortos. "Não era uma criatura perversa, mas entendia que estava agindo bem" (Chico Xavier, *Pinga-Fogo II*, 1:39:05). Ele a viu depois em sofrimento no mundo espiritual e, mais tarde, reencarnada e sem poder ter filhos. A explicação que recebeu termina em esperança:
+
+> [!quote] Chico Xavier, [[wiki/obras/pinga-fogo|*Pinga-Fogo II*]], 1:40:43
+> Perguntei ao nosso amigo André Luiz, e ele então me disse que, de fato, nesta vida, ela, pelo anseio de ser mãe, vai reconstituir os seus órgãos genésicos para ser mãe em vida próxima.
+
+Você pode [ouvir o trecho](https://www.youtube.com/watch?v=GNaG1qijyp0&t=6043s). É a história de uma pessoa: a infertilidade de alguém não indica um aborto no passado. O relato completo está em [[wiki/obras/pinga-fogo/sexualidade-e-familia|Sexualidade e família no Pinga-Fogo]].
 
 ## Situações que Kardec não examinou
 
@@ -180,7 +187,7 @@ Na tribuna, três cuidados ajudam:
 - KARDEC, Allan. *O Evangelho segundo o Espiritismo*, cap. V, item 9; cap. X, item 16. Edição: [[raw/kardec/pentateuco/evangelho-segundo-o-espiritismo]].
 - KARDEC, Allan. *O Céu e o Inferno*, 1ª parte, cap. VII, itens 16 e 17. Trad. Manuel Quintão. FEB. Edição: [[raw/kardec/pentateuco/ceu-e-inferno]].
 - KARDEC, Allan. *A Gênese*, cap. XI, item 18. Edição: [[raw/kardec/pentateuco/genese]].
-- KARDEC, Allan. *Revista Espírita*, mar/1858, "O Dr. Xavier". Edição: [[raw/kardec/revista-espirita/1858/03-marco]].
+- KARDEC, Allan. *Revista Espírita*, mar/1858, "O Dr. Xavier"; jun/1863, "Algumas refutações". Edições: [[raw/kardec/revista-espirita/1858/03-marco]] e [[raw/kardec/revista-espirita/1863/06-junho]].
 
 **Outros autores espíritas**
 
