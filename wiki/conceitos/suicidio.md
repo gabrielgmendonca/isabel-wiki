@@ -4,6 +4,7 @@ fontes: [LE, ESE, C&I, RE, Léon Denis, Emmanuel/Chico Xavier, André Luiz/Chico
 tags: [suicidio, morte, lei-de-conservacao, sofrimento, expiacao, suicidio-moral, suicidio-indireto, prece, luto, andre-luiz, nosso-lar, no-mundo-maior, obra/le, obra/ese, obra/ci, obra/re, lei/conservacao, autor/andre-luiz, autor/chico-xavier, autor/emmanuel, autor/kardec, grau/intermediario, tema/sofrimento]
 atualizado_em: 2027-01-02
 status: ativo
+revisao_humana: 2027-01-02
 buscas: [o que o espiritismo diz sobre o suicídio, perdi alguém por suicídio, oração por quem se suicidou, suicídio tem perdão, quem se mata sofre depois, suicida reencontra a família, suicida vai para o umbral, suicídio por doença mental espiritismo, estou pensando em morrer]
 ---
 
