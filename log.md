@@ -4,6 +4,10 @@ Histórico cronológico da wiki. Cada entrada começa com `## [YYYY-MM-DD] <tipo
 
 Para ver as últimas N entradas: `grep "^## \[" log.md | tail -N`.
 
+## [2027-01-02] revisão | Suicídio, reescrita
+
+[[wiki/conceitos/suicidio]] foi refeita contra as fontes e ainda não teve leitura humana. Abre com o CVV (188); distingue o que Kardec diz valer para todos do que só ocorre com alguns (LE, q. 957); traz a prece por quem partiu (ESE, cap. XXVIII, itens 71 e 72) e o que diminui a responsabilidade (LE, q. 944, a, 949 e 952, a); registra com aviso onde André Luiz e Léon Denis diferem de Kardec.
+
 ## [2027-01-01] revisão | Aborto, reescrito
 
 [[wiki/aprofundamentos/aborto]] foi reescrita e continua em rascunho. Correções: Joanna de Ângelis trata do tema (*Constelação Familiar*, cap. 23), ao contrário do que diziam a página e [[wiki/aprofundamentos/sexualidade-em-joanna-de-angelis]]; a causa mais comum da perda antes do nascimento é "as imperfeições da matéria" (LE, q. 346, a); a *Revista Espírita* de mar/1858 repete a exceção do perigo de vida da mãe. Entraram dois avisos de divergência com Kardec (Apuleio, em *Missionários da Luz*; aborto terapêutico, em Manoel Philomeno de Miranda) e uma parte para quem já passou por um aborto.
